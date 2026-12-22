@@ -1,0 +1,162 @@
+{
+ "07fa6aac1f55": {
+  "en": "Step 3: Look for leftovers",
+  "t": "Passo 3: Procure os restos"
+ },
+ "0978d09bf6c0": {
+  "en": "1. Code that chooses a tier",
+  "t": "1. Código que escolhe uma camada"
+ },
+ "12c7b1983ebf": {
+  "en": "Why X++ is harder for AI than Astro or PHP, and how to give it the context it is missing.",
+  "t": "Por que o X++ é mais difícil para a IA do que Astro ou PHP, e como dar a ela o contexto que falta."
+ },
+ "16c26a6f4190": {
+  "en": "In my experience, AI has a much easier time with Astro, and even with PHP, than with X++. The reason is mostly a lack of context, and it has two parts.",
+  "t": "Na minha experiência, a IA tem muito mais facilidade com Astro, e até com PHP, do que com X++. O motivo é principalmente falta de contexto, e tem duas partes."
+ },
+ "16d266eccc1b": {
+  "en": "<strong>Search forms and tables too.</strong> They keep their methods in the same kind of XML, under other element names.",
+  "t": "<strong>Procure também em formulários e tabelas.</strong> Eles guardam os métodos no mesmo tipo de XML, com outros nomes de elemento."
+ },
+ "19b0d826ab3a": {
+  "en": "AX 2012 ran code on a client or on a server, and a method could say which. That choice is gone, and for years the compiler ignored the keywords. As <a href=\"https://www.paragchapre.com/xpp-client-server-keywords-removal/\">Parag Chapre explains</a>, they became warnings in version 10.0.48 and are errors in 10.0.50.",
+  "t": "O AX 2012 executava código em um cliente ou em um servidor, e um método podia dizer em qual. Essa escolha acabou, e por anos o compilador ignorou as palavras-chave. Como <a href=\"https://www.paragchapre.com/xpp-client-server-keywords-removal/\">explica Parag Chapre</a>, elas viraram avisos na versão 10.0.48 e são erros na 10.0.50."
+ },
+ "1d8a81911e06": {
+  "en": "Name the version, and say that AX code is not a reference. I cover this in <a href=\"../write-ai-rules-for-an-xpp-project/\">writing a rules file for an X++ project</a>, with rules you can copy.",
+  "t": "Informe a versão e diga que código do AX não é referência. Trato disso em <a href=\"../write-ai-rules-for-an-xpp-project/\">escrevendo um arquivo de regras para um projeto X++</a>, com regras que você pode copiar."
+ },
+ "21f1ca4e7ac6": {
+  "en": "<strong>Option B: Give it your metadata.</strong> A community tool such as <a href=\"https://github.com/dynamics365ninja/d365fo-mcp-server\">d365fo-mcp-server</a> lets the assistant search real tables, fields and methods. This is the best answer to the third problem. It does less for the first two.",
+  "t": "<strong>Opção B: Dar os seus metadados a ele.</strong> Uma ferramenta da comunidade como o <a href=\"https://github.com/dynamics365ninja/d365fo-mcp-server\">d365fo-mcp-server</a> permite que o assistente pesquise tabelas, campos e métodos reais. É a melhor resposta para o terceiro problema. Faz menos pelos dois primeiros."
+ },
+ "271e3fdb5c1b": {
+  "en": "<strong>There is little X++ to learn from.</strong> On December 22, 2026, GitHub listed about 6.6 million public PHP repositories and 354,000 for Astro. X++ is not on <a href=\"https://github.com/github-linguist/linguist/blob/main/lib/linguist/languages.yml\">GitHub’s list of languages</a>, so there is no count for it. The topic <code>d365fo</code> had 95 repositories. A <a href=\"https://arxiv.org/abs/2410.03981\">survey of 111 papers</a> on AI and less common languages describes the same gap: models score higher on languages like Python and Java than on languages with less public code.",
+  "t": "<strong>Há pouco X++ com que aprender.</strong> Em 22 de dezembro de 2026, o GitHub listava cerca de 6,6 milhões de repositórios públicos de PHP e 354.000 de Astro. O X++ não está na <a href=\"https://github.com/github-linguist/linguist/blob/main/lib/linguist/languages.yml\">lista de linguagens do GitHub</a>, então não há contagem para ele. O tópico <code>d365fo</code> tinha 95 repositórios. Um <a href=\"https://arxiv.org/abs/2410.03981\">levantamento de 111 artigos</a> sobre IA e linguagens menos comuns descreve a mesma lacuna: os modelos têm notas mais altas em linguagens como Python e Java do que em linguagens com menos código público."
+ },
+ "2911be5cd1d0": {
+  "en": "Step 4: Build the whole model",
+  "t": "Passo 4: Faça o build do modelo inteiro"
+ },
+ "2fb54ddfd9c7": {
+  "en": "Run it on your model’s folder:",
+  "t": "Execute na pasta do seu modelo:"
+ },
+ "301255a3152b": {
+  "en": "You ask an AI assistant for a small X++ method. It answers with confidence, and the code looks familiar. It looks familiar because you wrote code like that ten years ago, in AX 2012. Some of it no longer compiles, and some of it compiles and should not be there.",
+  "t": "Você pede a um assistente de IA um pequeno método em X++. Ele responde com confiança, e o código parece familiar. Parece familiar porque você escrevia código assim dez anos atrás, no AX 2012. Parte dele não compila mais, e parte compila e não deveria estar ali."
+ },
+ "3bf6c62ff7b2": {
+  "en": "When a model has never seen your metadata, it guesses. An <a href=\"https://axm365.com/claude-code-wont-take-your-job-an-fo-developer-using-claude-code-might/\">article on AXM365</a> shows two good examples: a <code>CreditLimit</code> field that is really called <code>CreditMax</code>, and a <code>findByAccount</code> method that does not exist.",
+  "t": "Quando um modelo nunca viu os seus metadados, ele adivinha. Um <a href=\"https://axm365.com/claude-code-wont-take-your-job-an-fo-developer-using-claude-code-might/\">artigo no AXM365</a> mostra dois bons exemplos: um campo <code>CreditLimit</code> que na verdade se chama <code>CreditMax</code> e um método <code>findByAccount</code> que não existe."
+ },
+ "421d9d8f6b25": {
+  "en": "The script reads text and does not understand X++. The compiler does. Build the full model, run the best practice check, and give the errors back to the assistant with the real names in them.",
+  "t": "O script lê texto e não entende X++. O compilador entende. Faça o build do modelo completo, execute a verificação de práticas recomendadas e devolva os erros ao assistente com os nomes reais neles."
+ },
+ "44b6cb8dd089": {
+  "en": "Why X++ is harder than Astro or PHP",
+  "t": "Por que o X++ é mais difícil do que Astro ou PHP"
+ },
+ "4621f1d18378": {
+  "en": "In AX 2012 you opened Microsoft’s method and edited it. Assistants still suggest that, as the author of <a href=\"https://github.com/nazmolla/XppAiCopilotCompanion\">a Copilot add-on for X++</a> reports. The other version of this mistake looks modern, but it leaves out the call to <code>next</code>, so the standard logic never runs.",
+  "t": "No AX 2012 você abria o método da Microsoft e o editava. Os assistentes ainda sugerem isso, como relata o autor de <a href=\"https://github.com/nazmolla/XppAiCopilotCompanion\">um complemento do Copilot para X++</a>. A outra versão desse erro parece moderna, mas deixa de fora a chamada a <code>next</code>, então a lógica padrão nunca é executada."
+ },
+ "49a42c8e6edb": {
+  "en": "<strong>Option A: Ask for “modern X++” in the prompt.</strong> It costs nothing and it helps a little. The model still has to know which of its examples are modern.",
+  "t": "<strong>Opção A: Pedir “X++ moderno” no prompt.</strong> Não custa nada e ajuda um pouco. O modelo ainda precisa saber quais dos exemplos dele são modernos."
+ },
+ "52737ddfa5fb": {
+  "en": "Option C: Better context, then a check",
+  "t": "Opção C: Um contexto melhor e depois uma verificação"
+ },
+ "5b6a5d4dbade": {
+  "en": "These examples come from published articles and documentation, not from a customer’s project. None of the X++ below has been compiled.",
+  "t": "Estes exemplos vêm de artigos publicados e da documentação, não do projeto de um cliente. Nada do X++ abaixo foi compilado."
+ },
+ "5ed70bcb654e": {
+  "en": "The script was tested on sample files with PowerShell 7 and not on a full model. It only looks at classes, and it will flag a method that is marked as replaceable, where leaving out <code>next</code> is allowed. It cannot find code that is valid and still wrong for your business.",
+  "t": "O script foi testado em arquivos de exemplo com o PowerShell 7, e não em um modelo completo. Ele só olha classes e vai sinalizar um método marcado como substituível, em que deixar <code>next</code> de fora é permitido. Ele não consegue encontrar código que é válido e ainda assim errado para o seu negócio."
+ },
+ "6248f02e4ca1": {
+  "en": "2. Changing the standard method",
+  "t": "2. Alterar o método padrão"
+ },
+ "66468535dc3b": {
+  "en": "When AI Writes AX 2012 Code: Getting Modern X++ for Finance & Operations · Blog",
+  "t": "Quando a IA escreve código do AX 2012: conseguindo X++ moderno para o Finance & Operations · Blog"
+ },
+ "6709c9a68c9d": {
+  "en": "If you want a second pair of eyes on AI-written X++, <a href=\"https://www.wizarddeosolutions.com/\">get in touch</a>.",
+  "t": "Se você quer um segundo par de olhos em X++ escrito por IA, <a href=\"https://www.wizarddeosolutions.com/\">entre em contato</a>."
+ },
+ "6c5ebfa61506": {
+  "en": "AI is not bad at X++ because the language is difficult. It has seen little of it, and much of what it has seen was written for a product that no longer exists. You have what it is missing: your metadata, your version and your own recent code. Put those in front of it, and check what comes back.",
+  "t": "A IA não é ruim em X++ porque a linguagem é difícil. Ela viu pouco dele, e muito do que viu foi escrito para um produto que não existe mais. Você tem o que falta a ela: os seus metadados, a sua versão e o seu próprio código recente. Coloque isso na frente dela e verifique o que volta."
+ },
+ "6f41be598c89": {
+  "en": "<strong>Add your own patterns.</strong> Each check is one <code>if</code>. Add the ones your code reviews keep repeating.",
+  "t": "<strong>Adicione os seus próprios padrões.</strong> Cada verificação é um <code>if</code>. Adicione as que as suas revisões de código vivem repetindo."
+ },
+ "71c3e32bd189": {
+  "en": "Why AI assistants write outdated X++ for Dynamics 365 Finance & Operations, what the leftovers look like, and a PowerShell check that finds them.",
+  "t": "Por que os assistentes de IA escrevem X++ ultrapassado para o Dynamics 365 Finance & Operations, como são esses restos e uma verificação em PowerShell que os encontra."
+ },
+ "740b81744c55": {
+  "en": "What the leftovers look like",
+  "t": "Como são os restos"
+ },
+ "76d72e36ef43": {
+  "en": "It ends with an error code when it finds something, so a build pipeline can stop on it.",
+  "t": "Ele termina com um código de erro quando encontra algo, então um pipeline de build pode parar nele."
+ },
+ "78adc4ad1dce": {
+  "en": "Step 1: Tell it which X++ you mean",
+  "t": "Passo 1: Diga de qual X++ você está falando"
+ },
+ "7d7be1c8f37b": {
+  "en": "<strong>Read the compiler’s warnings.</strong> Microsoft marks old methods as obsolete, and <a href=\"https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/migration-upgrade/deprecation-deletion-apis\">may remove them after 12 months</a>. A warning today is often next year’s error.",
+  "t": "<strong>Leia os avisos do compilador.</strong> A Microsoft marca métodos antigos como obsoletos e <a href=\"https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/migration-upgrade/deprecation-deletion-apis\">pode removê-los depois de 12 meses</a>. Um aviso de hoje muitas vezes é o erro do ano que vem."
+ },
+ "8904e3c7efd7": {
+  "en": "Keep old AX exports out of the folder the assistant works in. Then point it at one class in your model that is written the way you want. A good example close by is worth more than a long explanation.",
+  "t": "Mantenha exportações antigas do AX fora da pasta em que o assistente trabalha. Depois aponte para uma classe do seu modelo escrita do jeito que você quer. Um bom exemplo por perto vale mais do que uma explicação longa."
+ },
+ "89f886ded1b7": {
+  "en": "X++ classes are stored as XML files, so a script can read them without Visual Studio. This one looks for the tier keywords, for extension methods that neither call <code>next</code> nor carry your prefix, and for <code>infolog.add</code>, which the AX 2012 standards already advised against. Save it as <code>Find-OldXpp.ps1</code>:",
+  "t": "As classes X++ são armazenadas como arquivos XML, então um script pode lê-las sem o Visual Studio. Este procura as palavras-chave de camada, métodos de extensão que não chamam <code>next</code> nem levam o seu prefixo, e <code>infolog.add</code>, que os padrões do AX 2012 já desaconselhavam. Salve como <code>Find-OldXpp.ps1</code>:"
+ },
+ "8dc61375d398": {
+  "en": "This article explains where that old code comes from, shows three common forms of it with the corrected version, and builds a small check that finds the leftovers.",
+  "t": "Este artigo explica de onde vem esse código antigo, mostra três formas comuns dele com a versão corrigida e cria uma pequena verificação que encontra os restos."
+ },
+ "95c14cfa0925": {
+  "en": "Step 2: Watch what it reads",
+  "t": "Passo 2: Cuide do que ele lê"
+ },
+ "9615c13eb814": {
+  "en": "On a test model with four mistakes in it, it prints:",
+  "t": "Em um modelo de teste com quatro erros, ele mostra:"
+ },
+ "af8f373af276": {
+  "en": "If you are upgrading AX code, the old code has to be there. Work in small groups of objects and compile after each one, which is what Fatih Demirci recommends after <a href=\"https://www.fatihdemirci.net/index.php/2026/10/30/from-xpo-to-xml-ai-assisted-x-code-upgrade-from-ax-2009-to-dynamics-365-erp\">an AI-assisted upgrade from AX 2009</a>.",
+  "t": "Se você está atualizando código do AX, o código antigo precisa estar lá. Trabalhe em pequenos grupos de objetos e compile depois de cada um, que é o que Fatih Demirci recomenda depois de <a href=\"https://www.fatihdemirci.net/index.php/2026/10/30/from-xpo-to-xml-ai-assisted-x-code-upgrade-from-ax-2009-to-dynamics-365-erp\">uma atualização do AX 2009 com ajuda de IA</a>."
+ },
+ "ba82f1807e8a": {
+  "en": "Old context makes this worse. A <a href=\"https://arxiv.org/abs/2406.09834\">study of deprecated Python code</a> gave seven models the start of a function to complete. When the surrounding code was up to date, 9% to 18% of the usable answers called an outdated function. When the surrounding code was already outdated, 70% to 90% did. That study is about Python and not X++, but the lesson carries over: what you put in front of the assistant decides which decade it writes in.",
+  "t": "Contexto antigo piora isso. Um <a href=\"https://arxiv.org/abs/2406.09834\">estudo sobre código Python obsoleto</a> deu a sete modelos o começo de uma função para completar. Quando o código em volta estava em dia, de 9% a 18% das respostas utilizáveis chamavam uma função ultrapassada. Quando o código em volta já estava ultrapassado, de 70% a 90% chamavam. Esse estudo é sobre Python e não sobre X++, mas a lição vale: o que você coloca na frente do assistente decide em que década ele escreve."
+ },
+ "d927cec01810": {
+  "en": "3. Names that sound right",
+  "t": "3. Nomes que soam certos"
+ },
+ "eb87287be9aa": {
+  "en": "Microsoft’s <a href=\"https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/extensibility/method-wrapping-coc\">Chain of Command page</a> says that a wrapper must always call <code>next</code>, except when the method is marked as replaceable.",
+  "t": "A <a href=\"https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/extensibility/method-wrapping-coc\">página da Microsoft sobre Chain of Command</a> diz que um wrapper precisa sempre chamar <code>next</code>, exceto quando o método está marcado como substituível."
+ },
+ "f0831033cc73": {
+  "en": "<strong>Much of what exists is old.</strong> X++ has more than twenty years of Axapta and Dynamics AX behind it. Microsoft’s own <a href=\"https://learn.microsoft.com/en-us/previous-versions/dynamicsax-2012/developer/x-coding-standards\">X++ coding standards</a> page was written for AX 2012 and was last updated in 2015. The language kept its look while the rules around it changed, so old code and new code are hard to tell apart.",
+  "t": "<strong>Muito do que existe é antigo.</strong> O X++ tem mais de vinte anos de Axapta e Dynamics AX nas costas. A própria página da Microsoft com os <a href=\"https://learn.microsoft.com/en-us/previous-versions/dynamicsax-2012/developer/x-coding-standards\">padrões de codificação do X++</a> foi escrita para o AX 2012 e atualizada pela última vez em 2015. A linguagem manteve a aparência enquanto as regras em volta dela mudavam, então é difícil distinguir código antigo de código novo."
+ }
+}

@@ -1,0 +1,138 @@
+{
+ "03c519026290": {
+  "en": "Save this as <code>count-versions.mjs</code>. It needs Node 18 or newer and Git, and it reads your repository without changing it. Change <code>CODE</code> to the kinds of files that you write yourself.",
+  "t": "इसे <code>count-versions.mjs</code> नाम से सहेजें। इसे Node 18 या नया वर्शन और Git चाहिए, और यह आपकी रिपॉज़िटरी को बदले बिना पढ़ती है। <code>CODE</code> में उन फ़ाइलों के प्रकार लिखें जो आप खुद लिखते हैं।"
+ },
+ "08aea28a21c8": {
+  "en": "Step 1: Write down your versions",
+  "t": "चरण 1: अपने वर्शन लिख लें"
+ },
+ "0cb061192510": {
+  "en": "Dates would be easier to write. Commits are exact, and nobody has to ask what “early December” included.",
+  "t": "तारीखें लिखना आसान होता। पर कमिट सटीक होते हैं, और किसी को पूछना नहीं पड़ता कि “दिसंबर की शुरुआत” में क्या-क्या शामिल था।"
+ },
+ "1a8bc19253f5": {
+  "en": "Turn your Git history into a public page with the dates, changes and size of each version, using two short scripts and one file you write yourself.",
+  "t": "अपने Git इतिहास को ऐसे सार्वजनिक पेज में बदलें जिसमें हर वर्शन की तारीखें, बदलाव और आकार हों, दो छोटी स्क्रिप्ट और एक खुद लिखी फ़ाइल के साथ।"
+ },
+ "1b2be77f3216": {
+  "en": "Your client asks what happened in the last three months. You know that it was a lot. You open the list of changes, and it says “fix”, “fix again” and “update packages”. The work is all there, and none of it is visible.",
+  "t": "आपका क्लाइंट पूछता है कि पिछले तीन महीनों में क्या हुआ। आप जानते हैं कि बहुत कुछ हुआ। आप बदलावों की सूची खोलते हैं, और उसमें लिखा है “fix”, “fix again” और “update packages”। काम सारा वहीं है, और उसमें से कुछ भी दिखता नहीं।"
+ },
+ "278cb1e562ec": {
+  "en": "What the numbers don’t say",
+  "t": "आँकड़े क्या नहीं बताते"
+ },
+ "3d247d67f095": {
+  "en": "Use the same numbers in your monthly report to a client, so both come from one place.",
+  "t": "क्लाइंट को दी जाने वाली मासिक रिपोर्ट में भी यही आँकड़े इस्तेमाल करें, ताकि दोनों एक ही जगह से आएँ।"
+ },
+ "41d161e7e1a9": {
+  "en": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Get-GitHistoryStats\">Get-GitHistoryStats</a> is a longer version of the first script. It also counts issues from GitHub and lists in data files.",
+  "t": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Get-GitHistoryStats\">Get-GitHistoryStats</a> पहली स्क्रिप्ट का लंबा रूप है। यह GitHub के इश्यू और डेटा फ़ाइलों की सूचियाँ भी गिनती है।"
+ },
+ "430d38777f68": {
+  "en": "Save this as <code>history-page.mjs</code>:",
+  "t": "इसे <code>history-page.mjs</code> नाम से सहेजें:"
+ },
+ "479d8a6c1713": {
+  "en": "Count what your users care about, such as reports, languages or supported devices. If they are in a data file, Git can read that file at every version.",
+  "t": "वह गिनें जिसकी आपके यूज़र को परवाह है, जैसे रिपोर्ट, भाषाएँ या समर्थित डिवाइस। अगर वे किसी डेटा फ़ाइल में हैं, तो Git उस फ़ाइल को हर वर्शन पर पढ़ सकता है।"
+ },
+ "4a84208a2d80": {
+  "en": "Run both scripts before each deploy, and the numbers of the current version stay up to date.",
+  "t": "हर डिप्लॉय से पहले दोनों स्क्रिप्ट चलाएँ, और मौजूदा वर्शन के आँकड़े ताज़ा रहेंगे।"
+ },
+ "6638a6d286d0": {
+  "en": "With the four versions of my game, it gives this:",
+  "t": "मेरे गेम के चार वर्शन के साथ यह इतना देती है:"
+ },
+ "67432fd18e5a": {
+  "en": "<strong>Commits aren’t effort.</strong> With AI agents, a day can have a hundred of them. My game’s counts are high for that reason, and <a href=\"../write-an-honest-ai-disclosure/\">the disclosure</a> says who wrote the code.",
+  "t": "<strong>कमिट मेहनत नहीं हैं।</strong> AI एजेंटों के साथ एक दिन में सौ कमिट हो सकते हैं। मेरे गेम की गिनती इसी वजह से ज़्यादा है, और <a href=\"../write-an-honest-ai-disclosure/\">प्रकटीकरण</a> बताता है कि कोड किसने लिखा।"
+ },
+ "6c3c09e4f121": {
+  "en": "Create <code>versions.json</code> with the first and last commit of each version. The current one has no end yet.",
+  "t": "हर वर्शन के पहले और आखिरी कमिट के साथ <code>versions.json</code> बनाएँ। मौजूदा वर्शन का अभी कोई अंत नहीं है।"
+ },
+ "74cb69911bb7": {
+  "en": "When Progress Is Hard to Show: Building a History Page from Git · Blog",
+  "t": "जब प्रगति दिखाना मुश्किल हो: Git से इतिहास पेज बनाना · ब्लॉग"
+ },
+ "860d17e427aa": {
+  "en": "When Progress Is Hard to Show: Building a History Page from Git",
+  "t": "जब प्रगति दिखाना मुश्किल हो: Git से इतिहास पेज बनाना"
+ },
+ "8932242df497": {
+  "en": "<strong>Option B: Generate a changelog from commits.</strong> It never forgets. It also publishes every “fix again”, and few clients want to read that.",
+  "t": "<strong>विकल्प B: कमिट से चेंजलॉग बनाएँ।</strong> यह कभी कुछ नहीं भूलता। यह हर “fix again” भी प्रकाशित करता है, और उसे पढ़ना कम ही क्लाइंट चाहते हैं।"
+ },
+ "8fdcf7e77278": {
+  "en": "Two decisions are worth a second look:",
+  "t": "दो फ़ैसलों पर दोबारा नज़र डालना ठीक रहेगा:"
+ },
+ "94845bc34bae": {
+  "en": "<strong>Option A: Write a changelog by hand.</strong> It has the best sentences, and it is the first thing to be skipped in a busy week.",
+  "t": "<strong>विकल्प A: चेंजलॉग हाथ से लिखें।</strong> इसमें सबसे अच्छे वाक्य होते हैं, और व्यस्त हफ़्ते में सबसे पहले यही छूटता है।"
+ },
+ "985add1f899e": {
+  "en": "People forget what a project looked like at the start, and the people who built it forget first. The history is already in your repository. It needs one honest sentence for each version, and someone to count.",
+  "t": "लोग भूल जाते हैं कि प्रोजेक्ट शुरू में कैसा दिखता था, और सबसे पहले वही भूलते हैं जिन्होंने उसे बनाया। इतिहास पहले से आपकी रिपॉज़िटरी में है। उसे हर वर्शन के लिए एक सच्चा वाक्य चाहिए, और कोई जो गिन सके।"
+ },
+ "a62f5e5ae700": {
+  "en": "If you need to show a client or an owner where the time went, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you build that view from what you already have.",
+  "t": "अगर आपको किसी क्लाइंट या मालिक को दिखाना है कि समय कहाँ गया, तो <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> आपके पास पहले से मौजूद चीज़ों से यह तस्वीर बनाने में मदद कर सकता है।"
+ },
+ "ae02a2726ed7": {
+  "en": "Step 2: Count",
+  "t": "चरण 2: गिनें"
+ },
+ "aea565bb4147": {
+  "en": "<strong>A finished version keeps its numbers.</strong> The script skips a version that has an end and has been counted. Your page doesn’t change its story when you later clean up the repository.",
+  "t": "<strong>पूरा हो चुका वर्शन अपने आँकड़े बनाए रखता है।</strong> जिस वर्शन का अंत तय है और जिसे गिना जा चुका है, उसे स्क्रिप्ट छोड़ देती है। बाद में रिपॉज़िटरी की सफ़ाई करने पर आपका पेज अपनी कहानी नहीं बदलता।"
+ },
+ "af37b3ffac5a": {
+  "en": "<strong>It counts merged pull requests by their title.</strong> Git has no such number. The script looks for the titles that GitHub writes, and a team that renames them will get a zero.",
+  "t": "<strong>यह मर्ज हुई पुल रिक्वेस्ट को उनके शीर्षक से गिनती है।</strong> Git में ऐसी कोई संख्या नहीं होती। स्क्रिप्ट उन शीर्षकों को ढूँढती है जो GitHub लिखता है, और जो टीम उन्हें बदल देती है उसे शून्य मिलेगा।"
+ },
+ "b8e1b97cfd66": {
+  "en": "Let the project count its own work, and keep the numbers of finished versions as they were.",
+  "t": "प्रोजेक्ट को अपना काम खुद गिनने दें, और पूरे हो चुके वर्शन के आँकड़े जैसे थे वैसे ही रखें।"
+ },
+ "bdd34c7cc2e3": {
+  "en": "<strong>Lines of code aren’t progress.</strong> A good cleanup makes the number smaller. I show it because it gives a feeling for size, next to numbers that mean more to a player, such as how many kinds of fish there are.",
+  "t": "<strong>कोड की पंक्तियाँ प्रगति नहीं हैं।</strong> अच्छी सफ़ाई से यह संख्या घटती है। मैं इसे इसलिए दिखाता हूँ क्योंकि इससे आकार का अंदाज़ा मिलता है, उन आँकड़ों के साथ जो खिलाड़ी के लिए ज़्यादा मायने रखते हैं, जैसे मछलियों की कितनी किस्में हैं।"
+ },
+ "cfab279b7712": {
+  "en": "<strong>Option C: Your words, counted numbers.</strong> You write one sentence for each version. A script adds the dates, the merged changes and the size.",
+  "t": "<strong>विकल्प C: आपके शब्द, गिने हुए आँकड़े।</strong> आप हर वर्शन के लिए एक वाक्य लिखते हैं। स्क्रिप्ट तारीखें, मर्ज हुए बदलाव और आकार जोड़ देती है।"
+ },
+ "d303a733490a": {
+  "en": "Step 4: Add a picture of each version",
+  "t": "चरण 4: हर वर्शन की एक तस्वीर जोड़ें"
+ },
+ "d6531ed920a1": {
+  "en": "This article shows how to build a history page that counts the work from your Git repository, and adds the one thing that Git can’t know: what each version meant.",
+  "t": "यह लेख दिखाता है कि ऐसा इतिहास पेज कैसे बनाएँ जो आपकी Git रिपॉज़िटरी से काम गिने, और वह एक चीज़ जोड़े जो Git नहीं जान सकता: हर वर्शन के क्या मायने थे।"
+ },
+ "ea724f7ca196": {
+  "en": "Numbers convince people who already care. A screenshot shows the progress to everyone else. Take them when a version ends, because it is much harder later. For my game, a script goes back to an old commit, starts the game as it was then and takes the pictures again.",
+  "t": "आँकड़े उन्हें कायल करते हैं जिन्हें पहले से परवाह है। बाकी सबको प्रगति स्क्रीनशॉट दिखाता है। उन्हें वर्शन पूरा होते ही लें, क्योंकि बाद में यह बहुत मुश्किल होता है। मेरे गेम के लिए एक स्क्रिप्ट पुराने कमिट पर लौटती है, गेम को उस समय के रूप में चालू करती है और तस्वीरें फिर से लेती है।"
+ },
+ "eb9b28ee0c71": {
+  "en": "My fishing game has <a href=\"https://deovandski.github.io/Sinoi-the-fisherman/history.html\">such a page</a>. The reason was simple: “This is history in the making so I want to preserve the progress.” Each version has its numbers, what a player could do in it, and screenshots.",
+  "t": "मेरे मछली पकड़ने वाले गेम का <a href=\"https://deovandski.github.io/Sinoi-the-fisherman/history.html\">ऐसा एक पेज</a> है। वजह सीधी थी: “यह इतिहास बन रहा है, इसलिए मैं इसकी प्रगति सँजोकर रखना चाहता हूँ।” हर वर्शन के अपने आँकड़े हैं, खिलाड़ी उसमें क्या कर सकता था, और स्क्रीनशॉट।"
+ },
+ "f841d55c2c6c": {
+  "en": "<strong>It refuses to count half a history.</strong> Build services often download only the newest commit, and every number would be wrong without any error. In GitHub Actions, set <code>fetch-depth: 0</code> on the checkout step.",
+  "t": "<strong>यह आधा इतिहास गिनने से मना कर देती है।</strong> बिल्ड सेवाएँ अक्सर सिर्फ़ सबसे नया कमिट डाउनलोड करती हैं, और तब हर आँकड़ा बिना किसी एरर के गलत होता। GitHub Actions में checkout वाले चरण पर <code>fetch-depth: 0</code> लगाएँ।"
+ },
+ "fc98c938b39a": {
+  "en": "<strong>It publishes your pace.</strong> Think about whether clients should see a quiet month before you make the page public.",
+  "t": "<strong>यह आपकी रफ़्तार प्रकाशित करती है।</strong> पेज को सार्वजनिक करने से पहले सोचें कि क्या क्लाइंट को कोई सुस्त महीना दिखना चाहिए।"
+ },
+ "fcf45be56fd5": {
+  "en": "Step 3: Write the page",
+  "t": "चरण 3: पेज लिखें"
+ }
+}

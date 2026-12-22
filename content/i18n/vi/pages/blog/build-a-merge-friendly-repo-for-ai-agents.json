@@ -1,0 +1,142 @@
+{
+ "09f48d308d03": {
+  "en": "Git reports a conflict when two branches change the same lines or lines right next to each other. So the goal is simple: keep unrelated changes on lines that are far apart, and stop rewriting files that did not change.",
+  "t": "Git báo xung đột khi hai nhánh thay đổi cùng những dòng giống nhau hoặc những dòng sát cạnh nhau. Vậy nên mục tiêu rất đơn giản: giữ các thay đổi không liên quan ở những dòng cách xa nhau, và thôi ghi lại các tệp không thay đổi."
+ },
+ "0a8b03dbef11": {
+  "en": "New entries at the end",
+  "t": "Mục mới ở cuối tệp"
+ },
+ "0b692f4abbc8": {
+  "en": "Run your generator, record the checksums, run it again and compare. Use your own script and folder names here:",
+  "t": "Chạy trình sinh của bạn, ghi lại checksum, chạy lại rồi so sánh. Thay tên script và thư mục của bạn vào đây:"
+ },
+ "0d901261123f": {
+  "en": "Two new entries that land right next to each other will still conflict. It happens far less often.",
+  "t": "Hai mục mới rơi sát cạnh nhau thì vẫn xung đột. Chuyện đó ít xảy ra hơn nhiều."
+ },
+ "107b18d878e5": {
+  "en": "The change itself touches a lot of files, so do it when few pull requests are open. Mine regenerated 22 files in one go. There can be a price in size too. My fonts also got a fixed set of characters, so that a new translation would not change them, and the download grew from 1.4 MB to 4.4 MB. I accepted that.",
+  "t": "Bản thân thay đổi này đụng đến rất nhiều tệp, nên hãy làm khi có ít pull request đang mở. Lần của tôi đã sinh lại 22 tệp cùng lúc. Cũng có thể phải trả giá về dung lượng. Phông chữ của tôi còn được gán một bộ ký tự cố định, để bản dịch mới không làm chúng thay đổi, và dung lượng tải về tăng từ 1,4 MB lên 4,4 MB. Tôi chấp nhận điều đó."
+ },
+ "18b0403b9975": {
+  "en": "If the check fails, look for dates, random values and lists in no fixed order. For my font files, built with the fontTools library, two lines took care of the date:",
+  "t": "Nếu phép kiểm tra thất bại, hãy tìm ngày tháng, giá trị ngẫu nhiên và danh sách không có thứ tự cố định. Với các tệp phông chữ của tôi, được tạo bằng thư viện fontTools, hai dòng đã lo xong phần ngày tháng:"
+ },
+ "1a28467992f9": {
+  "en": "Step 4: Stop editing the version number by hand",
+  "t": "Bước 4: Thôi sửa số phiên bản bằng tay"
+ },
+ "260838e8fdad": {
+  "en": "When Every Merge Breaks the Next Pull Request: Building a Merge-Friendly Repo · Blog",
+  "t": "Khi mỗi lần merge lại phá pull request kế tiếp: Xây dựng repo dễ merge · Blog"
+ },
+ "39f7b080f885": {
+  "en": "Conflict",
+  "t": "Xung đột"
+ },
+ "4944f129384e": {
+  "en": "Option C: Fix the files",
+  "t": "Phương án C: Sửa các tệp"
+ },
+ "498d7090435d": {
+  "en": "Result of the second merge",
+  "t": "Kết quả của lần merge thứ hai"
+ },
+ "4c1655ae4c2b": {
+  "en": "Step 2: Make generators give the same output twice",
+  "t": "Bước 2: Làm cho trình sinh cho cùng kết quả ở cả hai lần chạy"
+ },
+ "5053b134db29": {
+  "en": "You have three AI agents working on the same project, each with its own pull request. You merge the first one. The other two now have conflicts. You fix the second, merge it, and the third is broken again. The agents write code faster than you can untangle it.",
+  "t": "Bạn có ba tác nhân AI cùng làm một dự án, mỗi tác nhân một pull request riêng. Bạn merge cái đầu tiên. Hai cái còn lại giờ bị xung đột. Bạn sửa cái thứ hai, merge nó, và cái thứ ba lại hỏng. Các tác nhân viết mã nhanh hơn tốc độ bạn gỡ rối."
+ },
+ "596c7cb3435d": {
+  "en": "<strong>Look before you start.</strong> Have the agent list the files that open pull requests already touch, and pick work that stays clear of them.",
+  "t": "<strong>Nhìn trước khi bắt đầu.</strong> Yêu cầu tác nhân liệt kê những tệp mà các pull request đang mở đã đụng đến, và chọn việc không dính đến chúng."
+ },
+ "59bd1ff6f977": {
+  "en": "What it costs",
+  "t": "Cái giá phải trả"
+ },
+ "60ac5ad148d7": {
+  "en": "<strong>Option B: Merge one at a time, or use a merge queue.</strong> A queue tests each change on top of the ones before it, which keeps the main branch healthy. It does not resolve a conflict for you. The pull request that conflicts comes out of the queue and waits.",
+  "t": "<strong>Phương án B: Merge từng cái một, hoặc dùng merge queue.</strong> Hàng đợi kiểm thử mỗi thay đổi chồng lên những thay đổi trước nó, nhờ vậy nhánh chính luôn khỏe mạnh. Nó không giải quyết xung đột thay cho bạn. Pull request bị xung đột sẽ ra khỏi hàng đợi và nằm chờ."
+ },
+ "6481e1587c02": {
+  "en": "When two branches both add to the end of a list, they always collide. When the entries are sorted, each addition lands in its own place. In Python:",
+  "t": "Khi hai nhánh cùng thêm vào cuối một danh sách, chúng luôn đụng nhau. Khi các mục được sắp xếp, mỗi phần thêm vào rơi đúng chỗ riêng của nó. Trong Python:"
+ },
+ "77fdf554987f": {
+  "en": "I packaged these rules as a skill for AI coding agents: <a href=\"https://www.agensi.io/skills/merge-friendly-repo-rules\">Merge-Friendly Repo Rules on Agensi</a>.",
+  "t": "Tôi đã đóng gói các quy tắc này thành một skill cho tác nhân lập trình AI: <a href=\"https://www.agensi.io/skills/merge-friendly-repo-rules\">Merge-Friendly Repo Rules trên Agensi</a>."
+ },
+ "78cd7b6f817f": {
+  "en": "<strong>Check it in your build.</strong> Run the generator in your pipeline and fail if the files change.",
+  "t": "<strong>Kiểm tra trong build của bạn.</strong> Chạy trình sinh trong pipeline và báo thất bại nếu các tệp thay đổi."
+ },
+ "86075198fac7": {
+  "en": "Clean merge",
+  "t": "Merge suôn sẻ"
+ },
+ "8aefab655797": {
+  "en": "<strong>Measure it.</strong> Count conflicted pull requests for two weeks before and after, so you know whether it helped.",
+  "t": "<strong>Đo lường.</strong> Đếm số pull request bị xung đột trong hai tuần trước và sau, để biết nó có giúp ích không."
+ },
+ "8d8a0d984802": {
+  "en": "Working with several agents at once exposes habits that a small team never notices. Most of the conflicts I saw came from how files were written and had nothing to do with the work itself. Sort the files, remove the dates, split the logs, and the agents mostly stay out of each other’s way.",
+  "t": "Làm việc với nhiều tác nhân cùng lúc làm lộ ra những thói quen mà một nhóm nhỏ không bao giờ nhận thấy. Phần lớn xung đột tôi gặp đến từ cách ghi tệp và chẳng liên quan gì đến bản thân công việc. Sắp xếp các tệp, bỏ ngày tháng, tách nhật ký, và các tác nhân hầu như sẽ không vướng chân nhau."
+ },
+ "8da3dd4dba8d": {
+  "en": "An agent will happily add a timestamp back next week. Put the rules in the instruction file it reads at the start, such as <code>CLAUDE.md</code>:",
+  "t": "Tuần sau, một tác nhân sẽ vui vẻ thêm lại dấu thời gian. Hãy đặt quy tắc vào tệp hướng dẫn mà nó đọc lúc bắt đầu, chẳng hạn <code>CLAUDE.md</code>:"
+ },
+ "930789faa592": {
+  "en": "A shared changelog or decision log is a magnet for conflicts, because everyone adds to the same spot. Use a folder with one small file per entry, named by date and issue number, such as <code>2026-12-07-407-fewer-conflicts.md</code>. Two agents adding two entries now create two different files.",
+  "t": "Một changelog hoặc nhật ký quyết định dùng chung là nam châm hút xung đột, vì ai cũng thêm vào cùng một chỗ. Hãy dùng một thư mục với một tệp nhỏ cho mỗi mục, đặt tên theo ngày và số issue, chẳng hạn <code>2026-12-07-407-fewer-conflicts.md</code>. Hai tác nhân thêm hai mục giờ tạo ra hai tệp khác nhau."
+ },
+ "935e46dd9028": {
+  "en": "Entries sorted by key",
+  "t": "Các mục sắp xếp theo khóa"
+ },
+ "9aa2189f43da": {
+  "en": "Step 1: Sort what your scripts generate",
+  "t": "Bước 1: Sắp xếp những gì script của bạn sinh ra"
+ },
+ "b6fcd0391e0c": {
+  "en": "<strong>Option A: Update branches more often.</strong> Each agent pulls in the latest changes before it continues. This works with two pull requests. With ten, every merge means nine more updates.",
+  "t": "<strong>Phương án A: Cập nhật nhánh thường xuyên hơn.</strong> Mỗi tác nhân kéo các thay đổi mới nhất về trước khi làm tiếp. Cách này ổn với hai pull request. Với mười cái, mỗi lần merge nghĩa là thêm chín lần cập nhật."
+ },
+ "be8d633f4eb8": {
+  "en": "How the file is written",
+  "t": "Cách ghi tệp"
+ },
+ "c76acfd7103d": {
+  "en": "This article shows how to change the files in a repository so that two pull requests can touch the same project without stepping on each other. It comes from one of my own projects, an open source game that has had as many as 67 merges in one day.",
+  "t": "Bài viết này hướng dẫn cách thay đổi các tệp trong một repository để hai pull request có thể cùng đụng đến một dự án mà không giẫm chân nhau. Nó đến từ một dự án của chính tôi, một trò chơi mã nguồn mở có ngày lên đến 67 lần merge."
+ },
+ "c8f97cfc6f26": {
+  "en": "Both options treat the conflict as a timing problem. In my project, most of the conflicts were not disagreements about code. They were in generated translation files, plus six font files that got a new “modified” date every time a script ran, even when nothing in them had changed.",
+  "t": "Cả hai phương án đều coi xung đột là vấn đề thời điểm. Trong dự án của tôi, phần lớn xung đột không phải là bất đồng về mã. Chúng nằm trong các tệp bản dịch được sinh tự động, cộng thêm sáu tệp phông chữ nhận một ngày “sửa đổi” mới mỗi lần script chạy, dù bên trong chẳng có gì thay đổi."
+ },
+ "cfbd320390b9": {
+  "en": "Step 5: Write the rules where your agents read them",
+  "t": "Bước 5: Viết quy tắc ở nơi các tác nhân của bạn đọc"
+ },
+ "db8f8d53b029": {
+  "en": "In a test, two branches each added one entry to the same file:",
+  "t": "Trong một lần thử, hai nhánh mỗi bên thêm một mục vào cùng một tệp:"
+ },
+ "dbffcdd8e9b7": {
+  "en": "Step 3: Give each log entry its own file",
+  "t": "Bước 3: Cho mỗi mục nhật ký một tệp riêng"
+ },
+ "dc31fa029299": {
+  "en": "Change how your files are written, and AI agents can work side by side.",
+  "t": "Thay đổi cách ghi các tệp của bạn, và các tác nhân AI có thể làm việc song song."
+ },
+ "e5bdbccf39db": {
+  "en": "If every pull request raises the version, every pull request changes the same line. My project keeps only the major and minor number in the file, and counts merges in Git for the last part. The <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Get-BuildVersion\">Get-BuildVersion</a> script does this. Your build needs the full history for the count to be right:",
+  "t": "Nếu mọi pull request đều tăng phiên bản, mọi pull request đều thay đổi cùng một dòng. Dự án của tôi chỉ giữ số major và minor trong tệp, và đếm số lần merge trong Git cho phần cuối. Script <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Get-BuildVersion\">Get-BuildVersion</a> làm việc này. Bản build của bạn cần toàn bộ lịch sử để đếm đúng:"
+ }
+}

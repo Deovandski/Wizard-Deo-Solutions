@@ -1,0 +1,138 @@
+{
+ "0222ce42461e": {
+  "en": "Ten years of posts are worth more than the platform they sit on. Plain files will still open in ten more, whatever happens to the next platform. The conversion is an hour of work, and the list of what got lost is the part that saves you from regret.",
+  "t": "10 年分の記事は、それが載っているプラットフォームよりも価値があります。普通のファイルなら、次のプラットフォームがどうなろうと、さらに 10 年後も開けます。変換は 1 時間の作業で、後悔から救ってくれるのは、失われたものの一覧です。"
+ },
+ "04559b65b2dd": {
+  "en": "Then change the picture addresses in the Markdown files to your own copies. Before you publish them, check that your photos <a href=\"../remove-photo-locations-from-git-history/\">don’t say where they were taken</a>.",
+  "t": "それから、Markdown ファイルの写真のアドレスを自分のコピーに変えます。公開する前に、写真から<a href=\"../remove-photo-locations-from-git-history/\">撮影場所がわからない</a>ことを確認してください。"
+ },
+ "06b833627852": {
+  "en": "Save this as <code>import_blogger.py</code>, and install its two helpers with <code>pip install beautifulsoup4 markdownify</code>.",
+  "t": "これを <code>import_blogger.py</code> という名前で保存し、<code>pip install beautifulsoup4 markdownify</code> で補助ライブラリを 2 つインストールします。"
+ },
+ "07ce2752b06d": {
+  "en": "If you have years of content in a system that you want to leave, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you take it with you.",
+  "t": "離れたいシステムに何年分ものコンテンツがあるなら、それを持って出るお手伝いを <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> がします。"
+ },
+ "0ebb33c43dba": {
+  "en": "I used Option C when I moved the blog of my novel series to its own website. It had 33 pages, and <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/tools/import_blogger.py\">the script</a> converted them without changing a word. The version below is a more general one, for posts as well as pages.",
+  "t": "私は、小説シリーズのブログを専用のウェブサイトに移すとき、選択肢 C を使いました。33 ページあり、<a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/tools/import_blogger.py\">スクリプト</a>は 1 語も変えずに変換しました。下のバージョンはもっと汎用的で、ページだけでなく記事にも使えます。"
+ },
+ "114a47d25e1a": {
+  "en": "Open five old posts next to the new ones: the longest, the oldest, one with many pictures, one with a table and one with a video. Those five show you most of what can go wrong.",
+  "t": "古い記事を 5 つ、新しい記事と並べて開きます。いちばん長いもの、いちばん古いもの、写真の多いもの、表のあるもの、動画のあるものです。この 5 つで、うまくいかない可能性のあることのほとんどがわかります。"
+ },
+ "1580002a382a": {
+  "en": "<strong>Drafts stay behind,</strong> so an unfinished price list doesn’t end up on your new website.",
+  "t": "<strong>下書きは置いていきます。</strong>書きかけの価格表が、新しいウェブサイトに載ってしまわないようにするためです。"
+ },
+ "19e2e52aa503": {
+  "en": "<strong>Comments stay behind too.</strong> They contain other people’s names and words. Decide on purpose whether you want to publish them again.",
+  "t": "<strong>コメントも置いていきます。</strong>ほかの人の名前と言葉が含まれています。もう一度公開したいかどうかは、意図して決めてください。"
+ },
+ "355d07f485b6": {
+  "en": "Keep this archive untouched. If the script gets something wrong, you can always start again.",
+  "t": "このアーカイブには手を付けずに残しておいてください。スクリプトが何か間違えても、いつでもやり直せます。"
+ },
+ "39fff9b57de0": {
+  "en": "The posts still show pictures from Google’s servers, often in a small size. The script writes the address of the bigger copy of each one to <code>images.txt</code>.",
+  "t": "記事はまだ、Google のサーバーの写真を、多くは小さいサイズで表示しています。スクリプトは、それぞれの大きいほうのコピーのアドレスを <code>images.txt</code> に書き出します。"
+ },
+ "48c67475494c": {
+  "en": "Step 2: Convert it",
+  "t": "ステップ 2：変換する"
+ },
+ "544849e39961": {
+  "en": "<strong>Option B: An importer from your new platform.</strong> If you are moving to a system that reads Blogger exports, try that first.",
+  "t": "<strong>選択肢 B：新しいプラットフォームのインポーター。</strong>Blogger のエクスポートを読めるシステムに移るなら、まずそれを試してください。"
+ },
+ "56240350c495": {
+  "en": "<strong>Embedded videos and forms</strong> have no place in Markdown. The script names each one, so you can add it back by hand.",
+  "t": "<strong>埋め込みの動画とフォーム</strong>は、Markdown には置き場所がありません。スクリプトは 1 つずつ名前を挙げるので、手作業で戻せます。"
+ },
+ "590913bc4fb1": {
+  "en": "This article shows how to turn that file into one Markdown file for each post, which most modern website tools can read, and how to get a list of everything that didn’t survive the trip.",
+  "t": "この記事では、そのファイルを、最近のウェブサイトツールのほとんどが読める、記事ごとに 1 つの Markdown ファイルに変える方法と、引っ越しで失われたものすべての一覧を得る方法を紹介します。"
+ },
+ "70eb0b72baac": {
+  "en": "Each file starts with the title, the date, the topics and the old address:",
+  "t": "各ファイルは、タイトル、日付、トピック、古いアドレスから始まります。"
+ },
+ "7bdbd9e788d2": {
+  "en": "Step 4: Bring the pictures",
+  "t": "ステップ 4：写真を持ってくる"
+ },
+ "856e72d35b4c": {
+  "en": "Keep the original HTML of each post next to the Markdown file, for the ones that need repair.",
+  "t": "直す必要のある記事のために、各記事の元の HTML を Markdown ファイルの横に残します。"
+ },
+ "87c824fd79ea": {
+  "en": "Ask an AI agent to compare each old post with the new file and report missing sentences. Tell it to change nothing.",
+  "t": "AI エージェントに、古い記事と新しいファイルを 1 つずつ比べ、抜けている文を報告させます。何も変更しないように伝えてください。"
+ },
+ "88ddff056dab": {
+  "en": "Take your posts, pages and pictures with you, and find out what gets lost before you close the door.",
+  "t": "記事、ページ、写真を持って出て、ドアを閉める前に何が失われるかを確かめましょう。"
+ },
+ "91290fd74cb3": {
+  "en": "<strong>It doesn’t know Google’s plans.</strong> The names inside the export have changed before. If the script writes zero posts, open the file and look at them.",
+  "t": "<strong>Google の予定はわかりません。</strong>エクスポートの中の名前は、以前にも変わったことがあります。スクリプトが書き出した記事がゼロなら、ファイルを開いて名前を確かめてください。"
+ },
+ "92cb8b5be0ad": {
+  "en": "Let the script replace the links between your own posts, because it knows every old address.",
+  "t": "自分の記事同士のリンクは、スクリプトに置き換えさせます。スクリプトは古いアドレスをすべて知っているからです。"
+ },
+ "948d586333a9": {
+  "en": "<strong>It doesn’t move your visitors.</strong> People and search engines still have the old addresses. If you owned the domain, use <code>old_address</code> to send each one to its new page. If your blog was on <code>blogspot.com</code>, leave it online with a note that points to the new website.",
+  "t": "<strong>訪問者は移りません。</strong>人も検索エンジンも、まだ古いアドレスを持っています。ドメインを所有していたなら、<code>old_address</code> を使って、それぞれを新しいページに送ってください。ブログが <code>blogspot.com</code> にあったなら、新しいウェブサイトを案内する一文を添えて、公開したままにしてください。"
+ },
+ "aadb932507b2": {
+  "en": "Step 1: Get the export",
+  "t": "ステップ 1：エクスポートを手に入れる"
+ },
+ "ae48845ab8a0": {
+  "en": "<strong>It doesn’t keep the look.</strong> Colors, fonts and pictures side by side are gone, and a complicated table may need repair.",
+  "t": "<strong>見た目は残りません。</strong>色、フォント、横に並べた写真はなくなり、複雑な表は直す必要があるかもしれません。"
+ },
+ "b04114900d5e": {
+  "en": "<strong>Links to the old blog</strong> need new addresses.",
+  "t": "<strong>古いブログへのリンク</strong>には、新しいアドレスが必要です。"
+ },
+ "b29eb5d217e4": {
+  "en": "In Blogger, open <strong>Settings</strong>, look for <strong>Manage blog</strong> and choose <strong>Back up content</strong>. It goes through Google Takeout, and <a href=\"https://support.google.com/blogger/answer/41387\">Google’s help page</a> has the current steps. In the archive, the file you want is <code>Takeout/Blogger/Blogs/&lt;your blog&gt;/feed.atom</code>.",
+  "t": "Blogger で<strong>設定</strong>を開き、<strong>ブログの管理</strong>を探して、<strong>コンテンツのバックアップ</strong>を選びます。Google Takeout を経由するもので、現在の手順は <a href=\"https://support.google.com/blogger/answer/41387\">Google のヘルプページ</a>にあります。アーカイブの中で必要なファイルは <code>Takeout/Blogger/Blogs/&lt;your blog&gt;/feed.atom</code> です。"
+ },
+ "c00c4c182006": {
+  "en": "When You Leave Blogger: Turning the Export into Markdown · Blog",
+  "t": "Blogger を離れるとき：エクスポートを Markdown に変える · ブログ"
+ },
+ "c49dee588428": {
+  "en": "This output comes from a small example blog that was made for this article, with one problem of each kind. The list is the most valuable part of the script. A converter that says “done” leaves you to discover the missing video from a customer.",
+  "t": "この出力は、この記事のために作った小さな例のブログのもので、それぞれの種類の問題が 1 つずつ入っています。この一覧が、スクリプトのいちばん価値のある部分です。「完了」とだけ言う変換ツールだと、動画がなくなっていることをお客さんから知らされることになります。"
+ },
+ "c797d433ae6e": {
+  "en": "Step 5: Compare before you close the old blog",
+  "t": "ステップ 5：古いブログを閉じる前に比べる"
+ },
+ "dc38f1f8d8d7": {
+  "en": "<strong>Option C: Convert the export yourself.</strong> This gives you plain files that belong to you and work with any tool. It takes a short script and an evening of checking.",
+  "t": "<strong>選択肢 C：エクスポートを自分で変換する。</strong>自分のものであり、どんなツールでも使える普通のファイルが手に入ります。必要なのは、短いスクリプトと、一晩の確認作業です。"
+ },
+ "df356f48fe7b": {
+  "en": "If you use Windows, my <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/PowerShell/Download-BloggerImages\">Download-BloggerImages</a> script does more of the work. It reads your public blog, downloads each picture at full size into a folder for its post, and writes a list of which picture belongs where. Run it while the old blog is still online.",
+  "t": "Windows を使っているなら、私の <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/PowerShell/Download-BloggerImages\">Download-BloggerImages</a> スクリプトがもっと多くの作業を引き受けます。公開されているブログを読み、記事ごとのフォルダーに各写真をフルサイズでダウンロードし、どの写真がどこのものかの一覧を書きます。古いブログがまだ公開されているうちに実行してください。"
+ },
+ "f2c754bc40a6": {
+  "en": "Step 3: Read what it tells you",
+  "t": "ステップ 3：表示された内容を読む"
+ },
+ "f8d02ee4fb5d": {
+  "en": "Your company blog has been on Blogger for ten years. You are building a new website, and the old posts should come along. You ask Google for a backup and get an archive with a file called <code>feed.atom</code>. You open it, and it is one enormous block of text with your posts somewhere inside.",
+  "t": "会社のブログは 10 年間 Blogger にありました。新しいウェブサイトを作っているところで、古い記事も持っていきたいと考えています。Google にバックアップを頼むと、<code>feed.atom</code> というファイルの入ったアーカイブが届きます。開いてみると、巨大なひとかたまりのテキストで、記事はその中のどこかにあります。"
+ },
+ "fd0156bd60ad": {
+  "en": "<strong>Option A: Copy and paste.</strong> For ten posts, this is the fastest way, and you will notice the mistakes while you do it.",
+  "t": "<strong>選択肢 A：コピーして貼り付ける。</strong>10 記事ならこれがいちばん速く、作業しながら間違いにも気づけます。"
+ }
+}

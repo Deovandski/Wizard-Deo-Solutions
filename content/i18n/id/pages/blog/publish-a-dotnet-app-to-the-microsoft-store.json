@@ -1,0 +1,150 @@
+{
+ "080465462e33": {
+  "en": "<strong>A hidden entry.</strong> My first version had a second, hidden entry so that the app could start quietly with Windows. The Store calls that a “headless app” and turned it down. A startup task attached to the one visible entry did the job.",
+  "t": "<strong>Entri tersembunyi.</strong> Versi pertama saya punya entri kedua yang tersembunyi supaya aplikasinya bisa mulai diam-diam bersama Windows. Store menyebutnya “headless app” dan menolaknya. Startup task yang dipasang pada satu entri yang terlihat menyelesaikannya."
+ },
+ "104cfade2e4a": {
+  "en": "Step 5: Try it before you upload",
+  "t": "Langkah 5: Coba sebelum mengunggah"
+ },
+ "24fbb1129ef9": {
+  "en": "You need the .NET SDK and the Windows SDK, which you can add in the Visual Studio Installer. The commands below come from <a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager/blob/main/tools/Build-StorePackage.ps1\">the script that builds my app’s Store package</a>. I shortened them for this article, and the short version has not been run on its own, so keep the full script at hand.",
+  "t": "Anda membutuhkan .NET SDK dan Windows SDK, yang bisa Anda tambahkan di Visual Studio Installer. Perintah di bawah ini berasal dari <a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager/blob/main/tools/Build-StorePackage.ps1\">skrip yang membangun paket Store aplikasi saya</a>. Saya memendekkannya untuk artikel ini, dan versi pendeknya belum pernah dijalankan sendiri, jadi siapkan skrip lengkapnya di dekat Anda."
+ },
+ "258a15182308": {
+  "en": "When Windows Warns People About Your App: Publishing a .NET App to the Microsoft Store · Blog",
+  "t": "Saat Windows Memperingatkan Orang tentang Aplikasi Anda: Menerbitkan Aplikasi .NET ke Microsoft Store · Blog"
+ },
+ "341bde6918e8": {
+  "en": "Let the Store sign it, install it and update it, without putting your identity in Git.",
+  "t": "Biarkan Store yang menandatangani, menginstal, dan memperbaruinya, tanpa menaruh identitas Anda di Git."
+ },
+ "39c16c4d1a6a": {
+  "en": "Step 6: Submit",
+  "t": "Langkah 6: Kirimkan"
+ },
+ "40133cecd6f6": {
+  "en": "<strong>Option A: Share the installer as it is.</strong> This costs nothing and works everywhere. Every new user meets the warning, and some companies block unsigned apps completely.",
+  "t": "<strong>Opsi A: Bagikan penginstalnya apa adanya.</strong> Ini tidak memakan biaya dan berfungsi di mana saja. Setiap pengguna baru bertemu dengan peringatan itu, dan sebagian perusahaan memblokir aplikasi tanpa tanda tangan sepenuhnya."
+ },
+ "42afa318f73a": {
+  "en": "Step 4: Build it",
+  "t": "Langkah 4: Bangun paketnya"
+ },
+ "44b6bb1bc34c": {
+  "en": "Store the real values in <code>packaging\\store-identity.json</code>:",
+  "t": "Simpan nilai yang sebenarnya di <code>packaging\\store-identity.json</code>:"
+ },
+ "4c2a770b7d04": {
+  "en": "Building the package",
+  "t": "Membangun paketnya"
+ },
+ "4c71e17ed033": {
+  "en": "You can offer both. My app has an installer on GitHub and a Store version, built from the same code.",
+  "t": "Anda bisa menawarkan keduanya. Aplikasi saya punya penginstal di GitHub dan versi Store, yang dibangun dari kode yang sama."
+ },
+ "4e1eed302030": {
+  "en": "<strong>The version isn’t higher.</strong> Every upload needs a higher version than the last one. The fourth number stays 0.",
+  "t": "<strong>Versinya tidak lebih tinggi.</strong> Setiap unggahan membutuhkan versi yang lebih tinggi daripada yang terakhir. Angka keempat tetap 0."
+ },
+ "51293cdbfe42": {
+  "en": "<strong>Let your app notice where it came from.</strong> Mine shows a link to the Windows startup settings in the Store version and a checkbox in the other one.",
+  "t": "<strong>Biarkan aplikasi Anda menyadari dari mana asalnya.</strong> Aplikasi saya menampilkan tautan ke pengaturan startup Windows di versi Store dan sebuah kotak centang di versi lainnya."
+ },
+ "5c69676581e3": {
+  "en": "Most of the work is done once. After the first submission, a new version is one higher number, one script and one upload. In return, people can install your app without being told to be afraid of it.",
+  "t": "Sebagian besar pekerjaannya dilakukan sekali saja. Setelah pengiriman pertama, versi baru berarti satu angka yang lebih tinggi, satu skrip, dan satu unggahan. Sebagai gantinya, orang bisa menginstal aplikasi Anda tanpa disuruh takut kepadanya."
+ },
+ "6b0269c650c4": {
+  "en": "Then add these lines to <code>.gitignore</code>:",
+  "t": "Lalu tambahkan baris-baris ini ke <code>.gitignore</code>:"
+ },
+ "6c975d3848f9": {
+  "en": "Upload the <code>.msix</code> file in Partner Center, add screenshots and a description, and answer the questions about age rating and privacy. Certification can take up to three business days.",
+  "t": "Unggah file <code>.msix</code> di Partner Center, tambahkan tangkapan layar dan deskripsi, lalu jawab pertanyaan tentang rating usia dan privasi. Sertifikasi bisa memakan waktu sampai tiga hari kerja."
+ },
+ "864f82d214cd": {
+  "en": "Turn on Developer Mode in the Windows settings. Then install the unpacked version:",
+  "t": "Aktifkan Developer Mode di pengaturan Windows. Lalu instal versi yang tidak dikemas:"
+ },
+ "8dcd78190e48": {
+  "en": "The full script also uses <code>makepri</code>, so that Windows can choose between several sizes of each logo.",
+  "t": "Skrip lengkapnya juga memakai <code>makepri</code>, supaya Windows bisa memilih di antara beberapa ukuran untuk setiap logo."
+ },
+ "8e8a0c9700d4": {
+  "en": "<strong><code>runFullTrust</code> needs a reason.</strong> A normal desktop app needs this permission, and Partner Center asks why. Explain in a sentence or two what your app does that requires it.",
+  "t": "<strong><code>runFullTrust</code> membutuhkan alasan.</strong> Aplikasi desktop biasa membutuhkan izin ini, dan Partner Center menanyakan sebabnya. Jelaskan dalam satu atau dua kalimat apa yang dilakukan aplikasi Anda sehingga membutuhkannya."
+ },
+ "9b33d6fc4f36": {
+  "en": "This article shows how to put a .NET desktop app in the Microsoft Store, where that warning goes away. The example is my own <a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager\">LED Matrix Manager</a>, a free app for the Framework Laptop 16 that has been in the Store since November 2026.",
+  "t": "Artikel ini menunjukkan cara memasukkan aplikasi desktop .NET ke Microsoft Store, tempat peringatan itu menghilang. Contohnya adalah <a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager\">LED Matrix Manager</a> saya sendiri, aplikasi gratis untuk Framework Laptop 16 yang ada di Store sejak November 2026."
+ },
+ "9dcecd6d2498": {
+  "en": "Step 1: Reserve the name",
+  "t": "Langkah 1: Pesan namanya"
+ },
+ "a974705ccb1b": {
+  "en": "<strong>Build the package in GitHub Actions.</strong> Keep the four identity values in the repository’s settings.",
+  "t": "<strong>Bangun paketnya di GitHub Actions.</strong> Simpan keempat nilai identitas di pengaturan repositori."
+ },
+ "ac4132218e97": {
+  "en": "These values are not secret, because Windows shows them for every installed app. Anyone who copies your open source project should still fill in their own.",
+  "t": "Nilai-nilai ini tidak rahasia, karena Windows menampilkannya untuk setiap aplikasi yang terinstal. Meski begitu, siapa pun yang menyalin proyek sumber terbuka Anda harus mengisinya dengan milik mereka sendiri."
+ },
+ "b886b25a0991": {
+  "en": "<strong>Point your GitHub page at the Store.</strong> It is the easiest route for most people.",
+  "t": "<strong>Arahkan halaman GitHub Anda ke Store.</strong> Itu jalur termudah bagi kebanyakan orang."
+ },
+ "bb35e3440e08": {
+  "en": "Put your three logos in <code>packaging\\Assets</code>: 50, 150 and 44 pixels square, with the names used above.",
+  "t": "Taruh ketiga logo Anda di <code>packaging\\Assets</code>: persegi berukuran 50, 150, dan 44 piksel, dengan nama yang dipakai di atas."
+ },
+ "bff162c98c1c": {
+  "en": "Step 3: Keep your identity out of Git",
+  "t": "Langkah 3: Jauhkan identitas Anda dari Git"
+ },
+ "c648060315c7": {
+  "en": "I packaged this process as a free skill for AI coding agents, with the scripts and the manifest template: <a href=\"https://www.agensi.io/skills/msix-store-packaging\">MSIX Store Packaging</a>.",
+  "t": "Saya mengemas proses ini sebagai skill gratis untuk agen AI yang menulis kode, lengkap dengan skrip dan templat manifesnya: <a href=\"https://www.agensi.io/skills/msix-store-packaging\">MSIX Store Packaging</a>."
+ },
+ "cd2ceea85b97": {
+  "en": "<strong>Option C: Publish through the Microsoft Store.</strong> You upload a package, and <a href=\"https://learn.microsoft.com/en-us/windows/apps/publish/faq/get-started-with-the-microsoft-store\">the Store signs it with a Microsoft certificate</a>. It also handles installs and updates. Registration is free for <a href=\"https://blogs.windows.com/windowsdeveloper/2025/09/10/free-developer-registration-for-individual-developers-on-microsoft-store/\">individuals</a> and, since 2026, for <a href=\"https://blogs.windows.com/windowsdeveloper/2026/05/07/publish-to-microsoft-store-as-a-company-now-with-free-registration-and-faster-onboarding/\">companies</a>. The cost is a review for every version and a few rules to follow.",
+  "t": "<strong>Opsi C: Terbitkan lewat Microsoft Store.</strong> Anda mengunggah sebuah paket, dan <a href=\"https://learn.microsoft.com/en-us/windows/apps/publish/faq/get-started-with-the-microsoft-store\">Store menandatanganinya dengan sertifikat Microsoft</a>. Store juga menangani instalasi dan pembaruan. Pendaftarannya gratis untuk <a href=\"https://blogs.windows.com/windowsdeveloper/2025/09/10/free-developer-registration-for-individual-developers-on-microsoft-store/\">perorangan</a> dan, sejak 2026, untuk <a href=\"https://blogs.windows.com/windowsdeveloper/2026/05/07/publish-to-microsoft-store-as-a-company-now-with-free-registration-and-faster-onboarding/\">perusahaan</a>. Harganya adalah peninjauan untuk setiap versi dan beberapa aturan yang harus diikuti."
+ },
+ "ce8a142c9dde": {
+  "en": "In the Developer PowerShell for Visual Studio, from your project folder:",
+  "t": "Di Developer PowerShell for Visual Studio, dari folder proyek Anda:"
+ },
+ "d72ffbb01fc8": {
+  "en": "In Partner Center, create your app and reserve its name. Then open <strong>Product identity</strong> and note three values: the package name, the publisher and the publisher display name.",
+  "t": "Di Partner Center, buat aplikasi Anda dan pesan namanya. Lalu buka <strong>Product identity</strong> dan catat tiga nilai: nama paket, penerbit, dan nama tampilan penerbit."
+ },
+ "d7736a3c8441": {
+  "en": "You finish a small Windows app and send a friend the installer. Windows shows a blue warning, says the publisher is unknown, and hides the button to continue. Your friend asks if you have been hacked.",
+  "t": "Anda menyelesaikan sebuah aplikasi Windows kecil dan mengirimkan penginstalnya kepada seorang teman. Windows menampilkan peringatan biru, mengatakan penerbitnya tidak dikenal, dan menyembunyikan tombol untuk melanjutkan. Teman Anda bertanya apakah Anda diretas."
+ },
+ "df65971f3858": {
+  "en": "<strong>Option B: Buy a certificate and sign it yourself.</strong> Your name appears instead of “unknown publisher”. Certificates cost money every year, and a new one may still show warnings until enough people have installed your app.",
+  "t": "<strong>Opsi B: Beli sertifikat dan tanda tangani sendiri.</strong> Nama Anda muncul menggantikan “penerbit tidak dikenal”. Sertifikat memakan biaya setiap tahun, dan sertifikat baru mungkin tetap memunculkan peringatan sampai cukup banyak orang menginstal aplikasi Anda."
+ },
+ "e3a2f50d62d1": {
+  "en": "Start it from the Start menu, use it for a while, and remove it in <strong>Settings</strong>, under <strong>Apps</strong>.",
+  "t": "Jalankan dari menu Start, pakai sebentar, lalu hapus di <strong>Settings</strong>, di bawah <strong>Apps</strong>."
+ },
+ "e53406fce2b6": {
+  "en": "<strong>The name doesn’t match.</strong> <code>DisplayName</code> has to be exactly the name you reserved.",
+  "t": "<strong>Namanya tidak cocok.</strong> <code>DisplayName</code> harus persis sama dengan nama yang Anda pesan."
+ },
+ "ec6246640e78": {
+  "en": "Step 2: Write a manifest with blanks",
+  "t": "Langkah 2: Tulis manifes dengan bagian kosong"
+ },
+ "f6d93e8e27b8": {
+  "en": "Save this as <code>packaging\\AppxManifest.template.xml</code> and change <code>MyApp.exe</code> and the description:",
+  "t": "Simpan ini sebagai <code>packaging\\AppxManifest.template.xml</code> dan ubah <code>MyApp.exe</code> serta deskripsinya:"
+ },
+ "f85b36d156f0": {
+  "en": "Rejections you can avoid",
+  "t": "Penolakan yang bisa Anda hindari"
+ }
+}

@@ -1,0 +1,138 @@
+{
+ "01851cf4195e": {
+  "en": "Step 2: Use placeholders that nobody could mean",
+  "t": "ステップ 2：誰も本気で使わないプレースホルダーを使う"
+ },
+ "02479250a494": {
+  "en": "<strong>Option C: A GitHub template repository.</strong> It is an ordinary repository with a <strong>Use this template</strong> button. New projects start with its files and <a href=\"https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template\">a single commit</a>, without its history. It can be built, tested and improved like any other project.",
+  "t": "<strong>選択肢 C：GitHub のテンプレートリポジトリ。</strong><strong>Use this template</strong> ボタンが付いた、普通のリポジトリです。新しいプロジェクトは、履歴なしで、そのファイルと<a href=\"https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template\">単一のコミット</a>から始まります。ほかのプロジェクトと同じように、ビルドし、テストし、改善できます。"
+ },
+ "044744e58cd2": {
+  "en": "On GitHub, open the repository’s <strong>Settings</strong> and select <strong>Template repository</strong>. Then write down what GitHub doesn’t copy. My template’s README has a step for creating a label by hand, because labels don’t come along, and one of my rules needs it.",
+  "t": "GitHub でリポジトリの <strong>Settings</strong> を開き、<strong>Template repository</strong> を選びます。それから、GitHub がコピーしないものを書き留めます。私のテンプレートの README には、ラベルを手作業で作る手順があります。ラベルは引き継がれず、私のルールの 1 つがそれを必要とするからです。"
+ },
+ "06793f3ea3ec": {
+  "en": "Step 1: Put in decisions, and leave out features",
+  "t": "ステップ 1：決定を入れ、機能は入れない"
+ },
+ "0ce8a468b0fb": {
+  "en": "When Every Project Starts from Zero: Building a Template Repository · Blog",
+  "t": "どのプロジェクトもゼロから始まるとき：テンプレートリポジトリを作る · ブログ"
+ },
+ "0ce8f10ad8c4": {
+  "en": "<strong>Option A: Copy your last project.</strong> Everybody does this once. You get the setup, along with the old project’s name in eleven files and a feature that you didn’t want.",
+  "t": "<strong>選択肢 A：前のプロジェクトをコピーする。</strong>誰もが一度はやります。設定は手に入りますが、11 個のファイルに残った古いプロジェクトの名前と、欲しくなかった機能も付いてきます。"
+ },
+ "0d2a48d5653e": {
+  "en": "Step 3: Fill them in with one command",
+  "t": "ステップ 3：1 つのコマンドで埋める"
+ },
+ "12d4ea131454": {
+  "en": "A good test is whether you would be annoyed to find it missing in a new project. Mine has:",
+  "t": "新しいプロジェクトにそれがなかったら困るかどうかが、良い判断基準です。私のテンプレートには次のものがあります。"
+ },
+ "137657d6927d": {
+  "en": "This article shows how to put those decisions into a template repository, how to fill in the blanks for a new project, and what to do about the projects you started last year.",
+  "t": "この記事では、そうした決定をテンプレートリポジトリに入れる方法、新しいプロジェクトで空欄を埋める方法、そして去年始めたプロジェクトをどうするかを紹介します。"
+ },
+ "33a16dac11d3": {
+  "en": "Move the parts that change often out of the template. My <a href=\"https://github.com/Deovandski/Deo-Scripts\">separate scripts</a> can be used without the rest.",
+  "t": "よく変わる部分は、テンプレートの外に出します。私の<a href=\"https://github.com/Deovandski/Deo-Scripts\">個別のスクリプト</a>は、残りがなくても使えます。"
+ },
+ "443ea5039415": {
+  "en": "<strong>One working page.</strong> It proves that the setup builds, and it is easy to replace.",
+  "t": "<strong>動くページを 1 つ。</strong>設定が正しくビルドできることの証明になり、簡単に置き換えられます。"
+ },
+ "526a6bced6fc": {
+  "en": "<strong>It doesn’t update the projects you already have.</strong> This is the big one. A new project is a copy, and it has no link back. When I fix something in the template, each older website needs its own pull request.",
+  "t": "<strong>すでにあるプロジェクトは更新されません。</strong>これが最大の問題です。新しいプロジェクトはコピーであり、元へのつながりはありません。私がテンプレートで何かを直すと、以前のウェブサイトにはそれぞれ専用のプルリクエストが必要です。"
+ },
+ "56cfd1060260": {
+  "en": "<strong>Checks that run on every change,</strong> such as types, secrets in the code and photos that carry a location.",
+  "t": "<strong>変更のたびに動くチェック。</strong>型、コード内のシークレット、位置情報の入った写真などです。"
+ },
+ "5aa2473b4fda": {
+  "en": "Write a line about each fix that older projects need, with a list of the projects that have it. An AI agent can then work through the list, one pull request at a time.",
+  "t": "以前のプロジェクトにも必要な修正について、それぞれ 1 行を書き、適用済みのプロジェクトの一覧を添えます。そうすれば AI エージェントが、プルリクエストを 1 つずつ作りながら一覧をこなせます。"
+ },
+ "638603d9685f": {
+  "en": "Step 4: Catch the ones you forgot",
+  "t": "ステップ 4：忘れたものを見つける"
+ },
+ "6515496c6770": {
+  "en": "Step 5: Turn it into a template",
+  "t": "ステップ 5：テンプレートにする"
+ },
+ "79ca38fa31d8": {
+  "en": "<strong>It spreads mistakes too.</strong> A weak setting in the template is a weak setting in everything you start from it.",
+  "t": "<strong>ミスも広がります。</strong>テンプレートの弱い設定は、そこから始めるすべてのものの弱い設定になります。"
+ },
+ "82fb267c2495": {
+  "en": "<strong>Honest documents,</strong> with a privacy policy, a security policy and a statement about how AI was used.",
+  "t": "<strong>正直な文書。</strong>プライバシーポリシー、セキュリティポリシー、AI をどう使ったかの説明です。"
+ },
+ "8317eec08523": {
+  "en": "<strong>It can’t include large files stored with Git LFS.</strong> GitHub <a href=\"https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-template-repository\">says so</a>.",
+  "t": "<strong>Git LFS で保存された大きなファイルは含められません。</strong>GitHub <a href=\"https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-template-repository\">がそう言っています</a>。"
+ },
+ "84ac897ecf55": {
+  "en": "A template is a list of lessons that you don’t want to learn again. Start with the three that hurt most and add the next one when it happens.",
+  "t": "テンプレートとは、二度と学び直したくない教訓の一覧です。いちばん痛かった 3 つから始め、次のものは起きたときに加えてください。"
+ },
+ "940405f554bc": {
+  "en": "It changes only text files that Git knows about, so it never touches your pictures or your installed packages. It works in the folder you start it in, so run it from the top of the repository.",
+  "t": "変更するのは Git が把握しているテキストファイルだけなので、画像やインストール済みのパッケージには触れません。起動したフォルダーで動くので、リポジトリの最上位から実行してください。"
+ },
+ "9ee38dc69826": {
+  "en": "Save this as <code>tools/init.mjs</code>. It needs Node 18 or newer and Git.",
+  "t": "これを <code>tools/init.mjs</code> という名前で保存します。Node 18 以降と Git が必要です。"
+ },
+ "a3b4452da88d": {
+  "en": "Build the template on every change, like a real project, so you find out that it is broken before you need it.",
+  "t": "本物のプロジェクトと同じように、変更のたびにテンプレートをビルドします。壊れていることに、必要になる前に気づけます。"
+ },
+ "ad07fcb8527d": {
+  "en": "Wherever the project’s name belongs, write a word that can’t appear by accident. Mine is <code>REPO-NAME</code>. A friendly placeholder like <code>my-app</code> will still be there in two years, because it looks like a choice.",
+  "t": "プロジェクトの名前が入る場所には、偶然には現れない単語を書きます。私のは <code>REPO-NAME</code> です。<code>my-app</code> のような親しみやすいプレースホルダーは、選んで付けた名前に見えるので、2 年後もそのまま残っているでしょう。"
+ },
+ "b7db61cec2ff": {
+  "en": "If your company has many small projects and each one is set up differently, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you agree on one start and bring the others along.",
+  "t": "会社に小さなプロジェクトがたくさんあり、設定がそれぞれ違うなら、<a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> が、出発点を 1 つに決め、ほかのプロジェクトもそこにそろえるお手伝いをします。"
+ },
+ "bdd1b3abad04": {
+  "en": "You start a new project and ask your AI assistant to set it up. It does a good job, and it does a different job than last time. The new project has no secrets check, because you forgot to ask. It has no rules file, because that is in the other project. A month later you have three projects, three ways of building them and three lists of things to fix.",
+  "t": "新しいプロジェクトを始め、AI アシスタントに準備を頼みます。良い仕事をしてくれますが、前回とは違う仕事です。新しいプロジェクトにはシークレットのチェックがありません。頼むのを忘れたからです。ルールのファイルもありません。それは別のプロジェクトにあるからです。1 か月後には、3 つのプロジェクトと、3 通りの作り方と、3 つの修正リストを抱えています。"
+ },
+ "d593677b3134": {
+  "en": "<strong>Rules for AI agents,</strong> such as what to run before a pull request and what to do with code from strangers.",
+  "t": "<strong>AI エージェント向けのルール。</strong>プルリクエストの前に何を実行するか、見知らぬ人のコードをどう扱うかなどです。"
+ },
+ "e220bbea9d93": {
+  "en": "Skip this check in the template itself, where the placeholders belong. In GitHub Actions, that is one line on the job: <code>if: github.repository != 'your-name/your-template'</code>.",
+  "t": "プレースホルダーがあって当然のテンプレート自体では、このチェックをスキップします。GitHub Actions なら、ジョブに 1 行足すだけです：<code>if: github.repository != 'your-name/your-template'</code>。"
+ },
+ "e37cc66d5ed6": {
+  "en": "Run <code>node tools/init.mjs --check</code> in the CI of the new project. Before the names were filled in, a test gave this and ended with an error:",
+  "t": "新しいプロジェクトの CI で <code>node tools/init.mjs --check</code> を実行します。名前を埋める前のテストでは、次のように表示され、エラーで終了しました。"
+ },
+ "e8d21d9e55d2": {
+  "en": "A template repository gives each new project your rules, checks and setup from day one. How to build one, and the two problems it leaves you with.",
+  "t": "テンプレートリポジトリは、新しいプロジェクトに、初日からルール、チェック、設定を与えます。その作り方と、残ってしまう 2 つの問題。"
+ },
+ "e8ff7ff6c67f": {
+  "en": "Put the decisions you have already made in one place, and start the next project from there.",
+  "t": "すでに下した決定を 1 か所にまとめ、次のプロジェクトはそこから始めましょう。"
+ },
+ "ed568b501373": {
+  "en": "<strong>Option B: A generator.</strong> A command asks questions and writes the files. It suits a team that starts projects every week, and it is a program that you now have to maintain.",
+  "t": "<strong>選択肢 B：ジェネレーター。</strong>コマンドが質問をして、ファイルを書きます。毎週プロジェクトを始めるチームには合いますが、保守しなければならないプログラムが 1 つ増えます。"
+ },
+ "f019dd5a7457": {
+  "en": "I use Option C. <a href=\"https://github.com/Deovandski/Deovandski-repo-template\">My template</a> started in November, and it carries what three earlier websites had settled on. The website that you are reading was made from it.",
+  "t": "私は選択肢 C を使っています。<a href=\"https://github.com/Deovandski/Deovandski-repo-template\">私のテンプレート</a>は 11 月に始まり、それ以前の 3 つのウェブサイトで固まったことを引き継いでいます。今読んでいるこのウェブサイトも、そこから作られました。"
+ },
+ "f88ef4edfb1c": {
+  "en": "When Every Project Starts from Zero: Building a Template Repository",
+  "t": "どのプロジェクトもゼロから始まるとき：テンプレートリポジトリを作る"
+ }
+}

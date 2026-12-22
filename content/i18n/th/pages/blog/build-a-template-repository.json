@@ -1,0 +1,138 @@
+{
+ "01851cf4195e": {
+  "en": "Step 2: Use placeholders that nobody could mean",
+  "t": "ขั้นตอนที่ 2: ใช้ตัวยึดตำแหน่งที่ไม่มีใครตั้งใจเขียน"
+ },
+ "02479250a494": {
+  "en": "<strong>Option C: A GitHub template repository.</strong> It is an ordinary repository with a <strong>Use this template</strong> button. New projects start with its files and <a href=\"https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template\">a single commit</a>, without its history. It can be built, tested and improved like any other project.",
+  "t": "<strong>ทางเลือก C: template repository ของ GitHub</strong> มันคือ repository ธรรมดาที่มีปุ่ม <strong>Use this template</strong> โปรเจกต์ใหม่เริ่มด้วยไฟล์ของมันและ <a href=\"https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template\">commit เดียว</a> โดยไม่มีประวัติ มันถูก build ทดสอบ และปรับปรุงได้เหมือนโปรเจกต์อื่นๆ"
+ },
+ "044744e58cd2": {
+  "en": "On GitHub, open the repository’s <strong>Settings</strong> and select <strong>Template repository</strong>. Then write down what GitHub doesn’t copy. My template’s README has a step for creating a label by hand, because labels don’t come along, and one of my rules needs it.",
+  "t": "บน GitHub เปิด <strong>Settings</strong> ของ repository แล้วเลือก <strong>Template repository</strong> จากนั้นจดสิ่งที่ GitHub ไม่ได้คัดลอกให้ README ของเทมเพลตผมมีขั้นตอนให้สร้าง label ด้วยมือ เพราะ label ไม่ได้ติดมาด้วย และกฎข้อหนึ่งของผมต้องใช้มัน"
+ },
+ "06793f3ea3ec": {
+  "en": "Step 1: Put in decisions, and leave out features",
+  "t": "ขั้นตอนที่ 1: ใส่การตัดสินใจเข้าไป และไม่ใส่ฟีเจอร์"
+ },
+ "0ce8a468b0fb": {
+  "en": "When Every Project Starts from Zero: Building a Template Repository · Blog",
+  "t": "เมื่อทุกโปรเจกต์เริ่มจากศูนย์: สร้าง template repository · บล็อก"
+ },
+ "0ce8f10ad8c4": {
+  "en": "<strong>Option A: Copy your last project.</strong> Everybody does this once. You get the setup, along with the old project’s name in eleven files and a feature that you didn’t want.",
+  "t": "<strong>ทางเลือก A: คัดลอกโปรเจกต์ล่าสุด</strong> ทุกคนเคยทำแบบนี้สักครั้ง คุณจะได้การตั้งค่า พร้อมชื่อโปรเจกต์เก่าในสิบเอ็ดไฟล์ และฟีเจอร์ที่คุณไม่ต้องการ"
+ },
+ "0d2a48d5653e": {
+  "en": "Step 3: Fill them in with one command",
+  "t": "ขั้นตอนที่ 3: เติมทั้งหมดด้วยคำสั่งเดียว"
+ },
+ "12d4ea131454": {
+  "en": "A good test is whether you would be annoyed to find it missing in a new project. Mine has:",
+  "t": "วิธีทดสอบที่ดีคือถามว่าคุณจะหงุดหงิดไหมถ้าพบว่ามันไม่มีในโปรเจกต์ใหม่ ของผมมี:"
+ },
+ "137657d6927d": {
+  "en": "This article shows how to put those decisions into a template repository, how to fill in the blanks for a new project, and what to do about the projects you started last year.",
+  "t": "บทความนี้แสดงวิธีนำการตัดสินใจเหล่านั้นไปไว้ใน template repository วิธีเติมช่องว่างสำหรับโปรเจกต์ใหม่ และควรทำอย่างไรกับโปรเจกต์ที่คุณเริ่มไว้เมื่อปีที่แล้ว"
+ },
+ "33a16dac11d3": {
+  "en": "Move the parts that change often out of the template. My <a href=\"https://github.com/Deovandski/Deo-Scripts\">separate scripts</a> can be used without the rest.",
+  "t": "ย้ายส่วนที่เปลี่ยนบ่อยออกจากเทมเพลต <a href=\"https://github.com/Deovandski/Deo-Scripts\">สคริปต์ที่แยกไว้ต่างหาก</a>ของผมใช้ได้โดยไม่ต้องมีส่วนที่เหลือ"
+ },
+ "443ea5039415": {
+  "en": "<strong>One working page.</strong> It proves that the setup builds, and it is easy to replace.",
+  "t": "<strong>หน้าที่ใช้งานได้จริงหนึ่งหน้า</strong> มันพิสูจน์ว่าการตั้งค่านี้ build ได้ และเปลี่ยนเป็นหน้าอื่นได้ง่าย"
+ },
+ "526a6bced6fc": {
+  "en": "<strong>It doesn’t update the projects you already have.</strong> This is the big one. A new project is a copy, and it has no link back. When I fix something in the template, each older website needs its own pull request.",
+  "t": "<strong>มันไม่อัปเดตโปรเจกต์ที่คุณมีอยู่แล้ว</strong> นี่คือข้อใหญ่ โปรเจกต์ใหม่เป็นสำเนา และไม่มีลิงก์กลับ เมื่อผมแก้อะไรในเทมเพลต เว็บไซต์เก่าแต่ละแห่งต้องมี pull request ของตัวเอง"
+ },
+ "56cfd1060260": {
+  "en": "<strong>Checks that run on every change,</strong> such as types, secrets in the code and photos that carry a location.",
+  "t": "<strong>การตรวจที่รันกับทุกการเปลี่ยนแปลง</strong> เช่น ชนิดข้อมูล ข้อมูลลับในโค้ด และรูปถ่ายที่มีตำแหน่งติดมา"
+ },
+ "5aa2473b4fda": {
+  "en": "Write a line about each fix that older projects need, with a list of the projects that have it. An AI agent can then work through the list, one pull request at a time.",
+  "t": "เขียนหนึ่งบรรทัดสำหรับการแก้ไขแต่ละข้อที่โปรเจกต์เก่าต้องการ พร้อมรายชื่อโปรเจกต์ที่แก้แล้ว จากนั้น AI เอเจนต์ก็ไล่ทำตามรายการได้ ทีละ pull request"
+ },
+ "638603d9685f": {
+  "en": "Step 4: Catch the ones you forgot",
+  "t": "ขั้นตอนที่ 4: จับตัวที่คุณลืม"
+ },
+ "6515496c6770": {
+  "en": "Step 5: Turn it into a template",
+  "t": "ขั้นตอนที่ 5: เปลี่ยนเป็นเทมเพลต"
+ },
+ "79ca38fa31d8": {
+  "en": "<strong>It spreads mistakes too.</strong> A weak setting in the template is a weak setting in everything you start from it.",
+  "t": "<strong>มันแพร่ความผิดพลาดด้วย</strong> การตั้งค่าที่อ่อนแอในเทมเพลตคือการตั้งค่าที่อ่อนแอในทุกอย่างที่คุณเริ่มจากมัน"
+ },
+ "82fb267c2495": {
+  "en": "<strong>Honest documents,</strong> with a privacy policy, a security policy and a statement about how AI was used.",
+  "t": "<strong>เอกสารที่ซื่อตรง</strong> ซึ่งมีนโยบายความเป็นส่วนตัว นโยบายความปลอดภัย และคำชี้แจงว่าใช้ AI อย่างไร"
+ },
+ "8317eec08523": {
+  "en": "<strong>It can’t include large files stored with Git LFS.</strong> GitHub <a href=\"https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-template-repository\">says so</a>.",
+  "t": "<strong>มันรวมไฟล์ขนาดใหญ่ที่เก็บด้วย Git LFS ไม่ได้</strong> GitHub <a href=\"https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-template-repository\">บอกไว้แบบนั้น</a>"
+ },
+ "84ac897ecf55": {
+  "en": "A template is a list of lessons that you don’t want to learn again. Start with the three that hurt most and add the next one when it happens.",
+  "t": "เทมเพลตคือรายการบทเรียนที่คุณไม่อยากเรียนซ้ำ เริ่มจากสามข้อที่เจ็บที่สุด แล้วเพิ่มข้อถัดไปเมื่อมันเกิดขึ้น"
+ },
+ "940405f554bc": {
+  "en": "It changes only text files that Git knows about, so it never touches your pictures or your installed packages. It works in the folder you start it in, so run it from the top of the repository.",
+  "t": "มันเปลี่ยนเฉพาะไฟล์ข้อความที่ Git รู้จัก จึงไม่แตะรูปภาพหรือแพ็กเกจที่คุณติดตั้งไว้เลย มันทำงานในโฟลเดอร์ที่คุณเริ่มรัน ดังนั้นให้รันจากระดับบนสุดของ repository"
+ },
+ "9ee38dc69826": {
+  "en": "Save this as <code>tools/init.mjs</code>. It needs Node 18 or newer and Git.",
+  "t": "บันทึกเป็น <code>tools/init.mjs</code> ต้องใช้ Node 18 ขึ้นไปและ Git"
+ },
+ "a3b4452da88d": {
+  "en": "Build the template on every change, like a real project, so you find out that it is broken before you need it.",
+  "t": "build เทมเพลตทุกครั้งที่มีการเปลี่ยนแปลงเหมือนโปรเจกต์จริง คุณจะได้รู้ว่ามันพังก่อนที่จะต้องใช้"
+ },
+ "ad07fcb8527d": {
+  "en": "Wherever the project’s name belongs, write a word that can’t appear by accident. Mine is <code>REPO-NAME</code>. A friendly placeholder like <code>my-app</code> will still be there in two years, because it looks like a choice.",
+  "t": "ทุกที่ที่ควรเป็นชื่อโปรเจกต์ ให้เขียนคำที่ไม่มีทางปรากฏโดยบังเอิญ ของผมคือ <code>REPO-NAME</code> ตัวยึดตำแหน่งที่ดูเป็นมิตรอย่าง <code>my-app</code> จะยังอยู่ตรงนั้นในอีกสองปี เพราะมันดูเหมือนสิ่งที่ตั้งใจเลือก"
+ },
+ "b7db61cec2ff": {
+  "en": "If your company has many small projects and each one is set up differently, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you agree on one start and bring the others along.",
+  "t": "ถ้าบริษัทของคุณมีโปรเจกต์เล็กๆ มากมายและแต่ละโปรเจกต์ตั้งค่าไม่เหมือนกัน <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> ช่วยให้คุณตกลงจุดเริ่มต้นเดียวกันและพาโปรเจกต์อื่นๆ ตามมาได้"
+ },
+ "bdd1b3abad04": {
+  "en": "You start a new project and ask your AI assistant to set it up. It does a good job, and it does a different job than last time. The new project has no secrets check, because you forgot to ask. It has no rules file, because that is in the other project. A month later you have three projects, three ways of building them and three lists of things to fix.",
+  "t": "คุณเริ่มโปรเจกต์ใหม่และขอให้ผู้ช่วย AI ตั้งค่าให้ มันทำได้ดี แต่ทำไม่เหมือนครั้งก่อน โปรเจกต์ใหม่ไม่มีการตรวจข้อมูลลับ เพราะคุณลืมขอ ไม่มีไฟล์กฎ เพราะไฟล์นั้นอยู่ในอีกโปรเจกต์หนึ่ง เดือนต่อมาคุณมีสามโปรเจกต์ วิธี build สามแบบ และรายการสิ่งที่ต้องแก้สามรายการ"
+ },
+ "d593677b3134": {
+  "en": "<strong>Rules for AI agents,</strong> such as what to run before a pull request and what to do with code from strangers.",
+  "t": "<strong>กฎสำหรับ AI เอเจนต์</strong> เช่น ต้องรันอะไรก่อนเปิด pull request และต้องทำอย่างไรกับโค้ดจากคนแปลกหน้า"
+ },
+ "e220bbea9d93": {
+  "en": "Skip this check in the template itself, where the placeholders belong. In GitHub Actions, that is one line on the job: <code>if: github.repository != 'your-name/your-template'</code>.",
+  "t": "ข้ามการตรวจนี้ในตัวเทมเพลตเอง ซึ่งเป็นที่ที่ตัวยึดตำแหน่งควรอยู่ ใน GitHub Actions ทำได้ด้วยบรรทัดเดียวในงาน (job): <code>if: github.repository != 'your-name/your-template'</code>"
+ },
+ "e37cc66d5ed6": {
+  "en": "Run <code>node tools/init.mjs --check</code> in the CI of the new project. Before the names were filled in, a test gave this and ended with an error:",
+  "t": "รัน <code>node tools/init.mjs --check</code> ใน CI ของโปรเจกต์ใหม่ ก่อนที่จะเติมชื่อ การทดสอบให้ผลลัพธ์นี้และจบด้วยข้อผิดพลาด:"
+ },
+ "e8d21d9e55d2": {
+  "en": "A template repository gives each new project your rules, checks and setup from day one. How to build one, and the two problems it leaves you with.",
+  "t": "template repository ให้กฎ การตรวจ และการตั้งค่าของคุณแก่ทุกโปรเจกต์ใหม่ตั้งแต่วันแรก วิธีสร้าง และปัญหาสองข้อที่มันทิ้งไว้ให้คุณ"
+ },
+ "e8ff7ff6c67f": {
+  "en": "Put the decisions you have already made in one place, and start the next project from there.",
+  "t": "รวมการตัดสินใจที่คุณทำไปแล้วไว้ที่เดียว แล้วเริ่มโปรเจกต์ถัดไปจากตรงนั้น"
+ },
+ "ed568b501373": {
+  "en": "<strong>Option B: A generator.</strong> A command asks questions and writes the files. It suits a team that starts projects every week, and it is a program that you now have to maintain.",
+  "t": "<strong>ทางเลือก B: ตัวสร้างโปรเจกต์</strong> คำสั่งหนึ่งถามคำถามแล้วเขียนไฟล์ให้ เหมาะกับทีมที่เริ่มโปรเจกต์ใหม่ทุกสัปดาห์ และมันก็เป็นโปรแกรมที่ตอนนี้คุณต้องดูแล"
+ },
+ "f019dd5a7457": {
+  "en": "I use Option C. <a href=\"https://github.com/Deovandski/Deovandski-repo-template\">My template</a> started in November, and it carries what three earlier websites had settled on. The website that you are reading was made from it.",
+  "t": "ผมใช้ทางเลือก C <a href=\"https://github.com/Deovandski/Deovandski-repo-template\">เทมเพลตของผม</a>เริ่มต้นในเดือนพฤศจิกายน และมันเก็บสิ่งที่เว็บไซต์สามแห่งก่อนหน้านี้ลงตัวแล้วเอาไว้ เว็บไซต์ที่คุณกำลังอ่านอยู่ก็สร้างจากมัน"
+ },
+ "f88ef4edfb1c": {
+  "en": "When Every Project Starts from Zero: Building a Template Repository",
+  "t": "เมื่อทุกโปรเจกต์เริ่มจากศูนย์: สร้าง template repository"
+ }
+}

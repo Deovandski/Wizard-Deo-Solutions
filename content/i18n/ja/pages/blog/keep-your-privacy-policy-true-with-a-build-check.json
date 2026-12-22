@@ -1,0 +1,126 @@
+{
+ "04433d5ecb30": {
+  "en": "Step 4: Fix the page or the policy",
+  "t": "ステップ 4：ページかポリシーを直す"
+ },
+ "0682684b5993": {
+  "en": "Step 1: See what you have today",
+  "t": "ステップ 1：今あるものを確認する"
+ },
+ "0ba3f22cd046": {
+  "en": "When Your Privacy Policy Stops Being True: Checking It on Every Build · Blog",
+  "t": "プライバシーポリシーが本当でなくなるとき：ビルドのたびにチェックする · ブログ"
+ },
+ "1724753bba1e": {
+  "en": "A privacy policy is a promise about code, and code changes every week. If the build checks the promise, you don’t have to remember it.",
+  "t": "プライバシーポリシーはコードについての約束で、コードは毎週変わります。約束をビルドがチェックしてくれれば、自分で覚えておく必要はありません。"
+ },
+ "269a69f684b8": {
+  "en": "<strong>Option B: A Content Security Policy.</strong> This is a setting that tells the browser to block sites you did not list. It is the strongest of the three, because it stops the request itself. When something is missing from the list, though, your visitors find out before you do. It also doesn’t know what your privacy policy says.",
+  "t": "<strong>選択肢 B：コンテンツセキュリティポリシー。</strong>一覧にないサイトをブロックするようブラウザーに伝える設定です。リクエスト自体を止めるので、3 つの中でいちばん強力です。ただし、一覧に抜けがあると、自分より先に訪問者が気づきます。また、プライバシーポリシーに何が書いてあるかは知りません。"
+ },
+ "2a49ec27f8ba": {
+  "en": "<strong>Check what you store too.</strong> Cookies and saved settings belong in the policy, and this script doesn’t look for them.",
+  "t": "<strong>保存するものもチェックする。</strong>Cookie と保存された設定もポリシーに書くべきものですが、このスクリプトは探しません。"
+ },
+ "2dbb4a56a0d1": {
+  "en": "<strong>Option A: Look in the browser.</strong> Open the developer tools, reload the page and read the list of requests. This shows what really happened, and you should do it at least once. It covers one page, on one day.",
+  "t": "<strong>選択肢 A：ブラウザーで見る。</strong>開発者ツールを開き、ページを再読み込みして、リクエストの一覧を読みます。実際に何が起きたかがわかるので、少なくとも一度はやるべきです。わかるのは 1 ページの、ある 1 日のことだけです。"
+ },
+ "2e071fa8062d": {
+  "en": "If you want an AI agent to set this up with you, I published <a href=\"https://www.agensi.io/skills/ci-supply-chain-lockdown\">CI Supply Chain Lockdown</a>, which checks outside contacts, downloaded tools and GitHub Actions.",
+  "t": "AI エージェントと一緒にこれを設定したいなら、外部との通信、ダウンロードしたツール、GitHub Actions をチェックする <a href=\"https://www.agensi.io/skills/ci-supply-chain-lockdown\">CI Supply Chain Lockdown</a> を公開しています。"
+ },
+ "33788a89d18a": {
+  "en": "For each line, decide which of the two is wrong. In this example, download the font and serve it from your own website, remove the counter, and name Instagram in the policy. Then the same command prints:",
+  "t": "行ごとに、2 つのうちどちらが間違っているかを決めます。この例では、フォントをダウンロードして自分のウェブサイトから配信し、カウンターを取り除き、ポリシーに Instagram の名前を入れます。すると、同じコマンドは次のように表示します。"
+ },
+ "342535750fc5": {
+  "en": "<strong>Tell your AI assistant.</strong> Add a line to its rules: “Don’t load fonts, scripts or images from another site. Copy them into the project.”",
+  "t": "<strong>AI アシスタントに伝える。</strong>ルールに 1 行加えます。「フォント、スクリプト、画像を別のサイトから読み込まないこと。プロジェクトにコピーすること。」"
+ },
+ "393defcac7e9": {
+  "en": "The three groups are different. A <strong>load</strong> happens when the page opens, without asking the visitor. A <strong>call</strong> is code that contacts a site. A <strong>link</strong> only does something when the visitor presses it.",
+  "t": "3 つのグループは性質が違います。<strong>load</strong> は、ページが開いたときに、訪問者に尋ねずに起きます。<strong>call</strong> は、サイトに接続するコードです。<strong>link</strong> は、訪問者が押したときだけ何かをします。"
+ },
+ "3cabf3d69687": {
+  "en": "<strong>It isn’t legal advice.</strong> It tells you whether the policy and the code agree. Whether the policy is good enough is a question for a lawyer.",
+  "t": "<strong>法的助言ではありません。</strong>ポリシーとコードが一致しているかどうかを教えるものです。ポリシーが十分かどうかは、弁護士に聞くべきことです。"
+ },
+ "4123c987bfed": {
+  "en": "This matters more when AI writes your pages. An assistant that adds a font or a chart library will often use the outside address, because that takes one line. The page looks right, so nobody asks.",
+  "t": "AI がページを書くようになると、これはもっと重要になります。フォントやグラフのライブラリを加えるアシスタントは、1 行で済むので、外部のアドレスを使うことがよくあります。ページは正しく見えるので、誰も尋ねません。"
+ },
+ "5ab7b18bea8c": {
+  "en": "Step 3: Run the check",
+  "t": "ステップ 3：チェックを実行する"
+ },
+ "5cdf0b958467": {
+  "en": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Find-OutboundContacts\">Find-OutboundContacts</a> is a free Python script with nothing to install. It reads your source files and compares them with a list of what you agreed to. It works well next to the other two options.",
+  "t": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Find-OutboundContacts\">Find-OutboundContacts</a> は、インストール不要の無料の Python スクリプトです。ソースファイルを読み、同意したものの一覧と比べます。ほかの 2 つの選択肢と並べて使うのに向いています。"
+ },
+ "6d21679b1bf5": {
+  "en": "Option C: A list that the build checks",
+  "t": "選択肢 C：ビルドがチェックする一覧"
+ },
+ "6ea2927d1381": {
+  "en": "<strong>Add a Content Security Policy as well.</strong> You now have the list of sites it needs.",
+  "t": "<strong>コンテンツセキュリティポリシーも加える。</strong>必要なサイトの一覧は、もう手元にあります。"
+ },
+ "7d59a792ecf7": {
+  "en": "Save this as <code>tools/outbound.json</code>:",
+  "t": "これを <code>tools/outbound.json</code> という名前で保存します。"
+ },
+ "89a61846b920": {
+  "en": "Step 5: Add it to the build",
+  "t": "ステップ 5：ビルドに加える"
+ },
+ "9ab83436ede6": {
+  "en": "From now on, a new font or a new counter needs a change to the list, in a pull request that somebody reads. My fishing game runs this check before each deploy. In December it read 354 files and found 74 links to 8 agreed sites, and nothing loaded from anywhere else.",
+  "t": "これからは、新しいフォントや新しいカウンターを加えるには、誰かが読むプルリクエストで一覧を変更する必要があります。私の釣りゲームは、デプロイのたびにこのチェックを実行しています。12 月には 354 個のファイルを読み、同意済みの 8 つのサイトへのリンクを 74 個見つけました。ほかの場所から読み込まれるものはありませんでした。"
+ },
+ "9ee7a7b86ae8": {
+  "en": "The third line is the easiest one to miss by hand. The link is allowed, but the policy never mentions Instagram, so the build asks you to fix the policy.",
+  "t": "手作業でいちばん見落としやすいのは 3 行目です。リンクは許可されていますが、ポリシーには Instagram が一切出てこないので、ビルドはポリシーを直すよう求めます。"
+ },
+ "a709a55db2ce": {
+  "en": "When a page loads a file from another company, that company receives the visitor’s internet address. In January 2022, a court in Munich ordered a website owner to <a href=\"https://www.activemind.legal/guides/ruling-google-fonts/\">pay a visitor 100 euros</a> for loading a font from Google without asking first. One of the reasons was that the same font can be served without Google.",
+  "t": "ページが別の会社からファイルを読み込むと、その会社は訪問者のインターネットアドレスを受け取ります。2022 年 1 月、ミュンヘンの裁判所は、事前に尋ねずに Google からフォントを読み込んだとして、ウェブサイトの所有者に<a href=\"https://www.activemind.legal/guides/ruling-google-fonts/\">訪問者へ 100 ユーロを支払う</a>よう命じました。理由の 1 つは、同じフォントを Google なしで配信できることでした。"
+ },
+ "a77ba59cfb8c": {
+  "en": "This article shows how to write down which outside sites you agreed to, and how to make the build fail when a page contacts a different one.",
+  "t": "この記事では、同意した外部サイトを書き出す方法と、ページがそれ以外のサイトに接続したらビルドを失敗させる方法を紹介します。"
+ },
+ "a7e9a27c7f0d": {
+  "en": "Your privacy policy says that your website shares nothing with anyone. It was true on the day you wrote it. Since then somebody added a nicer font, a visitor counter and a video, and each of them contacts another company when a page opens. Nobody lied. Nobody checked either.",
+  "t": "プライバシーポリシーには、このウェブサイトは誰とも何も共有しないと書いてあります。書いた日には本当でした。それ以来、誰かがもっときれいなフォント、訪問者カウンター、動画を加え、そのどれもが、ページが開くと別の会社に接続します。誰も嘘はついていません。誰もチェックもしていません。"
+ },
+ "c6da62846920": {
+  "en": "<strong>It reads your code and doesn’t run it.</strong> An address that is put together while the page runs, or hidden inside a compressed library, can get past it. Keep Option A for that.",
+  "t": "<strong>コードを読むだけで、実行はしません。</strong>ページの動作中に組み立てられるアドレスや、圧縮されたライブラリに隠れたアドレスは、すり抜けることがあります。そのために選択肢 A を残しておいてください。"
+ },
+ "d145a427de53": {
+  "en": "<code>hosts</code> holds each site you link to and the name your policy uses for it. <code>calls</code> holds how many network calls you expect in each file, and this website should have none.",
+  "t": "<code>hosts</code> には、リンク先の各サイトと、ポリシーで使っている名前が入ります。<code>calls</code> には、各ファイルで想定するネットワーク呼び出しの数が入ります。このウェブサイトでは 1 つもないはずです。"
+ },
+ "d62884d64d59": {
+  "en": "Here is a small bakery website with three things in it: a font from Google, a counter, and a link to Instagram.",
+  "t": "ここに小さなベーカリーのウェブサイトがあります。Google のフォント、カウンター、Instagram へのリンクの 3 つが入っています。"
+ },
+ "e28cb479eead": {
+  "en": "Step 2: Write down what you agree to",
+  "t": "ステップ 2：同意するものを書き出す"
+ },
+ "e85db4cfaff7": {
+  "en": "Why a font matters",
+  "t": "フォントが重要な理由"
+ },
+ "f213ddfc4420": {
+  "en": "<strong>It doesn’t allow exceptions for loads.</strong> Every file loaded from another site fails the check. If you need one, such as a payment form, you have to change the rule in the script.",
+  "t": "<strong>load に例外は認めません。</strong>別のサイトから読み込まれるファイルは、すべてチェックに失敗します。支払いフォームのように必要なものがあるなら、スクリプトのルールを変えなければなりません。"
+ },
+ "f72538165e50": {
+  "en": "A list of the outside sites you agreed to, and a build that fails when a new one appears.",
+  "t": "同意した外部サイトの一覧と、新しいサイトが現れたら失敗するビルド。"
+ }
+}

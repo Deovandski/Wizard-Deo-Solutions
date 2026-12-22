@@ -1,0 +1,126 @@
+{
+ "02637b72ea49": {
+  "en": "Step 3: Add a safety net",
+  "t": "Paso 3: añade una red de seguridad"
+ },
+ "06efd238e46d": {
+  "en": "<strong>Lower the quality of the largest copies.</strong> On my website, going from quality 80 to 72 for 724 large copies saved another 53 MB.",
+  "t": "<strong>Baja la calidad de las copias más grandes.</strong> En mi sitio web, pasar de calidad 80 a 72 en 724 copias grandes ahorró otros 53 MB."
+ },
+ "1378be3bb7dc": {
+  "en": "Astro normally leaves an original out when only its small copies are used. In a test with Astro 7.4 and three photos of 8 MB, the original stayed in the build as soon as the code read the photo’s own address, called <code>src</code>:",
+  "t": "Astro normalmente deja fuera un original cuando solo se usan sus copias pequeñas. En una prueba con Astro 7.4 y tres fotos de 8 MB, el original se quedaba en el build en cuanto el código leía la dirección propia de la foto, llamada <code>src</code>:"
+ },
+ "1b1733479009": {
+  "en": "<strong>It can’t see names that are put together while the page runs.</strong> If a script builds <code>\"photo-\" + number + \".jpg\"</code>, that picture looks unused. This is why the dry run comes first.",
+  "t": "<strong>No ve los nombres que se componen mientras la página está en marcha.</strong> Si un script construye <code>\"photo-\" + number + \".jpg\"</code>, esa imagen parece no usarse. Por eso el simulacro va primero."
+ },
+ "234e9a2f1312": {
+  "en": "You add photos to your website for months and everything works. Then one day the deploy fails because the site is too big. That makes no sense to you, because your pages only show small copies of those photos, and they load quickly.",
+  "t": "Añades fotos a tu sitio web durante meses y todo funciona. Entonces, un día, el despliegue falla porque el sitio es demasiado grande. Para ti no tiene sentido, porque tus páginas solo muestran copias pequeñas de esas fotos y se cargan rápido."
+ },
+ "2e4a8e6da9cb": {
+  "en": "If you see <code>.jpg</code> files of several megabytes next to small <code>.webp</code> files with the same name, you have this problem.",
+  "t": "Si ves archivos <code>.jpg</code> de varios megabytes junto a archivos <code>.webp</code> pequeños con el mismo nombre, tienes este problema."
+ },
+ "33b8898dabd5": {
+  "en": "Option C: Leave out what no page uses",
+  "t": "Opción C: deja fuera lo que ninguna página usa"
+ },
+ "34fb39e64f7d": {
+  "en": "<strong>It doesn’t make pages faster.</strong> Nobody was downloading those files. For speed, <a href=\"../set-a-page-weight-budget/\">set a page weight budget</a>.",
+  "t": "<strong>No hace más rápidas las páginas.</strong> Nadie descargaba esos archivos. Para la velocidad, <a href=\"../set-a-page-weight-budget/\">pon un presupuesto de peso a tus páginas</a>."
+ },
+ "35f4ee7a1a4c": {
+  "en": "Step 4: Fail before GitHub does",
+  "t": "Paso 4: falla antes que GitHub"
+ },
+ "386c925f0f6c": {
+  "en": "After those originals were left out, the same website was 180 MB.",
+  "t": "Después de dejar fuera esos originales, el mismo sitio web ocupaba 180 MB."
+ },
+ "41c346143425": {
+  "en": "<strong>It doesn’t make your repository smaller.</strong> The originals are still in Git, and GitHub recommends keeping that under 1 GB too.",
+  "t": "<strong>No hace más pequeño tu repositorio.</strong> Los originales siguen en Git, y GitHub recomienda mantenerlo también por debajo de 1 GB."
+ },
+ "492f9087af07": {
+  "en": "Step 2: Fix the cause",
+  "t": "Paso 2: arregla la causa"
+ },
+ "532b205dd32e": {
+  "en": "For the test with three photos, it printed:",
+  "t": "En la prueba con tres fotos, mostró:"
+ },
+ "567c8013e648": {
+  "en": "<strong>Option A: Shrink the photos before you add them.</strong> This helps in any case, because it also keeps your repository small. It depends on everyone remembering to do it, and you lose the originals unless you keep them somewhere else.",
+  "t": "<strong>Opción A: reduce las fotos antes de añadirlas.</strong> Ayuda en cualquier caso, porque también mantiene pequeño tu repositorio. Depende de que todos se acuerden de hacerlo, y pierdes los originales si no los guardas en otro sitio."
+ },
+ "5eb94b914698": {
+  "en": "Add a step that stops the build at 800 MB, so you have time to act. If your site is built into another folder, change <code>dist</code>:",
+  "t": "Añade un paso que detenga el build a los 800 MB, para que tengas tiempo de actuar. Si tu sitio se construye en otra carpeta, cambia <code>dist</code>:"
+ },
+ "6bfbb7972b59": {
+  "en": "What happened to my website",
+  "t": "Qué le pasó a mi sitio web"
+ },
+ "71f295cb2a59": {
+  "en": "<strong>Look at what you copy for each language.</strong> If your site is translated, make sure that all the languages share one folder of pictures.",
+  "t": "<strong>Mira lo que copias para cada idioma.</strong> Si tu sitio está traducido, asegúrate de que todos los idiomas comparten una sola carpeta de imágenes."
+ },
+ "74a91307b74e": {
+  "en": "It only deletes from the finished build. The photos in your source folder are not touched.",
+  "t": "Solo borra del build terminado. Las fotos de tu carpeta de origen no se tocan."
+ },
+ "950a46a44816": {
+  "en": "One line like that in a shared gallery component adds every photo on the site. If you want a large version for a photo viewer, make one with <code>getImage</code> and a width of about 1800 instead of linking to the original.",
+  "t": "Una línea así en un componente de galería compartido añade todas las fotos del sitio. Si quieres una versión grande para un visor de fotos, crea una con <code>getImage</code> y un ancho de unos 1800 en lugar de enlazar al original."
+ },
+ "c1a1b8c83470": {
+  "en": "<strong>Option B: Move the pictures to another service.</strong> Storage services have room for far more than 1 GB. You also get another account, another bill, and another company that sees your visitors. For a site that really has gigabytes of pictures to show, this is the right answer.",
+  "t": "<strong>Opción B: lleva las imágenes a otro servicio.</strong> Los servicios de almacenamiento tienen espacio para mucho más de 1 GB. También te llevas otra cuenta, otra factura y otra empresa que ve a tus visitantes. Para un sitio que de verdad tiene gigabytes de imágenes que mostrar, es la respuesta correcta."
+ },
+ "c92010c1e4f5": {
+  "en": "When Your Website Is Too Big to Deploy: Finding the Photos Nobody Sees · Blog",
+  "t": "Cuando tu sitio web es demasiado grande para desplegarlo: encontrar las fotos que no ve nadie · Blog"
+ },
+ "cb12c4ade767": {
+  "en": "A build folder is easy to ignore, because everything on the pages looks fine. Open yours once and sort it by size. The largest files in it may be ones that no visitor has ever seen.",
+  "t": "Una carpeta de build es fácil de ignorar, porque en las páginas todo se ve bien. Abre la tuya una vez y ordénala por tamaño. Los archivos más grandes pueden ser unos que ningún visitante ha visto jamás."
+ },
+ "cc8625653fd7": {
+  "en": "Step 1: Find out what is taking the space",
+  "t": "Paso 1: averigua qué ocupa el espacio"
+ },
+ "d39d3a305b7a": {
+  "en": "<strong>Check for missing pictures as well.</strong> <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Test-StaticSite\">Test-StaticSite</a> checks that every picture on every page exists, which is a good test to run right after you delete some.",
+  "t": "<strong>Comprueba también si faltan imágenes.</strong> <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Test-StaticSite\">Test-StaticSite</a> comprueba que existen todas las imágenes de todas las páginas, y es una buena prueba para hacer justo después de borrar algunas."
+ },
+ "dbde3927ab4a": {
+  "en": "When the list looks right, run it without <code>--dry-run</code> after every build. In <code>package.json</code>:",
+  "t": "Cuando la lista esté bien, ejecútalo sin <code>--dry-run</code> después de cada build. En <code>package.json</code>:"
+ },
+ "e864f18e3c8b": {
+  "en": "Build the site and list the biggest files. For Astro, look in <code>dist/_astro</code>:",
+  "t": "Construye el sitio y enumera los archivos más grandes. Con Astro, mira en <code>dist/_astro</code>:"
+ },
+ "f10d4b911dd9": {
+  "en": "If your website has outgrown the place it lives in, <a href=\"https://www.wizarddeosolutions.com/\">get in touch</a>.",
+  "t": "Si tu sitio web se ha quedado pequeño en el lugar donde vive, <a href=\"https://www.wizarddeosolutions.com/\">ponte en contacto conmigo</a>."
+ },
+ "f2a377f0ad62": {
+  "en": "How a 1.25 GB website became 180 MB without removing a single photo from its pages.",
+  "t": "Cómo un sitio web de 1,25 GB pasó a ocupar 180 MB sin quitar ni una sola foto de sus páginas."
+ },
+ "f3090c5dce30": {
+  "en": "This article shows how to find the pictures that are in your build and on none of your pages, how to remove them, and how to get a warning before it happens again.",
+  "t": "Este artículo explica cómo encontrar las imágenes que están en tu build y en ninguna de tus páginas, cómo eliminarlas y cómo recibir un aviso antes de que vuelva a pasar."
+ },
+ "f93ae361228a": {
+  "en": "GitHub Pages has <a href=\"https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits\">a limit of 1 GB</a> for a published site. In November, <a href=\"https://deovandski.com/\">my personal website</a> reached 1.25 GB. It is built with Astro, which makes small copies of each photo for the pages. The full-size originals were in the build as well, some of them around 11 MB each, and no page used them.",
+  "t": "GitHub Pages tiene <a href=\"https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits\">un límite de 1 GB</a> para un sitio publicado. En noviembre, <a href=\"https://deovandski.com/\">mi sitio web personal</a> llegó a 1,25 GB. Está hecho con Astro, que crea copias pequeñas de cada foto para las páginas. Los originales a tamaño completo también estaban en el build, algunos de unos 11 MB cada uno, y ninguna página los usaba."
+ },
+ "fa4137a89c41": {
+  "en": "You won’t catch every case by reading code. <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Remove-UnusedBuildImages\">Remove-UnusedBuildImages</a> reads all the finished pages, scripts and styles, and lists each picture that none of them mention. It is a Python script with nothing to install. Start with a dry run:",
+  "t": "No detectarás todos los casos leyendo código. <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Remove-UnusedBuildImages\">Remove-UnusedBuildImages</a> lee todas las páginas, los scripts y los estilos terminados, y enumera cada imagen que ninguno menciona. Es un script de Python que no requiere instalar nada. Empieza con un simulacro:"
+ }
+}

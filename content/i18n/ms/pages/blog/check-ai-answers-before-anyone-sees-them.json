@@ -1,0 +1,178 @@
+{
+ "0438b4d06c09": {
+  "en": "Many bad answers can be caught without any AI. You know what went in, so you can test what must still be true of what comes out. Ask for three answers, check each one, and show the first that passes.",
+  "t": "Banyak jawapan buruk boleh dikesan tanpa sebarang AI. Anda tahu apa yang dimasukkan, jadi anda boleh menguji apa yang mesti masih benar tentang apa yang keluar. Minta tiga jawapan, semak setiap satu, dan paparkan yang pertama lulus."
+ },
+ "125523c3e34e": {
+  "en": "This test replays the saved answers through your checks:",
+  "t": "Ujian ini memainkan semula jawapan yang disimpan melalui semakan anda:"
+ },
+ "2da3db23ecb2": {
+  "en": "<strong>For customers:</strong> send the original text, or pass it to a person.",
+  "t": "<strong>Untuk pelanggan:</strong> hantar teks asal, atau serahkan kepada seorang manusia."
+ },
+ "2e36b2be4771": {
+  "en": "The answer is empty or runs on for a page.",
+  "t": "Jawapannya kosong atau meleret sehingga satu halaman."
+ },
+ "2f55a4451e34": {
+  "en": "The order number or an amount is missing.",
+  "t": "Nombor pesanan atau suatu jumlah hilang."
+ },
+ "325745f9b91e": {
+  "en": "<code>pick</code> returns <code>None</code> when every try fails. Choose what that means before it happens:",
+  "t": "<code>pick</code> memulangkan <code>None</code> apabila setiap percubaan gagal. Tentukan maksudnya sebelum ia berlaku:"
+ },
+ "329b2e412a59": {
+  "en": "The model refuses, or talks about being an AI.",
+  "t": "Model menolak, atau bercakap tentang dirinya sebagai AI."
+ },
+ "3304e8fb417a": {
+  "en": "Step 5: Keep every failure as a test",
+  "t": "Langkah 5: Simpan setiap kegagalan sebagai ujian"
+ },
+ "34b5278acca3": {
+  "en": "Step 1: List what must never go wrong",
+  "t": "Langkah 1: Senaraikan apa yang tidak boleh silap sama sekali"
+ },
+ "3ffd36d26bdd": {
+  "en": "<strong>Rerun it when you change models.</strong> Collect a few hundred answers from the new model and compare how many pass.",
+  "t": "<strong>Jalankannya semula apabila anda menukar model.</strong> Kumpulkan beberapa ratus jawapan daripada model baharu dan bandingkan berapa banyak yang lulus."
+ },
+ "417d59589b7f": {
+  "en": "<strong>It is written for English.</strong> Other languages need their own lists.",
+  "t": "<strong>Ia ditulis untuk bahasa Inggeris.</strong> Bahasa lain memerlukan senarai sendiri."
+ },
+ "462149dafc5c": {
+  "en": "<strong>It checks facts you can name.</strong> It will not notice that the tone is rude or that the advice is wrong.",
+  "t": "<strong>Ia menyemak fakta yang boleh anda namakan.</strong> Ia tidak akan perasan bahawa nadanya biadab atau nasihatnya salah."
+ },
+ "4ef2e49b9398": {
+  "en": "Step 2: Turn the list into code",
+  "t": "Langkah 2: Tukarkan senarai itu menjadi kod"
+ },
+ "4ef772f89196": {
+  "en": "<strong>Count the reasons.</strong> If “lost a number” is your most common failure, tell the model in the prompt to repeat every number exactly.",
+  "t": "<strong>Kira sebab-sebabnya.</strong> Jika “hilang satu nombor” ialah kegagalan anda yang paling kerap, beritahu model dalam prompt supaya mengulang setiap nombor dengan tepat."
+ },
+ "56a55b61ec77": {
+  "en": "Your support team uses a small AI model to rewrite order updates in a friendlier tone. It works well for weeks. Then a customer whose order is stuck in the warehouse gets a cheerful message saying it has shipped.",
+  "t": "Pasukan sokongan anda menggunakan model AI kecil untuk menulis semula kemas kini pesanan dengan nada yang lebih mesra. Ia berfungsi dengan baik selama berminggu-minggu. Kemudian pelanggan yang pesanannya tersekat di gudang menerima mesej ceria yang mengatakan pesanan itu telah dihantar."
+ },
+ "6195c25412b8": {
+  "en": "When a Small Model Goes Off Script: Checking AI Answers Before Anyone Sees Them · Blog",
+  "t": "Apabila Model Kecil Lari daripada Skrip: Menyemak Jawapan AI Sebelum Sesiapa Melihatnya · Blog"
+ },
+ "623b52ded537": {
+  "en": "<strong>Word lists have gaps.</strong> The “yes or no” check looks for words like “not” and “never”. A sentence such as “we are still waiting to ship” can slip past it or set it off for no reason.",
+  "t": "<strong>Senarai perkataan ada jurang.</strong> Semakan “ya atau tidak” mencari perkataan seperti “not” dan “never”. Ayat seperti “we are still waiting to ship” boleh terlepas atau mencetuskannya tanpa sebab."
+ },
+ "659d3fa72fe2": {
+  "en": "The usual fixes",
+  "t": "Pembaikan yang biasa"
+ },
+ "6b63718f028c": {
+  "en": "Run it with <code>pytest</code>. It never calls the model, so it finishes in a moment and costs nothing. SoundAlike went through 18 rounds of fixes in four days this way, and its tests now replay more than 12,000 saved tries.",
+  "t": "Jalankannya dengan <code>pytest</code>. Ia tidak pernah memanggil model, jadi ia selesai sekejap sahaja dan tidak menelan kos. SoundAlike melalui 18 pusingan pembaikan dalam empat hari dengan cara ini, dan ujiannya kini memainkan semula lebih daripada 12,000 percubaan yang disimpan."
+ },
+ "700c8e44915a": {
+  "en": "What this can’t do",
+  "t": "Apa yang tidak dapat dilakukan oleh kaedah ini"
+ },
+ "7092e813f13d": {
+  "en": "Set a limit on time and on the number of tries as well. Before I added one, a single text once kept a model busy for 38 minutes.",
+  "t": "Tetapkan had masa dan bilangan percubaan juga. Sebelum saya menambahnya, satu teks sahaja pernah membuat model sibuk selama 38 minit."
+ },
+ "789c216688b7": {
+  "en": "<strong>Option A: Improve the prompt.</strong> Do this first, because it is free. A better prompt makes bad answers less common. It can’t rule them out, and you won’t know which answer is the bad one.",
+  "t": "<strong>Pilihan A: Perbaiki prompt.</strong> Buat ini dahulu, kerana ia percuma. Prompt yang lebih baik mengurangkan jawapan buruk. Ia tidak dapat menghapuskannya, dan anda tidak akan tahu jawapan mana yang buruk."
+ },
+ "7e8b1debbd71": {
+  "en": "For health, legal or money matters, have a person approve the answer, whatever the checks say.",
+  "t": "Untuk hal kesihatan, undang-undang atau wang, minta seorang manusia meluluskan jawapan, walau apa pun kata semakan."
+ },
+ "81108f2c9572": {
+  "en": "<strong>Compare meanings.</strong> A small embedding model gives each text a set of numbers, and texts with similar meanings land close together. SoundAlike uses one to reject answers that drift too far from what you wrote.",
+  "t": "<strong>Bandingkan makna.</strong> Model embedding yang kecil memberi setiap teks satu set nombor, dan teks yang serupa maknanya jatuh berdekatan. SoundAlike menggunakannya untuk menolak jawapan yang tersasar terlalu jauh daripada apa yang anda tulis."
+ },
+ "8b9dac94b4a7": {
+  "en": "Option D: Check with code, and try again",
+  "t": "Pilihan D: Semak dengan kod, dan cuba lagi"
+ },
+ "91506124469a": {
+  "en": "If you already have an AI feature and are not sure what it says when nobody is looking, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you find out.",
+  "t": "Jika anda sudah ada ciri AI dan tidak pasti apa yang dikatakannya ketika tiada sesiapa memerhati, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> boleh membantu anda mengetahuinya."
+ },
+ "96ea9bf58ed5": {
+  "en": "Save this as <code>checks.py</code>. It needs Python 3 and nothing else.",
+  "t": "Simpan ini sebagai <code>checks.py</code>. Ia memerlukan Python 3 dan tiada yang lain."
+ },
+ "9d74acb6e6f4": {
+  "en": "Each check returns a reason in plain words. You will want those reasons in your logs, because they tell you what to fix in the prompt.",
+  "t": "Setiap semakan memulangkan sebab dalam bahasa yang mudah. Anda akan mahukan sebab itu dalam log anda, kerana ia memberitahu apa yang perlu dibaiki dalam prompt."
+ },
+ "ad9473a15bed": {
+  "en": "Small AI models drop facts and turn answers around. See how to check every answer with plain Python, retry, and save each failure as a test.",
+  "t": "Model AI kecil menggugurkan fakta dan menterbalikkan jawapan. Lihat cara menyemak setiap jawapan dengan Python biasa, mencuba semula, dan menyimpan setiap kegagalan sebagai ujian."
+ },
+ "ae40870a0b36": {
+  "en": "This article shows how to put a layer of plain code between the model and the reader. The idea comes from <a href=\"https://deovandski.github.io/HusbandOutWorld-SoundAlike/tech-specs/\">SoundAlike</a>, a page I built that rewrites your text in the voice of a character from my light novels. It runs a small model on the visitor’s own computer, so I had to assume that some of its answers would be bad.",
+  "t": "Artikel ini menunjukkan cara meletakkan satu lapisan kod biasa antara model dengan pembaca. Ideanya datang daripada <a href=\"https://deovandski.github.io/HusbandOutWorld-SoundAlike/tech-specs/\">SoundAlike</a>, halaman yang saya bina untuk menulis semula teks anda dengan suara watak daripada light novel saya. Ia menjalankan model kecil pada komputer pelawat sendiri, jadi saya terpaksa menganggap bahawa sebahagian jawapannya akan buruk."
+ },
+ "ae6d847079c3": {
+  "en": "A number appears that was not in the original.",
+  "t": "Muncul nombor yang tiada dalam teks asal."
+ },
+ "ba1910b3683f": {
+  "en": "When a Small Model Goes Off Script: Checking AI Answers Before Anyone Sees Them",
+  "t": "Apabila Model Kecil Lari daripada Skrip: Menyemak Jawapan AI Sebelum Sesiapa Melihatnya"
+ },
+ "be0d94b19d09": {
+  "en": "<strong>Option B: Use a larger model.</strong> This also helps, and it costs more. Sometimes you can’t, because the text has to stay on your own hardware. Larger models make fewer mistakes, but they still make them.",
+  "t": "<strong>Pilihan B: Gunakan model yang lebih besar.</strong> Ini juga membantu, dan kosnya lebih tinggi. Kadang-kadang anda tidak boleh, kerana teks itu mesti kekal pada perkakasan anda sendiri. Model yang lebih besar membuat lebih sedikit kesilapan, tetapi tetap membuatnya."
+ },
+ "bf6eae110f9e": {
+  "en": "“Has not shipped” becomes “has shipped”.",
+  "t": "“Belum dihantar” menjadi “sudah dihantar”."
+ },
+ "c6c54ea4f83f": {
+  "en": "<strong>For a draft that a colleague will read:</strong> show the best try with a clear warning. SoundAlike does this, because a weak joke does no harm.",
+  "t": "<strong>Untuk draf yang akan dibaca oleh rakan sekerja:</strong> paparkan percubaan terbaik dengan amaran yang jelas. SoundAlike melakukannya, kerana jenaka yang hambar tidak memudaratkan."
+ },
+ "c77236d63aae": {
+  "en": "When a bad answer gets through, save it with its source and mark it as bad. Save good answers too, so that a stricter check does not start rejecting them.",
+  "t": "Apabila jawapan buruk terlepas, simpannya bersama sumbernya dan tandakannya sebagai buruk. Simpan juga jawapan yang baik, supaya semakan yang lebih ketat tidak mula menolaknya."
+ },
+ "ca7a0356b148": {
+  "en": "These three answers were written by hand to show the kinds of failure. The output is:",
+  "t": "Tiga jawapan ini ditulis dengan tangan untuk menunjukkan jenis kegagalan. Outputnya ialah:"
+ },
+ "cad91673bdff": {
+  "en": "The first answer reads well and contains both numbers. A person skimming a queue of messages would probably approve it. The check caught one missing “not”.",
+  "t": "Jawapan pertama enak dibaca dan mengandungi kedua-dua nombor. Orang yang melihat sepintas lalu barisan mesej mungkin akan meluluskannya. Semakan itu mengesan satu perkataan “not” yang hilang."
+ },
+ "ceec55d242a4": {
+  "en": "<strong>Option C: Ask a second model to judge the first.</strong> This is useful for questions of tone. It doubles the cost, and you now have two models that can be wrong.",
+  "t": "<strong>Pilihan C: Minta model kedua menilai yang pertama.</strong> Ini berguna untuk soal nada. Ia menggandakan kos, dan kini anda ada dua model yang boleh tersilap."
+ },
+ "d0665590399b": {
+  "en": "Step 3: Try it on real answers",
+  "t": "Langkah 3: Cuba pada jawapan sebenar"
+ },
+ "d1d79d12d50b": {
+  "en": "Step 4: Decide what happens when nothing passes",
+  "t": "Langkah 4: Putuskan apa yang berlaku apabila tiada yang lulus"
+ },
+ "eab40721ccba": {
+  "en": "You can’t make a language model promise anything. You can decide what reaches your customers, and most of that decision fits in forty lines of ordinary code. Begin with the mistake that would embarrass you most.",
+  "t": "Anda tidak boleh membuat model bahasa menjanjikan apa-apa. Anda boleh memutuskan apa yang sampai kepada pelanggan anda, dan sebahagian besar keputusan itu muat dalam empat puluh baris kod biasa. Mulakan dengan kesilapan yang paling memalukan anda."
+ },
+ "fb9af3dd9230": {
+  "en": "Write down the mistakes that would hurt. For a rewritten order update:",
+  "t": "Catat kesilapan yang akan memudaratkan. Untuk kemas kini pesanan yang ditulis semula:"
+ },
+ "fce0492d30c4": {
+  "en": "Ask for three tries, throw out the bad ones with plain code, and keep every failure as a test.",
+  "t": "Minta tiga percubaan, buang yang buruk dengan kod biasa, dan simpan setiap kegagalan sebagai ujian."
+ }
+}

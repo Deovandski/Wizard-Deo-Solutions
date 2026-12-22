@@ -1,0 +1,158 @@
+{
+ "02ec97058db4": {
+  "en": "Step 3: Use it in the workflow",
+  "t": "Langkah 3: Pakai di alur kerja"
+ },
+ "0fa62ce65ff6": {
+  "en": "It was found because one customer’s build compared the download with a checksum it had saved earlier. The checksum did not match, the build failed, and the customer reported it. OVHcloud says it blocked the files within 94 minutes.",
+  "t": "Hal ini ditemukan karena build milik satu pelanggan membandingkan unduhannya dengan checksum yang sudah disimpannya sebelumnya. Checksum-nya tidak cocok, build gagal, dan pelanggan itu melaporkannya. OVHcloud mengatakan file-file itu diblokir dalam waktu 94 menit."
+ },
+ "10415c6b70ba": {
+  "en": "Replace the <code>curl</code> line with the script:",
+  "t": "Ganti baris <code>curl</code> dengan skripnya:"
+ },
+ "10cd1dcda32c": {
+  "en": "When the file is the one you approved, the log says so:",
+  "t": "Kalau filenya adalah yang Anda setujui, log menyatakannya:"
+ },
+ "145559a438d5": {
+  "en": "Your build downloads a program with one line of <code>curl</code>, unpacks it and runs it. The address has a version number in it, so you feel safe. The version number is only part of a file name, though. Whoever controls that release page can put a different file behind the same address.",
+  "t": "Build Anda mengunduh sebuah program dengan satu baris <code>curl</code>, membuka kemasannya, dan menjalankannya. Alamatnya memuat nomor versi, jadi Anda merasa aman. Namun, nomor versi itu hanyalah bagian dari nama file. Siapa pun yang mengendalikan halaman rilis itu bisa menaruh file lain di balik alamat yang sama."
+ },
+ "158a845cc8fc": {
+  "en": "When a Download Changes Without a New Version: Checking Every Program Your Build Fetches",
+  "t": "Saat Unduhan Berubah Tanpa Versi Baru: Memeriksa Setiap Program yang Diambil Build Anda"
+ },
+ "19684c1dac69": {
+  "en": "My fishing game is built with Godot, and the build needs both the editor and a large set of export files. <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Get-GodotVerified\">Get-GodotVerified</a> applies the same idea to them. It reads the version from the checksum file, so the version is written in one place, and it can write the list for a new version.",
+  "t": "Gim memancing saya dibangun dengan Godot, dan build-nya membutuhkan editor serta sekumpulan besar file ekspor. <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Get-GodotVerified\">Get-GodotVerified</a> menerapkan gagasan yang sama pada keduanya. Skrip itu membaca versi dari file checksum, jadi versinya ditulis di satu tempat, dan bisa menulis daftarnya untuk versi baru."
+ },
+ "23dbbab4f9fe": {
+  "en": "If you want an AI agent to go through your build with you, I published <a href=\"https://www.agensi.io/skills/ci-supply-chain-lockdown\">CI Supply Chain Lockdown</a>, which checks downloaded tools, actions and outside contacts.",
+  "t": "Kalau Anda ingin agen AI menelusuri build bersama Anda, saya menerbitkan <a href=\"https://www.agensi.io/skills/ci-supply-chain-lockdown\">CI Supply Chain Lockdown</a>, yang memeriksa alat yang diunduh, action, dan kontak ke luar."
+ },
+ "25fa3541bd90": {
+  "en": "The build stops there. It also stops when a file has no line in the list, so nobody can add a new download without approving it.",
+  "t": "Build berhenti di sana. Build juga berhenti ketika sebuah file tidak punya baris di daftar, jadi tidak ada yang bisa menambahkan unduhan baru tanpa menyetujuinya."
+ },
+ "2d046c2426fc": {
+  "en": "<strong>Fail on direct downloads.</strong> Add a build step that searches the workflow files for <code>curl</code> and stops when it finds one outside the script.",
+  "t": "<strong>Gagalkan unduhan langsung.</strong> Tambahkan langkah build yang mencari <code>curl</code> di file alur kerja dan berhenti ketika menemukannya di luar skrip."
+ },
+ "3c746e1698c8": {
+  "en": "On October 19, 2026, someone used a developer’s GitHub account to <a href=\"https://securityonline.info/ovhcloud-cli-supply-chain-attack/\">replace the files in five existing releases</a> of the OVHcloud command line tool. The new files looked for secrets on the computer that ran them. No new version was published, so nothing looked different to anyone who downloaded version 0.11.0 to 0.15.0.",
+  "t": "Pada 19 Oktober 2026, seseorang memakai akun GitHub seorang pengembang untuk <a href=\"https://securityonline.info/ovhcloud-cli-supply-chain-attack/\">mengganti file di lima rilis yang sudah ada</a> dari alat baris perintah OVHcloud. File-file baru itu mencari secret di komputer yang menjalankannya. Tidak ada versi baru yang diterbitkan, jadi tidak ada yang terlihat berbeda bagi siapa pun yang mengunduh versi 0.11.0 sampai 0.15.0."
+ },
+ "41f208a72f8d": {
+  "en": "Step 4: See it fail",
+  "t": "Langkah 4: Lihat pemeriksaannya gagal"
+ },
+ "462345e14030": {
+  "en": "A checksum is a short code worked out from the contents of a file. If one byte changes, the code changes too.",
+  "t": "Checksum adalah kode pendek yang dihitung dari isi sebuah file. Kalau satu byte berubah, kodenya ikut berubah."
+ },
+ "4f925915a47b": {
+  "en": "<strong>It doesn’t cover package managers.</strong> npm, NuGet and pip have lock files of their own. Turn those on too.",
+  "t": "<strong>Pemeriksaan ini tidak mencakup pengelola paket.</strong> npm, NuGet, dan pip punya lockfile sendiri. Aktifkan juga semua itu."
+ },
+ "51334f8806ad": {
+  "en": "Download the file, work out its checksum, and compare it with the one the project publishes:",
+  "t": "Unduh filenya, hitung checksum-nya, dan bandingkan dengan yang diterbitkan proyeknya:"
+ },
+ "53369ce0a167": {
+  "en": "Save this as <code>tools/fetch.sh</code>:",
+  "t": "Simpan ini sebagai <code>tools/fetch.sh</code>:"
+ },
+ "5c04ea457a2b": {
+  "en": "This article shows how to make your build notice, with a list of approved files and a script of about 15 lines.",
+  "t": "Artikel ini menunjukkan cara membuat build Anda menyadarinya, dengan daftar file yang disetujui dan skrip sekitar 15 baris."
+ },
+ "68679f8d0290": {
+  "en": "Save the result in <code>tools/checksums.txt</code>, with one line for each program:",
+  "t": "Simpan hasilnya di <code>tools/checksums.txt</code>, dengan satu baris untuk setiap program:"
+ },
+ "6bd19d4eb7da": {
+  "en": "The version I use for games",
+  "t": "Versi yang saya pakai untuk gim"
+ },
+ "6e675883fc80": {
+  "en": "A check that you have never seen fail is hard to trust. Change one character in <code>checksums.txt</code> and run it again:",
+  "t": "Pemeriksaan yang belum pernah Anda lihat gagal sulit dipercaya. Ubah satu karakter di <code>checksums.txt</code> dan jalankan lagi:"
+ },
+ "850d6b410033": {
+  "en": "<strong>Search for the other downloads.</strong> Look for <code>curl</code>, <code>wget</code> and <code>Invoke-WebRequest</code> in your workflows and scripts. There are often more than you remember.",
+  "t": "<strong>Cari unduhan yang lain.</strong> Cari <code>curl</code>, <code>wget</code>, dan <code>Invoke-WebRequest</code> di alur kerja dan skrip Anda. Sering kali jumlahnya lebih banyak daripada yang Anda ingat."
+ },
+ "8d21f4dd8a2c": {
+  "en": "This is the one moment when you trust the network. If the project posts its checksums in a second place, such as its own website, compare with that one as well.",
+  "t": "Inilah satu-satunya saat Anda memercayai jaringan. Kalau proyeknya memasang checksum di tempat kedua, seperti situs webnya sendiri, bandingkan juga dengan yang itu."
+ },
+ "8d4753d7685d": {
+  "en": "<strong>It doesn’t cover the actions in your workflow.</strong> I wrote about <a href=\"../lock-your-github-actions/\">locking your GitHub Actions</a> separately.",
+  "t": "<strong>Pemeriksaan ini tidak mencakup action di alur kerja Anda.</strong> Saya menulis tentang <a href=\"../lock-your-github-actions/\">mengunci GitHub Actions Anda</a> secara terpisah."
+ },
+ "98bc7bd20081": {
+  "en": "A new version now needs a new line in <code>checksums.txt</code>. That is a small change in a pull request that somebody can read, and it is the point of the whole exercise. When the check fails and you did not change the version, do not update the list to make it pass. Find out why first.",
+  "t": "Versi baru sekarang membutuhkan baris baru di <code>checksums.txt</code>. Itu perubahan kecil di pull request yang bisa dibaca seseorang, dan itulah inti dari semua ini. Ketika pemeriksaan gagal dan Anda tidak mengubah versinya, jangan perbarui daftarnya supaya lulus. Cari tahu dulu alasannya."
+ },
+ "9a22933782b1": {
+  "en": "<strong>Option A: Trust the version number.</strong> This is what most build scripts do. It protects you from nothing in the story above.",
+  "t": "<strong>Opsi A: Percayai nomor versinya.</strong> Inilah yang dilakukan sebagian besar skrip build. Cara ini tidak melindungi Anda dari apa pun dalam cerita di atas."
+ },
+ "9a3466a2065f": {
+  "en": "Use it where you can. It only works when the project has turned that setting on, and you cannot do that for them.",
+  "t": "Pakailah kapan pun bisa. Cara ini hanya berfungsi kalau proyeknya sudah mengaktifkan pengaturan itu, dan Anda tidak bisa melakukannya untuk mereka."
+ },
+ "9d226f64b2a7": {
+  "en": "This happened in October",
+  "t": "Ini terjadi pada bulan Oktober"
+ },
+ "ac1017269832": {
+  "en": "<strong>It doesn’t tell you that the file is safe.</strong> It tells you that the file is the same one you approved. If it was bad that day, it still is.",
+  "t": "<strong>Pemeriksaan ini tidak memberi tahu bahwa filenya aman.</strong> Pemeriksaan ini memberi tahu bahwa filenya sama dengan yang Anda setujui. Kalau hari itu filenya sudah buruk, sekarang pun masih."
+ },
+ "ac9dbbf46726": {
+  "en": "This works for any file from any website, because the approved checksums are in your repository.",
+  "t": "Cara ini berfungsi untuk file apa pun dari situs web mana pun, karena checksum yang disetujui ada di repositori Anda."
+ },
+ "b70c8f006b6a": {
+  "en": "One customer with one saved checksum caught what everybody else had missed. It costs one line for each program, and after that your build runs the file you approved or it does not run at all.",
+  "t": "Satu pelanggan dengan satu checksum tersimpan menangkap apa yang terlewat oleh semua orang lain. Biayanya satu baris untuk setiap program, dan setelah itu build Anda menjalankan file yang Anda setujui atau tidak berjalan sama sekali."
+ },
+ "bf8eb36144d0": {
+  "en": "<strong>Give the build fewer secrets.</strong> A bad program can only steal what the machine has. Keep passwords and keys out of the steps that don’t need them.",
+  "t": "<strong>Beri build lebih sedikit secret.</strong> Program jahat hanya bisa mencuri apa yang dimiliki mesin itu. Jauhkan kata sandi dan kunci dari langkah yang tidak membutuhkannya."
+ },
+ "c601eeb5994f": {
+  "en": "Step 2: Download through a script",
+  "t": "Langkah 2: Unduh lewat skrip"
+ },
+ "c895770ef5d7": {
+  "en": "<strong>Option B: Let GitHub vouch for the release.</strong> If a project turned on immutable releases, its files cannot be replaced, and <a href=\"https://docs.github.com/en/code-security/how-tos/secure-your-supply-chain/secure-your-dependencies/verify-release-integrity\">one command checks your copy</a>:",
+  "t": "<strong>Opsi B: Biarkan GitHub menjamin rilisnya.</strong> Kalau sebuah proyek mengaktifkan rilis yang tidak dapat diubah (immutable releases), file-filenya tidak bisa diganti, dan <a href=\"https://docs.github.com/en/code-security/how-tos/secure-your-supply-chain/secure-your-dependencies/verify-release-integrity\">satu perintah memeriksa salinan Anda</a>:"
+ },
+ "d2310b11c913": {
+  "en": "Stop your build when a downloaded program changes. A short script and a checksum file verify every tool that your GitHub Actions workflow fetches.",
+  "t": "Hentikan build Anda ketika program yang diunduh berubah. Skrip pendek dan file checksum memverifikasi setiap alat yang diambil alur kerja GitHub Actions Anda."
+ },
+ "d280f949de7f": {
+  "en": "Step 5: Update on purpose",
+  "t": "Langkah 5: Perbarui dengan sengaja"
+ },
+ "d3de0ead1098": {
+  "en": "Two small files that stop your build when a program is not the one you approved.",
+  "t": "Dua file kecil yang menghentikan build Anda ketika sebuah program bukan yang Anda setujui."
+ },
+ "ea5d391dc1b8": {
+  "en": "Option C: Keep your own list",
+  "t": "Opsi C: Simpan daftar Anda sendiri"
+ },
+ "ec20eecafc8a": {
+  "en": "When a Download Changes Without a New Version: Checking Every Program Your Build Fetches · Blog",
+  "t": "Saat Unduhan Berubah Tanpa Versi Baru: Memeriksa Setiap Program yang Diambil Build Anda · Blog"
+ },
+ "ed2d831cb703": {
+  "en": "Step 1: Record the checksum once",
+  "t": "Langkah 1: Catat checksum-nya sekali"
+ }
+}

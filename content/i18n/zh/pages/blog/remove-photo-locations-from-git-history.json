@@ -1,0 +1,166 @@
+{
+ "013f02e336b2": {
+  "en": "A picture can also give away a place without any coordinates. A street sign or a view from a window may be enough.",
+  "t": "没有任何坐标，图片也可能暴露地点。一块路牌或窗外的景色也许就够了。"
+ },
+ "08b7f8aa4627": {
+  "en": "You need <a href=\"https://exiftool.org\">ExifTool</a>, which is free and runs on Windows, macOS and Linux.",
+  "t": "你需要 <a href=\"https://exiftool.org\">ExifTool</a>，它是免费的，可以在 Windows、macOS 和 Linux 上运行。"
+ },
+ "09bf75b3758c": {
+  "en": "Step 3: Check and commit",
+  "t": "第 3 步：检查并提交"
+ },
+ "0c5aace9635f": {
+  "en": "Step 2: Remove the locations",
+  "t": "第 2 步：移除位置"
+ },
+ "0e664047a986": {
+  "en": "If you would like an AI agent to find the photos and write the clean-up plan for you to approve, I published a skill for it: <a href=\"https://www.agensi.io/skills/photo-privacy-cleanup\">Photo Privacy Cleanup</a>.",
+  "t": "如果你想让 AI 智能体找出照片，并写好清理计划供你批准，我为此发布了一个技能：<a href=\"https://www.agensi.io/skills/photo-privacy-cleanup\">Photo Privacy Cleanup</a>。"
+ },
+ "1cf9af9948ca": {
+  "en": "Step 4: Decide whether it is worth it",
+  "t": "第 4 步：判断是否值得"
+ },
+ "1e3e3bdc48de": {
+  "en": "Part 2: Clear the history",
+  "t": "第二部分：清除历史"
+ },
+ "2023eb20d695": {
+  "en": "You publish a few photos on your website. One is of your garden. Hidden in the file are the coordinates of your home, because your phone saves the location with every picture. You notice, remove the location, and publish again. The old file is still in your Git history, where anyone who can copy the repository can read it.",
+  "t": "你在网站上发布了几张照片，其中一张是你家的花园。文件里藏着你家的坐标，因为手机会把位置随每张照片一起保存。你发现了，移除了位置，重新发布。可是旧文件仍在你的 Git 历史里，任何能复制这个仓库的人都能读到它。"
+ },
+ "20b669d0fed5": {
+  "en": "Step 6: Rewrite and compare",
+  "t": "第 6 步：改写并比较"
+ },
+ "24ea38cde97a": {
+  "en": "Then have everyone delete their copy and clone the repository again. One push from an old copy brings the photos back.",
+  "t": "然后让每个人都删掉自己的副本，重新克隆仓库。只要从一份旧副本推送一次，那些照片就会回来。"
+ },
+ "3bf321441f66": {
+  "en": "<strong>Resize at the same time.</strong> Old full-size originals are often what makes a repository heavy.",
+  "t": "<strong>同时缩小尺寸。</strong>让仓库变重的，往往就是那些全尺寸的旧原图。"
+ },
+ "3ca590f987b2": {
+  "en": "Part 3: Stop it from happening again",
+  "t": "第三部分：防止再次发生"
+ },
+ "3e7c1a95be0a": {
+  "en": "This article shows how to find photos with a location, remove it without touching the picture, clear the old copies, and stop it from happening again. I had to do this for my own website.",
+  "t": "本文介绍如何找出带位置的照片，如何在不动画面的前提下移除位置、清除旧副本，并防止这种事再发生。我自己的网站就不得不这样处理过。"
+ },
+ "4b90ca466dbf": {
+  "en": "On Windows, use double quotes in the Command Prompt instead of single quotes.",
+  "t": "在 Windows 的命令提示符里，请用双引号代替单引号。"
+ },
+ "4f9e0f602735": {
+  "en": "Copies that someone has already downloaded, forks, search engine caches and web archives are out of reach. Treat the location as known if the photo was public for long.",
+  "t": "别人已经下载的副本、复刻、搜索引擎缓存和网页存档，都是你够不着的。如果照片公开了很长时间，就当那个位置已经为人所知。"
+ },
+ "50d0e410b6ca": {
+  "en": "<strong>Option B: Export the photos again without the extra data.</strong> Most photo editors can do this. It usually compresses the picture a second time and may drop the date as well. The old copies stay in Git.",
+  "t": "<strong>方案 B：重新导出照片，不带附加数据。</strong>大多数照片编辑器都能做到。但通常会把图片再压缩一次，还可能连日期也丢掉。旧副本仍然留在 Git 里。"
+ },
+ "5422bc73cdb4": {
+  "en": "Fixing the current file feels like the end of the job, and with Git it is only the first half. Clean the files today, because that takes five minutes. Then decide with a clear head whether the history is worth rewriting.",
+  "t": "修好当前的文件，感觉像是大功告成，但有了 Git，这只是前半段。今天就清理文件，因为只要五分钟。然后再冷静地决定，历史值不值得改写。"
+ },
+ "5ec977c4e4af": {
+  "en": "Continue only if you see <code>Current files unchanged</code>. Until this point nothing has left your computer, and you can delete the folder and start over.",
+  "t": "只有看到 <code>Current files unchanged</code> 时才继续。在此之前，什么都没有离开你的电脑，你可以删掉文件夹重新开始。"
+ },
+ "67d71cf8ab1e": {
+  "en": "When Deleting the Photo Isn't Enough: Removing GPS Locations from Git History · Blog",
+  "t": "当删除照片还不够：从 Git 历史中移除 GPS 位置 · 博客"
+ },
+ "6823214ee692": {
+  "en": "In a test folder with two pictures, one of them had a location:",
+  "t": "在一个有两张图片的测试文件夹里，其中一张带有位置："
+ },
+ "6aeb083c09c7": {
+  "en": "Steps 1 to 6 were tested on a small sample repository for this article. Try them on a copy of yours before you do it for real.",
+  "t": "第 1 到第 6 步在为本文准备的一个小型示例仓库上测试过。正式动手之前，请先在你自己仓库的副本上试一试。"
+ },
+ "6f6c752aad51": {
+  "en": "Step 5: List the old copies",
+  "t": "第 5 步：列出旧副本"
+ },
+ "72d4479cfb1b": {
+  "en": "Be aware of what this includes. <code>drop.txt</code> holds every old version of every JPEG, with or without a location, and every JPEG you have deleted. If you want any of them, save them first. If an old branch or tag still uses a photo with a location, that photo is kept, so clean or delete those branches before you start.",
+  "t": "要清楚这里面包含什么。<code>drop.txt</code> 里装着每个 JPEG 的每个旧版本，不管有没有位置，还有你删除过的每个 JPEG。如果其中有你想要的，请先保存下来。如果某个旧分支或标签仍在使用一张带位置的照片，那张照片就会被保留，所以开始之前请先清理或删除那些分支。"
+ },
+ "81970e96f6cf": {
+  "en": "Part 1: Clean the files",
+  "t": "第一部分：清理文件"
+ },
+ "84cf269a9aed": {
+  "en": "Run the command from Step 1 again. When it lists no photos, commit and push the clean files.",
+  "t": "再次运行第 1 步的命令。当它不再列出任何照片时，提交并推送干净的文件。"
+ },
+ "8628400ca745": {
+  "en": "Add a check that fails when a photo has a location. In GitHub Actions:",
+  "t": "加一项检查，照片带有位置时就失败。在 GitHub Actions 里："
+ },
+ "8f6d93bc937d": {
+  "en": "This step rewrites your repository for everyone. Commit numbers change, open pull requests break, and every copy on every computer has to be replaced. GitHub recommends it <a href=\"https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository\">only for data that can’t be revoked or replaced</a>, such as personal information. A home address fits that. A photo of a public monument probably doesn’t.",
+  "t": "这一步会为所有人改写你的仓库。提交编号会变，未合并的拉取请求会坏掉，每台电脑上的每份副本都得换掉。GitHub 建议<a href=\"https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository\">只对无法撤销或更换的数据</a>这样做，例如个人信息。家庭住址符合这一条，公共纪念碑的照片多半不符合。"
+ },
+ "a36f1db85eba": {
+  "en": "If you go ahead, make a backup first, merge or close open pull requests, and ask everyone to stop pushing.",
+  "t": "如果你决定继续，请先做好备份，合并或关闭未合并的拉取请求，并请所有人停止推送。"
+ },
+ "a499a7f9c546": {
+  "en": "The picture itself is not compressed again. In the test, every pixel was the same before and after, and the date was still there.",
+  "t": "图片本身不会被重新压缩。在测试中，处理前后的每个像素都相同，日期也还在。"
+ },
+ "a4d711e91266": {
+  "en": "What this can’t fix",
+  "t": "这解决不了什么"
+ },
+ "a72848e0b99e": {
+  "en": "A check in GitHub runs after the push, when the photo is already in the history. Run the same command on your computer before you commit, and use this one as a safety net.",
+  "t": "GitHub 上的检查是在推送之后运行的，那时照片已经进入历史了。提交之前，请先在自己的电脑上运行同一条命令，把这个当作安全网。"
+ },
+ "ade300bf819e": {
+  "en": "<strong>Clean on arrival.</strong> My website removes locations from new photos before every build, so nobody has to remember.",
+  "t": "<strong>一到手就清理。</strong>我的网站在每次构建之前都会移除新照片的位置，所以没有人需要记着这件事。"
+ },
+ "b1737940b0e0": {
+  "en": "Your repository remembers where every picture was taken, even after you fix it.",
+  "t": "你的仓库记得每张照片是在哪里拍的，哪怕你已经改好了。"
+ },
+ "bdf6611d1481": {
+  "en": "Step 1: Find the photos",
+  "t": "第 1 步：找出照片"
+ },
+ "bf3faf8d332e": {
+  "en": "You need <code>git-filter-repo</code> version 2.47 or later (<code>pip install git-filter-repo</code>). Work in a fresh mirror and not in your normal folder:",
+  "t": "你需要 <code>git-filter-repo</code> 2.47 或更高版本（<code>pip install git-filter-repo</code>）。请在一份全新的镜像里操作，而不是在你平常的文件夹里："
+ },
+ "c05319ac9e7b": {
+  "en": "<strong>Look at other formats.</strong> ExifTool can read HEIC, PNG and video files too. Test on a copy first.",
+  "t": "<strong>看看其他格式。</strong>ExifTool 也能读取 HEIC、PNG 和视频文件。请先在副本上测试。"
+ },
+ "cc7f8cff529a": {
+  "en": "GitHub refuses to update the parts that belong to old pull requests, and that is expected. The old commits can still be reached there, so <a href=\"https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository#fully-removing-the-data-from-github\">ask GitHub Support to remove them</a>. The page lists what they need from you.",
+  "t": "GitHub 会拒绝更新属于旧拉取请求的那些部分，这在意料之中。在那里仍然可以访问到旧提交，所以请<a href=\"https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository#fully-removing-the-data-from-github\">要求 GitHub Support 移除它们</a>。那个页面列出了他们需要你提供什么。"
+ },
+ "e00f72d2a3e4": {
+  "en": "Step 7: Push, and finish the job on GitHub",
+  "t": "第 7 步：推送，并在 GitHub 上收尾"
+ },
+ "eac907905d9e": {
+  "en": "This changes the files in place. Keep a copy of any photo whose location you want for your own albums.",
+  "t": "这会直接修改文件本身。如果你想在自己的相册里保留某张照片的位置，请先留一份副本。"
+ },
+ "f4e5ff041c12": {
+  "en": "<strong>Option C: Clean the files, then the history.</strong> This takes three commands for the files and a careful half hour for the history.",
+  "t": "<strong>方案 C：先清理文件，再清理历史。</strong>文件只需三条命令，历史则需要小心翼翼地花上半个小时。"
+ },
+ "fb723842769f": {
+  "en": "<strong>Option A: Turn off location in the camera app.</strong> Do this if you like. It helps with future photos and does nothing for the ones you already published.",
+  "t": "<strong>方案 A：在相机应用里关闭定位。</strong>想这么做就去做吧。它对以后的照片有帮助，对已经发布的则毫无作用。"
+ }
+}

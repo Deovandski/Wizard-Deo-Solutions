@@ -1,0 +1,142 @@
+{
+ "0ed0e718128e": {
+  "en": "If you would like help designing or cleaning up a Dataverse solution, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help.",
+  "t": "如果你在设计或清理 Dataverse 解决方案方面需要帮助，<a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> 可以帮忙。"
+ },
+ "1e4301a62743": {
+  "en": "What Microsoft gives you",
+  "t": "Microsoft 提供了什么"
+ },
+ "2148fdb74cba": {
+  "en": "<strong>Change it and build again.</strong> Component IDs come from the names, so a new build is made to update the same tables instead of adding copies. Raise the version number each time.",
+  "t": "<strong>修改后重新构建。</strong>组件 ID 由名称生成，所以新的构建会更新同样的表，而不是添加副本。每次都要提高版本号。"
+ },
+ "2771f73744d4": {
+  "en": "The dry run prints what would be created and writes nothing:",
+  "t": "试运行会打印出将要创建的内容，但不写入任何东西："
+ },
+ "277bd9949d09": {
+  "en": "Describe your tables, views and roles once, and let a script write the solution for you.",
+  "t": "把表、视图和角色描述一次，让脚本替你写出解决方案。"
+ },
+ "2e2861930e0b": {
+  "en": "This article shows how to describe a small Dataverse solution in one JSON file, check it before anything is created, and turn it into a zip file you can import.",
+  "t": "本文介绍如何用一个 JSON 文件描述一个小型 Dataverse 解决方案，在创建任何东西之前先检查它，再把它变成可以导入的 zip 文件。"
+ },
+ "3676ddaf2132": {
+  "en": "Run the same command without <code>--dry-run</code>:",
+  "t": "去掉 <code>--dry-run</code>，运行同一条命令："
+ },
+ "3a1c7048d4a1": {
+  "en": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/New-DataverseSolution\">New-DataverseSolution</a> is an open source Python script from my collection. It reads a JSON file and writes an unmanaged solution zip. It needs Python 3.9 or later and nothing else.",
+  "t": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/New-DataverseSolution\">New-DataverseSolution</a> 是我收藏集里的一个开源 Python 脚本。它读取一个 JSON 文件，写出一个非托管解决方案的 zip 文件。它需要 Python 3.9 或更高版本，此外什么都不需要。"
+ },
+ "46150161b1c9": {
+  "en": "Step 4: Import it into a development environment",
+  "t": "第 4 步：导入开发环境"
+ },
+ "50218637ebfb": {
+  "en": "In the maker portal, go to <strong>Solutions</strong> and select <strong>Import solution</strong>.",
+  "t": "在制作者门户中，转到<strong>解决方案</strong>，选择<strong>导入解决方案</strong>。"
+ },
+ "5f598423d96b": {
+  "en": "Microsoft also documents creating tables from code with the <a href=\"https://learn.microsoft.com/en-us/powerapps/developer/data-platform/webapi/create-update-entity-definitions-using-web-api\">Dataverse Web API</a>. It is the supported way to do this in code, and a good fit when you already have an app registration and are comfortable writing the calls.",
+  "t": "Microsoft 的文档还介绍了如何通过 <a href=\"https://learn.microsoft.com/en-us/powerapps/developer/data-platform/webapi/create-update-entity-definitions-using-web-api\">Dataverse Web API</a> 用代码创建表。这是用代码来做这件事的受支持方式，如果你已经有应用注册，写起这些调用也得心应手，它就很合适。"
+ },
+ "699b4d0e29d3": {
+  "en": "Open the table, the view and the role, and check each one. The output in this article comes from the script, so this is where you confirm the result in Dataverse.",
+  "t": "打开表、视图和角色，逐一检查。本文中的输出来自脚本，所以你要在这一步去 Dataverse 里确认结果。"
+ },
+ "6d628b056f52": {
+  "en": "Describe a small Dataverse solution in one JSON file, check it before anything is created, and turn it into a zip file you can import into a development environment.",
+  "t": "用一个 JSON 文件描述一个小型 Dataverse 解决方案，在创建任何东西之前先检查它，再把它变成可以导入开发环境的 zip 文件。"
+ },
+ "704c0d416de2": {
+  "en": "Save this as <code>solution.json</code>. It holds one choice, one table with three extra columns, one view and one security role.",
+  "t": "把下面的内容保存为 <code>solution.json</code>。它包含一个选项、一个带三个额外列的表、一个视图和一个安全角色。"
+ },
+ "718f66ca982c": {
+  "en": "When Clicking Through the Maker Portal Isn't Enough: Building a Dataverse Solution from One JSON File",
+  "t": "当在制作者门户里点来点去已经不够用：用一个 JSON 文件构建 Dataverse 解决方案"
+ },
+ "71ca8a2c149e": {
+  "en": "Step 3: Build the zip",
+  "t": "第 3 步：构建 zip 文件"
+ },
+ "7eb4b670a671": {
+  "en": "Once it looks right, export the solution from the development environment. That export is what belongs in source control, and what you promote to test and production.",
+  "t": "确认没问题后，从开发环境导出解决方案。应该纳入源代码管理、并推进到测试和生产环境的，正是这份导出。"
+ },
+ "8eb5f21e8a64": {
+  "en": "Step 1: Describe the solution",
+  "t": "第 1 步：描述解决方案"
+ },
+ "921635685b34": {
+  "en": "Step 2: Check it before you build it",
+  "t": "第 2 步：构建之前先检查"
+ },
+ "9a0b6bde045a": {
+  "en": "<strong>Know the limits.</strong> Many-to-many relationships, alternate keys, charts, dashboards and business rules are not covered. Removing a column from the JSON does not delete it from Dataverse.",
+  "t": "<strong>了解它的局限。</strong>多对多关系、备用键、图表、仪表板和业务规则不在覆盖范围内。从 JSON 里删掉一列，并不会从 Dataverse 里删除它。"
+ },
+ "a3d6fb2b9b6b": {
+  "en": "For this example, the 45 lines of JSON become <code>ContosoProjects_1_0_0_0_unmanaged.zip</code>, with about 1,200 lines of XML inside that you did not have to write.",
+  "t": "在这个例子里，45 行 JSON 变成了 <code>ContosoProjects_1_0_0_0_unmanaged.zip</code>，里面大约有 1,200 行 XML，都不用你来写。"
+ },
+ "a87bc98aa5f6": {
+  "en": "<strong>Option A: The maker portal.</strong> This is the right choice for a table or two. You see what you are building and Dataverse checks each step. The cost shows up later, because there is no file to review and nothing to run again.",
+  "t": "<strong>方案 A：制作者门户。</strong>只有一两个表时，这是正确的选择。你看得到自己在建什么，Dataverse 也会检查每一步。代价要到后面才显现，因为没有文件可以审查，也没有东西可以再跑一遍。"
+ },
+ "abb5e5f0f621": {
+  "en": "The maker portal is still the best place for small changes, and the Web API is the supported route for code. A JSON file fits in between. It gives you something to review, repeat and hand to a colleague while the design is still cheap to change.",
+  "t": "对于小改动，制作者门户仍然是最好的地方，而 Web API 是用代码实现时受支持的途径。JSON 文件介于两者之间。趁设计改起来还不费力，它给了你一个可以审查、可以重复、可以交给同事的东西。"
+ },
+ "b4c8e1858ecc": {
+  "en": "Select <strong>Publish all customizations</strong>.",
+  "t": "选择<strong>发布所有自定义项</strong>。"
+ },
+ "b574fb14646d": {
+  "en": "<strong>Option B: Export and unpack.</strong> The Power Platform CLI can export a solution from Dataverse and unpack it into files with <code>pac solution export</code> and <code>pac solution unpack</code>. This is how you should keep a solution in source control. It starts from a solution that already exists, though, so the first build is still by hand.",
+  "t": "<strong>方案 B：导出并解包。</strong>Power Platform CLI 可以用 <code>pac solution export</code> 从 Dataverse 导出解决方案，再用 <code>pac solution unpack</code> 把它解包成文件。这正是你把解决方案纳入源代码管理的方式。不过它要从一个已经存在的解决方案开始，所以第一次搭建仍然要靠手工。"
+ },
+ "b9d02e7cdfca": {
+  "en": "When Clicking Through the Maker Portal Isn't Enough: Building a Dataverse Solution from One JSON File · Blog",
+  "t": "当在制作者门户里点来点去已经不够用：用一个 JSON 文件构建 Dataverse 解决方案 · 博客"
+ },
+ "be953825f8b2": {
+  "en": "Pick the zip file and finish the import.",
+  "t": "选择 zip 文件，完成导入。"
+ },
+ "d1d4ec9a42e7": {
+  "en": "Mistakes stop here instead of halfway through an import. If you forget the prefix on a column, you get this:",
+  "t": "错误会在这里就被拦下，而不是等到导入到一半。如果你忘了某一列的前缀，会看到这样的提示："
+ },
+ "d2b40259bf7e": {
+  "en": "None of these gives you a short file that a colleague can read in two minutes and say “that column should be required” before anything exists. For prototypes, demos and first versions, that review is where most of the time is saved.",
+  "t": "这些方法都不能给你一个简短的文件，让同事两分钟就能读完，并在任何东西存在之前说一句“那一列应该是必填的”。对于原型、演示和最初的版本，大部分时间正是在这种审查中省下来的。"
+ },
+ "e222b65dc036": {
+  "en": "<strong>Read this before you use it.</strong> The script writes the solution’s <code>customizations.xml</code> file for you. Microsoft <a href=\"https://learn.microsoft.com/en-us/power-platform/alm/when-edit-customization-file\">does not support</a> defining tables, columns, choices or security roles by editing that file. Treat the zip as a fast way to get a first version into a development environment. Check it there, then export the solution from Dataverse and move that export forward. Never import the generated zip into production.",
+  "t": "<strong>使用前请先读这段。</strong>这个脚本会替你写出解决方案的 <code>customizations.xml</code> 文件。Microsoft <a href=\"https://learn.microsoft.com/en-us/power-platform/alm/when-edit-customization-file\">不支持</a>通过编辑该文件来定义表、列、选项或安全角色。请把这个 zip 文件当作把第一个版本放进开发环境的快捷方式。在那里检查它，然后从 Dataverse 导出解决方案，再用那份导出往后推进。绝不要把生成的 zip 文件导入生产环境。"
+ },
+ "e39e87fc80e6": {
+  "en": "Option C: One JSON file and a script",
+  "t": "方案 C：一个 JSON 文件加一个脚本"
+ },
+ "e55fe06587ff": {
+  "en": "You need a new set of Dataverse tables. You open the maker portal, add a table, add its columns one at a time, build a choice, then a view, then a security role. A week later someone asks for the same thing in another environment with a different publisher prefix, and you start clicking again.",
+  "t": "你需要一组新的 Dataverse 表。你打开制作者门户，添加一个表，一列一列地加上列，建一个选项，再建一个视图，然后是安全角色。一周后，有人要在另一个环境里做同样的东西，只是发布者前缀不同，于是你又从头开始点。"
+ },
+ "e5b037156219": {
+  "en": "Step 5: Export it and move the export forward",
+  "t": "第 5 步：导出，并用这份导出往后推进"
+ },
+ "e80bd5e9829d": {
+  "en": "<strong>Add more to the file.</strong> The script also handles forms, environment variables, a model-driven app, plug-in assemblies, custom APIs and cloud flows.",
+  "t": "<strong>往文件里添加更多内容。</strong>这个脚本还能处理窗体、环境变量、模型驱动应用、插件程序集、自定义 API 和云端流。"
+ },
+ "fd620f007182": {
+  "en": "Where they fall short",
+  "t": "它们的不足"
+ }
+}

@@ -1,0 +1,150 @@
+{
+ "1c3df08c45f3": {
+  "en": "Option A - Database Log",
+  "t": "Option A - Database Log"
+ },
+ "328357f26b33": {
+  "en": "LogDataBefore, LogDataAfter &amp; LogStackTrace = (Memo) String Size",
+  "t": "LogDataBefore, LogDataAfter et LogStackTrace = (Memo) String Size"
+ },
+ "34612e00ec4a": {
+  "en": "SQL query results from DBOperTraceLog: an insert, an update and a delete of one ProjStageTable record, with the data before, the data after and the stack trace of each",
+  "t": "Résultats d’une requête SQL sur DBOperTraceLog : une insertion, une mise à jour et une suppression d’un même enregistrement ProjStageTable, avec pour chacune les données avant, les données après et la trace de pile"
+ },
+ "3e4beb6bffb7": {
+  "en": "Step 4 - Review gathered data",
+  "t": "Étape 4 - Examiner les données recueillies"
+ },
+ "3e7b062acade": {
+  "en": "This article compares the standard auditing options available in Dynamics 365 Finance &amp; Operations and then walks through a custom trace framework that captures before/after values and the X++ call stack.",
+  "t": "Cet article compare les options d’audit standard disponibles dans Dynamics 365 Finance &amp; Operations, puis présente pas à pas un framework de trace personnalisé qui capture les valeurs avant/après et la pile d’appels X++."
+ },
+ "408d9ffe1e76": {
+  "en": "Create Index (Allows Duplicates) for LogTableId, LogCreatedDateTime",
+  "t": "Créez un index (doublons autorisés) sur LogTableId, LogCreatedDateTime"
+ },
+ "47baf778b461": {
+  "en": "The DBOperTraceLog table in the Visual Studio designer: nine Log fields, and an index on LogTableId and CreatedDateTime",
+  "t": "La table DBOperTraceLog dans le concepteur de Visual Studio : neuf champs Log, et un index sur LogTableId et CreatedDateTime"
+ },
+ "4d33e94f885f": {
+  "en": "LogTableId = TableId EDT",
+  "t": "LogTableId = TableId EDT"
+ },
+ "4e4a974c0d6d": {
+  "en": "Why Execution Context Matters",
+  "t": "Pourquoi le contexte d’exécution compte"
+ },
+ "4fda8e319ba1": {
+  "en": "Create a custom table named DBOperTraceLog. Store RecId, TableId, TableName, operation type, before JSON, after JSON and stack trace text. Use memo fields for the JSON payloads and call stack.",
+  "t": "Créez une table personnalisée nommée DBOperTraceLog. Stockez RecId, TableId, TableName, le type d’opération, le JSON avant, le JSON après et le texte de la trace de pile. Utilisez des champs mémo pour les contenus JSON et la pile d’appels."
+ },
+ "55209cc96fa9": {
+  "en": "The index in this screenshot uses CreatedDateTime. Use LogCreatedDateTime, the field <code>canLog</code> filters on in Step 2.",
+  "t": "L’index de cette capture d’écran utilise CreatedDateTime. Utilisez LogCreatedDateTime, le champ sur lequel <code>canLog</code> filtre à l’étape 2."
+ },
+ "58f3d02adcee": {
+  "en": "This screenshot calls the logging class <code>LogChanges</code>. The code below calls <code>DBOperTraceService</code>, from Step 2.",
+  "t": "Cette capture d’écran appelle la classe de journalisation <code>LogChanges</code>. Le code ci-dessous appelle <code>DBOperTraceService</code>, de l’étape 2."
+ },
+ "5b556fae3dac": {
+  "en": "You’re dealing with an intermittent issue. Users report that a record changed unexpectedly, but nobody can reproduce it on demand, and gathering a trace has been elusive. Standard auditing tells you who changed the record and when, yet the most important detail is still missing: what code path actually performed the update.",
+  "t": "Vous avez affaire à un problème intermittent. Des utilisateurs signalent qu’un enregistrement a changé de façon inattendue, mais personne ne peut le reproduire à la demande, et obtenir une trace s’est révélé difficile. L’audit standard vous dit qui a modifié l’enregistrement et quand, mais le détail le plus important manque encore : quel chemin de code a réellement effectué la mise à jour."
+ },
+ "5de0f1209f84": {
+  "en": "Option B - FastPath Audit Trail Data Changes",
+  "t": "Option B - FastPath Audit Trail Data Changes"
+ },
+ "661ab8a06b13": {
+  "en": "The real question is rarely who changed a record. The real question is what process changed it. An update could originate from a form, workflow, SysOperation batch, OData import, Data Entity, Power Platform integration, custom service, recurring integration or custom code. Without a stack trace, developers are often forced into lengthy reproduction efforts.",
+  "t": "La vraie question est rarement de savoir qui a modifié un enregistrement. La vraie question est de savoir quel processus l’a modifié. Une mise à jour peut provenir d’un formulaire, d’un workflow, d’un traitement par lots SysOperation, d’une importation OData, d’une Data Entity, d’une intégration Power Platform, d’un service personnalisé, d’une intégration récurrente ou de code personnalisé. Sans trace de pile, les développeurs sont souvent contraints à de longs efforts de reproduction."
+ },
+ "704448691c0f": {
+  "en": "LogTableName = TableName EDT",
+  "t": "LogTableName = TableName EDT"
+ },
+ "747c88501716": {
+  "en": "Step 2 - Create DBOperTraceService",
+  "t": "Étape 2 - Créer DBOperTraceService"
+ },
+ "82a77dfabea9": {
+  "en": "X++ class ProjStageTable_Extension in Visual Studio, with event handlers for the Deleted, Inserted and Updating events that call LogDelete, LogInsert and LogUpdate on a LogChanges object",
+  "t": "Classe X++ ProjStageTable_Extension dans Visual Studio, avec des gestionnaires pour les événements Deleted, Inserted et Updating qui appellent LogDelete, LogInsert et LogUpdate sur un objet LogChanges"
+ },
+ "85a548b3ed81": {
+  "en": "When Database Logs Aren't Enough: Building a Deep Trace Audit Framework in Dynamics 365 Finance & Operations · Blog",
+  "t": "Quand les journaux de base de données ne suffisent pas : construire un framework d’audit à trace approfondie dans Dynamics 365 Finance & Operations · Blog"
+ },
+ "8b704b86a0e0": {
+  "en": "LogRecId = RecId EDT",
+  "t": "LogRecId = RecId EDT"
+ },
+ "8cd7ac5e7cff": {
+  "en": "Navigation: System administration &gt; Inquiries &gt; Database &gt; Database log. The standard Database Log framework records inserts, updates, deletes and key field changes. It is excellent for auditing because it captures users, timestamps and old/new values. However, it was designed as an audit feature, not as a development troubleshooting framework. When trying to determine which class, batch job, integration, workflow or service changed a record, Database Log does not provide the X++ stack trace that developers often need.",
+  "t": "Navigation : Administration système &gt; Recherches &gt; Base de données &gt; Journal de base de données. Le framework standard Database Log enregistre les insertions, les mises à jour, les suppressions et les changements de champs clés. Il est excellent pour l’audit, car il capture les utilisateurs, les horodatages et les anciennes/nouvelles valeurs. Cependant, il a été conçu comme une fonctionnalité d’audit, et non comme un framework de dépannage pour le développement. Quand il s’agit de déterminer quelle classe, quel traitement par lots, quelle intégration, quel workflow ou quel service a modifié un enregistrement, Database Log ne fournit pas la trace de pile X++ dont les développeurs ont souvent besoin."
+ },
+ "982e1e10186c": {
+  "en": "Recommended further Enhancements",
+  "t": "Améliorations supplémentaires recommandées"
+ },
+ "a82d126dfc29": {
+  "en": "Step 3 - Hook Table Events",
+  "t": "Étape 3 - Se brancher sur les événements de table"
+ },
+ "af638cf218fa": {
+  "en": "Centralize all logging logic in a service class so every table implementation reuses the same framework. The service should handle insert, update and delete operations as well as throttling logic.",
+  "t": "Centralisez toute la logique de journalisation dans une classe de service, pour que chaque implémentation de table réutilise le même framework. Le service doit gérer les opérations d’insertion, de mise à jour et de suppression, ainsi que la logique de limitation."
+ },
+ "b437924c36fb": {
+  "en": "Use DataEventHandler methods for Inserted, Updating and Deleted events. This remains extension friendly and avoids modifications to base application objects.",
+  "t": "Utilisez des méthodes DataEventHandler pour les événements Inserted, Updating et Deleted. Cela reste compatible avec les extensions et évite de modifier les objets de l’application de base."
+ },
+ "b8a88897a573": {
+  "en": "Option C - Build a Deep Trace Logger",
+  "t": "Option C - Construire un journal de trace approfondie"
+ },
+ "b8f756d3e5b1": {
+  "en": "LogCreatedDateTime &amp; LogModifiedDateTime = UtcDateTime",
+  "t": "LogCreatedDateTime et LogModifiedDateTime = UtcDateTime"
+ },
+ "c7e54f277bd6": {
+  "en": "Database Log and FastPath are fantastic tools for finding who changed data. When you need to know exactly what code changed the data, add stack trace logging. Once the issue recurs, the captured execution chain typically identifies the offending customization, integration or process in minutes rather than days.",
+  "t": "Database Log et FastPath sont des outils fantastiques pour trouver qui a modifié des données. Quand vous devez savoir exactement quel code a modifié les données, ajoutez la journalisation de la trace de pile. Dès que le problème se reproduit, la chaîne d’exécution capturée identifie généralement la personnalisation, l’intégration ou le processus fautif en quelques minutes plutôt qu’en quelques jours."
+ },
+ "d688c9ef2fae": {
+  "en": "LogOperationType = Custom Enum EDT for operations (Insert, Update, Delete)",
+  "t": "LogOperationType = Custom Enum EDT pour les opérations (Insert, Update, Delete)"
+ },
+ "d838706f468e": {
+  "en": "FastPath Audit Trail extends visibility into data changes and compliance reporting. It provides strong change tracking, user accountability and before/after analysis. For audit and SOX purposes it is extremely valuable. However, like most auditing products, it focuses on what changed rather than the execution context that caused the change.",
+  "t": "FastPath Audit Trail étend la visibilité sur les changements de données et les rapports de conformité. Il offre un suivi solide des changements, la responsabilité des utilisateurs et l’analyse avant/après. Pour l’audit et les besoins SOX, il est extrêmement précieux. Cependant, comme la plupart des produits d’audit, il se concentre sur ce qui a changé plutôt que sur le contexte d’exécution qui a causé le changement."
+ },
+ "e31af423e3c6": {
+  "en": "Finding the code path behind intermittent data modifications",
+  "t": "Trouver le chemin de code derrière des modifications de données intermittentes"
+ },
+ "e8b685271238": {
+  "en": "Fields",
+  "t": "Champs"
+ },
+ "ed5f6ebff781": {
+  "en": "Compare the standard auditing options in Dynamics 365 Finance & Operations, then build a custom trace framework that captures before/after values and the X++ call stack.",
+  "t": "Comparez les options d’audit standard de Dynamics 365 Finance & Operations, puis construisez un framework de trace personnalisé qui capture les valeurs avant/après et la pile d’appels X++."
+ },
+ "f37effd4c393": {
+  "en": "A custom logging framework can capture record snapshots together with xSession::xppCallStack(). This effectively creates a forensic trail that points directly to the responsible code path.",
+  "t": "Un framework de journalisation personnalisé peut capturer des instantanés d’enregistrements avec xSession::xppCallStack(). Cela crée en pratique une piste d’investigation qui mène directement au chemin de code responsable."
+ },
+ "f4c9a97c5a58": {
+  "en": "Add retention policies, parameter-driven enablement, allowlists, company filters and cleanup batch jobs. For very large records consider excluding selected fields from serialization.",
+  "t": "Ajoutez des politiques de rétention, une activation pilotée par paramètres, des listes d’autorisation, des filtres par société et des traitements par lots de nettoyage. Pour les très gros enregistrements, envisagez d’exclure certains champs de la sérialisation."
+ },
+ "f642ee196088": {
+  "en": "Indexes",
+  "t": "Index"
+ },
+ "fe7e14fa2e4f": {
+  "en": "Step 1 - Create DBOperTraceLog",
+  "t": "Étape 1 - Créer DBOperTraceLog"
+ }
+}

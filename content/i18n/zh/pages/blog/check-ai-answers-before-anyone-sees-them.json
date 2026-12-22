@@ -1,0 +1,178 @@
+{
+ "0438b4d06c09": {
+  "en": "Many bad answers can be caught without any AI. You know what went in, so you can test what must still be true of what comes out. Ask for three answers, check each one, and show the first that passes.",
+  "t": "很多糟糕的回答不用任何 AI 就能抓住。你知道输入的是什么，所以可以检验输出里哪些事情必须仍然成立。要三个回答，逐个检查，显示第一个通过的。"
+ },
+ "125523c3e34e": {
+  "en": "This test replays the saved answers through your checks:",
+  "t": "这个测试会把保存下来的回答重新过一遍你的检查："
+ },
+ "2da3db23ecb2": {
+  "en": "<strong>For customers:</strong> send the original text, or pass it to a person.",
+  "t": "<strong>面向顾客时：</strong>发送原文，或者转交给人处理。"
+ },
+ "2e36b2be4771": {
+  "en": "The answer is empty or runs on for a page.",
+  "t": "回答是空的，或者没完没了地写了一整页。"
+ },
+ "2f55a4451e34": {
+  "en": "The order number or an amount is missing.",
+  "t": "订单号或金额不见了。"
+ },
+ "325745f9b91e": {
+  "en": "<code>pick</code> returns <code>None</code> when every try fails. Choose what that means before it happens:",
+  "t": "如果每次尝试都失败，<code>pick</code> 会返回 <code>None</code>。在它发生之前，先选好这意味着什么："
+ },
+ "329b2e412a59": {
+  "en": "The model refuses, or talks about being an AI.",
+  "t": "模型拒绝回答，或者说起自己是 AI。"
+ },
+ "3304e8fb417a": {
+  "en": "Step 5: Keep every failure as a test",
+  "t": "第 5 步：把每次失败都留作测试"
+ },
+ "34b5278acca3": {
+  "en": "Step 1: List what must never go wrong",
+  "t": "第 1 步：列出绝不能出错的事"
+ },
+ "3ffd36d26bdd": {
+  "en": "<strong>Rerun it when you change models.</strong> Collect a few hundred answers from the new model and compare how many pass.",
+  "t": "<strong>换模型时重新跑一遍。</strong>从新模型收集几百个回答，比较有多少能通过。"
+ },
+ "417d59589b7f": {
+  "en": "<strong>It is written for English.</strong> Other languages need their own lists.",
+  "t": "<strong>它是为英语写的。</strong>其他语言需要自己的列表。"
+ },
+ "462149dafc5c": {
+  "en": "<strong>It checks facts you can name.</strong> It will not notice that the tone is rude or that the advice is wrong.",
+  "t": "<strong>它检查的是你说得出来的事实。</strong>它不会注意到语气粗鲁，或者建议有误。"
+ },
+ "4ef2e49b9398": {
+  "en": "Step 2: Turn the list into code",
+  "t": "第 2 步：把清单变成代码"
+ },
+ "4ef772f89196": {
+  "en": "<strong>Count the reasons.</strong> If “lost a number” is your most common failure, tell the model in the prompt to repeat every number exactly.",
+  "t": "<strong>统计原因。</strong>如果“丢了一个数字”是最常见的失败，就在提示词里告诉模型，要原样重复每个数字。"
+ },
+ "56a55b61ec77": {
+  "en": "Your support team uses a small AI model to rewrite order updates in a friendlier tone. It works well for weeks. Then a customer whose order is stuck in the warehouse gets a cheerful message saying it has shipped.",
+  "t": "你的客服团队用一个小型 AI 模型，把订单更新改写成更亲切的语气。好几周都很顺利。然后，一位订单还卡在仓库里的顾客，收到了一条欢快的消息，说货已经发出了。"
+ },
+ "6195c25412b8": {
+  "en": "When a Small Model Goes Off Script: Checking AI Answers Before Anyone Sees Them · Blog",
+  "t": "当小模型不按剧本来：在任何人看到之前检查 AI 的回答 · 博客"
+ },
+ "623b52ded537": {
+  "en": "<strong>Word lists have gaps.</strong> The “yes or no” check looks for words like “not” and “never”. A sentence such as “we are still waiting to ship” can slip past it or set it off for no reason.",
+  "t": "<strong>词语列表有漏洞。</strong>判断“是或否”的检查会寻找“not”和“never”这样的词。像“we are still waiting to ship”（我们仍在等待发货）这样的句子，可能会从它眼皮底下溜过去，也可能无缘无故地触发它。"
+ },
+ "659d3fa72fe2": {
+  "en": "The usual fixes",
+  "t": "常见的解决办法"
+ },
+ "6b63718f028c": {
+  "en": "Run it with <code>pytest</code>. It never calls the model, so it finishes in a moment and costs nothing. SoundAlike went through 18 rounds of fixes in four days this way, and its tests now replay more than 12,000 saved tries.",
+  "t": "用 <code>pytest</code> 运行它。它从不调用模型，所以一会儿就跑完，而且不花钱。SoundAlike 就这样在四天里经历了 18 轮修复，如今它的测试会重放 12,000 多次保存下来的尝试。"
+ },
+ "700c8e44915a": {
+  "en": "What this can’t do",
+  "t": "这样做不到的事"
+ },
+ "7092e813f13d": {
+  "en": "Set a limit on time and on the number of tries as well. Before I added one, a single text once kept a model busy for 38 minutes.",
+  "t": "还要给时间和尝试次数设上限。在我加上限之前，有一次，仅仅一段文字就让模型忙了 38 分钟。"
+ },
+ "789c216688b7": {
+  "en": "<strong>Option A: Improve the prompt.</strong> Do this first, because it is free. A better prompt makes bad answers less common. It can’t rule them out, and you won’t know which answer is the bad one.",
+  "t": "<strong>方案 A：改进提示词。</strong>先做这个，因为它是免费的。更好的提示词会让糟糕的回答变少，但无法杜绝，而且你不会知道哪个回答是糟糕的。"
+ },
+ "7e8b1debbd71": {
+  "en": "For health, legal or money matters, have a person approve the answer, whatever the checks say.",
+  "t": "涉及健康、法律或金钱的事，不管检查怎么说，都要由人来批准回答。"
+ },
+ "81108f2c9572": {
+  "en": "<strong>Compare meanings.</strong> A small embedding model gives each text a set of numbers, and texts with similar meanings land close together. SoundAlike uses one to reject answers that drift too far from what you wrote.",
+  "t": "<strong>比较含义。</strong>小型嵌入模型会给每段文字一组数字，含义相近的文字彼此靠得很近。SoundAlike 用它来拒绝与你所写内容偏离太远的回答。"
+ },
+ "8b9dac94b4a7": {
+  "en": "Option D: Check with code, and try again",
+  "t": "方案 D：用代码检查，然后重试"
+ },
+ "91506124469a": {
+  "en": "If you already have an AI feature and are not sure what it says when nobody is looking, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you find out.",
+  "t": "如果你已经有了 AI 功能，却不确定没人看着的时候它会说什么，<a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> 可以帮你弄清楚。"
+ },
+ "96ea9bf58ed5": {
+  "en": "Save this as <code>checks.py</code>. It needs Python 3 and nothing else.",
+  "t": "把它保存为 <code>checks.py</code>。它需要 Python 3，此外什么都不需要。"
+ },
+ "9d74acb6e6f4": {
+  "en": "Each check returns a reason in plain words. You will want those reasons in your logs, because they tell you what to fix in the prompt.",
+  "t": "每项检查都用直白的话返回一个原因。你会希望在日志里看到这些原因，因为它们告诉你提示词里该改什么。"
+ },
+ "ad9473a15bed": {
+  "en": "Small AI models drop facts and turn answers around. See how to check every answer with plain Python, retry, and save each failure as a test.",
+  "t": "小型 AI 模型会漏掉事实，还会把答案说反。看看如何用普通的 Python 检查每个回答、重试，并把每次失败保存成测试。"
+ },
+ "ae40870a0b36": {
+  "en": "This article shows how to put a layer of plain code between the model and the reader. The idea comes from <a href=\"https://deovandski.github.io/HusbandOutWorld-SoundAlike/tech-specs/\">SoundAlike</a>, a page I built that rewrites your text in the voice of a character from my light novels. It runs a small model on the visitor’s own computer, so I had to assume that some of its answers would be bad.",
+  "t": "本文介绍如何在模型和读者之间加一层普通代码。这个想法来自 <a href=\"https://deovandski.github.io/HusbandOutWorld-SoundAlike/tech-specs/\">SoundAlike</a>，我做的一个页面，它会用我轻小说里某个角色的口吻改写你的文字。它在访客自己的电脑上运行一个小模型，所以我必须假定它的一些回答会很糟。"
+ },
+ "ae6d847079c3": {
+  "en": "A number appears that was not in the original.",
+  "t": "出现了原文里没有的数字。"
+ },
+ "ba1910b3683f": {
+  "en": "When a Small Model Goes Off Script: Checking AI Answers Before Anyone Sees Them",
+  "t": "当小模型不按剧本来：在任何人看到之前检查 AI 的回答"
+ },
+ "be0d94b19d09": {
+  "en": "<strong>Option B: Use a larger model.</strong> This also helps, and it costs more. Sometimes you can’t, because the text has to stay on your own hardware. Larger models make fewer mistakes, but they still make them.",
+  "t": "<strong>方案 B：使用更大的模型。</strong>这也有帮助，但更花钱。有时候你没法这么做，因为文字必须留在你自己的硬件上。更大的模型犯错更少，但仍然会犯错。"
+ },
+ "bf6eae110f9e": {
+  "en": "“Has not shipped” becomes “has shipped”.",
+  "t": "“尚未发货”变成了“已经发货”。"
+ },
+ "c6c54ea4f83f": {
+  "en": "<strong>For a draft that a colleague will read:</strong> show the best try with a clear warning. SoundAlike does this, because a weak joke does no harm.",
+  "t": "<strong>如果是同事会读的草稿：</strong>显示最好的一次尝试，并附上清楚的警告。SoundAlike 就是这样做的，因为一个不太好笑的笑话没有什么害处。"
+ },
+ "c77236d63aae": {
+  "en": "When a bad answer gets through, save it with its source and mark it as bad. Save good answers too, so that a stricter check does not start rejecting them.",
+  "t": "当一个糟糕的回答漏了过去，就把它连同原文保存下来，并标记为不合格。好的回答也要保存，免得更严格的检查开始误拒它们。"
+ },
+ "ca7a0356b148": {
+  "en": "These three answers were written by hand to show the kinds of failure. The output is:",
+  "t": "这三个回答是手写的，用来展示失败的几种类型。输出是："
+ },
+ "cad91673bdff": {
+  "en": "The first answer reads well and contains both numbers. A person skimming a queue of messages would probably approve it. The check caught one missing “not”.",
+  "t": "第一个回答读起来很好，两个数字也都在。一个匆匆浏览消息队列的人多半会批准它。检查抓住了少掉的一个“not”。"
+ },
+ "ceec55d242a4": {
+  "en": "<strong>Option C: Ask a second model to judge the first.</strong> This is useful for questions of tone. It doubles the cost, and you now have two models that can be wrong.",
+  "t": "<strong>方案 C：让第二个模型来评判第一个。</strong>对于语气方面的问题，这很有用。它会让成本翻倍，而且现在你有两个可能出错的模型。"
+ },
+ "d0665590399b": {
+  "en": "Step 3: Try it on real answers",
+  "t": "第 3 步：用真实的回答试一试"
+ },
+ "d1d79d12d50b": {
+  "en": "Step 4: Decide what happens when nothing passes",
+  "t": "第 4 步：决定全都没通过时怎么办"
+ },
+ "eab40721ccba": {
+  "en": "You can’t make a language model promise anything. You can decide what reaches your customers, and most of that decision fits in forty lines of ordinary code. Begin with the mistake that would embarrass you most.",
+  "t": "你没法让语言模型承诺任何事。但你可以决定什么能到达你的顾客面前，而这个决定的大部分，用四十行普通代码就装得下。从最会让你难堪的那个错误开始。"
+ },
+ "fb9af3dd9230": {
+  "en": "Write down the mistakes that would hurt. For a rewritten order update:",
+  "t": "写下会造成伤害的错误。以改写订单更新为例："
+ },
+ "fce0492d30c4": {
+  "en": "Ask for three tries, throw out the bad ones with plain code, and keep every failure as a test.",
+  "t": "让它试三次，用普通代码扔掉不合格的，并把每次失败都留作测试。"
+ }
+}

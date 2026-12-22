@@ -1,0 +1,166 @@
+{
+ "0068a5142986": {
+  "en": "First commit, with <code>VERSION</code> at 1.4",
+  "t": "Commit đầu tiên, với <code>VERSION</code> ở mức 1.4"
+ },
+ "0c1e67a77c90": {
+  "en": "The game uses a longer version of the script, <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Get-BuildVersion\">Get-BuildVersion</a>. It can read the version from a Godot, .NET or Python project file. It also makes the single growing number that Android needs, so version 1.5.1 becomes 1050001.",
+  "t": "Trò chơi dùng một phiên bản dài hơn của script, <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Get-BuildVersion\">Get-BuildVersion</a>. Nó có thể đọc phiên bản từ tệp dự án Godot, .NET hoặc Python. Nó cũng tạo ra con số duy nhất tăng dần mà Android cần, nên phiên bản 1.5.1 trở thành 1050001."
+ },
+ "0c5b1a0e9d4e": {
+  "en": "Save this as <code>tools/version.sh</code>:",
+  "t": "Lưu phần này với tên <code>tools/version.sh</code>:"
+ },
+ "1e3cd02808d6": {
+  "en": "Step 5: Never commit the full number",
+  "t": "Bước 5: Đừng bao giờ commit số đầy đủ"
+ },
+ "2972cb57ad0a": {
+  "en": "Pull request 2 merged (two commits)",
+  "t": "Pull request 2 được merge (hai commit)"
+ },
+ "394dd58ab0b9": {
+  "en": "This article shows how to stop writing the last number at all, and let the build work it out.",
+  "t": "Bài viết này hướng dẫn cách thôi hẳn việc viết con số cuối, và để build tự tính ra nó."
+ },
+ "40b6272a14cd": {
+  "en": "<strong>Option B: The build’s run number.</strong> GitHub gives each run of a workflow a number that grows by one, called <a href=\"https://docs.github.com/en/actions/reference/workflows-and-actions/variables\"><code>GITHUB_RUN_NUMBER</code></a>. It takes one line to use. Failed runs count too, so there are gaps, and you can’t work out the version on your own computer.",
+  "t": "<strong>Phương án B: Số lần chạy của build.</strong> GitHub gán cho mỗi lần chạy workflow một con số tăng dần từng đơn vị, gọi là <a href=\"https://docs.github.com/en/actions/reference/workflows-and-actions/variables\"><code>GITHUB_RUN_NUMBER</code></a>. Chỉ mất một dòng để dùng. Những lần chạy thất bại cũng được tính, nên sẽ có khoảng trống, và bạn không thể tính ra phiên bản trên máy của mình."
+ },
+ "53caad9da4c8": {
+  "en": "<strong>It can change if history changes.</strong> Rewriting the main branch changes the count. Never do that after you publish a version.",
+  "t": "<strong>Nó có thể thay đổi nếu lịch sử thay đổi.</strong> Viết lại nhánh chính sẽ làm thay đổi số đếm. Đừng bao giờ làm vậy sau khi bạn đã phát hành một phiên bản."
+ },
+ "57d5f4a65e20": {
+  "en": "Your main branch already has a number that goes up by one with each merged pull request, which is the count of its commits. You only have to decide where to start counting.",
+  "t": "Nhánh chính của bạn đã có sẵn một con số tăng thêm một sau mỗi pull request được merge, đó là số commit của nó. Bạn chỉ cần quyết định bắt đầu đếm từ đâu."
+ },
+ "679a8272b2ff": {
+  "en": "Option C: Count the merges",
+  "t": "Phương án C: Đếm số lần merge"
+ },
+ "692a7b062168": {
+  "en": "Later steps can read <code>$VERSION</code>. For a .NET project, that is <code>dotnet publish -p:Version=$VERSION</code>. If you forget <code>fetch-depth</code>, the script stops and says so, because a wrong version is worse than a failed build.",
+  "t": "Các bước sau có thể đọc <code>$VERSION</code>. Với một dự án .NET, đó là <code>dotnet publish -p:Version=$VERSION</code>. Nếu bạn quên <code>fetch-depth</code>, script sẽ dừng lại và nói rõ điều đó, vì một phiên bản sai còn tệ hơn một build thất bại."
+ },
+ "6e216c8005a9": {
+  "en": "Pull request 1 merged (two commits)",
+  "t": "Pull request 1 được merge (hai commit)"
+ },
+ "70f59d2deb14": {
+  "en": "<strong>Mark test builds.</strong> Add <code>-pr</code> to the end when the build runs for a pull request, so nobody mistakes it for a release.",
+  "t": "<strong>Đánh dấu các bản build thử nghiệm.</strong> Thêm <code>-pr</code> vào cuối khi build chạy cho một pull request, để không ai nhầm nó với bản phát hành."
+ },
+ "73916fe2da9b": {
+  "en": "No pull request touched the third number, so none of them can conflict over it.",
+  "t": "Không pull request nào đụng đến số thứ ba, nên không cái nào có thể xung đột vì nó."
+ },
+ "74e9d38b49d0": {
+  "en": "My fishing game has used this since the start of December. On December 21 it was at version 0.4.248, and nobody had typed the 248.",
+  "t": "Trò chơi câu cá của tôi đã dùng cách này từ đầu tháng 12. Vào ngày 21 tháng 12, nó ở phiên bản 0.4.248, và chưa ai từng gõ số 248."
+ },
+ "7661e6591fd9": {
+  "en": "What happened",
+  "t": "Chuyện gì đã xảy ra"
+ },
+ "7938636247ec": {
+  "en": "<strong>Tag what you release.</strong> The build can add a Git tag with the version when it publishes.",
+  "t": "<strong>Gắn tag cho những gì bạn phát hành.</strong> Build có thể thêm một tag Git kèm phiên bản khi xuất bản."
+ },
+ "7cd3d28b8b5c": {
+  "en": "Pull request 4 merged",
+  "t": "Pull request 4 được merge"
+ },
+ "823b22c87615": {
+  "en": "The rule is short. A person writes the first two numbers, such as <code>1.4</code>. The third number is how many merges came after that line last changed.",
+  "t": "Quy tắc rất ngắn. Con người viết hai số đầu, chẳng hạn <code>1.4</code>. Số thứ ba là số lần merge diễn ra sau lần cuối dòng đó thay đổi."
+ },
+ "98c8b009a62b": {
+  "en": "Step 3: Watch it count",
+  "t": "Bước 3: Xem nó đếm"
+ },
+ "9ae7bea7337c": {
+  "en": "When Every Pull Request Wants the Next Version Number: Letting the Build Count · Blog",
+  "t": "Khi pull request nào cũng muốn số phiên bản tiếp theo: Để build đếm · Blog"
+ },
+ "a294415312ac": {
+  "en": "How it works in a real project",
+  "t": "Nó hoạt động ra sao trong một dự án thật"
+ },
+ "a6ba1e8bf592": {
+  "en": "Step 2: Let Git count the rest",
+  "t": "Bước 2: Để Git đếm phần còn lại"
+ },
+ "a7c219577ae9": {
+  "en": "In a test repository with four merged pull requests, it printed this after each step:",
+  "t": "Trong một repository thử nghiệm với bốn pull request đã merge, nó in ra thế này sau mỗi bước:"
+ },
+ "a88eaf0ca134": {
+  "en": "<strong>Show the version in the app.</strong> When someone reports a problem, the number leads you to the exact merge.",
+  "t": "<strong>Hiển thị phiên bản trong ứng dụng.</strong> Khi ai đó báo một vấn đề, con số dẫn bạn đến đúng lần merge đó."
+ },
+ "b1ec854b65b5": {
+  "en": "Pull request 3 merged, and it sets <code>VERSION</code> to 1.5",
+  "t": "Pull request 3 được merge, và nó đặt <code>VERSION</code> thành 1.5"
+ },
+ "bbd80cf7e2de": {
+  "en": "Build",
+  "t": "Bản build"
+ },
+ "bcc5a71727ca": {
+  "en": "Step 4: Use it in the build",
+  "t": "Bước 4: Dùng nó trong build"
+ },
+ "ca3f5084ba03": {
+  "en": "The build writes the full version into the app, and that change stays in the build. If someone commits <code>1.4.3</code> to the file, the script stops with this message:",
+  "t": "Build ghi phiên bản đầy đủ vào ứng dụng, và thay đổi đó ở lại trong bản build. Nếu ai đó commit <code>1.4.3</code> vào tệp, script sẽ dừng lại với thông báo này:"
+ },
+ "d19fbd09d565": {
+  "en": "Change it when a release means something to your users. That is a decision, so a person makes it, in a pull request like any other.",
+  "t": "Hãy đổi nó khi một bản phát hành có ý nghĩa gì đó với người dùng của bạn. Đó là một quyết định, nên con người đưa ra nó, trong một pull request như mọi pull request khác."
+ },
+ "d35f857c3742": {
+  "en": "GitHub downloads only the latest commit by default, and then there is nothing to count. Ask for the full history:",
+  "t": "Mặc định GitHub chỉ tải về commit mới nhất, và khi đó chẳng có gì để đếm. Hãy yêu cầu toàn bộ lịch sử:"
+ },
+ "e3f6f42d5afe": {
+  "en": "Most version numbers are typed by a person who is only adding one to the last. Git already knows that number. Keep the part that is a decision, and let the build do the arithmetic.",
+  "t": "Hầu hết số phiên bản được gõ bởi một người chỉ đang cộng một vào số trước đó. Git đã biết con số ấy rồi. Hãy giữ lại phần là quyết định, và để build làm phép tính."
+ },
+ "e494f175fadf": {
+  "en": "<strong>It needs a clean main branch.</strong> Merge with merge commits or squash merges. If you push ten small commits straight to main, they count as ten.",
+  "t": "<strong>Nó cần một nhánh chính sạch.</strong> Hãy merge bằng merge commit hoặc squash merge. Nếu bạn push thẳng mười commit nhỏ lên main, chúng được tính là mười."
+ },
+ "e9f114211554": {
+  "en": "Step 1: Write the first two numbers",
+  "t": "Bước 1: Viết hai số đầu"
+ },
+ "eb70d2bebb29": {
+  "en": "<strong>It says nothing about what changed.</strong> Version 1.4.7 may be a spelling fix or a new screen. If other developers rely on your version numbers to know what is safe to update, use Option A.",
+  "t": "<strong>Nó không nói gì về những thay đổi.</strong> Phiên bản 1.4.7 có thể là một bản sửa chính tả hoặc một màn hình mới. Nếu các lập trình viên khác dựa vào số phiên bản của bạn để biết cập nhật nào an toàn, hãy dùng Phương án A."
+ },
+ "eb7baf442ab2": {
+  "en": "Write the first two numbers by hand and let Git work out the third.",
+  "t": "Viết tay hai số đầu và để Git tính ra số thứ ba."
+ },
+ "ec5bfd02f13b": {
+  "en": "<strong>Option A: A release tool.</strong> Tools such as <a href=\"https://github.com/semantic-release/semantic-release\">semantic-release</a> read your commit messages and decide whether the next version is a fix, a feature or a breaking change. They also write release notes. This is a good choice for a library that other people depend on. In return, everyone has to write commit messages in a fixed format, and that includes your AI agents.",
+  "t": "<strong>Phương án A: Một công cụ phát hành.</strong> Những công cụ như <a href=\"https://github.com/semantic-release/semantic-release\">semantic-release</a> đọc các thông điệp commit của bạn và quyết định phiên bản tiếp theo là một bản sửa lỗi, một tính năng hay một thay đổi phá vỡ tương thích. Chúng còn viết ghi chú phát hành. Đây là lựa chọn tốt cho một thư viện mà người khác phụ thuộc vào. Đổi lại, ai cũng phải viết thông điệp commit theo một định dạng cố định, kể cả các tác nhân AI của bạn."
+ },
+ "eccef3307ce4": {
+  "en": "Version numbers are one of several lines that agents fight over. I wrote about the others in <a href=\"../build-a-merge-friendly-repo-for-ai-agents/\">building a merge-friendly repo for AI agents</a>. If you want help setting this up for your team, <a href=\"https://www.wizarddeosolutions.com/\">get in touch</a>.",
+  "t": "Số phiên bản là một trong nhiều dòng mà các tác nhân tranh giành nhau. Tôi đã viết về những dòng khác trong bài <a href=\"../build-a-merge-friendly-repo-for-ai-agents/\">xây dựng repo dễ merge cho tác nhân AI</a>. Nếu bạn muốn được giúp thiết lập điều này cho nhóm của mình, <a href=\"https://www.wizarddeosolutions.com/\">hãy liên hệ với tôi</a>."
+ },
+ "ee0973a82744": {
+  "en": "Two pull requests are open. Both change the version from 1.4.2 to 1.4.3, because both are the next release. You merge the first one, and the second one now has a conflict on a line that has nothing to do with its work. With AI agents opening several pull requests a day, this stops being a small annoyance.",
+  "t": "Có hai pull request đang mở. Cả hai đều đổi phiên bản từ 1.4.2 thành 1.4.3, vì cái nào cũng là bản phát hành tiếp theo. Bạn merge cái đầu tiên, và cái thứ hai giờ bị xung đột ở một dòng chẳng liên quan gì đến công việc của nó. Khi các tác nhân AI mở vài pull request mỗi ngày, đây không còn là chuyện phiền nhỏ nữa."
+ },
+ "ee6885dff891": {
+  "en": "Create a file called <code>VERSION</code> in your repository with one line in it:",
+  "t": "Tạo một tệp tên là <code>VERSION</code> trong repository của bạn với một dòng bên trong:"
+ },
+ "fb0a975b97ad": {
+  "en": "The important part is <code>--first-parent</code>. It tells Git to follow the main branch only, so a pull request counts as one, however many commits it has inside.",
+  "t": "Phần quan trọng là <code>--first-parent</code>. Nó bảo Git chỉ đi theo nhánh chính, nên một pull request được tính là một, dù bên trong nó có bao nhiêu commit."
+ }
+}

@@ -1,0 +1,134 @@
+{
+ "0f167bd47935": {
+  "en": "Step 1: Write the worker",
+  "t": "ขั้นตอนที่ 1: เขียนตัวทำงาน"
+ },
+ "144f938e55b5": {
+  "en": "With the worker from Step 1:",
+  "t": "กับตัวทำงานจากขั้นตอนที่ 1:"
+ },
+ "16ccbfbc7b43": {
+  "en": "When Your Website Shows Yesterday's Version: Building a Deploy Rehearsal · Blog",
+  "t": "เมื่อเว็บไซต์ของคุณแสดงเวอร์ชันของเมื่อวาน: สร้างการซ้อม deploy · บล็อก"
+ },
+ "178579391c06": {
+  "en": "<strong>A service worker.</strong> This is the script that lets a website be installed and open without a signal. It sits between the page and the network, and it decides which copy to hand over. If it answers with its saved copy first, a visitor can keep getting an old version for as long as that copy exists.",
+  "t": "<strong>service worker</strong> นี่คือสคริปต์ที่ทำให้เว็บไซต์ติดตั้งได้และเปิดได้โดยไม่มีสัญญาณ มันอยู่ระหว่างหน้าเว็บกับเครือข่าย และตัดสินว่าจะส่งสำเนาไหนให้ ถ้ามันตอบด้วยสำเนาที่บันทึกไว้ก่อน ผู้เข้าชมอาจได้เวอร์ชันเก่าต่อไปเรื่อยๆ ตราบใดที่สำเนานั้นยังอยู่"
+ },
+ "1e018cff3c8e": {
+  "en": "<strong>Option A: No service worker.</strong> If nobody needs your site offline, this is the best answer. Old files last as long as the server allows, and no longer.",
+  "t": "<strong>ทางเลือก A: ไม่มี service worker</strong> ถ้าไม่มีใครต้องใช้เว็บไซต์ของคุณแบบออฟไลน์ นี่คือคำตอบที่ดีที่สุด ไฟล์เก่าอยู่ได้นานเท่าที่เซิร์ฟเวอร์อนุญาต และไม่นานกว่านั้น"
+ },
+ "23ab1af8b2dc": {
+  "en": "You fixed the price, deployed the site and checked it yourself. An hour later a customer sends a screenshot with the old price. You ask them to refresh. It works for them, and you have learned nothing about the next hundred visitors.",
+  "t": "คุณแก้ราคา deploy เว็บไซต์ แล้วตรวจด้วยตัวเอง หนึ่งชั่วโมงต่อมาลูกค้าส่งภาพหน้าจอที่ยังเป็นราคาเก่ามา คุณขอให้เขารีเฟรช สำหรับเขามันใช้ได้แล้ว แต่คุณไม่ได้รู้อะไรเลยเกี่ยวกับผู้เข้าชมอีกร้อยคนถัดไป"
+ },
+ "28606cf54a6b": {
+  "en": "There are two places to look.",
+  "t": "มีสองที่ให้ดู"
+ },
+ "37208965d0f0": {
+  "en": "Serve files with a changing name saved copy first, because those can’t be out of date.",
+  "t": "ส่งไฟล์ที่ชื่อเปลี่ยนไปเรื่อยๆ แบบสำเนาที่บันทึกไว้ก่อน เพราะไฟล์เหล่านั้นไม่มีทางล้าสมัย"
+ },
+ "3d15628155cb": {
+  "en": "Step 3: Run it, then break it",
+  "t": "ขั้นตอนที่ 3: รัน แล้วทำให้มันพัง"
+ },
+ "3ebd48b0f61a": {
+  "en": "<strong>Option C: Network first.</strong> The worker asks the network, saves the answer, and uses the saved copy only when there is no signal. Each visit costs a short question to the server.",
+  "t": "<strong>ทางเลือก C: เครือข่ายก่อน</strong> ตัวทำงานถามเครือข่าย บันทึกคำตอบ และใช้สำเนาที่บันทึกไว้เฉพาะตอนที่ไม่มีสัญญาณ การเข้าชมแต่ละครั้งแลกกับคำถามสั้นๆ ไปยังเซิร์ฟเวอร์"
+ },
+ "5f302c8ffc40": {
+  "en": "This article shows two things: a small offline worker that prefers the new version, and a script that rehearses a deploy in a real browser, so you know what a returning visitor sees.",
+  "t": "บทความนี้แสดงสองเรื่อง: ตัวทำงานออฟไลน์เล็กๆ ที่เลือกเวอร์ชันใหม่ก่อน และสคริปต์ที่ซ้อม deploy ในเบราว์เซอร์จริง คุณจึงรู้ว่าผู้เข้าชมที่กลับมาเห็นอะไร"
+ },
+ "60a9a2ddbc64": {
+  "en": "The page of the example shows <code>Build 1</code>, and its script marks the page with a <code>1</code>. The rehearsal copies the site, serves it like GitHub Pages does, visits it, changes both files and visits again. Save it as <code>tools/check-deploy.mjs</code>:",
+  "t": "หน้าของตัวอย่างแสดง <code>Build 1</code> และสคริปต์ของมันทำเครื่องหมายหน้าด้วย <code>1</code> การซ้อมจะคัดลอกเว็บไซต์ ให้บริการเหมือนที่ GitHub Pages ทำ เข้าชม เปลี่ยนทั้งสองไฟล์ แล้วเข้าชมอีกครั้ง บันทึกเป็น <code>tools/check-deploy.mjs</code>:"
+ },
+ "6a04a12f48fe": {
+  "en": "The part that is easy to miss is <code>cache: 'no-cache'</code>. It doesn’t mean “don’t save”. It means “ask the server whether my copy is still good”. Without it, <code>fetch</code> may be answered by the browser’s own ten-minute copy, and your network first worker hands out an old file with full confidence.",
+  "t": "ส่วนที่มองข้ามได้ง่ายคือ <code>cache: 'no-cache'</code> มันไม่ได้แปลว่า “อย่าบันทึก” แต่แปลว่า “ถามเซิร์ฟเวอร์ว่าสำเนาของฉันยังใช้ได้ไหม” ถ้าไม่มีมัน <code>fetch</code> อาจได้คำตอบจากสำเนาสิบนาทีของเบราว์เซอร์เอง แล้วตัวทำงานแบบเครือข่ายก่อนของคุณก็จะส่งไฟล์เก่าออกไปอย่างมั่นใจเต็มที่"
+ },
+ "6c4f19089012": {
+  "en": "A worker that answers with its saved copy first failed the same two checks. The script ends with an error in both cases, so your CI can stop the deploy.",
+  "t": "ตัวทำงานที่ตอบด้วยสำเนาที่บันทึกไว้ก่อนก็ไม่ผ่านการตรวจสองข้อเดียวกัน สคริปต์จบด้วยข้อผิดพลาดในทั้งสองกรณี CI ของคุณจึงหยุด deploy ได้"
+ },
+ "72a1d1f0da32": {
+  "en": "Prove that returning visitors get the new version, before they tell you that they don't.",
+  "t": "พิสูจน์ว่าผู้เข้าชมที่กลับมาได้เวอร์ชันใหม่ ก่อนที่พวกเขาจะบอกคุณว่าไม่ได้"
+ },
+ "8109fb061bfb": {
+  "en": "An AI assistant that is asked to “make it load faster” may well suggest saved copies first. My fishing game’s <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/blob/main/CLAUDE.md\">rules file</a> has a section for this, “Fresh after every deploy”. It says that a file may be served saved copy first only if its name changes with every build, and that the rehearsal must run after anyone touches the worker.",
+  "t": "ผู้ช่วย AI ที่ถูกขอให้ “ทำให้โหลดเร็วขึ้น” อาจเสนอให้ใช้สำเนาที่บันทึกไว้ก่อน <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/blob/main/CLAUDE.md\">ไฟล์กฎ</a>ของเกมตกปลาของผมมีหัวข้อสำหรับเรื่องนี้คือ “สดใหม่หลังทุก deploy” มันบอกว่าไฟล์จะส่งแบบสำเนาที่บันทึกไว้ก่อนได้ก็ต่อเมื่อชื่อของมันเปลี่ยนทุก build และต้องรันการซ้อมหลังจากใครก็ตามแตะตัวทำงาน"
+ },
+ "89da31f460f0": {
+  "en": "<strong>The browser’s own copy.</strong> A server tells the browser how long it may keep each file. GitHub Pages, for example, says ten minutes. During that time, the browser may not even ask.",
+  "t": "<strong>สำเนาของเบราว์เซอร์เอง</strong> เซิร์ฟเวอร์บอกเบราว์เซอร์ว่าเก็บแต่ละไฟล์ไว้ได้นานแค่ไหน ตัวอย่างเช่น GitHub Pages บอกว่าสิบนาที ระหว่างนั้นเบราว์เซอร์อาจไม่ถามเลยด้วยซ้ำ"
+ },
+ "a4c678c92c18": {
+  "en": "A check that has never failed proves little, so break the worker on purpose. In a test, taking out <code>{ cache: 'no-cache' }</code> gave this:",
+  "t": "การตรวจที่ไม่เคยล้มเหลวพิสูจน์อะไรได้น้อย ดังนั้นตั้งใจทำให้ตัวทำงานพัง ในการทดสอบ การเอา <code>{ cache: 'no-cache' }</code> ออกให้ผลแบบนี้:"
+ },
+ "a5ea0d90b31a": {
+  "en": "This is <code>site/sw.js</code> for a small example site with a page and a script:",
+  "t": "นี่คือ <code>site/sw.js</code> สำหรับเว็บไซต์ตัวอย่างเล็กๆ ที่มีหนึ่งหน้าและหนึ่งสคริปต์:"
+ },
+ "aafac2b2dd59": {
+  "en": "If your visitors keep seeing old versions and nobody can say why, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can find out where they come from.",
+  "t": "ถ้าผู้เข้าชมของคุณยังเห็นเวอร์ชันเก่าอยู่เรื่อยและไม่มีใครบอกได้ว่าทำไม <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> หาได้ว่ามันมาจากไหน"
+ },
+ "afaeaaf1fe2e": {
+  "en": "For a Godot game, <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Test-GodotWebDeploy\">Test-GodotWebDeploy</a> does this rehearsal for the exported game.",
+  "t": "สำหรับเกม Godot มี <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Test-GodotWebDeploy\">Test-GodotWebDeploy</a> ที่ทำการซ้อมนี้ให้กับเกมที่ส่งออกแล้ว"
+ },
+ "b2bb07405854": {
+  "en": "<strong>A slow connection waits.</strong> This worker has no time limit. My own sites give up after four seconds and show the saved copy.",
+  "t": "<strong>การเชื่อมต่อที่ช้าต้องรอ</strong> ตัวทำงานนี้ไม่มีขีดจำกัดเวลา เว็บไซต์ของผมเองเลิกรอหลังสี่วินาทีแล้วแสดงสำเนาที่บันทึกไว้"
+ },
+ "bb3c4dcf9faa": {
+  "en": "Add the four-second limit, and then a check that a very slow server still opens the page.",
+  "t": "เพิ่มขีดจำกัดสี่วินาที แล้วเพิ่มการตรวจว่าเซิร์ฟเวอร์ที่ช้ามากยังเปิดหน้าได้"
+ },
+ "be4a4d80bcdc": {
+  "en": "<strong>It doesn’t check your host’s own cache.</strong> A content network in front of your site can hold an old copy too.",
+  "t": "<strong>มันไม่ตรวจแคชของผู้ให้บริการโฮสต์</strong> เครือข่ายส่งเนื้อหาที่อยู่หน้าเว็บไซต์ของคุณก็เก็บสำเนาเก่าไว้ได้เช่นกัน"
+ },
+ "cb26f914f9e0": {
+  "en": "<strong>It can’t help visitors who already have a bad worker.</strong> They need at least one more visit before the new worker takes over.",
+  "t": "<strong>มันช่วยผู้เข้าชมที่มีตัวทำงานที่ไม่ดีอยู่แล้วไม่ได้</strong> พวกเขาต้องเข้าชมอีกอย่างน้อยหนึ่งครั้งก่อนที่ตัวทำงานใหม่จะเข้ามาแทน"
+ },
+ "da2c7b3987cd": {
+  "en": "<strong>Option B: Saved copy first.</strong> It is fast, and it is the usual advice for files whose name changes with every build, such as <code>app.3f9a1c.js</code>. For pages and for files that keep their name, it serves yesterday’s version.",
+  "t": "<strong>ทางเลือก B: สำเนาที่บันทึกไว้ก่อน</strong> มันเร็ว และเป็นคำแนะนำปกติสำหรับไฟล์ที่ชื่อเปลี่ยนทุก build เช่น <code>app.3f9a1c.js</code> แต่สำหรับหน้าเว็บและไฟล์ที่ใช้ชื่อเดิม มันจะส่งเวอร์ชันของเมื่อวาน"
+ },
+ "e0ab8d18a5d7": {
+  "en": "Where the old version comes from",
+  "t": "เวอร์ชันเก่ามาจากไหน"
+ },
+ "e4e6df2cbaff": {
+  "en": "“Try refreshing” is a support answer, and it reaches only the people who complain. A rehearsal takes seconds, and it asks the question that matters: what does someone see who was here yesterday?",
+  "t": "“ลองรีเฟรชดู” เป็นคำตอบของฝ่ายซัพพอร์ต และมันไปถึงแค่คนที่บ่นเข้ามา การซ้อมใช้เวลาไม่กี่วินาที และถามคำถามที่สำคัญ: คนที่เคยมาที่นี่เมื่อวานเห็นอะไร?"
+ },
+ "e8051eaf6169": {
+  "en": "Step 4: Write the rule down",
+  "t": "ขั้นตอนที่ 4: จดกฎไว้"
+ },
+ "eaecf8acf569": {
+  "en": "I use Option C for pages and for every file that keeps its name.",
+  "t": "ผมใช้ทางเลือก C สำหรับหน้าเว็บและทุกไฟล์ที่ใช้ชื่อเดิม"
+ },
+ "edf8b25933b2": {
+  "en": "<strong>It tests one browser.</strong> Playwright can also run Firefox and WebKit, and it is worth trying the ones your visitors use.",
+  "t": "<strong>มันทดสอบเบราว์เซอร์เดียว</strong> Playwright รัน Firefox และ WebKit ได้ด้วย และคุ้มค่าที่จะลองตัวที่ผู้เข้าชมของคุณใช้"
+ },
+ "f6cab8a5738e": {
+  "en": "It needs <a href=\"https://playwright.dev/\">Playwright</a>: <code>npm install --save-dev playwright</code>, then <code>npx playwright install chromium</code>. For your own site, change the two <code>deploy</code> lines and what <code>visit</code> reads from the page.",
+  "t": "มันต้องใช้ <a href=\"https://playwright.dev/\">Playwright</a>: <code>npm install --save-dev playwright</code> แล้วตามด้วย <code>npx playwright install chromium</code> สำหรับเว็บไซต์ของคุณเอง ให้เปลี่ยนสองบรรทัดที่มี <code>deploy</code> และสิ่งที่ <code>visit</code> อ่านจากหน้าเว็บ"
+ },
+ "f7f953101067": {
+  "en": "Step 2: Rehearse a deploy",
+  "t": "ขั้นตอนที่ 2: ซ้อม deploy"
+ }
+}

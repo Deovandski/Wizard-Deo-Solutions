@@ -1,0 +1,146 @@
+{
+ "095acd7ea3d2": {
+  "en": "Then fix the value and run it again:",
+  "t": "Depois corrija o valor e execute de novo:"
+ },
+ "1124f9fd08e0": {
+  "en": "Option C: Let the build check it",
+  "t": "Opção C: Deixar o build verificar"
+ },
+ "14d7539a664e": {
+  "en": "Step 5: Break it on purpose",
+  "t": "Passo 5: Quebre de propósito"
+ },
+ "1d85ae8997af": {
+  "en": "The exception matters. Without one, somebody will switch the whole check off the first time a real exception comes up.",
+  "t": "A exceção importa. Sem ela, alguém vai desligar a verificação inteira na primeira vez que aparecer uma exceção de verdade."
+ },
+ "1ef8b454ca6f": {
+  "en": "<strong>Warn first.</strong> For an old project with hundreds of problems, print a warning at first, fix them in batches, and only then make it fail.",
+  "t": "<strong>Avise primeiro.</strong> Em um projeto antigo com centenas de problemas, comece mostrando um aviso, corrija em lotes e só então faça a verificação falhar."
+ },
+ "20f0b8334ded": {
+  "en": "You wrote the rules down. Your AI assistant reads them at the start of every task. Three weeks later you open your own website and find four different text sizes for the same kind of paragraph, because one rule out of two hundred was missed on a busy day.",
+  "t": "Você escreveu as regras. O seu assistente de IA as lê no início de cada tarefa. Três semanas depois, você abre o seu próprio site e encontra quatro tamanhos de texto diferentes para o mesmo tipo de parágrafo, porque uma regra entre duzentas passou batida em um dia corrido."
+ },
+ "297ca3e16d52": {
+  "en": "In <code>package.json</code>, a script named <code>prebuild</code> runs by itself every time you run <code>npm run build</code>:",
+  "t": "No <code>package.json</code>, um script chamado <code>prebuild</code> roda sozinho toda vez que você executa <code>npm run build</code>:"
+ },
+ "311bea620e1e": {
+  "en": "I still write rules down, because the reason behind a rule can’t be put in a script. For the few that keep getting broken, a small check does what a stronger sentence can’t. Every time you correct your AI for the same thing twice, ask whether the build could have done it.",
+  "t": "Eu ainda escrevo regras, porque o motivo por trás de uma regra não cabe em um script. Para as poucas que continuam sendo quebradas, uma pequena verificação faz o que uma frase mais forte não consegue. Toda vez que você corrigir a sua IA pela mesma coisa duas vezes, pergunte se o build poderia ter feito isso."
+ },
+ "3f5e1976959a": {
+  "en": "A build check is a small script that looks for the broken rule and stops with an error. It never gets tired, and it reads every file every time. It also tells the AI exactly what to fix, so the AI usually repairs its own mistake before you see it.",
+  "t": "Uma verificação de build é um pequeno script que procura a regra quebrada e para com um erro. Ele nunca se cansa e lê todos os arquivos todas as vezes. Também diz à IA exatamente o que corrigir, então a IA costuma consertar o próprio erro antes que você o veja."
+ },
+ "4be24916edfb": {
+  "en": "When Your AI Ignores the Rules: Backing CLAUDE.md with Build Checks · Blog",
+  "t": "Quando a sua IA ignora as regras: reforçando o CLAUDE.md com verificações no build · Blog"
+ },
+ "4f4c88458f94": {
+  "en": "This is a simpler version of the script on my site, which only looks at certain kinds of text. Save it as <code>scripts/check-text-sizes.mjs</code>. It needs Node.js 20 or later and nothing else.",
+  "t": "Esta é uma versão mais simples do script do meu site, que só olha certos tipos de texto. Salve como <code>scripts/check-text-sizes.mjs</code>. Precisa do Node.js 20 ou mais recente e de mais nada."
+ },
+ "596089e0bab2": {
+  "en": "A rule in a document is a request. A failed build is a rule.",
+  "t": "Uma regra em um documento é um pedido. Um build que falha é uma regra."
+ },
+ "5ab74f20df8b": {
+  "en": "Step 4: Run it before every build",
+  "t": "Passo 4: Execute antes de cada build"
+ },
+ "64e2b9281b9f": {
+  "en": "<strong>Option B: Review every change by hand.</strong> You should review what matters. A person reading their tenth change of the day will not notice that a font size is 19 pixels instead of 17, and that is a poor use of the person anyway.",
+  "t": "<strong>Opção B: Revisar cada mudança à mão.</strong> Você deve revisar o que importa. Uma pessoa lendo a décima mudança do dia não vai notar que uma fonte tem 19 pixels em vez de 17, e de todo jeito isso é um mau uso dessa pessoa."
+ },
+ "6c33d8c42a53": {
+  "en": "<strong>Remove checks too.</strong> If a check only ever finds false alarms, delete it. People and agents both learn to ignore noise.",
+  "t": "<strong>Remova verificações também.</strong> Se uma verificação só encontra alarmes falsos, apague. Pessoas e agentes aprendem igualmente a ignorar ruído."
+ },
+ "799038130d35": {
+  "en": "Not every rule can be checked. “Write clearly” can’t. These can:",
+  "t": "Nem toda regra pode ser verificada. “Escreva com clareza” não pode. Estas podem:"
+ },
+ "838bb9030431": {
+  "en": "Step 3: Write the check",
+  "t": "Passo 3: Escreva a verificação"
+ },
+ "8623a6eee559": {
+  "en": "When Your AI Ignores the Rules: Backing CLAUDE.md with Build Checks",
+  "t": "Quando a sua IA ignora as regras: reforçando o CLAUDE.md com verificações no build"
+ },
+ "875f3843f75d": {
+  "en": "This article shows how to turn a written rule into a check that stops the build. The examples come from <a href=\"https://github.com/Deovandski/Deovandski\">deovandski.com</a>, my personal website, where Claude does most of the coding.",
+  "t": "Este artigo mostra como transformar uma regra escrita em uma verificação que para o build. Os exemplos vêm do <a href=\"https://github.com/Deovandski/Deovandski\">deovandski.com</a>, meu site pessoal, onde o Claude faz a maior parte da programação."
+ },
+ "88788bec06d6": {
+  "en": "Two places that must agree, such as a link that must have a link back.",
+  "t": "Dois lugares que precisam concordar, como um link que precisa ter um link de volta."
+ },
+ "957069fa7a4c": {
+  "en": "AI coding agents miss written rules. See how to pick the rules worth enforcing, turn one into a small script, and stop the build when it is broken.",
+  "t": "Agentes de IA que programam deixam passar regras escritas. Veja como escolher as regras que vale a pena impor, transformar uma delas em um pequeno script e parar o build quando ela for quebrada."
+ },
+ "9fe001181cab": {
+  "en": "Start with a rule that has already been broken once. On my site, the opening text of one page came out bigger than the same text on the others. I asked for a rule to stop that from happening again. The rule and its check went in together.",
+  "t": "Comece com uma regra que já foi quebrada uma vez. No meu site, o texto de abertura de uma página saiu maior do que o mesmo texto nas outras. Pedi uma regra para impedir que isso acontecesse de novo. A regra e a verificação dela entraram juntas."
+ },
+ "a6ba53243b28": {
+  "en": "If you have a project whose rules exist only in your head, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you write them down and enforce the ones that matter.",
+  "t": "Se você tem um projeto cujas regras só existem na sua cabeça, a <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> pode ajudar você a escrevê-las e a impor as que importam."
+ },
+ "b02130239963": {
+  "en": "Something that must exist, such as a description on every page.",
+  "t": "Algo que precisa existir, como uma descrição em cada página."
+ },
+ "b4261de9630c": {
+  "en": "Keep the written rule short, and name the script that checks it:",
+  "t": "Mantenha a regra escrita curta e cite o script que a verifica:"
+ },
+ "ba20c9cf0168": {
+  "en": "Three things make a check useful: it names the file and line, it says what to do instead, and it points to the written rule. An AI agent that reads this message has everything it needs to fix the problem.",
+  "t": "Três coisas tornam uma verificação útil: ela informa o arquivo e a linha, diz o que fazer no lugar e aponta para a regra escrita. Um agente de IA que lê essa mensagem tem tudo de que precisa para resolver o problema."
+ },
+ "bf850787ee66": {
+  "en": "If your site is built by GitHub Actions, it now runs there too, because the workflow uses the same command.",
+  "t": "Se o seu site é construído pelo GitHub Actions, agora ela roda lá também, porque o workflow usa o mesmo comando."
+ },
+ "c54db224544e": {
+  "en": "Step 1: Pick the right rules",
+  "t": "Passo 1: Escolha as regras certas"
+ },
+ "cdf924eac2a6": {
+  "en": "<strong>Run it sooner.</strong> Many coding agents can run a script right after they edit a file, so the mistake is caught within seconds.",
+  "t": "<strong>Execute mais cedo.</strong> Muitos agentes de programação podem rodar um script logo depois de editar um arquivo, então o erro é pego em segundos."
+ },
+ "d65003b08890": {
+  "en": "<strong>Option A: Write the rule more firmly.</strong> Capital letters and “never” help a little. They also make the file longer, and a longer file gives every other rule less attention.",
+  "t": "<strong>Opção A: Escrever a regra com mais firmeza.</strong> Letras maiúsculas e “nunca” ajudam um pouco. Também deixam o arquivo mais longo, e um arquivo mais longo dá menos atenção a todas as outras regras."
+ },
+ "d9704ccd12fd": {
+  "en": "A second example",
+  "t": "Um segundo exemplo"
+ },
+ "e8cb5aace488": {
+  "en": "Step 2: Write the rule in one place",
+  "t": "Passo 2: Escreva a regra em um só lugar"
+ },
+ "f15cb90ef793": {
+  "en": "A value that must come from a fixed list, such as a text size or a colour.",
+  "t": "Um valor que precisa vir de uma lista fixa, como um tamanho de texto ou uma cor."
+ },
+ "f71f30a9e7a1": {
+  "en": "Something that must never appear, such as a password or a direct download link.",
+  "t": "Algo que nunca pode aparecer, como uma senha ou um link de download direto."
+ },
+ "f8992282b9fc": {
+  "en": "A check that has never failed may not work at all. Add a bad value, run the build, and read the message:",
+  "t": "Uma verificação que nunca falhou pode nem estar funcionando. Coloque um valor errado, execute o build e leia a mensagem:"
+ },
+ "ff1c540d77dd": {
+  "en": "My site has many tabs that link to each other, and I wanted every link to go both ways. As a written rule, that is easy to forget, because the missing half is on a page you are not looking at. The build now reads the list of links and stops when one has no link back. When the AI adds one side, the build asks for the other.",
+  "t": "Meu site tem muitas abas que apontam umas para as outras, e eu queria que todo link fosse nos dois sentidos. Como regra escrita, é fácil esquecer, porque a metade que falta está em uma página que você não está olhando. Agora o build lê a lista de links e para quando um deles não tem link de volta. Quando a IA adiciona um lado, o build pede o outro."
+ }
+}

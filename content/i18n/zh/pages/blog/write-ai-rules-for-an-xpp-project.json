@@ -1,0 +1,146 @@
+{
+ "002df801cc59": {
+  "en": "An assistant follows a rule better when you can defend it, and so does a team. These come from Microsoft:",
+  "t": "当你能说清一条规则的理由时，助手会遵守得更好，团队也一样。下面这些来自 Microsoft："
+ },
+ "02f7d36bcc08": {
+  "en": "The class name has the prefix, <code>next</code> comes first and outside the <code>if</code>, and the message is a label. If the answer you get misses one of those, make that rule shorter or more specific, and ask again.",
+  "t": "类名带有前缀，<code>next</code> 排在最前面，并且在 <code>if</code> 之外，消息则是一个标签。如果你得到的回答漏了其中一项，就把那条规则写得更短或更具体，再问一次。"
+ },
+ "069e2f087db3": {
+  "en": "The <a href=\"https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/extensibility/naming-guidelines-extensions\">naming guidelines</a> ask for a prefix in every element name, so two solutions never use the same one.",
+  "t": "<a href=\"https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/extensibility/naming-guidelines-extensions\">命名准则</a>要求每个元素名称都带前缀，这样两个解决方案就绝不会用到同一个名称。"
+ },
+ "0949c0d3a7fd": {
+  "en": "One text file that gives your AI assistant the conventions a new developer would learn in their first month.",
+  "t": "一个文本文件，把新开发人员头一个月会学到的惯例交给你的 AI 助手。"
+ },
+ "145e96a34a46": {
+  "en": "<strong>Date the version line.</strong> Update it with each release, because the compiler changes too.",
+  "t": "<strong>给版本那一行注明日期。</strong>每次发布都更新它，因为编译器也在变。"
+ },
+ "15dbf53b8aea": {
+  "en": "Ask for something small and compare. This is what a request to “require the customer requisition on a sales order” should look like under these rules:",
+  "t": "提出一个小要求，然后作比较。在这些规则之下，“要求销售订单必须填写客户申请单号”的请求，结果应该是这样："
+ },
+ "19c8f8095d49": {
+  "en": "Step 2: Copy these rules and change the names",
+  "t": "第 2 步：复制这些规则并修改名称"
+ },
+ "19f9d14e630a": {
+  "en": "The <a href=\"https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/extensibility/method-wrapping-coc\">Chain of Command rules</a> say that a wrapper must always call <code>next</code>, unless the method is marked as replaceable, and where that call may sit.",
+  "t": "<a href=\"https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/extensibility/method-wrapping-coc\">命令链规则</a>写明，包装方法必须始终调用 <code>next</code>，除非该方法被标记为可替换，还规定了这个调用可以放在哪里。"
+ },
+ "24e5d7e2f140": {
+  "en": "GitHub Copilot reads <code>.github/copilot-instructions.md</code>. Claude Code reads <code>CLAUDE.md</code>. Several other tools read <code>AGENTS.md</code>. If your team uses more than one, keep the rules in one file and have the others point to it.",
+  "t": "GitHub Copilot 读取 <code>.github/copilot-instructions.md</code>。Claude Code 读取 <code>CLAUDE.md</code>。其他好几种工具读取 <code>AGENTS.md</code>。如果你的团队使用不止一种，就把规则放在一个文件里，让其他文件指向它。"
+ },
+ "2a1c22495324": {
+  "en": "Replace <code>WDS</code>, <code>WDSCore</code> and the version with your own.",
+  "t": "把 <code>WDS</code>、<code>WDSCore</code> 和版本换成你自己的。"
+ },
+ "3afc11aab308": {
+  "en": "What you may already have",
+  "t": "你可能已经有的东西"
+ },
+ "40018338cd8c": {
+  "en": "<strong>Turn repeat mistakes into checks.</strong> When you correct the same thing twice, write a best practice rule for it.",
+  "t": "<strong>把重复的错误变成检查。</strong>当你第二次纠正同一件事时，就为它写一条最佳做法规则。"
+ },
+ "447f13aaddf7": {
+  "en": "Option C: A rules file",
+  "t": "方案 C：规则文件"
+ },
+ "47f3e941e4d2": {
+  "en": "You ask an AI assistant to add a check to a sales order. The code comes back in seconds, and it reads well. Then you look closer. The extension class has no prefix, the message is typed straight into the code, and a field name does not exist. A new developer on your team would have asked about these. The assistant did not ask, because nothing told it that your project has rules.",
+  "t": "你请 AI 助手给销售订单加一项检查。代码几秒钟就来了，读起来也不错。然后你再仔细看。扩展类没有前缀，消息直接写死在代码里，还有一个字段名并不存在。换作团队里的新开发人员，早就来问这些了。助手没有问，因为没有任何东西告诉它，你的项目有规则。"
+ },
+ "5dc265970bb2": {
+  "en": "<a href=\"https://stoneridgesoftware.com/chain-of-command-vs-posthandlerfor-in-d365-finance-operations-ssrs-reports/\">Chain of Command before an event handler</a>, because a post event handler is more fragile.",
+  "t": "<a href=\"https://stoneridgesoftware.com/chain-of-command-vs-posthandlerfor-in-d365-finance-operations-ssrs-reports/\">优先使用命令链，而不是事件处理程序</a>，因为后置事件处理程序更脆弱。"
+ },
+ "5f94095ec74c": {
+  "en": "<a href=\"https://stoneridgesoftware.com/troubleshooting-data-entity-errors-d365-finance-operations/\">A full model build</a>, because it clears data entity errors that a project build leaves behind.",
+  "t": "<a href=\"https://stoneridgesoftware.com/troubleshooting-data-entity-errors-d365-finance-operations/\">完整构建模型</a>，因为它能清除项目构建遗留下来的数据实体错误。"
+ },
+ "712c3e25667f": {
+  "en": "Step 1: Put the file where your tool reads it",
+  "t": "第 1 步：把文件放在你的工具会读的地方"
+ },
+ "720f331d62e4": {
+  "en": "<strong>Option A: The best practice checker.</strong> Keep using it. It runs with the compiler, and you can <a href=\"https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/dev-tools/author-best-practice-rules\">write your own rules for it in C#</a>. It works after the code is written, and it cannot know which of two correct designs your team prefers.",
+  "t": "<strong>方案 A：最佳做法检查器。</strong>请继续使用它。它随编译器一起运行，你还可以<a href=\"https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/dev-tools/author-best-practice-rules\">用 C# 为它编写自己的规则</a>。它在代码写完之后才起作用，而且无法知道在两种正确的设计之间，你的团队更喜欢哪一种。"
+ },
+ "7360f4d258aa": {
+  "en": "Write a rules file for AI assistants in a Dynamics 365 Finance & Operations project, with Chain of Command, naming, data access and build rules to copy.",
+  "t": "为 Dynamics 365 Finance & Operations 项目里的 AI 助手编写规则文件，附可以直接复制的命令链、命名、数据访问和构建规则。"
+ },
+ "7a86b108f904": {
+  "en": "Your environment may need more options, such as the path to your metadata.",
+  "t": "你的环境可能需要更多选项，比如元数据的路径。"
+ },
+ "824a17b05652": {
+  "en": "<a href=\"https://stoneridgesoftware.com/bypassing-xds-safely-in-d365-finance-operations-using-runas-for-cross-context-data-access/\">Working with a security policy instead of disabling it</a>, because one class can get the access it needs while the policy stays on for everyone.",
+  "t": "<a href=\"https://stoneridgesoftware.com/bypassing-xds-safely-in-d365-finance-operations-using-runas-for-cross-context-data-access/\">与安全策略配合，而不是禁用它</a>，因为可以让某一个类得到它需要的访问权限，同时策略对所有人仍然有效。"
+ },
+ "8310e8e91b40": {
+  "en": "A rules file covers what the other two leave out, which is your decisions. The one below follows Microsoft’s extensibility guidelines and the habits I have written about in my <a href=\"https://stoneridgesoftware.com/author/deovandskis/\">F&amp;O articles at Stoneridge Software</a>.",
+  "t": "规则文件涵盖的是另外两种方案漏掉的东西，也就是你们的决定。下面这份遵循 Microsoft 的可扩展性准则，以及我在 <a href=\"https://stoneridgesoftware.com/author/deovandskis/\">Stoneridge Software 的 F&amp;O 文章</a>里写过的习惯。"
+ },
+ "9b2472e42d02": {
+  "en": "<strong>Option B: A metadata server.</strong> Tools such as the community project <a href=\"https://github.com/dynamics365ninja/d365fo-mcp-server\">d365fo-mcp-server</a>, which is not a Microsoft product, let an assistant look up real tables, fields and methods. That solves the invented names. It does not tell the assistant how your team works.",
+  "t": "<strong>方案 B：元数据服务器。</strong>社区项目 <a href=\"https://github.com/dynamics365ninja/d365fo-mcp-server\">d365fo-mcp-server</a>（并非 Microsoft 产品）之类的工具，能让助手查找真实的表、字段和方法。这解决了凭空捏造的名称，但不会告诉助手你的团队是如何工作的。"
+ },
+ "a5cb065d043e": {
+  "en": "Step 5: Let the build have the last word",
+  "t": "第 5 步：让构建说了算"
+ },
+ "a6d0bb766324": {
+  "en": "Step 3: Know why each rule is there",
+  "t": "第 3 步：了解每条规则为什么存在"
+ },
+ "bb8b6c6a014a": {
+  "en": "Step 4: See what the rules should produce",
+  "t": "第 4 步：看看规则应该产生什么"
+ },
+ "c0e52c110936": {
+  "en": "When AI Doesn't Know Your X++ Project: Writing a Rules File for Finance & Operations · Blog",
+  "t": "当 AI 不了解你的 X++ 项目：为 Finance & Operations 编写规则文件 · 博客"
+ },
+ "c21b8a31370d": {
+  "en": "This article shows how to write those rules in one file that the assistant reads before it writes any X++.",
+  "t": "本文介绍如何把这些规则写进一个文件，让助手在编写任何 X++ 之前先读到。"
+ },
+ "c52f25b40c67": {
+  "en": "A rules file is text, and an assistant can still ignore a line. It also does not give the assistant access to your metadata, so the “look it up” rules only work when the source is in its workspace or it has a tool to search it. The X++ above has not been compiled, so treat it as an example of the shape and not as finished code.",
+  "t": "规则文件只是文字，助手仍然可能忽略某一行。它也不会让助手能够访问你的元数据，所以“去查一查”之类的规则，只有在源代码位于助手的工作区里，或者它有搜索工具时才起作用。上面的 X++ 没有编译过，所以请把它当作结构示例，而不是成品代码。"
+ },
+ "cf7cfe69e89a": {
+  "en": "None of these rules are new. Your senior developers already follow them, and most of them live in code reviews and memory. Writing them down helps the AI assistant first, and it helps the next person who joins the team just as much.",
+  "t": "这些规则没有一条是新的。你们的资深开发人员早已在遵守，而其中大多数存在于代码审查和记忆里。把它们写下来，首先帮到的是 AI 助手，对下一个加入团队的人也同样有帮助。"
+ },
+ "df950850733b": {
+  "en": "These come from day to day work, and I have written about each one:",
+  "t": "下面这些来自日常工作，每一条我都写过文章："
+ },
+ "e8d2ffd616ac": {
+  "en": "If you want help writing the rules for your own Finance &amp; Operations project, <a href=\"https://www.wizarddeosolutions.com/\">get in touch</a>.",
+  "t": "如果你想为自己的 Finance &amp; Operations 项目编写规则，需要帮助，<a href=\"https://www.wizarddeosolutions.com/\">请与我联系</a>。"
+ },
+ "ecb779f0d208": {
+  "en": "<strong>Point at one good example.</strong> Name a class in your model that is written the way you like, and tell the assistant to follow it.",
+  "t": "<strong>指向一个好例子。</strong>写明你的模型里一个按你喜欢的方式编写的类，并让助手照着它做。"
+ },
+ "f471a306fcc7": {
+  "en": "Rules lower the number of mistakes, and they do not remove them. Have the assistant run the build and Microsoft’s best practice tool, and read the output, before it tells you that it is done:",
+  "t": "规则能减少错误，但不能消除错误。在助手告诉你已经完成之前，让它先运行构建和 Microsoft 的最佳做法工具，并阅读输出："
+ },
+ "fd24b6439a7d": {
+  "en": "Extensions are <a href=\"https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/extensibility/extensibility-home-page\">the only way to customize</a> these products. Overlayering is not supported.",
+  "t": "扩展是这些产品<a href=\"https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/extensibility/extensibility-home-page\">唯一的自定义方式</a>。不支持覆盖层（overlayering）。"
+ },
+ "ff637b90521e": {
+  "en": "<a href=\"https://stoneridgesoftware.com/datafixes-in-d365-finance-and-supply-chain-management-common-solutions/\">Caution with direct updates</a>, because <code>doUpdate</code> skips the logic in the table’s <code>update</code> method.",
+  "t": "<a href=\"https://stoneridgesoftware.com/datafixes-in-d365-finance-and-supply-chain-management-common-solutions/\">谨慎对待直接更新</a>，因为 <code>doUpdate</code> 会跳过表的 <code>update</code> 方法中的逻辑。"
+ }
+}

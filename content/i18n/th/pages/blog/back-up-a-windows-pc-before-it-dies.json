@@ -1,0 +1,210 @@
+{
+ "1049acf6a845": {
+  "en": "It should run as administrator for a reason. Windows can then make a snapshot of the disk, and the script copies from it. Without the snapshot, files that are open, such as your mailbox, may be skipped.",
+  "t": "การรันในฐานะผู้ดูแลระบบมีเหตุผล เพราะ Windows จะสร้างสแนปช็อตของดิสก์ได้ แล้วสคริปต์จะคัดลอกจากสแนปช็อตนั้น ถ้าไม่มีสแนปช็อต ไฟล์ที่เปิดอยู่ เช่น กล่องจดหมายของคุณ อาจถูกข้ามไป"
+ },
+ "14579e42e4d9": {
+  "en": "<strong>Saved browser passwords may not open on another PC.</strong> Browsers protect them with your Windows account. Use a password manager, and don’t count on the copied file.",
+  "t": "<strong>รหัสผ่านที่บันทึกในเบราว์เซอร์อาจเปิดไม่ได้บนพีซีเครื่องอื่น</strong> เบราว์เซอร์ป้องกันรหัสผ่านเหล่านั้นด้วยบัญชี Windows ของคุณ ใช้โปรแกรมจัดการรหัสผ่าน และอย่าหวังพึ่งไฟล์ที่คัดลอกมา"
+ },
+ "145a9fc8973e": {
+  "en": "Leave out",
+  "t": "ไม่ต้องเก็บ"
+ },
+ "18030811778d": {
+  "en": "<strong>Option C: Copy your files and settings, and write a list of the rest.</strong> You get normal folders that you can open anywhere. Programs are installed again from the list.",
+  "t": "<strong>ทางเลือก C: คัดลอกไฟล์และการตั้งค่า แล้วเขียนรายการของส่วนที่เหลือ</strong> คุณจะได้โฟลเดอร์ธรรมดาที่เปิดที่ไหนก็ได้ ส่วนโปรแกรมก็ติดตั้งใหม่ตามรายการ"
+ },
+ "25707c96c8d8": {
+  "en": "Back up a Windows PC to your own server with a PowerShell script, keep a list of your programs, and test that the files really come back.",
+  "t": "สำรองข้อมูลพีซี Windows ไปยังเซิร์ฟเวอร์ของคุณเองด้วยสคริปต์ PowerShell เก็บรายการโปรแกรมของคุณ และทดสอบว่าไฟล์กู้คืนกลับมาได้จริง"
+ },
+ "2a58ab6b0446": {
+  "en": "<strong>It doesn’t encrypt.</strong> The copy contains private files, and possibly keys and browser profiles. Limit who can open the share.",
+  "t": "<strong>ไม่ได้เข้ารหัส</strong> สำเนามีไฟล์ส่วนตัว และอาจมีคีย์กับโปรไฟล์เบราว์เซอร์ด้วย จำกัดคนที่เปิดโฟลเดอร์แชร์ได้"
+ },
+ "2ef662d42404": {
+  "en": "When Your PC Dies: Backing Up What Windows Forgets",
+  "t": "เมื่อพีซีของคุณพัง: สำรองสิ่งที่ Windows ลืม"
+ },
+ "3564fc048365": {
+  "en": "A backup is a promise until you have opened a file from it. This script picks 50 random files from a folder and compares their content with the backup. Save it as <code>Test-Backup.ps1</code>:",
+  "t": "ข้อมูลสำรองเป็นแค่คำสัญญาจนกว่าคุณจะเปิดไฟล์จากมันได้จริง สคริปต์นี้สุ่มเลือก 50 ไฟล์จากโฟลเดอร์หนึ่ง แล้วเทียบเนื้อหากับข้อมูลสำรอง บันทึกเป็น <code>Test-Backup.ps1</code>:"
+ },
+ "3613ca56508d": {
+  "en": "When Your PC Dies: Backing Up What Windows Forgets · Blog",
+  "t": "เมื่อพีซีของคุณพัง: สำรองสิ่งที่ Windows ลืม · บล็อก"
+ },
+ "3b73c755728b": {
+  "en": "I use Option C, with <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/PowerShell/Backup-PC\">a script</a> that is free to copy.",
+  "t": "ผมใช้ทางเลือก C ด้วย<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/PowerShell/Backup-PC\">สคริปต์</a>ที่คัดลอกไปใช้ได้ฟรี"
+ },
+ "3d287a3cef02": {
+  "en": "<strong>Option A: Sync your folders to the cloud.</strong> It is easy, and it covers most documents. It is not a complete backup. A file that you delete or damage is soon deleted or damaged in the cloud too, and you depend on how long your provider keeps old versions.",
+  "t": "<strong>ทางเลือก A: ซิงค์โฟลเดอร์ขึ้นคลาวด์</strong> วิธีนี้ง่ายและครอบคลุมเอกสารส่วนใหญ่ แต่ไม่ใช่การสำรองข้อมูลที่ครบถ้วน ไฟล์ที่คุณลบหรือทำเสียหาย ไม่นานก็จะถูกลบหรือเสียหายบนคลาวด์ด้วย และคุณต้องพึ่งว่าผู้ให้บริการเก็บเวอร์ชันเก่าไว้นานแค่ไหน"
+ },
+ "3e5d9c1dd9a5": {
+  "en": "A file that you changed after the backup is left out by <code>-Before</code>. A <code>MISSING</code> file can also be one that the backup skips on purpose, such as an installer.",
+  "t": "ไฟล์ที่คุณแก้หลังการสำรองข้อมูลจะถูกตัดออกด้วย <code>-Before</code> ส่วนไฟล์ที่ขึ้นว่า <code>MISSING</code> อาจเป็นไฟล์ที่การสำรองข้อมูลตั้งใจข้ามก็ได้ เช่น ตัวติดตั้ง"
+ },
+ "4198a8e292e4": {
+  "en": "Settings of your programs",
+  "t": "การตั้งค่าของโปรแกรมต่างๆ"
+ },
+ "43b37f384790": {
+  "en": "Each run goes into a folder with the name of the PC and the date. <code>-KeepLast 8</code> deletes older backups once there are more than eight. Leave it out, and the script never deletes a backup.",
+  "t": "การรันแต่ละครั้งจะเก็บลงในโฟลเดอร์ที่มีชื่อพีซีและวันที่ <code>-KeepLast 8</code> จะลบข้อมูลสำรองที่เก่ากว่าเมื่อมีเกินแปดชุด ถ้าไม่ใส่ สคริปต์จะไม่ลบข้อมูลสำรองเลย"
+ },
+ "48949fa356e6": {
+  "en": "<strong>Files that exist only in the cloud are skipped,</strong> so the backup doesn’t download your whole OneDrive.",
+  "t": "<strong>ไฟล์ที่มีอยู่บนคลาวด์เท่านั้นจะถูกข้าม</strong> การสำรองข้อมูลจึงไม่ดาวน์โหลด OneDrive ของคุณทั้งหมด"
+ },
+ "498699012313": {
+  "en": "This is the backup folder on my own server. Each computer has its own folder, and the script sits next to them, so every PC on the network can run the same copy.",
+  "t": "นี่คือโฟลเดอร์สำรองข้อมูลบนเซิร์ฟเวอร์ของผมเอง คอมพิวเตอร์แต่ละเครื่องมีโฟลเดอร์ของตัวเอง และสคริปต์วางอยู่ข้างๆ พีซีทุกเครื่องในเครือข่ายจึงรันสำเนาเดียวกันได้"
+ },
+ "499002b61599": {
+  "en": "It writes a list of what it would copy. Read it. This is the moment to notice that your project folder is on <code>D:</code>, which you can add with <code>-AdditionalPaths 'D:\\Projects'</code>.",
+  "t": "สคริปต์จะเขียนรายการสิ่งที่มันจะคัดลอก อ่านรายการนั้นให้ดี นี่คือจังหวะที่จะสังเกตเห็นว่าโฟลเดอร์โปรเจกต์ของคุณอยู่บน <code>D:</code> ซึ่งเพิ่มเข้าไปได้ด้วย <code>-AdditionalPaths 'D:\\Projects'</code>"
+ },
+ "4b81666c48c8": {
+  "en": "Let the task send you a message when it fails. The script ends with a different number for a clean run, for skipped files and for a failure.",
+  "t": "ให้งานส่งข้อความหาคุณเมื่อล้มเหลว สคริปต์จบด้วยตัวเลขต่างกันสำหรับการรันที่เรียบร้อย การรันที่มีไฟล์ถูกข้าม และการรันที่ล้มเหลว"
+ },
+ "5daa19c47587": {
+  "en": "Step 2: Run it",
+  "t": "ขั้นตอนที่ 2: รันจริง"
+ },
+ "5defa327369f": {
+  "en": "The laptop doesn’t turn on. Your documents are in OneDrive, so you buy a new one and sign in. Then the questions start. Which programs did you have? Where was the export folder of the accounting program? Which printer settings made the labels fit? Nobody ever wrote that down, because it was all on the laptop.",
+  "t": "แล็ปท็อปเปิดไม่ติด เอกสารของคุณอยู่ใน OneDrive คุณจึงซื้อเครื่องใหม่แล้วลงชื่อเข้าใช้ จากนั้นคำถามก็เริ่มตามมา คุณเคยมีโปรแกรมอะไรบ้าง? โฟลเดอร์ส่งออกของโปรแกรมบัญชีอยู่ที่ไหน? ตั้งค่าเครื่องพิมพ์อย่างไรฉลากถึงจะพอดี? ไม่เคยมีใครจดไว้ เพราะทุกอย่างอยู่ในแล็ปท็อปเครื่องนั้น"
+ },
+ "5f2c53c9e111": {
+  "en": "Code that is already in Git",
+  "t": "โค้ดที่อยู่ใน Git แล้ว"
+ },
+ "6099a7e4abf1": {
+  "en": "<strong>It isn’t enough on its own.</strong> A fire or a thief takes the PC and the server together, and an attacker who controls your PC may reach the share. Keep one more copy somewhere else, and disconnect it.",
+  "t": "<strong>วิธีนี้อย่างเดียวไม่พอ</strong> ไฟไหม้หรือขโมยเอาไปได้ทั้งพีซีและเซิร์ฟเวอร์พร้อมกัน และผู้โจมตีที่ควบคุมพีซีของคุณได้ก็อาจเข้าถึงโฟลเดอร์แชร์ได้ เก็บสำเนาไว้ที่อื่นอีกหนึ่งชุด และถอดการเชื่อมต่อออก"
+ },
+ "70a3290f3563": {
+  "en": "Inside the backup, the <code>_System</code> folder has the part that a synced folder doesn’t give you:",
+  "t": "ภายในข้อมูลสำรอง โฟลเดอร์ <code>_System</code> มีส่วนที่โฟลเดอร์แบบซิงค์ไม่มีให้คุณ:"
+ },
+ "81c175281a31": {
+  "en": "What is worth saving",
+  "t": "อะไรบ้างที่ควรเก็บ"
+ },
+ "87634db79f3f": {
+  "en": "The right column matters as much as the left one. A backup that copies every cache takes hours, and a backup that takes hours gets switched off.",
+  "t": "คอลัมน์ขวาสำคัญไม่แพ้คอลัมน์ซ้าย การสำรองข้อมูลที่คัดลอกแคชทุกอันจะใช้เวลาหลายชั่วโมง และการสำรองข้อมูลที่ใช้เวลาหลายชั่วโมงสุดท้ายก็จะถูกปิด"
+ },
+ "8c427ad3d1f1": {
+  "en": "If nobody in your company knows what would happen if one important PC died tonight, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you find out calmly.",
+  "t": "ถ้าไม่มีใครในบริษัทของคุณรู้ว่าจะเกิดอะไรขึ้นหากพีซีสำคัญสักเครื่องพังคืนนี้ <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> ช่วยคุณหาคำตอบอย่างใจเย็นได้"
+ },
+ "91b877d227c2": {
+  "en": "<strong>Option B: Make an image of the whole disk.</strong> It brings back everything, exactly as it was. It is large, it is slow, and it is awkward when you only want one folder or when the new PC is a different model.",
+  "t": "<strong>ทางเลือก B: สร้างอิมเมจของทั้งดิสก์</strong> วิธีนี้นำทุกอย่างกลับมาได้เหมือนเดิมทุกประการ แต่มีขนาดใหญ่ ช้า และไม่สะดวกเมื่อคุณต้องการแค่โฟลเดอร์เดียว หรือเมื่อพีซีเครื่องใหม่เป็นคนละรุ่น"
+ },
+ "9377634186af": {
+  "en": "In a test, one file was deleted from the copy and another one was damaged:",
+  "t": "ในการทดสอบครั้งหนึ่ง มีไฟล์หนึ่งถูกลบออกจากสำเนา และอีกไฟล์หนึ่งเสียหาย:"
+ },
+ "9b2b3dd93304": {
+  "en": "There are also lists of your printers, network drives and environment variables.",
+  "t": "นอกจากนี้ยังมีรายการเครื่องพิมพ์ ไดรฟ์เครือข่าย และตัวแปรสภาพแวดล้อมของคุณ"
+ },
+ "9ea57d4db76a": {
+  "en": "Add the folders of the programs that are special to your business to the test in Step 4.",
+  "t": "เพิ่มโฟลเดอร์ของโปรแกรมเฉพาะทางในธุรกิจของคุณเข้าไปในการทดสอบของขั้นตอนที่ 4"
+ },
+ "a04e1be89cc3": {
+  "en": "The script’s page has the commands for a weekly task. Then put a date in your calendar, twice a year, to restore one folder by hand. A task that quietly stopped in March is a very common way to lose a year.",
+  "t": "หน้าของสคริปต์มีคำสั่งสำหรับตั้งงานรายสัปดาห์ จากนั้นจดวันลงปฏิทินปีละสองครั้ง เพื่อกู้คืนหนึ่งโฟลเดอร์ด้วยมือ งานที่หยุดทำไปเงียบๆ ตั้งแต่เดือนมีนาคมเป็นวิธีทำข้อมูลหายไปทั้งปีที่พบบ่อยมาก"
+ },
+ "a212b2e719ef": {
+  "en": "Caches and temporary files",
+  "t": "แคชและไฟล์ชั่วคราว"
+ },
+ "b22983a4b6c2": {
+  "en": "Step 4: Check that the files come back",
+  "t": "ขั้นตอนที่ 4: ตรวจว่าไฟล์กู้คืนกลับมาได้"
+ },
+ "b3904cb7d890": {
+  "en": "<code>winget-packages.json</code> can install many of them again with one command: <code>winget import -i winget-packages.json</code>. It only covers the programs that <a href=\"https://learn.microsoft.com/en-us/windows/package-manager/winget/export\">winget</a> recognizes.",
+  "t": "<code>winget-packages.json</code> ติดตั้งโปรแกรมเหล่านั้นหลายตัวกลับมาได้ด้วยคำสั่งเดียว: <code>winget import -i winget-packages.json</code> แต่ครอบคลุมเฉพาะโปรแกรมที่ <a href=\"https://learn.microsoft.com/en-us/windows/package-manager/winget/export\">winget</a> รู้จัก"
+ },
+ "b52964fd5602": {
+  "en": "This check was tested with PowerShell 7 on Linux, on a small folder. It uses only standard commands, but run it once on a folder that you know before you rely on it.",
+  "t": "การตรวจนี้ทดสอบด้วย PowerShell 7 บน Linux กับโฟลเดอร์เล็กๆ มันใช้แค่คำสั่งมาตรฐาน แต่ควรลองรันกับโฟลเดอร์ที่คุณรู้จักดีสักครั้งก่อนจะพึ่งพามัน"
+ },
+ "b6345fe78c28": {
+  "en": "Download the script, open PowerShell as administrator, and start with a dry run. Replace the destination with a folder on your own server or on an external disk.",
+  "t": "ดาวน์โหลดสคริปต์ เปิด PowerShell ในฐานะผู้ดูแลระบบ แล้วเริ่มด้วยการรันแบบทดลอง (dry run) เปลี่ยนปลายทางเป็นโฟลเดอร์บนเซิร์ฟเวอร์ของคุณเองหรือบนดิสก์ภายนอก"
+ },
+ "bc525589cd2b": {
+  "en": "Documents, pictures, desktop",
+  "t": "เอกสาร รูปภาพ เดสก์ท็อป"
+ },
+ "c6cf9c1b97ee": {
+  "en": "<strong>It doesn’t bring back Windows.</strong> You start with a fresh installation.",
+  "t": "<strong>ไม่ได้นำ Windows กลับมา</strong> คุณต้องเริ่มจากการติดตั้งใหม่"
+ },
+ "ca274c03010d": {
+  "en": "The PC Backup folder on a home server in Windows Explorer: three folders, one for each computer, with their names covered, next to the Backup-PC script and its runner",
+  "t": "โฟลเดอร์ PC Backup บนเซิร์ฟเวอร์ที่บ้านใน Windows Explorer: สามโฟลเดอร์ เครื่องละหนึ่งโฟลเดอร์ โดยปิดชื่อไว้ อยู่ข้างสคริปต์ Backup-PC และตัวรันของมัน"
+ },
+ "cb4774843d62": {
+  "en": "Step 5: Put it on a schedule",
+  "t": "ขั้นตอนที่ 5: ตั้งเวลาให้รัน"
+ },
+ "d8a62b25a257": {
+  "en": "<code>installed-programs.csv</code> lists every program that Windows knows about.",
+  "t": "<code>installed-programs.csv</code> แสดงรายการทุกโปรแกรมที่ Windows รู้จัก"
+ },
+ "d91ebab8da4f": {
+  "en": "Windows itself",
+  "t": "ตัว Windows เอง"
+ },
+ "da856c9c850c": {
+  "en": "Your documents are the easy part. The list of programs, the settings and the proof that it works are the rest.",
+  "t": "เอกสารเป็นส่วนที่ง่าย ส่วนที่เหลือคือรายการโปรแกรม การตั้งค่า และหลักฐานว่ามันใช้ได้จริง"
+ },
+ "dbcc78a57639": {
+  "en": "Step 3: Look at the list of programs",
+  "t": "ขั้นตอนที่ 3: ดูรายการโปรแกรม"
+ },
+ "ebce73ff249d": {
+  "en": "Programs you can install again",
+  "t": "โปรแกรมที่ติดตั้งใหม่ได้"
+ },
+ "efc007a393f6": {
+  "en": "Save",
+  "t": "เก็บ"
+ },
+ "f40d73595229": {
+  "en": "People plan for losing their files, and then spend a week on everything else. A list of programs takes no space and saves days. A backup that you have tested once is worth more than ten that you haven’t.",
+  "t": "คนเราวางแผนรับมือกับไฟล์หาย แล้วก็เสียเวลาเป็นสัปดาห์กับทุกอย่างที่เหลือ รายการโปรแกรมแทบไม่กินพื้นที่แต่ประหยัดเวลาได้หลายวัน ข้อมูลสำรองที่คุณเคยทดสอบแล้วหนึ่งครั้งมีค่ามากกว่าสิบชุดที่ไม่เคยทดสอบ"
+ },
+ "f87886307ea4": {
+  "en": "Write one page about how to restore, and print it. You will need it when the PC doesn’t start.",
+  "t": "เขียนวิธีกู้คืนไว้หนึ่งหน้า แล้วพิมพ์ออกมา คุณจะต้องใช้มันตอนที่พีซีเปิดไม่ติด"
+ },
+ "f8f8ccabd37a": {
+  "en": "A list of your programs",
+  "t": "รายการโปรแกรมของคุณ"
+ },
+ "fc91eeb9b89d": {
+  "en": "Step 1: Try it without copying anything",
+  "t": "ขั้นตอนที่ 1: ลองรันโดยยังไม่คัดลอกอะไร"
+ },
+ "fca1ecacd7df": {
+  "en": "Bookmarks and profiles",
+  "t": "บุ๊กมาร์กและโปรไฟล์"
+ },
+ "fe9545a33ff1": {
+  "en": "This article shows how to back up a Windows PC to a server in your own network, including the things that a synced folder leaves out, and how to check that the backup is good.",
+  "t": "บทความนี้แสดงวิธีสำรองข้อมูลพีซี Windows ไปยังเซิร์ฟเวอร์ในเครือข่ายของคุณเอง รวมถึงสิ่งที่โฟลเดอร์แบบซิงค์ไม่ได้เก็บให้ และวิธีตรวจว่าข้อมูลสำรองนั้นใช้ได้"
+ }
+}

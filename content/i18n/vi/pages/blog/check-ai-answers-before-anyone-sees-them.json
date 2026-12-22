@@ -1,0 +1,178 @@
+{
+ "0438b4d06c09": {
+  "en": "Many bad answers can be caught without any AI. You know what went in, so you can test what must still be true of what comes out. Ask for three answers, check each one, and show the first that passes.",
+  "t": "Nhiều câu trả lời tệ có thể bị bắt mà không cần chút AI nào. Bạn biết những gì đã đưa vào, nên bạn có thể kiểm tra những gì vẫn phải đúng ở kết quả đưa ra. Hãy yêu cầu ba câu trả lời, kiểm tra từng câu, và hiển thị câu đầu tiên đạt."
+ },
+ "125523c3e34e": {
+  "en": "This test replays the saved answers through your checks:",
+  "t": "Bài kiểm thử này cho các câu trả lời đã lưu chạy lại qua các phép kiểm tra của bạn:"
+ },
+ "2da3db23ecb2": {
+  "en": "<strong>For customers:</strong> send the original text, or pass it to a person.",
+  "t": "<strong>Với khách hàng:</strong> gửi văn bản gốc, hoặc chuyển cho một con người."
+ },
+ "2e36b2be4771": {
+  "en": "The answer is empty or runs on for a page.",
+  "t": "Câu trả lời trống hoặc dài lê thê cả trang."
+ },
+ "2f55a4451e34": {
+  "en": "The order number or an amount is missing.",
+  "t": "Thiếu số đơn hàng hoặc một khoản tiền."
+ },
+ "325745f9b91e": {
+  "en": "<code>pick</code> returns <code>None</code> when every try fails. Choose what that means before it happens:",
+  "t": "<code>pick</code> trả về <code>None</code> khi mọi lần thử đều thất bại. Hãy chọn trước điều đó nghĩa là gì, trước khi nó xảy ra:"
+ },
+ "329b2e412a59": {
+  "en": "The model refuses, or talks about being an AI.",
+  "t": "Mô hình từ chối, hoặc nói về việc nó là AI."
+ },
+ "3304e8fb417a": {
+  "en": "Step 5: Keep every failure as a test",
+  "t": "Bước 5: Giữ mỗi lần thất bại làm bài kiểm thử"
+ },
+ "34b5278acca3": {
+  "en": "Step 1: List what must never go wrong",
+  "t": "Bước 1: Liệt kê những gì không bao giờ được sai"
+ },
+ "3ffd36d26bdd": {
+  "en": "<strong>Rerun it when you change models.</strong> Collect a few hundred answers from the new model and compare how many pass.",
+  "t": "<strong>Chạy lại khi bạn đổi mô hình.</strong> Thu thập vài trăm câu trả lời từ mô hình mới và so sánh xem có bao nhiêu câu đạt."
+ },
+ "417d59589b7f": {
+  "en": "<strong>It is written for English.</strong> Other languages need their own lists.",
+  "t": "<strong>Nó được viết cho tiếng Anh.</strong> Các ngôn ngữ khác cần danh sách riêng."
+ },
+ "462149dafc5c": {
+  "en": "<strong>It checks facts you can name.</strong> It will not notice that the tone is rude or that the advice is wrong.",
+  "t": "<strong>Nó kiểm tra những thông tin bạn nêu tên được.</strong> Nó sẽ không nhận ra giọng điệu thô lỗ hay lời khuyên sai."
+ },
+ "4ef2e49b9398": {
+  "en": "Step 2: Turn the list into code",
+  "t": "Bước 2: Biến danh sách thành mã"
+ },
+ "4ef772f89196": {
+  "en": "<strong>Count the reasons.</strong> If “lost a number” is your most common failure, tell the model in the prompt to repeat every number exactly.",
+  "t": "<strong>Đếm các lý do.</strong> Nếu “mất một con số” là kiểu thất bại phổ biến nhất của bạn, hãy yêu cầu mô hình trong prompt lặp lại chính xác mọi con số."
+ },
+ "56a55b61ec77": {
+  "en": "Your support team uses a small AI model to rewrite order updates in a friendlier tone. It works well for weeks. Then a customer whose order is stuck in the warehouse gets a cheerful message saying it has shipped.",
+  "t": "Nhóm hỗ trợ của bạn dùng một mô hình AI nhỏ để viết lại thông báo đơn hàng bằng giọng thân thiện hơn. Nó hoạt động tốt suốt nhiều tuần. Rồi một khách hàng có đơn đang kẹt trong kho nhận được một tin nhắn vui vẻ nói rằng đơn đã được gửi đi."
+ },
+ "6195c25412b8": {
+  "en": "When a Small Model Goes Off Script: Checking AI Answers Before Anyone Sees Them · Blog",
+  "t": "Khi một mô hình nhỏ đi chệch kịch bản: Kiểm tra câu trả lời của AI trước khi có ai nhìn thấy · Blog"
+ },
+ "623b52ded537": {
+  "en": "<strong>Word lists have gaps.</strong> The “yes or no” check looks for words like “not” and “never”. A sentence such as “we are still waiting to ship” can slip past it or set it off for no reason.",
+  "t": "<strong>Danh sách từ có lỗ hổng.</strong> Phép kiểm tra “có hay không” tìm những từ như “not” và “never”. Một câu như “we are still waiting to ship” có thể lọt qua nó hoặc khiến nó báo động vô cớ."
+ },
+ "659d3fa72fe2": {
+  "en": "The usual fixes",
+  "t": "Những cách sửa thường gặp"
+ },
+ "6b63718f028c": {
+  "en": "Run it with <code>pytest</code>. It never calls the model, so it finishes in a moment and costs nothing. SoundAlike went through 18 rounds of fixes in four days this way, and its tests now replay more than 12,000 saved tries.",
+  "t": "Chạy nó bằng <code>pytest</code>. Nó không bao giờ gọi mô hình, nên xong trong chốc lát và không tốn gì. SoundAlike đã trải qua 18 vòng sửa trong bốn ngày theo cách này, và các bài kiểm thử của nó giờ chạy lại hơn 12.000 lần thử đã lưu."
+ },
+ "700c8e44915a": {
+  "en": "What this can’t do",
+  "t": "Những gì cách này không thể làm"
+ },
+ "7092e813f13d": {
+  "en": "Set a limit on time and on the number of tries as well. Before I added one, a single text once kept a model busy for 38 minutes.",
+  "t": "Cũng hãy đặt giới hạn thời gian và số lần thử. Trước khi tôi thêm giới hạn, có lần một đoạn văn bản duy nhất đã khiến mô hình bận suốt 38 phút."
+ },
+ "789c216688b7": {
+  "en": "<strong>Option A: Improve the prompt.</strong> Do this first, because it is free. A better prompt makes bad answers less common. It can’t rule them out, and you won’t know which answer is the bad one.",
+  "t": "<strong>Phương án A: Cải thiện prompt.</strong> Hãy làm việc này trước, vì nó miễn phí. Một prompt tốt hơn làm câu trả lời tệ ít xảy ra hơn. Nó không thể loại trừ hẳn, và bạn sẽ không biết câu trả lời nào là câu tệ."
+ },
+ "7e8b1debbd71": {
+  "en": "For health, legal or money matters, have a person approve the answer, whatever the checks say.",
+  "t": "Với các vấn đề sức khỏe, pháp lý hoặc tiền bạc, hãy để một con người duyệt câu trả lời, dù các phép kiểm tra nói gì."
+ },
+ "81108f2c9572": {
+  "en": "<strong>Compare meanings.</strong> A small embedding model gives each text a set of numbers, and texts with similar meanings land close together. SoundAlike uses one to reject answers that drift too far from what you wrote.",
+  "t": "<strong>So sánh ý nghĩa.</strong> Một mô hình embedding nhỏ gán cho mỗi văn bản một bộ số, và các văn bản có nghĩa tương tự nằm gần nhau. SoundAlike dùng một mô hình như vậy để loại những câu trả lời trôi quá xa so với những gì bạn viết."
+ },
+ "8b9dac94b4a7": {
+  "en": "Option D: Check with code, and try again",
+  "t": "Phương án D: Kiểm tra bằng mã, rồi thử lại"
+ },
+ "91506124469a": {
+  "en": "If you already have an AI feature and are not sure what it says when nobody is looking, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you find out.",
+  "t": "Nếu bạn đã có một tính năng AI và không chắc nó nói gì khi không ai nhìn, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> có thể giúp bạn tìm ra."
+ },
+ "96ea9bf58ed5": {
+  "en": "Save this as <code>checks.py</code>. It needs Python 3 and nothing else.",
+  "t": "Lưu phần này với tên <code>checks.py</code>. Nó cần Python 3 và không cần gì khác."
+ },
+ "9d74acb6e6f4": {
+  "en": "Each check returns a reason in plain words. You will want those reasons in your logs, because they tell you what to fix in the prompt.",
+  "t": "Mỗi phép kiểm tra trả về một lý do bằng lời dễ hiểu. Bạn sẽ muốn có những lý do đó trong log, vì chúng cho biết cần sửa gì trong prompt."
+ },
+ "ad9473a15bed": {
+  "en": "Small AI models drop facts and turn answers around. See how to check every answer with plain Python, retry, and save each failure as a test.",
+  "t": "Các mô hình AI nhỏ đánh rơi thông tin và lật ngược câu trả lời. Xem cách kiểm tra mọi câu trả lời bằng Python thuần, thử lại, và lưu mỗi lần thất bại thành một bài kiểm thử."
+ },
+ "ae40870a0b36": {
+  "en": "This article shows how to put a layer of plain code between the model and the reader. The idea comes from <a href=\"https://deovandski.github.io/HusbandOutWorld-SoundAlike/tech-specs/\">SoundAlike</a>, a page I built that rewrites your text in the voice of a character from my light novels. It runs a small model on the visitor’s own computer, so I had to assume that some of its answers would be bad.",
+  "t": "Bài viết này hướng dẫn cách đặt một lớp mã thuần giữa mô hình và người đọc. Ý tưởng đến từ <a href=\"https://deovandski.github.io/HusbandOutWorld-SoundAlike/tech-specs/\">SoundAlike</a>, một trang tôi xây dựng để viết lại văn bản của bạn bằng giọng của một nhân vật trong bộ light novel của tôi. Nó chạy một mô hình nhỏ ngay trên máy của khách truy cập, nên tôi phải giả định rằng một số câu trả lời của nó sẽ tệ."
+ },
+ "ae6d847079c3": {
+  "en": "A number appears that was not in the original.",
+  "t": "Xuất hiện một con số không có trong bản gốc."
+ },
+ "ba1910b3683f": {
+  "en": "When a Small Model Goes Off Script: Checking AI Answers Before Anyone Sees Them",
+  "t": "Khi một mô hình nhỏ đi chệch kịch bản: Kiểm tra câu trả lời của AI trước khi có ai nhìn thấy"
+ },
+ "be0d94b19d09": {
+  "en": "<strong>Option B: Use a larger model.</strong> This also helps, and it costs more. Sometimes you can’t, because the text has to stay on your own hardware. Larger models make fewer mistakes, but they still make them.",
+  "t": "<strong>Phương án B: Dùng mô hình lớn hơn.</strong> Cách này cũng có ích, và tốn kém hơn. Đôi khi bạn không thể, vì văn bản phải ở lại trên phần cứng của bạn. Mô hình lớn mắc ít lỗi hơn, nhưng vẫn mắc lỗi."
+ },
+ "bf6eae110f9e": {
+  "en": "“Has not shipped” becomes “has shipped”.",
+  "t": "“Chưa được gửi” trở thành “đã được gửi”."
+ },
+ "c6c54ea4f83f": {
+  "en": "<strong>For a draft that a colleague will read:</strong> show the best try with a clear warning. SoundAlike does this, because a weak joke does no harm.",
+  "t": "<strong>Với bản nháp mà đồng nghiệp sẽ đọc:</strong> hiển thị lần thử tốt nhất kèm cảnh báo rõ ràng. SoundAlike làm vậy, vì một câu đùa nhạt chẳng hại ai."
+ },
+ "c77236d63aae": {
+  "en": "When a bad answer gets through, save it with its source and mark it as bad. Save good answers too, so that a stricter check does not start rejecting them.",
+  "t": "Khi một câu trả lời tệ lọt qua, hãy lưu nó cùng văn bản nguồn và đánh dấu là tệ. Cũng lưu cả những câu trả lời tốt, để một phép kiểm tra chặt hơn không bắt đầu loại chúng."
+ },
+ "ca7a0356b148": {
+  "en": "These three answers were written by hand to show the kinds of failure. The output is:",
+  "t": "Ba câu trả lời này được viết tay để minh họa các kiểu thất bại. Kết quả là:"
+ },
+ "cad91673bdff": {
+  "en": "The first answer reads well and contains both numbers. A person skimming a queue of messages would probably approve it. The check caught one missing “not”.",
+  "t": "Câu trả lời đầu tiên đọc rất ổn và có cả hai con số. Một người đang lướt qua hàng dài tin nhắn có lẽ sẽ duyệt nó. Phép kiểm tra đã bắt được đúng một chữ “chưa” bị thiếu."
+ },
+ "ceec55d242a4": {
+  "en": "<strong>Option C: Ask a second model to judge the first.</strong> This is useful for questions of tone. It doubles the cost, and you now have two models that can be wrong.",
+  "t": "<strong>Phương án C: Nhờ một mô hình thứ hai đánh giá mô hình thứ nhất.</strong> Cách này hữu ích cho những câu hỏi về giọng điệu. Nó làm chi phí tăng gấp đôi, và giờ bạn có hai mô hình có thể sai."
+ },
+ "d0665590399b": {
+  "en": "Step 3: Try it on real answers",
+  "t": "Bước 3: Thử với những câu trả lời thật"
+ },
+ "d1d79d12d50b": {
+  "en": "Step 4: Decide what happens when nothing passes",
+  "t": "Bước 4: Quyết định chuyện gì xảy ra khi không câu nào đạt"
+ },
+ "eab40721ccba": {
+  "en": "You can’t make a language model promise anything. You can decide what reaches your customers, and most of that decision fits in forty lines of ordinary code. Begin with the mistake that would embarrass you most.",
+  "t": "Bạn không thể bắt một mô hình ngôn ngữ hứa điều gì. Bạn có thể quyết định những gì đến tay khách hàng, và phần lớn quyết định đó gói gọn trong bốn mươi dòng mã bình thường. Hãy bắt đầu với sai sót khiến bạn xấu hổ nhất."
+ },
+ "fb9af3dd9230": {
+  "en": "Write down the mistakes that would hurt. For a rewritten order update:",
+  "t": "Viết ra những sai sót sẽ gây hại. Với một thông báo đơn hàng được viết lại:"
+ },
+ "fce0492d30c4": {
+  "en": "Ask for three tries, throw out the bad ones with plain code, and keep every failure as a test.",
+  "t": "Yêu cầu ba lần thử, loại những bản kém bằng mã thuần, và giữ mỗi lần thất bại làm bài kiểm thử."
+ }
+}

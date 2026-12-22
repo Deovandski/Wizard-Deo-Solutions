@@ -1,0 +1,126 @@
+{
+ "02637b72ea49": {
+  "en": "Step 3: Add a safety net",
+  "t": "3단계: 안전망 추가하기"
+ },
+ "06efd238e46d": {
+  "en": "<strong>Lower the quality of the largest copies.</strong> On my website, going from quality 80 to 72 for 724 large copies saved another 53 MB.",
+  "t": "<strong>가장 큰 사본의 품질을 낮추세요.</strong> 제 웹사이트에서는 큰 사본 724장의 품질을 80에서 72로 낮춰 53 MB를 더 아꼈습니다."
+ },
+ "1378be3bb7dc": {
+  "en": "Astro normally leaves an original out when only its small copies are used. In a test with Astro 7.4 and three photos of 8 MB, the original stayed in the build as soon as the code read the photo’s own address, called <code>src</code>:",
+  "t": "Astro는 보통 작은 사본만 쓰이면 원본을 뺍니다. Astro 7.4와 8 MB짜리 사진 세 장으로 테스트해 보니, 코드가 사진 자체의 주소인 <code>src</code>를 읽는 순간 원본이 빌드에 남았습니다."
+ },
+ "1b1733479009": {
+  "en": "<strong>It can’t see names that are put together while the page runs.</strong> If a script builds <code>\"photo-\" + number + \".jpg\"</code>, that picture looks unused. This is why the dry run comes first.",
+  "t": "<strong>페이지가 실행되는 동안 조립되는 이름은 보지 못합니다.</strong> 스크립트가 <code>\"photo-\" + number + \".jpg\"</code>를 만들어 쓴다면 그 그림은 쓰이지 않는 것처럼 보입니다. 시험 실행을 먼저 하는 이유입니다."
+ },
+ "234e9a2f1312": {
+  "en": "You add photos to your website for months and everything works. Then one day the deploy fails because the site is too big. That makes no sense to you, because your pages only show small copies of those photos, and they load quickly.",
+  "t": "몇 달 동안 웹사이트에 사진을 추가했고 모든 것이 잘 돌아갔습니다. 그러던 어느 날 사이트가 너무 크다며 배포가 실패합니다. 이해가 되지 않습니다. 페이지에는 사진의 작은 사본만 나오고, 빠르게 열리니까요."
+ },
+ "2e4a8e6da9cb": {
+  "en": "If you see <code>.jpg</code> files of several megabytes next to small <code>.webp</code> files with the same name, you have this problem.",
+  "t": "몇 메가바이트짜리 <code>.jpg</code> 파일이 같은 이름의 작은 <code>.webp</code> 파일 옆에 보인다면, 바로 이 문제를 겪고 있는 것입니다."
+ },
+ "33b8898dabd5": {
+  "en": "Option C: Leave out what no page uses",
+  "t": "옵션 C: 어느 페이지도 쓰지 않는 것을 뺀다"
+ },
+ "34fb39e64f7d": {
+  "en": "<strong>It doesn’t make pages faster.</strong> Nobody was downloading those files. For speed, <a href=\"../set-a-page-weight-budget/\">set a page weight budget</a>.",
+  "t": "<strong>페이지를 빠르게 만들지는 않습니다.</strong> 그 파일을 내려받는 사람은 원래 없었습니다. 속도를 원한다면 <a href=\"../set-a-page-weight-budget/\">페이지 용량 예산을 정하세요</a>."
+ },
+ "35f4ee7a1a4c": {
+  "en": "Step 4: Fail before GitHub does",
+  "t": "4단계: GitHub보다 먼저 실패하기"
+ },
+ "386c925f0f6c": {
+  "en": "After those originals were left out, the same website was 180 MB.",
+  "t": "그 원본들을 빼고 나니 같은 웹사이트가 180 MB가 되었습니다."
+ },
+ "41c346143425": {
+  "en": "<strong>It doesn’t make your repository smaller.</strong> The originals are still in Git, and GitHub recommends keeping that under 1 GB too.",
+  "t": "<strong>저장소를 작게 만들지는 않습니다.</strong> 원본은 여전히 Git에 있고, GitHub는 저장소도 1 GB 아래로 유지하라고 권장합니다."
+ },
+ "492f9087af07": {
+  "en": "Step 2: Fix the cause",
+  "t": "2단계: 원인 고치기"
+ },
+ "532b205dd32e": {
+  "en": "For the test with three photos, it printed:",
+  "t": "사진 세 장으로 한 테스트에서는 이렇게 출력했습니다."
+ },
+ "567c8013e648": {
+  "en": "<strong>Option A: Shrink the photos before you add them.</strong> This helps in any case, because it also keeps your repository small. It depends on everyone remembering to do it, and you lose the originals unless you keep them somewhere else.",
+  "t": "<strong>옵션 A: 추가하기 전에 사진을 줄인다.</strong> 저장소도 작게 유지되니 어쨌든 도움이 됩니다. 하지만 모두가 잊지 않고 해야 하고, 다른 곳에 따로 보관하지 않으면 원본을 잃습니다."
+ },
+ "5eb94b914698": {
+  "en": "Add a step that stops the build at 800 MB, so you have time to act. If your site is built into another folder, change <code>dist</code>:",
+  "t": "800 MB에서 빌드를 멈추는 단계를 추가하면 대처할 시간이 생깁니다. 사이트가 다른 폴더에 빌드된다면 <code>dist</code>를 바꾸세요."
+ },
+ "6bfbb7972b59": {
+  "en": "What happened to my website",
+  "t": "제 웹사이트에 있었던 일"
+ },
+ "71f295cb2a59": {
+  "en": "<strong>Look at what you copy for each language.</strong> If your site is translated, make sure that all the languages share one folder of pictures.",
+  "t": "<strong>언어마다 무엇을 복사하는지 살펴보세요.</strong> 사이트가 번역되어 있다면 모든 언어가 그림 폴더 하나를 함께 쓰는지 확인하세요."
+ },
+ "74a91307b74e": {
+  "en": "It only deletes from the finished build. The photos in your source folder are not touched.",
+  "t": "완성된 빌드에서만 삭제합니다. 소스 폴더의 사진은 건드리지 않습니다."
+ },
+ "950a46a44816": {
+  "en": "One line like that in a shared gallery component adds every photo on the site. If you want a large version for a photo viewer, make one with <code>getImage</code> and a width of about 1800 instead of linking to the original.",
+  "t": "함께 쓰는 갤러리 컴포넌트에 이런 줄이 하나만 있어도 사이트의 모든 사진이 추가됩니다. 사진 뷰어에 큰 버전이 필요하다면 원본에 링크하지 말고 <code>getImage</code>로 너비 1800 정도의 사본을 만드세요."
+ },
+ "c1a1b8c83470": {
+  "en": "<strong>Option B: Move the pictures to another service.</strong> Storage services have room for far more than 1 GB. You also get another account, another bill, and another company that sees your visitors. For a site that really has gigabytes of pictures to show, this is the right answer.",
+  "t": "<strong>옵션 B: 그림을 다른 서비스로 옮긴다.</strong> 저장 서비스에는 1 GB보다 훨씬 많은 공간이 있습니다. 대신 계정이 하나 더, 청구서가 하나 더, 방문자를 보는 회사가 하나 더 생깁니다. 정말로 보여 줄 그림이 몇 기가바이트나 되는 사이트라면 이것이 맞는 답입니다."
+ },
+ "c92010c1e4f5": {
+  "en": "When Your Website Is Too Big to Deploy: Finding the Photos Nobody Sees · Blog",
+  "t": "웹사이트가 너무 커서 배포할 수 없을 때: 아무도 보지 않는 사진 찾기 · 블로그"
+ },
+ "cb12c4ade767": {
+  "en": "A build folder is easy to ignore, because everything on the pages looks fine. Open yours once and sort it by size. The largest files in it may be ones that no visitor has ever seen.",
+  "t": "페이지가 모두 멀쩡해 보이니 빌드 폴더는 무시하기 쉽습니다. 한번 열어서 크기순으로 정렬해 보세요. 거기서 가장 큰 파일은 어떤 방문자도 본 적 없는 것일지 모릅니다."
+ },
+ "cc8625653fd7": {
+  "en": "Step 1: Find out what is taking the space",
+  "t": "1단계: 무엇이 공간을 차지하는지 알아내기"
+ },
+ "d39d3a305b7a": {
+  "en": "<strong>Check for missing pictures as well.</strong> <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Test-StaticSite\">Test-StaticSite</a> checks that every picture on every page exists, which is a good test to run right after you delete some.",
+  "t": "<strong>빠진 그림도 확인하세요.</strong> <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Test-StaticSite\">Test-StaticSite</a>는 모든 페이지의 모든 그림이 실제로 있는지 검사합니다. 무언가를 삭제한 직후에 돌리기 좋은 테스트입니다."
+ },
+ "dbde3927ab4a": {
+  "en": "When the list looks right, run it without <code>--dry-run</code> after every build. In <code>package.json</code>:",
+  "t": "목록이 맞아 보이면 빌드할 때마다 <code>--dry-run</code> 없이 실행하세요. <code>package.json</code>에는 이렇게 넣습니다."
+ },
+ "e864f18e3c8b": {
+  "en": "Build the site and list the biggest files. For Astro, look in <code>dist/_astro</code>:",
+  "t": "사이트를 빌드하고 가장 큰 파일을 나열하세요. Astro라면 <code>dist/_astro</code>를 보면 됩니다."
+ },
+ "f10d4b911dd9": {
+  "en": "If your website has outgrown the place it lives in, <a href=\"https://www.wizarddeosolutions.com/\">get in touch</a>.",
+  "t": "웹사이트가 지금 있는 곳에 담기에는 너무 커졌다면 <a href=\"https://www.wizarddeosolutions.com/\">연락 주세요</a>."
+ },
+ "f2a377f0ad62": {
+  "en": "How a 1.25 GB website became 180 MB without removing a single photo from its pages.",
+  "t": "페이지에서 사진을 한 장도 빼지 않고 1.25 GB 웹사이트를 180 MB로 줄인 이야기입니다."
+ },
+ "f3090c5dce30": {
+  "en": "This article shows how to find the pictures that are in your build and on none of your pages, how to remove them, and how to get a warning before it happens again.",
+  "t": "이 글에서는 빌드에는 있지만 어느 페이지에도 없는 그림을 찾는 방법, 그것을 없애는 방법, 그리고 다시 그런 일이 생기기 전에 경고를 받는 방법을 소개합니다."
+ },
+ "f93ae361228a": {
+  "en": "GitHub Pages has <a href=\"https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits\">a limit of 1 GB</a> for a published site. In November, <a href=\"https://deovandski.com/\">my personal website</a> reached 1.25 GB. It is built with Astro, which makes small copies of each photo for the pages. The full-size originals were in the build as well, some of them around 11 MB each, and no page used them.",
+  "t": "GitHub Pages에는 게시된 사이트에 대한 <a href=\"https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits\">1 GB 제한</a>이 있습니다. 11월에 <a href=\"https://deovandski.com/\">제 개인 웹사이트</a>가 1.25 GB에 이르렀습니다. 이 사이트는 Astro로 만들었고, Astro는 페이지에 쓸 작은 사진 사본을 만듭니다. 그런데 원본 크기의 사진도 빌드에 들어 있었고, 몇몇은 한 장에 약 11 MB였으며, 어느 페이지도 그것을 쓰지 않았습니다."
+ },
+ "fa4137a89c41": {
+  "en": "You won’t catch every case by reading code. <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Remove-UnusedBuildImages\">Remove-UnusedBuildImages</a> reads all the finished pages, scripts and styles, and lists each picture that none of them mention. It is a Python script with nothing to install. Start with a dry run:",
+  "t": "코드를 읽어서는 모든 경우를 잡아낼 수 없습니다. <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Remove-UnusedBuildImages\">Remove-UnusedBuildImages</a>는 완성된 페이지, 스크립트, 스타일을 모두 읽고 어디에도 언급되지 않은 그림을 나열합니다. 설치할 것이 없는 Python 스크립트입니다. 시험 실행부터 하세요."
+ }
+}

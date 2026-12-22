@@ -1,0 +1,126 @@
+{
+ "02637b72ea49": {
+  "en": "Step 3: Add a safety net",
+  "t": "الخطوة 3: أضف شبكة أمان"
+ },
+ "06efd238e46d": {
+  "en": "<strong>Lower the quality of the largest copies.</strong> On my website, going from quality 80 to 72 for 724 large copies saved another 53 MB.",
+  "t": "<strong>اخفض جودة أكبر النسخ.</strong> في موقعي، وفّر الانتقال من الجودة 80 إلى 72 في 724 نسخة كبيرة 53 ميغابايت أخرى."
+ },
+ "1378be3bb7dc": {
+  "en": "Astro normally leaves an original out when only its small copies are used. In a test with Astro 7.4 and three photos of 8 MB, the original stayed in the build as soon as the code read the photo’s own address, called <code>src</code>:",
+  "t": "عادةً ما يستبعد Astro الصورة الأصلية عندما لا تُستخدم سوى نسخها الصغيرة. لكن في اختبار مع Astro 7.4 وثلاث صور بحجم 8 ميغابايت، بقيت الصورة الأصلية في البناء بمجرد أن قرأت الشيفرة عنوان الصورة نفسه، المسمى <code>src</code>:"
+ },
+ "1b1733479009": {
+  "en": "<strong>It can’t see names that are put together while the page runs.</strong> If a script builds <code>\"photo-\" + number + \".jpg\"</code>, that picture looks unused. This is why the dry run comes first.",
+  "t": "<strong>لا يستطيع رؤية الأسماء التي تُركَّب أثناء عمل الصفحة.</strong> إذا كان سكربت يبني <code>\"photo-\" + number + \".jpg\"</code>، فستبدو تلك الصورة غير مستخدمة. ولهذا يأتي التشغيل التجريبي أولًا."
+ },
+ "234e9a2f1312": {
+  "en": "You add photos to your website for months and everything works. Then one day the deploy fails because the site is too big. That makes no sense to you, because your pages only show small copies of those photos, and they load quickly.",
+  "t": "تضيف صورًا إلى موقعك لأشهر وكل شيء يعمل. ثم يفشل النشر ذات يوم لأن الموقع كبير جدًا. لا يبدو ذلك منطقيًا لك، لأن صفحاتك لا تعرض سوى نسخ صغيرة من تلك الصور، وهي تُحمَّل بسرعة."
+ },
+ "2e4a8e6da9cb": {
+  "en": "If you see <code>.jpg</code> files of several megabytes next to small <code>.webp</code> files with the same name, you have this problem.",
+  "t": "إذا رأيت ملفات <code>.jpg</code> بحجم عدة ميغابايتات بجوار ملفات <code>.webp</code> صغيرة بالاسم نفسه، فلديك هذه المشكلة."
+ },
+ "33b8898dabd5": {
+  "en": "Option C: Leave out what no page uses",
+  "t": "الخيار ج: استبعد ما لا تستخدمه أي صفحة"
+ },
+ "34fb39e64f7d": {
+  "en": "<strong>It doesn’t make pages faster.</strong> Nobody was downloading those files. For speed, <a href=\"../set-a-page-weight-budget/\">set a page weight budget</a>.",
+  "t": "<strong>لا يجعل الصفحات أسرع.</strong> لم يكن أحد ينزّل تلك الملفات. من أجل السرعة، <a href=\"../set-a-page-weight-budget/\">ضع ميزانية لوزن الصفحة</a>."
+ },
+ "35f4ee7a1a4c": {
+  "en": "Step 4: Fail before GitHub does",
+  "t": "الخطوة 4: افشل قبل أن يُفشلك GitHub"
+ },
+ "386c925f0f6c": {
+  "en": "After those originals were left out, the same website was 180 MB.",
+  "t": "بعد استبعاد تلك الصور الأصلية، أصبح الموقع نفسه 180 ميغابايت."
+ },
+ "41c346143425": {
+  "en": "<strong>It doesn’t make your repository smaller.</strong> The originals are still in Git, and GitHub recommends keeping that under 1 GB too.",
+  "t": "<strong>لا يجعل مستودعك أصغر.</strong> فالصور الأصلية ما زالت في Git، ويوصي GitHub بإبقاء ذلك أيضًا دون 1 غيغابايت."
+ },
+ "492f9087af07": {
+  "en": "Step 2: Fix the cause",
+  "t": "الخطوة 2: أصلِح السبب"
+ },
+ "532b205dd32e": {
+  "en": "For the test with three photos, it printed:",
+  "t": "في الاختبار ذي الصور الثلاث، طبع:"
+ },
+ "567c8013e648": {
+  "en": "<strong>Option A: Shrink the photos before you add them.</strong> This helps in any case, because it also keeps your repository small. It depends on everyone remembering to do it, and you lose the originals unless you keep them somewhere else.",
+  "t": "<strong>الخيار أ: صغّر الصور قبل إضافتها.</strong> يفيد هذا على أي حال، لأنه يُبقي مستودعك صغيرًا أيضًا. لكنه يعتمد على أن يتذكر الجميع فعله، وتفقد الصور الأصلية ما لم تحتفظ بها في مكان آخر."
+ },
+ "5eb94b914698": {
+  "en": "Add a step that stops the build at 800 MB, so you have time to act. If your site is built into another folder, change <code>dist</code>:",
+  "t": "أضف خطوة توقف البناء عند 800 ميغابايت، حتى يكون لديك وقت للتصرف. وإذا كان موقعك يُبنى في مجلد آخر، فغيّر <code>dist</code>:"
+ },
+ "6bfbb7972b59": {
+  "en": "What happened to my website",
+  "t": "ما الذي حدث لموقعي"
+ },
+ "71f295cb2a59": {
+  "en": "<strong>Look at what you copy for each language.</strong> If your site is translated, make sure that all the languages share one folder of pictures.",
+  "t": "<strong>انظر إلى ما تنسخه لكل لغة.</strong> إذا كان موقعك مترجمًا، فتأكد من أن كل اللغات تتشارك مجلد صور واحدًا."
+ },
+ "74a91307b74e": {
+  "en": "It only deletes from the finished build. The photos in your source folder are not touched.",
+  "t": "لا يحذف إلا من البناء النهائي. ولا تُمس الصور في مجلدك المصدري."
+ },
+ "950a46a44816": {
+  "en": "One line like that in a shared gallery component adds every photo on the site. If you want a large version for a photo viewer, make one with <code>getImage</code> and a width of about 1800 instead of linking to the original.",
+  "t": "سطر واحد كهذا في مكوّن معرض مشترك يضيف كل صورة في الموقع. إذا أردت نسخة كبيرة لعارض صور، فأنشئ واحدة باستخدام <code>getImage</code> وبعرض نحو 1800 بدلًا من الربط بالصورة الأصلية."
+ },
+ "c1a1b8c83470": {
+  "en": "<strong>Option B: Move the pictures to another service.</strong> Storage services have room for far more than 1 GB. You also get another account, another bill, and another company that sees your visitors. For a site that really has gigabytes of pictures to show, this is the right answer.",
+  "t": "<strong>الخيار ب: انقل الصور إلى خدمة أخرى.</strong> لدى خدمات التخزين متسع لأكثر بكثير من 1 غيغابايت. لكنك تحصل أيضًا على حساب آخر، وفاتورة أخرى، وشركة أخرى ترى زوارك. وهذا هو الجواب الصحيح لموقع لديه فعلًا غيغابايتات من الصور ليعرضها."
+ },
+ "c92010c1e4f5": {
+  "en": "When Your Website Is Too Big to Deploy: Finding the Photos Nobody Sees · Blog",
+  "t": "عندما يكبر موقعك إلى حد يمنع نشره: العثور على الصور التي لا يراها أحد · المدونة"
+ },
+ "cb12c4ade767": {
+  "en": "A build folder is easy to ignore, because everything on the pages looks fine. Open yours once and sort it by size. The largest files in it may be ones that no visitor has ever seen.",
+  "t": "من السهل تجاهل مجلد البناء، لأن كل شيء على الصفحات يبدو جيدًا. افتح مجلدك مرة ورتّبه حسب الحجم. فقد تكون أكبر الملفات فيه ملفات لم يرها أي زائر قط."
+ },
+ "cc8625653fd7": {
+  "en": "Step 1: Find out what is taking the space",
+  "t": "الخطوة 1: اكتشف ما الذي يشغل المساحة"
+ },
+ "d39d3a305b7a": {
+  "en": "<strong>Check for missing pictures as well.</strong> <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Test-StaticSite\">Test-StaticSite</a> checks that every picture on every page exists, which is a good test to run right after you delete some.",
+  "t": "<strong>افحص الصور المفقودة أيضًا.</strong> يتحقق <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Test-StaticSite\">Test-StaticSite</a> من وجود كل صورة في كل صفحة، وهو اختبار جيد تشغّله مباشرة بعد حذف بعضها."
+ },
+ "dbde3927ab4a": {
+  "en": "When the list looks right, run it without <code>--dry-run</code> after every build. In <code>package.json</code>:",
+  "t": "عندما تبدو القائمة صحيحة، شغّله من دون <code>--dry-run</code> بعد كل بناء. في <code>package.json</code>:"
+ },
+ "e864f18e3c8b": {
+  "en": "Build the site and list the biggest files. For Astro, look in <code>dist/_astro</code>:",
+  "t": "ابنِ الموقع واسرد أكبر الملفات. في Astro، انظر في <code>dist/_astro</code>:"
+ },
+ "f10d4b911dd9": {
+  "en": "If your website has outgrown the place it lives in, <a href=\"https://www.wizarddeosolutions.com/\">get in touch</a>.",
+  "t": "إذا ضاق المكان الذي يعيش فيه موقعك عليه، <a href=\"https://www.wizarddeosolutions.com/\">فتواصل معي</a>."
+ },
+ "f2a377f0ad62": {
+  "en": "How a 1.25 GB website became 180 MB without removing a single photo from its pages.",
+  "t": "كيف أصبح موقع بحجم 1.25 غيغابايت 180 ميغابايت دون إزالة صورة واحدة من صفحاته."
+ },
+ "f3090c5dce30": {
+  "en": "This article shows how to find the pictures that are in your build and on none of your pages, how to remove them, and how to get a warning before it happens again.",
+  "t": "يوضح هذا المقال كيف تعثر على الصور الموجودة في البناء وغير الموجودة في أي من صفحاتك، وكيف تزيلها، وكيف تحصل على تحذير قبل أن يتكرر ذلك."
+ },
+ "f93ae361228a": {
+  "en": "GitHub Pages has <a href=\"https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits\">a limit of 1 GB</a> for a published site. In November, <a href=\"https://deovandski.com/\">my personal website</a> reached 1.25 GB. It is built with Astro, which makes small copies of each photo for the pages. The full-size originals were in the build as well, some of them around 11 MB each, and no page used them.",
+  "t": "لدى GitHub Pages <a href=\"https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits\">حد يبلغ 1 غيغابايت</a> للموقع المنشور. وفي نوفمبر، وصل <a href=\"https://deovandski.com/\">موقعي الشخصي</a> إلى 1.25 غيغابايت. وهو مبني بـ Astro، الذي ينشئ نسخًا صغيرة من كل صورة للصفحات. وكانت الصور الأصلية بحجمها الكامل موجودة في البناء أيضًا، وحجم بعضها نحو 11 ميغابايت لكل واحدة، ولم تكن أي صفحة تستخدمها."
+ },
+ "fa4137a89c41": {
+  "en": "You won’t catch every case by reading code. <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Remove-UnusedBuildImages\">Remove-UnusedBuildImages</a> reads all the finished pages, scripts and styles, and lists each picture that none of them mention. It is a Python script with nothing to install. Start with a dry run:",
+  "t": "لن تلتقط كل حالة بقراءة الشيفرة. يقرأ <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Remove-UnusedBuildImages\">Remove-UnusedBuildImages</a> كل الصفحات والسكربتات والأنماط النهائية، ويسرد كل صورة لا يذكرها أي منها. وهو سكربت Python لا يحتاج إلى تثبيت أي شيء. ابدأ بتشغيل تجريبي:"
+ }
+}

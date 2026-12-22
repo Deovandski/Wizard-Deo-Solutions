@@ -1,0 +1,134 @@
+{
+ "0f167bd47935": {
+  "en": "Step 1: Write the worker",
+  "t": "ステップ 1：ワーカーを書く"
+ },
+ "144f938e55b5": {
+  "en": "With the worker from Step 1:",
+  "t": "ステップ 1 のワーカーでは、次のようになります。"
+ },
+ "16ccbfbc7b43": {
+  "en": "When Your Website Shows Yesterday's Version: Building a Deploy Rehearsal · Blog",
+  "t": "ウェブサイトに昨日のバージョンが表示されるとき：デプロイのリハーサルを作る · ブログ"
+ },
+ "178579391c06": {
+  "en": "<strong>A service worker.</strong> This is the script that lets a website be installed and open without a signal. It sits between the page and the network, and it decides which copy to hand over. If it answers with its saved copy first, a visitor can keep getting an old version for as long as that copy exists.",
+  "t": "<strong>サービスワーカー。</strong>ウェブサイトをインストールしたり、電波がなくても開いたりできるようにするスクリプトです。ページとネットワークの間にいて、どのコピーを渡すかを決めます。保存したコピーを先に返すなら、そのコピーがある限り、訪問者は古いバージョンを受け取り続けることがあります。"
+ },
+ "1e018cff3c8e": {
+  "en": "<strong>Option A: No service worker.</strong> If nobody needs your site offline, this is the best answer. Old files last as long as the server allows, and no longer.",
+  "t": "<strong>選択肢 A：サービスワーカーを使わない。</strong>オフラインでサイトを必要とする人がいないなら、これがいちばん良い答えです。古いファイルが残るのは、サーバーが許す間だけです。"
+ },
+ "23ab1af8b2dc": {
+  "en": "You fixed the price, deployed the site and checked it yourself. An hour later a customer sends a screenshot with the old price. You ask them to refresh. It works for them, and you have learned nothing about the next hundred visitors.",
+  "t": "価格を直し、サイトをデプロイし、自分で確認しました。1 時間後、お客さんから古い価格のスクリーンショットが届きます。再読み込みを頼みます。その人はそれで解決しますが、次の 100 人の訪問者については何もわかっていません。"
+ },
+ "28606cf54a6b": {
+  "en": "There are two places to look.",
+  "t": "見るべき場所は 2 つあります。"
+ },
+ "37208965d0f0": {
+  "en": "Serve files with a changing name saved copy first, because those can’t be out of date.",
+  "t": "名前が変わるファイルは、保存したコピーを優先して配信します。古くなりようがないからです。"
+ },
+ "3d15628155cb": {
+  "en": "Step 3: Run it, then break it",
+  "t": "ステップ 3：実行し、それから壊す"
+ },
+ "3ebd48b0f61a": {
+  "en": "<strong>Option C: Network first.</strong> The worker asks the network, saves the answer, and uses the saved copy only when there is no signal. Each visit costs a short question to the server.",
+  "t": "<strong>選択肢 C：ネットワークを優先する。</strong>ワーカーはネットワークに問い合わせ、答えを保存し、電波がないときだけ保存したコピーを使います。訪問のたびに、サーバーへの短い問い合わせが 1 回かかります。"
+ },
+ "5f302c8ffc40": {
+  "en": "This article shows two things: a small offline worker that prefers the new version, and a script that rehearses a deploy in a real browser, so you know what a returning visitor sees.",
+  "t": "この記事では 2 つのものを紹介します。新しいバージョンを優先する小さなオフラインワーカーと、本物のブラウザーでデプロイをリハーサルするスクリプトです。これで、再訪した人に何が見えるかがわかります。"
+ },
+ "60a9a2ddbc64": {
+  "en": "The page of the example shows <code>Build 1</code>, and its script marks the page with a <code>1</code>. The rehearsal copies the site, serves it like GitHub Pages does, visits it, changes both files and visits again. Save it as <code>tools/check-deploy.mjs</code>:",
+  "t": "サンプルのページには <code>Build 1</code> と表示され、スクリプトがページに <code>1</code> という印を付けます。リハーサルは、サイトをコピーし、GitHub Pages と同じように配信し、訪問し、両方のファイルを変え、もう一度訪問します。<code>tools/check-deploy.mjs</code> という名前で保存してください。"
+ },
+ "6a04a12f48fe": {
+  "en": "The part that is easy to miss is <code>cache: 'no-cache'</code>. It doesn’t mean “don’t save”. It means “ask the server whether my copy is still good”. Without it, <code>fetch</code> may be answered by the browser’s own ten-minute copy, and your network first worker hands out an old file with full confidence.",
+  "t": "見落としやすいのは <code>cache: 'no-cache'</code> です。「保存しない」という意味ではありません。「私のコピーがまだ有効かサーバーに聞け」という意味です。これがないと、<code>fetch</code> にはブラウザー自身の 10 分間のコピーが答えることがあり、ネットワーク優先のはずのワーカーが、自信たっぷりに古いファイルを渡してしまいます。"
+ },
+ "6c4f19089012": {
+  "en": "A worker that answers with its saved copy first failed the same two checks. The script ends with an error in both cases, so your CI can stop the deploy.",
+  "t": "保存したコピーを先に返すワーカーも、同じ 2 つのチェックに失敗しました。どちらの場合もスクリプトはエラーで終わるので、CI でデプロイを止められます。"
+ },
+ "72a1d1f0da32": {
+  "en": "Prove that returning visitors get the new version, before they tell you that they don't.",
+  "t": "「新しくなっていない」と言われる前に、再訪した人に新しいバージョンが届くことを証明しましょう。"
+ },
+ "8109fb061bfb": {
+  "en": "An AI assistant that is asked to “make it load faster” may well suggest saved copies first. My fishing game’s <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/blob/main/CLAUDE.md\">rules file</a> has a section for this, “Fresh after every deploy”. It says that a file may be served saved copy first only if its name changes with every build, and that the rehearsal must run after anyone touches the worker.",
+  "t": "「もっと速く読み込まれるようにして」と頼まれた AI アシスタントは、保存したコピーを優先するよう提案するかもしれません。私の釣りゲームの<a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/blob/main/CLAUDE.md\">ルールファイル</a>には、このための「Fresh after every deploy」という節があります。保存したコピーを優先してよいのは、ビルドのたびに名前が変わるファイルだけであること、そして誰かがワーカーに触れたら必ずリハーサルを実行することが書かれています。"
+ },
+ "89da31f460f0": {
+  "en": "<strong>The browser’s own copy.</strong> A server tells the browser how long it may keep each file. GitHub Pages, for example, says ten minutes. During that time, the browser may not even ask.",
+  "t": "<strong>ブラウザー自身のコピー。</strong>サーバーは、各ファイルをどれだけの間持っていてよいかをブラウザーに伝えます。たとえば GitHub Pages は 10 分としています。その間、ブラウザーは問い合わせすらしないことがあります。"
+ },
+ "a4c678c92c18": {
+  "en": "A check that has never failed proves little, so break the worker on purpose. In a test, taking out <code>{ cache: 'no-cache' }</code> gave this:",
+  "t": "一度も失敗したことのないチェックは、ほとんど何も証明しません。そこで、わざとワーカーを壊します。テストでは、<code>{ cache: 'no-cache' }</code> を取り除くと次のようになりました。"
+ },
+ "a5ea0d90b31a": {
+  "en": "This is <code>site/sw.js</code> for a small example site with a page and a script:",
+  "t": "これは、ページ 1 つとスクリプト 1 つの小さなサンプルサイト用の <code>site/sw.js</code> です。"
+ },
+ "aafac2b2dd59": {
+  "en": "If your visitors keep seeing old versions and nobody can say why, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can find out where they come from.",
+  "t": "訪問者に古いバージョンが見え続け、理由を誰も説明できないなら、<a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> がどこから来ているのかを突き止めます。"
+ },
+ "afaeaaf1fe2e": {
+  "en": "For a Godot game, <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Test-GodotWebDeploy\">Test-GodotWebDeploy</a> does this rehearsal for the exported game.",
+  "t": "Godot のゲームなら、<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Test-GodotWebDeploy\">Test-GodotWebDeploy</a> が、エクスポートしたゲームでこのリハーサルを行います。"
+ },
+ "b2bb07405854": {
+  "en": "<strong>A slow connection waits.</strong> This worker has no time limit. My own sites give up after four seconds and show the saved copy.",
+  "t": "<strong>遅い接続では待たされます。</strong>このワーカーには時間制限がありません。私のサイトでは、4 秒であきらめて保存したコピーを表示します。"
+ },
+ "bb3c4dcf9faa": {
+  "en": "Add the four-second limit, and then a check that a very slow server still opens the page.",
+  "t": "4 秒の制限を加え、それから、とても遅いサーバーでもページが開くことのチェックを加えます。"
+ },
+ "be4a4d80bcdc": {
+  "en": "<strong>It doesn’t check your host’s own cache.</strong> A content network in front of your site can hold an old copy too.",
+  "t": "<strong>ホスト自身のキャッシュはチェックしません。</strong>サイトの前にあるコンテンツ配信ネットワークも、古いコピーを持っていることがあります。"
+ },
+ "cb26f914f9e0": {
+  "en": "<strong>It can’t help visitors who already have a bad worker.</strong> They need at least one more visit before the new worker takes over.",
+  "t": "<strong>すでに悪いワーカーを持っている訪問者は助けられません。</strong>新しいワーカーに切り替わるまでに、少なくとももう 1 回の訪問が必要です。"
+ },
+ "da2c7b3987cd": {
+  "en": "<strong>Option B: Saved copy first.</strong> It is fast, and it is the usual advice for files whose name changes with every build, such as <code>app.3f9a1c.js</code>. For pages and for files that keep their name, it serves yesterday’s version.",
+  "t": "<strong>選択肢 B：保存したコピーを優先する。</strong>速く、<code>app.3f9a1c.js</code> のようにビルドのたびに名前が変わるファイルには、よく勧められる方法です。ページや、名前の変わらないファイルでは、昨日のバージョンを出してしまいます。"
+ },
+ "e0ab8d18a5d7": {
+  "en": "Where the old version comes from",
+  "t": "古いバージョンはどこから来るのか"
+ },
+ "e4e6df2cbaff": {
+  "en": "“Try refreshing” is a support answer, and it reaches only the people who complain. A rehearsal takes seconds, and it asks the question that matters: what does someone see who was here yesterday?",
+  "t": "「再読み込みしてみてください」はサポートの答えで、届くのは苦情を言ってくれた人だけです。リハーサルは数秒で終わり、大切な問いに答えます。昨日ここに来た人には、何が見えるのか。"
+ },
+ "e8051eaf6169": {
+  "en": "Step 4: Write the rule down",
+  "t": "ステップ 4：ルールを書き留める"
+ },
+ "eaecf8acf569": {
+  "en": "I use Option C for pages and for every file that keeps its name.",
+  "t": "私は、ページと、名前の変わらないすべてのファイルに選択肢 C を使っています。"
+ },
+ "edf8b25933b2": {
+  "en": "<strong>It tests one browser.</strong> Playwright can also run Firefox and WebKit, and it is worth trying the ones your visitors use.",
+  "t": "<strong>テストするのは 1 つのブラウザーです。</strong>Playwright は Firefox と WebKit も動かせるので、訪問者が使うものを試す価値があります。"
+ },
+ "f6cab8a5738e": {
+  "en": "It needs <a href=\"https://playwright.dev/\">Playwright</a>: <code>npm install --save-dev playwright</code>, then <code>npx playwright install chromium</code>. For your own site, change the two <code>deploy</code> lines and what <code>visit</code> reads from the page.",
+  "t": "<a href=\"https://playwright.dev/\">Playwright</a> が必要です。<code>npm install --save-dev playwright</code> を実行し、それから <code>npx playwright install chromium</code> を実行します。自分のサイトで使うには、2 つの <code>deploy</code> の行と、<code>visit</code> がページから読み取るものを変えてください。"
+ },
+ "f7f953101067": {
+  "en": "Step 2: Rehearse a deploy",
+  "t": "ステップ 2：デプロイをリハーサルする"
+ }
+}

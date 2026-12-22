@@ -1,0 +1,134 @@
+{
+ "0f167bd47935": {
+  "en": "Step 1: Write the worker",
+  "t": "الخطوة 1: اكتب الـ worker"
+ },
+ "144f938e55b5": {
+  "en": "With the worker from Step 1:",
+  "t": "مع الـ worker من الخطوة 1:"
+ },
+ "16ccbfbc7b43": {
+  "en": "When Your Website Shows Yesterday's Version: Building a Deploy Rehearsal · Blog",
+  "t": "عندما يعرض موقعك إصدار الأمس: بناء بروفة للنشر · المدونة"
+ },
+ "178579391c06": {
+  "en": "<strong>A service worker.</strong> This is the script that lets a website be installed and open without a signal. It sits between the page and the network, and it decides which copy to hand over. If it answers with its saved copy first, a visitor can keep getting an old version for as long as that copy exists.",
+  "t": "<strong>الـ service worker.</strong> هذا هو السكربت الذي يتيح تثبيت الموقع وفتحه من دون إشارة. يقف بين الصفحة والشبكة، ويقرر أي نسخة يسلّم. وإذا كان يجيب بنسخته المحفوظة أولًا، فقد يستمر الزائر في الحصول على إصدار قديم ما دامت تلك النسخة موجودة."
+ },
+ "1e018cff3c8e": {
+  "en": "<strong>Option A: No service worker.</strong> If nobody needs your site offline, this is the best answer. Old files last as long as the server allows, and no longer.",
+  "t": "<strong>الخيار أ: من دون service worker.</strong> إذا لم يكن أحد يحتاج إلى موقعك دون اتصال، فهذا أفضل جواب. تبقى الملفات القديمة المدة التي يسمح بها الخادم، لا أكثر."
+ },
+ "23ab1af8b2dc": {
+  "en": "You fixed the price, deployed the site and checked it yourself. An hour later a customer sends a screenshot with the old price. You ask them to refresh. It works for them, and you have learned nothing about the next hundred visitors.",
+  "t": "أصلحت السعر، ونشرت الموقع، وتحققت منه بنفسك. وبعد ساعة يرسل عميل لقطة شاشة فيها السعر القديم. تطلب منه تحديث الصفحة. فينجح ذلك معه، ولم تتعلم شيئًا عن الزوار المئة التالين."
+ },
+ "28606cf54a6b": {
+  "en": "There are two places to look.",
+  "t": "هناك مكانان للبحث."
+ },
+ "37208965d0f0": {
+  "en": "Serve files with a changing name saved copy first, because those can’t be out of date.",
+  "t": "قدّم النسخة المحفوظة أولًا للملفات ذات الاسم المتغير، لأنها لا يمكن أن تكون قديمة."
+ },
+ "3d15628155cb": {
+  "en": "Step 3: Run it, then break it",
+  "t": "الخطوة 3: شغّله، ثم اكسره"
+ },
+ "3ebd48b0f61a": {
+  "en": "<strong>Option C: Network first.</strong> The worker asks the network, saves the answer, and uses the saved copy only when there is no signal. Each visit costs a short question to the server.",
+  "t": "<strong>الخيار ج: الشبكة أولًا.</strong> يسأل الـ worker الشبكة، ويحفظ الجواب، ولا يستخدم النسخة المحفوظة إلا عند غياب الإشارة. وتكلف كل زيارة سؤالًا قصيرًا للخادم."
+ },
+ "5f302c8ffc40": {
+  "en": "This article shows two things: a small offline worker that prefers the new version, and a script that rehearses a deploy in a real browser, so you know what a returning visitor sees.",
+  "t": "يوضح هذا المقال أمرين: service worker صغيرًا للعمل دون اتصال يفضّل الإصدار الجديد، وسكربتًا يجري بروفة للنشر في متصفح حقيقي، حتى تعرف ما يراه الزائر العائد."
+ },
+ "60a9a2ddbc64": {
+  "en": "The page of the example shows <code>Build 1</code>, and its script marks the page with a <code>1</code>. The rehearsal copies the site, serves it like GitHub Pages does, visits it, changes both files and visits again. Save it as <code>tools/check-deploy.mjs</code>:",
+  "t": "تعرض صفحة المثال <code>Build 1</code>، ويضع سكربتها على الصفحة العلامة <code>1</code>. تنسخ البروفة الموقع، وتقدّمه كما يفعل GitHub Pages، وتزوره، وتغيّر الملفين، ثم تزوره من جديد. احفظه باسم <code>tools/check-deploy.mjs</code>:"
+ },
+ "6a04a12f48fe": {
+  "en": "The part that is easy to miss is <code>cache: 'no-cache'</code>. It doesn’t mean “don’t save”. It means “ask the server whether my copy is still good”. Without it, <code>fetch</code> may be answered by the browser’s own ten-minute copy, and your network first worker hands out an old file with full confidence.",
+  "t": "الجزء الذي يسهل إغفاله هو <code>cache: 'no-cache'</code>. وهو لا يعني «لا تحفظ». بل يعني «اسأل الخادم هل نسختي ما زالت صالحة». ومن دونه، قد يجيب المتصفح عن <code>fetch</code> بنسخته الخاصة ذات الدقائق العشر، فيسلّم الـ worker الذي يفضّل الشبكة ملفًا قديمًا بكل ثقة."
+ },
+ "6c4f19089012": {
+  "en": "A worker that answers with its saved copy first failed the same two checks. The script ends with an error in both cases, so your CI can stop the deploy.",
+  "t": "وفشل worker يجيب بنسخته المحفوظة أولًا في الفحصين نفسيهما. ينتهي السكربت بخطأ في الحالتين، فيستطيع الـ CI لديك إيقاف النشر."
+ },
+ "72a1d1f0da32": {
+  "en": "Prove that returning visitors get the new version, before they tell you that they don't.",
+  "t": "أثبت أن الزوار العائدين يحصلون على الإصدار الجديد، قبل أن يخبروك هم بأنهم لا يحصلون عليه."
+ },
+ "8109fb061bfb": {
+  "en": "An AI assistant that is asked to “make it load faster” may well suggest saved copies first. My fishing game’s <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/blob/main/CLAUDE.md\">rules file</a> has a section for this, “Fresh after every deploy”. It says that a file may be served saved copy first only if its name changes with every build, and that the rehearsal must run after anyone touches the worker.",
+  "t": "المساعد الذكي الذي يُطلب منه أن «يجعله يُحمَّل أسرع» قد يقترح فعلًا النسخ المحفوظة أولًا. في <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/blob/main/CLAUDE.md\">ملف القواعد</a> الخاص بلعبة الصيد لديّ قسم لهذا، بعنوان «Fresh after every deploy». ويقول إن الملف لا يجوز تقديم نسخته المحفوظة أولًا إلا إذا كان اسمه يتغير مع كل بناء، وإن البروفة يجب أن تُشغَّل بعد أن يمس أي أحد الـ worker."
+ },
+ "89da31f460f0": {
+  "en": "<strong>The browser’s own copy.</strong> A server tells the browser how long it may keep each file. GitHub Pages, for example, says ten minutes. During that time, the browser may not even ask.",
+  "t": "<strong>نسخة المتصفح الخاصة.</strong> يخبر الخادم المتصفح بالمدة التي يجوز له فيها الاحتفاظ بكل ملف. فـ GitHub Pages مثلًا يقول عشر دقائق. وخلال تلك المدة، قد لا يسأل المتصفح أصلًا."
+ },
+ "a4c678c92c18": {
+  "en": "A check that has never failed proves little, so break the worker on purpose. In a test, taking out <code>{ cache: 'no-cache' }</code> gave this:",
+  "t": "الفحص الذي لم يفشل قط لا يثبت الكثير، لذا اكسر الـ worker عمدًا. في اختبار، أعطت إزالة <code>{ cache: 'no-cache' }</code> هذه النتيجة:"
+ },
+ "a5ea0d90b31a": {
+  "en": "This is <code>site/sw.js</code> for a small example site with a page and a script:",
+  "t": "هذا هو <code>site/sw.js</code> لموقع مثال صغير فيه صفحة وسكربت:"
+ },
+ "aafac2b2dd59": {
+  "en": "If your visitors keep seeing old versions and nobody can say why, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can find out where they come from.",
+  "t": "إذا كان زوارك يستمرون في رؤية إصدارات قديمة ولا يستطيع أحد معرفة السبب، فيمكن لـ <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> اكتشاف مصدرها."
+ },
+ "afaeaaf1fe2e": {
+  "en": "For a Godot game, <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Test-GodotWebDeploy\">Test-GodotWebDeploy</a> does this rehearsal for the exported game.",
+  "t": "بالنسبة إلى لعبة Godot، يجري <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Test-GodotWebDeploy\">Test-GodotWebDeploy</a> هذه البروفة للعبة المصدَّرة."
+ },
+ "b2bb07405854": {
+  "en": "<strong>A slow connection waits.</strong> This worker has no time limit. My own sites give up after four seconds and show the saved copy.",
+  "t": "<strong>الاتصال البطيء ينتظر.</strong> ليس لهذا الـ worker حد زمني. أما مواقعي أنا فتستسلم بعد أربع ثوانٍ وتعرض النسخة المحفوظة."
+ },
+ "bb3c4dcf9faa": {
+  "en": "Add the four-second limit, and then a check that a very slow server still opens the page.",
+  "t": "أضف حد الثواني الأربع، ثم فحصًا للتأكد من أن خادمًا بطيئًا جدًا ما زال يفتح الصفحة."
+ },
+ "be4a4d80bcdc": {
+  "en": "<strong>It doesn’t check your host’s own cache.</strong> A content network in front of your site can hold an old copy too.",
+  "t": "<strong>لا يفحص ذاكرة التخزين المؤقت لدى مضيفك.</strong> قد تحتفظ شبكة توصيل محتوى أمام موقعك بنسخة قديمة أيضًا."
+ },
+ "cb26f914f9e0": {
+  "en": "<strong>It can’t help visitors who already have a bad worker.</strong> They need at least one more visit before the new worker takes over.",
+  "t": "<strong>لا يستطيع مساعدة الزوار الذين لديهم بالفعل worker سيئ.</strong> فهم يحتاجون إلى زيارة أخرى على الأقل قبل أن يتولى الـ worker الجديد العمل."
+ },
+ "da2c7b3987cd": {
+  "en": "<strong>Option B: Saved copy first.</strong> It is fast, and it is the usual advice for files whose name changes with every build, such as <code>app.3f9a1c.js</code>. For pages and for files that keep their name, it serves yesterday’s version.",
+  "t": "<strong>الخيار ب: النسخة المحفوظة أولًا.</strong> هذا سريع، وهو النصيحة المعتادة للملفات التي يتغير اسمها مع كل بناء، مثل <code>app.3f9a1c.js</code>. أما للصفحات وللملفات التي تحتفظ باسمها، فهو يقدم إصدار الأمس."
+ },
+ "e0ab8d18a5d7": {
+  "en": "Where the old version comes from",
+  "t": "من أين يأتي الإصدار القديم"
+ },
+ "e4e6df2cbaff": {
+  "en": "“Try refreshing” is a support answer, and it reaches only the people who complain. A rehearsal takes seconds, and it asks the question that matters: what does someone see who was here yesterday?",
+  "t": "«جرّب تحديث الصفحة» جواب دعم فني، ولا يصل إلا إلى من يشتكون. أما البروفة فتستغرق ثواني، وتطرح السؤال المهم: ماذا يرى من كان هنا أمس؟"
+ },
+ "e8051eaf6169": {
+  "en": "Step 4: Write the rule down",
+  "t": "الخطوة 4: دوّن القاعدة"
+ },
+ "eaecf8acf569": {
+  "en": "I use Option C for pages and for every file that keeps its name.",
+  "t": "أستخدم الخيار ج للصفحات ولكل ملف يحتفظ باسمه."
+ },
+ "edf8b25933b2": {
+  "en": "<strong>It tests one browser.</strong> Playwright can also run Firefox and WebKit, and it is worth trying the ones your visitors use.",
+  "t": "<strong>يختبر متصفحًا واحدًا.</strong> يستطيع Playwright أيضًا تشغيل Firefox وWebKit، ومن المفيد تجربة ما يستخدمه زوارك."
+ },
+ "f6cab8a5738e": {
+  "en": "It needs <a href=\"https://playwright.dev/\">Playwright</a>: <code>npm install --save-dev playwright</code>, then <code>npx playwright install chromium</code>. For your own site, change the two <code>deploy</code> lines and what <code>visit</code> reads from the page.",
+  "t": "يحتاج إلى <a href=\"https://playwright.dev/\">Playwright</a>: <code>npm install --save-dev playwright</code>، ثم <code>npx playwright install chromium</code>. ولموقعك أنت، غيّر سطري <code>deploy</code> وما يقرؤه <code>visit</code> من الصفحة."
+ },
+ "f7f953101067": {
+  "en": "Step 2: Rehearse a deploy",
+  "t": "الخطوة 2: أجرِ بروفة للنشر"
+ }
+}

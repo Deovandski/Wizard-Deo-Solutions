@@ -1,0 +1,158 @@
+{
+ "0f786e218e38": {
+  "en": "My own script does Option B. If the history matters to your business, do both. They answer different questions, and a second script is all it takes.",
+  "t": "제 스크립트는 옵션 B를 합니다. 기록이 업무에 중요하다면 둘 다 하세요. 둘은 서로 다른 질문에 답하고, 스크립트를 하나만 더 쓰면 됩니다."
+ },
+ "12604a71a732": {
+  "en": "It makes a folder with today’s date and one folder inside for each repository. Three details make it safe to rely on:",
+  "t": "오늘 날짜로 폴더를 만들고, 그 안에 저장소마다 폴더를 하나씩 만듭니다. 믿고 쓸 수 있게 해 주는 세부 사항이 세 가지 있습니다."
+ },
+ "15056480dbdc": {
+  "en": "Compare the number of repositories in the summary with last month’s. A missing one should be a decision.",
+  "t": "요약에 나온 저장소 수를 지난달과 비교하세요. 하나가 없어졌다면 그것은 누군가의 결정이어야 합니다."
+ },
+ "1764a4a750c7": {
+  "en": "In the test, the whole history came back. Try it with your most important project, build it, and only then call it a backup.",
+  "t": "테스트에서는 전체 기록이 돌아왔습니다. 가장 중요한 프로젝트로 해 보고, 빌드까지 해 본 다음에야 백업이라고 부르세요."
+ },
+ "2117bcd37451": {
+  "en": "<strong>Option C: Save the history.</strong> You get every version since the beginning, in a form that only Git can read.",
+  "t": "<strong>옵션 C: 기록을 저장한다.</strong> 처음부터 지금까지의 모든 버전을 얻지만, Git만 읽을 수 있는 형태입니다."
+ },
+ "2b4b6447879a": {
+  "en": "Run both on a schedule. The page of the first script has the commands for Windows.",
+  "t": "둘 다 예약해서 실행하세요. Windows용 명령은 첫 번째 스크립트의 페이지에 있습니다."
+ },
+ "2db492058457": {
+  "en": "When GitHub Holds Your Only Copy: Backing Up Every Repository",
+  "t": "GitHub에만 유일한 사본이 있을 때: 모든 저장소 백업하기"
+ },
+ "3d649534c06c": {
+  "en": "You can clone from the file as if it were a website:",
+  "t": "이 파일을 웹사이트 주소처럼 써서 복제할 수 있습니다."
+ },
+ "43e34cb71ac0": {
+  "en": "Git can put a whole repository into one file, called a bundle. This script makes one for each repository and checks it. Save it as <code>Save-RepoHistory.ps1</code>:",
+  "t": "Git은 저장소 전체를 번들이라는 파일 하나에 담을 수 있습니다. 이 스크립트는 저장소마다 번들을 하나씩 만들고 검사합니다. <code>Save-RepoHistory.ps1</code>로 저장하세요."
+ },
+ "473c9b5a7eff": {
+  "en": "It uses your own Git sign-in, so private repositories work if you can clone them on that computer.",
+  "t": "내 Git 로그인 정보를 그대로 사용하므로, 그 컴퓨터에서 복제할 수 있는 비공개 저장소라면 함께 백업됩니다."
+ },
+ "4a22d0bc6cb8": {
+  "en": "It covers public repositories only.",
+  "t": "공개 저장소만 다룹니다."
+ },
+ "5379af6c8a9c": {
+  "en": "Give your AI agents an account or a key that can’t delete repositories. The best backup is the one that you don’t need.",
+  "t": "AI 에이전트에게는 저장소를 삭제할 수 없는 계정이나 키를 주세요. 가장 좋은 백업은 쓸 일이 없는 백업입니다."
+ },
+ "63929648f05f": {
+  "en": "The Github Backups folder on a home server in Windows Explorer: four full backups from November and December 2026, each in a folder named after its date, next to the script and its runner",
+  "t": "Windows 탐색기로 본 홈 서버의 Github Backups 폴더: 2026년 11월과 12월의 전체 백업 네 개가 날짜를 이름으로 한 폴더에 각각 들어 있고, 옆에 스크립트와 실행 파일이 있다"
+ },
+ "678bb6502c46": {
+  "en": "<strong>Bundles don’t include large files.</strong> Files stored with Git LFS are missing from Step 2. Step 1 covers them for public repositories.",
+  "t": "<strong>번들에는 큰 파일이 들어가지 않습니다.</strong> Git LFS로 저장한 파일은 2단계에서 빠집니다. 공개 저장소라면 1단계가 챙겨 줍니다."
+ },
+ "704e3d3e1f8c": {
+  "en": "These are the dated folders of the first script on my own server:",
+  "t": "제 서버에 있는 첫 번째 스크립트의 날짜별 폴더입니다."
+ },
+ "71ce2828fca2": {
+  "en": "In a test with two of my public repositories, it gave this, along with a line from Git that says that each file is okay:",
+  "t": "제 공개 저장소 두 개로 테스트했을 때 아래와 같은 결과가 나왔고, 각 파일이 정상이라는 Git의 메시지도 한 줄씩 함께 나왔습니다."
+ },
+ "7751afdce219": {
+  "en": "Write the addresses of your repositories in <code>repos.txt</code>, one on each line, and run it:",
+  "t": "<code>repos.txt</code>에 저장소 주소를 한 줄에 하나씩 적고 실행합니다."
+ },
+ "7a10f1146ce8": {
+  "en": "It is tempting to keep one copy and update it every night. If someone deletes a branch by mistake, that copy faithfully deletes it too. Both scripts make a new folder for each day, so yesterday’s version is still there. Delete old folders by hand, or keep one for each month.",
+  "t": "사본을 하나만 두고 매일 밤 업데이트하고 싶어지기 쉽습니다. 하지만 누군가 실수로 브랜치를 지우면 그 사본도 충실하게 그 브랜치를 지웁니다. 두 스크립트 모두 날마다 새 폴더를 만들기 때문에 어제 버전은 그대로 남아 있습니다. 오래된 폴더는 직접 지우거나 달마다 하나씩만 남기세요."
+ },
+ "7f1fc1923052": {
+  "en": "“It’s on GitHub” describes where your work is. It doesn’t say that you have a backup. An evening with two scripts gives you a copy that depends on nobody’s account, and a restore that you have seen with your own eyes.",
+  "t": "“GitHub에 있다”는 말은 작업물이 어디에 있는지를 말해 줄 뿐, 백업이 있다는 뜻은 아닙니다. 하루 저녁 스크립트 두 개에 시간을 쓰면, 누구의 계정에도 기대지 않는 사본과 두 눈으로 확인한 복원이 생깁니다."
+ },
+ "80e6ff328667": {
+  "en": "You have thirty repositories on GitHub. Four of them are on your computer. The rest exist in one place, behind one account. If you lose that account, or an AI agent with too much access cleans up the wrong repository, you have no other copy to go back to.",
+  "t": "GitHub에 저장소가 서른 개 있습니다. 그중 네 개는 내 컴퓨터에도 있습니다. 나머지는 계정 하나 뒤에, 한 곳에만 있습니다. 그 계정을 잃거나, 권한이 너무 많은 AI 에이전트가 엉뚱한 저장소를 정리해 버리면 돌아갈 다른 사본이 없습니다."
+ },
+ "8e3432090bcd": {
+  "en": "Step 3: Restore one",
+  "t": "3단계: 하나 복원해 보기"
+ },
+ "98a5dd4053f3": {
+  "en": "<strong>Secrets aren’t included.</strong> The keys that your GitHub Actions use can’t be read back from GitHub. Keep them in a password manager.",
+  "t": "<strong>비밀 값은 포함되지 않습니다.</strong> GitHub Actions가 쓰는 키는 GitHub에서 다시 읽어 올 수 없습니다. 비밀번호 관리자에 보관하세요."
+ },
+ "a32bd1ade126": {
+  "en": "Step 1: Save the files",
+  "t": "1단계: 파일 저장하기"
+ },
+ "a44a548b447f": {
+  "en": "Step 2: Save the history",
+  "t": "2단계: 기록 저장하기"
+ },
+ "a7b401ac3d4d": {
+  "en": "<strong>Issues, pull requests and settings aren’t in Git.</strong> The discussions about why something was built stay on GitHub. <a href=\"https://docs.github.com/en/repositories/archiving-a-github-repository/backing-up-a-repository\">GitHub’s page about backups</a> lists other ways to get some of it.",
+  "t": "<strong>이슈, 풀 리퀘스트, 설정은 Git에 없습니다.</strong> 왜 그렇게 만들었는지에 대한 논의는 GitHub에 남습니다. <a href=\"https://docs.github.com/en/repositories/archiving-a-github-repository/backing-up-a-repository\">백업에 관한 GitHub 문서</a>에 그중 일부를 가져오는 다른 방법이 나와 있습니다."
+ },
+ "ab6ca6f11840": {
+  "en": "<strong>It marks what is unfinished.</strong> While a repository is being copied, its folder has a file called <code>_BACKUP-INCOMPLETE.txt</code>. If the power goes out, you can see it, and the next run on that day does that repository again.",
+  "t": "<strong>끝나지 않은 것을 표시합니다.</strong> 저장소를 복사하는 동안 그 폴더에는 <code>_BACKUP-INCOMPLETE.txt</code> 파일이 있습니다. 정전이 되어도 그 파일을 보고 알 수 있고, 같은 날 다시 실행하면 그 저장소를 처음부터 다시 처리합니다."
+ },
+ "b5e06eb6a6f6": {
+  "en": "Step 4: Keep more than one date",
+  "t": "4단계: 날짜를 하나만 두지 않기"
+ },
+ "b93006240265": {
+  "en": "<strong>Option A: Trust GitHub.</strong> GitHub protects its own computers well. It can’t protect you from your own mistakes, from a stolen password or from a locked account.",
+  "t": "<strong>옵션 A: GitHub를 믿는다.</strong> GitHub는 자기 컴퓨터를 잘 보호합니다. 하지만 내 실수나 도난당한 비밀번호, 잠긴 계정으로부터 나를 지켜 줄 수는 없습니다."
+ },
+ "ce3b31cd67c0": {
+  "en": "Two PowerShell scripts that back up all your GitHub repositories: one saves plain files, the other saves the full history and checks it.",
+  "t": "모든 GitHub 저장소를 백업하는 PowerShell 스크립트 두 개: 하나는 일반 파일을 저장하고, 다른 하나는 전체 기록을 저장하고 검사합니다."
+ },
+ "cf90fff4098b": {
+  "en": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/PowerShell/Backup-GitHubRepos\">Backup-GitHubRepos</a> asks GitHub for the list of your repositories, so you never have to keep that list yourself. A project that you started yesterday is in tonight’s backup.",
+  "t": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/PowerShell/Backup-GitHubRepos\">Backup-GitHubRepos</a>는 GitHub에 저장소 목록을 물어보므로, 목록을 직접 관리할 필요가 없습니다. 어제 시작한 프로젝트도 오늘 밤 백업에 들어갑니다."
+ },
+ "cfb7a9302478": {
+  "en": "<strong>It writes a summary.</strong> <code>_backup-summary.csv</code> has a line for each repository, with its size and what went wrong.",
+  "t": "<strong>요약을 남깁니다.</strong> <code>_backup-summary.csv</code>에는 저장소마다 한 줄씩, 크기와 무엇이 잘못되었는지가 적힙니다."
+ },
+ "d97bb2baa861": {
+  "en": "This article shows how to back up all of your repositories to a disk of your own, in two forms: files that you can open, and history that you can restore.",
+  "t": "이 글에서는 모든 저장소를 내 디스크에 두 가지 형태로 백업하는 방법을 소개합니다. 열어 볼 수 있는 파일과, 복원할 수 있는 기록입니다."
+ },
+ "da8cd25fc289": {
+  "en": "<strong>It is still one more copy in one place.</strong> Keep one outside your office too.",
+  "t": "<strong>그래도 여전히 한 곳에 있는 사본 하나일 뿐입니다.</strong> 사무실 밖에도 하나 두세요."
+ },
+ "e1a25df29f05": {
+  "en": "Keep plain files you can open and history you can restore, on a disk that you control.",
+  "t": "열어 볼 수 있는 일반 파일과 복원할 수 있는 기록을, 직접 관리하는 디스크에 보관하세요."
+ },
+ "e2188a50e4cd": {
+  "en": "<strong>Option B: Download the files.</strong> You get the newest version of each project as normal folders. Anyone can open them without Git. The history is gone.",
+  "t": "<strong>옵션 B: 파일을 내려받는다.</strong> 각 프로젝트의 최신 버전이 일반 폴더로 생깁니다. Git 없이도 누구나 열 수 있습니다. 기록은 남지 않습니다."
+ },
+ "e897a635b431": {
+  "en": "The first script runs on Windows, macOS and Linux. The second one was tested with PowerShell 7 on Linux.",
+  "t": "첫 번째 스크립트는 Windows, macOS, Linux에서 실행됩니다. 두 번째는 Linux의 PowerShell 7에서 테스트했습니다."
+ },
+ "eb417e2a6256": {
+  "en": "<strong>It includes large files.</strong> Files stored with Git LFS are easy to forget, because a normal download has only a small text file in their place. You need Git LFS installed for this.",
+  "t": "<strong>큰 파일도 포함합니다.</strong> Git LFS로 저장한 파일은 잊기 쉽습니다. 일반 다운로드에는 그 자리에 작은 텍스트 파일만 있기 때문입니다. 이 기능을 쓰려면 Git LFS가 설치되어 있어야 합니다."
+ },
+ "f7653ff1e1d8": {
+  "en": "If your company’s code lives in one account that one person controls, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you change that before it matters.",
+  "t": "회사 코드가 한 사람이 관리하는 계정 하나에 들어 있다면, 문제가 되기 전에 바꾸도록 <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a>가 도와드릴 수 있습니다."
+ },
+ "fb7d3a0dafc0": {
+  "en": "When GitHub Holds Your Only Copy: Backing Up Every Repository · Blog",
+  "t": "GitHub에만 유일한 사본이 있을 때: 모든 저장소 백업하기 · 블로그"
+ }
+}

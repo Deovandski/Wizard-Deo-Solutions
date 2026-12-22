@@ -1,0 +1,158 @@
+{
+ "0f786e218e38": {
+  "en": "My own script does Option B. If the history matters to your business, do both. They answer different questions, and a second script is all it takes.",
+  "t": "我自己的脚本做的是方案 B。如果历史对你的业务很重要，那就两个都做。它们回答的是不同的问题，而你只需要再多一个脚本。"
+ },
+ "12604a71a732": {
+  "en": "It makes a folder with today’s date and one folder inside for each repository. Three details make it safe to rely on:",
+  "t": "它会建一个以当天日期命名的文件夹，里面给每个仓库各建一个文件夹。有三个细节让它值得信赖："
+ },
+ "15056480dbdc": {
+  "en": "Compare the number of repositories in the summary with last month’s. A missing one should be a decision.",
+  "t": "把摘要里的仓库数量和上个月的比一比。少了一个，应该是有人决定的，而不是意外。"
+ },
+ "1764a4a750c7": {
+  "en": "In the test, the whole history came back. Try it with your most important project, build it, and only then call it a backup.",
+  "t": "在测试中，完整的历史都回来了。拿你最重要的项目试一次，把它构建出来，这之后才能称它为备份。"
+ },
+ "2117bcd37451": {
+  "en": "<strong>Option C: Save the history.</strong> You get every version since the beginning, in a form that only Git can read.",
+  "t": "<strong>方案 C：保存历史。</strong>你会得到从一开始到现在的每一个版本，不过这种形式只有 Git 能读。"
+ },
+ "2b4b6447879a": {
+  "en": "Run both on a schedule. The page of the first script has the commands for Windows.",
+  "t": "把两个脚本都设成定时运行。第一个脚本的页面上有适用于 Windows 的命令。"
+ },
+ "2db492058457": {
+  "en": "When GitHub Holds Your Only Copy: Backing Up Every Repository",
+  "t": "当 GitHub 上存着你唯一的副本：备份每一个仓库"
+ },
+ "3d649534c06c": {
+  "en": "You can clone from the file as if it were a website:",
+  "t": "你可以从这个文件克隆，就像它是一个网站一样："
+ },
+ "43e34cb71ac0": {
+  "en": "Git can put a whole repository into one file, called a bundle. This script makes one for each repository and checks it. Save it as <code>Save-RepoHistory.ps1</code>:",
+  "t": "Git 可以把整个仓库装进一个文件，叫做 bundle（包文件）。这个脚本会为每个仓库做一个，并加以检查。把它保存为 <code>Save-RepoHistory.ps1</code>："
+ },
+ "473c9b5a7eff": {
+  "en": "It uses your own Git sign-in, so private repositories work if you can clone them on that computer.",
+  "t": "它使用你自己的 Git 登录，所以只要你能在那台电脑上克隆私有仓库，它就能备份私有仓库。"
+ },
+ "4a22d0bc6cb8": {
+  "en": "It covers public repositories only.",
+  "t": "它只覆盖公开仓库。"
+ },
+ "5379af6c8a9c": {
+  "en": "Give your AI agents an account or a key that can’t delete repositories. The best backup is the one that you don’t need.",
+  "t": "给你的 AI 智能体一个不能删除仓库的账号或密钥。最好的备份，是你用不上的那一份。"
+ },
+ "63929648f05f": {
+  "en": "The Github Backups folder on a home server in Windows Explorer: four full backups from November and December 2026, each in a folder named after its date, next to the script and its runner",
+  "t": "Windows 资源管理器中，家用服务器上的 Github Backups 文件夹：2026 年 11 月和 12 月的四份完整备份，各在一个以日期命名的文件夹里，旁边是脚本和它的启动文件"
+ },
+ "678bb6502c46": {
+  "en": "<strong>Bundles don’t include large files.</strong> Files stored with Git LFS are missing from Step 2. Step 1 covers them for public repositories.",
+  "t": "<strong>bundle 不包含大文件。</strong>用 Git LFS 存储的文件不会出现在第 2 步的结果里。对于公开仓库，第 1 步会覆盖它们。"
+ },
+ "704e3d3e1f8c": {
+  "en": "These are the dated folders of the first script on my own server:",
+  "t": "这是我自己服务器上，第一个脚本生成的按日期命名的文件夹："
+ },
+ "71ce2828fca2": {
+  "en": "In a test with two of my public repositories, it gave this, along with a line from Git that says that each file is okay:",
+  "t": "用我的两个公开仓库测试时，它给出了下面的结果，另外 Git 还会输出一行，说明每个文件都没问题："
+ },
+ "7751afdce219": {
+  "en": "Write the addresses of your repositories in <code>repos.txt</code>, one on each line, and run it:",
+  "t": "把你的仓库地址写进 <code>repos.txt</code>，每行一个，然后运行："
+ },
+ "7a10f1146ce8": {
+  "en": "It is tempting to keep one copy and update it every night. If someone deletes a branch by mistake, that copy faithfully deletes it too. Both scripts make a new folder for each day, so yesterday’s version is still there. Delete old folders by hand, or keep one for each month.",
+  "t": "只留一份副本、每晚更新它，这很诱人。但如果有人误删了一个分支，那份副本也会忠实地把它删掉。这两个脚本每天都会新建一个文件夹，所以昨天的版本还在。旧文件夹可以手动删除，或者每个月留一个。"
+ },
+ "7f1fc1923052": {
+  "en": "“It’s on GitHub” describes where your work is. It doesn’t say that you have a backup. An evening with two scripts gives you a copy that depends on nobody’s account, and a restore that you have seen with your own eyes.",
+  "t": "“它在 GitHub 上”说的是你的成果在哪里，并不说明你有备份。花一个晚上，用两个脚本，你就能得到一份不依赖任何人账号的副本，以及一次亲眼见过的恢复。"
+ },
+ "80e6ff328667": {
+  "en": "You have thirty repositories on GitHub. Four of them are on your computer. The rest exist in one place, behind one account. If you lose that account, or an AI agent with too much access cleans up the wrong repository, you have no other copy to go back to.",
+  "t": "你在 GitHub 上有三十个仓库，其中四个在你的电脑上，其余的只存在于一个地方，系在一个账号上。如果你丢了那个账号，或者某个权限过大的 AI 智能体清理错了仓库，你就没有别的副本可以回头了。"
+ },
+ "8e3432090bcd": {
+  "en": "Step 3: Restore one",
+  "t": "第 3 步：恢复一个试试"
+ },
+ "98a5dd4053f3": {
+  "en": "<strong>Secrets aren’t included.</strong> The keys that your GitHub Actions use can’t be read back from GitHub. Keep them in a password manager.",
+  "t": "<strong>不包含机密信息。</strong>你的 GitHub Actions 所用的密钥无法从 GitHub 读回来。请把它们存在密码管理器里。"
+ },
+ "a32bd1ade126": {
+  "en": "Step 1: Save the files",
+  "t": "第 1 步：保存文件"
+ },
+ "a44a548b447f": {
+  "en": "Step 2: Save the history",
+  "t": "第 2 步：保存历史"
+ },
+ "a7b401ac3d4d": {
+  "en": "<strong>Issues, pull requests and settings aren’t in Git.</strong> The discussions about why something was built stay on GitHub. <a href=\"https://docs.github.com/en/repositories/archiving-a-github-repository/backing-up-a-repository\">GitHub’s page about backups</a> lists other ways to get some of it.",
+  "t": "<strong>Issues、拉取请求和设置不在 Git 里。</strong>关于“当初为什么要这样做”的讨论仍然留在 GitHub 上。<a href=\"https://docs.github.com/en/repositories/archiving-a-github-repository/backing-up-a-repository\">GitHub 关于备份的页面</a>列出了获取其中一部分内容的其他办法。"
+ },
+ "ab6ca6f11840": {
+  "en": "<strong>It marks what is unfinished.</strong> While a repository is being copied, its folder has a file called <code>_BACKUP-INCOMPLETE.txt</code>. If the power goes out, you can see it, and the next run on that day does that repository again.",
+  "t": "<strong>它会标出没完成的部分。</strong>仓库正在复制时，它的文件夹里会有一个名为 <code>_BACKUP-INCOMPLETE.txt</code> 的文件。万一停电，你一眼就能看出来，而当天的下一次运行会把那个仓库重做一遍。"
+ },
+ "b5e06eb6a6f6": {
+  "en": "Step 4: Keep more than one date",
+  "t": "第 4 步：保留不止一个日期"
+ },
+ "b93006240265": {
+  "en": "<strong>Option A: Trust GitHub.</strong> GitHub protects its own computers well. It can’t protect you from your own mistakes, from a stolen password or from a locked account.",
+  "t": "<strong>方案 A：相信 GitHub。</strong>GitHub 把自己的机器保护得很好。但它没法保护你免受自己的失误、密码被盗或账号被锁的影响。"
+ },
+ "ce3b31cd67c0": {
+  "en": "Two PowerShell scripts that back up all your GitHub repositories: one saves plain files, the other saves the full history and checks it.",
+  "t": "两个 PowerShell 脚本，备份你所有的 GitHub 仓库：一个保存普通文件，另一个保存完整历史并加以检查。"
+ },
+ "cf90fff4098b": {
+  "en": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/PowerShell/Backup-GitHubRepos\">Backup-GitHubRepos</a> asks GitHub for the list of your repositories, so you never have to keep that list yourself. A project that you started yesterday is in tonight’s backup.",
+  "t": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/PowerShell/Backup-GitHubRepos\">Backup-GitHubRepos</a> 会向 GitHub 索取你的仓库列表，所以你永远不用自己维护这份列表。昨天才开始的项目，今晚的备份里就有它。"
+ },
+ "cfb7a9302478": {
+  "en": "<strong>It writes a summary.</strong> <code>_backup-summary.csv</code> has a line for each repository, with its size and what went wrong.",
+  "t": "<strong>它会写一份摘要。</strong><code>_backup-summary.csv</code> 里每个仓库占一行，写着它的大小和出了什么问题。"
+ },
+ "d97bb2baa861": {
+  "en": "This article shows how to back up all of your repositories to a disk of your own, in two forms: files that you can open, and history that you can restore.",
+  "t": "本文介绍如何把你所有的仓库备份到自己的磁盘上，分两种形式：可以打开的文件，和可以恢复的历史。"
+ },
+ "da8cd25fc289": {
+  "en": "<strong>It is still one more copy in one place.</strong> Keep one outside your office too.",
+  "t": "<strong>它仍然只是放在一个地方的又一份副本。</strong>办公室以外的地方也要留一份。"
+ },
+ "e1a25df29f05": {
+  "en": "Keep plain files you can open and history you can restore, on a disk that you control.",
+  "t": "在你自己掌控的磁盘上，留一份能打开的普通文件，和一份能恢复的历史。"
+ },
+ "e2188a50e4cd": {
+  "en": "<strong>Option B: Download the files.</strong> You get the newest version of each project as normal folders. Anyone can open them without Git. The history is gone.",
+  "t": "<strong>方案 B：下载文件。</strong>你会得到每个项目的最新版本，都是普通文件夹。任何人不用 Git 就能打开，但历史没有了。"
+ },
+ "e897a635b431": {
+  "en": "The first script runs on Windows, macOS and Linux. The second one was tested with PowerShell 7 on Linux.",
+  "t": "第一个脚本可以在 Windows、macOS 和 Linux 上运行。第二个是在 Linux 上用 PowerShell 7 测试的。"
+ },
+ "eb417e2a6256": {
+  "en": "<strong>It includes large files.</strong> Files stored with Git LFS are easy to forget, because a normal download has only a small text file in their place. You need Git LFS installed for this.",
+  "t": "<strong>它包含大文件。</strong>用 Git LFS 存储的文件很容易被忘掉，因为普通下载只会在它们的位置放一个小小的文本文件。为此你需要安装 Git LFS。"
+ },
+ "f7653ff1e1d8": {
+  "en": "If your company’s code lives in one account that one person controls, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you change that before it matters.",
+  "t": "如果你们公司的代码都在一个由一个人掌控的账号里，<a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> 可以帮你在出事之前改变这种状况。"
+ },
+ "fb7d3a0dafc0": {
+  "en": "When GitHub Holds Your Only Copy: Backing Up Every Repository · Blog",
+  "t": "当 GitHub 上存着你唯一的副本：备份每一个仓库 · 博客"
+ }
+}

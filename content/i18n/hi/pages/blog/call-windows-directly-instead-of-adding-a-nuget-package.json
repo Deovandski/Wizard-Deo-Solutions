@@ -1,0 +1,218 @@
+{
+ "003dcda87fa7": {
+  "en": "0.8 MB",
+  "t": "0.8 MB"
+ },
+ "01f2bc4bf649": {
+  "en": "With NAudio",
+  "t": "NAudio के साथ"
+ },
+ "04340e783eb2": {
+  "en": "There is also a middle way. <a href=\"https://github.com/microsoft/CsWin32\">CsWin32</a> from Microsoft is a package that writes the declarations for you while the app builds. You list the names you need, and no extra library ships with your app.",
+  "t": "एक बीच का रास्ता भी है। Microsoft का <a href=\"https://github.com/microsoft/CsWin32\">CsWin32</a> एक पैकेज है जो ऐप बिल्ड होते समय घोषणाएँ आपके लिए लिख देता है। आप ज़रूरी नामों की सूची देते हैं, और आपके ऐप के साथ कोई अतिरिक्त लाइब्रेरी नहीं जाती।"
+ },
+ "0b11209991a2": {
+  "en": "The package is still there. Both classes implement the same small interface, and an environment variable switches back to the package if a module misbehaves. That makes it easy to find out whether the new code is at fault.",
+  "t": "पैकेज अब भी वहीं है। दोनों क्लास एक ही छोटा इंटरफ़ेस लागू करती हैं, और कोई मॉड्यूल गड़बड़ करे तो एक एनवायरनमेंट वेरिएबल वापस पैकेज पर ले जाता है। इससे यह पता लगाना आसान हो जाता है कि गलती नए कोड की है या नहीं।"
+ },
+ "0bc49393e3b0": {
+  "en": "The same app talks to its LED modules over a serial port. Microsoft’s <code>System.IO.Ports</code> package does that well, but for each open port it also <a href=\"https://github.com/dotnet/runtime/blob/main/src/libraries/System.IO.Ports/src/System/IO/Ports/SerialStream.Windows.cs\">starts a task</a> that waits for events the app never uses. The app now uses its own class of about 150 lines on top of the Windows functions.",
+  "t": "यही ऐप अपने LED मॉड्यूल से सीरियल पोर्ट के ज़रिए बात करता है। Microsoft का <code>System.IO.Ports</code> पैकेज यह काम अच्छे से करता है, पर हर खुले पोर्ट के लिए वह <a href=\"https://github.com/dotnet/runtime/blob/main/src/libraries/System.IO.Ports/src/System/IO/Ports/SerialStream.Windows.cs\">एक टास्क भी शुरू करता है</a> जो ऐसे इवेंट का इंतज़ार करता है जिन्हें ऐप कभी इस्तेमाल नहीं करता। अब ऐप Windows के फ़ंक्शन के ऊपर बनी लगभग 150 पंक्तियों की अपनी क्लास इस्तेमाल करता है।"
+ },
+ "0f1556407d4b": {
+  "en": "<strong>It has to run on more than Windows.</strong> These calls only work there.",
+  "t": "<strong>उसे Windows के अलावा भी चलना है।</strong> ये कॉल सिर्फ़ वहीं चलते हैं।"
+ },
+ "1199572879c1": {
+  "en": "195.5 MB",
+  "t": "195.5 MB"
+ },
+ "187a8a106458": {
+  "en": "Direct calls",
+  "t": "सीधे कॉल"
+ },
+ "193963817e29": {
+  "en": "With the Windows SDK for .NET",
+  "t": ".NET के लिए Windows SDK के साथ"
+ },
+ "1c395ebdd5d8": {
+  "en": "<strong>Nobody will maintain the direct version.</strong> If nobody on the team can read it, the package is safer.",
+  "t": "<strong>सीधे वाले रूप का रखरखाव कोई नहीं करेगा।</strong> अगर टीम में कोई उसे पढ़ नहीं सकता, तो पैकेज ज़्यादा सुरक्षित है।"
+ },
+ "20b5378b3c73": {
+  "en": "Look for the Windows function behind the package. For the speaker volume it is <a href=\"https://learn.microsoft.com/en-us/windows/win32/coreaudio/core-audio-apis-in-windows-vista\">Core Audio</a>, and it takes three steps: get the list of devices, get the default speakers, read the volume.",
+  "t": "पैकेज के पीछे का Windows फ़ंक्शन ढूँढें। स्पीकर के वॉल्यूम के लिए वह <a href=\"https://learn.microsoft.com/en-us/windows/win32/coreaudio/core-audio-apis-in-windows-vista\">Core Audio</a> है, और उसमें तीन कदम लगते हैं: डिवाइस की सूची लें, डिफ़ॉल्ट स्पीकर लें, वॉल्यूम पढ़ें।"
+ },
+ "27c7af56dd40": {
+  "en": "This article shows how to get that number from Windows itself, what it saves, what it costs, and when the package is still the better choice.",
+  "t": "यह लेख दिखाता है कि वह संख्या खुद Windows से कैसे लें, इससे क्या बचता है, इसकी कीमत क्या है, और पैकेज कब अब भी बेहतर चुनाव है।"
+ },
+ "2d8fe5a6b86e": {
+  "en": "<strong>Option B: Turn on the Windows SDK for .NET.</strong> Changing the target from <code>net10.0-windows</code> to <code>net10.0-windows10.0.19041.0</code> gives C# access to the modern Windows API. It is Microsoft’s own code, and it covers a lot. It also adds a large file to an app that ships with .NET included.",
+  "t": "<strong>विकल्प B: .NET के लिए Windows SDK चालू करें।</strong> टारगेट को <code>net10.0-windows</code> से <code>net10.0-windows10.0.19041.0</code> में बदलने पर C# को आधुनिक Windows API मिल जाता है। यह Microsoft का अपना कोड है, और इसमें बहुत कुछ आता है। जो ऐप .NET को साथ लेकर चलता है, उसमें यह एक बड़ी फ़ाइल भी जोड़ता है।"
+ },
+ "2da600bf9404": {
+  "en": "Version",
+  "t": "संस्करण"
+ },
+ "3b8838c618bc": {
+  "en": "139.5 MB",
+  "t": "139.5 MB"
+ },
+ "4a902d22a8db": {
+  "en": "Ask your assistant directly: “Which Windows API does this package call for this one feature?” Then check its answer on Microsoft Learn.",
+  "t": "अपने सहायक से सीधे पूछें: “इस एक फ़ीचर के लिए यह पैकेज कौन-सा Windows API कॉल करता है?” फिर उसका जवाब Microsoft Learn पर जाँचें।"
+ },
+ "5135f097cb33": {
+  "en": "<strong>A mistake would be dangerous.</strong> Never write your own encryption or sign-in.",
+  "t": "<strong>गलती खतरनाक होगी।</strong> अपना एन्क्रिप्शन या साइन-इन कभी खुद न लिखें।"
+ },
+ "6099f77ad287": {
+  "en": "Step 1: Find the smallest API that answers the question",
+  "t": "चरण 1: सवाल का जवाब देने वाला सबसे छोटा API ढूँढें"
+ },
+ "611ce6c0c700": {
+  "en": "Step 3: Read the parts that can hurt you",
+  "t": "चरण 3: वे हिस्से पढ़ें जो आपको नुकसान पहुँचा सकते हैं"
+ },
+ "638aa80d8a1a": {
+  "en": "Print it with one line:",
+  "t": "इसे एक पंक्ति से प्रिंट करें:"
+ },
+ "649b241d6196": {
+  "en": "138.8 MB",
+  "t": "138.8 MB"
+ },
+ "6de4a896a176": {
+  "en": "When the package is the right choice",
+  "t": "पैकेज कब सही चुनाव है"
+ },
+ "70f5046400b6": {
+  "en": "This is a shorter version of the code in the app:",
+  "t": "यह ऐप के कोड का छोटा रूप है:"
+ },
+ "7b2f0c2b3582": {
+  "en": "<strong>Option A: Add the package.</strong> This is the fastest way, and somebody else has already found the strange cases. You take on the package, the packages it needs, their licenses and their updates.",
+  "t": "<strong>विकल्प A: पैकेज जोड़ें।</strong> यह सबसे तेज़ तरीका है, और अजीब मामले कोई और पहले ही ढूँढ चुका है। आप पैकेज, उसे जिन पैकेज की ज़रूरत है वे, उनके लाइसेंस और उनके अपडेट, सबकी ज़िम्मेदारी लेते हैं।"
+ },
+ "7d119473507e": {
+  "en": "56.7 MB",
+  "t": "56.7 MB"
+ },
+ "7fb5fb0f2d2b": {
+  "en": "<strong>It never reaches the user.</strong> The tests in the same repository use xUnit, and there is no reason to replace it.",
+  "t": "<strong>वह यूज़र तक कभी नहीं पहुँचता।</strong> इसी रिपॉज़िटरी के टेस्ट xUnit इस्तेमाल करते हैं, और उसे बदलने की कोई वजह नहीं है।"
+ },
+ "883f88f4547f": {
+  "en": "A package is a good answer to a big problem. For a small one, look at what it calls before you add it. Sometimes the answer is three functions that Windows already has, and you will understand your own app better for having called them.",
+  "t": "बड़ी समस्या के लिए पैकेज अच्छा जवाब है। छोटी समस्या में, उसे जोड़ने से पहले देखें कि वह क्या कॉल करता है। कभी-कभी जवाब ऐसे तीन फ़ंक्शन होते हैं जो Windows में पहले से हैं, और उन्हें खुद कॉल करने से आप अपने ऐप को बेहतर समझेंगे।"
+ },
+ "89c97f66c100": {
+  "en": "Your app needs one number, the volume of the speakers. You ask an AI assistant, and it adds a package. The code is four lines long and it works. You now ship an audio library that can record, mix and convert sound, and you will follow its updates for as long as your app exists.",
+  "t": "आपके ऐप को एक संख्या चाहिए, स्पीकर का वॉल्यूम। आप AI सहायक से पूछते हैं, और वह एक पैकेज जोड़ देता है। कोड चार पंक्तियों का है और काम करता है। अब आप ऐसी ऑडियो लाइब्रेरी साथ भेज रहे हैं जो आवाज़ रिकॉर्ड, मिक्स और कन्वर्ट कर सकती है, और जब तक आपका ऐप रहेगा तब तक आपको उसके अपडेट के पीछे चलना होगा।"
+ },
+ "8b876e9c82af": {
+  "en": "The table shows two things. The Windows SDK is a heavy way to make one call. The audio package is not heavy at all, so size is not the reason to remove it. The reason is that the app needed three calls, and a library is one more thing to trust, license and update.",
+  "t": "टेबल दो बातें दिखाती है। एक कॉल करने के लिए Windows SDK भारी तरीका है। ऑडियो पैकेज बिल्कुल भारी नहीं है, इसलिए उसे हटाने की वजह आकार नहीं है। वजह यह है कि ऐप को तीन कॉल चाहिए थे, और लाइब्रेरी एक और चीज़ है जिस पर भरोसा करना, जिसका लाइसेंस देखना और जिसे अपडेट करना पड़ता है।"
+ },
+ "8e48df2cf255": {
+  "en": "<strong>You release what you open.</strong> The <code>finally</code> block does that. This runs twice a second in the app, so a leak would add up.",
+  "t": "<strong>जो खोलते हैं उसे आप छोड़ते भी हैं।</strong> <code>finally</code> ब्लॉक यही करता है। ऐप में यह सेकंड में दो बार चलता है, इसलिए लीक जमा होता जाता।"
+ },
+ "8ec13e306b10": {
+  "en": "Step 5: Write the rule down",
+  "t": "चरण 5: नियम लिख लें"
+ },
+ "8f01415c3de2": {
+  "en": "<strong>The order of the methods matters.</strong> Windows finds a method by its position in the interface and not by its name. That is why the code declares methods that it never calls. If you leave one out, the app calls the wrong function and may crash.",
+  "t": "<strong>मेथड का क्रम मायने रखता है।</strong> Windows किसी मेथड को इंटरफ़ेस में उसकी जगह से ढूँढता है, उसके नाम से नहीं। इसीलिए कोड ऐसे मेथड भी घोषित करता है जिन्हें वह कभी कॉल नहीं करता। अगर आप एक छोड़ दें, तो ऐप गलत फ़ंक्शन कॉल करता है और क्रैश हो सकता है।"
+ },
+ "9002d4353909": {
+  "en": "Option C: Call Windows directly",
+  "t": "विकल्प C: सीधे Windows को कॉल करें"
+ },
+ "92b495ed8e32": {
+  "en": "Step 2: Write the call",
+  "t": "चरण 2: कॉल लिखें"
+ },
+ "956118e53a09": {
+  "en": "Three calls to Windows can replace a library, as long as you know what you are taking on.",
+  "t": "Windows के तीन कॉल एक लाइब्रेरी की जगह ले सकते हैं, बशर्ते आप जानते हों कि क्या ज़िम्मेदारी ले रहे हैं।"
+ },
+ "a060947322ba": {
+  "en": "AI assistants tend to reach for a package or a ready-made solution first. As I wrote <a href=\"https://community.frame.work/t/led-matrix-windows-app-white-rabbit/85889/11\">in the Framework forum</a>, you have to push them to talk to Windows or to the USB device directly.",
+  "t": "AI सहायक आम तौर पर पहले किसी पैकेज या तैयार समाधान की ओर हाथ बढ़ाते हैं। जैसा मैंने <a href=\"https://community.frame.work/t/led-matrix-windows-app-white-rabbit/85889/11\">Framework फ़ोरम में</a> लिखा, उन्हें सीधे Windows या USB डिवाइस से बात करने के लिए धकेलना पड़ता है।"
+ },
+ "a2b145932abd": {
+  "en": "In December, a contributor named <a href=\"https://github.com/radivent\">radivent</a> added <a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager/pull/1\">battery and volume meters</a>. It is a good feature and I merged it. The volume came from NAudio, a well-known .NET audio library. Before the next release, <a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager/commit/c062ea8\">a follow-up change</a> kept the meters and replaced the library with three calls to Windows.",
+  "t": "दिसंबर में <a href=\"https://github.com/radivent\">radivent</a> नाम के योगदानकर्ता ने <a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager/pull/1\">बैटरी और वॉल्यूम मीटर</a> जोड़े। यह अच्छा फ़ीचर है और मैंने इसे मर्ज कर लिया। वॉल्यूम NAudio से आता था, जो .NET की एक जानी-मानी ऑडियो लाइब्रेरी है। अगली रिलीज़ से पहले <a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager/commit/c062ea8\">एक बाद के बदलाव</a> ने मीटर रखे और लाइब्रेरी की जगह Windows के तीन कॉल लगा दिए।"
+ },
+ "a4a1f0526f09": {
+  "en": "<strong>Compare notes with similar projects.</strong> In the same forum thread, Kingof_9x, who makes the White Rabbit app for the same modules, reported saving a few MB of memory by calling Windows directly instead of loading libraries for performance counters. Moving the app from Python to Rust saved far more, from 66 MB down to 4 MB, so a package is not always the biggest cost.",
+  "t": "<strong>मिलते-जुलते प्रोजेक्ट से अनुभव बाँटें।</strong> फ़ोरम के उसी थ्रेड में Kingof_9x ने, जिनका White Rabbit ऐप इन्हीं मॉड्यूल के लिए है, बताया कि परफ़ॉर्मेंस काउंटर के लिए लाइब्रेरी लोड करने की जगह सीधे Windows को कॉल करने से कुछ MB मेमोरी बची। ऐप को Python से Rust में ले जाने से कहीं ज़्यादा बचत हुई, 66 MB से घटकर 4 MB, इसलिए पैकेज हमेशा सबसे बड़ा खर्च नहीं होता।"
+ },
+ "a7fe9b71c19c": {
+  "en": "If you skip this step, the next feature brings the next package. Add a rule like this to the file your assistant reads:",
+  "t": "अगर आप यह चरण छोड़ देते हैं, तो अगला फ़ीचर अगला पैकेज ले आता है। जो फ़ाइल आपका सहायक पढ़ता है उसमें ऐसा नियम जोड़ें:"
+ },
+ "ad1cc91862ed": {
+  "en": "Step 4: Keep a way back",
+  "t": "चरण 4: लौटने का रास्ता रखें"
+ },
+ "af0c75de9648": {
+  "en": "A real example",
+  "t": "एक असली उदाहरण"
+ },
+ "b08c04446324": {
+  "en": "Here is what each one adds to this app, published for Windows with .NET included:",
+  "t": "Windows के लिए, .NET साथ रखकर प्रकाशित करने पर, हर एक इस ऐप में इतना जोड़ता है:"
+ },
+ "b224f195091c": {
+  "en": "<strong>You handle the normal failures.</strong> A laptop may have no speakers, or be switching to headphones at that moment.",
+  "t": "<strong>सामान्य नाकामियाँ आप सँभालते हैं।</strong> हो सकता है लैपटॉप में स्पीकर न हों, या वह उसी पल हेडफ़ोन पर जा रहा हो।"
+ },
+ "b5ca46fbc51e": {
+  "en": "If you have a .NET app that has grown heavier than it should be, <a href=\"https://www.wizarddeosolutions.com/\">get in touch</a>.",
+  "t": "अगर आपका कोई .NET ऐप ज़रूरत से ज़्यादा भारी हो गया है, तो <a href=\"https://www.wizarddeosolutions.com/\">संपर्क करें</a>।"
+ },
+ "b68734c25910": {
+  "en": "Added",
+  "t": "जोड़ी गईं"
+ },
+ "b7152342a267": {
+  "en": "Size",
+  "t": "आकार"
+ },
+ "bb269663c269": {
+  "en": "<strong>Measure before and after.</strong> The app can write a file with its processor and memory use for each minute, which shows whether a change helped.",
+  "t": "<strong>पहले और बाद में मापें।</strong> ऐप हर मिनट के प्रोसेसर और मेमोरी इस्तेमाल की फ़ाइल लिख सकता है, जो दिखाती है कि बदलाव से फ़ायदा हुआ या नहीं।"
+ },
+ "bf948a0de69d": {
+  "en": "<strong>You use most of it.</strong> An app that records, mixes or converts sound should use an audio library.",
+  "t": "<strong>आप उसका ज़्यादातर हिस्सा इस्तेमाल करते हैं।</strong> जो ऐप आवाज़ रिकॉर्ड, मिक्स या कन्वर्ट करता है, उसे ऑडियो लाइब्रेरी इस्तेमाल करनी चाहिए।"
+ },
+ "c9b72f15853a": {
+  "en": "<strong>Look at what runs all the time first.</strong> A library used once a month matters less than one that runs every second.",
+  "t": "<strong>पहले उसे देखें जो हर समय चलता है।</strong> महीने में एक बार इस्तेमाल होने वाली लाइब्रेरी उससे कम मायने रखती है जो हर सेकंड चलती है।"
+ },
+ "de22b1dfe5b7": {
+  "en": "What was and wasn’t tested",
+  "t": "क्या टेस्ट हुआ और क्या नहीं"
+ },
+ "e154f9293f5d": {
+  "en": "You can check what a project really brings in with one command:",
+  "t": "प्रोजेक्ट असल में क्या-क्या साथ लाता है, यह आप एक कमांड से जाँच सकते हैं:"
+ },
+ "e56f720c9306": {
+  "en": "The sizes come from publishing the app from its repository with the .NET 10 SDK. They measure files and not memory or battery use. The shorter sample compiles without warnings, but it has not been run on Windows. The full version is the one in the app.",
+  "t": "आकार, ऐप को उसकी रिपॉज़िटरी से .NET 10 SDK के साथ प्रकाशित करके मिले हैं। वे फ़ाइलों को मापते हैं, मेमोरी या बैटरी के इस्तेमाल को नहीं। छोटा नमूना बिना चेतावनी के कंपाइल होता है, पर उसे Windows पर चलाया नहीं गया है। पूरा रूप वही है जो ऐप में है।"
+ },
+ "e821c72bec6c": {
+  "en": "I maintain an <a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager\">LED Matrix Manager</a> for the Framework Laptop 16. It sits in the Windows tray all day, so its requirements say that it should use almost no resources and have no third-party packages at run time.",
+  "t": "मैं Framework Laptop 16 के लिए एक <a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager\">LED Matrix Manager</a> का रखरखाव करता हूँ। वह सारा दिन Windows ट्रे में बैठा रहता है, इसलिए उसकी ज़रूरतों में लिखा है कि वह लगभग कोई संसाधन न खाए और रन टाइम पर कोई थर्ड-पार्टी पैकेज न रखे।"
+ },
+ "f21452bb7c44": {
+  "en": "When a NuGet Package Does Too Much: Calling Windows Directly from C# · Blog",
+  "t": "जब NuGet पैकेज ज़रूरत से ज़्यादा करे: C# से सीधे Windows को कॉल करना · ब्लॉग"
+ }
+}

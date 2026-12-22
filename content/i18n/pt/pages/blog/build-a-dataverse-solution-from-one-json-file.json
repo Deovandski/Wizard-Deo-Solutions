@@ -1,0 +1,142 @@
+{
+ "0ed0e718128e": {
+  "en": "If you would like help designing or cleaning up a Dataverse solution, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help.",
+  "t": "Se você quiser ajuda para projetar ou arrumar uma solução do Dataverse, a <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> pode ajudar."
+ },
+ "1e4301a62743": {
+  "en": "What Microsoft gives you",
+  "t": "O que a Microsoft oferece"
+ },
+ "2148fdb74cba": {
+  "en": "<strong>Change it and build again.</strong> Component IDs come from the names, so a new build is made to update the same tables instead of adding copies. Raise the version number each time.",
+  "t": "<strong>Mude e crie de novo.</strong> Os IDs dos componentes vêm dos nomes, então uma nova criação é feita para atualizar as mesmas tabelas em vez de adicionar cópias. Aumente o número da versão a cada vez."
+ },
+ "2771f73744d4": {
+  "en": "The dry run prints what would be created and writes nothing:",
+  "t": "A simulação mostra o que seria criado e não escreve nada:"
+ },
+ "277bd9949d09": {
+  "en": "Describe your tables, views and roles once, and let a script write the solution for you.",
+  "t": "Descreva suas tabelas, exibições e funções uma vez e deixe um script escrever a solução para você."
+ },
+ "2e2861930e0b": {
+  "en": "This article shows how to describe a small Dataverse solution in one JSON file, check it before anything is created, and turn it into a zip file you can import.",
+  "t": "Este artigo mostra como descrever uma pequena solução do Dataverse em um arquivo JSON, verificá-la antes que qualquer coisa seja criada e transformá-la em um arquivo zip que você pode importar."
+ },
+ "3676ddaf2132": {
+  "en": "Run the same command without <code>--dry-run</code>:",
+  "t": "Execute o mesmo comando sem <code>--dry-run</code>:"
+ },
+ "3a1c7048d4a1": {
+  "en": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/New-DataverseSolution\">New-DataverseSolution</a> is an open source Python script from my collection. It reads a JSON file and writes an unmanaged solution zip. It needs Python 3.9 or later and nothing else.",
+  "t": "O <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/New-DataverseSolution\">New-DataverseSolution</a> é um script Python de código aberto da minha coleção. Ele lê um arquivo JSON e escreve o zip de uma solução não gerenciada. Precisa do Python 3.9 ou mais recente e de mais nada."
+ },
+ "46150161b1c9": {
+  "en": "Step 4: Import it into a development environment",
+  "t": "Passo 4: Importe em um ambiente de desenvolvimento"
+ },
+ "50218637ebfb": {
+  "en": "In the maker portal, go to <strong>Solutions</strong> and select <strong>Import solution</strong>.",
+  "t": "No portal do criador, vá em <strong>Soluções</strong> e selecione <strong>Importar solução</strong>."
+ },
+ "5f598423d96b": {
+  "en": "Microsoft also documents creating tables from code with the <a href=\"https://learn.microsoft.com/en-us/powerapps/developer/data-platform/webapi/create-update-entity-definitions-using-web-api\">Dataverse Web API</a>. It is the supported way to do this in code, and a good fit when you already have an app registration and are comfortable writing the calls.",
+  "t": "A Microsoft também documenta a criação de tabelas por código com a <a href=\"https://learn.microsoft.com/en-us/powerapps/developer/data-platform/webapi/create-update-entity-definitions-using-web-api\">API Web do Dataverse</a>. É a forma com suporte de fazer isso em código, e uma boa opção quando você já tem um registro de aplicativo e se sente à vontade para escrever as chamadas."
+ },
+ "699b4d0e29d3": {
+  "en": "Open the table, the view and the role, and check each one. The output in this article comes from the script, so this is where you confirm the result in Dataverse.",
+  "t": "Abra a tabela, a exibição e a função e confira cada uma. A saída neste artigo vem do script, então é aqui que você confirma o resultado no Dataverse."
+ },
+ "6d628b056f52": {
+  "en": "Describe a small Dataverse solution in one JSON file, check it before anything is created, and turn it into a zip file you can import into a development environment.",
+  "t": "Descreva uma pequena solução do Dataverse em um arquivo JSON, verifique antes que qualquer coisa seja criada e transforme-a em um arquivo zip que você pode importar em um ambiente de desenvolvimento."
+ },
+ "704c0d416de2": {
+  "en": "Save this as <code>solution.json</code>. It holds one choice, one table with three extra columns, one view and one security role.",
+  "t": "Salve isto como <code>solution.json</code>. Contém uma escolha, uma tabela com três colunas extras, uma exibição e uma função de segurança."
+ },
+ "718f66ca982c": {
+  "en": "When Clicking Through the Maker Portal Isn't Enough: Building a Dataverse Solution from One JSON File",
+  "t": "Quando clicar pelo portal do criador não basta: criando uma solução do Dataverse a partir de um arquivo JSON"
+ },
+ "71ca8a2c149e": {
+  "en": "Step 3: Build the zip",
+  "t": "Passo 3: Crie o zip"
+ },
+ "7eb4b670a671": {
+  "en": "Once it looks right, export the solution from the development environment. That export is what belongs in source control, and what you promote to test and production.",
+  "t": "Quando estiver tudo certo, exporte a solução do ambiente de desenvolvimento. Essa exportação é o que deve ficar no controle de versão e o que você promove para teste e produção."
+ },
+ "8eb5f21e8a64": {
+  "en": "Step 1: Describe the solution",
+  "t": "Passo 1: Descreva a solução"
+ },
+ "921635685b34": {
+  "en": "Step 2: Check it before you build it",
+  "t": "Passo 2: Verifique antes de criar"
+ },
+ "9a0b6bde045a": {
+  "en": "<strong>Know the limits.</strong> Many-to-many relationships, alternate keys, charts, dashboards and business rules are not covered. Removing a column from the JSON does not delete it from Dataverse.",
+  "t": "<strong>Conheça os limites.</strong> Relações de muitos para muitos, chaves alternativas, gráficos, painéis e regras de negócio não são cobertos. Remover uma coluna do JSON não a exclui do Dataverse."
+ },
+ "a3d6fb2b9b6b": {
+  "en": "For this example, the 45 lines of JSON become <code>ContosoProjects_1_0_0_0_unmanaged.zip</code>, with about 1,200 lines of XML inside that you did not have to write.",
+  "t": "Neste exemplo, as 45 linhas de JSON viram <code>ContosoProjects_1_0_0_0_unmanaged.zip</code>, com cerca de 1.200 linhas de XML dentro que você não precisou escrever."
+ },
+ "a87bc98aa5f6": {
+  "en": "<strong>Option A: The maker portal.</strong> This is the right choice for a table or two. You see what you are building and Dataverse checks each step. The cost shows up later, because there is no file to review and nothing to run again.",
+  "t": "<strong>Opção A: O portal do criador.</strong> Esta é a escolha certa para uma ou duas tabelas. Você vê o que está criando e o Dataverse verifica cada etapa. O custo aparece depois, porque não há um arquivo para revisar nem nada para executar de novo."
+ },
+ "abb5e5f0f621": {
+  "en": "The maker portal is still the best place for small changes, and the Web API is the supported route for code. A JSON file fits in between. It gives you something to review, repeat and hand to a colleague while the design is still cheap to change.",
+  "t": "O portal do criador continua sendo o melhor lugar para mudanças pequenas, e a API Web é o caminho com suporte para código. Um arquivo JSON fica no meio. Ele dá a você algo para revisar, repetir e entregar a um colega enquanto o design ainda é barato de mudar."
+ },
+ "b4c8e1858ecc": {
+  "en": "Select <strong>Publish all customizations</strong>.",
+  "t": "Selecione <strong>Publicar todas as personalizações</strong>."
+ },
+ "b574fb14646d": {
+  "en": "<strong>Option B: Export and unpack.</strong> The Power Platform CLI can export a solution from Dataverse and unpack it into files with <code>pac solution export</code> and <code>pac solution unpack</code>. This is how you should keep a solution in source control. It starts from a solution that already exists, though, so the first build is still by hand.",
+  "t": "<strong>Opção B: Exportar e descompactar.</strong> A Power Platform CLI pode exportar uma solução do Dataverse e descompactá-la em arquivos com <code>pac solution export</code> e <code>pac solution unpack</code>. É assim que você deve manter uma solução no controle de versão. Só que isso parte de uma solução que já existe, então a primeira criação continua sendo à mão."
+ },
+ "b9d02e7cdfca": {
+  "en": "When Clicking Through the Maker Portal Isn't Enough: Building a Dataverse Solution from One JSON File · Blog",
+  "t": "Quando clicar pelo portal do criador não basta: criando uma solução do Dataverse a partir de um arquivo JSON · Blog"
+ },
+ "be953825f8b2": {
+  "en": "Pick the zip file and finish the import.",
+  "t": "Escolha o arquivo zip e conclua a importação."
+ },
+ "d1d4ec9a42e7": {
+  "en": "Mistakes stop here instead of halfway through an import. If you forget the prefix on a column, you get this:",
+  "t": "Os erros param aqui, e não no meio de uma importação. Se você esquecer o prefixo em uma coluna, recebe isto:"
+ },
+ "d2b40259bf7e": {
+  "en": "None of these gives you a short file that a colleague can read in two minutes and say “that column should be required” before anything exists. For prototypes, demos and first versions, that review is where most of the time is saved.",
+  "t": "Nenhuma delas dá a você um arquivo curto que um colega possa ler em dois minutos e dizer “essa coluna deveria ser obrigatória” antes que qualquer coisa exista. Em protótipos, demonstrações e primeiras versões, é nessa revisão que se economiza a maior parte do tempo."
+ },
+ "e222b65dc036": {
+  "en": "<strong>Read this before you use it.</strong> The script writes the solution’s <code>customizations.xml</code> file for you. Microsoft <a href=\"https://learn.microsoft.com/en-us/power-platform/alm/when-edit-customization-file\">does not support</a> defining tables, columns, choices or security roles by editing that file. Treat the zip as a fast way to get a first version into a development environment. Check it there, then export the solution from Dataverse and move that export forward. Never import the generated zip into production.",
+  "t": "<strong>Leia isto antes de usar.</strong> O script escreve o arquivo <code>customizations.xml</code> da solução para você. A Microsoft <a href=\"https://learn.microsoft.com/en-us/power-platform/alm/when-edit-customization-file\">não dá suporte</a> à definição de tabelas, colunas, escolhas ou funções de segurança pela edição desse arquivo. Trate o zip como um jeito rápido de colocar uma primeira versão em um ambiente de desenvolvimento. Confira lá, depois exporte a solução do Dataverse e leve essa exportação adiante. Nunca importe o zip gerado em produção."
+ },
+ "e39e87fc80e6": {
+  "en": "Option C: One JSON file and a script",
+  "t": "Opção C: Um arquivo JSON e um script"
+ },
+ "e55fe06587ff": {
+  "en": "You need a new set of Dataverse tables. You open the maker portal, add a table, add its columns one at a time, build a choice, then a view, then a security role. A week later someone asks for the same thing in another environment with a different publisher prefix, and you start clicking again.",
+  "t": "Você precisa de um novo conjunto de tabelas do Dataverse. Abre o portal do criador, adiciona uma tabela, adiciona as colunas uma por vez, cria uma escolha, depois uma exibição, depois uma função de segurança. Uma semana depois, alguém pede a mesma coisa em outro ambiente com um prefixo de editor diferente, e você começa a clicar de novo."
+ },
+ "e5b037156219": {
+  "en": "Step 5: Export it and move the export forward",
+  "t": "Passo 5: Exporte e leve a exportação adiante"
+ },
+ "e80bd5e9829d": {
+  "en": "<strong>Add more to the file.</strong> The script also handles forms, environment variables, a model-driven app, plug-in assemblies, custom APIs and cloud flows.",
+  "t": "<strong>Adicione mais ao arquivo.</strong> O script também cuida de formulários, variáveis de ambiente, um aplicativo baseado em modelo, assemblies de plug-in, APIs personalizadas e fluxos da nuvem."
+ },
+ "fd620f007182": {
+  "en": "Where they fall short",
+  "t": "Onde elas deixam a desejar"
+ }
+}

@@ -1,0 +1,166 @@
+{
+ "0068a5142986": {
+  "en": "First commit, with <code>VERSION</code> at 1.4",
+  "t": "أول commit، مع <code>VERSION</code> عند 1.4"
+ },
+ "0c1e67a77c90": {
+  "en": "The game uses a longer version of the script, <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Get-BuildVersion\">Get-BuildVersion</a>. It can read the version from a Godot, .NET or Python project file. It also makes the single growing number that Android needs, so version 1.5.1 becomes 1050001.",
+  "t": "تستخدم اللعبة نسخة أطول من السكربت، هي <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Get-BuildVersion\">Get-BuildVersion</a>. تستطيع قراءة الإصدار من ملف مشروع Godot أو .NET أو Python. كما تنشئ الرقم الواحد المتزايد الذي يحتاج إليه Android، فيصبح الإصدار 1.5.1 هو 1050001."
+ },
+ "0c5b1a0e9d4e": {
+  "en": "Save this as <code>tools/version.sh</code>:",
+  "t": "احفظ هذا باسم <code>tools/version.sh</code>:"
+ },
+ "1e3cd02808d6": {
+  "en": "Step 5: Never commit the full number",
+  "t": "الخطوة 5: لا تضع الرقم الكامل في commit أبدًا"
+ },
+ "2972cb57ad0a": {
+  "en": "Pull request 2 merged (two commits)",
+  "t": "دُمج طلب السحب 2 (فيه اثنان من الـ commits)"
+ },
+ "394dd58ab0b9": {
+  "en": "This article shows how to stop writing the last number at all, and let the build work it out.",
+  "t": "يوضح هذا المقال كيف تتوقف تمامًا عن كتابة الرقم الأخير، وتدع البناء يحسبه."
+ },
+ "40b6272a14cd": {
+  "en": "<strong>Option B: The build’s run number.</strong> GitHub gives each run of a workflow a number that grows by one, called <a href=\"https://docs.github.com/en/actions/reference/workflows-and-actions/variables\"><code>GITHUB_RUN_NUMBER</code></a>. It takes one line to use. Failed runs count too, so there are gaps, and you can’t work out the version on your own computer.",
+  "t": "<strong>الخيار ب: رقم تشغيل البناء.</strong> يمنح GitHub كل تشغيل لسير عمل رقمًا يزداد بواحد، يسمى <a href=\"https://docs.github.com/en/actions/reference/workflows-and-actions/variables\"><code>GITHUB_RUN_NUMBER</code></a>. ويتطلب استخدامه سطرًا واحدًا. لكن التشغيلات الفاشلة تُحسب أيضًا، فتظهر فجوات، ولا يمكنك حساب الإصدار على حاسوبك."
+ },
+ "53caad9da4c8": {
+  "en": "<strong>It can change if history changes.</strong> Rewriting the main branch changes the count. Never do that after you publish a version.",
+  "t": "<strong>قد يتغير إذا تغير السجل.</strong> إعادة كتابة الفرع الرئيسي تغيّر العدد. لا تفعل ذلك أبدًا بعد نشر إصدار."
+ },
+ "57d5f4a65e20": {
+  "en": "Your main branch already has a number that goes up by one with each merged pull request, which is the count of its commits. You only have to decide where to start counting.",
+  "t": "لدى فرعك الرئيسي بالفعل رقم يزداد بواحد مع كل طلب سحب مدمج، وهو عدد الـ commits فيه. وما عليك إلا أن تقرر من أين يبدأ العد."
+ },
+ "679a8272b2ff": {
+  "en": "Option C: Count the merges",
+  "t": "الخيار ج: عُدّ عمليات الدمج"
+ },
+ "692a7b062168": {
+  "en": "Later steps can read <code>$VERSION</code>. For a .NET project, that is <code>dotnet publish -p:Version=$VERSION</code>. If you forget <code>fetch-depth</code>, the script stops and says so, because a wrong version is worse than a failed build.",
+  "t": "تستطيع الخطوات اللاحقة قراءة <code>$VERSION</code>. وفي مشروع .NET، يكون ذلك <code>dotnet publish -p:Version=$VERSION</code>. وإذا نسيت <code>fetch-depth</code>، يتوقف السكربت ويقول ذلك، لأن الإصدار الخاطئ أسوأ من بناء فاشل."
+ },
+ "6e216c8005a9": {
+  "en": "Pull request 1 merged (two commits)",
+  "t": "دُمج طلب السحب 1 (فيه اثنان من الـ commits)"
+ },
+ "70f59d2deb14": {
+  "en": "<strong>Mark test builds.</strong> Add <code>-pr</code> to the end when the build runs for a pull request, so nobody mistakes it for a release.",
+  "t": "<strong>ميّز عمليات بناء الاختبار.</strong> أضف <code>-pr</code> في النهاية عندما يعمل البناء من أجل طلب سحب، حتى لا يظنه أحد إصدارًا رسميًا."
+ },
+ "73916fe2da9b": {
+  "en": "No pull request touched the third number, so none of them can conflict over it.",
+  "t": "لم يمس أي طلب سحب الرقم الثالث، فلا يمكن أن يتعارض أي منها بسببه."
+ },
+ "74e9d38b49d0": {
+  "en": "My fishing game has used this since the start of December. On December 21 it was at version 0.4.248, and nobody had typed the 248.",
+  "t": "تستخدم لعبة الصيد الخاصة بي هذا منذ بداية ديسمبر. في 21 ديسمبر كانت عند الإصدار 0.4.248، ولم يكتب أحد الرقم 248."
+ },
+ "7661e6591fd9": {
+  "en": "What happened",
+  "t": "ما حدث"
+ },
+ "7938636247ec": {
+  "en": "<strong>Tag what you release.</strong> The build can add a Git tag with the version when it publishes.",
+  "t": "<strong>ضع وسمًا على ما تصدره.</strong> يستطيع البناء إضافة وسم Git بالإصدار عند النشر."
+ },
+ "7cd3d28b8b5c": {
+  "en": "Pull request 4 merged",
+  "t": "دُمج طلب السحب 4"
+ },
+ "823b22c87615": {
+  "en": "The rule is short. A person writes the first two numbers, such as <code>1.4</code>. The third number is how many merges came after that line last changed.",
+  "t": "القاعدة قصيرة. يكتب شخص الرقمين الأولين، مثل <code>1.4</code>. والرقم الثالث هو عدد عمليات الدمج التي جاءت بعد آخر تغيير لذلك السطر."
+ },
+ "98c8b009a62b": {
+  "en": "Step 3: Watch it count",
+  "t": "الخطوة 3: شاهده يعدّ"
+ },
+ "9ae7bea7337c": {
+  "en": "When Every Pull Request Wants the Next Version Number: Letting the Build Count · Blog",
+  "t": "عندما يريد كل طلب سحب رقم الإصدار التالي: دع البناء يعدّ · المدونة"
+ },
+ "a294415312ac": {
+  "en": "How it works in a real project",
+  "t": "كيف يعمل ذلك في مشروع حقيقي"
+ },
+ "a6ba1e8bf592": {
+  "en": "Step 2: Let Git count the rest",
+  "t": "الخطوة 2: دع Git يعدّ الباقي"
+ },
+ "a7c219577ae9": {
+  "en": "In a test repository with four merged pull requests, it printed this after each step:",
+  "t": "في مستودع اختبار فيه أربعة طلبات سحب مدمجة، طبع هذا بعد كل خطوة:"
+ },
+ "a88eaf0ca134": {
+  "en": "<strong>Show the version in the app.</strong> When someone reports a problem, the number leads you to the exact merge.",
+  "t": "<strong>اعرض الإصدار في التطبيق.</strong> عندما يبلّغ أحدهم عن مشكلة، يقودك الرقم إلى عملية الدمج بالضبط."
+ },
+ "b1ec854b65b5": {
+  "en": "Pull request 3 merged, and it sets <code>VERSION</code> to 1.5",
+  "t": "دُمج طلب السحب 3، وهو يضبط <code>VERSION</code> على 1.5"
+ },
+ "bbd80cf7e2de": {
+  "en": "Build",
+  "t": "البناء"
+ },
+ "bcc5a71727ca": {
+  "en": "Step 4: Use it in the build",
+  "t": "الخطوة 4: استخدمه في البناء"
+ },
+ "ca3f5084ba03": {
+  "en": "The build writes the full version into the app, and that change stays in the build. If someone commits <code>1.4.3</code> to the file, the script stops with this message:",
+  "t": "يكتب البناء الإصدار الكامل في التطبيق، ويبقى ذلك التغيير داخل البناء. وإذا وضع أحدهم <code>1.4.3</code> في الملف ضمن commit، يتوقف السكربت مع هذه الرسالة:"
+ },
+ "d19fbd09d565": {
+  "en": "Change it when a release means something to your users. That is a decision, so a person makes it, in a pull request like any other.",
+  "t": "غيّره عندما يعني الإصدار شيئًا لمستخدميك. هذا قرار، لذا يتخذه إنسان، في طلب سحب مثل أي طلب آخر."
+ },
+ "d35f857c3742": {
+  "en": "GitHub downloads only the latest commit by default, and then there is nothing to count. Ask for the full history:",
+  "t": "ينزّل GitHub أحدث commit فقط افتراضيًا، وعندها لا يوجد شيء يُعد. اطلب السجل الكامل:"
+ },
+ "e3f6f42d5afe": {
+  "en": "Most version numbers are typed by a person who is only adding one to the last. Git already knows that number. Keep the part that is a decision, and let the build do the arithmetic.",
+  "t": "معظم أرقام الإصدارات يكتبها شخص لا يفعل سوى إضافة واحد إلى الرقم الأخير. وGit يعرف ذلك الرقم بالفعل. احتفظ بالجزء الذي هو قرار، ودع البناء يتولى الحساب."
+ },
+ "e494f175fadf": {
+  "en": "<strong>It needs a clean main branch.</strong> Merge with merge commits or squash merges. If you push ten small commits straight to main, they count as ten.",
+  "t": "<strong>يحتاج إلى فرع رئيسي نظيف.</strong> ادمج باستخدام merge commits أو squash merges. وإذا دفعت عشرة commits صغيرة مباشرة إلى main، فستُحسب عشرة."
+ },
+ "e9f114211554": {
+  "en": "Step 1: Write the first two numbers",
+  "t": "الخطوة 1: اكتب الرقمين الأولين"
+ },
+ "eb70d2bebb29": {
+  "en": "<strong>It says nothing about what changed.</strong> Version 1.4.7 may be a spelling fix or a new screen. If other developers rely on your version numbers to know what is safe to update, use Option A.",
+  "t": "<strong>لا يقول شيئًا عمّا تغيّر.</strong> قد يكون الإصدار 1.4.7 تصحيحًا إملائيًا أو شاشة جديدة. إذا كان مطوّرون آخرون يعتمدون على أرقام إصداراتك لمعرفة ما يمكن تحديثه بأمان، فاستخدم الخيار أ."
+ },
+ "eb7baf442ab2": {
+  "en": "Write the first two numbers by hand and let Git work out the third.",
+  "t": "اكتب الرقمين الأولين يدويًا ودع Git يحسب الثالث."
+ },
+ "ec5bfd02f13b": {
+  "en": "<strong>Option A: A release tool.</strong> Tools such as <a href=\"https://github.com/semantic-release/semantic-release\">semantic-release</a> read your commit messages and decide whether the next version is a fix, a feature or a breaking change. They also write release notes. This is a good choice for a library that other people depend on. In return, everyone has to write commit messages in a fixed format, and that includes your AI agents.",
+  "t": "<strong>الخيار أ: أداة إصدار.</strong> أدوات مثل <a href=\"https://github.com/semantic-release/semantic-release\">semantic-release</a> تقرأ رسائل الـ commits لديك وتقرر هل الإصدار التالي إصلاح أم ميزة أم تغيير كاسر للتوافق. كما تكتب ملاحظات الإصدار. وهذا اختيار جيد لمكتبة يعتمد عليها آخرون. وفي المقابل، على الجميع كتابة رسائل الـ commits بصيغة ثابتة، ويشمل ذلك وكلاءك الأذكياء."
+ },
+ "eccef3307ce4": {
+  "en": "Version numbers are one of several lines that agents fight over. I wrote about the others in <a href=\"../build-a-merge-friendly-repo-for-ai-agents/\">building a merge-friendly repo for AI agents</a>. If you want help setting this up for your team, <a href=\"https://www.wizarddeosolutions.com/\">get in touch</a>.",
+  "t": "أرقام الإصدارات واحدة من عدة أسطر يتنازع عليها الوكلاء. كتبت عن البقية في <a href=\"../build-a-merge-friendly-repo-for-ai-agents/\">بناء مستودع يسهل الدمج فيه لوكلاء الذكاء الاصطناعي</a>. وإذا أردت مساعدة في إعداد هذا لفريقك، <a href=\"https://www.wizarddeosolutions.com/\">فتواصل معي</a>."
+ },
+ "ee0973a82744": {
+  "en": "Two pull requests are open. Both change the version from 1.4.2 to 1.4.3, because both are the next release. You merge the first one, and the second one now has a conflict on a line that has nothing to do with its work. With AI agents opening several pull requests a day, this stops being a small annoyance.",
+  "t": "هناك طلبا سحب مفتوحان. كلاهما يغيّر الإصدار من 1.4.2 إلى 1.4.3، لأن كليهما هو الإصدار التالي. تدمج الأول، فيظهر في الثاني تعارض على سطر لا علاقة له بعمله. ومع وكلاء ذكاء اصطناعي يفتحون عدة طلبات سحب في اليوم، لا يعود هذا مجرد إزعاج صغير."
+ },
+ "ee6885dff891": {
+  "en": "Create a file called <code>VERSION</code> in your repository with one line in it:",
+  "t": "أنشئ ملفًا اسمه <code>VERSION</code> في مستودعك وفيه سطر واحد:"
+ },
+ "fb0a975b97ad": {
+  "en": "The important part is <code>--first-parent</code>. It tells Git to follow the main branch only, so a pull request counts as one, however many commits it has inside.",
+  "t": "الجزء المهم هو <code>--first-parent</code>. فهو يطلب من Git أن يتتبع الفرع الرئيسي فقط، فيُحسب طلب السحب واحدًا مهما كان عدد الـ commits بداخله."
+ }
+}

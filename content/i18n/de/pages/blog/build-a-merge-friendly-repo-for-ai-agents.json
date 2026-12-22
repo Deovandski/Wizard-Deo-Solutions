@@ -1,0 +1,142 @@
+{
+ "09f48d308d03": {
+  "en": "Git reports a conflict when two branches change the same lines or lines right next to each other. So the goal is simple: keep unrelated changes on lines that are far apart, and stop rewriting files that did not change.",
+  "t": "Git meldet einen Konflikt, wenn zwei Branches dieselben Zeilen ändern oder Zeilen direkt nebeneinander. Das Ziel ist also einfach: Halte Änderungen, die nichts miteinander zu tun haben, auf weit entfernten Zeilen, und schreib keine Dateien neu, die sich nicht geändert haben."
+ },
+ "0a8b03dbef11": {
+  "en": "New entries at the end",
+  "t": "Neue Einträge am Ende"
+ },
+ "0b692f4abbc8": {
+  "en": "Run your generator, record the checksums, run it again and compare. Use your own script and folder names here:",
+  "t": "Lass deinen Generator laufen, notiere die Prüfsummen, lass ihn noch einmal laufen und vergleiche. Setz hier deine eigenen Skript- und Ordnernamen ein:"
+ },
+ "0d901261123f": {
+  "en": "Two new entries that land right next to each other will still conflict. It happens far less often.",
+  "t": "Zwei neue Einträge, die direkt nebeneinander landen, erzeugen weiterhin einen Konflikt. Das passiert viel seltener."
+ },
+ "107b18d878e5": {
+  "en": "The change itself touches a lot of files, so do it when few pull requests are open. Mine regenerated 22 files in one go. There can be a price in size too. My fonts also got a fixed set of characters, so that a new translation would not change them, and the download grew from 1.4 MB to 4.4 MB. I accepted that.",
+  "t": "Die Umstellung selbst fasst viele Dateien an, also mach sie, wenn wenige Pull Requests offen sind. Meine erzeugte 22 Dateien auf einmal neu. Auch bei der Größe kann es etwas kosten. Meine Schriften bekamen außerdem einen festen Zeichensatz, damit eine neue Übersetzung sie nicht verändert, und der Download wuchs von 1,4 MB auf 4,4 MB. Das habe ich in Kauf genommen."
+ },
+ "18b0403b9975": {
+  "en": "If the check fails, look for dates, random values and lists in no fixed order. For my font files, built with the fontTools library, two lines took care of the date:",
+  "t": "Schlägt die Prüfung fehl, such nach Datumsangaben, Zufallswerten und Listen ohne feste Reihenfolge. Bei meinen Schriftdateien, die mit der Bibliothek fontTools gebaut werden, erledigten zwei Zeilen das Datum:"
+ },
+ "1a28467992f9": {
+  "en": "Step 4: Stop editing the version number by hand",
+  "t": "Schritt 4: Die Versionsnummer nicht mehr von Hand ändern"
+ },
+ "260838e8fdad": {
+  "en": "When Every Merge Breaks the Next Pull Request: Building a Merge-Friendly Repo · Blog",
+  "t": "Wenn jeder Merge den nächsten Pull Request kaputt macht: Ein mergefreundliches Repo bauen · Blog"
+ },
+ "39f7b080f885": {
+  "en": "Conflict",
+  "t": "Konflikt"
+ },
+ "4944f129384e": {
+  "en": "Option C: Fix the files",
+  "t": "Option C: Die Dateien reparieren"
+ },
+ "498d7090435d": {
+  "en": "Result of the second merge",
+  "t": "Ergebnis des zweiten Merges"
+ },
+ "4c1655ae4c2b": {
+  "en": "Step 2: Make generators give the same output twice",
+  "t": "Schritt 2: Generatoren zweimal dieselbe Ausgabe liefern lassen"
+ },
+ "5053b134db29": {
+  "en": "You have three AI agents working on the same project, each with its own pull request. You merge the first one. The other two now have conflicts. You fix the second, merge it, and the third is broken again. The agents write code faster than you can untangle it.",
+  "t": "Drei KI-Agenten arbeiten für dich am selben Projekt, jeder mit einem eigenen Pull Request. Du mergst den ersten. Die anderen beiden haben jetzt Konflikte. Du reparierst den zweiten, mergst ihn, und der dritte ist wieder kaputt. Die Agenten schreiben schneller Code, als du ihn entwirren kannst."
+ },
+ "596c7cb3435d": {
+  "en": "<strong>Look before you start.</strong> Have the agent list the files that open pull requests already touch, and pick work that stays clear of them.",
+  "t": "<strong>Schau hin, bevor du anfängst.</strong> Lass den Agenten die Dateien auflisten, die offene Pull Requests schon anfassen, und such Arbeit aus, die ihnen nicht in die Quere kommt."
+ },
+ "59bd1ff6f977": {
+  "en": "What it costs",
+  "t": "Was es kostet"
+ },
+ "60ac5ad148d7": {
+  "en": "<strong>Option B: Merge one at a time, or use a merge queue.</strong> A queue tests each change on top of the ones before it, which keeps the main branch healthy. It does not resolve a conflict for you. The pull request that conflicts comes out of the queue and waits.",
+  "t": "<strong>Option B: Einen nach dem anderen mergen oder eine Merge Queue nutzen.</strong> Eine Queue testet jede Änderung auf Grundlage der vorherigen, und das hält den Hauptbranch gesund. Einen Konflikt löst sie nicht für dich. Der Pull Request mit dem Konflikt fliegt aus der Queue und wartet."
+ },
+ "6481e1587c02": {
+  "en": "When two branches both add to the end of a list, they always collide. When the entries are sorted, each addition lands in its own place. In Python:",
+  "t": "Wenn zwei Branches beide etwas ans Ende einer Liste anhängen, stoßen sie immer zusammen. Sind die Einträge sortiert, landet jeder neue an seinem eigenen Platz. In Python:"
+ },
+ "77fdf554987f": {
+  "en": "I packaged these rules as a skill for AI coding agents: <a href=\"https://www.agensi.io/skills/merge-friendly-repo-rules\">Merge-Friendly Repo Rules on Agensi</a>.",
+  "t": "Ich habe diese Regeln als Skill für KI-Coding-Agenten verpackt: <a href=\"https://www.agensi.io/skills/merge-friendly-repo-rules\">Merge-Friendly Repo Rules auf Agensi</a>."
+ },
+ "78cd7b6f817f": {
+  "en": "<strong>Check it in your build.</strong> Run the generator in your pipeline and fail if the files change.",
+  "t": "<strong>Prüf es in deinem Build.</strong> Lass den Generator in deiner Pipeline laufen, und lass sie fehlschlagen, wenn sich die Dateien ändern."
+ },
+ "86075198fac7": {
+  "en": "Clean merge",
+  "t": "Sauberer Merge"
+ },
+ "8aefab655797": {
+  "en": "<strong>Measure it.</strong> Count conflicted pull requests for two weeks before and after, so you know whether it helped.",
+  "t": "<strong>Miss es.</strong> Zähl zwei Wochen vorher und nachher die Pull Requests mit Konflikten, damit du weißt, ob es geholfen hat."
+ },
+ "8d8a0d984802": {
+  "en": "Working with several agents at once exposes habits that a small team never notices. Most of the conflicts I saw came from how files were written and had nothing to do with the work itself. Sort the files, remove the dates, split the logs, and the agents mostly stay out of each other’s way.",
+  "t": "Wer mit mehreren Agenten gleichzeitig arbeitet, stößt auf Gewohnheiten, die einem kleinen Team nie auffallen. Die meisten Konflikte, die ich gesehen habe, kamen daher, wie Dateien geschrieben wurden, und hatten mit der Arbeit selbst nichts zu tun. Sortier die Dateien, entferne die Datumsangaben, teil die Logs auf, und die Agenten kommen sich kaum noch in die Quere."
+ },
+ "8da3dd4dba8d": {
+  "en": "An agent will happily add a timestamp back next week. Put the rules in the instruction file it reads at the start, such as <code>CLAUDE.md</code>:",
+  "t": "Ein Agent baut dir nächste Woche fröhlich wieder einen Zeitstempel ein. Schreib die Regeln in die Anweisungsdatei, die er am Anfang liest, etwa <code>CLAUDE.md</code>:"
+ },
+ "930789faa592": {
+  "en": "A shared changelog or decision log is a magnet for conflicts, because everyone adds to the same spot. Use a folder with one small file per entry, named by date and issue number, such as <code>2026-12-07-407-fewer-conflicts.md</code>. Two agents adding two entries now create two different files.",
+  "t": "Ein gemeinsames Changelog oder Entscheidungslog zieht Konflikte magisch an, weil alle an derselben Stelle etwas ergänzen. Nimm einen Ordner mit einer kleinen Datei pro Eintrag, benannt nach Datum und Issue-Nummer, zum Beispiel <code>2026-12-07-407-fewer-conflicts.md</code>. Zwei Agenten, die zwei Einträge hinzufügen, legen jetzt zwei verschiedene Dateien an."
+ },
+ "935e46dd9028": {
+  "en": "Entries sorted by key",
+  "t": "Einträge nach Schlüssel sortiert"
+ },
+ "9aa2189f43da": {
+  "en": "Step 1: Sort what your scripts generate",
+  "t": "Schritt 1: Sortieren, was deine Skripte erzeugen"
+ },
+ "b6fcd0391e0c": {
+  "en": "<strong>Option A: Update branches more often.</strong> Each agent pulls in the latest changes before it continues. This works with two pull requests. With ten, every merge means nine more updates.",
+  "t": "<strong>Option A: Branches öfter aktualisieren.</strong> Jeder Agent holt sich die neuesten Änderungen, bevor er weitermacht. Mit zwei Pull Requests klappt das. Mit zehn bedeutet jeder Merge neun weitere Aktualisierungen."
+ },
+ "be8d633f4eb8": {
+  "en": "How the file is written",
+  "t": "Wie die Datei geschrieben wird"
+ },
+ "c76acfd7103d": {
+  "en": "This article shows how to change the files in a repository so that two pull requests can touch the same project without stepping on each other. It comes from one of my own projects, an open source game that has had as many as 67 merges in one day.",
+  "t": "Dieser Artikel zeigt, wie du die Dateien in einem Repository so änderst, dass zwei Pull Requests am selben Projekt arbeiten können, ohne sich auf die Füße zu treten. Er stammt aus einem meiner eigenen Projekte, einem Open-Source-Spiel mit bis zu 67 Merges an einem Tag."
+ },
+ "c8f97cfc6f26": {
+  "en": "Both options treat the conflict as a timing problem. In my project, most of the conflicts were not disagreements about code. They were in generated translation files, plus six font files that got a new “modified” date every time a script ran, even when nothing in them had changed.",
+  "t": "Beide Optionen behandeln den Konflikt als Zeitproblem. In meinem Projekt waren die meisten Konflikte keine Uneinigkeit über Code. Sie steckten in erzeugten Übersetzungsdateien und in sechs Schriftdateien, die bei jedem Skriptlauf ein neues Änderungsdatum bekamen, selbst wenn sich darin nichts geändert hatte."
+ },
+ "cfbd320390b9": {
+  "en": "Step 5: Write the rules where your agents read them",
+  "t": "Schritt 5: Die Regeln dorthin schreiben, wo deine Agenten sie lesen"
+ },
+ "db8f8d53b029": {
+  "en": "In a test, two branches each added one entry to the same file:",
+  "t": "In einem Test fügten zwei Branches derselben Datei je einen Eintrag hinzu:"
+ },
+ "dbffcdd8e9b7": {
+  "en": "Step 3: Give each log entry its own file",
+  "t": "Schritt 3: Jedem Logeintrag eine eigene Datei geben"
+ },
+ "dc31fa029299": {
+  "en": "Change how your files are written, and AI agents can work side by side.",
+  "t": "Ändere, wie deine Dateien geschrieben werden, und KI-Agenten können nebeneinander arbeiten."
+ },
+ "e5bdbccf39db": {
+  "en": "If every pull request raises the version, every pull request changes the same line. My project keeps only the major and minor number in the file, and counts merges in Git for the last part. The <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Get-BuildVersion\">Get-BuildVersion</a> script does this. Your build needs the full history for the count to be right:",
+  "t": "Wenn jeder Pull Request die Version erhöht, ändert jeder Pull Request dieselbe Zeile. Mein Projekt hält nur die Haupt- und die Nebennummer in der Datei und zählt für den letzten Teil die Merges in Git. Das macht das Skript <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Get-BuildVersion\">Get-BuildVersion</a>. Damit die Zahl stimmt, braucht dein Build den vollständigen Verlauf:"
+ }
+}

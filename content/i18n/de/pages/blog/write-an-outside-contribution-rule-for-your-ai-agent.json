@@ -1,0 +1,130 @@
+{
+ "060232091248": {
+  "en": "This is still uncommon. A recent <a href=\"https://arxiv.org/abs/2611.28763\">study of public GitHub content</a> found roughly one attack in every 3.3 million items. The same study found that they were aimed at the agents maintainers use for triage, review and builds. If you run one of those, you are the audience.",
+  "t": "Noch kommt das selten vor. Eine aktuelle <a href=\"https://arxiv.org/abs/2611.28763\">Studie zu öffentlichen GitHub-Inhalten</a> fand ungefähr einen Angriff auf 3,3 Millionen Einträge. Dieselbe Studie stellte fest, dass sie auf die Agenten zielten, die Maintainer für Triage, Review und Builds einsetzen. Wenn du so einen betreibst, bist du die Zielgruppe."
+ },
+ "0974eea3b448": {
+  "en": "The fourth line is the one people forget. Without it, “please also update the deploy script” in a comment looks like any other request.",
+  "t": "Die vierte Zeile ist die, die man vergisst. Ohne sie sieht „Bitte aktualisiere auch das Deploy-Skript“ in einem Kommentar aus wie jede andere Bitte."
+ },
+ "1302ed9c9495": {
+  "en": "This compares the author with the owner of the repository. If an organization owns yours, replace <code>${{ github.repository_owner }}</code> with your own account name.",
+  "t": "Das vergleicht den Autor mit dem Besitzer des Repositorys. Gehört deines einer Organisation, ersetze <code>${{ github.repository_owner }}</code> durch deinen eigenen Kontonamen."
+ },
+ "16fed6f86f5f": {
+  "en": "Write them down, and keep them narrow. In my repositories, Dependabot may update the GitHub Actions in <code>.github/workflows/</code>. If it touches anything else, the rule applies to it too.",
+  "t": "Schreib sie auf, und halte sie eng. In meinen Repositorys darf Dependabot die GitHub Actions in <code>.github/workflows/</code> aktualisieren. Fasst es irgendetwas anderes an, gilt die Regel auch dafür."
+ },
+ "19c0bdb60a6f": {
+  "en": "An AI agent reads text and acts on it, and some of that text can come from people who want to misuse it. In August 2025, the security company Trail of Bits <a href=\"https://blog.trailofbits.com/2025/08/06/prompt-injection-engineering-for-attackers-exploiting-github-copilot/\">published a demonstration</a> in which hidden text in a GitHub issue led GitHub Copilot to put a backdoor into the pull request it wrote.",
+  "t": "Ein KI-Agent liest Text und handelt danach, und ein Teil dieses Textes kann von Leuten kommen, die ihn missbrauchen wollen. Im August 2025 <a href=\"https://blog.trailofbits.com/2025/08/06/prompt-injection-engineering-for-attackers-exploiting-github-copilot/\">veröffentlichte die Sicherheitsfirma Trail of Bits eine Demonstration</a>, in der versteckter Text in einem GitHub-Issue GitHub Copilot dazu brachte, eine Hintertür in den Pull Request einzubauen, den er schrieb."
+ },
+ "276869c5651f": {
+  "en": "The rule below is the short version of the one at the top of my own repositories. It adds to the other two options and replaces neither.",
+  "t": "Die Regel unten ist die Kurzfassung derjenigen, die in meinen eigenen Repositorys ganz oben steht. Sie ergänzt die anderen beiden Optionen und ersetzt keine."
+ },
+ "2addd8c74e99": {
+  "en": "When a Stranger's Pull Request Talks to Your AI: Writing an Outside Contribution Rule · Blog",
+  "t": "Wenn der Pull Request eines Fremden mit deiner KI spricht: Eine Regel für Beiträge von außen schreiben · Blog"
+ },
+ "2cbce5d5b28e": {
+  "en": "You could let the agent add the label, but a workflow does it even when no agent is running. The common way to do this used the <code>pull_request_target</code> trigger. Since December 2, 2026, <a href=\"https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo/\">GitHub blocks it by default</a> in affected public repositories, so split the job into two files.",
+  "t": "Du könntest den Agenten das Label vergeben lassen, aber ein Workflow tut es auch dann, wenn kein Agent läuft. Der übliche Weg dafür nutzte den Trigger <code>pull_request_target</code>. Seit dem 2. Dezember 2026 <a href=\"https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo/\">blockiert GitHub ihn standardmäßig</a> in betroffenen öffentlichen Repositorys, also teil den Job auf zwei Dateien auf."
+ },
+ "3d57e23f5e70": {
+  "en": "<strong>Look at the raw text.</strong> HTML comments are hidden on the GitHub page but visible to an agent. In the study above, some attacks worked against one small AI model, and none did once those comments were removed.",
+  "t": "<strong>Sieh dir den Rohtext an.</strong> HTML-Kommentare sind auf der GitHub-Seite verborgen, für einen Agenten aber sichtbar. In der Studie oben funktionierten manche Angriffe gegen ein kleines KI-Modell, und keiner mehr, sobald diese Kommentare entfernt waren."
+ },
+ "40925d20f0f2": {
+  "en": "Step 3: Add the label automatically",
+  "t": "Schritt 3: Das Label automatisch vergeben"
+ },
+ "4129bc5412db": {
+  "en": "<strong>Option A: Branch protection and required reviews.</strong> Turn these on. They stop a stranger’s code from reaching your main branch. They do nothing about an agent that checks the code out and runs it on your computer before any merge.",
+  "t": "<strong>Option A: Branch-Schutz und verpflichtende Reviews.</strong> Schalte beides ein. Es hindert den Code eines Fremden daran, deinen Hauptbranch zu erreichen. Es tut nichts gegen einen Agenten, der den Code auscheckt und vor jedem Merge auf deinem Computer ausführt."
+ },
+ "4d2639a38785": {
+  "en": "For a pull request from someone else, the log reads like this:",
+  "t": "Bei einem Pull Request von jemand anderem liest sich das Log so:"
+ },
+ "51f39f55b434": {
+  "en": "<strong>Option B: A sandbox.</strong> Running the agent in a container with few permissions limits the damage. It is the strongest protection of the three, and worth having. It does not tell the agent when to stop, or tell you that someone is waiting.",
+  "t": "<strong>Option B: Eine Sandbox.</strong> Den Agenten in einem Container mit wenigen Berechtigungen laufen zu lassen, begrenzt den Schaden. Es ist der stärkste Schutz der drei und lohnt sich. Es sagt dem Agenten nicht, wann er anhalten soll, und dir nicht, dass jemand wartet."
+ },
+ "5aef74dad8d8": {
+  "en": "This article shows how to write a rule that stops your agent at that point, and how to add a label so you know someone is waiting for you.",
+  "t": "Dieser Artikel zeigt, wie du eine Regel schreibst, die deinen Agenten an diesem Punkt anhält, und wie du ein Label hinzufügst, damit du weißt, dass jemand auf dich wartet."
+ },
+ "5bf190e1cf6d": {
+  "en": "A short rule and a label that keep unknown code and hidden instructions away from your agent.",
+  "t": "Eine kurze Regel und ein Label, die unbekannten Code und versteckte Anweisungen von deinem Agenten fernhalten."
+ },
+ "64a7201bfbb5": {
+  "en": "Option C: A written rule and a label",
+  "t": "Option C: Eine geschriebene Regel und ein Label"
+ },
+ "680a30a47c36": {
+  "en": "The protections you may already have",
+  "t": "Der Schutz, den du vielleicht schon hast"
+ },
+ "68c392d12e10": {
+  "en": "Step 4: Decide on your exceptions",
+  "t": "Schritt 4: Über deine Ausnahmen entscheiden"
+ },
+ "6a60183047f7": {
+  "en": "You keep a public repository and an AI agent helps you run it. It reads issues, reviews pull requests and runs the tests. One morning a stranger opens a helpful looking pull request. Your agent checks out the branch, installs its packages and runs it on your machine. Nobody asked you first.",
+  "t": "Du pflegst ein öffentliches Repository, und ein KI-Agent hilft dir dabei. Er liest Issues, prüft Pull Requests und führt die Tests aus. Eines Morgens öffnet ein Fremder einen hilfreich aussehenden Pull Request. Dein Agent checkt den Branch aus, installiert seine Pakete und führt ihn auf deinem Rechner aus. Niemand hat dich vorher gefragt."
+ },
+ "6f0089b3a445": {
+  "en": "These files are a shorter version of the pair in my game’s repository. The script inside them was tested against a stand-in for GitHub, but the shorter files have not run on GitHub yet, so try them in a test repository first.",
+  "t": "Diese Dateien sind eine kürzere Version des Paars im Repository meines Spiels. Das Skript darin wurde gegen einen Ersatz für GitHub getestet, aber die kürzeren Dateien liefen noch nicht auf GitHub, also probier sie zuerst in einem Test-Repository aus."
+ },
+ "76ff2a4c8e80": {
+  "en": "Why this matters",
+  "t": "Warum das wichtig ist"
+ },
+ "834a6c0eb30c": {
+  "en": "A rule in a text file is an instruction to the agent. It is not a security boundary, and a clever enough attack may get past it. Keep the agent’s access tokens read-only where you can, keep passwords and keys away from the machine it runs on, and review the code yourself before you approve it.",
+  "t": "Eine Regel in einer Textdatei ist eine Anweisung an den Agenten. Sie ist keine Sicherheitsgrenze, und ein ausreichend cleverer Angriff kommt womöglich an ihr vorbei. Gib den Zugriffstokens des Agenten nur Leserechte, wo es geht, halte Passwörter und Schlüssel von der Maschine fern, auf der er läuft, und prüf den Code selbst, bevor du ihn freigibst."
+ },
+ "870865da88cb": {
+  "en": "Put it first in the file your agent reads at the start of its work, such as <code>CLAUDE.md</code> or <code>AGENTS.md</code>. Change <code>your-account</code> to your GitHub name.",
+  "t": "Setz sie an den Anfang der Datei, die dein Agent zu Beginn seiner Arbeit liest, etwa <code>CLAUDE.md</code> oder <code>AGENTS.md</code>. Ändere <code>your-account</code> auf deinen GitHub-Namen."
+ },
+ "8d5bdfc2d31e": {
+  "en": "Open source works because strangers can help, and this rule does not turn them away. It puts a person between their code and your machine, and for most projects a few lines of text and two small workflow files are enough to start.",
+  "t": "Open Source funktioniert, weil Fremde helfen können, und diese Regel weist sie nicht ab. Sie stellt einen Menschen zwischen ihren Code und deine Maschine, und für die meisten Projekte reichen am Anfang ein paar Zeilen Text und zwei kleine Workflow-Dateien."
+ },
+ "8d6f6a2546e0": {
+  "en": "In your repository, open <strong>Issues</strong>, then <strong>Labels</strong>, and add <code>needs-owner-review</code>.",
+  "t": "Öffne in deinem Repository <strong>Issues</strong>, dann <strong>Labels</strong>, und füge <code>needs-owner-review</code> hinzu."
+ },
+ "908a0769c10b": {
+  "en": "<strong>Hold back workflow runs.</strong> In your repository’s Actions settings, require approval before workflows run for outside contributors.",
+  "t": "<strong>Halte Workflow-Läufe zurück.</strong> Verlange in den Actions-Einstellungen deines Repositorys eine Freigabe, bevor Workflows für Mitwirkende von außen laufen."
+ },
+ "9b9644fa2695": {
+  "en": "The second file wakes up when the first one finishes. It runs from your main branch, asks GitHub who opened the pull request, and adds the label. It never downloads the stranger’s code. Save it as <code>.github/workflows/outside-pr-label.yml</code>:",
+  "t": "Die zweite Datei wacht auf, wenn die erste fertig ist. Sie läuft aus deinem Hauptbranch, fragt GitHub, wer den Pull Request geöffnet hat, und vergibt das Label. Den Code des Fremden lädt sie nie herunter. Speichere sie als <code>.github/workflows/outside-pr-label.yml</code>:"
+ },
+ "bca816c47383": {
+  "en": "Step 1: Write the rule",
+  "t": "Schritt 1: Die Regel schreiben"
+ },
+ "c5861210c3a3": {
+  "en": "<strong>Label issues too.</strong> The same check works on the <code>issues</code> trigger.",
+  "t": "<strong>Vergib auch Labels für Issues.</strong> Dieselbe Prüfung funktioniert mit dem Trigger <code>issues</code>."
+ },
+ "dbfa433939a0": {
+  "en": "I packaged the rule and its scripts as a free skill: <a href=\"https://www.agensi.io/skills/outside-contribution-guard\">Outside Contribution Guard on Agensi</a>.",
+  "t": "Ich habe die Regel und ihre Skripte als kostenlosen Skill verpackt: <a href=\"https://www.agensi.io/skills/outside-contribution-guard\">Outside Contribution Guard auf Agensi</a>."
+ },
+ "e8b76cc8ff7b": {
+  "en": "Step 2: Create the label",
+  "t": "Schritt 2: Das Label anlegen"
+ },
+ "f41cd0dddada": {
+  "en": "The first file runs on the pull request, has no permissions, and does nothing except finish. Save it as <code>.github/workflows/outside-pr.yml</code>:",
+  "t": "Die erste Datei läuft beim Pull Request, hat keine Berechtigungen und tut nichts, außer fertig zu werden. Speichere sie als <code>.github/workflows/outside-pr.yml</code>:"
+ }
+}

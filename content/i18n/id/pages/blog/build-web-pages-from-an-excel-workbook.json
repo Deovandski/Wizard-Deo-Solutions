@@ -1,0 +1,150 @@
+{
+ "1572548b027e": {
+  "en": "<strong>It looks for the heading row.</strong> People add notes above a table, so the script never assumes that the data starts on row 1.",
+  "t": "<strong>Skrip mencari baris judul.</strong> Orang menambahkan catatan di atas tabel, jadi skrip tidak pernah mengasumsikan datanya mulai di baris 1."
+ },
+ "2319140ad587": {
+  "en": "Save this as <code>tools/menu_page.py</code>:",
+  "t": "Simpan ini sebagai <code>tools/menu_page.py</code>:"
+ },
+ "319d2ff606ac": {
+  "en": "<strong>It escapes the text.</strong> A product called “Salt &amp; pepper bagel” would otherwise put a broken character in your page.",
+  "t": "<strong>Skrip meng-escape teksnya.</strong> Kalau tidak, produk bernama “Salt &amp; pepper bagel” akan memunculkan karakter rusak di halaman Anda."
+ },
+ "37205d7d6208": {
+  "en": "<strong>Option A: Copy and paste.</strong> This works for a page that changes once a year. For anything else, it is the reason the two copies disagree.",
+  "t": "<strong>Opsi A: Salin dan tempel.</strong> Ini cukup untuk halaman yang berubah setahun sekali. Untuk selebihnya, inilah alasan kedua salinan tidak cocok."
+ },
+ "3763c1dd3ab5": {
+  "en": "Step 4: Break it on purpose",
+  "t": "Langkah 4: Rusak dengan sengaja"
+ },
+ "37866c5fcefb": {
+  "en": "A spreadsheet that one careful person maintains is a good source. The weak spot is the copying, so remove that and keep the spreadsheet.",
+  "t": "Spreadsheet yang dipelihara satu orang yang teliti adalah sumber yang bagus. Titik lemahnya adalah penyalinan, jadi hapus bagian itu dan pertahankan spreadsheet-nya."
+ },
+ "418c2156ed01": {
+  "en": "<strong>Option C: Read the workbook during the build.</strong> The file stays where it is and nobody learns anything new. A script turns it into a page and stops when something looks wrong.",
+  "t": "<strong>Opsi C: Baca buku kerja selama build.</strong> Filenya tetap di tempatnya dan tidak ada yang perlu belajar hal baru. Skrip mengubahnya menjadi halaman dan berhenti kalau ada yang terlihat salah."
+ },
+ "41bc475068f8": {
+  "en": "Step 5: Put it in the build",
+  "t": "Langkah 5: Masukkan ke dalam build"
+ },
+ "47d287471ea2": {
+  "en": "My fantasy series uses Option C. Its story chronology is an Excel workbook with one sheet for each volume, 115 rows in total, and <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/tools/chronology.py\">a script</a> reads it on every build. When I change a date in Excel, that is the date on the website.",
+  "t": "Seri fantasi saya memakai Opsi C. Kronologi ceritanya adalah buku kerja Excel dengan satu lembar untuk setiap volume, total 115 baris, dan <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/tools/chronology.py\">sebuah skrip</a> membacanya di setiap build. Ketika saya mengubah tanggal di Excel, itulah tanggal di situs web."
+ },
+ "4e3332012577": {
+  "en": "<strong>Use the colors.</strong> openpyxl can read a cell’s fill. My chronology uses the colors in the workbook’s legend to mark special rows, so a yellow row could mean “sold out” on your page.",
+  "t": "<strong>Manfaatkan warnanya.</strong> openpyxl bisa membaca warna isian sel. Kronologi saya memakai warna di legenda buku kerja untuk menandai baris khusus, jadi baris kuning bisa berarti “habis terjual” di halaman Anda."
+ },
+ "60c199078e70": {
+  "en": "Step 3: Run it",
+  "t": "Langkah 3: Jalankan"
+ },
+ "658801cedcbd": {
+  "en": "The example is a bakery menu. The sheet has a note at the top, an empty row, and then a table with the headings Item, Size and Price.",
+  "t": "Contohnya adalah menu toko roti. Lembarnya punya catatan di atas, satu baris kosong, lalu tabel dengan judul kolom Item, Size, dan Price."
+ },
+ "6932b7acd31e": {
+  "en": "<strong>It isn’t live.</strong> The website changes when the build runs, not when somebody presses Save.",
+  "t": "<strong>Ini tidak langsung.</strong> Situs web berubah saat build berjalan, bukan saat seseorang menekan Simpan."
+ },
+ "7242e335c760": {
+  "en": "To change a price, somebody now edits the workbook and uploads it to the repository. The rest happens on its own.",
+  "t": "Untuk mengubah harga, seseorang sekarang mengedit buku kerja dan mengunggahnya ke repositori. Sisanya terjadi dengan sendirinya."
+ },
+ "7de71f0abe7c": {
+  "en": "<strong>Check the values.</strong> A price that doubled overnight is probably a typing mistake, and the script can ask before it publishes.",
+  "t": "<strong>Periksa nilainya.</strong> Harga yang naik dua kali lipat dalam semalam mungkin salah ketik, dan skrip bisa bertanya sebelum menerbitkannya."
+ },
+ "824c8a2d5772": {
+  "en": "If your business runs on workbooks that nobody dares to replace, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can connect them to the rest of your systems.",
+  "t": "Kalau bisnis Anda berjalan di atas buku kerja yang tidak berani diganti siapa pun, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> dapat menghubungkannya dengan sistem Anda yang lain."
+ },
+ "91424f771482": {
+  "en": "<strong>Print what changed.</strong> Compare the new rows with the last build, and list the differences in the pull request.",
+  "t": "<strong>Tampilkan apa yang berubah.</strong> Bandingkan baris baru dengan build terakhir, dan daftarkan perbedaannya di pull request."
+ },
+ "97eec9c5f39a": {
+  "en": "Stop copying cells into a website. Let the build read the file.",
+  "t": "Berhentilah menyalin sel ke situs web. Biarkan build membaca filenya."
+ },
+ "99254c102d0d": {
+  "en": "Somebody on your team keeps the price list in Excel. They know that file well, and it is always right. The website has the same prices, typed in by hand, and it is right on most days. When a customer points at the wrong price, nobody can say which copy was missed.",
+  "t": "Seseorang di tim Anda menyimpan daftar harga di Excel. Orang itu mengenal filenya dengan baik, dan isinya selalu benar. Situs web memuat harga yang sama, diketik secara manual, dan hampir setiap hari benar. Ketika seorang pelanggan menunjukkan harga yang salah, tidak ada yang tahu salinan mana yang terlewat."
+ },
+ "9ce5bf19770e": {
+  "en": "Three details in it save trouble later:",
+  "t": "Tiga detail di dalamnya menghindarkan masalah di kemudian hari:"
+ },
+ "9e0375b86809": {
+  "en": "A script that reads a file made by people has to expect people. Rename the Price column to “Cost” and run it again:",
+  "t": "Skrip yang membaca file buatan manusia harus siap menghadapi manusia. Ganti nama kolom Price menjadi “Cost” dan jalankan lagi:"
+ },
+ "9fa1ccc6e9be": {
+  "en": "Run the script before the step that publishes your site. In GitHub Actions, that is:",
+  "t": "Jalankan skripnya sebelum langkah yang menerbitkan situs Anda. Di GitHub Actions, itu berarti:"
+ },
+ "acab3dc3aa3b": {
+  "en": "<strong>It can’t work out formulas.</strong> openpyxl reads the result that Excel saved with the file. If another program wrote the file and never calculated it, the cell comes back empty. In a test, the price check above caught that.",
+  "t": "<strong>Skrip tidak bisa menghitung rumus.</strong> openpyxl membaca hasil yang disimpan Excel bersama filenya. Kalau program lain yang menulis file itu dan tidak pernah menghitungnya, selnya terbaca kosong. Dalam pengujian, pemeriksaan harga di atas menangkapnya."
+ },
+ "b6a36baf2fdf": {
+  "en": "<strong>It never writes to the workbook.</strong> The person who owns the file can trust that it stays theirs.",
+  "t": "<strong>Skrip tidak pernah menulis ke buku kerja.</strong> Orang yang memiliki filenya bisa yakin bahwa file itu tetap miliknya."
+ },
+ "b7e485d04507": {
+  "en": "The page now has a heading for each sheet and a table under it. Add your own layout around that, or save the rows as JSON and let your website’s templates do the rest.",
+  "t": "Halamannya sekarang punya judul untuk setiap lembar dan tabel di bawahnya. Tambahkan tata letak Anda sendiri di sekelilingnya, atau simpan baris-barisnya sebagai JSON dan biarkan templat situs web Anda mengerjakan sisanya."
+ },
+ "c043186a0d5a": {
+  "en": "Build a web page straight from an Excel workbook with a short Python script, so a price changed in the file is the price on the website.",
+  "t": "Bangun halaman web langsung dari buku kerja Excel dengan skrip Python pendek, sehingga harga yang diubah di file adalah harga di situs web."
+ },
+ "c508166eed40": {
+  "en": "In both cases the build stops, so the old page stays online. A menu that is one day old is better than a menu with a missing price.",
+  "t": "Dalam kedua kasus build berhenti, jadi halaman lama tetap tayang. Menu yang tertinggal satu hari lebih baik daripada menu dengan harga yang hilang."
+ },
+ "c92ec0855f6a": {
+  "en": "<a href=\"https://openpyxl.readthedocs.io/\">openpyxl</a> is a free Python library that opens <code>.xlsx</code> files. It doesn’t need Excel, so it also runs on a build server.",
+  "t": "<a href=\"https://openpyxl.readthedocs.io/\">openpyxl</a> adalah pustaka Python gratis yang membuka file <code>.xlsx</code>. Pustaka ini tidak membutuhkan Excel, jadi bisa berjalan juga di server build."
+ },
+ "cd232392f1fa": {
+  "en": "When Excel Is the Real Source: Building Web Pages from a Workbook · Blog",
+  "t": "Saat Excel Adalah Sumber yang Sebenarnya: Membangun Halaman Web dari Buku Kerja · Blog"
+ },
+ "d03c782f67c2": {
+  "en": "When Excel Is the Real Source: Building Web Pages from a Workbook",
+  "t": "Saat Excel Adalah Sumber yang Sebenarnya: Membangun Halaman Web dari Buku Kerja"
+ },
+ "d23ed41f659c": {
+  "en": "Step 1: Install the reader",
+  "t": "Langkah 1: Instal pembacanya"
+ },
+ "d545392fbc9c": {
+  "en": "Step 2: Write the script",
+  "t": "Langkah 2: Tulis skripnya"
+ },
+ "d6555914b4d1": {
+  "en": "<strong>It can’t merge two edits.</strong> Git shows that the workbook changed, but not which cells. One person should own the file.",
+  "t": "<strong>Skrip tidak bisa menggabungkan dua suntingan.</strong> Git menunjukkan bahwa buku kerja berubah, tetapi tidak menunjukkan sel yang mana. Satu orang sebaiknya menjadi pemilik filenya."
+ },
+ "e31538cbfdb7": {
+  "en": "<strong>It publishes only the columns you name.</strong> That protects you on the page. If the repository is public, though, the whole workbook is public, with its hidden sheets and comments. Keep cost prices in another file.",
+  "t": "<strong>Skrip hanya menerbitkan kolom yang Anda sebutkan.</strong> Itu melindungi Anda di halaman. Namun, kalau repositorinya publik, seluruh buku kerja ikut publik, beserta lembar tersembunyi dan komentarnya. Simpan harga modal di file lain."
+ },
+ "ed63ff9ff8fe": {
+  "en": "This article shows how to make the workbook the only copy, by letting the website’s build read it every time.",
+  "t": "Artikel ini menunjukkan cara menjadikan buku kerja itu satu-satunya salinan, dengan membiarkan build situs web membacanya setiap kali."
+ },
+ "ed64e4fc215c": {
+  "en": "<strong>Option B: Move the data into a database.</strong> You get an editing screen, permissions and history. You also ask the person who knows the data to give up the tool they are good at, and somebody has to build the replacement. For thousands of rows or several editors, that is worth it.",
+  "t": "<strong>Opsi B: Pindahkan datanya ke basis data.</strong> Anda mendapat layar pengeditan, izin, dan riwayat. Anda juga meminta orang yang memahami datanya melepaskan alat yang dikuasainya, dan seseorang harus membangun penggantinya. Untuk ribuan baris atau beberapa editor, itu sepadan."
+ },
+ "f8a0d3f4d8bc": {
+  "en": "Leave a price empty, and you get the row to fix:",
+  "t": "Biarkan sebuah harga kosong, dan Anda mendapat baris yang harus diperbaiki:"
+ }
+}

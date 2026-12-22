@@ -1,0 +1,150 @@
+{
+ "1572548b027e": {
+  "en": "<strong>It looks for the heading row.</strong> People add notes above a table, so the script never assumes that the data starts on row 1.",
+  "t": "<strong>Nó tìm dòng tiêu đề.</strong> Mọi người hay thêm ghi chú phía trên bảng, nên script không bao giờ cho rằng dữ liệu bắt đầu ở dòng 1."
+ },
+ "2319140ad587": {
+  "en": "Save this as <code>tools/menu_page.py</code>:",
+  "t": "Lưu phần này với tên <code>tools/menu_page.py</code>:"
+ },
+ "319d2ff606ac": {
+  "en": "<strong>It escapes the text.</strong> A product called “Salt &amp; pepper bagel” would otherwise put a broken character in your page.",
+  "t": "<strong>Nó escape văn bản.</strong> Nếu không, một sản phẩm tên “Salt &amp; pepper bagel” sẽ đưa một ký tự hỏng vào trang của bạn."
+ },
+ "37205d7d6208": {
+  "en": "<strong>Option A: Copy and paste.</strong> This works for a page that changes once a year. For anything else, it is the reason the two copies disagree.",
+  "t": "<strong>Phương án A: Sao chép và dán.</strong> Cách này ổn với một trang mỗi năm thay đổi một lần. Với bất cứ thứ gì khác, nó chính là lý do hai bản không khớp nhau."
+ },
+ "3763c1dd3ab5": {
+  "en": "Step 4: Break it on purpose",
+  "t": "Bước 4: Cố tình phá nó"
+ },
+ "37866c5fcefb": {
+  "en": "A spreadsheet that one careful person maintains is a good source. The weak spot is the copying, so remove that and keep the spreadsheet.",
+  "t": "Một bảng tính do một người cẩn thận duy trì là nguồn tốt. Điểm yếu là việc sao chép, nên hãy bỏ khâu đó và giữ lại bảng tính."
+ },
+ "418c2156ed01": {
+  "en": "<strong>Option C: Read the workbook during the build.</strong> The file stays where it is and nobody learns anything new. A script turns it into a page and stops when something looks wrong.",
+  "t": "<strong>Phương án C: Đọc sổ làm việc trong lúc build.</strong> Tệp ở nguyên chỗ cũ và không ai phải học gì mới. Một script biến nó thành trang và dừng lại khi có gì đó trông không ổn."
+ },
+ "41bc475068f8": {
+  "en": "Step 5: Put it in the build",
+  "t": "Bước 5: Đưa nó vào build"
+ },
+ "47d287471ea2": {
+  "en": "My fantasy series uses Option C. Its story chronology is an Excel workbook with one sheet for each volume, 115 rows in total, and <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/tools/chronology.py\">a script</a> reads it on every build. When I change a date in Excel, that is the date on the website.",
+  "t": "Bộ truyện giả tưởng của tôi dùng Phương án C. Niên biểu của truyện là một sổ làm việc Excel với mỗi tập một trang tính, tổng cộng 115 dòng, và <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/tools/chronology.py\">một script</a> đọc nó ở mỗi lần build. Khi tôi đổi một ngày trong Excel, đó là ngày trên trang web."
+ },
+ "4e3332012577": {
+  "en": "<strong>Use the colors.</strong> openpyxl can read a cell’s fill. My chronology uses the colors in the workbook’s legend to mark special rows, so a yellow row could mean “sold out” on your page.",
+  "t": "<strong>Dùng màu sắc.</strong> openpyxl đọc được màu nền của ô. Niên biểu của tôi dùng các màu trong chú giải của sổ làm việc để đánh dấu những dòng đặc biệt, nên một dòng màu vàng có thể mang nghĩa “hết hàng” trên trang của bạn."
+ },
+ "60c199078e70": {
+  "en": "Step 3: Run it",
+  "t": "Bước 3: Chạy script"
+ },
+ "658801cedcbd": {
+  "en": "The example is a bakery menu. The sheet has a note at the top, an empty row, and then a table with the headings Item, Size and Price.",
+  "t": "Ví dụ ở đây là thực đơn của một tiệm bánh. Trang tính có một ghi chú ở trên cùng, một dòng trống, rồi đến một bảng với các tiêu đề Item, Size và Price."
+ },
+ "6932b7acd31e": {
+  "en": "<strong>It isn’t live.</strong> The website changes when the build runs, not when somebody presses Save.",
+  "t": "<strong>Nó không cập nhật tức thì.</strong> Trang web thay đổi khi build chạy, không phải khi ai đó nhấn Lưu."
+ },
+ "7242e335c760": {
+  "en": "To change a price, somebody now edits the workbook and uploads it to the repository. The rest happens on its own.",
+  "t": "Để đổi một mức giá, giờ chỉ cần ai đó sửa sổ làm việc và tải nó lên repository. Phần còn lại tự diễn ra."
+ },
+ "7de71f0abe7c": {
+  "en": "<strong>Check the values.</strong> A price that doubled overnight is probably a typing mistake, and the script can ask before it publishes.",
+  "t": "<strong>Kiểm tra các giá trị.</strong> Một mức giá tăng gấp đôi sau một đêm có lẽ là lỗi gõ, và script có thể hỏi lại trước khi công bố."
+ },
+ "824c8a2d5772": {
+  "en": "If your business runs on workbooks that nobody dares to replace, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can connect them to the rest of your systems.",
+  "t": "Nếu doanh nghiệp của bạn chạy bằng những sổ làm việc mà không ai dám thay thế, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> có thể kết nối chúng với các hệ thống còn lại của bạn."
+ },
+ "91424f771482": {
+  "en": "<strong>Print what changed.</strong> Compare the new rows with the last build, and list the differences in the pull request.",
+  "t": "<strong>In ra những gì đã thay đổi.</strong> So sánh các dòng mới với lần build trước, và liệt kê khác biệt trong pull request."
+ },
+ "97eec9c5f39a": {
+  "en": "Stop copying cells into a website. Let the build read the file.",
+  "t": "Đừng chép từng ô vào trang web nữa. Hãy để build đọc tệp."
+ },
+ "99254c102d0d": {
+  "en": "Somebody on your team keeps the price list in Excel. They know that file well, and it is always right. The website has the same prices, typed in by hand, and it is right on most days. When a customer points at the wrong price, nobody can say which copy was missed.",
+  "t": "Ai đó trong nhóm của bạn giữ bảng giá trong Excel. Họ biết rõ tệp đó, và nó luôn đúng. Trang web có cùng những mức giá ấy, được gõ vào bằng tay, và hầu hết các ngày thì đúng. Khi một khách hàng chỉ ra giá sai, không ai nói được bản nào đã bị bỏ sót."
+ },
+ "9ce5bf19770e": {
+  "en": "Three details in it save trouble later:",
+  "t": "Ba chi tiết trong đó giúp tránh rắc rối về sau:"
+ },
+ "9e0375b86809": {
+  "en": "A script that reads a file made by people has to expect people. Rename the Price column to “Cost” and run it again:",
+  "t": "Một script đọc tệp do con người làm ra phải tính đến con người. Đổi tên cột Price thành “Cost” rồi chạy lại:"
+ },
+ "9fa1ccc6e9be": {
+  "en": "Run the script before the step that publishes your site. In GitHub Actions, that is:",
+  "t": "Chạy script trước bước xuất bản trang của bạn. Trong GitHub Actions, đó là:"
+ },
+ "acab3dc3aa3b": {
+  "en": "<strong>It can’t work out formulas.</strong> openpyxl reads the result that Excel saved with the file. If another program wrote the file and never calculated it, the cell comes back empty. In a test, the price check above caught that.",
+  "t": "<strong>Nó không tính được công thức.</strong> openpyxl đọc kết quả mà Excel đã lưu cùng tệp. Nếu một chương trình khác ghi tệp mà chưa từng tính công thức, ô đó sẽ trả về rỗng. Trong một lần thử, phép kiểm tra giá ở trên đã bắt được chuyện này."
+ },
+ "b6a36baf2fdf": {
+  "en": "<strong>It never writes to the workbook.</strong> The person who owns the file can trust that it stays theirs.",
+  "t": "<strong>Nó không bao giờ ghi vào sổ làm việc.</strong> Người sở hữu tệp có thể yên tâm rằng tệp vẫn là của họ."
+ },
+ "b7e485d04507": {
+  "en": "The page now has a heading for each sheet and a table under it. Add your own layout around that, or save the rows as JSON and let your website’s templates do the rest.",
+  "t": "Giờ trang có một tiêu đề cho mỗi trang tính và một bảng bên dưới. Hãy thêm bố cục của riêng bạn quanh đó, hoặc lưu các dòng thành JSON và để các mẫu của trang web lo phần còn lại."
+ },
+ "c043186a0d5a": {
+  "en": "Build a web page straight from an Excel workbook with a short Python script, so a price changed in the file is the price on the website.",
+  "t": "Tạo trang web trực tiếp từ một sổ làm việc Excel bằng một script Python ngắn, để giá thay đổi trong tệp cũng chính là giá trên trang web."
+ },
+ "c508166eed40": {
+  "en": "In both cases the build stops, so the old page stays online. A menu that is one day old is better than a menu with a missing price.",
+  "t": "Trong cả hai trường hợp, build đều dừng, nên trang cũ vẫn trực tuyến. Một thực đơn cũ một ngày vẫn tốt hơn một thực đơn thiếu giá."
+ },
+ "c92ec0855f6a": {
+  "en": "<a href=\"https://openpyxl.readthedocs.io/\">openpyxl</a> is a free Python library that opens <code>.xlsx</code> files. It doesn’t need Excel, so it also runs on a build server.",
+  "t": "<a href=\"https://openpyxl.readthedocs.io/\">openpyxl</a> là một thư viện Python miễn phí mở được tệp <code>.xlsx</code>. Nó không cần Excel, nên cũng chạy được trên máy chủ build."
+ },
+ "cd232392f1fa": {
+  "en": "When Excel Is the Real Source: Building Web Pages from a Workbook · Blog",
+  "t": "Khi Excel mới là nguồn thật sự: Tạo trang web từ một sổ làm việc · Blog"
+ },
+ "d03c782f67c2": {
+  "en": "When Excel Is the Real Source: Building Web Pages from a Workbook",
+  "t": "Khi Excel mới là nguồn thật sự: Tạo trang web từ một sổ làm việc"
+ },
+ "d23ed41f659c": {
+  "en": "Step 1: Install the reader",
+  "t": "Bước 1: Cài trình đọc"
+ },
+ "d545392fbc9c": {
+  "en": "Step 2: Write the script",
+  "t": "Bước 2: Viết script"
+ },
+ "d6555914b4d1": {
+  "en": "<strong>It can’t merge two edits.</strong> Git shows that the workbook changed, but not which cells. One person should own the file.",
+  "t": "<strong>Nó không gộp được hai lần chỉnh sửa.</strong> Git cho thấy sổ làm việc đã thay đổi, nhưng không cho biết ô nào. Chỉ nên có một người sở hữu tệp."
+ },
+ "e31538cbfdb7": {
+  "en": "<strong>It publishes only the columns you name.</strong> That protects you on the page. If the repository is public, though, the whole workbook is public, with its hidden sheets and comments. Keep cost prices in another file.",
+  "t": "<strong>Nó chỉ công bố những cột bạn nêu tên.</strong> Điều đó bảo vệ bạn trên trang. Nhưng nếu repository là công khai thì cả sổ làm việc cũng công khai, kể cả các trang tính ẩn và bình luận. Hãy giữ giá vốn trong một tệp khác."
+ },
+ "ed63ff9ff8fe": {
+  "en": "This article shows how to make the workbook the only copy, by letting the website’s build read it every time.",
+  "t": "Bài viết này hướng dẫn cách biến sổ làm việc thành bản duy nhất, bằng cách để build của trang web đọc nó mỗi lần."
+ },
+ "ed64e4fc215c": {
+  "en": "<strong>Option B: Move the data into a database.</strong> You get an editing screen, permissions and history. You also ask the person who knows the data to give up the tool they are good at, and somebody has to build the replacement. For thousands of rows or several editors, that is worth it.",
+  "t": "<strong>Phương án B: Chuyển dữ liệu vào cơ sở dữ liệu.</strong> Bạn có màn hình chỉnh sửa, phân quyền và lịch sử. Bạn cũng yêu cầu người hiểu dữ liệu từ bỏ công cụ mà họ giỏi, và ai đó phải xây dựng thứ thay thế. Với hàng nghìn dòng hoặc nhiều người chỉnh sửa, điều đó đáng làm."
+ },
+ "f8a0d3f4d8bc": {
+  "en": "Leave a price empty, and you get the row to fix:",
+  "t": "Để trống một ô giá, và bạn sẽ biết dòng cần sửa:"
+ }
+}

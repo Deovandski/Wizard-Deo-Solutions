@@ -1,0 +1,178 @@
+{
+ "0438b4d06c09": {
+  "en": "Many bad answers can be caught without any AI. You know what went in, so you can test what must still be true of what comes out. Ask for three answers, check each one, and show the first that passes.",
+  "t": "يمكن التقاط كثير من الإجابات السيئة دون أي ذكاء اصطناعي. فأنت تعرف ما دخل، وتستطيع أن تختبر ما يجب أن يظل صحيحًا فيما يخرج. اطلب ثلاث إجابات، وافحص كلًا منها، واعرض أول واحدة تنجح."
+ },
+ "125523c3e34e": {
+  "en": "This test replays the saved answers through your checks:",
+  "t": "يعيد هذا الاختبار تمرير الإجابات المحفوظة عبر فحوصك:"
+ },
+ "2da3db23ecb2": {
+  "en": "<strong>For customers:</strong> send the original text, or pass it to a person.",
+  "t": "<strong>للعملاء:</strong> أرسل النص الأصلي، أو أحِله إلى شخص."
+ },
+ "2e36b2be4771": {
+  "en": "The answer is empty or runs on for a page.",
+  "t": "الإجابة فارغة أو تمتد صفحة كاملة."
+ },
+ "2f55a4451e34": {
+  "en": "The order number or an amount is missing.",
+  "t": "رقم الطلب أو مبلغ ما مفقود."
+ },
+ "325745f9b91e": {
+  "en": "<code>pick</code> returns <code>None</code> when every try fails. Choose what that means before it happens:",
+  "t": "يعيد <code>pick</code> القيمة <code>None</code> عندما تفشل كل المحاولات. اختر معنى ذلك قبل أن يحدث:"
+ },
+ "329b2e412a59": {
+  "en": "The model refuses, or talks about being an AI.",
+  "t": "يرفض النموذج، أو يتحدث عن كونه ذكاءً اصطناعيًا."
+ },
+ "3304e8fb417a": {
+  "en": "Step 5: Keep every failure as a test",
+  "t": "الخطوة 5: احتفظ بكل فشل كاختبار"
+ },
+ "34b5278acca3": {
+  "en": "Step 1: List what must never go wrong",
+  "t": "الخطوة 1: اسرد ما يجب ألا يحدث فيه خطأ أبدًا"
+ },
+ "3ffd36d26bdd": {
+  "en": "<strong>Rerun it when you change models.</strong> Collect a few hundred answers from the new model and compare how many pass.",
+  "t": "<strong>أعد تشغيله عندما تغيّر النموذج.</strong> اجمع بضع مئات من الإجابات من النموذج الجديد وقارن عدد الناجح منها."
+ },
+ "417d59589b7f": {
+  "en": "<strong>It is written for English.</strong> Other languages need their own lists.",
+  "t": "<strong>هو مكتوب للإنجليزية.</strong> تحتاج اللغات الأخرى إلى قوائمها الخاصة."
+ },
+ "462149dafc5c": {
+  "en": "<strong>It checks facts you can name.</strong> It will not notice that the tone is rude or that the advice is wrong.",
+  "t": "<strong>يفحص الحقائق التي تستطيع تسميتها.</strong> لن يلاحظ أن النبرة فظة أو أن النصيحة خاطئة."
+ },
+ "4ef2e49b9398": {
+  "en": "Step 2: Turn the list into code",
+  "t": "الخطوة 2: حوّل القائمة إلى شيفرة"
+ },
+ "4ef772f89196": {
+  "en": "<strong>Count the reasons.</strong> If “lost a number” is your most common failure, tell the model in the prompt to repeat every number exactly.",
+  "t": "<strong>عُدّ الأسباب.</strong> إذا كان «فقدان رقم» هو الفشل الأكثر شيوعًا لديك، فاطلب من النموذج في الـ prompt أن يكرر كل رقم بالضبط."
+ },
+ "56a55b61ec77": {
+  "en": "Your support team uses a small AI model to rewrite order updates in a friendlier tone. It works well for weeks. Then a customer whose order is stuck in the warehouse gets a cheerful message saying it has shipped.",
+  "t": "يستخدم فريق الدعم لديك نموذج ذكاء اصطناعي صغيرًا لإعادة صياغة تحديثات الطلبات بنبرة ألطف. وينجح ذلك جيدًا لأسابيع. ثم يتلقى عميل طلبه عالق في المستودع رسالة مبهجة تقول إنه شُحن."
+ },
+ "6195c25412b8": {
+  "en": "When a Small Model Goes Off Script: Checking AI Answers Before Anyone Sees Them · Blog",
+  "t": "عندما يخرج نموذج صغير عن النص: فحص إجابات الذكاء الاصطناعي قبل أن يراها أحد · المدونة"
+ },
+ "623b52ded537": {
+  "en": "<strong>Word lists have gaps.</strong> The “yes or no” check looks for words like “not” and “never”. A sentence such as “we are still waiting to ship” can slip past it or set it off for no reason.",
+  "t": "<strong>في قوائم الكلمات ثغرات.</strong> يبحث فحص «نعم أو لا» عن كلمات مثل «not» و«never». وقد تتسلل منه جملة مثل «we are still waiting to ship» أو تُطلقه دون سبب."
+ },
+ "659d3fa72fe2": {
+  "en": "The usual fixes",
+  "t": "الحلول المعتادة"
+ },
+ "6b63718f028c": {
+  "en": "Run it with <code>pytest</code>. It never calls the model, so it finishes in a moment and costs nothing. SoundAlike went through 18 rounds of fixes in four days this way, and its tests now replay more than 12,000 saved tries.",
+  "t": "شغّله باستخدام <code>pytest</code>. لا يستدعي النموذج أبدًا، لذا ينتهي في لحظة ولا يكلف شيئًا. مرّ SoundAlike بـ 18 جولة من الإصلاحات في أربعة أيام بهذه الطريقة، وتعيد اختباراته الآن أكثر من 12,000 محاولة محفوظة."
+ },
+ "700c8e44915a": {
+  "en": "What this can’t do",
+  "t": "ما لا يستطيع هذا فعله"
+ },
+ "7092e813f13d": {
+  "en": "Set a limit on time and on the number of tries as well. Before I added one, a single text once kept a model busy for 38 minutes.",
+  "t": "ضع أيضًا حدًا للوقت ولعدد المحاولات. قبل أن أضيف حدًا، أشغل نص واحد ذات مرة نموذجًا لمدة 38 دقيقة."
+ },
+ "789c216688b7": {
+  "en": "<strong>Option A: Improve the prompt.</strong> Do this first, because it is free. A better prompt makes bad answers less common. It can’t rule them out, and you won’t know which answer is the bad one.",
+  "t": "<strong>الخيار أ: حسّن الـ prompt.</strong> افعل هذا أولًا، لأنه مجاني. الـ prompt الأفضل يجعل الإجابات السيئة أقل شيوعًا. لكنه لا يستطيع استبعادها، ولن تعرف أي إجابة هي السيئة."
+ },
+ "7e8b1debbd71": {
+  "en": "For health, legal or money matters, have a person approve the answer, whatever the checks say.",
+  "t": "في مسائل الصحة أو القانون أو المال، اجعل شخصًا يوافق على الإجابة، مهما قالت الفحوص."
+ },
+ "81108f2c9572": {
+  "en": "<strong>Compare meanings.</strong> A small embedding model gives each text a set of numbers, and texts with similar meanings land close together. SoundAlike uses one to reject answers that drift too far from what you wrote.",
+  "t": "<strong>قارن المعاني.</strong> يعطي نموذج تضمين (embedding) صغير كل نص مجموعة من الأرقام، وتقع النصوص المتشابهة المعنى قريبة بعضها من بعض. ويستخدم SoundAlike واحدًا لرفض الإجابات التي تبتعد كثيرًا عمّا كتبته."
+ },
+ "8b9dac94b4a7": {
+  "en": "Option D: Check with code, and try again",
+  "t": "الخيار د: افحص بالشيفرة، وحاول مرة أخرى"
+ },
+ "91506124469a": {
+  "en": "If you already have an AI feature and are not sure what it says when nobody is looking, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you find out.",
+  "t": "إذا كانت لديك بالفعل ميزة ذكاء اصطناعي ولست متأكدًا مما تقوله حين لا يراقبها أحد، فيمكن لـ <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> مساعدتك على معرفة ذلك."
+ },
+ "96ea9bf58ed5": {
+  "en": "Save this as <code>checks.py</code>. It needs Python 3 and nothing else.",
+  "t": "احفظ هذا باسم <code>checks.py</code>. يحتاج إلى Python 3 ولا شيء غير ذلك."
+ },
+ "9d74acb6e6f4": {
+  "en": "Each check returns a reason in plain words. You will want those reasons in your logs, because they tell you what to fix in the prompt.",
+  "t": "يعيد كل فحص سببًا بكلمات واضحة. وستحتاج إلى تلك الأسباب في سجلاتك، لأنها تخبرك بما يجب إصلاحه في الـ prompt."
+ },
+ "ad9473a15bed": {
+  "en": "Small AI models drop facts and turn answers around. See how to check every answer with plain Python, retry, and save each failure as a test.",
+  "t": "نماذج الذكاء الاصطناعي الصغيرة تُسقط حقائق وتقلب الإجابات. تعرّف على كيفية فحص كل إجابة بـ Python عادي، وإعادة المحاولة، وحفظ كل فشل كاختبار."
+ },
+ "ae40870a0b36": {
+  "en": "This article shows how to put a layer of plain code between the model and the reader. The idea comes from <a href=\"https://deovandski.github.io/HusbandOutWorld-SoundAlike/tech-specs/\">SoundAlike</a>, a page I built that rewrites your text in the voice of a character from my light novels. It runs a small model on the visitor’s own computer, so I had to assume that some of its answers would be bad.",
+  "t": "يوضح هذا المقال كيف تضع طبقة من الشيفرة العادية بين النموذج والقارئ. تأتي الفكرة من <a href=\"https://deovandski.github.io/HusbandOutWorld-SoundAlike/tech-specs/\">SoundAlike</a>، وهي صفحة بنيتها تعيد كتابة نصك بصوت شخصية من رواياتي الخفيفة. وهي تشغّل نموذجًا صغيرًا على حاسوب الزائر نفسه، فكان عليّ أن أفترض أن بعض إجاباته ستكون سيئة."
+ },
+ "ae6d847079c3": {
+  "en": "A number appears that was not in the original.",
+  "t": "يظهر رقم لم يكن في النص الأصلي."
+ },
+ "ba1910b3683f": {
+  "en": "When a Small Model Goes Off Script: Checking AI Answers Before Anyone Sees Them",
+  "t": "عندما يخرج نموذج صغير عن النص: فحص إجابات الذكاء الاصطناعي قبل أن يراها أحد"
+ },
+ "be0d94b19d09": {
+  "en": "<strong>Option B: Use a larger model.</strong> This also helps, and it costs more. Sometimes you can’t, because the text has to stay on your own hardware. Larger models make fewer mistakes, but they still make them.",
+  "t": "<strong>الخيار ب: استخدم نموذجًا أكبر.</strong> هذا يفيد أيضًا، ويكلف أكثر. وأحيانًا لا تستطيع ذلك، لأن النص يجب أن يبقى على عتادك الخاص. ترتكب النماذج الأكبر أخطاء أقل، لكنها ما زالت ترتكبها."
+ },
+ "bf6eae110f9e": {
+  "en": "“Has not shipped” becomes “has shipped”.",
+  "t": "عبارة «لم يُشحن» تصبح «شُحن»."
+ },
+ "c6c54ea4f83f": {
+  "en": "<strong>For a draft that a colleague will read:</strong> show the best try with a clear warning. SoundAlike does this, because a weak joke does no harm.",
+  "t": "<strong>لمسودة سيقرؤها زميل:</strong> اعرض أفضل محاولة مع تحذير واضح. وهذا ما يفعله SoundAlike، لأن النكتة الضعيفة لا تضر."
+ },
+ "c77236d63aae": {
+  "en": "When a bad answer gets through, save it with its source and mark it as bad. Save good answers too, so that a stricter check does not start rejecting them.",
+  "t": "عندما تتسلل إجابة سيئة، احفظها مع مصدرها وضع عليها علامة سيئة. واحفظ الإجابات الجيدة أيضًا، حتى لا يبدأ فحص أكثر صرامة في رفضها."
+ },
+ "ca7a0356b148": {
+  "en": "These three answers were written by hand to show the kinds of failure. The output is:",
+  "t": "كُتبت هذه الإجابات الثلاث يدويًا لإظهار أنواع الفشل. والمخرجات هي:"
+ },
+ "cad91673bdff": {
+  "en": "The first answer reads well and contains both numbers. A person skimming a queue of messages would probably approve it. The check caught one missing “not”.",
+  "t": "الإجابة الأولى حسنة الصياغة وتحتوي على الرقمين. ومن يمرّ سريعًا على طابور رسائل سيوافق عليها على الأرجح. لكن الفحص التقط أداة نفي واحدة ناقصة."
+ },
+ "ceec55d242a4": {
+  "en": "<strong>Option C: Ask a second model to judge the first.</strong> This is useful for questions of tone. It doubles the cost, and you now have two models that can be wrong.",
+  "t": "<strong>الخيار ج: اطلب من نموذج ثانٍ أن يحكم على الأول.</strong> هذا مفيد في مسائل النبرة. لكنه يضاعف التكلفة، ولديك الآن نموذجان قد يخطئان."
+ },
+ "d0665590399b": {
+  "en": "Step 3: Try it on real answers",
+  "t": "الخطوة 3: جرّبه على إجابات حقيقية"
+ },
+ "d1d79d12d50b": {
+  "en": "Step 4: Decide what happens when nothing passes",
+  "t": "الخطوة 4: قرر ما يحدث عندما لا ينجح شيء"
+ },
+ "eab40721ccba": {
+  "en": "You can’t make a language model promise anything. You can decide what reaches your customers, and most of that decision fits in forty lines of ordinary code. Begin with the mistake that would embarrass you most.",
+  "t": "لا تستطيع أن تجعل نموذج لغة يعدك بأي شيء. لكنك تستطيع أن تقرر ما يصل إلى عملائك، ومعظم ذلك القرار تتسع له أربعون سطرًا من الشيفرة العادية. ابدأ بالخطأ الذي سيحرجك أكثر من غيره."
+ },
+ "fb9af3dd9230": {
+  "en": "Write down the mistakes that would hurt. For a rewritten order update:",
+  "t": "دوّن الأخطاء التي ستضر. في حالة تحديث طلب معاد الصياغة:"
+ },
+ "fce0492d30c4": {
+  "en": "Ask for three tries, throw out the bad ones with plain code, and keep every failure as a test.",
+  "t": "اطلب ثلاث محاولات، وارمِ السيئ منها بشيفرة عادية، واحتفظ بكل فشل كاختبار."
+ }
+}

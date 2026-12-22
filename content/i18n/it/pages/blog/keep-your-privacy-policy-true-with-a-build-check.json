@@ -1,0 +1,126 @@
+{
+ "04433d5ecb30": {
+  "en": "Step 4: Fix the page or the policy",
+  "t": "Passo 4: correggi la pagina o l’informativa"
+ },
+ "0682684b5993": {
+  "en": "Step 1: See what you have today",
+  "t": "Passo 1: guarda che cosa hai oggi"
+ },
+ "0ba3f22cd046": {
+  "en": "When Your Privacy Policy Stops Being True: Checking It on Every Build · Blog",
+  "t": "Quando la tua informativa sulla privacy smette di essere vera: controllarla a ogni build · Blog"
+ },
+ "1724753bba1e": {
+  "en": "A privacy policy is a promise about code, and code changes every week. If the build checks the promise, you don’t have to remember it.",
+  "t": "Un’informativa sulla privacy è una promessa sul codice, e il codice cambia ogni settimana. Se è la build a controllare la promessa, non devi ricordartene tu."
+ },
+ "269a69f684b8": {
+  "en": "<strong>Option B: A Content Security Policy.</strong> This is a setting that tells the browser to block sites you did not list. It is the strongest of the three, because it stops the request itself. When something is missing from the list, though, your visitors find out before you do. It also doesn’t know what your privacy policy says.",
+  "t": "<strong>Opzione B: una Content Security Policy.</strong> È un’impostazione che dice al browser di bloccare i siti che non hai elencato. È la più forte delle tre, perché ferma la richiesta stessa. Quando però manca qualcosa nell’elenco, i tuoi visitatori lo scoprono prima di te. Inoltre non sa che cosa dice la tua informativa sulla privacy."
+ },
+ "2a49ec27f8ba": {
+  "en": "<strong>Check what you store too.</strong> Cookies and saved settings belong in the policy, and this script doesn’t look for them.",
+  "t": "<strong>Controlla anche ciò che salvi.</strong> I cookie e le impostazioni salvate vanno nell’informativa, e questo script non li cerca."
+ },
+ "2dbb4a56a0d1": {
+  "en": "<strong>Option A: Look in the browser.</strong> Open the developer tools, reload the page and read the list of requests. This shows what really happened, and you should do it at least once. It covers one page, on one day.",
+  "t": "<strong>Opzione A: guarda nel browser.</strong> Apri gli strumenti per sviluppatori, ricarica la pagina e leggi l’elenco delle richieste. Mostra che cosa è successo davvero, e dovresti farlo almeno una volta. Copre una pagina, in un giorno."
+ },
+ "2e071fa8062d": {
+  "en": "If you want an AI agent to set this up with you, I published <a href=\"https://www.agensi.io/skills/ci-supply-chain-lockdown\">CI Supply Chain Lockdown</a>, which checks outside contacts, downloaded tools and GitHub Actions.",
+  "t": "Se vuoi che un agente IA lo imposti insieme a te, ho pubblicato <a href=\"https://www.agensi.io/skills/ci-supply-chain-lockdown\">CI Supply Chain Lockdown</a>, che controlla i contatti con l’esterno, gli strumenti scaricati e le GitHub Actions."
+ },
+ "33788a89d18a": {
+  "en": "For each line, decide which of the two is wrong. In this example, download the font and serve it from your own website, remove the counter, and name Instagram in the policy. Then the same command prints:",
+  "t": "Per ogni riga, decidi quale delle due è sbagliata. In questo esempio, scarica il font e servilo dal tuo sito, togli il contatore e nomina Instagram nell’informativa. Poi lo stesso comando stampa:"
+ },
+ "342535750fc5": {
+  "en": "<strong>Tell your AI assistant.</strong> Add a line to its rules: “Don’t load fonts, scripts or images from another site. Copy them into the project.”",
+  "t": "<strong>Dillo al tuo assistente IA.</strong> Aggiungi una riga alle sue regole: “Non caricare font, script o immagini da un altro sito. Copiali nel progetto.”"
+ },
+ "393defcac7e9": {
+  "en": "The three groups are different. A <strong>load</strong> happens when the page opens, without asking the visitor. A <strong>call</strong> is code that contacts a site. A <strong>link</strong> only does something when the visitor presses it.",
+  "t": "I tre gruppi sono diversi. Un <strong>load</strong> avviene quando la pagina si apre, senza chiedere al visitatore. Una <strong>call</strong> è codice che contatta un sito. Un <strong>link</strong> fa qualcosa solo quando il visitatore lo preme."
+ },
+ "3cabf3d69687": {
+  "en": "<strong>It isn’t legal advice.</strong> It tells you whether the policy and the code agree. Whether the policy is good enough is a question for a lawyer.",
+  "t": "<strong>Non è una consulenza legale.</strong> Ti dice se l’informativa e il codice concordano. Se l’informativa sia adeguata è una domanda per un avvocato."
+ },
+ "4123c987bfed": {
+  "en": "This matters more when AI writes your pages. An assistant that adds a font or a chart library will often use the outside address, because that takes one line. The page looks right, so nobody asks.",
+  "t": "Questo conta ancora di più quando è l’IA a scrivere le tue pagine. Un assistente che aggiunge un font o una libreria di grafici userà spesso l’indirizzo esterno, perché basta una riga. La pagina sembra a posto, quindi nessuno chiede."
+ },
+ "5ab7b18bea8c": {
+  "en": "Step 3: Run the check",
+  "t": "Passo 3: esegui il controllo"
+ },
+ "5cdf0b958467": {
+  "en": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Find-OutboundContacts\">Find-OutboundContacts</a> is a free Python script with nothing to install. It reads your source files and compares them with a list of what you agreed to. It works well next to the other two options.",
+  "t": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Find-OutboundContacts\">Find-OutboundContacts</a> è uno script Python gratuito, senza nulla da installare. Legge i tuoi file sorgente e li confronta con un elenco di ciò che hai accettato. Funziona bene accanto alle altre due opzioni."
+ },
+ "6d21679b1bf5": {
+  "en": "Option C: A list that the build checks",
+  "t": "Opzione C: un elenco controllato dalla build"
+ },
+ "6ea2927d1381": {
+  "en": "<strong>Add a Content Security Policy as well.</strong> You now have the list of sites it needs.",
+  "t": "<strong>Aggiungi anche una Content Security Policy.</strong> Ora hai l’elenco dei siti che le serve."
+ },
+ "7d59a792ecf7": {
+  "en": "Save this as <code>tools/outbound.json</code>:",
+  "t": "Salva questo come <code>tools/outbound.json</code>:"
+ },
+ "89a61846b920": {
+  "en": "Step 5: Add it to the build",
+  "t": "Passo 5: aggiungilo alla build"
+ },
+ "9ab83436ede6": {
+  "en": "From now on, a new font or a new counter needs a change to the list, in a pull request that somebody reads. My fishing game runs this check before each deploy. In December it read 354 files and found 74 links to 8 agreed sites, and nothing loaded from anywhere else.",
+  "t": "Da ora in poi, un nuovo font o un nuovo contatore richiede una modifica all’elenco, in una pull request che qualcuno legge. Il mio gioco di pesca esegue questo controllo prima di ogni deploy. A dicembre ha letto 354 file e trovato 74 link verso 8 siti concordati, e nulla di caricato da altrove."
+ },
+ "9ee7a7b86ae8": {
+  "en": "The third line is the easiest one to miss by hand. The link is allowed, but the policy never mentions Instagram, so the build asks you to fix the policy.",
+  "t": "La terza riga è la più facile da farsi sfuggire a mano. Il link è consentito, ma l’informativa non nomina mai Instagram, quindi la build ti chiede di correggere l’informativa."
+ },
+ "a709a55db2ce": {
+  "en": "When a page loads a file from another company, that company receives the visitor’s internet address. In January 2022, a court in Munich ordered a website owner to <a href=\"https://www.activemind.legal/guides/ruling-google-fonts/\">pay a visitor 100 euros</a> for loading a font from Google without asking first. One of the reasons was that the same font can be served without Google.",
+  "t": "Quando una pagina carica un file da un’altra azienda, quell’azienda riceve l’indirizzo internet del visitatore. A gennaio 2022 un tribunale di Monaco di Baviera ha ordinato al proprietario di un sito di <a href=\"https://www.activemind.legal/guides/ruling-google-fonts/\">pagare 100 euro a un visitatore</a> per aver caricato un font da Google senza chiedere prima. Uno dei motivi era che lo stesso font si può servire senza Google."
+ },
+ "a77ba59cfb8c": {
+  "en": "This article shows how to write down which outside sites you agreed to, and how to make the build fail when a page contacts a different one.",
+  "t": "Questo articolo mostra come mettere per iscritto quali siti esterni hai accettato, e come far fallire la build quando una pagina ne contatta uno diverso."
+ },
+ "a7e9a27c7f0d": {
+  "en": "Your privacy policy says that your website shares nothing with anyone. It was true on the day you wrote it. Since then somebody added a nicer font, a visitor counter and a video, and each of them contacts another company when a page opens. Nobody lied. Nobody checked either.",
+  "t": "La tua informativa sulla privacy dice che il tuo sito non condivide nulla con nessuno. Era vero il giorno in cui l’hai scritta. Da allora qualcuno ha aggiunto un carattere più bello, un contatore di visite e un video, e ognuno di loro contatta un’altra azienda quando si apre una pagina. Nessuno ha mentito. Nessuno ha nemmeno controllato."
+ },
+ "c6da62846920": {
+  "en": "<strong>It reads your code and doesn’t run it.</strong> An address that is put together while the page runs, or hidden inside a compressed library, can get past it. Keep Option A for that.",
+  "t": "<strong>Legge il tuo codice e non lo esegue.</strong> Un indirizzo composto mentre la pagina è in funzione, o nascosto dentro una libreria compressa, può sfuggirgli. Tieni l’Opzione A per questo."
+ },
+ "d145a427de53": {
+  "en": "<code>hosts</code> holds each site you link to and the name your policy uses for it. <code>calls</code> holds how many network calls you expect in each file, and this website should have none.",
+  "t": "<code>hosts</code> contiene ogni sito a cui rimandi e il nome con cui lo chiama la tua informativa. <code>calls</code> contiene quante chiamate di rete ti aspetti in ogni file, e questo sito non dovrebbe averne nessuna."
+ },
+ "d62884d64d59": {
+  "en": "Here is a small bakery website with three things in it: a font from Google, a counter, and a link to Instagram.",
+  "t": "Ecco il piccolo sito di un panificio con tre cose dentro: un font di Google, un contatore e un link a Instagram."
+ },
+ "e28cb479eead": {
+  "en": "Step 2: Write down what you agree to",
+  "t": "Passo 2: scrivi che cosa accetti"
+ },
+ "e85db4cfaff7": {
+  "en": "Why a font matters",
+  "t": "Perché un font è importante"
+ },
+ "f213ddfc4420": {
+  "en": "<strong>It doesn’t allow exceptions for loads.</strong> Every file loaded from another site fails the check. If you need one, such as a payment form, you have to change the rule in the script.",
+  "t": "<strong>Non ammette eccezioni per i caricamenti.</strong> Ogni file caricato da un altro sito fa fallire il controllo. Se te ne serve uno, come un modulo di pagamento, devi cambiare la regola nello script."
+ },
+ "f72538165e50": {
+  "en": "A list of the outside sites you agreed to, and a build that fails when a new one appears.",
+  "t": "Un elenco dei siti esterni che hai accettato, e una build che fallisce quando ne compare uno nuovo."
+ }
+}

@@ -1,0 +1,134 @@
+{
+ "0f167bd47935": {
+  "en": "Step 1: Write the worker",
+  "t": "Langkah 1: Tulis worker"
+ },
+ "144f938e55b5": {
+  "en": "With the worker from Step 1:",
+  "t": "Dengan worker daripada Langkah 1:"
+ },
+ "16ccbfbc7b43": {
+  "en": "When Your Website Shows Yesterday's Version: Building a Deploy Rehearsal · Blog",
+  "t": "Apabila Laman Web Anda Memaparkan Versi Semalam: Membina Raptai Deploy · Blog"
+ },
+ "178579391c06": {
+  "en": "<strong>A service worker.</strong> This is the script that lets a website be installed and open without a signal. It sits between the page and the network, and it decides which copy to hand over. If it answers with its saved copy first, a visitor can keep getting an old version for as long as that copy exists.",
+  "t": "<strong>Service worker.</strong> Inilah skrip yang membolehkan laman web dipasang dan dibuka tanpa isyarat. Ia berada di antara halaman dengan rangkaian, dan ia memutuskan salinan mana yang diserahkan. Jika ia menjawab dengan salinan simpanannya dahulu, pelawat boleh terus mendapat versi lama selagi salinan itu wujud."
+ },
+ "1e018cff3c8e": {
+  "en": "<strong>Option A: No service worker.</strong> If nobody needs your site offline, this is the best answer. Old files last as long as the server allows, and no longer.",
+  "t": "<strong>Pilihan A: Tiada service worker.</strong> Jika tiada sesiapa memerlukan laman anda di luar talian, inilah jawapan terbaik. Fail lama bertahan selama yang dibenarkan oleh pelayan, dan tidak lebih."
+ },
+ "23ab1af8b2dc": {
+  "en": "You fixed the price, deployed the site and checked it yourself. An hour later a customer sends a screenshot with the old price. You ask them to refresh. It works for them, and you have learned nothing about the next hundred visitors.",
+  "t": "Anda membetulkan harga, membuat deploy laman itu dan menyemaknya sendiri. Sejam kemudian seorang pelanggan menghantar tangkapan skrin dengan harga lama. Anda meminta mereka menyegar semula. Berjaya untuk mereka, dan anda tidak belajar apa-apa tentang seratus pelawat seterusnya."
+ },
+ "28606cf54a6b": {
+  "en": "There are two places to look.",
+  "t": "Ada dua tempat untuk dilihat."
+ },
+ "37208965d0f0": {
+  "en": "Serve files with a changing name saved copy first, because those can’t be out of date.",
+  "t": "Sajikan fail yang namanya berubah dengan salinan simpanan dahulu, kerana fail itu tidak mungkin ketinggalan."
+ },
+ "3d15628155cb": {
+  "en": "Step 3: Run it, then break it",
+  "t": "Langkah 3: Jalankannya, kemudian rosakkannya"
+ },
+ "3ebd48b0f61a": {
+  "en": "<strong>Option C: Network first.</strong> The worker asks the network, saves the answer, and uses the saved copy only when there is no signal. Each visit costs a short question to the server.",
+  "t": "<strong>Pilihan C: Rangkaian dahulu.</strong> Worker bertanya kepada rangkaian, menyimpan jawapannya, dan menggunakan salinan simpanan hanya apabila tiada isyarat. Setiap lawatan menelan satu soalan pendek kepada pelayan."
+ },
+ "5f302c8ffc40": {
+  "en": "This article shows two things: a small offline worker that prefers the new version, and a script that rehearses a deploy in a real browser, so you know what a returning visitor sees.",
+  "t": "Artikel ini menunjukkan dua perkara: pekerja luar talian kecil yang mengutamakan versi baharu, dan skrip yang membuat raptai deploy dalam penyemak imbas sebenar, supaya anda tahu apa yang dilihat oleh pelawat yang kembali."
+ },
+ "60a9a2ddbc64": {
+  "en": "The page of the example shows <code>Build 1</code>, and its script marks the page with a <code>1</code>. The rehearsal copies the site, serves it like GitHub Pages does, visits it, changes both files and visits again. Save it as <code>tools/check-deploy.mjs</code>:",
+  "t": "Halaman contoh itu menunjukkan <code>Build 1</code>, dan skripnya menandakan halaman dengan <code>1</code>. Raptai itu menyalin laman, menyajikannya seperti GitHub Pages, melawatnya, mengubah kedua-dua fail dan melawat sekali lagi. Simpan sebagai <code>tools/check-deploy.mjs</code>:"
+ },
+ "6a04a12f48fe": {
+  "en": "The part that is easy to miss is <code>cache: 'no-cache'</code>. It doesn’t mean “don’t save”. It means “ask the server whether my copy is still good”. Without it, <code>fetch</code> may be answered by the browser’s own ten-minute copy, and your network first worker hands out an old file with full confidence.",
+  "t": "Bahagian yang mudah terlepas ialah <code>cache: 'no-cache'</code>. Ia tidak bermaksud “jangan simpan”. Ia bermaksud “tanya pelayan sama ada salinan saya masih elok”. Tanpanya, <code>fetch</code> mungkin dijawab oleh salinan sepuluh minit milik penyemak imbas sendiri, dan worker rangkaian dahulu anda menyerahkan fail lama dengan penuh keyakinan."
+ },
+ "6c4f19089012": {
+  "en": "A worker that answers with its saved copy first failed the same two checks. The script ends with an error in both cases, so your CI can stop the deploy.",
+  "t": "Worker yang menjawab dengan salinan simpanannya dahulu gagal dalam dua semakan yang sama. Skrip berakhir dengan ralat dalam kedua-dua kes, jadi CI anda boleh menghentikan deploy."
+ },
+ "72a1d1f0da32": {
+  "en": "Prove that returning visitors get the new version, before they tell you that they don't.",
+  "t": "Buktikan bahawa pelawat yang kembali mendapat versi baharu, sebelum mereka memberitahu anda bahawa mereka tidak mendapatnya."
+ },
+ "8109fb061bfb": {
+  "en": "An AI assistant that is asked to “make it load faster” may well suggest saved copies first. My fishing game’s <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/blob/main/CLAUDE.md\">rules file</a> has a section for this, “Fresh after every deploy”. It says that a file may be served saved copy first only if its name changes with every build, and that the rehearsal must run after anyone touches the worker.",
+  "t": "Pembantu AI yang disuruh “jadikan ia lebih cepat dimuatkan” mungkin sekali mencadangkan salinan simpanan dahulu. <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/blob/main/CLAUDE.md\">Fail peraturan</a> permainan memancing saya ada bahagian untuk ini, “Fresh after every deploy”. Ia menyatakan bahawa sesuatu fail hanya boleh disajikan dengan salinan simpanan dahulu jika namanya berubah dengan setiap binaan, dan bahawa raptai mesti dijalankan selepas sesiapa menyentuh worker."
+ },
+ "89da31f460f0": {
+  "en": "<strong>The browser’s own copy.</strong> A server tells the browser how long it may keep each file. GitHub Pages, for example, says ten minutes. During that time, the browser may not even ask.",
+  "t": "<strong>Salinan penyemak imbas sendiri.</strong> Pelayan memberitahu penyemak imbas berapa lama ia boleh menyimpan setiap fail. GitHub Pages, contohnya, menetapkan sepuluh minit. Sepanjang tempoh itu, penyemak imbas mungkin langsung tidak bertanya."
+ },
+ "a4c678c92c18": {
+  "en": "A check that has never failed proves little, so break the worker on purpose. In a test, taking out <code>{ cache: 'no-cache' }</code> gave this:",
+  "t": "Semakan yang tidak pernah gagal tidak banyak membuktikan apa-apa, jadi rosakkan worker dengan sengaja. Dalam satu ujian, membuang <code>{ cache: 'no-cache' }</code> memberi hasil ini:"
+ },
+ "a5ea0d90b31a": {
+  "en": "This is <code>site/sw.js</code> for a small example site with a page and a script:",
+  "t": "Ini <code>site/sw.js</code> untuk laman contoh kecil dengan satu halaman dan satu skrip:"
+ },
+ "aafac2b2dd59": {
+  "en": "If your visitors keep seeing old versions and nobody can say why, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can find out where they come from.",
+  "t": "Jika pelawat anda terus melihat versi lama dan tiada sesiapa dapat mengatakan sebabnya, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> boleh mencari dari mana ia datang."
+ },
+ "afaeaaf1fe2e": {
+  "en": "For a Godot game, <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Test-GodotWebDeploy\">Test-GodotWebDeploy</a> does this rehearsal for the exported game.",
+  "t": "Untuk permainan Godot, <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Test-GodotWebDeploy\">Test-GodotWebDeploy</a> membuat raptai ini bagi permainan yang dieksport."
+ },
+ "b2bb07405854": {
+  "en": "<strong>A slow connection waits.</strong> This worker has no time limit. My own sites give up after four seconds and show the saved copy.",
+  "t": "<strong>Sambungan yang perlahan perlu menunggu.</strong> Worker ini tiada had masa. Laman saya sendiri berhenti menunggu selepas empat saat dan memaparkan salinan simpanan."
+ },
+ "bb3c4dcf9faa": {
+  "en": "Add the four-second limit, and then a check that a very slow server still opens the page.",
+  "t": "Tambah had empat saat itu, kemudian semakan bahawa pelayan yang sangat perlahan masih membuka halaman."
+ },
+ "be4a4d80bcdc": {
+  "en": "<strong>It doesn’t check your host’s own cache.</strong> A content network in front of your site can hold an old copy too.",
+  "t": "<strong>Ia tidak menyemak cache hos anda sendiri.</strong> Rangkaian kandungan di hadapan laman anda juga boleh memegang salinan lama."
+ },
+ "cb26f914f9e0": {
+  "en": "<strong>It can’t help visitors who already have a bad worker.</strong> They need at least one more visit before the new worker takes over.",
+  "t": "<strong>Ia tidak dapat membantu pelawat yang sudah ada worker yang rosak.</strong> Mereka memerlukan sekurang-kurangnya satu lawatan lagi sebelum worker baharu mengambil alih."
+ },
+ "da2c7b3987cd": {
+  "en": "<strong>Option B: Saved copy first.</strong> It is fast, and it is the usual advice for files whose name changes with every build, such as <code>app.3f9a1c.js</code>. For pages and for files that keep their name, it serves yesterday’s version.",
+  "t": "<strong>Pilihan B: Salinan simpanan dahulu.</strong> Ia pantas, dan ia nasihat biasa untuk fail yang namanya berubah dengan setiap binaan, seperti <code>app.3f9a1c.js</code>. Untuk halaman dan untuk fail yang mengekalkan namanya, ia menyajikan versi semalam."
+ },
+ "e0ab8d18a5d7": {
+  "en": "Where the old version comes from",
+  "t": "Dari mana versi lama itu datang"
+ },
+ "e4e6df2cbaff": {
+  "en": "“Try refreshing” is a support answer, and it reaches only the people who complain. A rehearsal takes seconds, and it asks the question that matters: what does someone see who was here yesterday?",
+  "t": "“Cuba segar semula” ialah jawapan sokongan, dan ia hanya sampai kepada orang yang mengadu. Raptai mengambil masa beberapa saat, dan ia bertanya soalan yang penting: apa yang dilihat oleh orang yang berada di sini semalam?"
+ },
+ "e8051eaf6169": {
+  "en": "Step 4: Write the rule down",
+  "t": "Langkah 4: Tulis peraturannya"
+ },
+ "eaecf8acf569": {
+  "en": "I use Option C for pages and for every file that keeps its name.",
+  "t": "Saya menggunakan Pilihan C untuk halaman dan untuk setiap fail yang mengekalkan namanya."
+ },
+ "edf8b25933b2": {
+  "en": "<strong>It tests one browser.</strong> Playwright can also run Firefox and WebKit, and it is worth trying the ones your visitors use.",
+  "t": "<strong>Ia menguji satu penyemak imbas.</strong> Playwright juga boleh menjalankan Firefox dan WebKit, dan yang digunakan oleh pelawat anda patut dicuba."
+ },
+ "f6cab8a5738e": {
+  "en": "It needs <a href=\"https://playwright.dev/\">Playwright</a>: <code>npm install --save-dev playwright</code>, then <code>npx playwright install chromium</code>. For your own site, change the two <code>deploy</code> lines and what <code>visit</code> reads from the page.",
+  "t": "Ia memerlukan <a href=\"https://playwright.dev/\">Playwright</a>: <code>npm install --save-dev playwright</code>, kemudian <code>npx playwright install chromium</code>. Untuk laman anda sendiri, ubah dua baris <code>deploy</code> dan apa yang dibaca oleh <code>visit</code> daripada halaman."
+ },
+ "f7f953101067": {
+  "en": "Step 2: Rehearse a deploy",
+  "t": "Langkah 2: Buat raptai deploy"
+ }
+}

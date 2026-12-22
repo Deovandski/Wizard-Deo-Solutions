@@ -1,0 +1,122 @@
+{
+ "0fb047c39e61": {
+  "en": "Then check that the tests can fail. Remove the line <code>Kilograms = null;</code> and run them again. <code>Forgets_the_weight_when_the_cable_is_pulled</code> fails, which is the exact bug from the start of this article.",
+  "t": "それから、テストが失敗できることを確認します。<code>Kilograms = null;</code> の行を削除して、もう一度実行してください。<code>Forgets_the_weight_when_the_cable_is_pulled</code> が失敗します。この記事の冒頭のバグそのものです。"
+ },
+ "20af34b8ae6f": {
+  "en": "Microsoft also has a ready-made <a href=\"https://learn.microsoft.com/en-us/dotnet/core/extensions/timeprovider-testing\">FakeTimeProvider</a>. For one method, these five lines are enough.",
+  "t": "Microsoft には既製の <a href=\"https://learn.microsoft.com/en-us/dotnet/core/extensions/timeprovider-testing\">FakeTimeProvider</a> もあります。メソッド 1 つのためなら、この 5 行で十分です。"
+ },
+ "20e63cb52320": {
+  "en": "<strong>Option A: Test by hand.</strong> You need this at least once with every real device, because only the device knows how it behaves. You won’t repeat ten steps by hand after each change, though.",
+  "t": "<strong>選択肢 A：手でテストする。</strong>どう振る舞うかを知っているのはデバイスだけなので、本物のデバイスごとに少なくとも一度は必要です。とはいえ、変更のたびに 10 の手順を手で繰り返すことはないでしょう。"
+ },
+ "2352ac60c3ce": {
+  "en": "Your app reads the weight from a shipping scale. It works on your desk. In the warehouse somebody pulls the cable, another program grabs the port, or the scale prints an error, and the app shows the last weight as if it were the current one. You can’t rehearse any of that, because the only scale is in the warehouse.",
+  "t": "アプリは、発送用のはかりから重さを読み取ります。自分の机では動きます。倉庫では、誰かがケーブルを抜いたり、別のプログラムがポートを占有したり、はかりがエラーを出力したりします。するとアプリは、最後の重さを今の重さであるかのように表示します。はかりは倉庫にしかないので、そのどれもリハーサルできません。"
+ },
+ "28d7bdc18118": {
+  "en": "Step 4: Pull the plug",
+  "t": "ステップ 4：ケーブルを抜く"
+ },
+ "2dd08720a0da": {
+  "en": "<strong>Count the messages.</strong> My LED tests also check that a picture the module already shows isn’t sent again, which keeps the cable quiet.",
+  "t": "<strong>メッセージを数える。</strong>私の LED のテストは、モジュールがすでに表示している画像をもう一度送らないこともチェックしています。おかげで、ケーブルは静かなままです。"
+ },
+ "2fb84e107bca": {
+  "en": "These tests use xUnit:",
+  "t": "これらのテストは xUnit を使います。"
+ },
+ "467410a5df6f": {
+  "en": "This article shows how to replace the device with a small stand-in, so that you can test a pulled cable in a few milliseconds.",
+  "t": "この記事では、ケーブルが抜けた場面を数ミリ秒でテストできるように、デバイスを小さな代役に置き換える方法を紹介します。"
+ },
+ "46a6270ef380": {
+  "en": "You don’t need the device to test what your code does when the device misbehaves. You need one small interface, and the patience to write down how things go wrong.",
+  "t": "デバイスがおかしな動きをしたときにコードがどうするかをテストするのに、デバイスは必要ありません。必要なのは、小さなインターフェイス 1 つと、どう失敗するかを書き留める根気です。"
+ },
+ "478d7035cb34": {
+  "en": "<strong>It doesn’t cover two things happening at once.</strong> If you poll from one thread and read <code>Kilograms</code> from another, that needs its own design.",
+  "t": "<strong>2 つのことが同時に起きる場合はカバーしません。</strong>あるスレッドでポーリングし、別のスレッドで <code>Kilograms</code> を読むなら、そのための設計が別に必要です。"
+ },
+ "4a37f159c451": {
+  "en": "When You Can't Test Without the Hardware: Building a Fake Device in C# · Blog",
+  "t": "ハードウェアがないとテストできないとき：C# で偽のデバイスを作る · ブログ"
+ },
+ "570b02f9bcea": {
+  "en": "<strong>Record a real session.</strong> Save what the device sent for ten minutes, and play it back through the fake.",
+  "t": "<strong>本物のセッションを記録する。</strong>デバイスが送ってきたものを 10 分間保存し、偽物を通して再生します。"
+ },
+ "5aa4ef582ba7": {
+  "en": "The comments are part of the design. They say what a busy port and a silent scale look like, so the fake and the real one behave the same way.",
+  "t": "コメントも設計の一部です。使用中のポートと黙ったままのはかりがどう見えるかを書いてあるので、偽物と本物が同じように振る舞います。"
+ },
+ "5adce6148ce9": {
+  "en": "Step 3: Write the fakes",
+  "t": "ステップ 3：偽物を書く"
+ },
+ "6bd005a9edf3": {
+  "en": "If you have a Windows app that talks to equipment and nobody dares to change it, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help.",
+  "t": "機器とやり取りする Windows アプリがあり、誰も変更する勇気がないなら、<a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> がお手伝いします。"
+ },
+ "6bdf9ff3b537": {
+  "en": "Put as little as possible behind the interface. Save this in <code>Scale.cs</code>:",
+  "t": "インターフェイスの裏に置くものは、できるだけ少なくします。これを <code>Scale.cs</code> に保存してください。"
+ },
+ "83e17d10f0eb": {
+  "en": "This class needs the <code>System.IO.Ports</code> package. It compiles, but no test touches it, so keep it as thin as this. Everything that makes a decision belongs on the other side of the line.",
+  "t": "このクラスには <code>System.IO.Ports</code> パッケージが必要です。コンパイルはできますが、どのテストも触れないので、これくらい薄く保ってください。判断を下すものはすべて、線の反対側に置きます。"
+ },
+ "8e1760fca12f": {
+  "en": "Put a small interface between your code and the cable, and pull the plug in a test.",
+  "t": "コードとケーブルの間に小さなインターフェイスを置き、テストの中でケーブルを抜きましょう。"
+ },
+ "9e001a753523": {
+  "en": "<strong>Option C: A fake behind an interface.</strong> Your code talks to an interface with three methods. In the app, that is the serial port. In a test, it is a class that does what you tell it to.",
+  "t": "<strong>選択肢 C：インターフェイスの裏に置く偽物。</strong>コードは、3 つのメソッドを持つインターフェイスとやり取りします。アプリでは、それはシリアルポートです。テストでは、指示どおりに動くクラスです。"
+ },
+ "a430ccdfa54b": {
+  "en": "With tests for a normal reading, a silent scale and a line like <code>ERR 04</code> as well, the result is:",
+  "t": "通常の読み取り、黙ったままのはかり、<code>ERR 04</code> のような行のテストも加えると、結果は次のようになります。"
+ },
+ "b19189481893": {
+  "en": "<strong>Start each bug with a test.</strong> When the warehouse reports something new, teach it to the fake first and watch the test fail.",
+  "t": "<strong>どのバグもテストから始める。</strong>倉庫から新しい報告が来たら、まず偽物にそれを教え、テストが失敗するのを確かめます。"
+ },
+ "b1bb76002766": {
+  "en": "<strong>Option B: A virtual serial port.</strong> A program creates two ports that are connected to each other, and a second program plays the device. It tests everything, including the port itself. It is also one more thing to install on every computer, and pulling a cable in the middle of a message is hard to arrange.",
+  "t": "<strong>選択肢 B：仮想シリアルポート。</strong>プログラムが、互いにつながった 2 つのポートを作り、もう 1 つのプログラムがデバイスを演じます。ポート自体を含めて、すべてをテストできます。その代わり、どのコンピューターにもインストールするものが 1 つ増え、メッセージの途中でケーブルを抜く場面を用意するのは困難です。"
+ },
+ "b36b0b84f321": {
+  "en": "<strong>It doesn’t test the port.</strong> The speed, the cable and the driver need Option A, on the real device. The code above has not been connected to a scale.",
+  "t": "<strong>ポートはテストしません。</strong>速度、ケーブル、ドライバーには、本物のデバイスでの選択肢 A が必要です。上のコードを、はかりにつないだことはありません。"
+ },
+ "b876c2b77e3e": {
+  "en": "Step 5: Connect the real port",
+  "t": "ステップ 5：本物のポートをつなぐ"
+ },
+ "bb3d068d1525": {
+  "en": "Step 1: Draw the line",
+  "t": "ステップ 1：線を引く"
+ },
+ "bcac461b789e": {
+  "en": "<strong>A fake only knows what you taught it.</strong> If the real scale sends grams, every test still passes. Write down a few real answers from the device and use those in your tests.",
+  "t": "<strong>偽物は、教えたことしか知りません。</strong>本物のはかりがグラムで送ってきても、テストはすべて合格します。デバイスの本物の答えをいくつか書き留め、テストで使ってください。"
+ },
+ "c74ea108b5e2": {
+  "en": "I used Option C for <a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager\">LED Matrix Manager</a>, a Windows app that draws on the LED modules of a Framework laptop. The modules are real hardware on a USB serial port. <a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager/blob/main/tests/LedMatrix.Core.Tests/MatrixDeviceTests.cs\">Its tests</a> need none of it: 118 of them finish in under a second, even on a Linux machine with no such laptop near it. They cover a port that another app is using, a cable that comes out, and a module that must hear from the app before it falls asleep.",
+  "t": "私は選択肢 C を、Framework のノート PC の LED モジュールに描画する Windows アプリ <a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager\">LED Matrix Manager</a> で使いました。モジュールは、USB シリアルポートにつながった本物のハードウェアです。<a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager/blob/main/tests/LedMatrix.Core.Tests/MatrixDeviceTests.cs\">テスト</a>にはそれが一切必要ありません。そのうち 118 個は、そんなノート PC が近くにない Linux マシンでも、1 秒かからずに終わります。別のアプリが使っているポート、抜けたケーブル、眠ってしまう前にアプリから連絡を受けなければならないモジュールをカバーしています。"
+ },
+ "cf80625363a8": {
+  "en": "Step 2: Write the part that thinks",
+  "t": "ステップ 2：考える部分を書く"
+ },
+ "d0189f1a79fe": {
+  "en": "It matters even more with an AI assistant. The assistant can’t hold a cable, so without a fake it can only tell you that the code looks right.",
+  "t": "AI アシスタントを使うなら、これはもっと重要になります。アシスタントはケーブルを持てないので、偽物がなければ、コードは正しそうだと言うことしかできません。"
+ },
+ "d667c9e6feed": {
+  "en": "The project needs <code>System.Globalization</code> among its usings. <code>TimeProvider</code> is part of .NET 8 and later. The class asks it for the time instead of reading the clock directly, and that is what lets a test skip five seconds.",
+  "t": "プロジェクトの using には <code>System.Globalization</code> が必要です。<code>TimeProvider</code> は .NET 8 以降に含まれています。クラスは時計を直接読まずに、これに時刻を尋ねます。テストが 5 秒を飛ばせるのは、そのおかげです。"
+ }
+}

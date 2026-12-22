@@ -1,0 +1,130 @@
+{
+ "0877e8c7c422": {
+  "en": "Option C: The model runs in the browser",
+  "t": "Opción C: el modelo se ejecuta en el navegador"
+ },
+ "111cdabdad3e": {
+  "en": "<a href=\"https://github.com/mlc-ai/web-llm\">WebLLM</a> is an open source library that runs language models inside a web page. It uses WebGPU, which lets a page use the computer’s graphics card, and which is <a href=\"https://web.dev/blog/webgpu-supported-major-browsers\">now supported in the major browsers</a>. You publish ordinary files. Each visitor’s computer downloads the model once and does the work itself.",
+  "t": "<a href=\"https://github.com/mlc-ai/web-llm\">WebLLM</a> es una biblioteca de código abierto que ejecuta modelos de lenguaje dentro de una página web. Usa WebGPU, que permite a una página usar la tarjeta gráfica del ordenador y que <a href=\"https://web.dev/blog/webgpu-supported-major-browsers\">ya es compatible con los principales navegadores</a>. Publicas archivos normales. El ordenador de cada visitante descarga el modelo una vez y hace él mismo el trabajo."
+ },
+ "14659ff754e1": {
+  "en": "<strong>Prove it.</strong> Open the browser’s developer tools, choose the Network tab, and summarize a note. After the model has loaded, you should see no request that carries your text.",
+  "t": "<strong>Demuéstralo.</strong> Abre las herramientas de desarrollo del navegador, elige la pestaña Red y resume una nota. Una vez cargado el modelo, no deberías ver ninguna petición que lleve tu texto."
+ },
+ "167bdde9a57f": {
+  "en": "<strong>Offer a smaller model.</strong> WebLLM includes many. Let people with weaker computers choose one.",
+  "t": "<strong>Ofrece un modelo más pequeño.</strong> WebLLM incluye muchos. Deja que quienes tengan ordenadores menos potentes elijan uno."
+ },
+ "250bf1fbdad8": {
+  "en": "I should be clear about what was tested. That message comes from a real run in a browser without WebGPU. The rest of this short page was tested with a stand-in for the model, because the test machine had no graphics card. SoundAlike uses the same library, worker and model. Try the page on your own hardware before you build on it.",
+  "t": "Debo dejar claro lo que se ha probado. Ese mensaje viene de una ejecución real en un navegador sin WebGPU. El resto de esta página corta se probó con un sustituto del modelo, porque la máquina de pruebas no tenía tarjeta gráfica. SoundAlike usa la misma biblioteca, el mismo worker y el mismo modelo. Prueba la página en tu propio hardware antes de construir sobre ella."
+ },
+ "3528378e1389": {
+  "en": "Two details are deliberate. The page checks the graphics card before it offers the button, so nobody downloads gigabytes for nothing. Nothing large is downloaded until the visitor asks for it.",
+  "t": "Hay dos detalles hechos a propósito. La página comprueba la tarjeta gráfica antes de ofrecer el botón, para que nadie descargue gigabytes para nada. No se descarga nada grande hasta que el visitante lo pide."
+ },
+ "37c83439501d": {
+  "en": "You need Node.js. In an empty folder:",
+  "t": "Necesitas Node.js. En una carpeta vacía:"
+ },
+ "3baadc2862bc": {
+  "en": "For most tasks, a cloud model under a good contract is still the easier choice. When the text can’t leave, you no longer have to choose between buying a server and giving up. For short summaries and rewrites, the computer on the desk may be enough.",
+  "t": "Para la mayoría de las tareas, un modelo en la nube con un buen contrato sigue siendo la elección más fácil. Cuando el texto no puede salir, ya no tienes que elegir entre comprar un servidor y rendirte. Para resúmenes y reescrituras cortas, el ordenador del escritorio puede bastar."
+ },
+ "3d9f3cadddb4": {
+  "en": "<strong>The rest of the page counts too.</strong> Analytics, chat widgets and browser extensions may be able to read what is typed. Keep them off this page.",
+  "t": "<strong>El resto de la página también cuenta.</strong> Las analíticas, los widgets de chat y las extensiones del navegador pueden llegar a leer lo que se escribe. Mantenlos fuera de esta página."
+ },
+ "3eec8094943b": {
+  "en": "A worker runs apart from the page, so typing and scrolling stay smooth while the model thinks. Save this as <code>worker.js</code>:",
+  "t": "Un worker se ejecuta aparte de la página, así que escribir y desplazarse sigue siendo fluido mientras el modelo piensa. Guarda esto como <code>worker.js</code>:"
+ },
+ "42bbfb524817": {
+  "en": "Keeping the text on the computer removes one risk. Whether it meets your contract or the law is still a question for the person who handles those.",
+  "t": "Dejar el texto en el ordenador elimina un riesgo. Si eso cumple con tu contrato o con la ley sigue siendo una pregunta para quien se encarga de esas cosas."
+ },
+ "46a0c2ff2581": {
+  "en": "<strong>The first use is slow.</strong> The browser has to download a few gigabytes. After that, the model is kept in the browser’s storage.",
+  "t": "<strong>El primer uso es lento.</strong> El navegador tiene que descargar unos cuantos gigabytes. Después, el modelo se guarda en el almacenamiento del navegador."
+ },
+ "5b635bdfae43": {
+  "en": "Step 5: Run it",
+  "t": "Paso 5: ejecútalo"
+ },
+ "7910a9ed24ad": {
+  "en": "This article shows how to run the model inside the web browser, on the computer that already has the text open. I used this approach in <a href=\"https://deovandski.github.io/HusbandOutWorld-SoundAlike/tech-specs/\">SoundAlike</a>, a free page that rewrites text in the voice of characters from my light novels. It has no server that could see what a visitor types.",
+  "t": "Este artículo explica cómo ejecutar el modelo dentro del navegador web, en el ordenador que ya tiene el texto abierto. Usé este enfoque en <a href=\"https://deovandski.github.io/HusbandOutWorld-SoundAlike/tech-specs/\">SoundAlike</a>, una página gratuita que reescribe texto con la voz de personajes de mis novelas ligeras. No tiene ningún servidor que pudiera ver lo que escribe un visitante."
+ },
+ "81899b4f574b": {
+  "en": "Step 3: Put the model in a worker",
+  "t": "Paso 3: pon el modelo en un worker"
+ },
+ "840de5444fa4": {
+  "en": "<strong>Lock the page down.</strong> A Content Security Policy lists the addresses that a page may contact, and the browser blocks the rest.",
+  "t": "<strong>Cierra bien la página.</strong> Una Content Security Policy enumera las direcciones con las que puede contactar una página, y el navegador bloquea el resto."
+ },
+ "89fae675c8bb": {
+  "en": "Save this as <code>index.html</code>:",
+  "t": "Guarda esto como <code>index.html</code>:"
+ },
+ "8ed7ae68792c": {
+  "en": "The model comes to the text, so the text never has to go anywhere.",
+  "t": "El modelo viene al texto, así que el texto nunca tiene que ir a ninguna parte."
+ },
+ "943a47951e15": {
+  "en": "Save this as <code>main.js</code>:",
+  "t": "Guarda esto como <code>main.js</code>:"
+ },
+ "a3c7d53333ff": {
+  "en": "<strong>It needs a decent graphics card.</strong> WebLLM lists this model at about 3.9 GB of graphics memory. A larger one that SoundAlike offers needs about 6.4 GB. Many office laptops and most phones will struggle.",
+  "t": "<strong>Necesita una tarjeta gráfica decente.</strong> WebLLM indica unos 3,9 GB de memoria gráfica para este modelo. Uno más grande que ofrece SoundAlike necesita unos 6,4 GB. A muchos portátiles de oficina y a la mayoría de los teléfonos les costará."
+ },
+ "a67ea264b504": {
+  "en": "If you have text that can’t be sent out and a task that AI could help with, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you decide which of these three options fits.",
+  "t": "Si tienes texto que no se puede enviar fuera y una tarea en la que la IA podría ayudar, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> puede ayudarte a decidir cuál de estas tres opciones encaja."
+ },
+ "b28cd88ff865": {
+  "en": "Step 1: Set up the project",
+  "t": "Paso 1: prepara el proyecto"
+ },
+ "bb97522cf5e3": {
+  "en": "Open the address it prints. On a computer that can’t run the model, the page says so and stops there:",
+  "t": "Abre la dirección que muestra. En un ordenador que no puede ejecutar el modelo, la página lo dice y se queda ahí:"
+ },
+ "bd8d7f4a082f": {
+  "en": "<strong>Small models make mistakes.</strong> Check the answers, as in <a href=\"../check-ai-answers-before-anyone-sees-them/\">checking AI answers before anyone sees them</a>.",
+  "t": "<strong>Los modelos pequeños cometen errores.</strong> Comprueba las respuestas, como en <a href=\"../check-ai-answers-before-anyone-sees-them/\">comprobar las respuestas de la IA antes de que las vea nadie</a>."
+ },
+ "bdad8a7dab17": {
+  "en": "Step 2: Create the page",
+  "t": "Paso 2: crea la página"
+ },
+ "bec36d65adcf": {
+  "en": "Step 4: Check the computer first, then load",
+  "t": "Paso 4: primero comprueba el ordenador, después carga"
+ },
+ "bef5a167ba33": {
+  "en": "<strong>Downloads are still visible.</strong> The model files come from Hugging Face and GitHub, so those companies see the computer’s internet address. They do not see the text. You can host the files yourself if that matters.",
+  "t": "<strong>Las descargas siguen siendo visibles.</strong> Los archivos del modelo vienen de Hugging Face y GitHub, así que esas empresas ven la dirección de internet del ordenador. No ven el texto. Si eso te importa, puedes alojar tú los archivos."
+ },
+ "c7f524d0d355": {
+  "en": "<strong>Option A: A cloud service under contract.</strong> Business plans often come with promises about storage and training. This gives you the best models and the least work. If your contract allows it, start here.",
+  "t": "<strong>Opción A: un servicio en la nube con contrato.</strong> Los planes de empresa suelen venir con promesas sobre el almacenamiento y el entrenamiento. Te dan los mejores modelos con el menor trabajo. Si tu contrato lo permite, empieza por aquí."
+ },
+ "d75dfc8b0980": {
+  "en": "When Customer Text Can't Leave the Building: Running an LLM in the Browser · Blog",
+  "t": "Cuando el texto de los clientes no puede salir del edificio: ejecutar un LLM en el navegador · Blog"
+ },
+ "e540f465a8c3": {
+  "en": "What to know before you rely on it",
+  "t": "Lo que debes saber antes de depender de ello"
+ },
+ "ea333bdb5681": {
+  "en": "Your team wants AI to summarize customer notes. The notes hold names, addresses and complaints. Your contract says that they may not be sent to another company, and every AI service you look at is another company.",
+  "t": "Tu equipo quiere que la IA resuma las notas de los clientes. Las notas contienen nombres, direcciones y quejas. Tu contrato dice que no se pueden enviar a otra empresa, y todos los servicios de IA que miras son otra empresa."
+ },
+ "ed6a18d3cd97": {
+  "en": "<strong>Option B: A model on your own server.</strong> The text stays in your network. You also have to buy a graphics card, run the server, keep it secure and share it between everyone who needs it.",
+  "t": "<strong>Opción B: un modelo en tu propio servidor.</strong> El texto se queda en tu red. También tienes que comprar una tarjeta gráfica, hacer funcionar el servidor, mantenerlo seguro y compartirlo entre todos los que lo necesiten."
+ }
+}

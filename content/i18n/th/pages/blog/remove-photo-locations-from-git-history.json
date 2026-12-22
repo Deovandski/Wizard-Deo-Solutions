@@ -1,0 +1,166 @@
+{
+ "013f02e336b2": {
+  "en": "A picture can also give away a place without any coordinates. A street sign or a view from a window may be enough.",
+  "t": "รูปภาพยังบอกสถานที่ได้โดยไม่ต้องมีพิกัดเลย ป้ายถนนหรือวิวจากหน้าต่างอาจเพียงพอแล้ว"
+ },
+ "08b7f8aa4627": {
+  "en": "You need <a href=\"https://exiftool.org\">ExifTool</a>, which is free and runs on Windows, macOS and Linux.",
+  "t": "คุณต้องมี <a href=\"https://exiftool.org\">ExifTool</a> ซึ่งฟรีและรันได้บน Windows, macOS และ Linux"
+ },
+ "09bf75b3758c": {
+  "en": "Step 3: Check and commit",
+  "t": "ขั้นตอนที่ 3: ตรวจแล้ว commit"
+ },
+ "0c5aace9635f": {
+  "en": "Step 2: Remove the locations",
+  "t": "ขั้นตอนที่ 2: ลบตำแหน่ง"
+ },
+ "0e664047a986": {
+  "en": "If you would like an AI agent to find the photos and write the clean-up plan for you to approve, I published a skill for it: <a href=\"https://www.agensi.io/skills/photo-privacy-cleanup\">Photo Privacy Cleanup</a>.",
+  "t": "ถ้าคุณอยากให้ AI เอเจนต์หารูปและเขียนแผนทำความสะอาดให้คุณอนุมัติ ผมเผยแพร่สกิลสำหรับเรื่องนี้ไว้: <a href=\"https://www.agensi.io/skills/photo-privacy-cleanup\">Photo Privacy Cleanup</a>"
+ },
+ "1cf9af9948ca": {
+  "en": "Step 4: Decide whether it is worth it",
+  "t": "ขั้นตอนที่ 4: ตัดสินใจว่าคุ้มค่าหรือไม่"
+ },
+ "1e3e3bdc48de": {
+  "en": "Part 2: Clear the history",
+  "t": "ส่วนที่ 2: ล้างประวัติ"
+ },
+ "2023eb20d695": {
+  "en": "You publish a few photos on your website. One is of your garden. Hidden in the file are the coordinates of your home, because your phone saves the location with every picture. You notice, remove the location, and publish again. The old file is still in your Git history, where anyone who can copy the repository can read it.",
+  "t": "คุณเผยแพร่รูปไม่กี่รูปบนเว็บไซต์ รูปหนึ่งเป็นสวนของคุณ ในไฟล์นั้นมีพิกัดบ้านของคุณซ่อนอยู่ เพราะโทรศัพท์บันทึกตำแหน่งไว้กับทุกรูป คุณสังเกตเห็น ลบตำแหน่งออก แล้วเผยแพร่ใหม่ แต่ไฟล์เก่ายังอยู่ในประวัติ Git ซึ่งใครก็ตามที่คัดลอก repository ได้ก็อ่านมันได้"
+ },
+ "20b669d0fed5": {
+  "en": "Step 6: Rewrite and compare",
+  "t": "ขั้นตอนที่ 6: เขียนใหม่แล้วเปรียบเทียบ"
+ },
+ "24ea38cde97a": {
+  "en": "Then have everyone delete their copy and clone the repository again. One push from an old copy brings the photos back.",
+  "t": "จากนั้นให้ทุกคนลบสำเนาของตัวเองแล้ว clone repository ใหม่ การ push จากสำเนาเก่าแค่ครั้งเดียวจะพารูปเหล่านั้นกลับมา"
+ },
+ "3bf321441f66": {
+  "en": "<strong>Resize at the same time.</strong> Old full-size originals are often what makes a repository heavy.",
+  "t": "<strong>ปรับขนาดไปพร้อมกัน</strong> ต้นฉบับเก่าขนาดเต็มมักเป็นสิ่งที่ทำให้ repository หนัก"
+ },
+ "3ca590f987b2": {
+  "en": "Part 3: Stop it from happening again",
+  "t": "ส่วนที่ 3: ป้องกันไม่ให้เกิดขึ้นอีก"
+ },
+ "3e7c1a95be0a": {
+  "en": "This article shows how to find photos with a location, remove it without touching the picture, clear the old copies, and stop it from happening again. I had to do this for my own website.",
+  "t": "บทความนี้แสดงวิธีหารูปที่มีตำแหน่ง ลบตำแหน่งโดยไม่แตะตัวภาพ ล้างสำเนาเก่า และป้องกันไม่ให้เกิดขึ้นอีก ผมต้องทำแบบนี้กับเว็บไซต์ของผมเอง"
+ },
+ "4b90ca466dbf": {
+  "en": "On Windows, use double quotes in the Command Prompt instead of single quotes.",
+  "t": "บน Windows ให้ใช้อัญประกาศคู่ใน Command Prompt แทนอัญประกาศเดี่ยว"
+ },
+ "4f9e0f602735": {
+  "en": "Copies that someone has already downloaded, forks, search engine caches and web archives are out of reach. Treat the location as known if the photo was public for long.",
+  "t": "สำเนาที่มีคนดาวน์โหลดไปแล้ว fork แคชของเครื่องมือค้นหา และคลังเก็บเว็บอยู่นอกเหนือการเอื้อมถึง ให้ถือว่าตำแหน่งนั้นเป็นที่รู้กันแล้วถ้ารูปเคยเป็นสาธารณะอยู่นาน"
+ },
+ "50d0e410b6ca": {
+  "en": "<strong>Option B: Export the photos again without the extra data.</strong> Most photo editors can do this. It usually compresses the picture a second time and may drop the date as well. The old copies stay in Git.",
+  "t": "<strong>ทางเลือก B: ส่งออกรูปใหม่โดยไม่มีข้อมูลเพิ่มเติม</strong> โปรแกรมแต่งรูปส่วนใหญ่ทำได้ แต่มักบีบอัดภาพซ้ำเป็นครั้งที่สอง และอาจทิ้งวันที่ไปด้วย ส่วนสำเนาเก่าก็ยังอยู่ใน Git"
+ },
+ "5422bc73cdb4": {
+  "en": "Fixing the current file feels like the end of the job, and with Git it is only the first half. Clean the files today, because that takes five minutes. Then decide with a clear head whether the history is worth rewriting.",
+  "t": "การแก้ไฟล์ปัจจุบันให้ความรู้สึกเหมือนงานจบแล้ว แต่กับ Git มันเป็นแค่ครึ่งแรก ทำความสะอาดไฟล์วันนี้เลย เพราะใช้เวลาแค่ห้านาที จากนั้นค่อยตัดสินใจอย่างใจเย็นว่าประวัติคุ้มค่าที่จะเขียนใหม่หรือไม่"
+ },
+ "5ec977c4e4af": {
+  "en": "Continue only if you see <code>Current files unchanged</code>. Until this point nothing has left your computer, and you can delete the folder and start over.",
+  "t": "ไปต่อก็ต่อเมื่อคุณเห็น <code>Current files unchanged</code> เท่านั้น จนถึงจุดนี้ยังไม่มีอะไรออกจากคอมพิวเตอร์ของคุณ และคุณลบโฟลเดอร์แล้วเริ่มใหม่ได้"
+ },
+ "67d71cf8ab1e": {
+  "en": "When Deleting the Photo Isn't Enough: Removing GPS Locations from Git History · Blog",
+  "t": "เมื่อแค่ลบรูปยังไม่พอ: ลบตำแหน่ง GPS ออกจากประวัติ Git · บล็อก"
+ },
+ "6823214ee692": {
+  "en": "In a test folder with two pictures, one of them had a location:",
+  "t": "ในโฟลเดอร์ทดสอบที่มีสองรูป หนึ่งในนั้นมีตำแหน่ง:"
+ },
+ "6aeb083c09c7": {
+  "en": "Steps 1 to 6 were tested on a small sample repository for this article. Try them on a copy of yours before you do it for real.",
+  "t": "ขั้นตอนที่ 1 ถึง 6 ทดสอบกับ repository ตัวอย่างเล็กๆ สำหรับบทความนี้ ลองกับสำเนาของ repository ของคุณก่อนที่จะทำจริง"
+ },
+ "6f6c752aad51": {
+  "en": "Step 5: List the old copies",
+  "t": "ขั้นตอนที่ 5: แสดงรายการสำเนาเก่า"
+ },
+ "72d4479cfb1b": {
+  "en": "Be aware of what this includes. <code>drop.txt</code> holds every old version of every JPEG, with or without a location, and every JPEG you have deleted. If you want any of them, save them first. If an old branch or tag still uses a photo with a location, that photo is kept, so clean or delete those branches before you start.",
+  "t": "ระวังว่ารายการนี้รวมอะไรบ้าง <code>drop.txt</code> มีเวอร์ชันเก่าทุกเวอร์ชันของ JPEG ทุกไฟล์ ไม่ว่าจะมีตำแหน่งหรือไม่ และ JPEG ทุกไฟล์ที่คุณเคยลบ ถ้าอยากได้ไฟล์ไหน ให้บันทึกไว้ก่อน ถ้า branch หรือแท็กเก่ายังใช้รูปที่มีตำแหน่งอยู่ รูปนั้นจะถูกเก็บไว้ ดังนั้นให้ทำความสะอาดหรือลบ branch เหล่านั้นก่อนเริ่ม"
+ },
+ "81970e96f6cf": {
+  "en": "Part 1: Clean the files",
+  "t": "ส่วนที่ 1: ทำความสะอาดไฟล์"
+ },
+ "84cf269a9aed": {
+  "en": "Run the command from Step 1 again. When it lists no photos, commit and push the clean files.",
+  "t": "รันคำสั่งจากขั้นตอนที่ 1 อีกครั้ง เมื่อมันไม่แสดงรูปใดเลย ให้ commit และ push ไฟล์ที่สะอาดแล้ว"
+ },
+ "8628400ca745": {
+  "en": "Add a check that fails when a photo has a location. In GitHub Actions:",
+  "t": "เพิ่มการตรวจที่ล้มเหลวเมื่อรูปมีตำแหน่ง ใน GitHub Actions:"
+ },
+ "8f6d93bc937d": {
+  "en": "This step rewrites your repository for everyone. Commit numbers change, open pull requests break, and every copy on every computer has to be replaced. GitHub recommends it <a href=\"https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository\">only for data that can’t be revoked or replaced</a>, such as personal information. A home address fits that. A photo of a public monument probably doesn’t.",
+  "t": "ขั้นตอนนี้เขียน repository ของคุณใหม่สำหรับทุกคน หมายเลข commit จะเปลี่ยน pull request ที่เปิดอยู่จะพัง และสำเนาทุกชุดบนคอมพิวเตอร์ทุกเครื่องต้องถูกแทนที่ GitHub แนะนำวิธีนี้<a href=\"https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository\">เฉพาะสำหรับข้อมูลที่เพิกถอนหรือเปลี่ยนใหม่ไม่ได้</a> เช่น ข้อมูลส่วนบุคคล ที่อยู่บ้านเข้าข่ายนั้น ส่วนรูปอนุสาวรีย์สาธารณะน่าจะไม่เข้าข่าย"
+ },
+ "a36f1db85eba": {
+  "en": "If you go ahead, make a backup first, merge or close open pull requests, and ask everyone to stop pushing.",
+  "t": "ถ้าคุณจะเดินหน้า ให้สำรองข้อมูลก่อน merge หรือปิด pull request ที่เปิดอยู่ และขอให้ทุกคนหยุด push"
+ },
+ "a499a7f9c546": {
+  "en": "The picture itself is not compressed again. In the test, every pixel was the same before and after, and the date was still there.",
+  "t": "ตัวภาพเองไม่ถูกบีบอัดซ้ำ ในการทดสอบ ทุกพิกเซลเหมือนกันทั้งก่อนและหลัง และวันที่ก็ยังอยู่"
+ },
+ "a4d711e91266": {
+  "en": "What this can’t fix",
+  "t": "สิ่งที่วิธีนี้แก้ไม่ได้"
+ },
+ "a72848e0b99e": {
+  "en": "A check in GitHub runs after the push, when the photo is already in the history. Run the same command on your computer before you commit, and use this one as a safety net.",
+  "t": "การตรวจใน GitHub รันหลัง push ซึ่งตอนนั้นรูปอยู่ในประวัติแล้ว รันคำสั่งเดียวกันบนคอมพิวเตอร์ของคุณก่อน commit และใช้ตัวนี้เป็นตาข่ายนิรภัย"
+ },
+ "ade300bf819e": {
+  "en": "<strong>Clean on arrival.</strong> My website removes locations from new photos before every build, so nobody has to remember.",
+  "t": "<strong>ทำความสะอาดตั้งแต่ตอนรับเข้า</strong> เว็บไซต์ของผมลบตำแหน่งออกจากรูปใหม่ก่อนทุก build จึงไม่มีใครต้องคอยจำ"
+ },
+ "b1737940b0e0": {
+  "en": "Your repository remembers where every picture was taken, even after you fix it.",
+  "t": "repository ของคุณจำได้ว่ารูปทุกรูปถ่ายที่ไหน แม้หลังจากที่คุณแก้ไขแล้ว"
+ },
+ "bdf6611d1481": {
+  "en": "Step 1: Find the photos",
+  "t": "ขั้นตอนที่ 1: หารูป"
+ },
+ "bf3faf8d332e": {
+  "en": "You need <code>git-filter-repo</code> version 2.47 or later (<code>pip install git-filter-repo</code>). Work in a fresh mirror and not in your normal folder:",
+  "t": "คุณต้องมี <code>git-filter-repo</code> เวอร์ชัน 2.47 ขึ้นไป (<code>pip install git-filter-repo</code>) ทำงานใน mirror ที่ clone มาใหม่ ไม่ใช่ในโฟลเดอร์ปกติของคุณ:"
+ },
+ "c05319ac9e7b": {
+  "en": "<strong>Look at other formats.</strong> ExifTool can read HEIC, PNG and video files too. Test on a copy first.",
+  "t": "<strong>ดูรูปแบบไฟล์อื่นๆ</strong> ExifTool อ่านไฟล์ HEIC, PNG และวิดีโอได้ด้วย ทดสอบกับสำเนาก่อน"
+ },
+ "cc7f8cff529a": {
+  "en": "GitHub refuses to update the parts that belong to old pull requests, and that is expected. The old commits can still be reached there, so <a href=\"https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository#fully-removing-the-data-from-github\">ask GitHub Support to remove them</a>. The page lists what they need from you.",
+  "t": "GitHub จะไม่ยอมอัปเดตส่วนที่เป็นของ pull request เก่า และนั่นเป็นเรื่องที่คาดไว้แล้ว commit เก่ายังเข้าถึงได้จากตรงนั้น ดังนั้น<a href=\"https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository#fully-removing-the-data-from-github\">ขอให้ GitHub Support ลบมัน</a> หน้านั้นบอกว่าพวกเขาต้องการอะไรจากคุณ"
+ },
+ "e00f72d2a3e4": {
+  "en": "Step 7: Push, and finish the job on GitHub",
+  "t": "ขั้นตอนที่ 7: push แล้วทำงานให้จบบน GitHub"
+ },
+ "eac907905d9e": {
+  "en": "This changes the files in place. Keep a copy of any photo whose location you want for your own albums.",
+  "t": "คำสั่งนี้เปลี่ยนไฟล์ในที่เดิม เก็บสำเนาของรูปที่คุณอยากได้ตำแหน่งไว้สำหรับอัลบั้มของคุณเอง"
+ },
+ "f4e5ff041c12": {
+  "en": "<strong>Option C: Clean the files, then the history.</strong> This takes three commands for the files and a careful half hour for the history.",
+  "t": "<strong>ทางเลือก C: ทำความสะอาดไฟล์ แล้วทำความสะอาดประวัติ</strong> ใช้สามคำสั่งสำหรับไฟล์ และครึ่งชั่วโมงที่ต้องระมัดระวังสำหรับประวัติ"
+ },
+ "fb723842769f": {
+  "en": "<strong>Option A: Turn off location in the camera app.</strong> Do this if you like. It helps with future photos and does nothing for the ones you already published.",
+  "t": "<strong>ทางเลือก A: ปิดตำแหน่งในแอปกล้อง</strong> จะทำก็ได้ มันช่วยกับรูปในอนาคต แต่ไม่ช่วยอะไรกับรูปที่คุณเผยแพร่ไปแล้ว"
+ }
+}

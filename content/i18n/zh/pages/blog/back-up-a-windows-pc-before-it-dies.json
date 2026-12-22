@@ -1,0 +1,210 @@
+{
+ "1049acf6a845": {
+  "en": "It should run as administrator for a reason. Windows can then make a snapshot of the disk, and the script copies from it. Without the snapshot, files that are open, such as your mailbox, may be skipped.",
+  "t": "以管理员身份运行是有原因的。这样 Windows 才能给磁盘创建快照，脚本再从快照里复制。没有快照的话，正在打开的文件（比如你的邮箱文件）可能会被跳过。"
+ },
+ "14579e42e4d9": {
+  "en": "<strong>Saved browser passwords may not open on another PC.</strong> Browsers protect them with your Windows account. Use a password manager, and don’t count on the copied file.",
+  "t": "<strong>浏览器里保存的密码，换一台电脑可能就打不开了。</strong>浏览器会用你的 Windows 账户来保护它们。请使用密码管理器，别指望复制过来的那个文件。"
+ },
+ "145a9fc8973e": {
+  "en": "Leave out",
+  "t": "不保存"
+ },
+ "18030811778d": {
+  "en": "<strong>Option C: Copy your files and settings, and write a list of the rest.</strong> You get normal folders that you can open anywhere. Programs are installed again from the list.",
+  "t": "<strong>方案 C：复制你的文件和设置，其余的写成清单。</strong>你得到的是在哪里都能打开的普通文件夹。程序则按照清单重新安装。"
+ },
+ "25707c96c8d8": {
+  "en": "Back up a Windows PC to your own server with a PowerShell script, keep a list of your programs, and test that the files really come back.",
+  "t": "用一个 PowerShell 脚本把 Windows 电脑备份到你自己的服务器，保留一份程序清单，并测试文件是否真的能恢复。"
+ },
+ "2a58ab6b0446": {
+  "en": "<strong>It doesn’t encrypt.</strong> The copy contains private files, and possibly keys and browser profiles. Limit who can open the share.",
+  "t": "<strong>它不加密。</strong>副本里有私人文件，可能还有密钥和浏览器配置文件。要限制谁能打开这个共享文件夹。"
+ },
+ "2ef662d42404": {
+  "en": "When Your PC Dies: Backing Up What Windows Forgets",
+  "t": "当你的电脑突然报废：备份 Windows 会忘掉的东西"
+ },
+ "3564fc048365": {
+  "en": "A backup is a promise until you have opened a file from it. This script picks 50 random files from a folder and compares their content with the backup. Save it as <code>Test-Backup.ps1</code>:",
+  "t": "在你从备份里打开过一个文件之前，备份只是一个承诺。这个脚本会从一个文件夹里随机挑 50 个文件，把它们的内容与备份进行比较。把它保存为 <code>Test-Backup.ps1</code>："
+ },
+ "3613ca56508d": {
+  "en": "When Your PC Dies: Backing Up What Windows Forgets · Blog",
+  "t": "当你的电脑突然报废：备份 Windows 会忘掉的东西 · 博客"
+ },
+ "3b73c755728b": {
+  "en": "I use Option C, with <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/PowerShell/Backup-PC\">a script</a> that is free to copy.",
+  "t": "我用的是方案 C，配合<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/PowerShell/Backup-PC\">一个脚本</a>，你可以免费拿去用。"
+ },
+ "3d287a3cef02": {
+  "en": "<strong>Option A: Sync your folders to the cloud.</strong> It is easy, and it covers most documents. It is not a complete backup. A file that you delete or damage is soon deleted or damaged in the cloud too, and you depend on how long your provider keeps old versions.",
+  "t": "<strong>方案 A：把文件夹同步到云端。</strong>这很简单，也能覆盖大多数文档，但它不是完整的备份。你删除或损坏的文件，很快在云端也会被删除或损坏，而旧版本能保留多久，全看你的服务商。"
+ },
+ "3e5d9c1dd9a5": {
+  "en": "A file that you changed after the backup is left out by <code>-Before</code>. A <code>MISSING</code> file can also be one that the backup skips on purpose, such as an installer.",
+  "t": "备份之后你又改过的文件，会被 <code>-Before</code> 排除在外。标为 <code>MISSING</code> 的文件，也可能是备份有意跳过的，比如安装程序。"
+ },
+ "4198a8e292e4": {
+  "en": "Settings of your programs",
+  "t": "各个程序的设置"
+ },
+ "43b37f384790": {
+  "en": "Each run goes into a folder with the name of the PC and the date. <code>-KeepLast 8</code> deletes older backups once there are more than eight. Leave it out, and the script never deletes a backup.",
+  "t": "每次运行的结果都会放进一个以电脑名称和日期命名的文件夹。<code>-KeepLast 8</code> 会在备份超过八份时删除较旧的备份。不加这个参数，脚本就永远不会删除备份。"
+ },
+ "48949fa356e6": {
+  "en": "<strong>Files that exist only in the cloud are skipped,</strong> so the backup doesn’t download your whole OneDrive.",
+  "t": "<strong>只存在于云端的文件会被跳过，</strong>这样备份就不会把你整个 OneDrive 都下载下来。"
+ },
+ "498699012313": {
+  "en": "This is the backup folder on my own server. Each computer has its own folder, and the script sits next to them, so every PC on the network can run the same copy.",
+  "t": "这是我自己服务器上的备份文件夹。每台电脑都有自己的文件夹，脚本就放在它们旁边，这样网络里的每台电脑都能运行同一份脚本。"
+ },
+ "499002b61599": {
+  "en": "It writes a list of what it would copy. Read it. This is the moment to notice that your project folder is on <code>D:</code>, which you can add with <code>-AdditionalPaths 'D:\\Projects'</code>.",
+  "t": "它会列出将要复制的内容。读一读这份清单。这时你正好能发现，你的项目文件夹原来在 <code>D:</code> 盘上，可以用 <code>-AdditionalPaths 'D:\\Projects'</code> 把它加进来。"
+ },
+ "4b81666c48c8": {
+  "en": "Let the task send you a message when it fails. The script ends with a different number for a clean run, for skipped files and for a failure.",
+  "t": "让任务在失败时给你发一条消息。脚本结束时会返回不同的数字，分别代表一切正常、有文件被跳过和运行失败。"
+ },
+ "5daa19c47587": {
+  "en": "Step 2: Run it",
+  "t": "第 2 步：正式运行"
+ },
+ "5defa327369f": {
+  "en": "The laptop doesn’t turn on. Your documents are in OneDrive, so you buy a new one and sign in. Then the questions start. Which programs did you have? Where was the export folder of the accounting program? Which printer settings made the labels fit? Nobody ever wrote that down, because it was all on the laptop.",
+  "t": "笔记本电脑开不了机了。你的文档都在 OneDrive 里，于是你买了台新的，登录账号。然后问题来了：以前装了哪些程序？会计软件的导出文件夹在哪里？打印机要怎么设置，标签才能对得上？从来没有人把这些写下来，因为它们全都在那台笔记本里。"
+ },
+ "5f2c53c9e111": {
+  "en": "Code that is already in Git",
+  "t": "已经在 Git 里的代码"
+ },
+ "6099a7e4abf1": {
+  "en": "<strong>It isn’t enough on its own.</strong> A fire or a thief takes the PC and the server together, and an attacker who controls your PC may reach the share. Keep one more copy somewhere else, and disconnect it.",
+  "t": "<strong>光有它还不够。</strong>火灾或小偷会把电脑和服务器一起带走，而控制了你电脑的攻击者也可能够得着那个共享文件夹。在别的地方再存一份，并且断开连接。"
+ },
+ "70a3290f3563": {
+  "en": "Inside the backup, the <code>_System</code> folder has the part that a synced folder doesn’t give you:",
+  "t": "在备份里，<code>_System</code> 文件夹装着同步文件夹给不了你的那部分："
+ },
+ "81c175281a31": {
+  "en": "What is worth saving",
+  "t": "哪些值得保存"
+ },
+ "87634db79f3f": {
+  "en": "The right column matters as much as the left one. A backup that copies every cache takes hours, and a backup that takes hours gets switched off.",
+  "t": "右边一列和左边一列同样重要。把所有缓存都复制一遍的备份要花好几个小时，而要花好几个小时的备份，迟早会被关掉。"
+ },
+ "8c427ad3d1f1": {
+  "en": "If nobody in your company knows what would happen if one important PC died tonight, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you find out calmly.",
+  "t": "如果你们公司没有人知道，今晚一台重要的电脑坏掉会发生什么，<a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> 可以帮你从容地弄清楚。"
+ },
+ "91b877d227c2": {
+  "en": "<strong>Option B: Make an image of the whole disk.</strong> It brings back everything, exactly as it was. It is large, it is slow, and it is awkward when you only want one folder or when the new PC is a different model.",
+  "t": "<strong>方案 B：给整块磁盘做镜像。</strong>它能把一切原样恢复。但它体积大、速度慢，而且当你只想要一个文件夹，或者新电脑是另一个型号时，用起来很别扭。"
+ },
+ "9377634186af": {
+  "en": "In a test, one file was deleted from the copy and another one was damaged:",
+  "t": "在一次测试中，我从副本里删掉了一个文件，又弄坏了另一个："
+ },
+ "9b2b3dd93304": {
+  "en": "There are also lists of your printers, network drives and environment variables.",
+  "t": "另外还有打印机、网络驱动器和环境变量的清单。"
+ },
+ "9ea57d4db76a": {
+  "en": "Add the folders of the programs that are special to your business to the test in Step 4.",
+  "t": "把对你的业务特别重要的程序的文件夹，也加进第 4 步的测试里。"
+ },
+ "a04e1be89cc3": {
+  "en": "The script’s page has the commands for a weekly task. Then put a date in your calendar, twice a year, to restore one folder by hand. A task that quietly stopped in March is a very common way to lose a year.",
+  "t": "脚本的页面上有创建每周任务的命令。然后在日历上每年安排两次，手动恢复一个文件夹。任务在三月份悄悄停掉了却没人发现，这是丢掉一整年数据的常见方式。"
+ },
+ "a212b2e719ef": {
+  "en": "Caches and temporary files",
+  "t": "缓存和临时文件"
+ },
+ "b22983a4b6c2": {
+  "en": "Step 4: Check that the files come back",
+  "t": "第 4 步：检查文件能不能恢复"
+ },
+ "b3904cb7d890": {
+  "en": "<code>winget-packages.json</code> can install many of them again with one command: <code>winget import -i winget-packages.json</code>. It only covers the programs that <a href=\"https://learn.microsoft.com/en-us/windows/package-manager/winget/export\">winget</a> recognizes.",
+  "t": "<code>winget-packages.json</code> 只需一条命令就能把其中很多程序重新装上：<code>winget import -i winget-packages.json</code>。它只包含 <a href=\"https://learn.microsoft.com/en-us/windows/package-manager/winget/export\">winget</a> 能识别的程序。"
+ },
+ "b52964fd5602": {
+  "en": "This check was tested with PowerShell 7 on Linux, on a small folder. It uses only standard commands, but run it once on a folder that you know before you rely on it.",
+  "t": "这项检查是在 Linux 上用 PowerShell 7 在一个小文件夹里测试的。它只用标准命令，但在依赖它之前，请先在一个你熟悉的文件夹上跑一次。"
+ },
+ "b6345fe78c28": {
+  "en": "Download the script, open PowerShell as administrator, and start with a dry run. Replace the destination with a folder on your own server or on an external disk.",
+  "t": "下载脚本，以管理员身份打开 PowerShell，先来一次试运行。把目标位置换成你自己服务器上或外接硬盘上的文件夹。"
+ },
+ "bc525589cd2b": {
+  "en": "Documents, pictures, desktop",
+  "t": "文档、图片、桌面"
+ },
+ "c6cf9c1b97ee": {
+  "en": "<strong>It doesn’t bring back Windows.</strong> You start with a fresh installation.",
+  "t": "<strong>它不会恢复 Windows 本身。</strong>你要从全新安装的系统开始。"
+ },
+ "ca274c03010d": {
+  "en": "The PC Backup folder on a home server in Windows Explorer: three folders, one for each computer, with their names covered, next to the Backup-PC script and its runner",
+  "t": "Windows 资源管理器中，家用服务器上的 PC Backup 文件夹：三个文件夹，每台电脑一个，名称已遮住，旁边是 Backup-PC 脚本和它的启动文件"
+ },
+ "cb4774843d62": {
+  "en": "Step 5: Put it on a schedule",
+  "t": "第 5 步：设成定时任务"
+ },
+ "d8a62b25a257": {
+  "en": "<code>installed-programs.csv</code> lists every program that Windows knows about.",
+  "t": "<code>installed-programs.csv</code> 列出了 Windows 知道的每一个程序。"
+ },
+ "d91ebab8da4f": {
+  "en": "Windows itself",
+  "t": "Windows 本身"
+ },
+ "da856c9c850c": {
+  "en": "Your documents are the easy part. The list of programs, the settings and the proof that it works are the rest.",
+  "t": "文档是最容易的部分。程序清单、各种设置，以及“备份确实有效”的证明，才是剩下的难题。"
+ },
+ "dbcc78a57639": {
+  "en": "Step 3: Look at the list of programs",
+  "t": "第 3 步：看看程序清单"
+ },
+ "ebce73ff249d": {
+  "en": "Programs you can install again",
+  "t": "可以重新安装的程序"
+ },
+ "efc007a393f6": {
+  "en": "Save",
+  "t": "保存"
+ },
+ "f40d73595229": {
+  "en": "People plan for losing their files, and then spend a week on everything else. A list of programs takes no space and saves days. A backup that you have tested once is worth more than ten that you haven’t.",
+  "t": "人们会为丢失文件做准备，然后在其他所有事情上花掉一个星期。一份程序清单不占地方，却能省下好几天。一份你测试过一次的备份，胜过十份没测试过的。"
+ },
+ "f87886307ea4": {
+  "en": "Write one page about how to restore, and print it. You will need it when the PC doesn’t start.",
+  "t": "写一页纸说明如何恢复，并把它打印出来。电脑开不了机的时候，你会需要它。"
+ },
+ "f8f8ccabd37a": {
+  "en": "A list of your programs",
+  "t": "程序清单"
+ },
+ "fc91eeb9b89d": {
+  "en": "Step 1: Try it without copying anything",
+  "t": "第 1 步：先试运行，不复制任何东西"
+ },
+ "fca1ecacd7df": {
+  "en": "Bookmarks and profiles",
+  "t": "书签和配置文件"
+ },
+ "fe9545a33ff1": {
+  "en": "This article shows how to back up a Windows PC to a server in your own network, including the things that a synced folder leaves out, and how to check that the backup is good.",
+  "t": "本文介绍如何把一台 Windows 电脑备份到你自己网络里的服务器，包括同步文件夹会漏掉的那些东西，以及如何检查备份是否完好。"
+ }
+}

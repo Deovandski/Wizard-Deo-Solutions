@@ -1,0 +1,178 @@
+{
+ "0438b4d06c09": {
+  "en": "Many bad answers can be caught without any AI. You know what went in, so you can test what must still be true of what comes out. Ask for three answers, check each one, and show the first that passes.",
+  "t": "คำตอบที่ไม่ดีจำนวนมากจับได้โดยไม่ต้องใช้ AI เลย คุณรู้ว่าอะไรถูกป้อนเข้าไป จึงทดสอบได้ว่าอะไรยังต้องเป็นจริงในสิ่งที่ออกมา ขอสามคำตอบ ตรวจทีละคำตอบ แล้วแสดงตัวแรกที่ผ่าน"
+ },
+ "125523c3e34e": {
+  "en": "This test replays the saved answers through your checks:",
+  "t": "การทดสอบนี้นำคำตอบที่บันทึกไว้มาผ่านการตรวจของคุณอีกครั้ง:"
+ },
+ "2da3db23ecb2": {
+  "en": "<strong>For customers:</strong> send the original text, or pass it to a person.",
+  "t": "<strong>สำหรับลูกค้า:</strong> ส่งข้อความต้นฉบับ หรือส่งต่อให้คนจัดการ"
+ },
+ "2e36b2be4771": {
+  "en": "The answer is empty or runs on for a page.",
+  "t": "คำตอบว่างเปล่า หรือยาวเป็นหน้า"
+ },
+ "2f55a4451e34": {
+  "en": "The order number or an amount is missing.",
+  "t": "หมายเลขคำสั่งซื้อหรือจำนวนเงินหายไป"
+ },
+ "325745f9b91e": {
+  "en": "<code>pick</code> returns <code>None</code> when every try fails. Choose what that means before it happens:",
+  "t": "<code>pick</code> คืนค่า <code>None</code> เมื่อทุกครั้งที่ลองล้มเหลว เลือกว่ามันหมายถึงอะไรก่อนที่มันจะเกิดขึ้น:"
+ },
+ "329b2e412a59": {
+  "en": "The model refuses, or talks about being an AI.",
+  "t": "โมเดลปฏิเสธ หรือพูดถึงการที่ตัวเองเป็น AI"
+ },
+ "3304e8fb417a": {
+  "en": "Step 5: Keep every failure as a test",
+  "t": "ขั้นตอนที่ 5: เก็บทุกความล้มเหลวไว้เป็นการทดสอบ"
+ },
+ "34b5278acca3": {
+  "en": "Step 1: List what must never go wrong",
+  "t": "ขั้นตอนที่ 1: เขียนรายการสิ่งที่ต้องไม่ผิดพลาดเด็ดขาด"
+ },
+ "3ffd36d26bdd": {
+  "en": "<strong>Rerun it when you change models.</strong> Collect a few hundred answers from the new model and compare how many pass.",
+  "t": "<strong>รันใหม่เมื่อคุณเปลี่ยนโมเดล</strong> เก็บคำตอบจากโมเดลใหม่สักสองสามร้อยข้อ แล้วเทียบว่าผ่านกี่ข้อ"
+ },
+ "417d59589b7f": {
+  "en": "<strong>It is written for English.</strong> Other languages need their own lists.",
+  "t": "<strong>มันเขียนไว้สำหรับภาษาอังกฤษ</strong> ภาษาอื่นต้องมีรายการคำของตัวเอง"
+ },
+ "462149dafc5c": {
+  "en": "<strong>It checks facts you can name.</strong> It will not notice that the tone is rude or that the advice is wrong.",
+  "t": "<strong>มันตรวจข้อเท็จจริงที่คุณระบุได้</strong> มันจะไม่สังเกตว่าน้ำเสียงหยาบคายหรือคำแนะนำผิด"
+ },
+ "4ef2e49b9398": {
+  "en": "Step 2: Turn the list into code",
+  "t": "ขั้นตอนที่ 2: เปลี่ยนรายการเป็นโค้ด"
+ },
+ "4ef772f89196": {
+  "en": "<strong>Count the reasons.</strong> If “lost a number” is your most common failure, tell the model in the prompt to repeat every number exactly.",
+  "t": "<strong>นับเหตุผล</strong> ถ้า “ตัวเลขหาย” คือความล้มเหลวที่พบบ่อยที่สุด ให้บอกโมเดลในพรอมต์ว่าต้องทวนตัวเลขทุกตัวให้ตรงเป๊ะ"
+ },
+ "56a55b61ec77": {
+  "en": "Your support team uses a small AI model to rewrite order updates in a friendlier tone. It works well for weeks. Then a customer whose order is stuck in the warehouse gets a cheerful message saying it has shipped.",
+  "t": "ทีมซัพพอร์ตของคุณใช้โมเดล AI ขนาดเล็กเขียนข้อความอัปเดตคำสั่งซื้อใหม่ให้เป็นมิตรขึ้น มันทำงานได้ดีอยู่หลายสัปดาห์ แล้ววันหนึ่งลูกค้าที่คำสั่งซื้อค้างอยู่ในคลังสินค้าก็ได้รับข้อความร่าเริงว่าจัดส่งแล้ว"
+ },
+ "6195c25412b8": {
+  "en": "When a Small Model Goes Off Script: Checking AI Answers Before Anyone Sees Them · Blog",
+  "t": "เมื่อโมเดลเล็กออกนอกบท: ตรวจคำตอบของ AI ก่อนที่ใครจะเห็น · บล็อก"
+ },
+ "623b52ded537": {
+  "en": "<strong>Word lists have gaps.</strong> The “yes or no” check looks for words like “not” and “never”. A sentence such as “we are still waiting to ship” can slip past it or set it off for no reason.",
+  "t": "<strong>รายการคำมีช่องโหว่</strong> การตรวจแบบ “ใช่หรือไม่” มองหาคำอย่าง “not” และ “never” ประโยคอย่าง “we are still waiting to ship” อาจเล็ดลอดไปได้ หรือทำให้มันเตือนโดยไม่มีเหตุผล"
+ },
+ "659d3fa72fe2": {
+  "en": "The usual fixes",
+  "t": "วิธีแก้ที่พบบ่อย"
+ },
+ "6b63718f028c": {
+  "en": "Run it with <code>pytest</code>. It never calls the model, so it finishes in a moment and costs nothing. SoundAlike went through 18 rounds of fixes in four days this way, and its tests now replay more than 12,000 saved tries.",
+  "t": "รันด้วย <code>pytest</code> มันไม่เรียกโมเดลเลย จึงเสร็จในพริบตาและไม่มีค่าใช้จ่าย SoundAlike ผ่านการแก้ไข 18 รอบในสี่วันด้วยวิธีนี้ และตอนนี้การทดสอบของมันนำผลการลองที่บันทึกไว้มากกว่า 12,000 ครั้งมาตรวจซ้ำ"
+ },
+ "700c8e44915a": {
+  "en": "What this can’t do",
+  "t": "สิ่งที่วิธีนี้ทำไม่ได้"
+ },
+ "7092e813f13d": {
+  "en": "Set a limit on time and on the number of tries as well. Before I added one, a single text once kept a model busy for 38 minutes.",
+  "t": "ตั้งขีดจำกัดเรื่องเวลาและจำนวนครั้งที่ลองด้วย ก่อนที่ผมจะใส่ขีดจำกัด มีข้อความเดียวที่เคยทำให้โมเดลยุ่งอยู่นาน 38 นาที"
+ },
+ "789c216688b7": {
+  "en": "<strong>Option A: Improve the prompt.</strong> Do this first, because it is free. A better prompt makes bad answers less common. It can’t rule them out, and you won’t know which answer is the bad one.",
+  "t": "<strong>ทางเลือก A: ปรับพรอมต์ให้ดีขึ้น</strong> ทำข้อนี้ก่อน เพราะไม่เสียเงิน พรอมต์ที่ดีขึ้นทำให้คำตอบที่ไม่ดีพบน้อยลง แต่ตัดมันออกไปทั้งหมดไม่ได้ และคุณจะไม่รู้ว่าคำตอบไหนคือตัวที่ไม่ดี"
+ },
+ "7e8b1debbd71": {
+  "en": "For health, legal or money matters, have a person approve the answer, whatever the checks say.",
+  "t": "สำหรับเรื่องสุขภาพ กฎหมาย หรือการเงิน ให้คนเป็นผู้อนุมัติคำตอบ ไม่ว่าการตรวจจะบอกว่าอย่างไร"
+ },
+ "81108f2c9572": {
+  "en": "<strong>Compare meanings.</strong> A small embedding model gives each text a set of numbers, and texts with similar meanings land close together. SoundAlike uses one to reject answers that drift too far from what you wrote.",
+  "t": "<strong>เปรียบเทียบความหมาย</strong> โมเดล embedding ขนาดเล็กให้ชุดตัวเลขแก่ข้อความแต่ละข้อความ และข้อความที่ความหมายคล้ายกันจะอยู่ใกล้กัน SoundAlike ใช้ตัวหนึ่งเพื่อปฏิเสธคำตอบที่ห่างจากสิ่งที่คุณเขียนมากเกินไป"
+ },
+ "8b9dac94b4a7": {
+  "en": "Option D: Check with code, and try again",
+  "t": "ทางเลือก D: ตรวจด้วยโค้ด แล้วลองใหม่"
+ },
+ "91506124469a": {
+  "en": "If you already have an AI feature and are not sure what it says when nobody is looking, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you find out.",
+  "t": "ถ้าคุณมีฟีเจอร์ AI อยู่แล้วและไม่แน่ใจว่ามันพูดอะไรตอนที่ไม่มีใครดู <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> ช่วยคุณหาคำตอบได้"
+ },
+ "96ea9bf58ed5": {
+  "en": "Save this as <code>checks.py</code>. It needs Python 3 and nothing else.",
+  "t": "บันทึกเป็น <code>checks.py</code> ต้องใช้ Python 3 และไม่ต้องใช้อะไรอีก"
+ },
+ "9d74acb6e6f4": {
+  "en": "Each check returns a reason in plain words. You will want those reasons in your logs, because they tell you what to fix in the prompt.",
+  "t": "การตรวจแต่ละข้อคืนเหตุผลเป็นคำพูดธรรมดา คุณจะอยากมีเหตุผลเหล่านั้นในล็อก เพราะมันบอกว่าต้องแก้อะไรในพรอมต์"
+ },
+ "ad9473a15bed": {
+  "en": "Small AI models drop facts and turn answers around. See how to check every answer with plain Python, retry, and save each failure as a test.",
+  "t": "โมเดล AI ขนาดเล็กทำข้อเท็จจริงตกหล่นและกลับความหมายของคำตอบ ดูวิธีตรวจทุกคำตอบด้วย Python ธรรมดา ลองใหม่ และเก็บทุกความล้มเหลวไว้เป็นการทดสอบ"
+ },
+ "ae40870a0b36": {
+  "en": "This article shows how to put a layer of plain code between the model and the reader. The idea comes from <a href=\"https://deovandski.github.io/HusbandOutWorld-SoundAlike/tech-specs/\">SoundAlike</a>, a page I built that rewrites your text in the voice of a character from my light novels. It runs a small model on the visitor’s own computer, so I had to assume that some of its answers would be bad.",
+  "t": "บทความนี้แสดงวิธีวางชั้นโค้ดธรรมดาไว้ระหว่างโมเดลกับผู้อ่าน แนวคิดมาจาก <a href=\"https://deovandski.github.io/HusbandOutWorld-SoundAlike/tech-specs/\">SoundAlike</a> หน้าเว็บที่ผมสร้างขึ้น ซึ่งเขียนข้อความของคุณใหม่ด้วยน้ำเสียงของตัวละครจากไลต์โนเวลของผม มันรันโมเดลขนาดเล็กบนคอมพิวเตอร์ของผู้เข้าชมเอง ผมจึงต้องถือว่าคำตอบบางส่วนจะไม่ดี"
+ },
+ "ae6d847079c3": {
+  "en": "A number appears that was not in the original.",
+  "t": "มีตัวเลขที่ไม่ได้อยู่ในต้นฉบับโผล่มา"
+ },
+ "ba1910b3683f": {
+  "en": "When a Small Model Goes Off Script: Checking AI Answers Before Anyone Sees Them",
+  "t": "เมื่อโมเดลเล็กออกนอกบท: ตรวจคำตอบของ AI ก่อนที่ใครจะเห็น"
+ },
+ "be0d94b19d09": {
+  "en": "<strong>Option B: Use a larger model.</strong> This also helps, and it costs more. Sometimes you can’t, because the text has to stay on your own hardware. Larger models make fewer mistakes, but they still make them.",
+  "t": "<strong>ทางเลือก B: ใช้โมเดลที่ใหญ่ขึ้น</strong> วิธีนี้ก็ช่วยได้ และแพงกว่า บางครั้งคุณทำไม่ได้ เพราะข้อความต้องอยู่บนฮาร์ดแวร์ของคุณเอง โมเดลที่ใหญ่กว่าผิดพลาดน้อยกว่า แต่ก็ยังผิดพลาดอยู่"
+ },
+ "bf6eae110f9e": {
+  "en": "“Has not shipped” becomes “has shipped”.",
+  "t": "“ยังไม่ได้จัดส่ง” กลายเป็น “จัดส่งแล้ว”"
+ },
+ "c6c54ea4f83f": {
+  "en": "<strong>For a draft that a colleague will read:</strong> show the best try with a clear warning. SoundAlike does this, because a weak joke does no harm.",
+  "t": "<strong>สำหรับร่างที่เพื่อนร่วมงานจะอ่าน:</strong> แสดงครั้งที่ดีที่สุดพร้อมคำเตือนที่ชัดเจน SoundAlike ทำแบบนี้ เพราะมุกที่ไม่ขำไม่ได้ทำร้ายใคร"
+ },
+ "c77236d63aae": {
+  "en": "When a bad answer gets through, save it with its source and mark it as bad. Save good answers too, so that a stricter check does not start rejecting them.",
+  "t": "เมื่อมีคำตอบที่ไม่ดีเล็ดลอดไปได้ ให้บันทึกมันพร้อมต้นฉบับและทำเครื่องหมายว่าไม่ดี บันทึกคำตอบที่ดีไว้ด้วย เพื่อไม่ให้การตรวจที่เข้มขึ้นเริ่มปฏิเสธคำตอบเหล่านั้น"
+ },
+ "ca7a0356b148": {
+  "en": "These three answers were written by hand to show the kinds of failure. The output is:",
+  "t": "คำตอบสามข้อนี้เขียนด้วยมือเพื่อแสดงชนิดของความล้มเหลว ผลลัพธ์คือ:"
+ },
+ "cad91673bdff": {
+  "en": "The first answer reads well and contains both numbers. A person skimming a queue of messages would probably approve it. The check caught one missing “not”.",
+  "t": "คำตอบแรกอ่านลื่นและมีตัวเลขครบทั้งสองตัว คนที่กวาดตาดูคิวข้อความก็คงอนุมัติมัน การตรวจจับได้ว่าคำว่า “ไม่” หายไปหนึ่งคำ"
+ },
+ "ceec55d242a4": {
+  "en": "<strong>Option C: Ask a second model to judge the first.</strong> This is useful for questions of tone. It doubles the cost, and you now have two models that can be wrong.",
+  "t": "<strong>ทางเลือก C: ให้โมเดลตัวที่สองตัดสินตัวแรก</strong> วิธีนี้มีประโยชน์กับเรื่องน้ำเสียง แต่ทำให้ค่าใช้จ่ายเป็นสองเท่า และตอนนี้คุณมีโมเดลสองตัวที่อาจผิดได้"
+ },
+ "d0665590399b": {
+  "en": "Step 3: Try it on real answers",
+  "t": "ขั้นตอนที่ 3: ลองกับคำตอบจริง"
+ },
+ "d1d79d12d50b": {
+  "en": "Step 4: Decide what happens when nothing passes",
+  "t": "ขั้นตอนที่ 4: ตัดสินใจว่าจะทำอย่างไรเมื่อไม่มีอะไรผ่าน"
+ },
+ "eab40721ccba": {
+  "en": "You can’t make a language model promise anything. You can decide what reaches your customers, and most of that decision fits in forty lines of ordinary code. Begin with the mistake that would embarrass you most.",
+  "t": "คุณทำให้โมเดลภาษาสัญญาอะไรไม่ได้ แต่คุณตัดสินใจได้ว่าอะไรจะไปถึงลูกค้าของคุณ และการตัดสินใจส่วนใหญ่นั้นใส่ลงในโค้ดธรรมดาสี่สิบบรรทัดได้ เริ่มจากความผิดพลาดที่จะทำให้คุณขายหน้าที่สุด"
+ },
+ "fb9af3dd9230": {
+  "en": "Write down the mistakes that would hurt. For a rewritten order update:",
+  "t": "จดความผิดพลาดที่จะสร้างความเสียหาย สำหรับข้อความอัปเดตคำสั่งซื้อที่เขียนใหม่:"
+ },
+ "fce0492d30c4": {
+  "en": "Ask for three tries, throw out the bad ones with plain code, and keep every failure as a test.",
+  "t": "ขอให้ลองสามครั้ง ทิ้งคำตอบที่ไม่ดีด้วยโค้ดธรรมดา และเก็บทุกความล้มเหลวไว้เป็นการทดสอบ"
+ }
+}

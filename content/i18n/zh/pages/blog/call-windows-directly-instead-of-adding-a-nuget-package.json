@@ -1,0 +1,218 @@
+{
+ "003dcda87fa7": {
+  "en": "0.8 MB",
+  "t": "0.8 MB"
+ },
+ "01f2bc4bf649": {
+  "en": "With NAudio",
+  "t": "使用 NAudio"
+ },
+ "04340e783eb2": {
+  "en": "There is also a middle way. <a href=\"https://github.com/microsoft/CsWin32\">CsWin32</a> from Microsoft is a package that writes the declarations for you while the app builds. You list the names you need, and no extra library ships with your app.",
+  "t": "还有一条中间道路。Microsoft 的 <a href=\"https://github.com/microsoft/CsWin32\">CsWin32</a> 是一个在应用构建时替你写出声明的包。你列出需要的名称，应用发布时不会附带额外的库。"
+ },
+ "0b11209991a2": {
+  "en": "The package is still there. Both classes implement the same small interface, and an environment variable switches back to the package if a module misbehaves. That makes it easy to find out whether the new code is at fault.",
+  "t": "那个包还在。两个类实现了同一个小接口，如果某个模块表现异常，用一个环境变量就能切换回包。这样很容易查明是不是新代码的问题。"
+ },
+ "0bc49393e3b0": {
+  "en": "The same app talks to its LED modules over a serial port. Microsoft’s <code>System.IO.Ports</code> package does that well, but for each open port it also <a href=\"https://github.com/dotnet/runtime/blob/main/src/libraries/System.IO.Ports/src/System/IO/Ports/SerialStream.Windows.cs\">starts a task</a> that waits for events the app never uses. The app now uses its own class of about 150 lines on top of the Windows functions.",
+  "t": "这个应用还通过串口与它的 LED 模块通信。Microsoft 的 <code>System.IO.Ports</code> 包在这方面做得很好，但它每打开一个端口，还会<a href=\"https://github.com/dotnet/runtime/blob/main/src/libraries/System.IO.Ports/src/System/IO/Ports/SerialStream.Windows.cs\">启动一个任务</a>，等待应用从来用不到的事件。现在，应用使用自己写的一个约 150 行的类，直接建立在 Windows 函数之上。"
+ },
+ "0f1556407d4b": {
+  "en": "<strong>It has to run on more than Windows.</strong> These calls only work there.",
+  "t": "<strong>它不只要在 Windows 上运行。</strong>这些调用只在 Windows 上有效。"
+ },
+ "1199572879c1": {
+  "en": "195.5 MB",
+  "t": "195.5 MB"
+ },
+ "187a8a106458": {
+  "en": "Direct calls",
+  "t": "直接调用"
+ },
+ "193963817e29": {
+  "en": "With the Windows SDK for .NET",
+  "t": "使用 .NET 的 Windows SDK"
+ },
+ "1c395ebdd5d8": {
+  "en": "<strong>Nobody will maintain the direct version.</strong> If nobody on the team can read it, the package is safer.",
+  "t": "<strong>没有人会维护直接调用的版本。</strong>如果团队里没人看得懂，用包更安全。"
+ },
+ "20b5378b3c73": {
+  "en": "Look for the Windows function behind the package. For the speaker volume it is <a href=\"https://learn.microsoft.com/en-us/windows/win32/coreaudio/core-audio-apis-in-windows-vista\">Core Audio</a>, and it takes three steps: get the list of devices, get the default speakers, read the volume.",
+  "t": "找出包背后的那个 Windows 函数。对于扬声器音量，它是 <a href=\"https://learn.microsoft.com/en-us/windows/win32/coreaudio/core-audio-apis-in-windows-vista\">Core Audio</a>，需要三步：获取设备列表，获取默认扬声器，读取音量。"
+ },
+ "27c7af56dd40": {
+  "en": "This article shows how to get that number from Windows itself, what it saves, what it costs, and when the package is still the better choice.",
+  "t": "本文介绍如何直接从 Windows 获取那个数字，这样能省下什么、代价是什么，以及什么时候用包仍然是更好的选择。"
+ },
+ "2d8fe5a6b86e": {
+  "en": "<strong>Option B: Turn on the Windows SDK for .NET.</strong> Changing the target from <code>net10.0-windows</code> to <code>net10.0-windows10.0.19041.0</code> gives C# access to the modern Windows API. It is Microsoft’s own code, and it covers a lot. It also adds a large file to an app that ships with .NET included.",
+  "t": "<strong>方案 B：启用 .NET 的 Windows SDK。</strong>把目标从 <code>net10.0-windows</code> 改为 <code>net10.0-windows10.0.19041.0</code>，C# 就能使用现代的 Windows API。这是 Microsoft 自己的代码，覆盖面很广。但对于自带 .NET 发布的应用，它也会加进一个很大的文件。"
+ },
+ "2da600bf9404": {
+  "en": "Version",
+  "t": "版本"
+ },
+ "3b8838c618bc": {
+  "en": "139.5 MB",
+  "t": "139.5 MB"
+ },
+ "4a902d22a8db": {
+  "en": "Ask your assistant directly: “Which Windows API does this package call for this one feature?” Then check its answer on Microsoft Learn.",
+  "t": "直接问你的助手：“为了这一个功能，这个包调用的是哪个 Windows API？”然后到 Microsoft Learn 上核对它的回答。"
+ },
+ "5135f097cb33": {
+  "en": "<strong>A mistake would be dangerous.</strong> Never write your own encryption or sign-in.",
+  "t": "<strong>出错会很危险。</strong>绝不要自己编写加密或登录功能。"
+ },
+ "6099f77ad287": {
+  "en": "Step 1: Find the smallest API that answers the question",
+  "t": "第 1 步：找到能回答问题的最小 API"
+ },
+ "611ce6c0c700": {
+  "en": "Step 3: Read the parts that can hurt you",
+  "t": "第 3 步：读懂可能伤到你的部分"
+ },
+ "638aa80d8a1a": {
+  "en": "Print it with one line:",
+  "t": "用一行代码把它打印出来："
+ },
+ "649b241d6196": {
+  "en": "138.8 MB",
+  "t": "138.8 MB"
+ },
+ "6de4a896a176": {
+  "en": "When the package is the right choice",
+  "t": "什么时候用包才是正确的选择"
+ },
+ "70f5046400b6": {
+  "en": "This is a shorter version of the code in the app:",
+  "t": "这是应用中代码的简短版本："
+ },
+ "7b2f0c2b3582": {
+  "en": "<strong>Option A: Add the package.</strong> This is the fastest way, and somebody else has already found the strange cases. You take on the package, the packages it needs, their licenses and their updates.",
+  "t": "<strong>方案 A：添加这个包。</strong>这是最快的办法，而且别人已经踩过了那些奇怪的坑。你要承担的是这个包、它所依赖的包，以及它们的许可证和更新。"
+ },
+ "7d119473507e": {
+  "en": "56.7 MB",
+  "t": "56.7 MB"
+ },
+ "7fb5fb0f2d2b": {
+  "en": "<strong>It never reaches the user.</strong> The tests in the same repository use xUnit, and there is no reason to replace it.",
+  "t": "<strong>它永远不会到达用户手里。</strong>同一个仓库里的测试用的是 xUnit，没有理由换掉它。"
+ },
+ "883f88f4547f": {
+  "en": "A package is a good answer to a big problem. For a small one, look at what it calls before you add it. Sometimes the answer is three functions that Windows already has, and you will understand your own app better for having called them.",
+  "t": "对于大问题，包是个好答案。对于小问题，在添加之前先看看它调用了什么。有时候，答案就是 Windows 本来就有的三个函数，而亲自调用过它们之后，你会更了解自己的应用。"
+ },
+ "89c97f66c100": {
+  "en": "Your app needs one number, the volume of the speakers. You ask an AI assistant, and it adds a package. The code is four lines long and it works. You now ship an audio library that can record, mix and convert sound, and you will follow its updates for as long as your app exists.",
+  "t": "你的应用只需要一个数字：扬声器的音量。你问 AI 助手，它加了一个包。代码只有四行，而且能用。于是你现在随应用发布了一个能录音、混音和转换声音的音频库，而且只要你的应用还在，你就得一直跟进它的更新。"
+ },
+ "8b876e9c82af": {
+  "en": "The table shows two things. The Windows SDK is a heavy way to make one call. The audio package is not heavy at all, so size is not the reason to remove it. The reason is that the app needed three calls, and a library is one more thing to trust, license and update.",
+  "t": "这张表说明了两件事。为了一个调用而引入 Windows SDK，实在太重。而音频包一点也不重，所以体积并不是去掉它的理由。真正的理由是，应用只需要三个调用，而一个库就意味着多一样要信任、要管许可证、要更新的东西。"
+ },
+ "8e48df2cf255": {
+  "en": "<strong>You release what you open.</strong> The <code>finally</code> block does that. This runs twice a second in the app, so a leak would add up.",
+  "t": "<strong>打开了什么，就要释放什么。</strong><code>finally</code> 块做的就是这件事。这段代码在应用里每秒运行两次，所以泄漏会越积越多。"
+ },
+ "8ec13e306b10": {
+  "en": "Step 5: Write the rule down",
+  "t": "第 5 步：把规则写下来"
+ },
+ "8f01415c3de2": {
+  "en": "<strong>The order of the methods matters.</strong> Windows finds a method by its position in the interface and not by its name. That is why the code declares methods that it never calls. If you leave one out, the app calls the wrong function and may crash.",
+  "t": "<strong>方法的顺序很重要。</strong>Windows 是按方法在接口中的位置来找它的，而不是按名称。所以代码里声明了一些从不调用的方法。如果你漏掉一个，应用就会调用错误的函数，还可能崩溃。"
+ },
+ "9002d4353909": {
+  "en": "Option C: Call Windows directly",
+  "t": "方案 C：直接调用 Windows"
+ },
+ "92b495ed8e32": {
+  "en": "Step 2: Write the call",
+  "t": "第 2 步：编写调用"
+ },
+ "956118e53a09": {
+  "en": "Three calls to Windows can replace a library, as long as you know what you are taking on.",
+  "t": "只要你清楚自己承担了什么，三个 Windows 调用就可以取代一个库。"
+ },
+ "a060947322ba": {
+  "en": "AI assistants tend to reach for a package or a ready-made solution first. As I wrote <a href=\"https://community.frame.work/t/led-matrix-windows-app-white-rabbit/85889/11\">in the Framework forum</a>, you have to push them to talk to Windows or to the USB device directly.",
+  "t": "AI 助手往往先去找包或现成的方案。正如我<a href=\"https://community.frame.work/t/led-matrix-windows-app-white-rabbit/85889/11\">在 Framework 论坛上</a>写的那样，你得推着它们直接与 Windows 或 USB 设备对话。"
+ },
+ "a2b145932abd": {
+  "en": "In December, a contributor named <a href=\"https://github.com/radivent\">radivent</a> added <a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager/pull/1\">battery and volume meters</a>. It is a good feature and I merged it. The volume came from NAudio, a well-known .NET audio library. Before the next release, <a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager/commit/c062ea8\">a follow-up change</a> kept the meters and replaced the library with three calls to Windows.",
+  "t": "十二月，一位名叫 <a href=\"https://github.com/radivent\">radivent</a> 的贡献者加入了<a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager/pull/1\">电池和音量指示条</a>。这是个好功能，我合并了它。音量来自 NAudio，一个知名的 .NET 音频库。在下一次发布之前，<a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager/commit/c062ea8\">一次后续改动</a>保留了指示条，并用三个 Windows 调用取代了那个库。"
+ },
+ "a4a1f0526f09": {
+  "en": "<strong>Compare notes with similar projects.</strong> In the same forum thread, Kingof_9x, who makes the White Rabbit app for the same modules, reported saving a few MB of memory by calling Windows directly instead of loading libraries for performance counters. Moving the app from Python to Rust saved far more, from 66 MB down to 4 MB, so a package is not always the biggest cost.",
+  "t": "<strong>与类似的项目交流经验。</strong>在同一个论坛帖子里，为同样的模块开发 White Rabbit 应用的 Kingof_9x 说，直接调用 Windows 而不是加载读取性能计数器的库，省下了几 MB 内存。而把应用从 Python 改写成 Rust 省得多得多，从 66 MB 降到了 4 MB，所以包并不总是最大的开销。"
+ },
+ "a7fe9b71c19c": {
+  "en": "If you skip this step, the next feature brings the next package. Add a rule like this to the file your assistant reads:",
+  "t": "如果跳过这一步，下一个功能就会带来下一个包。在你的助手会读的文件里加一条这样的规则："
+ },
+ "ad1cc91862ed": {
+  "en": "Step 4: Keep a way back",
+  "t": "第 4 步：留一条退路"
+ },
+ "af0c75de9648": {
+  "en": "A real example",
+  "t": "一个真实的例子"
+ },
+ "b08c04446324": {
+  "en": "Here is what each one adds to this app, published for Windows with .NET included:",
+  "t": "下面是每种方案给这个应用增加的大小，按自带 .NET 的 Windows 版本发布："
+ },
+ "b224f195091c": {
+  "en": "<strong>You handle the normal failures.</strong> A laptop may have no speakers, or be switching to headphones at that moment.",
+  "t": "<strong>要处理正常的失败。</strong>笔记本可能没有扬声器，或者那一刻正在切换到耳机。"
+ },
+ "b5ca46fbc51e": {
+  "en": "If you have a .NET app that has grown heavier than it should be, <a href=\"https://www.wizarddeosolutions.com/\">get in touch</a>.",
+  "t": "如果你有一个变得过于臃肿的 .NET 应用，<a href=\"https://www.wizarddeosolutions.com/\">请与我联系</a>。"
+ },
+ "b68734c25910": {
+  "en": "Added",
+  "t": "新增"
+ },
+ "b7152342a267": {
+  "en": "Size",
+  "t": "大小"
+ },
+ "bb269663c269": {
+  "en": "<strong>Measure before and after.</strong> The app can write a file with its processor and memory use for each minute, which shows whether a change helped.",
+  "t": "<strong>改动前后都要测量。</strong>这个应用可以写一个文件，记录每分钟的处理器和内存用量，从中能看出一次改动有没有帮助。"
+ },
+ "bf948a0de69d": {
+  "en": "<strong>You use most of it.</strong> An app that records, mixes or converts sound should use an audio library.",
+  "t": "<strong>你用到了它的大部分功能。</strong>录音、混音或转换声音的应用，就该使用音频库。"
+ },
+ "c9b72f15853a": {
+  "en": "<strong>Look at what runs all the time first.</strong> A library used once a month matters less than one that runs every second.",
+  "t": "<strong>先看那些一直在运行的东西。</strong>每月用一次的库，不如每秒都在运行的库要紧。"
+ },
+ "de22b1dfe5b7": {
+  "en": "What was and wasn’t tested",
+  "t": "哪些测试过，哪些没有"
+ },
+ "e154f9293f5d": {
+  "en": "You can check what a project really brings in with one command:",
+  "t": "用一条命令就可以查看一个项目实际引入了什么："
+ },
+ "e56f720c9306": {
+  "en": "The sizes come from publishing the app from its repository with the .NET 10 SDK. They measure files and not memory or battery use. The shorter sample compiles without warnings, but it has not been run on Windows. The full version is the one in the app.",
+  "t": "这些大小来自用 .NET 10 SDK 从仓库发布该应用的结果。它们衡量的是文件，而不是内存或电池用量。较短的示例编译时没有警告，但没有在 Windows 上运行过。完整版本就是应用里的那一个。"
+ },
+ "e821c72bec6c": {
+  "en": "I maintain an <a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager\">LED Matrix Manager</a> for the Framework Laptop 16. It sits in the Windows tray all day, so its requirements say that it should use almost no resources and have no third-party packages at run time.",
+  "t": "我维护着一个用于 Framework Laptop 16 的 <a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager\">LED Matrix Manager</a>。它整天待在 Windows 托盘里，所以它的要求写明：几乎不占用资源，运行时不依赖任何第三方包。"
+ },
+ "f21452bb7c44": {
+  "en": "When a NuGet Package Does Too Much: Calling Windows Directly from C# · Blog",
+  "t": "当 NuGet 包做得太多：在 C# 中直接调用 Windows · 博客"
+ }
+}

@@ -1,0 +1,130 @@
+{
+ "060232091248": {
+  "en": "This is still uncommon. A recent <a href=\"https://arxiv.org/abs/2611.28763\">study of public GitHub content</a> found roughly one attack in every 3.3 million items. The same study found that they were aimed at the agents maintainers use for triage, review and builds. If you run one of those, you are the audience.",
+  "t": "Chuyện này vẫn chưa phổ biến. Một <a href=\"https://arxiv.org/abs/2611.28763\">nghiên cứu gần đây về nội dung công khai trên GitHub</a> tìm thấy khoảng một cuộc tấn công trong mỗi 3,3 triệu mục. Cùng nghiên cứu đó cho thấy chúng nhắm vào các tác nhân mà người bảo trì dùng để phân loại, duyệt và build. Nếu bạn đang chạy một tác nhân như vậy, bạn chính là đối tượng."
+ },
+ "0974eea3b448": {
+  "en": "The fourth line is the one people forget. Without it, “please also update the deploy script” in a comment looks like any other request.",
+  "t": "Dòng thứ tư là dòng mọi người hay quên. Nếu không có nó, câu “vui lòng cập nhật luôn script triển khai” trong một bình luận trông giống như bất kỳ yêu cầu nào khác."
+ },
+ "1302ed9c9495": {
+  "en": "This compares the author with the owner of the repository. If an organization owns yours, replace <code>${{ github.repository_owner }}</code> with your own account name.",
+  "t": "Đoạn này so sánh tác giả với chủ sở hữu của repository. Nếu repository của bạn thuộc về một tổ chức, hãy thay <code>${{ github.repository_owner }}</code> bằng tên tài khoản của chính bạn."
+ },
+ "16fed6f86f5f": {
+  "en": "Write them down, and keep them narrow. In my repositories, Dependabot may update the GitHub Actions in <code>.github/workflows/</code>. If it touches anything else, the rule applies to it too.",
+  "t": "Hãy viết chúng ra, và giữ chúng thật hẹp. Trong các repository của tôi, Dependabot được phép cập nhật GitHub Actions trong <code>.github/workflows/</code>. Nếu nó đụng đến bất cứ thứ gì khác, quy tắc cũng áp dụng cho nó."
+ },
+ "19c0bdb60a6f": {
+  "en": "An AI agent reads text and acts on it, and some of that text can come from people who want to misuse it. In August 2025, the security company Trail of Bits <a href=\"https://blog.trailofbits.com/2025/08/06/prompt-injection-engineering-for-attackers-exploiting-github-copilot/\">published a demonstration</a> in which hidden text in a GitHub issue led GitHub Copilot to put a backdoor into the pull request it wrote.",
+  "t": "Một tác nhân AI đọc văn bản và hành động theo nó, và một phần văn bản đó có thể đến từ những người muốn lợi dụng nó. Vào tháng 8 năm 2025, công ty bảo mật Trail of Bits đã <a href=\"https://blog.trailofbits.com/2025/08/06/prompt-injection-engineering-for-attackers-exploiting-github-copilot/\">công bố một minh chứng</a>, trong đó văn bản ẩn trong một issue GitHub khiến GitHub Copilot đưa một cửa hậu vào pull request mà nó viết."
+ },
+ "276869c5651f": {
+  "en": "The rule below is the short version of the one at the top of my own repositories. It adds to the other two options and replaces neither.",
+  "t": "Quy tắc dưới đây là phiên bản ngắn của quy tắc nằm ở đầu các repository của chính tôi. Nó bổ sung cho hai phương án kia và không thay thế phương án nào."
+ },
+ "2addd8c74e99": {
+  "en": "When a Stranger's Pull Request Talks to Your AI: Writing an Outside Contribution Rule · Blog",
+  "t": "Khi pull request của người lạ nói chuyện với AI của bạn: Viết quy tắc về đóng góp từ bên ngoài · Blog"
+ },
+ "2cbce5d5b28e": {
+  "en": "You could let the agent add the label, but a workflow does it even when no agent is running. The common way to do this used the <code>pull_request_target</code> trigger. Since December 2, 2026, <a href=\"https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo/\">GitHub blocks it by default</a> in affected public repositories, so split the job into two files.",
+  "t": "Bạn có thể để tác nhân gắn nhãn, nhưng một workflow làm được việc đó ngay cả khi không có tác nhân nào đang chạy. Cách phổ biến để làm điều này từng dùng trigger <code>pull_request_target</code>. Từ ngày 2 tháng 12 năm 2026, <a href=\"https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo/\">GitHub mặc định chặn nó</a> trong các repository công khai bị ảnh hưởng, nên hãy tách công việc thành hai tệp."
+ },
+ "3d57e23f5e70": {
+  "en": "<strong>Look at the raw text.</strong> HTML comments are hidden on the GitHub page but visible to an agent. In the study above, some attacks worked against one small AI model, and none did once those comments were removed.",
+  "t": "<strong>Xem văn bản thô.</strong> Chú thích HTML bị ẩn trên trang GitHub nhưng tác nhân vẫn thấy được. Trong nghiên cứu ở trên, một số cuộc tấn công thành công với một mô hình AI nhỏ, và không cuộc nào thành công khi các chú thích đó bị gỡ bỏ."
+ },
+ "40925d20f0f2": {
+  "en": "Step 3: Add the label automatically",
+  "t": "Bước 3: Tự động gắn nhãn"
+ },
+ "4129bc5412db": {
+  "en": "<strong>Option A: Branch protection and required reviews.</strong> Turn these on. They stop a stranger’s code from reaching your main branch. They do nothing about an agent that checks the code out and runs it on your computer before any merge.",
+  "t": "<strong>Phương án A: Bảo vệ nhánh và bắt buộc duyệt.</strong> Hãy bật những thứ này. Chúng ngăn mã của người lạ đến được nhánh chính của bạn. Chúng không làm gì với một tác nhân checkout mã đó và chạy nó trên máy của bạn trước khi có lần merge nào."
+ },
+ "4d2639a38785": {
+  "en": "For a pull request from someone else, the log reads like this:",
+  "t": "Với một pull request của người khác, log ghi như thế này:"
+ },
+ "51f39f55b434": {
+  "en": "<strong>Option B: A sandbox.</strong> Running the agent in a container with few permissions limits the damage. It is the strongest protection of the three, and worth having. It does not tell the agent when to stop, or tell you that someone is waiting.",
+  "t": "<strong>Phương án B: Sandbox.</strong> Chạy tác nhân trong một container với ít quyền sẽ giới hạn thiệt hại. Đó là biện pháp bảo vệ mạnh nhất trong ba phương án, và đáng có. Nó không cho tác nhân biết khi nào phải dừng, cũng không cho bạn biết có người đang chờ."
+ },
+ "5aef74dad8d8": {
+  "en": "This article shows how to write a rule that stops your agent at that point, and how to add a label so you know someone is waiting for you.",
+  "t": "Bài viết này hướng dẫn cách viết một quy tắc khiến tác nhân của bạn dừng lại ở điểm đó, và cách thêm một nhãn để bạn biết có người đang chờ bạn."
+ },
+ "5bf190e1cf6d": {
+  "en": "A short rule and a label that keep unknown code and hidden instructions away from your agent.",
+  "t": "Một quy tắc ngắn và một nhãn giữ mã không rõ nguồn gốc và chỉ dẫn ẩn tránh xa tác nhân của bạn."
+ },
+ "64a7201bfbb5": {
+  "en": "Option C: A written rule and a label",
+  "t": "Phương án C: Một quy tắc viết ra và một nhãn"
+ },
+ "680a30a47c36": {
+  "en": "The protections you may already have",
+  "t": "Những biện pháp bảo vệ có thể bạn đã có"
+ },
+ "68c392d12e10": {
+  "en": "Step 4: Decide on your exceptions",
+  "t": "Bước 4: Quyết định các ngoại lệ của bạn"
+ },
+ "6a60183047f7": {
+  "en": "You keep a public repository and an AI agent helps you run it. It reads issues, reviews pull requests and runs the tests. One morning a stranger opens a helpful looking pull request. Your agent checks out the branch, installs its packages and runs it on your machine. Nobody asked you first.",
+  "t": "Bạn có một repository công khai và một tác nhân AI giúp bạn vận hành nó. Nó đọc issue, duyệt pull request và chạy các bài kiểm thử. Một buổi sáng, một người lạ mở một pull request trông có vẻ hữu ích. Tác nhân của bạn checkout nhánh đó, cài các gói của nó và chạy nó trên máy của bạn. Không ai hỏi bạn trước."
+ },
+ "6f0089b3a445": {
+  "en": "These files are a shorter version of the pair in my game’s repository. The script inside them was tested against a stand-in for GitHub, but the shorter files have not run on GitHub yet, so try them in a test repository first.",
+  "t": "Các tệp này là phiên bản ngắn hơn của cặp tệp trong repository trò chơi của tôi. Script bên trong chúng đã được thử với một thứ thay thế cho GitHub, nhưng các tệp ngắn hơn này chưa chạy trên GitHub, nên hãy thử chúng trong một repository thử nghiệm trước."
+ },
+ "76ff2a4c8e80": {
+  "en": "Why this matters",
+  "t": "Vì sao điều này quan trọng"
+ },
+ "834a6c0eb30c": {
+  "en": "A rule in a text file is an instruction to the agent. It is not a security boundary, and a clever enough attack may get past it. Keep the agent’s access tokens read-only where you can, keep passwords and keys away from the machine it runs on, and review the code yourself before you approve it.",
+  "t": "Một quy tắc trong tệp văn bản là một chỉ dẫn cho tác nhân. Nó không phải là ranh giới bảo mật, và một cuộc tấn công đủ khéo có thể vượt qua nó. Hãy giữ token truy cập của tác nhân ở chế độ chỉ đọc khi có thể, giữ mật khẩu và khóa tránh xa máy mà nó chạy, và tự duyệt mã trước khi bạn phê duyệt."
+ },
+ "870865da88cb": {
+  "en": "Put it first in the file your agent reads at the start of its work, such as <code>CLAUDE.md</code> or <code>AGENTS.md</code>. Change <code>your-account</code> to your GitHub name.",
+  "t": "Đặt nó ở đầu tệp mà tác nhân của bạn đọc khi bắt đầu công việc, chẳng hạn <code>CLAUDE.md</code> hoặc <code>AGENTS.md</code>. Đổi <code>your-account</code> thành tên GitHub của bạn."
+ },
+ "8d5bdfc2d31e": {
+  "en": "Open source works because strangers can help, and this rule does not turn them away. It puts a person between their code and your machine, and for most projects a few lines of text and two small workflow files are enough to start.",
+  "t": "Mã nguồn mở hoạt động được vì người lạ có thể giúp đỡ, và quy tắc này không xua họ đi. Nó đặt một con người giữa mã của họ và máy của bạn, và với hầu hết dự án, vài dòng văn bản cùng hai tệp workflow nhỏ là đủ để bắt đầu."
+ },
+ "8d6f6a2546e0": {
+  "en": "In your repository, open <strong>Issues</strong>, then <strong>Labels</strong>, and add <code>needs-owner-review</code>.",
+  "t": "Trong repository của bạn, mở <strong>Issues</strong>, rồi <strong>Labels</strong>, và thêm <code>needs-owner-review</code>."
+ },
+ "908a0769c10b": {
+  "en": "<strong>Hold back workflow runs.</strong> In your repository’s Actions settings, require approval before workflows run for outside contributors.",
+  "t": "<strong>Giữ lại các lần chạy workflow.</strong> Trong cài đặt Actions của repository, hãy yêu cầu phê duyệt trước khi workflow chạy cho những người đóng góp bên ngoài."
+ },
+ "9b9644fa2695": {
+  "en": "The second file wakes up when the first one finishes. It runs from your main branch, asks GitHub who opened the pull request, and adds the label. It never downloads the stranger’s code. Save it as <code>.github/workflows/outside-pr-label.yml</code>:",
+  "t": "Tệp thứ hai thức dậy khi tệp thứ nhất kết thúc. Nó chạy từ nhánh chính của bạn, hỏi GitHub ai đã mở pull request, và gắn nhãn. Nó không bao giờ tải mã của người lạ. Lưu nó với tên <code>.github/workflows/outside-pr-label.yml</code>:"
+ },
+ "bca816c47383": {
+  "en": "Step 1: Write the rule",
+  "t": "Bước 1: Viết quy tắc"
+ },
+ "c5861210c3a3": {
+  "en": "<strong>Label issues too.</strong> The same check works on the <code>issues</code> trigger.",
+  "t": "<strong>Gắn nhãn cả issue.</strong> Phép kiểm tra tương tự hoạt động với trigger <code>issues</code>."
+ },
+ "dbfa433939a0": {
+  "en": "I packaged the rule and its scripts as a free skill: <a href=\"https://www.agensi.io/skills/outside-contribution-guard\">Outside Contribution Guard on Agensi</a>.",
+  "t": "Tôi đã đóng gói quy tắc này và các script của nó thành một skill miễn phí: <a href=\"https://www.agensi.io/skills/outside-contribution-guard\">Outside Contribution Guard trên Agensi</a>."
+ },
+ "e8b76cc8ff7b": {
+  "en": "Step 2: Create the label",
+  "t": "Bước 2: Tạo nhãn"
+ },
+ "f41cd0dddada": {
+  "en": "The first file runs on the pull request, has no permissions, and does nothing except finish. Save it as <code>.github/workflows/outside-pr.yml</code>:",
+  "t": "Tệp thứ nhất chạy trên pull request, không có quyền nào, và không làm gì ngoài việc kết thúc. Lưu nó với tên <code>.github/workflows/outside-pr.yml</code>:"
+ }
+}

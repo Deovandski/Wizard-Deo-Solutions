@@ -1,0 +1,178 @@
+{
+ "0438b4d06c09": {
+  "en": "Many bad answers can be caught without any AI. You know what went in, so you can test what must still be true of what comes out. Ask for three answers, check each one, and show the first that passes.",
+  "t": "悪い答えの多くは、AI なしで見つけられます。何を入れたかはわかっているので、出てきたものについて、何が変わらず真でなければならないかをテストできます。答えを 3 つ求め、1 つずつチェックし、最初に合格したものを見せます。"
+ },
+ "125523c3e34e": {
+  "en": "This test replays the saved answers through your checks:",
+  "t": "このテストは、保存した答えをもう一度チェックに通します。"
+ },
+ "2da3db23ecb2": {
+  "en": "<strong>For customers:</strong> send the original text, or pass it to a person.",
+  "t": "<strong>お客さん向けなら：</strong>元の文章を送るか、人に回します。"
+ },
+ "2e36b2be4771": {
+  "en": "The answer is empty or runs on for a page.",
+  "t": "答えが空か、1 ページも続く。"
+ },
+ "2f55a4451e34": {
+  "en": "The order number or an amount is missing.",
+  "t": "注文番号か金額が抜けている。"
+ },
+ "325745f9b91e": {
+  "en": "<code>pick</code> returns <code>None</code> when every try fails. Choose what that means before it happens:",
+  "t": "すべての試行が失敗すると、<code>pick</code> は <code>None</code> を返します。それが起きる前に、その意味を決めておいてください。"
+ },
+ "329b2e412a59": {
+  "en": "The model refuses, or talks about being an AI.",
+  "t": "モデルが拒否したり、自分は AI だという話をしたりする。"
+ },
+ "3304e8fb417a": {
+  "en": "Step 5: Keep every failure as a test",
+  "t": "ステップ 5：失敗をすべてテストとして残す"
+ },
+ "34b5278acca3": {
+  "en": "Step 1: List what must never go wrong",
+  "t": "ステップ 1：決して間違えてはいけないことを並べる"
+ },
+ "3ffd36d26bdd": {
+  "en": "<strong>Rerun it when you change models.</strong> Collect a few hundred answers from the new model and compare how many pass.",
+  "t": "<strong>モデルを変えたら再実行する。</strong>新しいモデルの答えを数百件集め、合格する数を比べます。"
+ },
+ "417d59589b7f": {
+  "en": "<strong>It is written for English.</strong> Other languages need their own lists.",
+  "t": "<strong>英語向けに書かれています。</strong>ほかの言語には、それぞれのリストが必要です。"
+ },
+ "462149dafc5c": {
+  "en": "<strong>It checks facts you can name.</strong> It will not notice that the tone is rude or that the advice is wrong.",
+  "t": "<strong>チェックできるのは、名前を挙げられる事実です。</strong>口調が失礼なことや、助言が間違っていることには気づきません。"
+ },
+ "4ef2e49b9398": {
+  "en": "Step 2: Turn the list into code",
+  "t": "ステップ 2：一覧をコードにする"
+ },
+ "4ef772f89196": {
+  "en": "<strong>Count the reasons.</strong> If “lost a number” is your most common failure, tell the model in the prompt to repeat every number exactly.",
+  "t": "<strong>理由を数える。</strong>「数字が抜けた」がいちばん多い失敗なら、すべての数字を正確に繰り返すよう、プロンプトでモデルに伝えます。"
+ },
+ "56a55b61ec77": {
+  "en": "Your support team uses a small AI model to rewrite order updates in a friendlier tone. It works well for weeks. Then a customer whose order is stuck in the warehouse gets a cheerful message saying it has shipped.",
+  "t": "サポートチームが、小さな AI モデルを使って、注文状況のお知らせを親しみやすい口調に書き換えています。何週間もうまくいきます。ところがある日、注文が倉庫で止まっているお客さんに、発送済みだという明るいメッセージが届きます。"
+ },
+ "6195c25412b8": {
+  "en": "When a Small Model Goes Off Script: Checking AI Answers Before Anyone Sees Them · Blog",
+  "t": "小さなモデルが台本から外れるとき：誰かが見る前に AI の答えをチェックする · ブログ"
+ },
+ "623b52ded537": {
+  "en": "<strong>Word lists have gaps.</strong> The “yes or no” check looks for words like “not” and “never”. A sentence such as “we are still waiting to ship” can slip past it or set it off for no reason.",
+  "t": "<strong>単語リストには穴があります。</strong>「はい・いいえ」のチェックは、「not」や「never」のような単語を探します。「we are still waiting to ship」のような文は、すり抜けることも、理由なく引っかかることもあります。"
+ },
+ "659d3fa72fe2": {
+  "en": "The usual fixes",
+  "t": "よくある対策"
+ },
+ "6b63718f028c": {
+  "en": "Run it with <code>pytest</code>. It never calls the model, so it finishes in a moment and costs nothing. SoundAlike went through 18 rounds of fixes in four days this way, and its tests now replay more than 12,000 saved tries.",
+  "t": "<code>pytest</code> で実行します。モデルを一切呼び出さないので、一瞬で終わり、費用もかかりません。SoundAlike はこの方法で 4 日間に 18 回の修正を重ね、今ではテストが、保存した 12,000 件を超える試行を再生しています。"
+ },
+ "700c8e44915a": {
+  "en": "What this can’t do",
+  "t": "これでできないこと"
+ },
+ "7092e813f13d": {
+  "en": "Set a limit on time and on the number of tries as well. Before I added one, a single text once kept a model busy for 38 minutes.",
+  "t": "時間と試行回数にも制限を設けてください。私が制限を加える前は、1 つの文章がモデルを 38 分間も占有したことがありました。"
+ },
+ "789c216688b7": {
+  "en": "<strong>Option A: Improve the prompt.</strong> Do this first, because it is free. A better prompt makes bad answers less common. It can’t rule them out, and you won’t know which answer is the bad one.",
+  "t": "<strong>選択肢 A：プロンプトを改善する。</strong>無料なので、まずこれをやってください。良いプロンプトは悪い答えを減らします。しかしゼロにはできず、どの答えが悪いのかもわかりません。"
+ },
+ "7e8b1debbd71": {
+  "en": "For health, legal or money matters, have a person approve the answer, whatever the checks say.",
+  "t": "健康、法律、お金に関わることなら、チェックの結果が何であれ、人に答えを承認させてください。"
+ },
+ "81108f2c9572": {
+  "en": "<strong>Compare meanings.</strong> A small embedding model gives each text a set of numbers, and texts with similar meanings land close together. SoundAlike uses one to reject answers that drift too far from what you wrote.",
+  "t": "<strong>意味を比べる。</strong>小さな埋め込みモデルは、各文章に数字の組を与え、意味の似た文章は互いに近くなります。SoundAlike はこれを使って、書いた内容から離れすぎた答えを拒否しています。"
+ },
+ "8b9dac94b4a7": {
+  "en": "Option D: Check with code, and try again",
+  "t": "選択肢 D：コードでチェックし、やり直す"
+ },
+ "91506124469a": {
+  "en": "If you already have an AI feature and are not sure what it says when nobody is looking, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you find out.",
+  "t": "すでに AI 機能があり、誰も見ていないときに何を言っているのか自信がないなら、確かめるお手伝いを <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> がします。"
+ },
+ "96ea9bf58ed5": {
+  "en": "Save this as <code>checks.py</code>. It needs Python 3 and nothing else.",
+  "t": "これを <code>checks.py</code> という名前で保存します。必要なのは Python 3 だけです。"
+ },
+ "9d74acb6e6f4": {
+  "en": "Each check returns a reason in plain words. You will want those reasons in your logs, because they tell you what to fix in the prompt.",
+  "t": "どのチェックも、わかりやすい言葉で理由を返します。その理由は、プロンプトの何を直せばよいかを教えてくれるので、ログに残しておきたいものです。"
+ },
+ "ad9473a15bed": {
+  "en": "Small AI models drop facts and turn answers around. See how to check every answer with plain Python, retry, and save each failure as a test.",
+  "t": "小さな AI モデルは、事実を落としたり、答えを逆にしたりします。普通の Python ですべての答えをチェックし、やり直し、失敗をテストとして残す方法を紹介します。"
+ },
+ "ae40870a0b36": {
+  "en": "This article shows how to put a layer of plain code between the model and the reader. The idea comes from <a href=\"https://deovandski.github.io/HusbandOutWorld-SoundAlike/tech-specs/\">SoundAlike</a>, a page I built that rewrites your text in the voice of a character from my light novels. It runs a small model on the visitor’s own computer, so I had to assume that some of its answers would be bad.",
+  "t": "この記事では、モデルと読む人の間に、普通のコードの層を置く方法を紹介します。この考え方は、文章を私のライトノベルの登場人物の口調に書き換えるページ <a href=\"https://deovandski.github.io/HusbandOutWorld-SoundAlike/tech-specs/\">SoundAlike</a> から来ています。訪問者自身のコンピューターで小さなモデルを動かすので、悪い答えも混じるという前提で作る必要がありました。"
+ },
+ "ae6d847079c3": {
+  "en": "A number appears that was not in the original.",
+  "t": "元の文章にない数字が現れる。"
+ },
+ "ba1910b3683f": {
+  "en": "When a Small Model Goes Off Script: Checking AI Answers Before Anyone Sees Them",
+  "t": "小さなモデルが台本から外れるとき：誰かが見る前に AI の答えをチェックする"
+ },
+ "be0d94b19d09": {
+  "en": "<strong>Option B: Use a larger model.</strong> This also helps, and it costs more. Sometimes you can’t, because the text has to stay on your own hardware. Larger models make fewer mistakes, but they still make them.",
+  "t": "<strong>選択肢 B：もっと大きなモデルを使う。</strong>これも効果がありますが、費用は増えます。文章を自社のハードウェアから出せないために、使えないこともあります。大きなモデルはミスが少ないものの、それでもミスをします。"
+ },
+ "bf6eae110f9e": {
+  "en": "“Has not shipped” becomes “has shipped”.",
+  "t": "「まだ発送されていません」が「発送されました」になる。"
+ },
+ "c6c54ea4f83f": {
+  "en": "<strong>For a draft that a colleague will read:</strong> show the best try with a clear warning. SoundAlike does this, because a weak joke does no harm.",
+  "t": "<strong>同僚が読む下書きなら：</strong>いちばん良い試行を、はっきりした警告付きで見せます。SoundAlike はこの方法です。冗談がいまひとつでも害はないからです。"
+ },
+ "c77236d63aae": {
+  "en": "When a bad answer gets through, save it with its source and mark it as bad. Save good answers too, so that a stricter check does not start rejecting them.",
+  "t": "悪い答えがすり抜けたら、元の文章と一緒に保存し、悪い答えとして印を付けます。厳しくしたチェックが良い答えまで拒否し始めないように、良い答えも保存してください。"
+ },
+ "ca7a0356b148": {
+  "en": "These three answers were written by hand to show the kinds of failure. The output is:",
+  "t": "この 3 つの答えは、失敗の種類を示すために手で書いたものです。出力は次のとおりです。"
+ },
+ "cad91673bdff": {
+  "en": "The first answer reads well and contains both numbers. A person skimming a queue of messages would probably approve it. The check caught one missing “not”.",
+  "t": "1 つ目の答えは自然に読め、数字も両方入っています。たまったメッセージを流し読みしている人なら、おそらく承認するでしょう。チェックは、抜けた 1 つの「not」を見つけました。"
+ },
+ "ceec55d242a4": {
+  "en": "<strong>Option C: Ask a second model to judge the first.</strong> This is useful for questions of tone. It doubles the cost, and you now have two models that can be wrong.",
+  "t": "<strong>選択肢 C：2 つ目のモデルに 1 つ目を判定させる。</strong>口調の問題には役立ちます。費用は 2 倍になり、間違う可能性のあるモデルが 2 つになります。"
+ },
+ "d0665590399b": {
+  "en": "Step 3: Try it on real answers",
+  "t": "ステップ 3：実際の答えで試す"
+ },
+ "d1d79d12d50b": {
+  "en": "Step 4: Decide what happens when nothing passes",
+  "t": "ステップ 4：何も合格しなかったときにどうするか決める"
+ },
+ "eab40721ccba": {
+  "en": "You can’t make a language model promise anything. You can decide what reaches your customers, and most of that decision fits in forty lines of ordinary code. Begin with the mistake that would embarrass you most.",
+  "t": "言語モデルに何かを約束させることはできません。しかし、何がお客さんに届くかは自分で決められます。そして、その判断のほとんどは 40 行の普通のコードに収まります。いちばん恥ずかしい思いをするミスから始めてください。"
+ },
+ "fb9af3dd9230": {
+  "en": "Write down the mistakes that would hurt. For a rewritten order update:",
+  "t": "困ることになるミスを書き出します。書き換えた注文のお知らせなら、次のとおりです。"
+ },
+ "fce0492d30c4": {
+  "en": "Ask for three tries, throw out the bad ones with plain code, and keep every failure as a test.",
+  "t": "3 回答えさせ、悪いものは普通のコードで捨て、失敗はすべてテストとして残しましょう。"
+ }
+}

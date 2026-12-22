@@ -1,0 +1,158 @@
+{
+ "07d4023d3e30": {
+  "en": "Step 3: Keep it up to date",
+  "t": "第 3 步：保持更新"
+ },
+ "08c4581fe32c": {
+  "en": "When a Version Tag Isn't a Version: Locking Your GitHub Actions · Blog",
+  "t": "当版本标签并不等于版本：锁定你的 GitHub Actions · 博客"
+ },
+ "0cac1e7e191e": {
+  "en": "This website uses the lockfile instead. At the time of writing, my other projects still use tags.",
+  "t": "本网站用的则是锁定文件。撰写本文时，我的其他项目仍在使用标签。"
+ },
+ "298594d3d3b3": {
+  "en": "Compare that list with your privacy policy. If the policy doesn’t mention a site on the list, one of the two is wrong.",
+  "t": "把那份列表与你的隐私政策作比较。如果政策没有提到列表上的某个网站，那么两者之中必有一个是错的。"
+ },
+ "2a376695f520": {
+  "en": "<strong>It doesn’t cover everything a build downloads.</strong> A step that fetches a program with <code>curl</code> needs its own check against a known checksum.",
+  "t": "<strong>它不涵盖构建下载的所有东西。</strong>用 <code>curl</code> 获取程序的步骤，需要自己对照已知的校验和来检查。"
+ },
+ "2cafbd89e789": {
+  "en": "You need the GitHub command line tool, <code>gh</code>.",
+  "t": "你需要 GitHub 命令行工具 <code>gh</code>。"
+ },
+ "2f28f170d4e1": {
+  "en": "Your build uses an action written by someone else. The line in your workflow says <code>@v7</code>, and you reviewed that version when you added it. This morning the same line ran different code, because somebody moved the tag. Nothing in your repository changed, so there was nothing to review.",
+  "t": "你的构建用了别人写的 action。工作流里那一行写着 <code>@v7</code>，添加时你审查过那个版本。今天早上，同一行运行了不同的代码，因为有人移动了标签。你的仓库里什么都没变，所以也没有什么可审查的。"
+ },
+ "2fafd4936c13": {
+  "en": "The code in your build can change without a commit. Here is how to stop that.",
+  "t": "你构建里的代码，没有提交也可能改变。这里介绍如何阻止它。"
+ },
+ "37c98c2bf283": {
+  "en": "This was the standard advice for years, and it is still far better than a tag. It has two weak spots. Nobody can read the number, so everyone relies on the comment being right. And if that action uses other actions inside, those can still move.",
+  "t": "多年来，这一直是标准建议，而且它仍然远好于标签。它有两个弱点。没有人读得懂那个编号，所以大家都指望注释是对的。而且，如果那个 action 内部又用了其他 action，那些仍然可以被移动。"
+ },
+ "3f4b1d73c88f": {
+  "en": "If your repository can use a lockfile, choose Option C. If it can’t, choose Option B.",
+  "t": "如果你的仓库可以使用锁定文件，就选方案 C。如果不能，就选方案 B。"
+ },
+ "435888fc3775": {
+  "en": "What locking doesn’t do",
+  "t": "锁定做不到什么"
+ },
+ "5870c6a4795a": {
+  "en": "An open source Python script in my collection, <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Pin-GitHubActions\">Pin-GitHubActions</a>, looks up the commit behind each tag and writes Option B for you:",
+  "t": "我的收藏集里有一个开源 Python 脚本 <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Pin-GitHubActions\">Pin-GitHubActions</a>，它会查出每个标签背后的提交，并替你写好方案 B："
+ },
+ "5966a01b84b0": {
+  "en": "<strong>Run the outside contact check on every pull request.</strong> With a small rule file, it fails when a new site appears.",
+  "t": "<strong>在每个拉取请求上运行对外连接检查。</strong>配上一个小小的规则文件，一旦出现新网站，它就会失败。"
+ },
+ "6358a099e40d": {
+  "en": "If you want an AI agent to go through this with you, I published <a href=\"https://www.agensi.io/skills/ci-supply-chain-lockdown\">CI Supply Chain Lockdown</a>. It uses Option B, commit pinning, and also checks downloaded tools and outside contacts.",
+  "t": "如果你想让 AI 智能体陪你完成这些，我发布了 <a href=\"https://www.agensi.io/skills/ci-supply-chain-lockdown\">CI Supply Chain Lockdown</a>。它用的是方案 B，也就是固定提交，还会检查下载的工具和对外连接。"
+ },
+ "659b60c63723": {
+  "en": "<strong>Option B: Pin the commit.</strong> A full commit number can’t be moved:",
+  "t": "<strong>方案 B：固定提交。</strong>完整的提交编号是无法移动的："
+ },
+ "69b732092ef1": {
+  "en": "<strong>Option C: Use a lockfile.</strong> Since October 28, 2026, GitHub has a <a href=\"https://blog.github.com/changelog/2026-10-28-github-actions-workflow-lockfiles-are-generally-available/\">lockfile for workflows</a>. It records the exact commit of every action you use, including the ones they use themselves, and GitHub checks it on every run. GitHub’s own guide calls it <a href=\"https://docs.github.com/en/actions/reference/security/secure-use\">the strongest protection available</a>, ahead of commit pinning.",
+  "t": "<strong>方案 C：使用锁定文件。</strong>从 2026 年 10 月 28 日起，GitHub 有了<a href=\"https://blog.github.com/changelog/2026-10-28-github-actions-workflow-lockfiles-are-generally-available/\">工作流的锁定文件</a>。它记录你使用的每个 action 的确切提交，包括它们自己所用的 action，而 GitHub 会在每次运行时检查它。GitHub 自己的指南称它为<a href=\"https://docs.github.com/en/actions/reference/security/secure-use\">现有最强的保护</a>，排在固定提交之前。"
+ },
+ "6bceebba9b32": {
+  "en": "Read the whole diff before you commit. You are choosing the code that will run with access to your repository.",
+  "t": "提交之前请读完整个差异。你正在选择的，是将要拥有仓库访问权限并运行的代码。"
+ },
+ "776be1675f80": {
+  "en": "It opens a pull request for new releases and updates the lockfile with it. After you add or remove an action yourself, run <code>gh actions-lock</code> again.",
+  "t": "有新版本时，它会打开一个拉取请求，并同时更新锁定文件。当你自己添加或移除了 action，请再次运行 <code>gh actions-lock</code>。"
+ },
+ "7dc491debaa4": {
+  "en": "This is not a theory. In March 2025, attackers moved the version tags of a popular action, <code>tj-actions/changed-files</code>, to code that <a href=\"https://socket.dev/blog/github-actions-supply-chain-attack-puts-thousands-of-projects-at-risk\">printed secrets into the build logs</a>. More than 23,000 repositories were using it at the time.",
+  "t": "这不是纸上谈兵。2025 年 3 月，攻击者把一个热门 action <code>tj-actions/changed-files</code> 的版本标签移到了<a href=\"https://socket.dev/blog/github-actions-supply-chain-attack-puts-thousands-of-projects-at-risk\">会把机密信息打印到构建日志里</a>的代码上。当时有 23,000 多个仓库在使用它。"
+ },
+ "878ee7eeaaf5": {
+  "en": "Locked code doesn’t fix its own bugs. Turn on Dependabot for actions in <code>.github/dependabot.yml</code>:",
+  "t": "锁定的代码不会自己修复 Bug。在 <code>.github/dependabot.yml</code> 里为 action 启用 Dependabot："
+ },
+ "8c7d9e8c6804": {
+  "en": "Step 2: Create the lockfile",
+  "t": "第 2 步：创建锁定文件"
+ },
+ "93409236d191": {
+  "en": "<strong>It doesn’t make the code safe.</strong> You lock whatever is there today. If it is already bad, you have locked that in.",
+  "t": "<strong>它不会让代码变得安全。</strong>你锁定的是今天在那里的东西。如果它已经是坏的，你就把坏的锁进去了。"
+ },
+ "95bd63c8cfd2": {
+  "en": "<strong>Use fewer actions.</strong> Every action you replace with two lines of shell is one you no longer have to watch.",
+  "t": "<strong>少用 action。</strong>每用两行 shell 换掉一个 action，你就少了一个需要盯着的。"
+ },
+ "95c2a3bad844": {
+  "en": "This article shows how to fix the exact code your workflows run, and how to find every other outside site your project talks to.",
+  "t": "本文介绍如何固定你的工作流所运行的确切代码，以及如何找出你的项目与之通信的其他每一个外部网站。"
+ },
+ "a0a22a60d021": {
+  "en": "My fishing game is pinned this way, and its build runs the check. It reports:",
+  "t": "我的钓鱼游戏就是这样固定的，它的构建会运行这项检查。它的报告是："
+ },
+ "a5c28048455b": {
+  "en": "These steps follow <a href=\"https://docs.github.com/en/actions/how-tos/secure-your-work/lock-workflow-dependencies\">GitHub’s guide</a>. This website is locked this way, and you can read <a href=\"https://github.com/Deovandski/Wizard-Deo-Solutions/blob/main/.github/workflows/actions.lock\">its lockfile</a>.",
+  "t": "这些步骤遵循 <a href=\"https://docs.github.com/en/actions/how-tos/secure-your-work/lock-workflow-dependencies\">GitHub 的指南</a>。本网站就是这样锁定的，你可以阅读<a href=\"https://github.com/Deovandski/Wizard-Deo-Solutions/blob/main/.github/workflows/actions.lock\">它的锁定文件</a>。"
+ },
+ "a84529895fdb": {
+  "en": "You review the code that your team writes. The code that builds and publishes it deserves the same. Locking it takes a few minutes and turns a silent change into a pull request that someone can read.",
+  "t": "你会审查团队编写的代码。负责构建和发布它的代码，也值得同样对待。锁定只需几分钟，就能把悄无声息的改变变成有人能读到的拉取请求。"
+ },
+ "ac22eb6b1054": {
+  "en": "This writes <code>.github/workflows/actions.lock</code>. It also changes your workflow files to name the exact release, so <code>@v7</code> can become <code>@v7.0.1</code>. An entry looks like this in GitHub’s documentation:",
+  "t": "这会写出 <code>.github/workflows/actions.lock</code>。它还会修改你的工作流文件，写明确切的发布版本，所以 <code>@v7</code> 可能变成 <code>@v7.0.1</code>。在 GitHub 的文档里，一条记录是这样的："
+ },
+ "bb800b002214": {
+  "en": "Your workflows are only half of it",
+  "t": "工作流只是其中一半"
+ },
+ "bc0a0b427b7d": {
+  "en": "Another script in the same collection, <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Find-OutboundContacts\">Find-OutboundContacts</a>, reads your source files and lists those places:",
+  "t": "同一个收藏集里的另一个脚本 <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Find-OutboundContacts\">Find-OutboundContacts</a> 会读取你的源文件，并列出这些地方："
+ },
+ "bf3a42db9a73": {
+  "en": "Lock the versions you want to keep, so update old actions first. Then, in your repository:",
+  "t": "锁定的应该是你想保留的版本，所以先更新旧的 action。然后，在你的仓库里："
+ },
+ "c3a6aa345960": {
+  "en": "Step 1: Install the extension",
+  "t": "第 1 步：安装扩展"
+ },
+ "d4952ab723b8": {
+  "en": "<strong>Option A: Trust the tag.</strong> <code>actions/checkout@v7</code> is easy to read and gets fixes by itself. It is also a pointer that its owner, or whoever takes over the owner’s account, can move at any time.",
+  "t": "<strong>方案 A：相信标签。</strong><code>actions/checkout@v7</code> 很容易读，还能自动获得修复。但它也只是一个指针，它的所有者，或者任何接管了所有者账号的人，随时都能移动它。"
+ },
+ "ddecd6c15659": {
+  "en": "<strong>Require it.</strong> GitHub has a policy that refuses to run workflows that are not in the lockfile. Start with one repository.",
+  "t": "<strong>把它设为必需。</strong>GitHub 有一项策略，会拒绝运行不在锁定文件里的工作流。先从一个仓库开始。"
+ },
+ "de8a3798c31a": {
+  "en": "If you can’t use a lockfile",
+  "t": "如果你不能使用锁定文件"
+ },
+ "e237fb9d0b72": {
+  "en": "<strong>It doesn’t limit what an action may do.</strong> Give each workflow the smallest <code>permissions</code> it needs.",
+  "t": "<strong>它不会限制 action 能做什么。</strong>给每个工作流它所需的最小 <code>permissions</code>。"
+ },
+ "e8ddbf2f2555": {
+  "en": "Setting up the lockfile",
+  "t": "设置锁定文件"
+ },
+ "f55c59ae1c7d": {
+  "en": "For a small test page, it printed this:",
+  "t": "对于一个小测试页面，它打印出："
+ },
+ "f9ac693be808": {
+  "en": "Your website may load code from outside as well. A font, a script or a counter from another company can change just like a tag can.",
+  "t": "你的网站可能也会从外部加载代码。来自另一家公司的字体、脚本或计数器，和标签一样可能改变。"
+ }
+}

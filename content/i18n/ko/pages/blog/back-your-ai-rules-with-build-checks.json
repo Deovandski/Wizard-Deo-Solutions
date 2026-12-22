@@ -1,0 +1,146 @@
+{
+ "095acd7ea3d2": {
+  "en": "Then fix the value and run it again:",
+  "t": "그런 다음 값을 고치고 다시 실행합니다."
+ },
+ "1124f9fd08e0": {
+  "en": "Option C: Let the build check it",
+  "t": "옵션 C: 빌드가 검사하게 한다"
+ },
+ "14d7539a664e": {
+  "en": "Step 5: Break it on purpose",
+  "t": "5단계: 일부러 깨뜨려 보기"
+ },
+ "1d85ae8997af": {
+  "en": "The exception matters. Without one, somebody will switch the whole check off the first time a real exception comes up.",
+  "t": "예외가 중요합니다. 예외가 없으면 진짜 예외가 처음 생겼을 때 누군가 검사 전체를 꺼 버립니다."
+ },
+ "1ef8b454ca6f": {
+  "en": "<strong>Warn first.</strong> For an old project with hundreds of problems, print a warning at first, fix them in batches, and only then make it fail.",
+  "t": "<strong>먼저 경고만 하세요.</strong> 문제가 수백 개 있는 오래된 프로젝트라면 처음에는 경고만 출력하고, 조금씩 나눠 고친 다음에 실패하도록 바꾸세요."
+ },
+ "20f0b8334ded": {
+  "en": "You wrote the rules down. Your AI assistant reads them at the start of every task. Three weeks later you open your own website and find four different text sizes for the same kind of paragraph, because one rule out of two hundred was missed on a busy day.",
+  "t": "규칙을 글로 적어 두었습니다. AI 도우미는 작업을 시작할 때마다 그 규칙을 읽습니다. 3주 뒤 내 웹사이트를 열어 보니 같은 종류의 단락에 글자 크기가 네 가지나 있습니다. 바쁜 날, 규칙 이백 개 중 하나를 놓쳤기 때문입니다."
+ },
+ "297ca3e16d52": {
+  "en": "In <code>package.json</code>, a script named <code>prebuild</code> runs by itself every time you run <code>npm run build</code>:",
+  "t": "<code>package.json</code>에 <code>prebuild</code>라는 이름의 스크립트를 넣으면 <code>npm run build</code>를 실행할 때마다 저절로 실행됩니다."
+ },
+ "311bea620e1e": {
+  "en": "I still write rules down, because the reason behind a rule can’t be put in a script. For the few that keep getting broken, a small check does what a stronger sentence can’t. Every time you correct your AI for the same thing twice, ask whether the build could have done it.",
+  "t": "저는 지금도 규칙을 글로 적습니다. 규칙 뒤에 있는 이유는 스크립트에 담을 수 없기 때문입니다. 하지만 자꾸 깨지는 몇 가지에는 작은 검사가 더 강한 문장이 못 하는 일을 해냅니다. AI에게 같은 것을 두 번 지적할 때마다, 빌드가 대신할 수 있었는지 스스로 물어보세요."
+ },
+ "3f5e1976959a": {
+  "en": "A build check is a small script that looks for the broken rule and stops with an error. It never gets tired, and it reads every file every time. It also tells the AI exactly what to fix, so the AI usually repairs its own mistake before you see it.",
+  "t": "빌드 검사는 깨진 규칙을 찾아 오류를 내고 멈추는 작은 스크립트입니다. 지치지 않고, 매번 모든 파일을 읽습니다. 무엇을 고쳐야 하는지도 AI에게 정확히 알려 주기 때문에, 대개 내가 보기도 전에 AI가 자기 실수를 고칩니다."
+ },
+ "4be24916edfb": {
+  "en": "When Your AI Ignores the Rules: Backing CLAUDE.md with Build Checks · Blog",
+  "t": "AI가 규칙을 무시할 때: 빌드 검사로 CLAUDE.md 뒷받침하기 · 블로그"
+ },
+ "4f4c88458f94": {
+  "en": "This is a simpler version of the script on my site, which only looks at certain kinds of text. Save it as <code>scripts/check-text-sizes.mjs</code>. It needs Node.js 20 or later and nothing else.",
+  "t": "제 사이트에 있는 스크립트를 단순하게 줄인 버전입니다. 원래 것은 특정한 종류의 텍스트만 살펴봅니다. <code>scripts/check-text-sizes.mjs</code>로 저장하세요. Node.js 20 이상만 있으면 되고 다른 것은 필요 없습니다."
+ },
+ "596089e0bab2": {
+  "en": "A rule in a document is a request. A failed build is a rule.",
+  "t": "문서에 적은 규칙은 부탁입니다. 실패한 빌드가 규칙입니다."
+ },
+ "5ab74f20df8b": {
+  "en": "Step 4: Run it before every build",
+  "t": "4단계: 빌드할 때마다 먼저 실행하기"
+ },
+ "64e2b9281b9f": {
+  "en": "<strong>Option B: Review every change by hand.</strong> You should review what matters. A person reading their tenth change of the day will not notice that a font size is 19 pixels instead of 17, and that is a poor use of the person anyway.",
+  "t": "<strong>옵션 B: 모든 변경을 직접 검토한다.</strong> 중요한 것은 검토해야 합니다. 하지만 그날 열 번째 변경을 읽는 사람은 글자 크기가 17픽셀이 아니라 19픽셀이라는 걸 알아채지 못하고, 애초에 그런 일에 사람을 쓰는 것도 낭비입니다."
+ },
+ "6c33d8c42a53": {
+  "en": "<strong>Remove checks too.</strong> If a check only ever finds false alarms, delete it. People and agents both learn to ignore noise.",
+  "t": "<strong>검사를 없애기도 하세요.</strong> 잘못된 경보만 내는 검사라면 삭제하세요. 사람도 에이전트도 소음은 무시하는 법을 배웁니다."
+ },
+ "799038130d35": {
+  "en": "Not every rule can be checked. “Write clearly” can’t. These can:",
+  "t": "모든 규칙을 검사할 수 있는 것은 아닙니다. “명확하게 쓰기”는 검사할 수 없습니다. 다음은 검사할 수 있습니다."
+ },
+ "838bb9030431": {
+  "en": "Step 3: Write the check",
+  "t": "3단계: 검사 작성하기"
+ },
+ "8623a6eee559": {
+  "en": "When Your AI Ignores the Rules: Backing CLAUDE.md with Build Checks",
+  "t": "AI가 규칙을 무시할 때: 빌드 검사로 CLAUDE.md 뒷받침하기"
+ },
+ "875f3843f75d": {
+  "en": "This article shows how to turn a written rule into a check that stops the build. The examples come from <a href=\"https://github.com/Deovandski/Deovandski\">deovandski.com</a>, my personal website, where Claude does most of the coding.",
+  "t": "이 글에서는 글로 쓴 규칙을 빌드를 멈추는 검사로 바꾸는 방법을 소개합니다. 예시는 제 개인 웹사이트 <a href=\"https://github.com/Deovandski/Deovandski\">deovandski.com</a>에서 가져왔고, 이 사이트의 코딩은 대부분 Claude가 합니다."
+ },
+ "88788bec06d6": {
+  "en": "Two places that must agree, such as a link that must have a link back.",
+  "t": "되돌아오는 링크가 있어야 하는 링크처럼 서로 일치해야 하는 두 곳."
+ },
+ "957069fa7a4c": {
+  "en": "AI coding agents miss written rules. See how to pick the rules worth enforcing, turn one into a small script, and stop the build when it is broken.",
+  "t": "AI 코딩 에이전트는 글로 쓴 규칙을 놓치곤 합니다. 강제할 만한 규칙을 고르고, 하나를 작은 스크립트로 바꾸고, 규칙이 깨지면 빌드를 멈추는 방법을 알아보세요."
+ },
+ "9fe001181cab": {
+  "en": "Start with a rule that has already been broken once. On my site, the opening text of one page came out bigger than the same text on the others. I asked for a rule to stop that from happening again. The rule and its check went in together.",
+  "t": "이미 한 번 깨진 적이 있는 규칙부터 시작하세요. 제 사이트에서는 한 페이지의 첫 문단이 다른 페이지의 같은 문단보다 크게 나왔습니다. 저는 그런 일이 다시 생기지 않도록 규칙을 만들어 달라고 했습니다. 규칙과 검사가 함께 들어갔습니다."
+ },
+ "a6ba53243b28": {
+  "en": "If you have a project whose rules exist only in your head, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you write them down and enforce the ones that matter.",
+  "t": "규칙이 머릿속에만 있는 프로젝트가 있다면, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a>가 규칙을 글로 옮기고 중요한 것을 강제하도록 도와드릴 수 있습니다."
+ },
+ "b02130239963": {
+  "en": "Something that must exist, such as a description on every page.",
+  "t": "모든 페이지의 설명처럼 반드시 있어야 하는 것."
+ },
+ "b4261de9630c": {
+  "en": "Keep the written rule short, and name the script that checks it:",
+  "t": "글로 쓰는 규칙은 짧게 하고, 그 규칙을 검사하는 스크립트의 이름을 적으세요."
+ },
+ "ba20c9cf0168": {
+  "en": "Three things make a check useful: it names the file and line, it says what to do instead, and it points to the written rule. An AI agent that reads this message has everything it needs to fix the problem.",
+  "t": "검사를 쓸모 있게 만드는 것은 세 가지입니다. 파일과 줄을 짚어 주고, 대신 무엇을 해야 하는지 말해 주고, 글로 쓴 규칙을 가리킵니다. 이 메시지를 읽은 AI 에이전트는 문제를 고치는 데 필요한 것을 모두 갖게 됩니다."
+ },
+ "bf850787ee66": {
+  "en": "If your site is built by GitHub Actions, it now runs there too, because the workflow uses the same command.",
+  "t": "GitHub Actions로 사이트를 빌드한다면 이제 거기서도 실행됩니다. 워크플로가 같은 명령을 쓰기 때문입니다."
+ },
+ "c54db224544e": {
+  "en": "Step 1: Pick the right rules",
+  "t": "1단계: 알맞은 규칙 고르기"
+ },
+ "cdf924eac2a6": {
+  "en": "<strong>Run it sooner.</strong> Many coding agents can run a script right after they edit a file, so the mistake is caught within seconds.",
+  "t": "<strong>더 일찍 실행하세요.</strong> 많은 코딩 에이전트는 파일을 편집한 직후에 스크립트를 실행할 수 있어서, 실수를 몇 초 안에 잡아냅니다."
+ },
+ "d65003b08890": {
+  "en": "<strong>Option A: Write the rule more firmly.</strong> Capital letters and “never” help a little. They also make the file longer, and a longer file gives every other rule less attention.",
+  "t": "<strong>옵션 A: 규칙을 더 강하게 쓴다.</strong> 대문자와 “절대”라는 말은 조금 도움이 됩니다. 하지만 파일이 길어지고, 파일이 길어질수록 다른 모든 규칙이 받는 주의는 줄어듭니다."
+ },
+ "d9704ccd12fd": {
+  "en": "A second example",
+  "t": "두 번째 예시"
+ },
+ "e8cb5aace488": {
+  "en": "Step 2: Write the rule in one place",
+  "t": "2단계: 규칙을 한 곳에 쓰기"
+ },
+ "f15cb90ef793": {
+  "en": "A value that must come from a fixed list, such as a text size or a colour.",
+  "t": "글자 크기나 색처럼 정해진 목록에서 골라야 하는 값."
+ },
+ "f71f30a9e7a1": {
+  "en": "Something that must never appear, such as a password or a direct download link.",
+  "t": "비밀번호나 직접 다운로드 링크처럼 절대 있으면 안 되는 것."
+ },
+ "f8992282b9fc": {
+  "en": "A check that has never failed may not work at all. Add a bad value, run the build, and read the message:",
+  "t": "한 번도 실패한 적이 없는 검사는 아예 작동하지 않는 것일 수도 있습니다. 잘못된 값을 넣고 빌드를 실행해 메시지를 읽어 보세요."
+ },
+ "ff1c540d77dd": {
+  "en": "My site has many tabs that link to each other, and I wanted every link to go both ways. As a written rule, that is easy to forget, because the missing half is on a page you are not looking at. The build now reads the list of links and stops when one has no link back. When the AI adds one side, the build asks for the other.",
+  "t": "제 사이트에는 서로 연결된 탭이 많고, 저는 모든 링크가 양방향이기를 바랐습니다. 글로만 쓴 규칙이라면 잊기 쉽습니다. 빠진 반쪽은 지금 보고 있지 않은 페이지에 있기 때문입니다. 이제는 빌드가 링크 목록을 읽고, 되돌아오는 링크가 없는 것이 있으면 멈춥니다. AI가 한쪽을 추가하면 빌드가 다른 쪽을 요구합니다."
+ }
+}

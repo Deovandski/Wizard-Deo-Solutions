@@ -1,0 +1,138 @@
+{
+ "03c519026290": {
+  "en": "Save this as <code>count-versions.mjs</code>. It needs Node 18 or newer and Git, and it reads your repository without changing it. Change <code>CODE</code> to the kinds of files that you write yourself.",
+  "t": "Lưu phần này với tên <code>count-versions.mjs</code>. Nó cần Node 18 trở lên và Git, và nó đọc repository của bạn mà không thay đổi gì. Đổi <code>CODE</code> thành những loại tệp mà bạn tự viết."
+ },
+ "08aea28a21c8": {
+  "en": "Step 1: Write down your versions",
+  "t": "Bước 1: Ghi lại các phiên bản của bạn"
+ },
+ "0cb061192510": {
+  "en": "Dates would be easier to write. Commits are exact, and nobody has to ask what “early December” included.",
+  "t": "Viết ngày tháng thì dễ hơn. Nhưng commit thì chính xác, và không ai phải hỏi “đầu tháng 12” bao gồm những gì."
+ },
+ "1a8bc19253f5": {
+  "en": "Turn your Git history into a public page with the dates, changes and size of each version, using two short scripts and one file you write yourself.",
+  "t": "Biến lịch sử Git của bạn thành một trang công khai với ngày tháng, thay đổi và kích thước của từng phiên bản, bằng hai script ngắn và một tệp do bạn tự viết."
+ },
+ "1b2be77f3216": {
+  "en": "Your client asks what happened in the last three months. You know that it was a lot. You open the list of changes, and it says “fix”, “fix again” and “update packages”. The work is all there, and none of it is visible.",
+  "t": "Khách hàng của bạn hỏi ba tháng qua đã làm được gì. Bạn biết là rất nhiều. Bạn mở danh sách thay đổi, và nó ghi “fix”, “fix again” và “update packages”. Công việc nằm cả ở đó, mà chẳng thấy được chút nào."
+ },
+ "278cb1e562ec": {
+  "en": "What the numbers don’t say",
+  "t": "Những gì con số không nói"
+ },
+ "3d247d67f095": {
+  "en": "Use the same numbers in your monthly report to a client, so both come from one place.",
+  "t": "Dùng cùng những con số đó trong báo cáo hằng tháng cho khách hàng, để cả hai lấy từ một nơi."
+ },
+ "41d161e7e1a9": {
+  "en": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Get-GitHistoryStats\">Get-GitHistoryStats</a> is a longer version of the first script. It also counts issues from GitHub and lists in data files.",
+  "t": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Get-GitHistoryStats\">Get-GitHistoryStats</a> là phiên bản dài hơn của script thứ nhất. Nó còn đếm các issue từ GitHub và các danh sách trong tệp dữ liệu."
+ },
+ "430d38777f68": {
+  "en": "Save this as <code>history-page.mjs</code>:",
+  "t": "Lưu phần này với tên <code>history-page.mjs</code>:"
+ },
+ "479d8a6c1713": {
+  "en": "Count what your users care about, such as reports, languages or supported devices. If they are in a data file, Git can read that file at every version.",
+  "t": "Đếm những gì người dùng của bạn quan tâm, chẳng hạn báo cáo, ngôn ngữ hoặc thiết bị được hỗ trợ. Nếu chúng nằm trong một tệp dữ liệu, Git có thể đọc tệp đó ở mọi phiên bản."
+ },
+ "4a84208a2d80": {
+  "en": "Run both scripts before each deploy, and the numbers of the current version stay up to date.",
+  "t": "Chạy cả hai script trước mỗi lần triển khai, và số liệu của phiên bản hiện tại sẽ luôn được cập nhật."
+ },
+ "6638a6d286d0": {
+  "en": "With the four versions of my game, it gives this:",
+  "t": "Với bốn phiên bản trò chơi của tôi, nó cho ra kết quả này:"
+ },
+ "67432fd18e5a": {
+  "en": "<strong>Commits aren’t effort.</strong> With AI agents, a day can have a hundred of them. My game’s counts are high for that reason, and <a href=\"../write-an-honest-ai-disclosure/\">the disclosure</a> says who wrote the code.",
+  "t": "<strong>Số commit không phải là công sức.</strong> Với tác nhân AI, một ngày có thể có cả trăm commit. Số liệu trò chơi của tôi cao vì lý do đó, và <a href=\"../write-an-honest-ai-disclosure/\">trang công bố</a> cho biết ai đã viết mã."
+ },
+ "6c3c09e4f121": {
+  "en": "Create <code>versions.json</code> with the first and last commit of each version. The current one has no end yet.",
+  "t": "Tạo <code>versions.json</code> với commit đầu tiên và cuối cùng của mỗi phiên bản. Phiên bản hiện tại chưa có điểm kết thúc."
+ },
+ "74cb69911bb7": {
+  "en": "When Progress Is Hard to Show: Building a History Page from Git · Blog",
+  "t": "Khi tiến độ khó thể hiện: Tạo trang lịch sử từ Git · Blog"
+ },
+ "860d17e427aa": {
+  "en": "When Progress Is Hard to Show: Building a History Page from Git",
+  "t": "Khi tiến độ khó thể hiện: Tạo trang lịch sử từ Git"
+ },
+ "8932242df497": {
+  "en": "<strong>Option B: Generate a changelog from commits.</strong> It never forgets. It also publishes every “fix again”, and few clients want to read that.",
+  "t": "<strong>Phương án B: Sinh changelog từ các commit.</strong> Nó không bao giờ quên. Nó cũng công bố mọi “fix again”, và ít khách hàng muốn đọc thứ đó."
+ },
+ "8fdcf7e77278": {
+  "en": "Two decisions are worth a second look:",
+  "t": "Có hai quyết định đáng xem kỹ hơn:"
+ },
+ "94845bc34bae": {
+  "en": "<strong>Option A: Write a changelog by hand.</strong> It has the best sentences, and it is the first thing to be skipped in a busy week.",
+  "t": "<strong>Phương án A: Tự viết changelog.</strong> Nó có những câu văn hay nhất, và là thứ đầu tiên bị bỏ qua trong một tuần bận rộn."
+ },
+ "985add1f899e": {
+  "en": "People forget what a project looked like at the start, and the people who built it forget first. The history is already in your repository. It needs one honest sentence for each version, and someone to count.",
+  "t": "Người ta quên mất một dự án trông thế nào lúc ban đầu, và chính những người xây dựng nó lại quên trước tiên. Lịch sử đã nằm sẵn trong repository của bạn. Nó cần một câu trung thực cho mỗi phiên bản, và một ai đó để đếm."
+ },
+ "a62f5e5ae700": {
+  "en": "If you need to show a client or an owner where the time went, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you build that view from what you already have.",
+  "t": "Nếu bạn cần cho khách hàng hoặc chủ doanh nghiệp thấy thời gian đã đi đâu, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> có thể giúp bạn dựng góc nhìn đó từ những gì bạn đã có."
+ },
+ "ae02a2726ed7": {
+  "en": "Step 2: Count",
+  "t": "Bước 2: Đếm"
+ },
+ "aea565bb4147": {
+  "en": "<strong>A finished version keeps its numbers.</strong> The script skips a version that has an end and has been counted. Your page doesn’t change its story when you later clean up the repository.",
+  "t": "<strong>Phiên bản đã hoàn thành giữ nguyên số liệu.</strong> Script bỏ qua phiên bản đã có điểm kết thúc và đã được đếm. Trang của bạn không đổi câu chuyện khi về sau bạn dọn dẹp repository."
+ },
+ "af37b3ffac5a": {
+  "en": "<strong>It counts merged pull requests by their title.</strong> Git has no such number. The script looks for the titles that GitHub writes, and a team that renames them will get a zero.",
+  "t": "<strong>Nó đếm các pull request đã merge theo tiêu đề.</strong> Git không có con số như vậy. Script tìm những tiêu đề do GitHub viết, và một nhóm hay đổi tên chúng sẽ nhận về số không."
+ },
+ "b8e1b97cfd66": {
+  "en": "Let the project count its own work, and keep the numbers of finished versions as they were.",
+  "t": "Để dự án tự đếm công việc của mình, và giữ nguyên số liệu của các phiên bản đã hoàn thành."
+ },
+ "bdd34c7cc2e3": {
+  "en": "<strong>Lines of code aren’t progress.</strong> A good cleanup makes the number smaller. I show it because it gives a feeling for size, next to numbers that mean more to a player, such as how many kinds of fish there are.",
+  "t": "<strong>Số dòng mã không phải là tiến triển.</strong> Một lần dọn dẹp tốt làm con số nhỏ đi. Tôi hiển thị nó vì nó cho cảm giác về quy mô, bên cạnh những con số có ý nghĩa hơn với người chơi, chẳng hạn có bao nhiêu loại cá."
+ },
+ "cfab279b7712": {
+  "en": "<strong>Option C: Your words, counted numbers.</strong> You write one sentence for each version. A script adds the dates, the merged changes and the size.",
+  "t": "<strong>Phương án C: Lời của bạn, số liệu được đếm.</strong> Bạn viết một câu cho mỗi phiên bản. Script thêm ngày tháng, các thay đổi đã merge và kích thước."
+ },
+ "d303a733490a": {
+  "en": "Step 4: Add a picture of each version",
+  "t": "Bước 4: Thêm ảnh của mỗi phiên bản"
+ },
+ "d6531ed920a1": {
+  "en": "This article shows how to build a history page that counts the work from your Git repository, and adds the one thing that Git can’t know: what each version meant.",
+  "t": "Bài viết này hướng dẫn cách tạo một trang lịch sử đếm công việc từ repository Git của bạn, và thêm vào thứ duy nhất mà Git không thể biết: mỗi phiên bản có ý nghĩa gì."
+ },
+ "ea724f7ca196": {
+  "en": "Numbers convince people who already care. A screenshot shows the progress to everyone else. Take them when a version ends, because it is much harder later. For my game, a script goes back to an old commit, starts the game as it was then and takes the pictures again.",
+  "t": "Con số thuyết phục được những người vốn đã quan tâm. Ảnh chụp màn hình cho mọi người khác thấy tiến triển. Hãy chụp khi một phiên bản kết thúc, vì về sau sẽ khó hơn nhiều. Với trò chơi của tôi, một script quay về commit cũ, khởi động trò chơi đúng như lúc đó và chụp lại ảnh."
+ },
+ "eb9b28ee0c71": {
+  "en": "My fishing game has <a href=\"https://deovandski.github.io/Sinoi-the-fisherman/history.html\">such a page</a>. The reason was simple: “This is history in the making so I want to preserve the progress.” Each version has its numbers, what a player could do in it, and screenshots.",
+  "t": "Trò chơi câu cá của tôi có <a href=\"https://deovandski.github.io/Sinoi-the-fisherman/history.html\">một trang như vậy</a>. Lý do rất đơn giản: “Đây là lịch sử đang được viết nên, vì vậy tôi muốn lưu giữ tiến trình.” Mỗi phiên bản có số liệu của nó, những gì người chơi làm được trong đó, và ảnh chụp màn hình."
+ },
+ "f841d55c2c6c": {
+  "en": "<strong>It refuses to count half a history.</strong> Build services often download only the newest commit, and every number would be wrong without any error. In GitHub Actions, set <code>fetch-depth: 0</code> on the checkout step.",
+  "t": "<strong>Nó từ chối đếm một nửa lịch sử.</strong> Các dịch vụ build thường chỉ tải về commit mới nhất, và mọi con số sẽ sai mà không báo lỗi gì. Trong GitHub Actions, đặt <code>fetch-depth: 0</code> ở bước checkout."
+ },
+ "fc98c938b39a": {
+  "en": "<strong>It publishes your pace.</strong> Think about whether clients should see a quiet month before you make the page public.",
+  "t": "<strong>Nó công khai nhịp độ của bạn.</strong> Hãy cân nhắc xem khách hàng có nên thấy một tháng yên ắng không trước khi công khai trang này."
+ },
+ "fcf45be56fd5": {
+  "en": "Step 3: Write the page",
+  "t": "Bước 3: Viết trang"
+ }
+}

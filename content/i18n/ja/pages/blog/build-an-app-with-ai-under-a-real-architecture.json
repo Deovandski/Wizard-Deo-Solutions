@@ -1,0 +1,162 @@
+{
+ "0048faff2509": {
+  "en": "Even with all of this, <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/636\">a full review</a> on December 12 led to changes in 41 files, and all the tests had passed before it. Claude did the reading, and I decided what to fix. These questions work on any app:",
+  "t": "ここまでやっても、12 月 12 日の<a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/636\">全体レビュー</a>では 41 個のファイルが変更されました。その前に、テストはすべて通っていたのにです。読んだのは Claude で、何を直すかを決めたのは私です。次の質問は、どんなアプリにも使えます。"
+ },
+ "01c685277170": {
+  "en": "Step 5: Lock what is finished",
+  "t": "ステップ 5：完成したものをロックする"
+ },
+ "04f2d186bc21": {
+  "en": "The AI has read about games. I have played them for thousands of hours, and that is where the specs come from. When I <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/45\">asked for fishing rods</a>, I set out why they exist: not every rod can land every fish, better rods lower the difficulty, and gear takes up space in the backpack. The project also <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/blob/main/docs/white-paper/12-inspired-by.md\">credits its sources</a>, such as DREDGE and Stardew Valley, with what was taken from each.",
+  "t": "AI はゲームについて読んだことがあります。私は何千時間も遊んできました。仕様はそこから生まれます。<a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/45\">釣り竿を頼んだ</a>とき、私は竿が存在する理由を書きました。すべての竿がすべての魚を釣り上げられるわけではないこと、良い竿は難易度を下げること、道具はバックパックの場所を取ること。プロジェクトは DREDGE や Stardew Valley などの<a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/blob/main/docs/white-paper/12-inspired-by.md\">参考元も明記</a>し、それぞれから何を取り入れたかを示しています。"
+ },
+ "1050dcd80805": {
+  "en": "This article shows how I direct AI on Sinoi the Fisherman, an open source fishing game. Claude writes the code, and the project <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/blob/main/AI-DISCLOSURE.md\">says so openly</a>. I am the architect. Each step below links to the public record and gives you something to use on your own app.",
+  "t": "この記事では、オープンソースの釣りゲーム Sinoi the Fisherman で、私が AI をどう指揮しているかを紹介します。コードは Claude が書き、プロジェクトは<a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/blob/main/AI-DISCLOSURE.md\">そのことを公に述べています</a>。私はアーキテクトです。以下の各ステップには公開記録へのリンクがあり、自分のアプリで使えるものも付けています。"
+ },
+ "13df28043eeb": {
+  "en": "Step 6: Ask the hard questions",
+  "t": "ステップ 6：難しい質問をする"
+ },
+ "1fb6cd34550e": {
+  "en": "The fix for the first one is worth copying. The game uses Godot’s own language, so here is the same idea in Python:",
+  "t": "1 つ目の修正はまねする価値があります。ゲームは Godot 独自の言語を使っているので、同じ考え方を Python で示します。"
+ },
+ "2196f3757fec": {
+  "en": "Start yours with a few lines like these:",
+  "t": "自分のルールは、次のような数行から始めてください。"
+ },
+ "25260ebac2aa": {
+  "en": "The “why” matters most. It stops the AI from proposing the same thing next month.",
+  "t": "いちばん大切なのは「なぜ」です。それがあれば、AI が来月同じことを提案するのを止められます。"
+ },
+ "2b2f5de2966a": {
+  "en": "AI wrote the code for my game. Here is the human work around it, with links so you can check.",
+  "t": "私のゲームのコードは AI が書きました。その周りにある人の仕事を、確認できるリンク付きで紹介します。"
+ },
+ "36b56e2addde": {
+  "en": "<strong>What are the tests hiding?</strong> A test could log an error and still pass.",
+  "t": "<strong>テストが隠しているものは何か。</strong>テストは、エラーをログに出しながらも合格することがありました。"
+ },
+ "47438489db6a": {
+  "en": "<strong>What does it accept without checking?</strong> An imported file was read before anyone looked at its size.",
+  "t": "<strong>チェックせずに受け入れているものは何か。</strong>インポートしたファイルは、サイズを確かめる前に読み込まれていました。"
+ },
+ "5cd6c25708bc": {
+  "en": "<strong>Option A: Prompt and accept.</strong> You ask, it builds, you click around and ask for the next thing. This is fine for a prototype. Every decision you did not make was made for you, and nobody wrote it down.",
+  "t": "<strong>選択肢 A：頼んで受け入れる。</strong>頼めば AI が作り、クリックして回り、次のものを頼みます。プロトタイプならこれで構いません。自分が下さなかった決定はすべて、代わりに下されていて、誰もそれを書き留めていません。"
+ },
+ "5e113c596b0b": {
+  "en": "Tests can tell you that a mini-game works. They can’t tell you that it is boring. On December 3 I played the new ones and sent back <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/177\">one round of changes</a>, then <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/180\">another twelve</a> that evening. Five were removed after playtests. One of them was “<a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/383\">more frustrating than fun</a>”.",
+  "t": "ミニゲームが動くことは、テストでわかります。退屈であることは、テストではわかりません。12 月 3 日、私は新しいミニゲームを遊び、<a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/177\">一連の変更</a>を差し戻し、その晩に<a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/180\">さらに 12 件</a>を差し戻しました。プレイテストの後、5 つが削除されました。そのうちの 1 つは「<a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/383\">楽しいというよりイライラする</a>」ものでした。"
+ },
+ "5f9d113a85b8": {
+  "en": "The usual ways to build with AI",
+  "t": "AI で作るときのよくあるやり方"
+ },
+ "60d9c62624b3": {
+  "en": "<strong>Option B: Read every line yourself.</strong> This is the careful answer, and for payments or personal data you should do it. For a whole app it is slow, and it still won’t tell you that a feature should not exist.",
+  "t": "<strong>選択肢 B：すべての行を自分で読む。</strong>これは慎重な答えで、支払いや個人データについてはそうするべきです。アプリ全体となると時間がかかりますし、それでも、ある機能がそもそも存在すべきでないことは教えてくれません。"
+ },
+ "62597d8bb270": {
+  "en": "<strong>What happens if it stops halfway?</strong> The game could lose a player’s progress if the phone closed it during a save.",
+  "t": "<strong>途中で止まったらどうなるか。</strong>保存中にスマートフォンがゲームを終了させると、プレイヤーの進行状況が失われる可能性がありました。"
+ },
+ "78cf61cbae37": {
+  "en": "It writes to a temporary file, keeps the last good copy, and only then swaps them. When you load the file, fall back to the <code>.bak</code> copy if the main one is missing or damaged.",
+  "t": "一時ファイルに書き込み、最後の正常なコピーを残し、それから初めて入れ替えます。ファイルを読み込むとき、本体がないか壊れていたら、<code>.bak</code> のコピーに切り替えてください。"
+ },
+ "8857116f0d04": {
+  "en": "The AI starts every task by reading <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/blob/main/CLAUDE.md\">the project’s rules</a>. They hold decisions that a prompt never covers. Anything shown in two places comes from one source. Every change to the save file raises its version and updates its document. A new game replays the same weather and prices on the same days, which I chose for the idea of “redoing the past”.",
+  "t": "AI は、どのタスクも<a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/blob/main/CLAUDE.md\">プロジェクトのルール</a>を読むことから始めます。そこには、プロンプトでは決して触れない決定が書かれています。2 か所に表示されるものは、1 つの元データから取る。セーブファイルを変更したら、必ずそのバージョンを上げ、文書を更新する。新しいゲームでは、同じ日に同じ天気と価格が再現される。これは「過去をやり直す」という発想のために私が選んだものです。"
+ },
+ "8eb76b307a5d": {
+  "en": "Step 3: Record every decision, including the no",
+  "t": "ステップ 3：却下も含めて、すべての決定を記録する"
+ },
+ "8eca70e191b4": {
+  "en": "Option C: Direct it like an architect",
+  "t": "選択肢 C：アーキテクトとして指揮する"
+ },
+ "94f309bd766e": {
+  "en": "A table is enough to start:",
+  "t": "始めるには表 1 つで十分です。"
+ },
+ "9ea03585cecb": {
+  "en": "Step 2: Write what you know into the spec",
+  "t": "ステップ 2：知っていることを仕様に書く"
+ },
+ "aa33268583b9": {
+  "en": "Someone shows you an app and says AI wrote it. You expect a nice demo that falls apart in a month, and you are often right. The code came quickly, but nobody decided how the parts fit together, what to leave out, or what happens when something fails.",
+  "t": "誰かがアプリを見せて、AI が書いたと言います。1 か月で崩れる見栄えの良いデモだろうと思いますし、その予想はたいてい当たります。コードはすぐにできましたが、各部分をどう組み合わせるか、何を省くか、何かが失敗したらどうなるかを、誰も決めていなかったのです。"
+ },
+ "ad1b712d8da4": {
+  "en": "<strong>What does the build install?</strong> Packages were not checked against a known fingerprint.",
+  "t": "<strong>ビルドは何をインストールしているか。</strong>パッケージは、既知のフィンガープリントと照合されていませんでした。"
+ },
+ "ad523ecdd472": {
+  "en": "<strong>Add a test for each fix.</strong> The next change from the AI can bring the bug back.",
+  "t": "<strong>修正ごとにテストを加える。</strong>AI の次の変更で、バグが戻ってくることがあります。"
+ },
+ "b3828a4a3a7f": {
+  "en": "When Vibe Coding Isn't Enough: Building an App with AI Under a Real Architecture · Blog",
+  "t": "バイブコーディングでは足りないとき：本物のアーキテクチャのもとで AI とアプリを作る · ブログ"
+ },
+ "bca64d09b040": {
+  "en": "<strong>Turn rules into checks.</strong> A rule in a document can be missed. A failed build can’t.",
+  "t": "<strong>ルールをチェックに変える。</strong>文書のルールは見落とされることがあります。失敗したビルドは見落とされません。"
+ },
+ "bf940d5809fa": {
+  "en": "In a business app, this is the part only you can write: the exception your best customer gets, or the report nobody reads.",
+  "t": "業務アプリなら、ここが自分にしか書けない部分です。いちばんの得意先だけの例外や、誰も読まないレポートのことです。"
+ },
+ "c42a731a16cc": {
+  "en": "Step 1: Set the rules before the code",
+  "t": "ステップ 1：コードの前にルールを決める"
+ },
+ "cb52334b4116": {
+  "en": "Step 4: Use it yourself, then cut",
+  "t": "ステップ 4：自分で使い、それから削る"
+ },
+ "cf4fda82970d": {
+  "en": "AI is the tool, not the creator. It wrote the code for this game, and it also proposed features I didn’t want and wrote bugs its own tests missed. What makes the difference is a person who knows the subject, makes the decisions, writes them down and uses the result.",
+  "t": "AI は道具であって、作者ではありません。このゲームのコードを書いたのは AI ですが、私が欲しくない機能を提案し、自分のテストで見落とすバグも書きました。違いを生むのは、題材を知り、決定を下し、それを書き留め、できたものを使う人です。"
+ },
+ "d23b0f68052b": {
+  "en": "Playing on a real phone also found what a fast computer hides. One mini-game ran at <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/584\">14 frames per second</a>. It was drawing hundreds of separate shapes in every frame, and now it draws them in about ten batches.",
+  "t": "本物のスマートフォンで遊ぶと、速いコンピューターが隠しているものも見つかります。あるミニゲームは <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/584\">1 秒に 14 フレーム</a>で動いていました。毎フレーム、何百もの別々の図形を描いていたのです。今は約 10 回のバッチで描いています。"
+ },
+ "d254500220e8": {
+  "en": "When Vibe Coding Isn't Enough: Building an App with AI Under a Real Architecture",
+  "t": "バイブコーディングでは足りないとき：本物のアーキテクチャのもとで AI とアプリを作る"
+ },
+ "dee87a5cf19c": {
+  "en": "An AI that is fixing one thing can quietly change another. When a mini-game is ready, I mark it green, and the project stores a fingerprint of its code. The build fails if that code changes. <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/409\">The rule I gave</a> was “when a game is green, ask me before making changes on that minigame code.”",
+  "t": "1 つのことを直している AI が、別のものをひっそり変えてしまうことがあります。ミニゲームが完成すると、私はそれを緑にし、プロジェクトはそのコードのフィンガープリントを保存します。コードが変わるとビルドは失敗します。<a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/409\">私が決めたルール</a>は「ゲームが緑になったら、そのミニゲームのコードを変更する前に私に聞くこと」でした。"
+ },
+ "e0480c742e68": {
+  "en": "For example, Claude researched what keeps players coming back and proposed mastery stars, grades for each fight and daily leaderboards. <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/732\">I turned them down</a>. My note on the stars says “it is too cliche in games nowadays, and feels forced”.",
+  "t": "たとえば Claude は、プレイヤーが戻ってくる理由を調べ、熟練度の星、ファイトごとの評価、毎日のランキングを提案しました。<a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/732\">私は断りました</a>。星についての私のメモには「最近のゲームではありきたりすぎて、無理やりな感じがする」とあります。"
+ },
+ "e0a72285f863": {
+  "en": "If you have an AI-built app that works but worries you, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can review it and give it the architecture it is missing.",
+  "t": "AI で作ったアプリが動いてはいるものの不安なら、<a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> がレビューし、足りないアーキテクチャを与えます。"
+ },
+ "e1d11a962ecb": {
+  "en": "AI wrote the code for an open source game. See the architecture, specs, decisions and playtests a person put around it, with links to the public record and steps you can copy.",
+  "t": "オープンソースのゲームのコードを AI が書きました。人がその周りに置いたアーキテクチャ、仕様、決定、プレイテストを、公開記録へのリンクと、まねできる手順とともに紹介します。"
+ },
+ "e2dd72aaecea": {
+  "en": "<strong>What grows forever?</strong> With 10,000 catches, the save file reached 2.3 MB and each save took about 70 milliseconds.",
+  "t": "<strong>際限なく増えるものは何か。</strong>10,000 匹釣ると、セーブファイルは 2.3 MB に達し、保存のたびに約 70 ミリ秒かかりました。"
+ },
+ "faf682e1759c": {
+  "en": "The game keeps <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/tree/main/docs/white-paper/ideas\">a log of ideas</a> with who raised each one, what happened to it and why. On December 21, 2026 it held 1,806 entries. Of those, 872 are credited to me first and 918 to Claude, so the AI does bring ideas. My job is to choose. Of Claude’s ideas, 75 are marked as cut.",
+  "t": "ゲームには<a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/tree/main/docs/white-paper/ideas\">アイデアのログ</a>があり、誰が出したか、どうなったか、その理由が書かれています。2026 年 12 月 21 日の時点で 1,806 件ありました。そのうち 872 件は最初の発案者が私、918 件は Claude となっているので、AI もたしかにアイデアを出します。私の仕事は選ぶことです。Claude のアイデアのうち 75 件は、却下と記されています。"
+ },
+ "fb38b8f2df00": {
+  "en": "<strong>Be open about the AI.</strong> A short page on who did what answers the question before anyone asks it.",
+  "t": "<strong>AI についてオープンにする。</strong>誰が何をしたかを書いた短いページがあれば、誰かに聞かれる前に答えられます。"
+ }
+}

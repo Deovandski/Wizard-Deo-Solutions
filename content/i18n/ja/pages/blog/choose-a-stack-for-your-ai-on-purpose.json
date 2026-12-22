@@ -1,0 +1,138 @@
+{
+ "070a88bc3327": {
+  "en": "When the AI Picks Your Stack for You: Choosing Astro and TypeScript on Purpose",
+  "t": "AI が技術スタックを決めてしまうとき：Astro と TypeScript を意図して選ぶ"
+ },
+ "0b58a16b453d": {
+  "en": "If an AI has already made these choices for you, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can tell you which ones are fine and which will cost you later.",
+  "t": "こうした選択をすでに AI がしてしまっているなら、どれが問題なく、どれが後で高くつくかを <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> がお伝えします。"
+ },
+ "1410ff785aaa": {
+  "en": "You ask an AI to build a website. It starts typing, and twenty minutes later you have one. You did not choose the language, the framework or the way it is built. The AI did, and it never mentioned that there was a choice.",
+  "t": "AI にウェブサイトを作ってほしいと頼みます。AI は書き始め、20 分後には完成しています。言語も、フレームワークも、作り方も、自分では選んでいません。選んだのは AI で、選択の余地があったことには一言も触れませんでした。"
+ },
+ "18fd70a63a41": {
+  "en": "How it happens",
+  "t": "どうして起きるのか"
+ },
+ "1a044acbdcce": {
+  "en": "This website uses the same template. Every blog post must have a title, a description, a date and a known topic. When I left out the description and used a topic that does not exist, the check stopped with this:",
+  "t": "このウェブサイトも同じテンプレートを使っています。ブログ記事には必ず、タイトル、説明、日付、既知のトピックが必要です。説明を省き、存在しないトピックを使ってみると、チェックは次のように表示して止まりました。"
+ },
+ "3558b5238e19": {
+  "en": "<strong>Point your rules file at it.</strong> One line in <code>CLAUDE.md</code>, such as “read this before proposing a different stack”, saves you from the same argument next month.",
+  "t": "<strong>ルールのファイルからそこを指す。</strong><code>CLAUDE.md</code> に「別のスタックを提案する前にこれを読むこと」のような 1 行があれば、来月また同じ議論をせずに済みます。"
+ },
+ "4652f7310670": {
+  "en": "<strong>Ask for the case against.</strong> Have the AI argue for the option you rejected. If the argument is good, you have learned something cheaply.",
+  "t": "<strong>反対意見を求める。</strong>却下した選択肢を、AI に擁護させます。その主張に説得力があれば、安上がりに何かを学べたことになります。"
+ },
+ "50895db21f20": {
+  "en": "<strong>Try before you commit.</strong> For a large choice, build one real page both ways.",
+  "t": "<strong>決める前に試す。</strong>大きな選択なら、本物のページを 1 つ、両方の方法で作ります。"
+ },
+ "50fd97c8e2c3": {
+  "en": "Two or three are enough. Be specific about who maintains it, how large it may get, and what it may cost each month. If you start with the options, you will end up defending a favourite.",
+  "t": "2 つか 3 つで十分です。誰が保守するのか、どこまで大きくなりうるのか、毎月いくらまでかけてよいのかを具体的に書いてください。選択肢から始めると、結局はお気に入りを擁護することになります。"
+ },
+ "56a68dd6a5e3": {
+  "en": "Put it in the repository, where your AI will read it:",
+  "t": "AI が読むリポジトリの中に置きます。"
+ },
+ "5c2cdb08c4b8": {
+  "en": "With those goals written down, Astro and TypeScript won, and the AI agreed. Someone with other goals could look at the same list and rightly choose plain HTML. One of my older sites is a finished single page, and it stays that way.",
+  "t": "この目標を書き出すと、Astro と TypeScript が勝ち、AI も同意しました。別の目標を持つ人が同じ一覧を見て、素の HTML を選ぶのも正しいことです。私の以前のサイトの 1 つは、完成した 1 ページのサイトで、今もそのままです。"
+ },
+ "5f783e72c662": {
+  "en": "I asked why it had not used Astro or TypeScript, since my personal site already ran on Astro. That one question changed the project.",
+  "t": "私の個人サイトはすでに Astro で動いていたので、なぜ Astro や TypeScript を使わなかったのかと尋ねました。その 1 つの質問が、プロジェクトを変えました。"
+ },
+ "65ff71514ace": {
+  "en": "Step 3: Write the decision down",
+  "t": "ステップ 3：決定を書き留める"
+ },
+ "6fbb7729fb0f": {
+  "en": "How one question turned a default into a decision, and how to write yours down.",
+  "t": "1 つの質問が既定値を決定に変えた話と、自分の決定の書き留め方。"
+ },
+ "73d51968c612": {
+  "en": "Pay the most attention to the last column. A colour library is easy to replace. A database is not.",
+  "t": "いちばん注意して見るのは、最後の列です。色のライブラリは簡単に置き換えられます。データベースはそうはいきません。"
+ },
+ "76f104350de3": {
+  "en": "<strong>Option B: Plain JavaScript with type checks in comments.</strong> This was the AI’s first recommendation. Your editor catches more mistakes and there is still no build step. The copied header stays.",
+  "t": "<strong>選択肢 B：素の JavaScript と、コメントによる型チェック。</strong>AI が最初に勧めたのはこれでした。エディターが見つけるミスは増え、ビルドステップは不要のままです。コピーされたヘッダーは残ります。"
+ },
+ "7cf04682e60a": {
+  "en": "When the AI Picks Your Stack for You: Choosing Astro and TypeScript on Purpose · Blog",
+  "t": "AI が技術スタックを決めてしまうとき：Astro と TypeScript を意図して選ぶ · ブログ"
+ },
+ "8d280fba4135": {
+  "en": "I wanted one template for all my websites. Claude built the first version in plain HTML and JavaScript. It worked. It was also a default, copied from an earlier project of mine, and nobody had chosen it.",
+  "t": "私は、すべてのウェブサイトに使えるテンプレートが 1 つほしいと思っていました。Claude は、最初のバージョンを素の HTML と JavaScript で作りました。動きました。しかしそれは、私の以前のプロジェクトから写された既定値で、誰も選んでいないものでした。"
+ },
+ "90c2e2675651": {
+  "en": "Before you add features to something an AI built, ask it this:",
+  "t": "AI が作ったものに機能を加える前に、こう聞いてください。"
+ },
+ "98578bce0050": {
+  "en": "Step 2: Write your goals before the options",
+  "t": "ステップ 2：選択肢より先に目標を書く"
+ },
+ "9ce459afe408": {
+  "en": "The last two sections are the ones people skip. “What we gave up” shows that the cost was understood. “When to revisit” tells the next person which change in the facts should reopen the question. Mine lists three, one of which is most of my projects turning out to need logins and live data. You can read <a href=\"https://github.com/Deovandski/Deovandski-repo-template/blob/main/docs/ARCHITECTURE.md\">the whole document</a>.",
+  "t": "最後の 2 つの節が、人が飛ばしがちな部分です。「What we gave up」は、代償を理解していたことを示します。「When to revisit」は、どの事実が変わったらこの問題を再検討すべきかを、次の人に伝えます。私のには 3 つ挙げてあり、その 1 つは、私のプロジェクトのほとんどにログインとリアルタイムのデータが必要だとわかった場合です。<a href=\"https://github.com/Deovandski/Deovandski-repo-template/blob/main/docs/ARCHITECTURE.md\">文書の全文</a>を読めます。"
+ },
+ "bac331a1e014": {
+  "en": "The list of pros and cons did not settle it. Two goals did, and only I could supply them:",
+  "t": "長所と短所の一覧では決まりませんでした。決め手は 2 つの目標で、それを出せるのは私だけでした。"
+ },
+ "bcac4d30fe3b": {
+  "en": "<strong>One template has to fit small and large sites.</strong> A site should be able to grow from one page to a hundred without moving to something else.",
+  "t": "<strong>1 つのテンプレートが、小さなサイトにも大きなサイトにも合わなければならない。</strong>サイトは、別のものに移らずに、1 ページから 100 ページまで育てられるべきです。"
+ },
+ "bef68e3926dc": {
+  "en": "<strong>Option C: Astro and TypeScript.</strong> The header is written once. Pages are files, content is a folder of Markdown, and mistakes are caught before anything goes live. In return you get a build step, more packages to keep up to date, and more structure than a one-page site needs.",
+  "t": "<strong>選択肢 C：Astro と TypeScript。</strong>ヘッダーは一度書くだけです。ページはファイル、コンテンツは Markdown のフォルダーで、ミスは公開前に見つかります。その代わり、ビルドステップと、最新に保つべきパッケージが増え、1 ページのサイトには過剰な構造が付いてきます。"
+ },
+ "bfb8a7945306": {
+  "en": "An AI agent can read that and fix it without asking anyone. In plain HTML, the page would have been published with a hole in it.",
+  "t": "AI エージェントはこれを読んで、誰にも聞かずに直せます。素の HTML だったら、ページは穴の空いたまま公開されていたでしょう。"
+ },
+ "c153c230f88d": {
+  "en": "<strong>The AI does most of the typing.</strong> So the best stack is the one that catches the AI’s mistakes, even if it is less convenient for a person.",
+  "t": "<strong>入力のほとんどは AI がする。</strong>ですから、いちばん良いスタックは、人にとって多少不便でも、AI のミスを見つけてくれるものです。"
+ },
+ "c3257a42fe3c": {
+  "en": "AI assistants pick a technology without telling you it was a choice. See how to compare the options, choose for the right reasons, and record the decision.",
+  "t": "AI アシスタントは、選択だったことを告げずに技術を選びます。選択肢を比べ、正しい理由で選び、決定を記録する方法を紹介します。"
+ },
+ "c80a42d0862c": {
+  "en": "An AI will always give you a stack, and it will usually work. Whether it suits your business is a different question, and the AI can’t answer it until you say what you are trying to do. It took one question to turn my default into a decision.",
+  "t": "AI はいつでもスタックを用意し、それはたいてい動きます。自分のビジネスに合っているかどうかは別の問題で、何をしようとしているのかを伝えるまで、AI には答えられません。私の既定値を決定に変えたのは、1 つの質問でした。"
+ },
+ "c9eaa230d1ef": {
+  "en": "Step 1: Ask what was chosen for you",
+  "t": "ステップ 1：代わりに何が選ばれたかを聞く"
+ },
+ "cb9bc18d9813": {
+  "en": "Do it for your own project",
+  "t": "自分のプロジェクトでやってみる"
+ },
+ "ce50947681a6": {
+  "en": "What catching mistakes looks like",
+  "t": "ミスを見つけるとはどういうことか"
+ },
+ "e3e675d78729": {
+  "en": "What decided it",
+  "t": "決め手になったもの"
+ },
+ "e88ed1cd9c25": {
+  "en": "<strong>Option A: Plain HTML and JavaScript.</strong> You open the file and it works. There is almost nothing to install or upgrade. The cost comes with the second page, because the header and footer are copied into each one. A typo in a setting shows up only when somebody runs that exact code.",
+  "t": "<strong>選択肢 A：素の HTML と JavaScript。</strong>ファイルを開けば動きます。インストールするものもアップグレードするものも、ほとんどありません。代償は 2 ページ目から現れます。ヘッダーとフッターが各ページにコピーされるからです。設定の打ち間違いは、まさにそのコードを誰かが実行したときに初めて表に出ます。"
+ },
+ "fa29d578087b": {
+  "en": "This article shows how I caught that in my own project template, how the options compared, and how to record a decision like this so you only have to argue it once.",
+  "t": "この記事では、私が自分のプロジェクトテンプレートでそれに気づいた経緯、選択肢の比較、そして議論が一度で済むようにこうした決定を記録する方法を紹介します。"
+ }
+}

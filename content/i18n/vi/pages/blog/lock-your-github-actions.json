@@ -1,0 +1,158 @@
+{
+ "07d4023d3e30": {
+  "en": "Step 3: Keep it up to date",
+  "t": "Bước 3: Giữ cho nó luôn cập nhật"
+ },
+ "08c4581fe32c": {
+  "en": "When a Version Tag Isn't a Version: Locking Your GitHub Actions · Blog",
+  "t": "Khi một tag phiên bản không phải là một phiên bản: Khóa GitHub Actions của bạn · Blog"
+ },
+ "0cac1e7e191e": {
+  "en": "This website uses the lockfile instead. At the time of writing, my other projects still use tags.",
+  "t": "Trang web này thì dùng lockfile. Tại thời điểm viết bài, các dự án khác của tôi vẫn dùng tag."
+ },
+ "298594d3d3b3": {
+  "en": "Compare that list with your privacy policy. If the policy doesn’t mention a site on the list, one of the two is wrong.",
+  "t": "Hãy so sánh danh sách đó với chính sách quyền riêng tư của bạn. Nếu chính sách không nhắc đến một trang trong danh sách, một trong hai bên sai."
+ },
+ "2a376695f520": {
+  "en": "<strong>It doesn’t cover everything a build downloads.</strong> A step that fetches a program with <code>curl</code> needs its own check against a known checksum.",
+  "t": "<strong>Nó không bao gồm mọi thứ mà build tải về.</strong> Một bước tải chương trình bằng <code>curl</code> cần phép kiểm tra riêng, đối chiếu với một checksum đã biết."
+ },
+ "2cafbd89e789": {
+  "en": "You need the GitHub command line tool, <code>gh</code>.",
+  "t": "Bạn cần công cụ dòng lệnh của GitHub, <code>gh</code>."
+ },
+ "2f28f170d4e1": {
+  "en": "Your build uses an action written by someone else. The line in your workflow says <code>@v7</code>, and you reviewed that version when you added it. This morning the same line ran different code, because somebody moved the tag. Nothing in your repository changed, so there was nothing to review.",
+  "t": "Build của bạn dùng một action do người khác viết. Dòng trong workflow ghi <code>@v7</code>, và bạn đã xem kỹ phiên bản đó khi thêm vào. Sáng nay, cùng dòng đó chạy một đoạn mã khác, vì ai đó đã dời tag. Không có gì trong repository của bạn thay đổi, nên chẳng có gì để duyệt."
+ },
+ "2fafd4936c13": {
+  "en": "The code in your build can change without a commit. Here is how to stop that.",
+  "t": "Mã trong build của bạn có thể thay đổi mà không cần commit nào. Đây là cách chặn điều đó."
+ },
+ "37c98c2bf283": {
+  "en": "This was the standard advice for years, and it is still far better than a tag. It has two weak spots. Nobody can read the number, so everyone relies on the comment being right. And if that action uses other actions inside, those can still move.",
+  "t": "Đây là lời khuyên tiêu chuẩn suốt nhiều năm, và vẫn tốt hơn tag rất nhiều. Nó có hai điểm yếu. Không ai đọc được con số đó, nên ai cũng dựa vào việc chú thích là đúng. Và nếu action đó dùng các action khác bên trong, chúng vẫn có thể bị dời."
+ },
+ "3f4b1d73c88f": {
+  "en": "If your repository can use a lockfile, choose Option C. If it can’t, choose Option B.",
+  "t": "Nếu repository của bạn dùng được lockfile, hãy chọn Phương án C. Nếu không, hãy chọn Phương án B."
+ },
+ "435888fc3775": {
+  "en": "What locking doesn’t do",
+  "t": "Những gì việc khóa không làm"
+ },
+ "5870c6a4795a": {
+  "en": "An open source Python script in my collection, <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Pin-GitHubActions\">Pin-GitHubActions</a>, looks up the commit behind each tag and writes Option B for you:",
+  "t": "Một script Python mã nguồn mở trong bộ sưu tập của tôi, <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Pin-GitHubActions\">Pin-GitHubActions</a>, tra commit đằng sau mỗi tag và viết Phương án B cho bạn:"
+ },
+ "5966a01b84b0": {
+  "en": "<strong>Run the outside contact check on every pull request.</strong> With a small rule file, it fails when a new site appears.",
+  "t": "<strong>Chạy phép kiểm tra kết nối bên ngoài với mỗi pull request.</strong> Với một tệp quy tắc nhỏ, nó sẽ báo thất bại khi có một trang mới xuất hiện."
+ },
+ "6358a099e40d": {
+  "en": "If you want an AI agent to go through this with you, I published <a href=\"https://www.agensi.io/skills/ci-supply-chain-lockdown\">CI Supply Chain Lockdown</a>. It uses Option B, commit pinning, and also checks downloaded tools and outside contacts.",
+  "t": "Nếu bạn muốn một tác nhân AI cùng bạn làm việc này, tôi đã phát hành <a href=\"https://www.agensi.io/skills/ci-supply-chain-lockdown\">CI Supply Chain Lockdown</a>. Nó dùng Phương án B, ghim commit, và cũng kiểm tra các công cụ tải về cùng các kết nối ra bên ngoài."
+ },
+ "659b60c63723": {
+  "en": "<strong>Option B: Pin the commit.</strong> A full commit number can’t be moved:",
+  "t": "<strong>Phương án B: Ghim commit.</strong> Một mã commit đầy đủ không thể bị dời đi:"
+ },
+ "69b732092ef1": {
+  "en": "<strong>Option C: Use a lockfile.</strong> Since October 28, 2026, GitHub has a <a href=\"https://blog.github.com/changelog/2026-10-28-github-actions-workflow-lockfiles-are-generally-available/\">lockfile for workflows</a>. It records the exact commit of every action you use, including the ones they use themselves, and GitHub checks it on every run. GitHub’s own guide calls it <a href=\"https://docs.github.com/en/actions/reference/security/secure-use\">the strongest protection available</a>, ahead of commit pinning.",
+  "t": "<strong>Phương án C: Dùng lockfile.</strong> Từ ngày 28 tháng 10 năm 2026, GitHub có <a href=\"https://blog.github.com/changelog/2026-10-28-github-actions-workflow-lockfiles-are-generally-available/\">lockfile cho workflow</a>. Nó ghi lại chính xác commit của mọi action bạn dùng, kể cả những action mà chính chúng dùng, và GitHub kiểm tra nó ở mỗi lần chạy. Hướng dẫn của chính GitHub gọi đây là <a href=\"https://docs.github.com/en/actions/reference/security/secure-use\">biện pháp bảo vệ mạnh nhất hiện có</a>, đứng trên cả việc ghim commit."
+ },
+ "6bceebba9b32": {
+  "en": "Read the whole diff before you commit. You are choosing the code that will run with access to your repository.",
+  "t": "Hãy đọc toàn bộ diff trước khi commit. Bạn đang chọn đoạn mã sẽ chạy với quyền truy cập vào repository của mình."
+ },
+ "776be1675f80": {
+  "en": "It opens a pull request for new releases and updates the lockfile with it. After you add or remove an action yourself, run <code>gh actions-lock</code> again.",
+  "t": "Nó mở một pull request cho các bản phát hành mới và cập nhật lockfile kèm theo. Sau khi tự thêm hoặc bỏ một action, hãy chạy lại <code>gh actions-lock</code>."
+ },
+ "7dc491debaa4": {
+  "en": "This is not a theory. In March 2025, attackers moved the version tags of a popular action, <code>tj-actions/changed-files</code>, to code that <a href=\"https://socket.dev/blog/github-actions-supply-chain-attack-puts-thousands-of-projects-at-risk\">printed secrets into the build logs</a>. More than 23,000 repositories were using it at the time.",
+  "t": "Đây không phải là lý thuyết. Vào tháng 3 năm 2025, những kẻ tấn công đã dời các tag phiên bản của một action phổ biến, <code>tj-actions/changed-files</code>, sang đoạn mã <a href=\"https://socket.dev/blog/github-actions-supply-chain-attack-puts-thousands-of-projects-at-risk\">in secret vào log build</a>. Khi đó có hơn 23.000 repository đang dùng nó."
+ },
+ "878ee7eeaaf5": {
+  "en": "Locked code doesn’t fix its own bugs. Turn on Dependabot for actions in <code>.github/dependabot.yml</code>:",
+  "t": "Mã đã khóa không tự sửa lỗi của nó. Hãy bật Dependabot cho các action trong <code>.github/dependabot.yml</code>:"
+ },
+ "8c7d9e8c6804": {
+  "en": "Step 2: Create the lockfile",
+  "t": "Bước 2: Tạo lockfile"
+ },
+ "93409236d191": {
+  "en": "<strong>It doesn’t make the code safe.</strong> You lock whatever is there today. If it is already bad, you have locked that in.",
+  "t": "<strong>Nó không làm cho mã an toàn.</strong> Bạn khóa bất cứ thứ gì đang có hôm nay. Nếu nó đã xấu sẵn, bạn đã khóa luôn cả điều đó."
+ },
+ "95bd63c8cfd2": {
+  "en": "<strong>Use fewer actions.</strong> Every action you replace with two lines of shell is one you no longer have to watch.",
+  "t": "<strong>Dùng ít action hơn.</strong> Mỗi action bạn thay bằng hai dòng shell là một action bạn không còn phải theo dõi."
+ },
+ "95c2a3bad844": {
+  "en": "This article shows how to fix the exact code your workflows run, and how to find every other outside site your project talks to.",
+  "t": "Bài viết này hướng dẫn cách cố định chính xác mã mà các workflow của bạn chạy, và cách tìm mọi trang bên ngoài khác mà dự án của bạn liên lạc."
+ },
+ "a0a22a60d021": {
+  "en": "My fishing game is pinned this way, and its build runs the check. It reports:",
+  "t": "Trò chơi câu cá của tôi được ghim theo cách này, và build của nó chạy phép kiểm tra. Nó báo:"
+ },
+ "a5c28048455b": {
+  "en": "These steps follow <a href=\"https://docs.github.com/en/actions/how-tos/secure-your-work/lock-workflow-dependencies\">GitHub’s guide</a>. This website is locked this way, and you can read <a href=\"https://github.com/Deovandski/Wizard-Deo-Solutions/blob/main/.github/workflows/actions.lock\">its lockfile</a>.",
+  "t": "Các bước này theo <a href=\"https://docs.github.com/en/actions/how-tos/secure-your-work/lock-workflow-dependencies\">hướng dẫn của GitHub</a>. Trang web này được khóa theo cách đó, và bạn có thể đọc <a href=\"https://github.com/Deovandski/Wizard-Deo-Solutions/blob/main/.github/workflows/actions.lock\">lockfile của nó</a>."
+ },
+ "a84529895fdb": {
+  "en": "You review the code that your team writes. The code that builds and publishes it deserves the same. Locking it takes a few minutes and turns a silent change into a pull request that someone can read.",
+  "t": "Bạn duyệt mã mà nhóm mình viết. Mã build và xuất bản nó cũng xứng đáng được như vậy. Việc khóa chỉ mất vài phút và biến một thay đổi âm thầm thành một pull request mà ai đó có thể đọc."
+ },
+ "ac22eb6b1054": {
+  "en": "This writes <code>.github/workflows/actions.lock</code>. It also changes your workflow files to name the exact release, so <code>@v7</code> can become <code>@v7.0.1</code>. An entry looks like this in GitHub’s documentation:",
+  "t": "Lệnh này ghi ra <code>.github/workflows/actions.lock</code>. Nó cũng thay đổi các tệp workflow của bạn để nêu đúng bản phát hành, nên <code>@v7</code> có thể trở thành <code>@v7.0.1</code>. Trong tài liệu của GitHub, một mục trông như thế này:"
+ },
+ "bb800b002214": {
+  "en": "Your workflows are only half of it",
+  "t": "Workflow của bạn mới chỉ là một nửa"
+ },
+ "bc0a0b427b7d": {
+  "en": "Another script in the same collection, <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Find-OutboundContacts\">Find-OutboundContacts</a>, reads your source files and lists those places:",
+  "t": "Một script khác trong cùng bộ sưu tập, <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Find-OutboundContacts\">Find-OutboundContacts</a>, đọc các tệp nguồn của bạn và liệt kê những chỗ đó:"
+ },
+ "bf3a42db9a73": {
+  "en": "Lock the versions you want to keep, so update old actions first. Then, in your repository:",
+  "t": "Hãy khóa những phiên bản bạn muốn giữ, vậy nên cập nhật các action cũ trước. Sau đó, trong repository của bạn:"
+ },
+ "c3a6aa345960": {
+  "en": "Step 1: Install the extension",
+  "t": "Bước 1: Cài tiện ích mở rộng"
+ },
+ "d4952ab723b8": {
+  "en": "<strong>Option A: Trust the tag.</strong> <code>actions/checkout@v7</code> is easy to read and gets fixes by itself. It is also a pointer that its owner, or whoever takes over the owner’s account, can move at any time.",
+  "t": "<strong>Phương án A: Tin vào tag.</strong> <code>actions/checkout@v7</code> dễ đọc và tự nhận các bản sửa. Nó cũng là một con trỏ mà chủ của nó, hoặc bất kỳ ai chiếm được tài khoản của người chủ, có thể dời đi bất cứ lúc nào."
+ },
+ "ddecd6c15659": {
+  "en": "<strong>Require it.</strong> GitHub has a policy that refuses to run workflows that are not in the lockfile. Start with one repository.",
+  "t": "<strong>Bắt buộc dùng nó.</strong> GitHub có một chính sách từ chối chạy các workflow không có trong lockfile. Hãy bắt đầu với một repository."
+ },
+ "de8a3798c31a": {
+  "en": "If you can’t use a lockfile",
+  "t": "Nếu bạn không dùng được lockfile"
+ },
+ "e237fb9d0b72": {
+  "en": "<strong>It doesn’t limit what an action may do.</strong> Give each workflow the smallest <code>permissions</code> it needs.",
+  "t": "<strong>Nó không giới hạn những gì một action được làm.</strong> Hãy cấp cho mỗi workflow mức <code>permissions</code> nhỏ nhất mà nó cần."
+ },
+ "e8ddbf2f2555": {
+  "en": "Setting up the lockfile",
+  "t": "Thiết lập lockfile"
+ },
+ "f55c59ae1c7d": {
+  "en": "For a small test page, it printed this:",
+  "t": "Với một trang thử nghiệm nhỏ, nó in ra thế này:"
+ },
+ "f9ac693be808": {
+  "en": "Your website may load code from outside as well. A font, a script or a counter from another company can change just like a tag can.",
+  "t": "Trang web của bạn cũng có thể tải mã từ bên ngoài. Một phông chữ, một script hay một bộ đếm từ công ty khác có thể thay đổi y như một tag."
+ }
+}

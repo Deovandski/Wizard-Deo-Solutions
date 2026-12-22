@@ -1,0 +1,158 @@
+{
+ "02ec97058db4": {
+  "en": "Step 3: Use it in the workflow",
+  "t": "ขั้นตอนที่ 3: ใช้มันใน workflow"
+ },
+ "0fa62ce65ff6": {
+  "en": "It was found because one customer’s build compared the download with a checksum it had saved earlier. The checksum did not match, the build failed, and the customer reported it. OVHcloud says it blocked the files within 94 minutes.",
+  "t": "ที่พบเรื่องนี้ได้ก็เพราะ build ของลูกค้ารายหนึ่งเทียบไฟล์ที่ดาวน์โหลดกับ checksum ที่บันทึกไว้ก่อนหน้า checksum ไม่ตรงกัน build ล้มเหลว และลูกค้ารายงานเรื่องนี้ OVHcloud บอกว่าได้บล็อกไฟล์เหล่านั้นภายใน 94 นาที"
+ },
+ "10415c6b70ba": {
+  "en": "Replace the <code>curl</code> line with the script:",
+  "t": "แทนที่บรรทัด <code>curl</code> ด้วยสคริปต์:"
+ },
+ "10cd1dcda32c": {
+  "en": "When the file is the one you approved, the log says so:",
+  "t": "เมื่อไฟล์เป็นตัวที่คุณอนุมัติไว้ ล็อกจะบอกแบบนั้น:"
+ },
+ "145559a438d5": {
+  "en": "Your build downloads a program with one line of <code>curl</code>, unpacks it and runs it. The address has a version number in it, so you feel safe. The version number is only part of a file name, though. Whoever controls that release page can put a different file behind the same address.",
+  "t": "build ของคุณดาวน์โหลดโปรแกรมด้วย <code>curl</code> บรรทัดเดียว แตกไฟล์ แล้วรันมัน ที่อยู่มีหมายเลขเวอร์ชันอยู่ คุณจึงรู้สึกปลอดภัย แต่หมายเลขเวอร์ชันเป็นแค่ส่วนหนึ่งของชื่อไฟล์ ใครก็ตามที่ควบคุมหน้า release นั้นวางไฟล์อื่นไว้หลังที่อยู่เดิมได้"
+ },
+ "158a845cc8fc": {
+  "en": "When a Download Changes Without a New Version: Checking Every Program Your Build Fetches",
+  "t": "เมื่อไฟล์ดาวน์โหลดเปลี่ยนโดยไม่มีเวอร์ชันใหม่: ตรวจทุกโปรแกรมที่ build ของคุณดึงมา"
+ },
+ "19684c1dac69": {
+  "en": "My fishing game is built with Godot, and the build needs both the editor and a large set of export files. <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Get-GodotVerified\">Get-GodotVerified</a> applies the same idea to them. It reads the version from the checksum file, so the version is written in one place, and it can write the list for a new version.",
+  "t": "เกมตกปลาของผมสร้างด้วย Godot และ build ต้องใช้ทั้งตัวแก้ไขและไฟล์ส่งออกชุดใหญ่ <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Get-GodotVerified\">Get-GodotVerified</a> ใช้แนวคิดเดียวกันกับสิ่งเหล่านั้น มันอ่านเวอร์ชันจากไฟล์ checksum เวอร์ชันจึงเขียนไว้ที่เดียว และมันเขียนรายการสำหรับเวอร์ชันใหม่ได้ด้วย"
+ },
+ "23dbbab4f9fe": {
+  "en": "If you want an AI agent to go through your build with you, I published <a href=\"https://www.agensi.io/skills/ci-supply-chain-lockdown\">CI Supply Chain Lockdown</a>, which checks downloaded tools, actions and outside contacts.",
+  "t": "ถ้าคุณอยากให้ AI เอเจนต์ไล่ดู build ไปกับคุณ ผมเผยแพร่ <a href=\"https://www.agensi.io/skills/ci-supply-chain-lockdown\">CI Supply Chain Lockdown</a> ไว้ ซึ่งตรวจเครื่องมือที่ดาวน์โหลด action และการติดต่อกับภายนอก"
+ },
+ "25fa3541bd90": {
+  "en": "The build stops there. It also stops when a file has no line in the list, so nobody can add a new download without approving it.",
+  "t": "build หยุดตรงนั้น มันยังหยุดเมื่อไฟล์ไม่มีบรรทัดในรายการด้วย จึงไม่มีใครเพิ่มการดาวน์โหลดใหม่ได้โดยไม่อนุมัติก่อน"
+ },
+ "2d046c2426fc": {
+  "en": "<strong>Fail on direct downloads.</strong> Add a build step that searches the workflow files for <code>curl</code> and stops when it finds one outside the script.",
+  "t": "<strong>ให้ล้มเหลวเมื่อมีการดาวน์โหลดโดยตรง</strong> เพิ่มขั้นตอนใน build ที่ค้นหา <code>curl</code> ในไฟล์ workflow และหยุดเมื่อพบตัวที่อยู่นอกสคริปต์"
+ },
+ "3c746e1698c8": {
+  "en": "On October 19, 2026, someone used a developer’s GitHub account to <a href=\"https://securityonline.info/ovhcloud-cli-supply-chain-attack/\">replace the files in five existing releases</a> of the OVHcloud command line tool. The new files looked for secrets on the computer that ran them. No new version was published, so nothing looked different to anyone who downloaded version 0.11.0 to 0.15.0.",
+  "t": "วันที่ 19 ตุลาคม 2026 มีคนใช้บัญชี GitHub ของนักพัฒนาคนหนึ่ง<a href=\"https://securityonline.info/ovhcloud-cli-supply-chain-attack/\">เปลี่ยนไฟล์ใน release ที่มีอยู่แล้วห้ารุ่น</a>ของเครื่องมือบรรทัดคำสั่ง OVHcloud ไฟล์ใหม่มองหาข้อมูลลับบนคอมพิวเตอร์ที่รันมัน ไม่มีการเผยแพร่เวอร์ชันใหม่ จึงไม่มีอะไรดูผิดแปลกสำหรับใครก็ตามที่ดาวน์โหลดเวอร์ชัน 0.11.0 ถึง 0.15.0"
+ },
+ "41f208a72f8d": {
+  "en": "Step 4: See it fail",
+  "t": "ขั้นตอนที่ 4: ดูมันล้มเหลว"
+ },
+ "462345e14030": {
+  "en": "A checksum is a short code worked out from the contents of a file. If one byte changes, the code changes too.",
+  "t": "checksum คือรหัสสั้นๆ ที่คำนวณจากเนื้อหาของไฟล์ ถ้าเปลี่ยนแม้แต่ไบต์เดียว รหัสก็เปลี่ยนด้วย"
+ },
+ "4f925915a47b": {
+  "en": "<strong>It doesn’t cover package managers.</strong> npm, NuGet and pip have lock files of their own. Turn those on too.",
+  "t": "<strong>มันไม่ครอบคลุมตัวจัดการแพ็กเกจ</strong> npm, NuGet และ pip มี lock file ของตัวเอง เปิดใช้ด้วย"
+ },
+ "51334f8806ad": {
+  "en": "Download the file, work out its checksum, and compare it with the one the project publishes:",
+  "t": "ดาวน์โหลดไฟล์ คำนวณ checksum แล้วเทียบกับตัวที่โปรเจกต์เผยแพร่ไว้:"
+ },
+ "53369ce0a167": {
+  "en": "Save this as <code>tools/fetch.sh</code>:",
+  "t": "บันทึกเป็น <code>tools/fetch.sh</code>:"
+ },
+ "5c04ea457a2b": {
+  "en": "This article shows how to make your build notice, with a list of approved files and a script of about 15 lines.",
+  "t": "บทความนี้แสดงวิธีทำให้ build ของคุณสังเกตเห็น ด้วยรายการไฟล์ที่อนุมัติแล้วและสคริปต์ประมาณ 15 บรรทัด"
+ },
+ "68679f8d0290": {
+  "en": "Save the result in <code>tools/checksums.txt</code>, with one line for each program:",
+  "t": "บันทึกผลลัพธ์ลงใน <code>tools/checksums.txt</code> โดยมีหนึ่งบรรทัดต่อหนึ่งโปรแกรม:"
+ },
+ "6bd19d4eb7da": {
+  "en": "The version I use for games",
+  "t": "เวอร์ชันที่ผมใช้กับเกม"
+ },
+ "6e675883fc80": {
+  "en": "A check that you have never seen fail is hard to trust. Change one character in <code>checksums.txt</code> and run it again:",
+  "t": "การตรวจที่คุณไม่เคยเห็นล้มเหลวนั้นเชื่อได้ยาก เปลี่ยนหนึ่งตัวอักษรใน <code>checksums.txt</code> แล้วรันอีกครั้ง:"
+ },
+ "850d6b410033": {
+  "en": "<strong>Search for the other downloads.</strong> Look for <code>curl</code>, <code>wget</code> and <code>Invoke-WebRequest</code> in your workflows and scripts. There are often more than you remember.",
+  "t": "<strong>ค้นหาการดาวน์โหลดอื่นๆ</strong> มองหา <code>curl</code>, <code>wget</code> และ <code>Invoke-WebRequest</code> ใน workflow และสคริปต์ของคุณ มักมีมากกว่าที่คุณจำได้"
+ },
+ "8d21f4dd8a2c": {
+  "en": "This is the one moment when you trust the network. If the project posts its checksums in a second place, such as its own website, compare with that one as well.",
+  "t": "นี่คือจังหวะเดียวที่คุณเชื่อใจเครือข่าย ถ้าโปรเจกต์ประกาศ checksum ไว้อีกที่หนึ่ง เช่น เว็บไซต์ของตัวเอง ให้เทียบกับอันนั้นด้วย"
+ },
+ "8d4753d7685d": {
+  "en": "<strong>It doesn’t cover the actions in your workflow.</strong> I wrote about <a href=\"../lock-your-github-actions/\">locking your GitHub Actions</a> separately.",
+  "t": "<strong>มันไม่ครอบคลุม action ใน workflow ของคุณ</strong> ผมเขียนเรื่อง<a href=\"../lock-your-github-actions/\">การล็อก GitHub Actions</a> แยกไว้ต่างหาก"
+ },
+ "98bc7bd20081": {
+  "en": "A new version now needs a new line in <code>checksums.txt</code>. That is a small change in a pull request that somebody can read, and it is the point of the whole exercise. When the check fails and you did not change the version, do not update the list to make it pass. Find out why first.",
+  "t": "ตอนนี้เวอร์ชันใหม่ต้องมีบรรทัดใหม่ใน <code>checksums.txt</code> นั่นคือการเปลี่ยนแปลงเล็กๆ ใน pull request ที่มีคนอ่านได้ และเป็นจุดประสงค์ของเรื่องทั้งหมดนี้ เมื่อการตรวจล้มเหลวและคุณไม่ได้เปลี่ยนเวอร์ชัน อย่าอัปเดตรายการเพื่อให้มันผ่าน หาสาเหตุก่อน"
+ },
+ "9a22933782b1": {
+  "en": "<strong>Option A: Trust the version number.</strong> This is what most build scripts do. It protects you from nothing in the story above.",
+  "t": "<strong>ทางเลือก A: เชื่อหมายเลขเวอร์ชัน</strong> นี่คือสิ่งที่สคริปต์ build ส่วนใหญ่ทำ มันไม่ปกป้องคุณจากอะไรเลยในเรื่องข้างต้น"
+ },
+ "9a3466a2065f": {
+  "en": "Use it where you can. It only works when the project has turned that setting on, and you cannot do that for them.",
+  "t": "ใช้วิธีนี้ในที่ที่ใช้ได้ มันใช้ได้เฉพาะเมื่อโปรเจกต์เปิดการตั้งค่านั้นไว้ และคุณเปิดแทนเขาไม่ได้"
+ },
+ "9d226f64b2a7": {
+  "en": "This happened in October",
+  "t": "เรื่องนี้เกิดขึ้นในเดือนตุลาคม"
+ },
+ "ac1017269832": {
+  "en": "<strong>It doesn’t tell you that the file is safe.</strong> It tells you that the file is the same one you approved. If it was bad that day, it still is.",
+  "t": "<strong>มันไม่ได้บอกว่าไฟล์ปลอดภัย</strong> มันบอกว่าไฟล์เป็นตัวเดียวกับที่คุณอนุมัติ ถ้าวันนั้นมันไม่ดี มันก็ยังไม่ดีอยู่"
+ },
+ "ac9dbbf46726": {
+  "en": "This works for any file from any website, because the approved checksums are in your repository.",
+  "t": "วิธีนี้ใช้ได้กับไฟล์ใดก็ได้จากเว็บไซต์ใดก็ได้ เพราะ checksum ที่อนุมัติแล้วอยู่ใน repository ของคุณ"
+ },
+ "b70c8f006b6a": {
+  "en": "One customer with one saved checksum caught what everybody else had missed. It costs one line for each program, and after that your build runs the file you approved or it does not run at all.",
+  "t": "ลูกค้ารายเดียวกับ checksum เดียวที่บันทึกไว้จับสิ่งที่คนอื่นทุกคนมองไม่เห็นได้ ต้นทุนคือหนึ่งบรรทัดต่อโปรแกรม และหลังจากนั้น build ของคุณจะรันไฟล์ที่คุณอนุมัติ หรือไม่ก็ไม่รันเลย"
+ },
+ "bf8eb36144d0": {
+  "en": "<strong>Give the build fewer secrets.</strong> A bad program can only steal what the machine has. Keep passwords and keys out of the steps that don’t need them.",
+  "t": "<strong>ให้ข้อมูลลับแก่ build น้อยลง</strong> โปรแกรมที่ไม่ดีขโมยได้แค่สิ่งที่เครื่องมี อย่าให้รหัสผ่านและคีย์อยู่ในขั้นตอนที่ไม่ต้องใช้"
+ },
+ "c601eeb5994f": {
+  "en": "Step 2: Download through a script",
+  "t": "ขั้นตอนที่ 2: ดาวน์โหลดผ่านสคริปต์"
+ },
+ "c895770ef5d7": {
+  "en": "<strong>Option B: Let GitHub vouch for the release.</strong> If a project turned on immutable releases, its files cannot be replaced, and <a href=\"https://docs.github.com/en/code-security/how-tos/secure-your-supply-chain/secure-your-dependencies/verify-release-integrity\">one command checks your copy</a>:",
+  "t": "<strong>ทางเลือก B: ให้ GitHub รับรอง release</strong> ถ้าโปรเจกต์เปิดใช้ immutable releases ไฟล์ของมันจะถูกเปลี่ยนไม่ได้ และ<a href=\"https://docs.github.com/en/code-security/how-tos/secure-your-supply-chain/secure-your-dependencies/verify-release-integrity\">คำสั่งเดียวก็ตรวจสำเนาของคุณได้</a>:"
+ },
+ "d2310b11c913": {
+  "en": "Stop your build when a downloaded program changes. A short script and a checksum file verify every tool that your GitHub Actions workflow fetches.",
+  "t": "หยุด build ของคุณเมื่อโปรแกรมที่ดาวน์โหลดมาเปลี่ยนไป สคริปต์สั้นๆ กับไฟล์ checksum ตรวจสอบทุกเครื่องมือที่ workflow ของ GitHub Actions ดึงมา"
+ },
+ "d280f949de7f": {
+  "en": "Step 5: Update on purpose",
+  "t": "ขั้นตอนที่ 5: อัปเดตอย่างตั้งใจ"
+ },
+ "d3de0ead1098": {
+  "en": "Two small files that stop your build when a program is not the one you approved.",
+  "t": "ไฟล์เล็กๆ สองไฟล์ที่หยุด build เมื่อโปรแกรมไม่ใช่ตัวที่คุณอนุมัติไว้"
+ },
+ "ea5d391dc1b8": {
+  "en": "Option C: Keep your own list",
+  "t": "ทางเลือก C: เก็บรายการของคุณเอง"
+ },
+ "ec20eecafc8a": {
+  "en": "When a Download Changes Without a New Version: Checking Every Program Your Build Fetches · Blog",
+  "t": "เมื่อไฟล์ดาวน์โหลดเปลี่ยนโดยไม่มีเวอร์ชันใหม่: ตรวจทุกโปรแกรมที่ build ของคุณดึงมา · บล็อก"
+ },
+ "ed2d831cb703": {
+  "en": "Step 1: Record the checksum once",
+  "t": "ขั้นตอนที่ 1: บันทึก checksum หนึ่งครั้ง"
+ }
+}

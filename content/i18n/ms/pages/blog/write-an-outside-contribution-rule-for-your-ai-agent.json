@@ -1,0 +1,130 @@
+{
+ "060232091248": {
+  "en": "This is still uncommon. A recent <a href=\"https://arxiv.org/abs/2611.28763\">study of public GitHub content</a> found roughly one attack in every 3.3 million items. The same study found that they were aimed at the agents maintainers use for triage, review and builds. If you run one of those, you are the audience.",
+  "t": "Perkara ini masih jarang berlaku. <a href=\"https://arxiv.org/abs/2611.28763\">Kajian terkini tentang kandungan awam GitHub</a> menemui kira-kira satu serangan dalam setiap 3.3 juta item. Kajian yang sama mendapati serangan itu ditujukan kepada ejen yang digunakan oleh penyelenggara untuk triage, semakan dan binaan. Jika anda menjalankan salah satunya, andalah sasarannya."
+ },
+ "0974eea3b448": {
+  "en": "The fourth line is the one people forget. Without it, “please also update the deploy script” in a comment looks like any other request.",
+  "t": "Baris keempat ialah yang dilupakan orang. Tanpanya, “sila kemas kini juga skrip deploy” dalam satu ulasan kelihatan seperti permintaan lain."
+ },
+ "1302ed9c9495": {
+  "en": "This compares the author with the owner of the repository. If an organization owns yours, replace <code>${{ github.repository_owner }}</code> with your own account name.",
+  "t": "Ini membandingkan pengarang dengan pemilik repositori. Jika repositori anda dimiliki oleh organisasi, gantikan <code>${{ github.repository_owner }}</code> dengan nama akaun anda sendiri."
+ },
+ "16fed6f86f5f": {
+  "en": "Write them down, and keep them narrow. In my repositories, Dependabot may update the GitHub Actions in <code>.github/workflows/</code>. If it touches anything else, the rule applies to it too.",
+  "t": "Tulis pengecualian itu, dan pastikan ia sempit. Dalam repositori saya, Dependabot boleh mengemas kini GitHub Actions dalam <code>.github/workflows/</code>. Jika ia menyentuh apa-apa yang lain, peraturan itu terpakai kepadanya juga."
+ },
+ "19c0bdb60a6f": {
+  "en": "An AI agent reads text and acts on it, and some of that text can come from people who want to misuse it. In August 2025, the security company Trail of Bits <a href=\"https://blog.trailofbits.com/2025/08/06/prompt-injection-engineering-for-attackers-exploiting-github-copilot/\">published a demonstration</a> in which hidden text in a GitHub issue led GitHub Copilot to put a backdoor into the pull request it wrote.",
+  "t": "Ejen AI membaca teks dan bertindak berdasarkannya, dan sebahagian teks itu boleh datang daripada orang yang mahu menyalahgunakannya. Pada Ogos 2025, syarikat keselamatan Trail of Bits <a href=\"https://blog.trailofbits.com/2025/08/06/prompt-injection-engineering-for-attackers-exploiting-github-copilot/\">menerbitkan demonstrasi</a> yang menunjukkan teks tersembunyi dalam satu isu GitHub menyebabkan GitHub Copilot memasukkan pintu belakang ke dalam pull request yang ditulisnya."
+ },
+ "276869c5651f": {
+  "en": "The rule below is the short version of the one at the top of my own repositories. It adds to the other two options and replaces neither.",
+  "t": "Peraturan di bawah ialah versi ringkas bagi peraturan di bahagian atas repositori saya sendiri. Ia melengkapi dua pilihan yang lain dan tidak menggantikan mana-mana daripadanya."
+ },
+ "2addd8c74e99": {
+  "en": "When a Stranger's Pull Request Talks to Your AI: Writing an Outside Contribution Rule · Blog",
+  "t": "Apabila Pull Request Orang Asing Bercakap dengan AI Anda: Menulis Peraturan Sumbangan Luar · Blog"
+ },
+ "2cbce5d5b28e": {
+  "en": "You could let the agent add the label, but a workflow does it even when no agent is running. The common way to do this used the <code>pull_request_target</code> trigger. Since December 2, 2026, <a href=\"https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo/\">GitHub blocks it by default</a> in affected public repositories, so split the job into two files.",
+  "t": "Anda boleh membiarkan ejen menambah label itu, tetapi aliran kerja melakukannya walaupun tiada ejen yang sedang berjalan. Cara biasa untuk melakukannya menggunakan pencetus <code>pull_request_target</code>. Sejak 2 Disember 2026, <a href=\"https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo/\">GitHub menyekatnya secara lalai</a> dalam repositori awam yang terjejas, jadi pecahkan tugas itu kepada dua fail."
+ },
+ "3d57e23f5e70": {
+  "en": "<strong>Look at the raw text.</strong> HTML comments are hidden on the GitHub page but visible to an agent. In the study above, some attacks worked against one small AI model, and none did once those comments were removed.",
+  "t": "<strong>Lihat teks mentahnya.</strong> Ulasan HTML tersembunyi pada halaman GitHub tetapi kelihatan kepada ejen. Dalam kajian di atas, beberapa serangan berjaya terhadap satu model AI kecil, dan tiada satu pun berjaya setelah ulasan itu dibuang."
+ },
+ "40925d20f0f2": {
+  "en": "Step 3: Add the label automatically",
+  "t": "Langkah 3: Tambah label secara automatik"
+ },
+ "4129bc5412db": {
+  "en": "<strong>Option A: Branch protection and required reviews.</strong> Turn these on. They stop a stranger’s code from reaching your main branch. They do nothing about an agent that checks the code out and runs it on your computer before any merge.",
+  "t": "<strong>Pilihan A: Perlindungan cawangan dan semakan wajib.</strong> Hidupkan kedua-duanya. Ia menghalang kod orang yang tidak dikenali daripada sampai ke cawangan utama anda. Ia tidak berbuat apa-apa terhadap ejen yang melakukan checkout kod itu dan menjalankannya pada komputer anda sebelum sebarang penggabungan."
+ },
+ "4d2639a38785": {
+  "en": "For a pull request from someone else, the log reads like this:",
+  "t": "Untuk pull request daripada orang lain, log berbunyi begini:"
+ },
+ "51f39f55b434": {
+  "en": "<strong>Option B: A sandbox.</strong> Running the agent in a container with few permissions limits the damage. It is the strongest protection of the three, and worth having. It does not tell the agent when to stop, or tell you that someone is waiting.",
+  "t": "<strong>Pilihan B: Kotak pasir (sandbox).</strong> Menjalankan ejen dalam bekas (container) dengan sedikit kebenaran mengehadkan kerosakan. Ia perlindungan terkuat antara ketiga-tiganya, dan patut ada. Ia tidak memberitahu ejen bila perlu berhenti, atau memberitahu anda bahawa ada orang yang menunggu."
+ },
+ "5aef74dad8d8": {
+  "en": "This article shows how to write a rule that stops your agent at that point, and how to add a label so you know someone is waiting for you.",
+  "t": "Artikel ini menunjukkan cara menulis peraturan yang menghentikan ejen anda pada ketika itu, dan cara menambah label supaya anda tahu ada orang yang menunggu anda."
+ },
+ "5bf190e1cf6d": {
+  "en": "A short rule and a label that keep unknown code and hidden instructions away from your agent.",
+  "t": "Peraturan pendek dan satu label yang menjauhkan kod yang tidak dikenali dan arahan tersembunyi daripada ejen anda."
+ },
+ "64a7201bfbb5": {
+  "en": "Option C: A written rule and a label",
+  "t": "Pilihan C: Peraturan bertulis dan label"
+ },
+ "680a30a47c36": {
+  "en": "The protections you may already have",
+  "t": "Perlindungan yang mungkin sudah anda ada"
+ },
+ "68c392d12e10": {
+  "en": "Step 4: Decide on your exceptions",
+  "t": "Langkah 4: Tentukan pengecualian anda"
+ },
+ "6a60183047f7": {
+  "en": "You keep a public repository and an AI agent helps you run it. It reads issues, reviews pull requests and runs the tests. One morning a stranger opens a helpful looking pull request. Your agent checks out the branch, installs its packages and runs it on your machine. Nobody asked you first.",
+  "t": "Anda menyelenggara repositori awam dan ejen AI membantu anda mengendalikannya. Ia membaca isu, menyemak pull request dan menjalankan ujian. Pada suatu pagi seorang yang tidak dikenali membuka pull request yang kelihatan membantu. Ejen anda melakukan checkout cawangan itu, memasang pakejnya dan menjalankannya pada mesin anda. Tiada sesiapa bertanya kepada anda dahulu."
+ },
+ "6f0089b3a445": {
+  "en": "These files are a shorter version of the pair in my game’s repository. The script inside them was tested against a stand-in for GitHub, but the shorter files have not run on GitHub yet, so try them in a test repository first.",
+  "t": "Fail ini ialah versi lebih pendek bagi pasangan fail dalam repositori permainan saya. Skrip di dalamnya diuji dengan pengganti GitHub, tetapi fail yang lebih pendek ini belum pernah berjalan di GitHub, jadi cubanya dalam repositori ujian dahulu."
+ },
+ "76ff2a4c8e80": {
+  "en": "Why this matters",
+  "t": "Mengapa ini penting"
+ },
+ "834a6c0eb30c": {
+  "en": "A rule in a text file is an instruction to the agent. It is not a security boundary, and a clever enough attack may get past it. Keep the agent’s access tokens read-only where you can, keep passwords and keys away from the machine it runs on, and review the code yourself before you approve it.",
+  "t": "Peraturan dalam fail teks ialah arahan kepada ejen. Ia bukan sempadan keselamatan, dan serangan yang cukup licik mungkin terlepas daripadanya. Kekalkan token akses ejen sebagai baca sahaja di mana anda boleh, jauhkan kata laluan dan kunci daripada mesin tempat ia berjalan, dan semak sendiri kod itu sebelum anda meluluskannya."
+ },
+ "870865da88cb": {
+  "en": "Put it first in the file your agent reads at the start of its work, such as <code>CLAUDE.md</code> or <code>AGENTS.md</code>. Change <code>your-account</code> to your GitHub name.",
+  "t": "Letakkannya paling atas dalam fail yang dibaca oleh ejen anda pada permulaan kerjanya, seperti <code>CLAUDE.md</code> atau <code>AGENTS.md</code>. Tukar <code>your-account</code> kepada nama GitHub anda."
+ },
+ "8d5bdfc2d31e": {
+  "en": "Open source works because strangers can help, and this rule does not turn them away. It puts a person between their code and your machine, and for most projects a few lines of text and two small workflow files are enough to start.",
+  "t": "Sumber terbuka berjaya kerana orang yang tidak dikenali boleh membantu, dan peraturan ini tidak menghalau mereka. Ia meletakkan seorang manusia antara kod mereka dengan mesin anda, dan untuk kebanyakan projek beberapa baris teks dan dua fail aliran kerja yang kecil sudah memadai untuk bermula."
+ },
+ "8d6f6a2546e0": {
+  "en": "In your repository, open <strong>Issues</strong>, then <strong>Labels</strong>, and add <code>needs-owner-review</code>.",
+  "t": "Dalam repositori anda, buka <strong>Issues</strong>, kemudian <strong>Labels</strong>, dan tambah <code>needs-owner-review</code>."
+ },
+ "908a0769c10b": {
+  "en": "<strong>Hold back workflow runs.</strong> In your repository’s Actions settings, require approval before workflows run for outside contributors.",
+  "t": "<strong>Tahan larian aliran kerja.</strong> Dalam tetapan Actions repositori anda, wajibkan kelulusan sebelum aliran kerja berjalan untuk penyumbang luar."
+ },
+ "9b9644fa2695": {
+  "en": "The second file wakes up when the first one finishes. It runs from your main branch, asks GitHub who opened the pull request, and adds the label. It never downloads the stranger’s code. Save it as <code>.github/workflows/outside-pr-label.yml</code>:",
+  "t": "Fail kedua bangun apabila yang pertama selesai. Ia berjalan dari cawangan utama anda, bertanya kepada GitHub siapa yang membuka pull request itu, dan menambah label. Ia tidak pernah memuat turun kod orang yang tidak dikenali itu. Simpan sebagai <code>.github/workflows/outside-pr-label.yml</code>:"
+ },
+ "bca816c47383": {
+  "en": "Step 1: Write the rule",
+  "t": "Langkah 1: Tulis peraturan"
+ },
+ "c5861210c3a3": {
+  "en": "<strong>Label issues too.</strong> The same check works on the <code>issues</code> trigger.",
+  "t": "<strong>Labelkan isu juga.</strong> Semakan yang sama berfungsi pada pencetus <code>issues</code>."
+ },
+ "dbfa433939a0": {
+  "en": "I packaged the rule and its scripts as a free skill: <a href=\"https://www.agensi.io/skills/outside-contribution-guard\">Outside Contribution Guard on Agensi</a>.",
+  "t": "Saya membungkus peraturan ini dan skripnya sebagai skill percuma: <a href=\"https://www.agensi.io/skills/outside-contribution-guard\">Outside Contribution Guard di Agensi</a>."
+ },
+ "e8b76cc8ff7b": {
+  "en": "Step 2: Create the label",
+  "t": "Langkah 2: Cipta label"
+ },
+ "f41cd0dddada": {
+  "en": "The first file runs on the pull request, has no permissions, and does nothing except finish. Save it as <code>.github/workflows/outside-pr.yml</code>:",
+  "t": "Fail pertama berjalan pada pull request, tiada kebenaran, dan tidak membuat apa-apa selain selesai. Simpan sebagai <code>.github/workflows/outside-pr.yml</code>:"
+ }
+}

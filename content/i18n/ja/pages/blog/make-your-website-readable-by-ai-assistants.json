@@ -1,0 +1,150 @@
+{
+ "06d078016c50": {
+  "en": "<strong>Option A: Rely on normal search work.</strong> A sitemap, clear titles and real text in the HTML help people and assistants alike. Do this first. If your pages are empty without JavaScript, nothing below will make up for it.",
+  "t": "<strong>選択肢 A：通常の検索対策に頼る。</strong>サイトマップ、わかりやすいタイトル、HTML の中の本物のテキストは、人にもアシスタントにも役立ちます。まずこれをやってください。JavaScript なしではページが空になるなら、以下の何をしても埋め合わせはできません。"
+ },
+ "08ffb269541c": {
+  "en": "Add <code>--dry-run</code> to see the result without writing any files.",
+  "t": "<code>--dry-run</code> を加えると、ファイルを書かずに結果を確認できます。"
+ },
+ "0970ce70fd67": {
+  "en": "Add these lines to the <code>&lt;head&gt;</code> of the page, with the right address for each one:",
+  "t": "ページの <code>&lt;head&gt;</code> に、それぞれ正しいアドレスで次の行を加えます。"
+ },
+ "0e29575b6343": {
+  "en": "You ask an AI assistant about your own business. It says it cannot open your website, or it describes services you stopped offering two years ago. Your customers are asking the same question and getting the same answer.",
+  "t": "自分のビジネスについて AI アシスタントに聞いてみます。ウェブサイトを開けないと言われるか、2 年前にやめたサービスを説明されます。お客さんも同じ質問をして、同じ答えを受け取っています。"
+ },
+ "12999c4f43ab": {
+  "en": "Ahrefs <a href=\"https://ahrefs.com/blog/llmstxt-study/\">looked at 137,000 sites</a> and found that 97% of llms.txt files received no requests in May 2026. Its authors call the file “largely decoration” if your goal is to show up in ChatGPT.",
+  "t": "Ahrefs は <a href=\"https://ahrefs.com/blog/llmstxt-study/\">137,000 のサイトを調べ</a>、llms.txt ファイルの 97% が 2026 年 5 月に 1 件のリクエストも受けていなかったことを明らかにしました。ChatGPT に表示されることが目的なら、このファイルは「ほとんど飾り」だと著者たちは述べています。"
+ },
+ "20a5aa7e0d42": {
+  "en": "Step 4: Link each page to its copy",
+  "t": "ステップ 4：各ページからコピーにリンクする"
+ },
+ "230aaeca9b3e": {
+  "en": "<strong>The page is too long.</strong> Tools cut off long pages, and the part you care about may be at the bottom.",
+  "t": "<strong>ページが長すぎる。</strong>ツールは長いページを途中で切ります。大事な部分は、いちばん下にあるかもしれません。"
+ },
+ "403ee94f9d77": {
+  "en": "Why an assistant can’t read a page",
+  "t": "アシスタントがページを読めない理由"
+ },
+ "4179e1371247": {
+  "en": "Each page also has its own Markdown copy next to it. Open one and read it. If something important is missing there, a simple AI reader is probably missing it on the page as well.",
+  "t": "各ページの横には、専用の Markdown のコピーもあります。1 つ開いて読んでください。そこに大事なものが抜けていれば、単純な AI リーダーは、おそらくページでもそれを見落としています。"
+ },
+ "48e3d485493b": {
+  "en": "Be realistic about llms.txt",
+  "t": "llms.txt に現実的な期待を持つ"
+ },
+ "498f34582329": {
+  "en": "What stops ChatGPT and Claude from reading a page, and how to give them a clean copy.",
+  "t": "ChatGPT や Claude がページを読めない原因と、きれいなコピーを渡す方法。"
+ },
+ "5bd62e2f04a8": {
+  "en": "This happened with my own site, where an AI reader could not open the pages at all. This article explains the usual causes, then shows how to publish a clean text copy of every page.",
+  "t": "これは私自身のサイトで起きたことで、ある AI リーダーはページをまったく開けませんでした。この記事では、よくある原因を説明し、それからすべてのページのきれいなテキストコピーを公開する方法を紹介します。"
+ },
+ "5ee9c6e101b0": {
+  "en": "Give two different assistants the address of one page and ask them to summarize it. Then ask about a detail near the bottom. If one of them fails, give it the Markdown address and compare.",
+  "t": "2 つの別々のアシスタントに 1 つのページのアドレスを渡し、要約を頼みます。それから、いちばん下のほうにある細かいことを聞きます。どちらかが失敗したら、Markdown のアドレスを渡して比べてください。"
+ },
+ "62d18cc13478": {
+  "en": "Step 2: Run the script on the built site",
+  "t": "ステップ 2：ビルドしたサイトにスクリプトを実行する"
+ },
+ "65f8b4b90a8e": {
+  "en": "<strong>Check your logs.</strong> They will show whether anything reads these files, so you can decide if they are worth keeping.",
+  "t": "<strong>ログを確認する。</strong>これらのファイルを読むものがあるかどうかがわかるので、残す価値があるかを判断できます。"
+ },
+ "6a204fb555f0": {
+  "en": "Step 5: Tell the search engines",
+  "t": "ステップ 5：検索エンジンに知らせる"
+ },
+ "6d32d67a90a8": {
+  "en": "<strong>Run it on every publish.</strong> Put the command after your build step so the copies are never out of date.",
+  "t": "<strong>公開のたびに実行する。</strong>ビルドステップの後にコマンドを置けば、コピーが古くなることはありません。"
+ },
+ "868bffa28177": {
+  "en": "Point it at the folder you publish, and give it your address:",
+  "t": "公開するフォルダーを指定し、自分のアドレスを渡します。"
+ },
+ "99470b1d9818": {
+  "en": "<strong>Leave pages out on purpose.</strong> Add <code>data-llms-skip</code> to any part of a page you do not want copied. Pages marked <code>noindex</code> are skipped already.",
+  "t": "<strong>意図してページを除く。</strong>コピーされたくない部分には <code>data-llms-skip</code> を加えます。<code>noindex</code> が付いたページは、もとからスキップされます。"
+ },
+ "9cd6b4fd3dcd": {
+  "en": "This is the <code>llms.txt</code> file from that run:",
+  "t": "これが、その実行でできた <code>llms.txt</code> ファイルです。"
+ },
+ "a33f0e583bcc": {
+  "en": "When AI Assistants Can't Read Your Website: Building Markdown Copies and llms.txt · Blog",
+  "t": "AI アシスタントがウェブサイトを読めないとき：Markdown のコピーと llms.txt を作る · ブログ"
+ },
+ "aa4d6df782bd": {
+  "en": "Step 1: Put the content in one place",
+  "t": "ステップ 1：コンテンツを 1 か所に置く"
+ },
+ "b2cb52dd7a36": {
+  "en": "Step 6: Test it",
+  "t": "ステップ 6：テストする"
+ },
+ "b6bc8f83674e": {
+  "en": "Step 3: Check what it made",
+  "t": "ステップ 3：できたものを確認する"
+ },
+ "bd1d0b1a5450": {
+  "en": "Submit your sitemap in Google Search Console and in Bing Webmaster Tools. For assistants that depend on a search index, this step matters more than any of the files above.",
+  "t": "Google Search Console と Bing Webmaster Tools でサイトマップを送信します。検索インデックスに頼るアシスタントにとっては、上のどのファイルよりもこのステップが重要です。"
+ },
+ "be54d753fcae": {
+  "en": "I packaged the full checklist as a free skill: <a href=\"https://www.agensi.io/skills/ai-readable-website\">AI-Readable Website on Agensi</a>.",
+  "t": "チェックリスト全体を無料のスキルにまとめました：<a href=\"https://www.agensi.io/skills/ai-readable-website\">Agensi の AI-Readable Website</a>。"
+ },
+ "d0335e8ca9f9": {
+  "en": "<strong>The content is hidden.</strong> Text inside closed tabs and menus can be dropped.",
+  "t": "<strong>コンテンツが隠れている。</strong>閉じたタブやメニューの中の文章は、捨てられることがあります。"
+ },
+ "d1e2bccfdb11": {
+  "en": "The script reads what is inside the <code>&lt;main&gt;</code> element and leaves out scripts, forms, buttons and hidden parts. A page can be this simple:",
+  "t": "スクリプトは <code>&lt;main&gt;</code> 要素の中身を読み、スクリプト、フォーム、ボタン、隠れた部分を除きます。ページはこれくらい単純で構いません。"
+ },
+ "d84132e35e56": {
+  "en": "<strong>Option B: Write an llms.txt file by hand.</strong> <a href=\"https://llmstxt.org/\">llms.txt</a> is a proposal from September 2024 for a short Markdown file that tells AI tools what your site holds. Writing one is quick. Keeping it right is harder, because nobody remembers it when a page changes.",
+  "t": "<strong>選択肢 B：llms.txt ファイルを手で書く。</strong><a href=\"https://llmstxt.org/\">llms.txt</a> は、サイトに何があるかを AI ツールに伝える短い Markdown ファイルで、2024 年 9 月に提案されました。書くのはすぐです。正しく保つほうが大変です。ページが変わったときに、誰も思い出さないからです。"
+ },
+ "d8e8dadbf9da": {
+  "en": "Option C: Generate everything from the finished site",
+  "t": "選択肢 C：完成したサイトからすべてを生成する"
+ },
+ "db2a7dfa8869": {
+  "en": "Most of what helps an AI assistant read your site is what always helped: real text, clear headings, your own domain and a sitemap. Markdown copies are a small step on top, and they give you an honest view of what a machine sees when it visits.",
+  "t": "AI アシスタントがサイトを読むのに役立つもののほとんどは、昔から役立ってきたものです。本物のテキスト、わかりやすい見出し、独自ドメイン、そしてサイトマップ。Markdown のコピーはその上の小さな一歩で、訪れた機械に何が見えているかを正直に教えてくれます。"
+ },
+ "e1167dfd1607": {
+  "en": "<strong>The content needs JavaScript.</strong> Many tools read only the HTML your server sends. If a script fills in the page, they see an empty one.",
+  "t": "<strong>コンテンツに JavaScript が必要。</strong>多くのツールは、サーバーが送る HTML だけを読みます。スクリプトがページの中身を埋めているなら、ツールには空のページが見えます。"
+ },
+ "e355adc0fd94": {
+  "en": "For a test site with two pages, it printed:",
+  "t": "2 ページのテストサイトでは、次のように表示されました。"
+ },
+ "e85fb2edaa42": {
+  "en": "So I would not build one in the hope of more traffic. I generate mine in case the format becomes a standard. It costs nothing once the script runs, and it gives me one clean address to hand to an assistant today. The Markdown copies are the useful part.",
+  "t": "ですから、アクセスが増えることを期待して作ろうとは思いません。私が生成しているのは、この形式が標準になった場合に備えてのことです。スクリプトが動いてしまえば費用はかからず、今すぐアシスタントに渡せるきれいなアドレスが 1 つ手に入ります。役に立つのは Markdown のコピーのほうです。"
+ },
+ "eff274eff805": {
+  "en": "<strong>The page isn’t in a search index.</strong> Some assistants only know the pages a search engine has found.",
+  "t": "<strong>ページが検索インデックスにない。</strong>アシスタントの中には、検索エンジンが見つけたページしか知らないものがあります。"
+ },
+ "fb07d69f9149": {
+  "en": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/New-LlmsTxt\">New-LlmsTxt</a> is an open source Python script from my collection. It reads the HTML your site already produces, so the copies always match the pages.",
+  "t": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/New-LlmsTxt\">New-LlmsTxt</a> は、私のコレクションにあるオープンソースの Python スクリプトです。サイトがすでに出力している HTML を読むので、コピーは必ずページと一致します。"
+ },
+ "fd5616e28fad": {
+  "en": "<strong>The address is blocked.</strong> Some tools and company networks refuse shared addresses such as <code>github.io</code>. Your own domain avoids this.",
+  "t": "<strong>アドレスがブロックされている。</strong>一部のツールや企業ネットワークは、<code>github.io</code> のような共有アドレスを拒否します。独自ドメインならこれを避けられます。"
+ }
+}

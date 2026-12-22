@@ -1,0 +1,138 @@
+{
+ "03c519026290": {
+  "en": "Save this as <code>count-versions.mjs</code>. It needs Node 18 or newer and Git, and it reads your repository without changing it. Change <code>CODE</code> to the kinds of files that you write yourself.",
+  "t": "これを <code>count-versions.mjs</code> という名前で保存します。Node 18 以降と Git が必要で、リポジトリを読むだけで変更はしません。<code>CODE</code> は、自分で書いているファイルの種類に変えてください。"
+ },
+ "08aea28a21c8": {
+  "en": "Step 1: Write down your versions",
+  "t": "ステップ 1：バージョンを書き出す"
+ },
+ "0cb061192510": {
+  "en": "Dates would be easier to write. Commits are exact, and nobody has to ask what “early December” included.",
+  "t": "日付のほうが書くのは簡単でしょう。しかしコミットなら正確で、「12 月初め」に何が含まれるのかを誰も尋ねずに済みます。"
+ },
+ "1a8bc19253f5": {
+  "en": "Turn your Git history into a public page with the dates, changes and size of each version, using two short scripts and one file you write yourself.",
+  "t": "2 つの短いスクリプトと自分で書く 1 つのファイルを使って、Git の履歴を、各バージョンの日付、変更、サイズを載せた公開ページにします。"
+ },
+ "1b2be77f3216": {
+  "en": "Your client asks what happened in the last three months. You know that it was a lot. You open the list of changes, and it says “fix”, “fix again” and “update packages”. The work is all there, and none of it is visible.",
+  "t": "この 3 か月で何があったのかと、クライアントに聞かれます。たくさんあったことはわかっています。変更の一覧を開くと、「fix」「fix again」「update packages」と書いてあります。仕事はすべてそこにあるのに、何も見えません。"
+ },
+ "278cb1e562ec": {
+  "en": "What the numbers don’t say",
+  "t": "数字が語らないこと"
+ },
+ "3d247d67f095": {
+  "en": "Use the same numbers in your monthly report to a client, so both come from one place.",
+  "t": "クライアントへの月次レポートにも同じ数字を使い、どちらも同じ場所から出るようにします。"
+ },
+ "41d161e7e1a9": {
+  "en": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Get-GitHistoryStats\">Get-GitHistoryStats</a> is a longer version of the first script. It also counts issues from GitHub and lists in data files.",
+  "t": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Get-GitHistoryStats\">Get-GitHistoryStats</a> は、1 つ目のスクリプトの長いバージョンです。GitHub の Issue や、データファイル内のリストも数えます。"
+ },
+ "430d38777f68": {
+  "en": "Save this as <code>history-page.mjs</code>:",
+  "t": "これを <code>history-page.mjs</code> という名前で保存します。"
+ },
+ "479d8a6c1713": {
+  "en": "Count what your users care about, such as reports, languages or supported devices. If they are in a data file, Git can read that file at every version.",
+  "t": "レポート、言語、対応デバイスなど、ユーザーが気にするものを数えます。それがデータファイルにあれば、Git はどのバージョンのそのファイルも読めます。"
+ },
+ "4a84208a2d80": {
+  "en": "Run both scripts before each deploy, and the numbers of the current version stay up to date.",
+  "t": "デプロイのたびに両方のスクリプトを実行すれば、現在のバージョンの数字は最新に保たれます。"
+ },
+ "6638a6d286d0": {
+  "en": "With the four versions of my game, it gives this:",
+  "t": "私のゲームの 4 つのバージョンでは、次のようになります。"
+ },
+ "67432fd18e5a": {
+  "en": "<strong>Commits aren’t effort.</strong> With AI agents, a day can have a hundred of them. My game’s counts are high for that reason, and <a href=\"../write-an-honest-ai-disclosure/\">the disclosure</a> says who wrote the code.",
+  "t": "<strong>コミットは労力ではありません。</strong>AI エージェントを使うと、1 日に 100 個になることもあります。私のゲームの数が多いのはそのためで、誰がコードを書いたかは<a href=\"../write-an-honest-ai-disclosure/\">開示ページ</a>に書いてあります。"
+ },
+ "6c3c09e4f121": {
+  "en": "Create <code>versions.json</code> with the first and last commit of each version. The current one has no end yet.",
+  "t": "各バージョンの最初と最後のコミットを書いた <code>versions.json</code> を作ります。現在のバージョンには、まだ終わりがありません。"
+ },
+ "74cb69911bb7": {
+  "en": "When Progress Is Hard to Show: Building a History Page from Git · Blog",
+  "t": "進捗を見せにくいとき：Git から歴史ページを作る · ブログ"
+ },
+ "860d17e427aa": {
+  "en": "When Progress Is Hard to Show: Building a History Page from Git",
+  "t": "進捗を見せにくいとき：Git から歴史ページを作る"
+ },
+ "8932242df497": {
+  "en": "<strong>Option B: Generate a changelog from commits.</strong> It never forgets. It also publishes every “fix again”, and few clients want to read that.",
+  "t": "<strong>選択肢 B：コミットから変更履歴を生成する。</strong>決して忘れません。その代わり、「fix again」もすべて公開されます。それを読みたいクライアントはほとんどいません。"
+ },
+ "8fdcf7e77278": {
+  "en": "Two decisions are worth a second look:",
+  "t": "詳しく見る価値のある判断が 2 つあります。"
+ },
+ "94845bc34bae": {
+  "en": "<strong>Option A: Write a changelog by hand.</strong> It has the best sentences, and it is the first thing to be skipped in a busy week.",
+  "t": "<strong>選択肢 A：変更履歴を手で書く。</strong>文章はいちばん良いのですが、忙しい週に真っ先に省かれるのもこれです。"
+ },
+ "985add1f899e": {
+  "en": "People forget what a project looked like at the start, and the people who built it forget first. The history is already in your repository. It needs one honest sentence for each version, and someone to count.",
+  "t": "プロジェクトが最初どんな姿だったかを人は忘れます。真っ先に忘れるのは、作った本人たちです。歴史はすでにリポジトリの中にあります。必要なのは、各バージョンに添える正直な 1 文と、数える誰かです。"
+ },
+ "a62f5e5ae700": {
+  "en": "If you need to show a client or an owner where the time went, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you build that view from what you already have.",
+  "t": "時間がどこに使われたのかをクライアントやオーナーに示す必要があるなら、今あるものからその見せ方を作るお手伝いを <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> がします。"
+ },
+ "ae02a2726ed7": {
+  "en": "Step 2: Count",
+  "t": "ステップ 2：数える"
+ },
+ "aea565bb4147": {
+  "en": "<strong>A finished version keeps its numbers.</strong> The script skips a version that has an end and has been counted. Your page doesn’t change its story when you later clean up the repository.",
+  "t": "<strong>完了したバージョンの数字は変わりません。</strong>終わりがあり、すでに数えたバージョンを、スクリプトはスキップします。後でリポジトリを整理しても、ページの話が変わることはありません。"
+ },
+ "af37b3ffac5a": {
+  "en": "<strong>It counts merged pull requests by their title.</strong> Git has no such number. The script looks for the titles that GitHub writes, and a team that renames them will get a zero.",
+  "t": "<strong>マージされたプルリクエストは、タイトルで数えます。</strong>Git にはそのような数字がありません。スクリプトは GitHub が書くタイトルを探すので、それを書き換えるチームではゼロになります。"
+ },
+ "b8e1b97cfd66": {
+  "en": "Let the project count its own work, and keep the numbers of finished versions as they were.",
+  "t": "プロジェクトに自分の仕事を数えさせ、完了したバージョンの数字は当時のまま残しましょう。"
+ },
+ "bdd34c7cc2e3": {
+  "en": "<strong>Lines of code aren’t progress.</strong> A good cleanup makes the number smaller. I show it because it gives a feeling for size, next to numbers that mean more to a player, such as how many kinds of fish there are.",
+  "t": "<strong>コードの行数は進捗ではありません。</strong>良い整理をすれば数字は小さくなります。私がこれを載せているのは、規模の感覚がつかめるからで、魚の種類の数のように、プレイヤーにとってもっと意味のある数字の横に置いています。"
+ },
+ "cfab279b7712": {
+  "en": "<strong>Option C: Your words, counted numbers.</strong> You write one sentence for each version. A script adds the dates, the merged changes and the size.",
+  "t": "<strong>選択肢 C：言葉は自分で、数字は数えて。</strong>各バージョンについて 1 文を書きます。日付、マージされた変更、サイズはスクリプトが加えます。"
+ },
+ "d303a733490a": {
+  "en": "Step 4: Add a picture of each version",
+  "t": "ステップ 4：各バージョンの写真を加える"
+ },
+ "d6531ed920a1": {
+  "en": "This article shows how to build a history page that counts the work from your Git repository, and adds the one thing that Git can’t know: what each version meant.",
+  "t": "この記事では、Git リポジトリから仕事を数え、Git には知りようのないこと、つまり各バージョンが何を意味したのかを加えた歴史ページの作り方を紹介します。"
+ },
+ "ea724f7ca196": {
+  "en": "Numbers convince people who already care. A screenshot shows the progress to everyone else. Take them when a version ends, because it is much harder later. For my game, a script goes back to an old commit, starts the game as it was then and takes the pictures again.",
+  "t": "数字が説得できるのは、すでに関心のある人です。それ以外の全員に進捗を見せるのはスクリーンショットです。後からではずっと難しくなるので、バージョンが終わるときに撮ってください。私のゲームでは、スクリプトが古いコミットに戻り、当時のままのゲームを起動して、写真を撮り直します。"
+ },
+ "eb9b28ee0c71": {
+  "en": "My fishing game has <a href=\"https://deovandski.github.io/Sinoi-the-fisherman/history.html\">such a page</a>. The reason was simple: “This is history in the making so I want to preserve the progress.” Each version has its numbers, what a player could do in it, and screenshots.",
+  "t": "私の釣りゲームには<a href=\"https://deovandski.github.io/Sinoi-the-fisherman/history.html\">そのようなページ</a>があります。理由は単純でした。「これは今まさに作られている歴史だから、進捗を残しておきたい。」各バージョンに、数字、プレイヤーにできたこと、スクリーンショットがあります。"
+ },
+ "f841d55c2c6c": {
+  "en": "<strong>It refuses to count half a history.</strong> Build services often download only the newest commit, and every number would be wrong without any error. In GitHub Actions, set <code>fetch-depth: 0</code> on the checkout step.",
+  "t": "<strong>半分だけの履歴は数えません。</strong>ビルドサービスは最新のコミットだけをダウンロードすることが多く、そうするとエラーも出ずにすべての数字が間違います。GitHub Actions では、チェックアウトのステップに <code>fetch-depth: 0</code> を設定してください。"
+ },
+ "fc98c938b39a": {
+  "en": "<strong>It publishes your pace.</strong> Think about whether clients should see a quiet month before you make the page public.",
+  "t": "<strong>自分のペースが公開されます。</strong>静かな月をクライアントに見せてよいか、ページを公開する前に考えてください。"
+ },
+ "fcf45be56fd5": {
+  "en": "Step 3: Write the page",
+  "t": "ステップ 3：ページを書く"
+ }
+}

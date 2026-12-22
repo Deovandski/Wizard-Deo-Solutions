@@ -1,0 +1,130 @@
+{
+ "0877e8c7c422": {
+  "en": "Option C: The model runs in the browser",
+  "t": "Opsi C: Model berjalan di browser"
+ },
+ "111cdabdad3e": {
+  "en": "<a href=\"https://github.com/mlc-ai/web-llm\">WebLLM</a> is an open source library that runs language models inside a web page. It uses WebGPU, which lets a page use the computer’s graphics card, and which is <a href=\"https://web.dev/blog/webgpu-supported-major-browsers\">now supported in the major browsers</a>. You publish ordinary files. Each visitor’s computer downloads the model once and does the work itself.",
+  "t": "<a href=\"https://github.com/mlc-ai/web-llm\">WebLLM</a> adalah pustaka sumber terbuka yang menjalankan model bahasa di dalam halaman web. Pustaka ini memakai WebGPU, yang memungkinkan halaman memakai kartu grafis komputer, dan yang <a href=\"https://web.dev/blog/webgpu-supported-major-browsers\">sekarang didukung di browser-browser utama</a>. Anda menerbitkan file biasa. Komputer setiap pengunjung mengunduh modelnya sekali dan mengerjakannya sendiri."
+ },
+ "14659ff754e1": {
+  "en": "<strong>Prove it.</strong> Open the browser’s developer tools, choose the Network tab, and summarize a note. After the model has loaded, you should see no request that carries your text.",
+  "t": "<strong>Buktikan.</strong> Buka alat pengembang browser, pilih tab Network, dan ringkas sebuah catatan. Setelah modelnya dimuat, Anda seharusnya tidak melihat permintaan yang membawa teks Anda."
+ },
+ "167bdde9a57f": {
+  "en": "<strong>Offer a smaller model.</strong> WebLLM includes many. Let people with weaker computers choose one.",
+  "t": "<strong>Tawarkan model yang lebih kecil.</strong> WebLLM menyertakan banyak pilihan. Biarkan orang dengan komputer yang lebih lemah memilih salah satunya."
+ },
+ "250bf1fbdad8": {
+  "en": "I should be clear about what was tested. That message comes from a real run in a browser without WebGPU. The rest of this short page was tested with a stand-in for the model, because the test machine had no graphics card. SoundAlike uses the same library, worker and model. Try the page on your own hardware before you build on it.",
+  "t": "Saya harus jelas tentang apa yang sudah diuji. Pesan itu berasal dari proses sungguhan di browser tanpa WebGPU. Sisa halaman pendek ini diuji dengan pengganti untuk modelnya, karena mesin ujinya tidak punya kartu grafis. SoundAlike memakai pustaka, worker, dan model yang sama. Cobalah halamannya di perangkat keras Anda sendiri sebelum mengembangkannya lebih jauh."
+ },
+ "3528378e1389": {
+  "en": "Two details are deliberate. The page checks the graphics card before it offers the button, so nobody downloads gigabytes for nothing. Nothing large is downloaded until the visitor asks for it.",
+  "t": "Ada dua detail yang disengaja. Halaman memeriksa kartu grafis sebelum menawarkan tombolnya, supaya tidak ada yang mengunduh bergiga-giga dengan sia-sia. Tidak ada yang besar yang diunduh sampai pengunjung memintanya."
+ },
+ "37c83439501d": {
+  "en": "You need Node.js. In an empty folder:",
+  "t": "Anda membutuhkan Node.js. Di folder kosong:"
+ },
+ "3baadc2862bc": {
+  "en": "For most tasks, a cloud model under a good contract is still the easier choice. When the text can’t leave, you no longer have to choose between buying a server and giving up. For short summaries and rewrites, the computer on the desk may be enough.",
+  "t": "Untuk sebagian besar tugas, model cloud dengan kontrak yang baik tetap menjadi pilihan yang lebih mudah. Ketika teksnya tidak boleh keluar, Anda tidak lagi harus memilih antara membeli server dan menyerah. Untuk ringkasan dan penulisan ulang yang pendek, komputer di atas meja mungkin sudah cukup."
+ },
+ "3d9f3cadddb4": {
+  "en": "<strong>The rest of the page counts too.</strong> Analytics, chat widgets and browser extensions may be able to read what is typed. Keep them off this page.",
+  "t": "<strong>Bagian lain dari halaman juga berpengaruh.</strong> Analitik, widget obrolan, dan ekstensi browser mungkin bisa membaca apa yang diketik. Jauhkan semua itu dari halaman ini."
+ },
+ "3eec8094943b": {
+  "en": "A worker runs apart from the page, so typing and scrolling stay smooth while the model thinks. Save this as <code>worker.js</code>:",
+  "t": "Worker berjalan terpisah dari halaman, jadi mengetik dan menggulir tetap lancar selagi modelnya berpikir. Simpan ini sebagai <code>worker.js</code>:"
+ },
+ "42bbfb524817": {
+  "en": "Keeping the text on the computer removes one risk. Whether it meets your contract or the law is still a question for the person who handles those.",
+  "t": "Menyimpan teks di komputer menghilangkan satu risiko. Apakah itu memenuhi kontrak Anda atau hukum tetap menjadi pertanyaan untuk orang yang menanganinya."
+ },
+ "46a0c2ff2581": {
+  "en": "<strong>The first use is slow.</strong> The browser has to download a few gigabytes. After that, the model is kept in the browser’s storage.",
+  "t": "<strong>Pemakaian pertama lambat.</strong> Browser harus mengunduh beberapa gigabita. Setelah itu, modelnya disimpan di penyimpanan browser."
+ },
+ "5b635bdfae43": {
+  "en": "Step 5: Run it",
+  "t": "Langkah 5: Jalankan"
+ },
+ "7910a9ed24ad": {
+  "en": "This article shows how to run the model inside the web browser, on the computer that already has the text open. I used this approach in <a href=\"https://deovandski.github.io/HusbandOutWorld-SoundAlike/tech-specs/\">SoundAlike</a>, a free page that rewrites text in the voice of characters from my light novels. It has no server that could see what a visitor types.",
+  "t": "Artikel ini menunjukkan cara menjalankan model di dalam browser web, di komputer yang memang sudah membuka teksnya. Saya memakai pendekatan ini di <a href=\"https://deovandski.github.io/HusbandOutWorld-SoundAlike/tech-specs/\">SoundAlike</a>, halaman gratis yang menulis ulang teks dengan gaya bicara tokoh-tokoh dari novel ringan saya. Halaman itu tidak punya server yang bisa melihat apa yang diketik pengunjung."
+ },
+ "81899b4f574b": {
+  "en": "Step 3: Put the model in a worker",
+  "t": "Langkah 3: Taruh model di dalam worker"
+ },
+ "840de5444fa4": {
+  "en": "<strong>Lock the page down.</strong> A Content Security Policy lists the addresses that a page may contact, and the browser blocks the rest.",
+  "t": "<strong>Batasi halamannya.</strong> Content Security Policy mendaftar alamat yang boleh dihubungi sebuah halaman, dan browser memblokir sisanya."
+ },
+ "89fae675c8bb": {
+  "en": "Save this as <code>index.html</code>:",
+  "t": "Simpan ini sebagai <code>index.html</code>:"
+ },
+ "8ed7ae68792c": {
+  "en": "The model comes to the text, so the text never has to go anywhere.",
+  "t": "Modelnya yang mendatangi teks, jadi teksnya tidak perlu pergi ke mana pun."
+ },
+ "943a47951e15": {
+  "en": "Save this as <code>main.js</code>:",
+  "t": "Simpan ini sebagai <code>main.js</code>:"
+ },
+ "a3c7d53333ff": {
+  "en": "<strong>It needs a decent graphics card.</strong> WebLLM lists this model at about 3.9 GB of graphics memory. A larger one that SoundAlike offers needs about 6.4 GB. Many office laptops and most phones will struggle.",
+  "t": "<strong>Cara ini membutuhkan kartu grafis yang memadai.</strong> WebLLM mencantumkan model ini pada sekitar 3,9 GB memori grafis. Model lebih besar yang ditawarkan SoundAlike membutuhkan sekitar 6,4 GB. Banyak laptop kantor dan sebagian besar ponsel akan kewalahan."
+ },
+ "a67ea264b504": {
+  "en": "If you have text that can’t be sent out and a task that AI could help with, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you decide which of these three options fits.",
+  "t": "Kalau Anda punya teks yang tidak boleh dikirim keluar dan tugas yang bisa dibantu AI, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> dapat membantu Anda menentukan mana dari ketiga opsi ini yang cocok."
+ },
+ "b28cd88ff865": {
+  "en": "Step 1: Set up the project",
+  "t": "Langkah 1: Siapkan proyeknya"
+ },
+ "bb97522cf5e3": {
+  "en": "Open the address it prints. On a computer that can’t run the model, the page says so and stops there:",
+  "t": "Buka alamat yang ditampilkannya. Di komputer yang tidak bisa menjalankan modelnya, halaman mengatakannya dan berhenti di sana:"
+ },
+ "bd8d7f4a082f": {
+  "en": "<strong>Small models make mistakes.</strong> Check the answers, as in <a href=\"../check-ai-answers-before-anyone-sees-them/\">checking AI answers before anyone sees them</a>.",
+  "t": "<strong>Model kecil membuat kesalahan.</strong> Periksa jawabannya, seperti di <a href=\"../check-ai-answers-before-anyone-sees-them/\">memeriksa jawaban AI sebelum dilihat siapa pun</a>."
+ },
+ "bdad8a7dab17": {
+  "en": "Step 2: Create the page",
+  "t": "Langkah 2: Buat halamannya"
+ },
+ "bec36d65adcf": {
+  "en": "Step 4: Check the computer first, then load",
+  "t": "Langkah 4: Periksa komputernya dulu, baru muat"
+ },
+ "bef5a167ba33": {
+  "en": "<strong>Downloads are still visible.</strong> The model files come from Hugging Face and GitHub, so those companies see the computer’s internet address. They do not see the text. You can host the files yourself if that matters.",
+  "t": "<strong>Unduhannya tetap terlihat.</strong> File modelnya berasal dari Hugging Face dan GitHub, jadi kedua perusahaan itu melihat alamat internet komputernya. Mereka tidak melihat teksnya. Anda bisa meng-host file-filenya sendiri kalau itu penting."
+ },
+ "c7f524d0d355": {
+  "en": "<strong>Option A: A cloud service under contract.</strong> Business plans often come with promises about storage and training. This gives you the best models and the least work. If your contract allows it, start here.",
+  "t": "<strong>Opsi A: Layanan cloud dengan kontrak.</strong> Paket bisnis sering disertai janji tentang penyimpanan dan pelatihan. Ini memberi Anda model terbaik dengan pekerjaan paling sedikit. Kalau kontrak Anda mengizinkannya, mulailah dari sini."
+ },
+ "d75dfc8b0980": {
+  "en": "When Customer Text Can't Leave the Building: Running an LLM in the Browser · Blog",
+  "t": "Saat Teks Pelanggan Tidak Boleh Keluar dari Gedung: Menjalankan LLM di Browser · Blog"
+ },
+ "e540f465a8c3": {
+  "en": "What to know before you rely on it",
+  "t": "Yang perlu diketahui sebelum mengandalkannya"
+ },
+ "ea333bdb5681": {
+  "en": "Your team wants AI to summarize customer notes. The notes hold names, addresses and complaints. Your contract says that they may not be sent to another company, and every AI service you look at is another company.",
+  "t": "Tim Anda ingin AI meringkas catatan pelanggan. Catatan itu memuat nama, alamat, dan keluhan. Kontrak Anda menyatakan bahwa catatan itu tidak boleh dikirim ke perusahaan lain, dan setiap layanan AI yang Anda lihat adalah perusahaan lain."
+ },
+ "ed6a18d3cd97": {
+  "en": "<strong>Option B: A model on your own server.</strong> The text stays in your network. You also have to buy a graphics card, run the server, keep it secure and share it between everyone who needs it.",
+  "t": "<strong>Opsi B: Model di server Anda sendiri.</strong> Teksnya tetap di jaringan Anda. Anda juga harus membeli kartu grafis, menjalankan servernya, menjaganya tetap aman, dan membaginya di antara semua orang yang membutuhkannya."
+ }
+}

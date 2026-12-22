@@ -1,0 +1,166 @@
+{
+ "013f02e336b2": {
+  "en": "A picture can also give away a place without any coordinates. A street sign or a view from a window may be enough.",
+  "t": "座標がなくても、写真から場所がわかることがあります。道路標識や窓からの景色だけで十分かもしれません。"
+ },
+ "08b7f8aa4627": {
+  "en": "You need <a href=\"https://exiftool.org\">ExifTool</a>, which is free and runs on Windows, macOS and Linux.",
+  "t": "<a href=\"https://exiftool.org\">ExifTool</a> が必要です。無料で、Windows、macOS、Linux で動きます。"
+ },
+ "09bf75b3758c": {
+  "en": "Step 3: Check and commit",
+  "t": "ステップ 3：確認してコミットする"
+ },
+ "0c5aace9635f": {
+  "en": "Step 2: Remove the locations",
+  "t": "ステップ 2：位置情報を取り除く"
+ },
+ "0e664047a986": {
+  "en": "If you would like an AI agent to find the photos and write the clean-up plan for you to approve, I published a skill for it: <a href=\"https://www.agensi.io/skills/photo-privacy-cleanup\">Photo Privacy Cleanup</a>.",
+  "t": "AI エージェントに写真を見つけさせ、承認用のクリーンアップ計画を書かせたいなら、そのためのスキルを公開しています：<a href=\"https://www.agensi.io/skills/photo-privacy-cleanup\">Photo Privacy Cleanup</a>。"
+ },
+ "1cf9af9948ca": {
+  "en": "Step 4: Decide whether it is worth it",
+  "t": "ステップ 4：やる価値があるかを決める"
+ },
+ "1e3e3bdc48de": {
+  "en": "Part 2: Clear the history",
+  "t": "パート 2：履歴を消す"
+ },
+ "2023eb20d695": {
+  "en": "You publish a few photos on your website. One is of your garden. Hidden in the file are the coordinates of your home, because your phone saves the location with every picture. You notice, remove the location, and publish again. The old file is still in your Git history, where anyone who can copy the repository can read it.",
+  "t": "ウェブサイトに写真を何枚か公開します。1 枚は自宅の庭の写真です。スマートフォンはどの写真にも位置情報を保存するので、ファイルの中には自宅の座標が隠れています。それに気づき、位置情報を取り除いて、もう一度公開します。古いファイルはまだ Git の履歴にあり、リポジトリをコピーできる人なら誰でも読めます。"
+ },
+ "20b669d0fed5": {
+  "en": "Step 6: Rewrite and compare",
+  "t": "ステップ 6：書き換えて比べる"
+ },
+ "24ea38cde97a": {
+  "en": "Then have everyone delete their copy and clone the repository again. One push from an old copy brings the photos back.",
+  "t": "それから、全員に自分のコピーを削除し、リポジトリをクローンし直してもらいます。古いコピーからプッシュが 1 回あれば、写真は戻ってきてしまいます。"
+ },
+ "3bf321441f66": {
+  "en": "<strong>Resize at the same time.</strong> Old full-size originals are often what makes a repository heavy.",
+  "t": "<strong>同時にサイズも縮小する。</strong>リポジトリが重くなる原因は、フルサイズの古い元の写真であることがよくあります。"
+ },
+ "3ca590f987b2": {
+  "en": "Part 3: Stop it from happening again",
+  "t": "パート 3：再発を防ぐ"
+ },
+ "3e7c1a95be0a": {
+  "en": "This article shows how to find photos with a location, remove it without touching the picture, clear the old copies, and stop it from happening again. I had to do this for my own website.",
+  "t": "この記事では、位置情報の入った写真を見つけ、画像に手を加えずにそれを取り除き、古いコピーを消し、再発を防ぐ方法を紹介します。私も自分のウェブサイトで、これをやる必要がありました。"
+ },
+ "4b90ca466dbf": {
+  "en": "On Windows, use double quotes in the Command Prompt instead of single quotes.",
+  "t": "Windows のコマンドプロンプトでは、単一引用符の代わりに二重引用符を使ってください。"
+ },
+ "4f9e0f602735": {
+  "en": "Copies that someone has already downloaded, forks, search engine caches and web archives are out of reach. Treat the location as known if the photo was public for long.",
+  "t": "誰かがすでにダウンロードしたコピー、フォーク、検索エンジンのキャッシュ、ウェブアーカイブには手が届きません。写真が長く公開されていたなら、その場所は知られているものと考えてください。"
+ },
+ "50d0e410b6ca": {
+  "en": "<strong>Option B: Export the photos again without the extra data.</strong> Most photo editors can do this. It usually compresses the picture a second time and may drop the date as well. The old copies stay in Git.",
+  "t": "<strong>選択肢 B：余分なデータなしで写真を書き出し直す。</strong>ほとんどの写真編集ソフトでできます。たいていは画像がもう一度圧縮され、日付も失われることがあります。古いコピーは Git に残ります。"
+ },
+ "5422bc73cdb4": {
+  "en": "Fixing the current file feels like the end of the job, and with Git it is only the first half. Clean the files today, because that takes five minutes. Then decide with a clear head whether the history is worth rewriting.",
+  "t": "今のファイルを直すと仕事が終わったように感じますが、Git ではまだ前半にすぎません。5 分で済むので、ファイルは今日きれいにしてください。それから、履歴を書き換える価値があるかどうかを冷静に決めてください。"
+ },
+ "5ec977c4e4af": {
+  "en": "Continue only if you see <code>Current files unchanged</code>. Until this point nothing has left your computer, and you can delete the folder and start over.",
+  "t": "<code>Current files unchanged</code> と表示された場合だけ続けてください。ここまでは何もコンピューターの外に出ていないので、フォルダーを削除して最初からやり直せます。"
+ },
+ "67d71cf8ab1e": {
+  "en": "When Deleting the Photo Isn't Enough: Removing GPS Locations from Git History · Blog",
+  "t": "写真を削除しただけでは足りないとき：Git の履歴から GPS の位置情報を取り除く · ブログ"
+ },
+ "6823214ee692": {
+  "en": "In a test folder with two pictures, one of them had a location:",
+  "t": "写真が 2 枚あるテスト用フォルダーでは、1 枚に位置情報がありました。"
+ },
+ "6aeb083c09c7": {
+  "en": "Steps 1 to 6 were tested on a small sample repository for this article. Try them on a copy of yours before you do it for real.",
+  "t": "ステップ 1 から 6 は、この記事のために小さなサンプルのリポジトリでテストしました。本番の前に、自分のリポジトリのコピーで試してください。"
+ },
+ "6f6c752aad51": {
+  "en": "Step 5: List the old copies",
+  "t": "ステップ 5：古いコピーを一覧にする"
+ },
+ "72d4479cfb1b": {
+  "en": "Be aware of what this includes. <code>drop.txt</code> holds every old version of every JPEG, with or without a location, and every JPEG you have deleted. If you want any of them, save them first. If an old branch or tag still uses a photo with a location, that photo is kept, so clean or delete those branches before you start.",
+  "t": "これに何が含まれるかを知っておいてください。<code>drop.txt</code> には、位置情報の有無にかかわらず、すべての JPEG の古いバージョンと、削除したすべての JPEG が入ります。必要なものがあれば、先に保存してください。古いブランチやタグが位置情報入りの写真をまだ使っていると、その写真は残るので、始める前にそのブランチをきれいにするか削除してください。"
+ },
+ "81970e96f6cf": {
+  "en": "Part 1: Clean the files",
+  "t": "パート 1：ファイルをきれいにする"
+ },
+ "84cf269a9aed": {
+  "en": "Run the command from Step 1 again. When it lists no photos, commit and push the clean files.",
+  "t": "ステップ 1 のコマンドをもう一度実行します。写真が 1 枚も表示されなければ、きれいになったファイルをコミットしてプッシュします。"
+ },
+ "8628400ca745": {
+  "en": "Add a check that fails when a photo has a location. In GitHub Actions:",
+  "t": "写真に位置情報があれば失敗するチェックを加えます。GitHub Actions ではこうです。"
+ },
+ "8f6d93bc937d": {
+  "en": "This step rewrites your repository for everyone. Commit numbers change, open pull requests break, and every copy on every computer has to be replaced. GitHub recommends it <a href=\"https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository\">only for data that can’t be revoked or replaced</a>, such as personal information. A home address fits that. A photo of a public monument probably doesn’t.",
+  "t": "このステップは、全員のリポジトリを書き換えます。コミット番号は変わり、開いているプルリクエストは壊れ、すべてのコンピューターのすべてのコピーを置き換えなければなりません。GitHub は、個人情報のように<a href=\"https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository\">取り消しや交換ができないデータに限って</a>これを勧めています。自宅の住所はそれに当てはまります。公共の記念碑の写真は、おそらく当てはまりません。"
+ },
+ "a36f1db85eba": {
+  "en": "If you go ahead, make a backup first, merge or close open pull requests, and ask everyone to stop pushing.",
+  "t": "進めるなら、まずバックアップを取り、開いているプルリクエストをマージするか閉じ、全員にプッシュを止めてもらってください。"
+ },
+ "a499a7f9c546": {
+  "en": "The picture itself is not compressed again. In the test, every pixel was the same before and after, and the date was still there.",
+  "t": "画像自体が再圧縮されることはありません。テストでは、前後ですべてのピクセルが同じで、日付も残っていました。"
+ },
+ "a4d711e91266": {
+  "en": "What this can’t fix",
+  "t": "これでは直せないこと"
+ },
+ "a72848e0b99e": {
+  "en": "A check in GitHub runs after the push, when the photo is already in the history. Run the same command on your computer before you commit, and use this one as a safety net.",
+  "t": "GitHub でのチェックはプッシュの後に動くので、そのとき写真はもう履歴に入っています。コミットする前に自分のコンピューターで同じコマンドを実行し、こちらは安全網として使ってください。"
+ },
+ "ade300bf819e": {
+  "en": "<strong>Clean on arrival.</strong> My website removes locations from new photos before every build, so nobody has to remember.",
+  "t": "<strong>届いた時点できれいにする。</strong>私のウェブサイトは、ビルドのたびにその前に新しい写真から位置情報を取り除くので、誰も覚えておく必要がありません。"
+ },
+ "b1737940b0e0": {
+  "en": "Your repository remembers where every picture was taken, even after you fix it.",
+  "t": "直した後でも、リポジトリはすべての写真の撮影場所を覚えています。"
+ },
+ "bdf6611d1481": {
+  "en": "Step 1: Find the photos",
+  "t": "ステップ 1：写真を見つける"
+ },
+ "bf3faf8d332e": {
+  "en": "You need <code>git-filter-repo</code> version 2.47 or later (<code>pip install git-filter-repo</code>). Work in a fresh mirror and not in your normal folder:",
+  "t": "<code>git-filter-repo</code> のバージョン 2.47 以降が必要です（<code>pip install git-filter-repo</code>）。普段のフォルダーではなく、新しいミラーで作業してください。"
+ },
+ "c05319ac9e7b": {
+  "en": "<strong>Look at other formats.</strong> ExifTool can read HEIC, PNG and video files too. Test on a copy first.",
+  "t": "<strong>ほかの形式も見る。</strong>ExifTool は HEIC、PNG、動画ファイルも読めます。まずコピーでテストしてください。"
+ },
+ "cc7f8cff529a": {
+  "en": "GitHub refuses to update the parts that belong to old pull requests, and that is expected. The old commits can still be reached there, so <a href=\"https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository#fully-removing-the-data-from-github\">ask GitHub Support to remove them</a>. The page lists what they need from you.",
+  "t": "GitHub は古いプルリクエストに属する部分の更新を拒否しますが、それは想定どおりです。古いコミットにはまだそこから到達できるので、<a href=\"https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository#fully-removing-the-data-from-github\">GitHub サポートに削除を依頼してください</a>。必要な情報は、そのページに載っています。"
+ },
+ "e00f72d2a3e4": {
+  "en": "Step 7: Push, and finish the job on GitHub",
+  "t": "ステップ 7：プッシュし、GitHub 側で仕上げる"
+ },
+ "eac907905d9e": {
+  "en": "This changes the files in place. Keep a copy of any photo whose location you want for your own albums.",
+  "t": "これはファイルを直接変更します。自分のアルバム用に位置情報を残したい写真があれば、コピーを取っておいてください。"
+ },
+ "f4e5ff041c12": {
+  "en": "<strong>Option C: Clean the files, then the history.</strong> This takes three commands for the files and a careful half hour for the history.",
+  "t": "<strong>選択肢 C：まずファイルを、次に履歴をきれいにする。</strong>ファイルにはコマンド 3 つ、履歴には慎重な 30 分が必要です。"
+ },
+ "fb723842769f": {
+  "en": "<strong>Option A: Turn off location in the camera app.</strong> Do this if you like. It helps with future photos and does nothing for the ones you already published.",
+  "t": "<strong>選択肢 A：カメラアプリの位置情報をオフにする。</strong>したければしてください。これからの写真には効きますが、すでに公開したものには何の効果もありません。"
+ }
+}

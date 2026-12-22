@@ -1,0 +1,166 @@
+{
+ "0068a5142986": {
+  "en": "First commit, with <code>VERSION</code> at 1.4",
+  "t": "commit แรก โดย <code>VERSION</code> อยู่ที่ 1.4"
+ },
+ "0c1e67a77c90": {
+  "en": "The game uses a longer version of the script, <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Get-BuildVersion\">Get-BuildVersion</a>. It can read the version from a Godot, .NET or Python project file. It also makes the single growing number that Android needs, so version 1.5.1 becomes 1050001.",
+  "t": "เกมใช้สคริปต์ฉบับที่ยาวกว่าคือ <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Get-BuildVersion\">Get-BuildVersion</a> มันอ่านเวอร์ชันจากไฟล์โปรเจกต์ของ Godot, .NET หรือ Python ได้ และยังสร้างตัวเลขเดียวที่เพิ่มขึ้นเรื่อยๆ ซึ่ง Android ต้องใช้ เวอร์ชัน 1.5.1 จึงกลายเป็น 1050001"
+ },
+ "0c5b1a0e9d4e": {
+  "en": "Save this as <code>tools/version.sh</code>:",
+  "t": "บันทึกเป็น <code>tools/version.sh</code>:"
+ },
+ "1e3cd02808d6": {
+  "en": "Step 5: Never commit the full number",
+  "t": "ขั้นตอนที่ 5: อย่า commit หมายเลขเต็ม"
+ },
+ "2972cb57ad0a": {
+  "en": "Pull request 2 merged (two commits)",
+  "t": "merge pull request 2 (สอง commit)"
+ },
+ "394dd58ab0b9": {
+  "en": "This article shows how to stop writing the last number at all, and let the build work it out.",
+  "t": "บทความนี้แสดงวิธีเลิกเขียนเลขสุดท้ายไปเลย แล้วให้ build คิดให้"
+ },
+ "40b6272a14cd": {
+  "en": "<strong>Option B: The build’s run number.</strong> GitHub gives each run of a workflow a number that grows by one, called <a href=\"https://docs.github.com/en/actions/reference/workflows-and-actions/variables\"><code>GITHUB_RUN_NUMBER</code></a>. It takes one line to use. Failed runs count too, so there are gaps, and you can’t work out the version on your own computer.",
+  "t": "<strong>ทางเลือก B: หมายเลขการรันของ build</strong> GitHub ให้หมายเลขแก่การรัน workflow แต่ละครั้งโดยเพิ่มทีละหนึ่ง เรียกว่า <a href=\"https://docs.github.com/en/actions/reference/workflows-and-actions/variables\"><code>GITHUB_RUN_NUMBER</code></a> ใช้แค่บรรทัดเดียว แต่การรันที่ล้มเหลวก็นับด้วย จึงมีช่วงที่ข้ามไป และคุณคำนวณเวอร์ชันบนคอมพิวเตอร์ของตัวเองไม่ได้"
+ },
+ "53caad9da4c8": {
+  "en": "<strong>It can change if history changes.</strong> Rewriting the main branch changes the count. Never do that after you publish a version.",
+  "t": "<strong>มันอาจเปลี่ยนถ้าประวัติเปลี่ยน</strong> การเขียนประวัติของ branch หลักใหม่ทำให้จำนวนนับเปลี่ยน อย่าทำแบบนั้นเด็ดขาดหลังจากคุณเผยแพร่เวอร์ชันไปแล้ว"
+ },
+ "57d5f4a65e20": {
+  "en": "Your main branch already has a number that goes up by one with each merged pull request, which is the count of its commits. You only have to decide where to start counting.",
+  "t": "branch หลักของคุณมีตัวเลขที่เพิ่มขึ้นหนึ่งทุกครั้งที่ merge pull request อยู่แล้ว คือจำนวน commit ของมัน คุณแค่ต้องตัดสินใจว่าจะเริ่มนับจากตรงไหน"
+ },
+ "679a8272b2ff": {
+  "en": "Option C: Count the merges",
+  "t": "ทางเลือก C: นับการ merge"
+ },
+ "692a7b062168": {
+  "en": "Later steps can read <code>$VERSION</code>. For a .NET project, that is <code>dotnet publish -p:Version=$VERSION</code>. If you forget <code>fetch-depth</code>, the script stops and says so, because a wrong version is worse than a failed build.",
+  "t": "ขั้นตอนถัดๆ ไปอ่าน <code>$VERSION</code> ได้ สำหรับโปรเจกต์ .NET ก็คือ <code>dotnet publish -p:Version=$VERSION</code> ถ้าคุณลืม <code>fetch-depth</code> สคริปต์จะหยุดและบอกให้รู้ เพราะเวอร์ชันที่ผิดแย่กว่า build ที่ล้มเหลว"
+ },
+ "6e216c8005a9": {
+  "en": "Pull request 1 merged (two commits)",
+  "t": "merge pull request 1 (สอง commit)"
+ },
+ "70f59d2deb14": {
+  "en": "<strong>Mark test builds.</strong> Add <code>-pr</code> to the end when the build runs for a pull request, so nobody mistakes it for a release.",
+  "t": "<strong>ทำเครื่องหมาย build ทดสอบ</strong> เติม <code>-pr</code> ต่อท้ายเมื่อ build รันสำหรับ pull request จะได้ไม่มีใครเข้าใจผิดว่าเป็นรุ่นจริง"
+ },
+ "73916fe2da9b": {
+  "en": "No pull request touched the third number, so none of them can conflict over it.",
+  "t": "ไม่มี pull request ไหนแตะเลขที่สาม จึงไม่มีตัวไหน conflict กันเพราะเลขนั้นได้"
+ },
+ "74e9d38b49d0": {
+  "en": "My fishing game has used this since the start of December. On December 21 it was at version 0.4.248, and nobody had typed the 248.",
+  "t": "เกมตกปลาของผมใช้วิธีนี้มาตั้งแต่ต้นเดือนธันวาคม ณ วันที่ 21 ธันวาคมอยู่ที่เวอร์ชัน 0.4.248 และไม่เคยมีใครพิมพ์เลข 248"
+ },
+ "7661e6591fd9": {
+  "en": "What happened",
+  "t": "เกิดอะไรขึ้น"
+ },
+ "7938636247ec": {
+  "en": "<strong>Tag what you release.</strong> The build can add a Git tag with the version when it publishes.",
+  "t": "<strong>ติดแท็กสิ่งที่คุณออกรุ่น</strong> build เพิ่มแท็ก Git ที่มีเวอร์ชันได้เมื่อเผยแพร่"
+ },
+ "7cd3d28b8b5c": {
+  "en": "Pull request 4 merged",
+  "t": "merge pull request 4"
+ },
+ "823b22c87615": {
+  "en": "The rule is short. A person writes the first two numbers, such as <code>1.4</code>. The third number is how many merges came after that line last changed.",
+  "t": "กฎนั้นสั้นมาก คนเขียนสองเลขแรก เช่น <code>1.4</code> ส่วนเลขที่สามคือจำนวนการ merge ที่เกิดขึ้นหลังจากบรรทัดนั้นเปลี่ยนครั้งล่าสุด"
+ },
+ "98c8b009a62b": {
+  "en": "Step 3: Watch it count",
+  "t": "ขั้นตอนที่ 3: ดูมันนับ"
+ },
+ "9ae7bea7337c": {
+  "en": "When Every Pull Request Wants the Next Version Number: Letting the Build Count · Blog",
+  "t": "เมื่อทุก pull request อยากได้หมายเลขเวอร์ชันถัดไป: ให้ build เป็นคนนับ · บล็อก"
+ },
+ "a294415312ac": {
+  "en": "How it works in a real project",
+  "t": "มันทำงานอย่างไรในโปรเจกต์จริง"
+ },
+ "a6ba1e8bf592": {
+  "en": "Step 2: Let Git count the rest",
+  "t": "ขั้นตอนที่ 2: ให้ Git นับที่เหลือ"
+ },
+ "a7c219577ae9": {
+  "en": "In a test repository with four merged pull requests, it printed this after each step:",
+  "t": "ใน repository ทดสอบที่มี pull request ซึ่ง merge แล้วสี่ตัว มันแสดงผลนี้หลังแต่ละขั้น:"
+ },
+ "a88eaf0ca134": {
+  "en": "<strong>Show the version in the app.</strong> When someone reports a problem, the number leads you to the exact merge.",
+  "t": "<strong>แสดงเวอร์ชันในแอป</strong> เมื่อมีคนรายงานปัญหา ตัวเลขนี้พาคุณไปยังการ merge ที่ตรงตัว"
+ },
+ "b1ec854b65b5": {
+  "en": "Pull request 3 merged, and it sets <code>VERSION</code> to 1.5",
+  "t": "merge pull request 3 ซึ่งตั้ง <code>VERSION</code> เป็น 1.5"
+ },
+ "bbd80cf7e2de": {
+  "en": "Build",
+  "t": "build"
+ },
+ "bcc5a71727ca": {
+  "en": "Step 4: Use it in the build",
+  "t": "ขั้นตอนที่ 4: ใช้มันใน build"
+ },
+ "ca3f5084ba03": {
+  "en": "The build writes the full version into the app, and that change stays in the build. If someone commits <code>1.4.3</code> to the file, the script stops with this message:",
+  "t": "build เขียนเวอร์ชันเต็มลงในแอป และการเปลี่ยนแปลงนั้นอยู่แค่ใน build ถ้ามีคน commit <code>1.4.3</code> ลงในไฟล์ สคริปต์จะหยุดพร้อมข้อความนี้:"
+ },
+ "d19fbd09d565": {
+  "en": "Change it when a release means something to your users. That is a decision, so a person makes it, in a pull request like any other.",
+  "t": "เปลี่ยนมันเมื่อการออกรุ่นมีความหมายต่อผู้ใช้ของคุณ นั่นคือการตัดสินใจ คนจึงเป็นผู้ทำ ใน pull request เหมือนเรื่องอื่นๆ"
+ },
+ "d35f857c3742": {
+  "en": "GitHub downloads only the latest commit by default, and then there is nothing to count. Ask for the full history:",
+  "t": "โดยค่าเริ่มต้น GitHub ดาวน์โหลดแค่ commit ล่าสุด แล้วก็ไม่มีอะไรให้นับ ขอประวัติทั้งหมด:"
+ },
+ "e3f6f42d5afe": {
+  "en": "Most version numbers are typed by a person who is only adding one to the last. Git already knows that number. Keep the part that is a decision, and let the build do the arithmetic.",
+  "t": "หมายเลขเวอร์ชันส่วนใหญ่พิมพ์โดยคนที่แค่บวกหนึ่งให้เลขก่อนหน้า Git รู้เลขนั้นอยู่แล้ว เก็บส่วนที่เป็นการตัดสินใจไว้ แล้วให้ build คิดเลข"
+ },
+ "e494f175fadf": {
+  "en": "<strong>It needs a clean main branch.</strong> Merge with merge commits or squash merges. If you push ten small commits straight to main, they count as ten.",
+  "t": "<strong>มันต้องการ branch หลักที่สะอาด</strong> merge ด้วย merge commit หรือ squash merge ถ้าคุณ push commit เล็กๆ สิบตัวตรงเข้า main มันจะนับเป็นสิบ"
+ },
+ "e9f114211554": {
+  "en": "Step 1: Write the first two numbers",
+  "t": "ขั้นตอนที่ 1: เขียนสองเลขแรก"
+ },
+ "eb70d2bebb29": {
+  "en": "<strong>It says nothing about what changed.</strong> Version 1.4.7 may be a spelling fix or a new screen. If other developers rely on your version numbers to know what is safe to update, use Option A.",
+  "t": "<strong>มันไม่บอกอะไรเลยว่ามีอะไรเปลี่ยน</strong> เวอร์ชัน 1.4.7 อาจเป็นการแก้คำสะกดหรือหน้าจอใหม่ ถ้านักพัฒนาคนอื่นอาศัยหมายเลขเวอร์ชันของคุณเพื่อรู้ว่าอัปเดตได้อย่างปลอดภัยหรือไม่ ให้ใช้ทางเลือก A"
+ },
+ "eb7baf442ab2": {
+  "en": "Write the first two numbers by hand and let Git work out the third.",
+  "t": "เขียนสองเลขแรกด้วยมือ แล้วให้ Git คิดเลขที่สาม"
+ },
+ "ec5bfd02f13b": {
+  "en": "<strong>Option A: A release tool.</strong> Tools such as <a href=\"https://github.com/semantic-release/semantic-release\">semantic-release</a> read your commit messages and decide whether the next version is a fix, a feature or a breaking change. They also write release notes. This is a good choice for a library that other people depend on. In return, everyone has to write commit messages in a fixed format, and that includes your AI agents.",
+  "t": "<strong>ทางเลือก A: เครื่องมือออกรุ่น</strong> เครื่องมืออย่าง <a href=\"https://github.com/semantic-release/semantic-release\">semantic-release</a> อ่านข้อความ commit ของคุณแล้วตัดสินว่าเวอร์ชันถัดไปเป็นการแก้ไข ฟีเจอร์ หรือการเปลี่ยนแปลงที่ทำให้ของเดิมใช้ไม่ได้ มันยังเขียนบันทึกประจำรุ่นด้วย เป็นทางเลือกที่ดีสำหรับไลบรารีที่คนอื่นพึ่งพา แลกกับการที่ทุกคนต้องเขียนข้อความ commit ในรูปแบบตายตัว และนั่นรวมถึง AI เอเจนต์ของคุณด้วย"
+ },
+ "eccef3307ce4": {
+  "en": "Version numbers are one of several lines that agents fight over. I wrote about the others in <a href=\"../build-a-merge-friendly-repo-for-ai-agents/\">building a merge-friendly repo for AI agents</a>. If you want help setting this up for your team, <a href=\"https://www.wizarddeosolutions.com/\">get in touch</a>.",
+  "t": "หมายเลขเวอร์ชันเป็นหนึ่งในหลายบรรทัดที่เอเจนต์แย่งกัน ผมเขียนเรื่องที่เหลือไว้ใน<a href=\"../build-a-merge-friendly-repo-for-ai-agents/\">การสร้าง repository ที่ merge ง่ายสำหรับ AI เอเจนต์</a> ถ้าคุณอยากได้คนช่วยตั้งค่าเรื่องนี้ให้ทีม <a href=\"https://www.wizarddeosolutions.com/\">ติดต่อมาได้เลย</a>"
+ },
+ "ee0973a82744": {
+  "en": "Two pull requests are open. Both change the version from 1.4.2 to 1.4.3, because both are the next release. You merge the first one, and the second one now has a conflict on a line that has nothing to do with its work. With AI agents opening several pull requests a day, this stops being a small annoyance.",
+  "t": "มี pull request เปิดอยู่สองตัว ทั้งคู่เปลี่ยนเวอร์ชันจาก 1.4.2 เป็น 1.4.3 เพราะทั้งคู่คือรุ่นถัดไป คุณ merge ตัวแรก แล้วตัวที่สองก็มี conflict ในบรรทัดที่ไม่เกี่ยวกับงานของมันเลย เมื่อมี AI เอเจนต์เปิด pull request วันละหลายตัว เรื่องนี้ก็ไม่ใช่ความรำคาญเล็กๆ อีกต่อไป"
+ },
+ "ee6885dff891": {
+  "en": "Create a file called <code>VERSION</code> in your repository with one line in it:",
+  "t": "สร้างไฟล์ชื่อ <code>VERSION</code> ใน repository ของคุณโดยมีบรรทัดเดียว:"
+ },
+ "fb0a975b97ad": {
+  "en": "The important part is <code>--first-parent</code>. It tells Git to follow the main branch only, so a pull request counts as one, however many commits it has inside.",
+  "t": "ส่วนสำคัญคือ <code>--first-parent</code> มันบอกให้ Git ตามเฉพาะ branch หลัก pull request หนึ่งตัวจึงนับเป็นหนึ่ง ไม่ว่าข้างในจะมีกี่ commit"
+ }
+}

@@ -1,0 +1,122 @@
+{
+ "0fb047c39e61": {
+  "en": "Then check that the tests can fail. Remove the line <code>Kilograms = null;</code> and run them again. <code>Forgets_the_weight_when_the_cable_is_pulled</code> fails, which is the exact bug from the start of this article.",
+  "t": "然后检查这些测试会不会失败。删掉 <code>Kilograms = null;</code> 那一行，再运行一次。<code>Forgets_the_weight_when_the_cable_is_pulled</code> 会失败，而这正是本文开头的那个 Bug。"
+ },
+ "20af34b8ae6f": {
+  "en": "Microsoft also has a ready-made <a href=\"https://learn.microsoft.com/en-us/dotnet/core/extensions/timeprovider-testing\">FakeTimeProvider</a>. For one method, these five lines are enough.",
+  "t": "Microsoft 也有一个现成的 <a href=\"https://learn.microsoft.com/en-us/dotnet/core/extensions/timeprovider-testing\">FakeTimeProvider</a>。只为一个方法的话，这五行就够了。"
+ },
+ "20e63cb52320": {
+  "en": "<strong>Option A: Test by hand.</strong> You need this at least once with every real device, because only the device knows how it behaves. You won’t repeat ten steps by hand after each change, though.",
+  "t": "<strong>方案 A：手动测试。</strong>对每台真实设备，你至少都需要做一次，因为只有设备自己知道它会有什么表现。不过，你不会在每次改动之后都手动重复十个步骤。"
+ },
+ "2352ac60c3ce": {
+  "en": "Your app reads the weight from a shipping scale. It works on your desk. In the warehouse somebody pulls the cable, another program grabs the port, or the scale prints an error, and the app shows the last weight as if it were the current one. You can’t rehearse any of that, because the only scale is in the warehouse.",
+  "t": "你的应用从一台物流秤读取重量。在你的桌上它运行正常。到了仓库，有人拔掉线缆，另一个程序占用了端口，或者秤输出了一个错误，而应用却把上一次的重量当成当前重量来显示。这些你都没法演练，因为唯一的那台秤在仓库里。"
+ },
+ "28d7bdc18118": {
+  "en": "Step 4: Pull the plug",
+  "t": "第 4 步：拔掉插头"
+ },
+ "2dd08720a0da": {
+  "en": "<strong>Count the messages.</strong> My LED tests also check that a picture the module already shows isn’t sent again, which keeps the cable quiet.",
+  "t": "<strong>数一数消息。</strong>我的 LED 测试还会检查：模块已经在显示的图片不会再次发送，这样线缆就能保持安静。"
+ },
+ "2fb84e107bca": {
+  "en": "These tests use xUnit:",
+  "t": "这些测试使用 xUnit："
+ },
+ "467410a5df6f": {
+  "en": "This article shows how to replace the device with a small stand-in, so that you can test a pulled cable in a few milliseconds.",
+  "t": "本文介绍如何用一个小小的替身来代替设备，让你在几毫秒内就能测试拔掉线缆的情况。"
+ },
+ "46a6270ef380": {
+  "en": "You don’t need the device to test what your code does when the device misbehaves. You need one small interface, and the patience to write down how things go wrong.",
+  "t": "要测试设备出毛病时你的代码会怎样，并不需要设备。你需要的是一个小小的接口，以及把各种出错方式写下来的耐心。"
+ },
+ "478d7035cb34": {
+  "en": "<strong>It doesn’t cover two things happening at once.</strong> If you poll from one thread and read <code>Kilograms</code> from another, that needs its own design.",
+  "t": "<strong>它不涵盖两件事同时发生的情况。</strong>如果你从一个线程轮询，又从另一个线程读取 <code>Kilograms</code>，那就需要专门的设计。"
+ },
+ "4a37f159c451": {
+  "en": "When You Can't Test Without the Hardware: Building a Fake Device in C# · Blog",
+  "t": "当没有硬件就无法测试：用 C# 做一个假设备 · 博客"
+ },
+ "570b02f9bcea": {
+  "en": "<strong>Record a real session.</strong> Save what the device sent for ten minutes, and play it back through the fake.",
+  "t": "<strong>录下一次真实的会话。</strong>保存设备十分钟内发送的内容，再通过替身重放。"
+ },
+ "5aa4ef582ba7": {
+  "en": "The comments are part of the design. They say what a busy port and a silent scale look like, so the fake and the real one behave the same way.",
+  "t": "注释是设计的一部分。它们写明端口被占用和秤没有反应时是什么样子，所以替身和真设备会有同样的表现。"
+ },
+ "5adce6148ce9": {
+  "en": "Step 3: Write the fakes",
+  "t": "第 3 步：编写替身"
+ },
+ "6bd005a9edf3": {
+  "en": "If you have a Windows app that talks to equipment and nobody dares to change it, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help.",
+  "t": "如果你有一个与设备通信、却没人敢改动的 Windows 应用，<a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> 可以帮忙。"
+ },
+ "6bdf9ff3b537": {
+  "en": "Put as little as possible behind the interface. Save this in <code>Scale.cs</code>:",
+  "t": "放在接口后面的东西越少越好。把它保存在 <code>Scale.cs</code> 里："
+ },
+ "83e17d10f0eb": {
+  "en": "This class needs the <code>System.IO.Ports</code> package. It compiles, but no test touches it, so keep it as thin as this. Everything that makes a decision belongs on the other side of the line.",
+  "t": "这个类需要 <code>System.IO.Ports</code> 包。它能编译，但没有任何测试碰到它，所以请让它保持这样薄薄的一层。凡是要作判断的部分，都属于界线的另一边。"
+ },
+ "8e1760fca12f": {
+  "en": "Put a small interface between your code and the cable, and pull the plug in a test.",
+  "t": "在你的代码和线缆之间放一个小小的接口，然后在测试里拔掉插头。"
+ },
+ "9e001a753523": {
+  "en": "<strong>Option C: A fake behind an interface.</strong> Your code talks to an interface with three methods. In the app, that is the serial port. In a test, it is a class that does what you tell it to.",
+  "t": "<strong>方案 C：接口后面的替身。</strong>你的代码与一个有三个方法的接口通信。在应用里，它是串口。在测试里，它是一个你让它做什么它就做什么的类。"
+ },
+ "a430ccdfa54b": {
+  "en": "With tests for a normal reading, a silent scale and a line like <code>ERR 04</code> as well, the result is:",
+  "t": "再加上正常读数、没有反应的秤，以及像 <code>ERR 04</code> 这样一行内容的测试，结果是："
+ },
+ "b19189481893": {
+  "en": "<strong>Start each bug with a test.</strong> When the warehouse reports something new, teach it to the fake first and watch the test fail.",
+  "t": "<strong>每个 Bug 都从一个测试开始。</strong>当仓库报告了新问题，先把它教给替身，看着测试失败。"
+ },
+ "b1bb76002766": {
+  "en": "<strong>Option B: A virtual serial port.</strong> A program creates two ports that are connected to each other, and a second program plays the device. It tests everything, including the port itself. It is also one more thing to install on every computer, and pulling a cable in the middle of a message is hard to arrange.",
+  "t": "<strong>方案 B：虚拟串口。</strong>一个程序创建两个互相连接的端口，另一个程序扮演设备。它能测试一切，包括端口本身。但这也是每台电脑上又多了一样要安装的东西，而且很难安排在消息传到一半时拔掉线缆。"
+ },
+ "b36b0b84f321": {
+  "en": "<strong>It doesn’t test the port.</strong> The speed, the cable and the driver need Option A, on the real device. The code above has not been connected to a scale.",
+  "t": "<strong>它不测试端口。</strong>速度、线缆和驱动程序需要用方案 A，在真实设备上测试。上面的代码没有连接过秤。"
+ },
+ "b876c2b77e3e": {
+  "en": "Step 5: Connect the real port",
+  "t": "第 5 步：连接真正的端口"
+ },
+ "bb3d068d1525": {
+  "en": "Step 1: Draw the line",
+  "t": "第 1 步：划清界线"
+ },
+ "bcac461b789e": {
+  "en": "<strong>A fake only knows what you taught it.</strong> If the real scale sends grams, every test still passes. Write down a few real answers from the device and use those in your tests.",
+  "t": "<strong>替身只知道你教给它的东西。</strong>如果真正的秤发送的单位是克，每个测试仍然会通过。请记下设备的几个真实回应，并用在你的测试里。"
+ },
+ "c74ea108b5e2": {
+  "en": "I used Option C for <a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager\">LED Matrix Manager</a>, a Windows app that draws on the LED modules of a Framework laptop. The modules are real hardware on a USB serial port. <a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager/blob/main/tests/LedMatrix.Core.Tests/MatrixDeviceTests.cs\">Its tests</a> need none of it: 118 of them finish in under a second, even on a Linux machine with no such laptop near it. They cover a port that another app is using, a cable that comes out, and a module that must hear from the app before it falls asleep.",
+  "t": "我在 <a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager\">LED Matrix Manager</a> 里用了方案 C，那是一个在 Framework 笔记本的 LED 模块上绘图的 Windows 应用。这些模块是接在 USB 串口上的真实硬件。<a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager/blob/main/tests/LedMatrix.Core.Tests/MatrixDeviceTests.cs\">它的测试</a>完全不需要它们：118 个测试不到一秒就跑完，即使是在旁边根本没有这种笔记本的 Linux 机器上。它们涵盖了被另一个应用占用的端口、脱落的线缆，以及必须在休眠之前收到应用消息的模块。"
+ },
+ "cf80625363a8": {
+  "en": "Step 2: Write the part that thinks",
+  "t": "第 2 步：编写负责思考的部分"
+ },
+ "d0189f1a79fe": {
+  "en": "It matters even more with an AI assistant. The assistant can’t hold a cable, so without a fake it can only tell you that the code looks right.",
+  "t": "有了 AI 助手，这就更加重要。助手没法用手去拔线缆，所以没有替身的话，它只能告诉你代码看起来没问题。"
+ },
+ "d667c9e6feed": {
+  "en": "The project needs <code>System.Globalization</code> among its usings. <code>TimeProvider</code> is part of .NET 8 and later. The class asks it for the time instead of reading the clock directly, and that is what lets a test skip five seconds.",
+  "t": "项目的 using 里需要有 <code>System.Globalization</code>。<code>TimeProvider</code> 是 .NET 8 及更高版本自带的。这个类向它询问时间，而不是直接读取时钟，正因如此，测试才能跳过五秒钟。"
+ }
+}

@@ -1,0 +1,142 @@
+{
+ "09f48d308d03": {
+  "en": "Git reports a conflict when two branches change the same lines or lines right next to each other. So the goal is simple: keep unrelated changes on lines that are far apart, and stop rewriting files that did not change.",
+  "t": "Git은 두 브랜치가 같은 줄이나 바로 옆줄을 바꾸면 충돌을 알립니다. 그러니 목표는 단순합니다. 관련 없는 변경은 멀리 떨어진 줄에 두고, 바뀌지 않은 파일은 다시 쓰지 않는 것입니다."
+ },
+ "0a8b03dbef11": {
+  "en": "New entries at the end",
+  "t": "새 항목을 끝에 추가"
+ },
+ "0b692f4abbc8": {
+  "en": "Run your generator, record the checksums, run it again and compare. Use your own script and folder names here:",
+  "t": "생성기를 실행해 체크섬을 기록하고, 다시 실행해서 비교하세요. 여기에는 직접 쓰는 스크립트와 폴더 이름을 넣으세요."
+ },
+ "0d901261123f": {
+  "en": "Two new entries that land right next to each other will still conflict. It happens far less often.",
+  "t": "새 항목 두 개가 바로 옆에 나란히 들어가면 여전히 충돌합니다. 하지만 훨씬 드물게 일어납니다."
+ },
+ "107b18d878e5": {
+  "en": "The change itself touches a lot of files, so do it when few pull requests are open. Mine regenerated 22 files in one go. There can be a price in size too. My fonts also got a fixed set of characters, so that a new translation would not change them, and the download grew from 1.4 MB to 4.4 MB. I accepted that.",
+  "t": "이 변경 자체가 많은 파일을 건드리므로, 열린 풀 리퀘스트가 적을 때 하세요. 제 경우에는 한 번에 파일 22개를 다시 생성했습니다. 용량 면에서도 비용이 있을 수 있습니다. 저는 새 번역이 들어와도 글꼴이 바뀌지 않도록 글자 집합까지 고정했고, 그 결과 다운로드 크기가 1.4 MB에서 4.4 MB로 늘었습니다. 저는 받아들였습니다."
+ },
+ "18b0403b9975": {
+  "en": "If the check fails, look for dates, random values and lists in no fixed order. For my font files, built with the fontTools library, two lines took care of the date:",
+  "t": "검사가 실패하면 날짜, 무작위 값, 순서가 정해지지 않은 목록을 찾아보세요. fontTools 라이브러리로 만드는 제 글꼴 파일에서는 두 줄로 날짜 문제를 해결했습니다."
+ },
+ "1a28467992f9": {
+  "en": "Step 4: Stop editing the version number by hand",
+  "t": "4단계: 버전 번호를 손으로 고치지 않기"
+ },
+ "260838e8fdad": {
+  "en": "When Every Merge Breaks the Next Pull Request: Building a Merge-Friendly Repo · Blog",
+  "t": "병합할 때마다 다음 풀 리퀘스트가 깨질 때: 병합하기 좋은 저장소 만들기 · 블로그"
+ },
+ "39f7b080f885": {
+  "en": "Conflict",
+  "t": "충돌"
+ },
+ "4944f129384e": {
+  "en": "Option C: Fix the files",
+  "t": "옵션 C: 파일을 고친다"
+ },
+ "498d7090435d": {
+  "en": "Result of the second merge",
+  "t": "두 번째 병합의 결과"
+ },
+ "4c1655ae4c2b": {
+  "en": "Step 2: Make generators give the same output twice",
+  "t": "2단계: 생성기가 두 번 돌려도 같은 결과를 내게 하기"
+ },
+ "5053b134db29": {
+  "en": "You have three AI agents working on the same project, each with its own pull request. You merge the first one. The other two now have conflicts. You fix the second, merge it, and the third is broken again. The agents write code faster than you can untangle it.",
+  "t": "AI 에이전트 셋이 같은 프로젝트에서 각자 풀 리퀘스트를 만들며 일하고 있습니다. 첫 번째를 병합합니다. 그러자 나머지 둘에 충돌이 생깁니다. 두 번째를 고쳐서 병합하면 세 번째가 또 깨집니다. 엉킨 것을 푸는 속도보다 에이전트가 코드를 쓰는 속도가 더 빠릅니다."
+ },
+ "596c7cb3435d": {
+  "en": "<strong>Look before you start.</strong> Have the agent list the files that open pull requests already touch, and pick work that stays clear of them.",
+  "t": "<strong>시작하기 전에 살펴보세요.</strong> 열린 풀 리퀘스트가 이미 건드리고 있는 파일을 에이전트에게 나열하게 하고, 그 파일과 겹치지 않는 작업을 고르세요."
+ },
+ "59bd1ff6f977": {
+  "en": "What it costs",
+  "t": "치러야 할 비용"
+ },
+ "60ac5ad148d7": {
+  "en": "<strong>Option B: Merge one at a time, or use a merge queue.</strong> A queue tests each change on top of the ones before it, which keeps the main branch healthy. It does not resolve a conflict for you. The pull request that conflicts comes out of the queue and waits.",
+  "t": "<strong>옵션 B: 하나씩 병합하거나 병합 큐를 쓴다.</strong> 큐는 각 변경을 앞선 변경들 위에 얹어 테스트하므로 메인 브랜치가 건강하게 유지됩니다. 하지만 충돌을 대신 해결해 주지는 않습니다. 충돌하는 풀 리퀘스트는 큐에서 나와 기다립니다."
+ },
+ "6481e1587c02": {
+  "en": "When two branches both add to the end of a list, they always collide. When the entries are sorted, each addition lands in its own place. In Python:",
+  "t": "두 브랜치가 모두 목록 끝에 추가하면 늘 부딪힙니다. 항목이 정렬되어 있으면 추가하는 것마다 제자리에 들어갑니다. Python으로는 이렇습니다."
+ },
+ "77fdf554987f": {
+  "en": "I packaged these rules as a skill for AI coding agents: <a href=\"https://www.agensi.io/skills/merge-friendly-repo-rules\">Merge-Friendly Repo Rules on Agensi</a>.",
+  "t": "이 규칙들을 AI 코딩 에이전트용 스킬로 묶었습니다: <a href=\"https://www.agensi.io/skills/merge-friendly-repo-rules\">Agensi의 Merge-Friendly Repo Rules</a>."
+ },
+ "78cd7b6f817f": {
+  "en": "<strong>Check it in your build.</strong> Run the generator in your pipeline and fail if the files change.",
+  "t": "<strong>빌드에서 검사하세요.</strong> 파이프라인에서 생성기를 실행하고, 파일이 바뀌면 실패하게 하세요."
+ },
+ "86075198fac7": {
+  "en": "Clean merge",
+  "t": "문제없이 병합"
+ },
+ "8aefab655797": {
+  "en": "<strong>Measure it.</strong> Count conflicted pull requests for two weeks before and after, so you know whether it helped.",
+  "t": "<strong>측정하세요.</strong> 전후 2주씩 충돌이 난 풀 리퀘스트를 세어 보면 도움이 되었는지 알 수 있습니다."
+ },
+ "8d8a0d984802": {
+  "en": "Working with several agents at once exposes habits that a small team never notices. Most of the conflicts I saw came from how files were written and had nothing to do with the work itself. Sort the files, remove the dates, split the logs, and the agents mostly stay out of each other’s way.",
+  "t": "여러 에이전트와 동시에 일하면 작은 팀은 알아채지 못하는 습관이 드러납니다. 제가 본 충돌 대부분은 파일을 쓰는 방식에서 왔고, 작업 내용 자체와는 아무 상관이 없었습니다. 파일을 정렬하고, 날짜를 없애고, 로그를 나누면 에이전트들은 대체로 서로 방해하지 않습니다."
+ },
+ "8da3dd4dba8d": {
+  "en": "An agent will happily add a timestamp back next week. Put the rules in the instruction file it reads at the start, such as <code>CLAUDE.md</code>:",
+  "t": "에이전트는 다음 주에 아무렇지 않게 타임스탬프를 다시 넣을 것입니다. 시작할 때 읽는 지침 파일, 예를 들어 <code>CLAUDE.md</code>에 규칙을 적어 두세요."
+ },
+ "930789faa592": {
+  "en": "A shared changelog or decision log is a magnet for conflicts, because everyone adds to the same spot. Use a folder with one small file per entry, named by date and issue number, such as <code>2026-12-07-407-fewer-conflicts.md</code>. Two agents adding two entries now create two different files.",
+  "t": "여럿이 함께 쓰는 변경 로그나 결정 로그는 모두 같은 자리에 추가하기 때문에 충돌을 끌어당기는 자석입니다. 폴더를 하나 두고 <code>2026-12-07-407-fewer-conflicts.md</code>처럼 날짜와 이슈 번호로 이름을 붙인 작은 파일을 항목마다 하나씩 만드세요. 이제 두 에이전트가 항목을 두 개 추가하면 서로 다른 파일 두 개가 생깁니다."
+ },
+ "935e46dd9028": {
+  "en": "Entries sorted by key",
+  "t": "키 순서로 정렬한 항목"
+ },
+ "9aa2189f43da": {
+  "en": "Step 1: Sort what your scripts generate",
+  "t": "1단계: 스크립트가 생성하는 것을 정렬하기"
+ },
+ "b6fcd0391e0c": {
+  "en": "<strong>Option A: Update branches more often.</strong> Each agent pulls in the latest changes before it continues. This works with two pull requests. With ten, every merge means nine more updates.",
+  "t": "<strong>옵션 A: 브랜치를 더 자주 업데이트한다.</strong> 에이전트마다 작업을 이어 가기 전에 최신 변경을 가져옵니다. 풀 리퀘스트가 두 개면 통합니다. 열 개라면 병합 한 번마다 업데이트를 아홉 번 더 해야 합니다."
+ },
+ "be8d633f4eb8": {
+  "en": "How the file is written",
+  "t": "파일을 쓰는 방식"
+ },
+ "c76acfd7103d": {
+  "en": "This article shows how to change the files in a repository so that two pull requests can touch the same project without stepping on each other. It comes from one of my own projects, an open source game that has had as many as 67 merges in one day.",
+  "t": "이 글에서는 풀 리퀘스트 두 개가 같은 프로젝트를 건드려도 서로 발을 밟지 않도록 저장소의 파일을 바꾸는 방법을 소개합니다. 하루에 많게는 67번까지 병합한 적이 있는 제 오픈 소스 게임에서 나온 방법입니다."
+ },
+ "c8f97cfc6f26": {
+  "en": "Both options treat the conflict as a timing problem. In my project, most of the conflicts were not disagreements about code. They were in generated translation files, plus six font files that got a new “modified” date every time a script ran, even when nothing in them had changed.",
+  "t": "두 옵션 모두 충돌을 타이밍 문제로 다룹니다. 제 프로젝트에서 충돌 대부분은 코드에 대한 의견 차이가 아니었습니다. 생성된 번역 파일에서, 그리고 내용이 하나도 바뀌지 않았는데도 스크립트를 돌릴 때마다 “수정한 날짜”가 새로 찍히는 글꼴 파일 여섯 개에서 났습니다."
+ },
+ "cfbd320390b9": {
+  "en": "Step 5: Write the rules where your agents read them",
+  "t": "5단계: 에이전트가 읽는 곳에 규칙 쓰기"
+ },
+ "db8f8d53b029": {
+  "en": "In a test, two branches each added one entry to the same file:",
+  "t": "테스트에서는 두 브랜치가 같은 파일에 항목을 하나씩 추가했습니다."
+ },
+ "dbffcdd8e9b7": {
+  "en": "Step 3: Give each log entry its own file",
+  "t": "3단계: 로그 항목마다 파일을 따로 두기"
+ },
+ "dc31fa029299": {
+  "en": "Change how your files are written, and AI agents can work side by side.",
+  "t": "파일을 쓰는 방식을 바꾸면 AI 에이전트들이 나란히 일할 수 있습니다."
+ },
+ "e5bdbccf39db": {
+  "en": "If every pull request raises the version, every pull request changes the same line. My project keeps only the major and minor number in the file, and counts merges in Git for the last part. The <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Get-BuildVersion\">Get-BuildVersion</a> script does this. Your build needs the full history for the count to be right:",
+  "t": "풀 리퀘스트마다 버전을 올리면 모든 풀 리퀘스트가 같은 줄을 바꿉니다. 제 프로젝트는 파일에 주 버전과 부 버전만 두고, 마지막 자리는 Git에서 병합 수를 세어 정합니다. <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Get-BuildVersion\">Get-BuildVersion</a> 스크립트가 이 일을 합니다. 숫자가 맞으려면 빌드에 전체 기록이 필요합니다."
+ }
+}

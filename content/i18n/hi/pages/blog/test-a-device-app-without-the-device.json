@@ -1,0 +1,122 @@
+{
+ "0fb047c39e61": {
+  "en": "Then check that the tests can fail. Remove the line <code>Kilograms = null;</code> and run them again. <code>Forgets_the_weight_when_the_cable_is_pulled</code> fails, which is the exact bug from the start of this article.",
+  "t": "फिर जाँचें कि टेस्ट नाकाम भी हो सकते हैं। <code>Kilograms = null;</code> वाली पंक्ति हटाएँ और उन्हें फिर चलाएँ। <code>Forgets_the_weight_when_the_cable_is_pulled</code> नाकाम होता है, जो ठीक वही बग है जिससे यह लेख शुरू हुआ था।"
+ },
+ "20af34b8ae6f": {
+  "en": "Microsoft also has a ready-made <a href=\"https://learn.microsoft.com/en-us/dotnet/core/extensions/timeprovider-testing\">FakeTimeProvider</a>. For one method, these five lines are enough.",
+  "t": "Microsoft के पास तैयार <a href=\"https://learn.microsoft.com/en-us/dotnet/core/extensions/timeprovider-testing\">FakeTimeProvider</a> भी है। एक मेथड के लिए ये पाँच पंक्तियाँ काफ़ी हैं।"
+ },
+ "20e63cb52320": {
+  "en": "<strong>Option A: Test by hand.</strong> You need this at least once with every real device, because only the device knows how it behaves. You won’t repeat ten steps by hand after each change, though.",
+  "t": "<strong>विकल्प A: हाथ से टेस्ट करें।</strong> हर असली डिवाइस के साथ यह कम से कम एक बार चाहिए, क्योंकि सिर्फ़ डिवाइस ही जानता है कि वह कैसे बर्ताव करता है। पर हर बदलाव के बाद आप दस कदम हाथ से नहीं दोहराएँगे।"
+ },
+ "2352ac60c3ce": {
+  "en": "Your app reads the weight from a shipping scale. It works on your desk. In the warehouse somebody pulls the cable, another program grabs the port, or the scale prints an error, and the app shows the last weight as if it were the current one. You can’t rehearse any of that, because the only scale is in the warehouse.",
+  "t": "आपका ऐप शिपिंग के तराज़ू से वज़न पढ़ता है। आपकी मेज़ पर वह चलता है। गोदाम में कोई केबल खींच देता है, कोई दूसरा प्रोग्राम पोर्ट पर कब्ज़ा कर लेता है, या तराज़ू एरर छाप देता है, और ऐप पिछला वज़न ऐसे दिखाता है जैसे वही मौजूदा हो। आप इनमें से किसी का रिहर्सल नहीं कर सकते, क्योंकि इकलौता तराज़ू गोदाम में है।"
+ },
+ "28d7bdc18118": {
+  "en": "Step 4: Pull the plug",
+  "t": "चरण 4: प्लग निकालें"
+ },
+ "2dd08720a0da": {
+  "en": "<strong>Count the messages.</strong> My LED tests also check that a picture the module already shows isn’t sent again, which keeps the cable quiet.",
+  "t": "<strong>संदेश गिनें।</strong> मेरे LED टेस्ट यह भी जाँचते हैं कि मॉड्यूल जो तस्वीर पहले से दिखा रहा है वह दोबारा न भेजी जाए, जिससे केबल शांत रहती है।"
+ },
+ "2fb84e107bca": {
+  "en": "These tests use xUnit:",
+  "t": "ये टेस्ट xUnit इस्तेमाल करते हैं:"
+ },
+ "467410a5df6f": {
+  "en": "This article shows how to replace the device with a small stand-in, so that you can test a pulled cable in a few milliseconds.",
+  "t": "यह लेख दिखाता है कि डिवाइस की जगह एक छोटा नकली विकल्प कैसे रखें, ताकि आप खिंची हुई केबल को कुछ मिलीसेकंड में टेस्ट कर सकें।"
+ },
+ "46a6270ef380": {
+  "en": "You don’t need the device to test what your code does when the device misbehaves. You need one small interface, and the patience to write down how things go wrong.",
+  "t": "डिवाइस के गड़बड़ करने पर आपका कोड क्या करता है, यह टेस्ट करने के लिए डिवाइस की ज़रूरत नहीं है। ज़रूरत है एक छोटे इंटरफ़ेस की, और यह लिखने के धीरज की कि चीज़ें कैसे बिगड़ती हैं।"
+ },
+ "478d7035cb34": {
+  "en": "<strong>It doesn’t cover two things happening at once.</strong> If you poll from one thread and read <code>Kilograms</code> from another, that needs its own design.",
+  "t": "<strong>इसमें एक साथ होने वाली दो चीज़ें शामिल नहीं हैं।</strong> अगर आप एक थ्रेड से पोल करते हैं और दूसरे से <code>Kilograms</code> पढ़ते हैं, तो उसे अपना अलग डिज़ाइन चाहिए।"
+ },
+ "4a37f159c451": {
+  "en": "When You Can't Test Without the Hardware: Building a Fake Device in C# · Blog",
+  "t": "जब हार्डवेयर के बिना टेस्ट न हो सके: C# में नकली डिवाइस बनाना · ब्लॉग"
+ },
+ "570b02f9bcea": {
+  "en": "<strong>Record a real session.</strong> Save what the device sent for ten minutes, and play it back through the fake.",
+  "t": "<strong>एक असली सेशन रिकॉर्ड करें।</strong> डिवाइस ने दस मिनट में जो भेजा उसे सहेजें, और नकली वाले से उसे दोबारा चलवाएँ।"
+ },
+ "5aa4ef582ba7": {
+  "en": "The comments are part of the design. They say what a busy port and a silent scale look like, so the fake and the real one behave the same way.",
+  "t": "टिप्पणियाँ डिज़ाइन का हिस्सा हैं। वे बताती हैं कि व्यस्त पोर्ट और चुप तराज़ू कैसे दिखते हैं, ताकि नकली और असली एक जैसा बर्ताव करें।"
+ },
+ "5adce6148ce9": {
+  "en": "Step 3: Write the fakes",
+  "t": "चरण 3: नकली वाले लिखें"
+ },
+ "6bd005a9edf3": {
+  "en": "If you have a Windows app that talks to equipment and nobody dares to change it, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help.",
+  "t": "अगर आपका कोई Windows ऐप उपकरणों से बात करता है और उसे बदलने की हिम्मत कोई नहीं करता, तो <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> मदद कर सकता है।"
+ },
+ "6bdf9ff3b537": {
+  "en": "Put as little as possible behind the interface. Save this in <code>Scale.cs</code>:",
+  "t": "इंटरफ़ेस के पीछे कम से कम चीज़ें रखें। इसे <code>Scale.cs</code> में सहेजें:"
+ },
+ "83e17d10f0eb": {
+  "en": "This class needs the <code>System.IO.Ports</code> package. It compiles, but no test touches it, so keep it as thin as this. Everything that makes a decision belongs on the other side of the line.",
+  "t": "इस क्लास को <code>System.IO.Ports</code> पैकेज चाहिए। यह कंपाइल होती है, पर कोई टेस्ट इसे नहीं छूता, इसलिए इसे इतना ही पतला रखें। जो कुछ भी फ़ैसला लेता है, उसकी जगह रेखा के दूसरी ओर है।"
+ },
+ "8e1760fca12f": {
+  "en": "Put a small interface between your code and the cable, and pull the plug in a test.",
+  "t": "अपने कोड और केबल के बीच एक छोटा इंटरफ़ेस रखें, और प्लग टेस्ट में निकालें।"
+ },
+ "9e001a753523": {
+  "en": "<strong>Option C: A fake behind an interface.</strong> Your code talks to an interface with three methods. In the app, that is the serial port. In a test, it is a class that does what you tell it to.",
+  "t": "<strong>विकल्प C: इंटरफ़ेस के पीछे एक नकली।</strong> आपका कोड तीन मेथड वाले इंटरफ़ेस से बात करता है। ऐप में वह सीरियल पोर्ट है। टेस्ट में वह ऐसी क्लास है जो वही करती है जो आप उससे कहें।"
+ },
+ "a430ccdfa54b": {
+  "en": "With tests for a normal reading, a silent scale and a line like <code>ERR 04</code> as well, the result is:",
+  "t": "सामान्य रीडिंग, चुप तराज़ू और <code>ERR 04</code> जैसी पंक्ति के टेस्ट भी मिलाकर नतीजा यह है:"
+ },
+ "b19189481893": {
+  "en": "<strong>Start each bug with a test.</strong> When the warehouse reports something new, teach it to the fake first and watch the test fail.",
+  "t": "<strong>हर बग की शुरुआत टेस्ट से करें।</strong> जब गोदाम कुछ नया बताए, तो पहले वह नकली वाले को सिखाएँ और टेस्ट को नाकाम होते देखें।"
+ },
+ "b1bb76002766": {
+  "en": "<strong>Option B: A virtual serial port.</strong> A program creates two ports that are connected to each other, and a second program plays the device. It tests everything, including the port itself. It is also one more thing to install on every computer, and pulling a cable in the middle of a message is hard to arrange.",
+  "t": "<strong>विकल्प B: वर्चुअल सीरियल पोर्ट।</strong> एक प्रोग्राम आपस में जुड़े दो पोर्ट बनाता है, और दूसरा प्रोग्राम डिवाइस की भूमिका निभाता है। यह सब कुछ टेस्ट करता है, खुद पोर्ट को भी। यह हर कंप्यूटर पर इंस्टॉल करने की एक और चीज़ भी है, और संदेश के बीच में केबल खींचने का इंतज़ाम करना मुश्किल है।"
+ },
+ "b36b0b84f321": {
+  "en": "<strong>It doesn’t test the port.</strong> The speed, the cable and the driver need Option A, on the real device. The code above has not been connected to a scale.",
+  "t": "<strong>यह पोर्ट को टेस्ट नहीं करता।</strong> रफ़्तार, केबल और ड्राइवर को असली डिवाइस पर विकल्प A चाहिए। ऊपर का कोड किसी तराज़ू से जोड़ा नहीं गया है।"
+ },
+ "b876c2b77e3e": {
+  "en": "Step 5: Connect the real port",
+  "t": "चरण 5: असली पोर्ट जोड़ें"
+ },
+ "bb3d068d1525": {
+  "en": "Step 1: Draw the line",
+  "t": "चरण 1: रेखा खींचें"
+ },
+ "bcac461b789e": {
+  "en": "<strong>A fake only knows what you taught it.</strong> If the real scale sends grams, every test still passes. Write down a few real answers from the device and use those in your tests.",
+  "t": "<strong>नकली उतना ही जानता है जितना आपने उसे सिखाया।</strong> अगर असली तराज़ू ग्राम भेजे, तो भी हर टेस्ट पास होता है। डिवाइस के कुछ असली जवाब लिख लें और उन्हें अपने टेस्ट में इस्तेमाल करें।"
+ },
+ "c74ea108b5e2": {
+  "en": "I used Option C for <a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager\">LED Matrix Manager</a>, a Windows app that draws on the LED modules of a Framework laptop. The modules are real hardware on a USB serial port. <a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager/blob/main/tests/LedMatrix.Core.Tests/MatrixDeviceTests.cs\">Its tests</a> need none of it: 118 of them finish in under a second, even on a Linux machine with no such laptop near it. They cover a port that another app is using, a cable that comes out, and a module that must hear from the app before it falls asleep.",
+  "t": "मैंने <a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager\">LED Matrix Manager</a> के लिए विकल्प C इस्तेमाल किया, जो Framework लैपटॉप के LED मॉड्यूल पर चित्र बनाने वाला Windows ऐप है। मॉड्यूल USB सीरियल पोर्ट पर असली हार्डवेयर हैं। <a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager/blob/main/tests/LedMatrix.Core.Tests/MatrixDeviceTests.cs\">उसके टेस्ट</a> को इनमें से किसी की ज़रूरत नहीं: उनमें से 118 एक सेकंड से भी कम में पूरे हो जाते हैं, ऐसी Linux मशीन पर भी जिसके आसपास ऐसा कोई लैपटॉप नहीं। वे ऐसे पोर्ट को जाँचते हैं जिसे कोई दूसरा ऐप इस्तेमाल कर रहा है, निकल जाने वाली केबल को, और ऐसे मॉड्यूल को जिसे सो जाने से पहले ऐप से कुछ सुनना ज़रूरी है।"
+ },
+ "cf80625363a8": {
+  "en": "Step 2: Write the part that thinks",
+  "t": "चरण 2: सोचने वाला हिस्सा लिखें"
+ },
+ "d0189f1a79fe": {
+  "en": "It matters even more with an AI assistant. The assistant can’t hold a cable, so without a fake it can only tell you that the code looks right.",
+  "t": "AI सहायक के साथ यह और भी मायने रखता है। सहायक केबल नहीं पकड़ सकता, इसलिए नकली डिवाइस के बिना वह आपको बस इतना बता सकता है कि कोड सही दिखता है।"
+ },
+ "d667c9e6feed": {
+  "en": "The project needs <code>System.Globalization</code> among its usings. <code>TimeProvider</code> is part of .NET 8 and later. The class asks it for the time instead of reading the clock directly, and that is what lets a test skip five seconds.",
+  "t": "प्रोजेक्ट को अपने using में <code>System.Globalization</code> चाहिए। <code>TimeProvider</code> .NET 8 और उसके बाद के वर्शन का हिस्सा है। क्लास सीधे घड़ी पढ़ने के बजाय उससे समय पूछती है, और इसी से टेस्ट पाँच सेकंड लाँघ सकता है।"
+ }
+}

@@ -1,0 +1,158 @@
+{
+ "0f786e218e38": {
+  "en": "My own script does Option B. If the history matters to your business, do both. They answer different questions, and a second script is all it takes.",
+  "t": "سكربتي الخاص ينفّذ الخيار ب. وإذا كان السجل مهمًا لعملك، فنفّذ الاثنين. فهما يجيبان عن سؤالين مختلفين، وكل ما يتطلبه الأمر سكربت ثانٍ."
+ },
+ "12604a71a732": {
+  "en": "It makes a folder with today’s date and one folder inside for each repository. Three details make it safe to rely on:",
+  "t": "ينشئ السكربت مجلدًا بتاريخ اليوم، وبداخله مجلد لكل مستودع. وثلاثة تفاصيل تجعل الاعتماد عليه آمنًا:"
+ },
+ "15056480dbdc": {
+  "en": "Compare the number of repositories in the summary with last month’s. A missing one should be a decision.",
+  "t": "قارن عدد المستودعات في الملخص بعددها في الشهر الماضي. فغياب واحد منها يجب أن يكون قرارًا."
+ },
+ "1764a4a750c7": {
+  "en": "In the test, the whole history came back. Try it with your most important project, build it, and only then call it a backup.",
+  "t": "في الاختبار، عاد السجل كاملًا. جرّب ذلك مع أهم مشاريعك، وابنِه، وعندها فقط سمِّه نسخة احتياطية."
+ },
+ "2117bcd37451": {
+  "en": "<strong>Option C: Save the history.</strong> You get every version since the beginning, in a form that only Git can read.",
+  "t": "<strong>الخيار ج: احفظ السجل.</strong> تحصل على كل إصدار منذ البداية، بصيغة لا يقرؤها إلا Git."
+ },
+ "2b4b6447879a": {
+  "en": "Run both on a schedule. The page of the first script has the commands for Windows.",
+  "t": "شغّل الاثنين وفق جدول زمني. تحتوي صفحة السكربت الأول على الأوامر الخاصة بنظام Windows."
+ },
+ "2db492058457": {
+  "en": "When GitHub Holds Your Only Copy: Backing Up Every Repository",
+  "t": "عندما يحمل GitHub نسختك الوحيدة: نسخ كل مستودع احتياطيًا"
+ },
+ "3d649534c06c": {
+  "en": "You can clone from the file as if it were a website:",
+  "t": "يمكنك الاستنساخ من الملف كما لو كان موقعًا إلكترونيًا:"
+ },
+ "43e34cb71ac0": {
+  "en": "Git can put a whole repository into one file, called a bundle. This script makes one for each repository and checks it. Save it as <code>Save-RepoHistory.ps1</code>:",
+  "t": "يستطيع Git وضع مستودع كامل في ملف واحد يسمى حزمة (bundle). ينشئ هذا السكربت حزمة لكل مستودع ويتحقق منها. احفظه باسم <code>Save-RepoHistory.ps1</code>:"
+ },
+ "473c9b5a7eff": {
+  "en": "It uses your own Git sign-in, so private repositories work if you can clone them on that computer.",
+  "t": "يستخدم السكربت تسجيل دخولك الخاص إلى Git، لذا تعمل المستودعات الخاصة إذا كنت تستطيع استنساخها على ذلك الحاسوب."
+ },
+ "4a22d0bc6cb8": {
+  "en": "It covers public repositories only.",
+  "t": "وهو يغطي المستودعات العامة فقط."
+ },
+ "5379af6c8a9c": {
+  "en": "Give your AI agents an account or a key that can’t delete repositories. The best backup is the one that you don’t need.",
+  "t": "امنح وكلاء الذكاء الاصطناعي لديك حسابًا أو مفتاحًا لا يستطيع حذف المستودعات. فأفضل نسخة احتياطية هي التي لا تحتاج إليها."
+ },
+ "63929648f05f": {
+  "en": "The Github Backups folder on a home server in Windows Explorer: four full backups from November and December 2026, each in a folder named after its date, next to the script and its runner",
+  "t": "مجلد Github Backups على خادم منزلي في مستكشف Windows: أربع نسخ احتياطية كاملة من نوفمبر وديسمبر 2026، كل واحدة في مجلد يحمل تاريخها، بجوار السكربت وملف تشغيله"
+ },
+ "678bb6502c46": {
+  "en": "<strong>Bundles don’t include large files.</strong> Files stored with Git LFS are missing from Step 2. Step 1 covers them for public repositories.",
+  "t": "<strong>الحزم لا تشمل الملفات الكبيرة.</strong> الملفات المخزّنة عبر Git LFS غائبة عن الخطوة 2. أما الخطوة 1 فتغطيها للمستودعات العامة."
+ },
+ "704e3d3e1f8c": {
+  "en": "These are the dated folders of the first script on my own server:",
+  "t": "هذه هي المجلدات المؤرخة للسكربت الأول على خادمي:"
+ },
+ "71ce2828fca2": {
+  "en": "In a test with two of my public repositories, it gave this, along with a line from Git that says that each file is okay:",
+  "t": "في اختبار على اثنين من مستودعاتي العامة، أعطى هذه النتيجة، مع سطر من Git يقول إن كل ملف سليم:"
+ },
+ "7751afdce219": {
+  "en": "Write the addresses of your repositories in <code>repos.txt</code>, one on each line, and run it:",
+  "t": "اكتب عناوين مستودعاتك في <code>repos.txt</code>، واحدًا في كل سطر، ثم شغّله:"
+ },
+ "7a10f1146ce8": {
+  "en": "It is tempting to keep one copy and update it every night. If someone deletes a branch by mistake, that copy faithfully deletes it too. Both scripts make a new folder for each day, so yesterday’s version is still there. Delete old folders by hand, or keep one for each month.",
+  "t": "من المغري الاحتفاظ بنسخة واحدة وتحديثها كل ليلة. لكن إذا حذف أحدهم فرعًا بالخطأ، فستحذفه تلك النسخة أيضًا بكل أمانة. ينشئ السكربتان مجلدًا جديدًا لكل يوم، فيبقى إصدار الأمس موجودًا. احذف المجلدات القديمة يدويًا، أو احتفظ بواحد لكل شهر."
+ },
+ "7f1fc1923052": {
+  "en": "“It’s on GitHub” describes where your work is. It doesn’t say that you have a backup. An evening with two scripts gives you a copy that depends on nobody’s account, and a restore that you have seen with your own eyes.",
+  "t": "عبارة «إنه على GitHub» تصف مكان عملك. ولا تقول إن لديك نسخة احتياطية. أمسية واحدة مع سكربتين تمنحك نسخة لا تعتمد على حساب أحد، واستعادة رأيتها بعينيك."
+ },
+ "80e6ff328667": {
+  "en": "You have thirty repositories on GitHub. Four of them are on your computer. The rest exist in one place, behind one account. If you lose that account, or an AI agent with too much access cleans up the wrong repository, you have no other copy to go back to.",
+  "t": "لديك ثلاثون مستودعًا على GitHub. أربعة منها على حاسوبك. أما البقية فموجودة في مكان واحد، خلف حساب واحد. إذا فقدت ذلك الحساب، أو نظّف وكيل ذكاء اصطناعي يملك صلاحيات أكثر من اللازم المستودع الخطأ، فلن تكون لديك نسخة أخرى تعود إليها."
+ },
+ "8e3432090bcd": {
+  "en": "Step 3: Restore one",
+  "t": "الخطوة 3: استعد واحدًا"
+ },
+ "98a5dd4053f3": {
+  "en": "<strong>Secrets aren’t included.</strong> The keys that your GitHub Actions use can’t be read back from GitHub. Keep them in a password manager.",
+  "t": "<strong>الأسرار غير مشمولة.</strong> المفاتيح التي تستخدمها GitHub Actions لديك لا يمكن قراءتها من GitHub مرة أخرى. احتفظ بها في مدير كلمات مرور."
+ },
+ "a32bd1ade126": {
+  "en": "Step 1: Save the files",
+  "t": "الخطوة 1: احفظ الملفات"
+ },
+ "a44a548b447f": {
+  "en": "Step 2: Save the history",
+  "t": "الخطوة 2: احفظ السجل"
+ },
+ "a7b401ac3d4d": {
+  "en": "<strong>Issues, pull requests and settings aren’t in Git.</strong> The discussions about why something was built stay on GitHub. <a href=\"https://docs.github.com/en/repositories/archiving-a-github-repository/backing-up-a-repository\">GitHub’s page about backups</a> lists other ways to get some of it.",
+  "t": "<strong>الـ Issues وطلبات السحب والإعدادات ليست في Git.</strong> تبقى النقاشات حول سبب بناء شيء ما على GitHub. وتذكر <a href=\"https://docs.github.com/en/repositories/archiving-a-github-repository/backing-up-a-repository\">صفحة GitHub عن النسخ الاحتياطي</a> طرقًا أخرى للحصول على بعضها."
+ },
+ "ab6ca6f11840": {
+  "en": "<strong>It marks what is unfinished.</strong> While a repository is being copied, its folder has a file called <code>_BACKUP-INCOMPLETE.txt</code>. If the power goes out, you can see it, and the next run on that day does that repository again.",
+  "t": "<strong>يضع علامة على ما لم يكتمل.</strong> أثناء نسخ مستودع، يحتوي مجلده على ملف اسمه <code>_BACKUP-INCOMPLETE.txt</code>. إذا انقطعت الكهرباء، فستراه، والتشغيل التالي في ذلك اليوم يعيد نسخ ذلك المستودع."
+ },
+ "b5e06eb6a6f6": {
+  "en": "Step 4: Keep more than one date",
+  "t": "الخطوة 4: احتفظ بأكثر من تاريخ"
+ },
+ "b93006240265": {
+  "en": "<strong>Option A: Trust GitHub.</strong> GitHub protects its own computers well. It can’t protect you from your own mistakes, from a stolen password or from a locked account.",
+  "t": "<strong>الخيار أ: ثق بـ GitHub.</strong> يحمي GitHub حواسيبه جيدًا. لكنه لا يستطيع حمايتك من أخطائك أنت، ولا من كلمة مرور مسروقة، ولا من حساب مقفل."
+ },
+ "ce3b31cd67c0": {
+  "en": "Two PowerShell scripts that back up all your GitHub repositories: one saves plain files, the other saves the full history and checks it.",
+  "t": "سكربتان بلغة PowerShell ينسخان كل مستودعاتك على GitHub احتياطيًا: أحدهما يحفظ ملفات عادية، والآخر يحفظ السجل الكامل ويتحقق منه."
+ },
+ "cf90fff4098b": {
+  "en": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/PowerShell/Backup-GitHubRepos\">Backup-GitHubRepos</a> asks GitHub for the list of your repositories, so you never have to keep that list yourself. A project that you started yesterday is in tonight’s backup.",
+  "t": "يطلب <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/PowerShell/Backup-GitHubRepos\">Backup-GitHubRepos</a> من GitHub قائمة مستودعاتك، فلا تضطر أبدًا إلى الاحتفاظ بتلك القائمة بنفسك. والمشروع الذي بدأته أمس موجود في نسخة الليلة."
+ },
+ "cfb7a9302478": {
+  "en": "<strong>It writes a summary.</strong> <code>_backup-summary.csv</code> has a line for each repository, with its size and what went wrong.",
+  "t": "<strong>يكتب ملخصًا.</strong> يحتوي <code>_backup-summary.csv</code> على سطر لكل مستودع، فيه حجمه وما حدث من أخطاء."
+ },
+ "d97bb2baa861": {
+  "en": "This article shows how to back up all of your repositories to a disk of your own, in two forms: files that you can open, and history that you can restore.",
+  "t": "يوضح هذا المقال كيف تنسخ كل مستودعاتك احتياطيًا إلى قرص تملكه، بشكلين: ملفات يمكنك فتحها، وسجل يمكنك استعادته."
+ },
+ "da8cd25fc289": {
+  "en": "<strong>It is still one more copy in one place.</strong> Keep one outside your office too.",
+  "t": "<strong>تبقى نسخة إضافية واحدة في مكان واحد.</strong> احتفظ بواحدة خارج مكتبك أيضًا."
+ },
+ "e1a25df29f05": {
+  "en": "Keep plain files you can open and history you can restore, on a disk that you control.",
+  "t": "احتفظ بملفات عادية يمكنك فتحها وبسجل يمكنك استعادته، على قرص تتحكم فيه."
+ },
+ "e2188a50e4cd": {
+  "en": "<strong>Option B: Download the files.</strong> You get the newest version of each project as normal folders. Anyone can open them without Git. The history is gone.",
+  "t": "<strong>الخيار ب: نزّل الملفات.</strong> تحصل على أحدث إصدار من كل مشروع في مجلدات عادية. يستطيع أي شخص فتحها من دون Git. لكن السجل يضيع."
+ },
+ "e897a635b431": {
+  "en": "The first script runs on Windows, macOS and Linux. The second one was tested with PowerShell 7 on Linux.",
+  "t": "يعمل السكربت الأول على Windows وmacOS وLinux. أما الثاني فاختُبر باستخدام PowerShell 7 على Linux."
+ },
+ "eb417e2a6256": {
+  "en": "<strong>It includes large files.</strong> Files stored with Git LFS are easy to forget, because a normal download has only a small text file in their place. You need Git LFS installed for this.",
+  "t": "<strong>يشمل الملفات الكبيرة.</strong> من السهل نسيان الملفات المخزّنة عبر Git LFS، لأن التنزيل العادي لا يضم سوى ملف نصي صغير مكانها. يجب أن يكون Git LFS مثبتًا لديك من أجل ذلك."
+ },
+ "f7653ff1e1d8": {
+  "en": "If your company’s code lives in one account that one person controls, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you change that before it matters.",
+  "t": "إذا كانت شيفرة شركتك في حساب واحد يتحكم فيه شخص واحد، فيمكن لـ <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> مساعدتك على تغيير ذلك قبل أن يصبح الأمر مشكلة."
+ },
+ "fb7d3a0dafc0": {
+  "en": "When GitHub Holds Your Only Copy: Backing Up Every Repository · Blog",
+  "t": "عندما يحمل GitHub نسختك الوحيدة: نسخ كل مستودع احتياطيًا · المدونة"
+ }
+}

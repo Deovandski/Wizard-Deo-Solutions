@@ -1,0 +1,130 @@
+{
+ "0877e8c7c422": {
+  "en": "Option C: The model runs in the browser",
+  "t": "Phương án C: Mô hình chạy trong trình duyệt"
+ },
+ "111cdabdad3e": {
+  "en": "<a href=\"https://github.com/mlc-ai/web-llm\">WebLLM</a> is an open source library that runs language models inside a web page. It uses WebGPU, which lets a page use the computer’s graphics card, and which is <a href=\"https://web.dev/blog/webgpu-supported-major-browsers\">now supported in the major browsers</a>. You publish ordinary files. Each visitor’s computer downloads the model once and does the work itself.",
+  "t": "<a href=\"https://github.com/mlc-ai/web-llm\">WebLLM</a> là một thư viện mã nguồn mở chạy mô hình ngôn ngữ bên trong một trang web. Nó dùng WebGPU, công nghệ cho phép một trang sử dụng card đồ họa của máy tính, và <a href=\"https://web.dev/blog/webgpu-supported-major-browsers\">hiện đã được các trình duyệt chính hỗ trợ</a>. Bạn xuất bản các tệp thông thường. Máy của mỗi khách truy cập tải mô hình một lần và tự làm việc."
+ },
+ "14659ff754e1": {
+  "en": "<strong>Prove it.</strong> Open the browser’s developer tools, choose the Network tab, and summarize a note. After the model has loaded, you should see no request that carries your text.",
+  "t": "<strong>Chứng minh điều đó.</strong> Mở công cụ dành cho nhà phát triển của trình duyệt, chọn tab Network và tóm tắt một ghi chú. Sau khi mô hình đã nạp xong, bạn sẽ không thấy yêu cầu nào mang theo văn bản của mình."
+ },
+ "167bdde9a57f": {
+  "en": "<strong>Offer a smaller model.</strong> WebLLM includes many. Let people with weaker computers choose one.",
+  "t": "<strong>Cung cấp một mô hình nhỏ hơn.</strong> WebLLM có rất nhiều. Hãy để những người có máy yếu hơn chọn một cái."
+ },
+ "250bf1fbdad8": {
+  "en": "I should be clear about what was tested. That message comes from a real run in a browser without WebGPU. The rest of this short page was tested with a stand-in for the model, because the test machine had no graphics card. SoundAlike uses the same library, worker and model. Try the page on your own hardware before you build on it.",
+  "t": "Tôi cần nói rõ những gì đã được kiểm thử. Thông báo đó đến từ một lần chạy thật trong trình duyệt không có WebGPU. Phần còn lại của trang ngắn này được thử với một thứ thay thế cho mô hình, vì máy thử nghiệm không có card đồ họa. SoundAlike dùng cùng thư viện, worker và mô hình đó. Hãy thử trang trên phần cứng của bạn trước khi xây dựng thêm trên nó."
+ },
+ "3528378e1389": {
+  "en": "Two details are deliberate. The page checks the graphics card before it offers the button, so nobody downloads gigabytes for nothing. Nothing large is downloaded until the visitor asks for it.",
+  "t": "Hai chi tiết ở đây là có chủ ý. Trang kiểm tra card đồ họa trước khi đưa ra nút bấm, nên không ai tải hàng gigabyte một cách vô ích. Không có gì lớn được tải về cho đến khi khách truy cập yêu cầu."
+ },
+ "37c83439501d": {
+  "en": "You need Node.js. In an empty folder:",
+  "t": "Bạn cần Node.js. Trong một thư mục trống:"
+ },
+ "3baadc2862bc": {
+  "en": "For most tasks, a cloud model under a good contract is still the easier choice. When the text can’t leave, you no longer have to choose between buying a server and giving up. For short summaries and rewrites, the computer on the desk may be enough.",
+  "t": "Với hầu hết công việc, một mô hình đám mây kèm hợp đồng tốt vẫn là lựa chọn dễ hơn. Khi văn bản không được rời đi, bạn không còn phải chọn giữa mua máy chủ và bỏ cuộc. Với những bản tóm tắt và viết lại ngắn, chiếc máy tính trên bàn có thể đã đủ."
+ },
+ "3d9f3cadddb4": {
+  "en": "<strong>The rest of the page counts too.</strong> Analytics, chat widgets and browser extensions may be able to read what is typed. Keep them off this page.",
+  "t": "<strong>Phần còn lại của trang cũng tính.</strong> Công cụ phân tích, tiện ích trò chuyện và tiện ích mở rộng của trình duyệt có thể đọc được những gì được gõ. Hãy giữ chúng ngoài trang này."
+ },
+ "3eec8094943b": {
+  "en": "A worker runs apart from the page, so typing and scrolling stay smooth while the model thinks. Save this as <code>worker.js</code>:",
+  "t": "Worker chạy tách khỏi trang, nên việc gõ và cuộn vẫn mượt trong lúc mô hình suy nghĩ. Lưu phần này với tên <code>worker.js</code>:"
+ },
+ "42bbfb524817": {
+  "en": "Keeping the text on the computer removes one risk. Whether it meets your contract or the law is still a question for the person who handles those.",
+  "t": "Giữ văn bản trên máy tính loại bỏ một rủi ro. Còn việc nó có đáp ứng hợp đồng hay luật pháp không vẫn là câu hỏi dành cho người phụ trách những việc đó."
+ },
+ "46a0c2ff2581": {
+  "en": "<strong>The first use is slow.</strong> The browser has to download a few gigabytes. After that, the model is kept in the browser’s storage.",
+  "t": "<strong>Lần dùng đầu tiên chậm.</strong> Trình duyệt phải tải về vài gigabyte. Sau đó, mô hình được giữ trong bộ nhớ lưu trữ của trình duyệt."
+ },
+ "5b635bdfae43": {
+  "en": "Step 5: Run it",
+  "t": "Bước 5: Chạy"
+ },
+ "7910a9ed24ad": {
+  "en": "This article shows how to run the model inside the web browser, on the computer that already has the text open. I used this approach in <a href=\"https://deovandski.github.io/HusbandOutWorld-SoundAlike/tech-specs/\">SoundAlike</a>, a free page that rewrites text in the voice of characters from my light novels. It has no server that could see what a visitor types.",
+  "t": "Bài viết này hướng dẫn cách chạy mô hình ngay trong trình duyệt web, trên chính máy tính đang mở văn bản. Tôi đã dùng cách này trong <a href=\"https://deovandski.github.io/HusbandOutWorld-SoundAlike/tech-specs/\">SoundAlike</a>, một trang miễn phí viết lại văn bản bằng giọng của các nhân vật trong bộ light novel của tôi. Nó không có máy chủ nào có thể thấy những gì khách truy cập gõ."
+ },
+ "81899b4f574b": {
+  "en": "Step 3: Put the model in a worker",
+  "t": "Bước 3: Đặt mô hình vào một worker"
+ },
+ "840de5444fa4": {
+  "en": "<strong>Lock the page down.</strong> A Content Security Policy lists the addresses that a page may contact, and the browser blocks the rest.",
+  "t": "<strong>Khóa trang lại.</strong> Content Security Policy liệt kê những địa chỉ mà một trang được phép kết nối, và trình duyệt chặn phần còn lại."
+ },
+ "89fae675c8bb": {
+  "en": "Save this as <code>index.html</code>:",
+  "t": "Lưu phần này với tên <code>index.html</code>:"
+ },
+ "8ed7ae68792c": {
+  "en": "The model comes to the text, so the text never has to go anywhere.",
+  "t": "Mô hình đến với văn bản, nên văn bản không bao giờ phải đi đâu cả."
+ },
+ "943a47951e15": {
+  "en": "Save this as <code>main.js</code>:",
+  "t": "Lưu phần này với tên <code>main.js</code>:"
+ },
+ "a3c7d53333ff": {
+  "en": "<strong>It needs a decent graphics card.</strong> WebLLM lists this model at about 3.9 GB of graphics memory. A larger one that SoundAlike offers needs about 6.4 GB. Many office laptops and most phones will struggle.",
+  "t": "<strong>Nó cần một card đồ họa khá tốt.</strong> WebLLM ghi mô hình này cần khoảng 3,9 GB bộ nhớ đồ họa. Một mô hình lớn hơn mà SoundAlike cung cấp cần khoảng 6,4 GB. Nhiều laptop văn phòng và hầu hết điện thoại sẽ chật vật."
+ },
+ "a67ea264b504": {
+  "en": "If you have text that can’t be sent out and a task that AI could help with, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you decide which of these three options fits.",
+  "t": "Nếu bạn có văn bản không được gửi ra ngoài và một công việc mà AI có thể giúp, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> có thể giúp bạn quyết định phương án nào trong ba phương án này là phù hợp."
+ },
+ "b28cd88ff865": {
+  "en": "Step 1: Set up the project",
+  "t": "Bước 1: Thiết lập dự án"
+ },
+ "bb97522cf5e3": {
+  "en": "Open the address it prints. On a computer that can’t run the model, the page says so and stops there:",
+  "t": "Mở địa chỉ mà nó in ra. Trên một máy tính không chạy được mô hình, trang sẽ nói vậy và dừng ở đó:"
+ },
+ "bd8d7f4a082f": {
+  "en": "<strong>Small models make mistakes.</strong> Check the answers, as in <a href=\"../check-ai-answers-before-anyone-sees-them/\">checking AI answers before anyone sees them</a>.",
+  "t": "<strong>Mô hình nhỏ mắc lỗi.</strong> Hãy kiểm tra các câu trả lời, như trong bài <a href=\"../check-ai-answers-before-anyone-sees-them/\">kiểm tra câu trả lời của AI trước khi có ai nhìn thấy</a>."
+ },
+ "bdad8a7dab17": {
+  "en": "Step 2: Create the page",
+  "t": "Bước 2: Tạo trang"
+ },
+ "bec36d65adcf": {
+  "en": "Step 4: Check the computer first, then load",
+  "t": "Bước 4: Kiểm tra máy tính trước, rồi mới nạp"
+ },
+ "bef5a167ba33": {
+  "en": "<strong>Downloads are still visible.</strong> The model files come from Hugging Face and GitHub, so those companies see the computer’s internet address. They do not see the text. You can host the files yourself if that matters.",
+  "t": "<strong>Việc tải về vẫn bị nhìn thấy.</strong> Các tệp mô hình đến từ Hugging Face và GitHub, nên các công ty đó thấy địa chỉ internet của máy tính. Họ không thấy văn bản. Bạn có thể tự lưu trữ các tệp nếu điều đó quan trọng."
+ },
+ "c7f524d0d355": {
+  "en": "<strong>Option A: A cloud service under contract.</strong> Business plans often come with promises about storage and training. This gives you the best models and the least work. If your contract allows it, start here.",
+  "t": "<strong>Phương án A: Một dịch vụ đám mây có hợp đồng.</strong> Các gói doanh nghiệp thường kèm cam kết về việc lưu trữ và huấn luyện. Cách này cho bạn những mô hình tốt nhất và ít việc nhất. Nếu hợp đồng của bạn cho phép, hãy bắt đầu từ đây."
+ },
+ "d75dfc8b0980": {
+  "en": "When Customer Text Can't Leave the Building: Running an LLM in the Browser · Blog",
+  "t": "Khi văn bản của khách hàng không được rời khỏi tòa nhà: Chạy LLM trong trình duyệt · Blog"
+ },
+ "e540f465a8c3": {
+  "en": "What to know before you rely on it",
+  "t": "Những điều cần biết trước khi tin cậy vào nó"
+ },
+ "ea333bdb5681": {
+  "en": "Your team wants AI to summarize customer notes. The notes hold names, addresses and complaints. Your contract says that they may not be sent to another company, and every AI service you look at is another company.",
+  "t": "Nhóm của bạn muốn AI tóm tắt ghi chú về khách hàng. Các ghi chú có tên, địa chỉ và lời phàn nàn. Hợp đồng của bạn quy định chúng không được gửi cho công ty khác, và mọi dịch vụ AI bạn xem qua đều là một công ty khác."
+ },
+ "ed6a18d3cd97": {
+  "en": "<strong>Option B: A model on your own server.</strong> The text stays in your network. You also have to buy a graphics card, run the server, keep it secure and share it between everyone who needs it.",
+  "t": "<strong>Phương án B: Một mô hình trên máy chủ của bạn.</strong> Văn bản ở lại trong mạng của bạn. Bạn cũng phải mua card đồ họa, vận hành máy chủ, giữ nó an toàn và chia sẻ nó cho mọi người cần đến."
+ }
+}

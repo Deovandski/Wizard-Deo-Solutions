@@ -1,0 +1,158 @@
+{
+ "0f786e218e38": {
+  "en": "My own script does Option B. If the history matters to your business, do both. They answer different questions, and a second script is all it takes.",
+  "t": "私のスクリプトは選択肢 B を行います。履歴がビジネスにとって大切なら、両方やってください。それぞれ別の問いに答えるもので、必要なのは 2 つ目のスクリプトだけです。"
+ },
+ "12604a71a732": {
+  "en": "It makes a folder with today’s date and one folder inside for each repository. Three details make it safe to rely on:",
+  "t": "今日の日付のフォルダーを作り、その中にリポジトリごとのフォルダーを 1 つずつ作ります。安心して頼れるのは、次の 3 つの工夫があるからです。"
+ },
+ "15056480dbdc": {
+  "en": "Compare the number of repositories in the summary with last month’s. A missing one should be a decision.",
+  "t": "サマリーにあるリポジトリの数を先月と比べます。減っているなら、それは誰かが決めた結果であるべきです。"
+ },
+ "1764a4a750c7": {
+  "en": "In the test, the whole history came back. Try it with your most important project, build it, and only then call it a backup.",
+  "t": "テストでは、全履歴が戻ってきました。いちばん大切なプロジェクトで試し、ビルドしてみてください。バックアップと呼べるのはそれからです。"
+ },
+ "2117bcd37451": {
+  "en": "<strong>Option C: Save the history.</strong> You get every version since the beginning, in a form that only Git can read.",
+  "t": "<strong>選択肢 C：履歴を保存する。</strong>最初からのすべてのバージョンが、Git だけが読める形で手に入ります。"
+ },
+ "2b4b6447879a": {
+  "en": "Run both on a schedule. The page of the first script has the commands for Windows.",
+  "t": "両方をスケジュールで実行します。Windows 用のコマンドは、1 つ目のスクリプトのページにあります。"
+ },
+ "2db492058457": {
+  "en": "When GitHub Holds Your Only Copy: Backing Up Every Repository",
+  "t": "唯一のコピーが GitHub にあるとき：すべてのリポジトリをバックアップする"
+ },
+ "3d649534c06c": {
+  "en": "You can clone from the file as if it were a website:",
+  "t": "そのファイルから、ウェブサイトからと同じようにクローンできます。"
+ },
+ "43e34cb71ac0": {
+  "en": "Git can put a whole repository into one file, called a bundle. This script makes one for each repository and checks it. Save it as <code>Save-RepoHistory.ps1</code>:",
+  "t": "Git は、リポジトリ全体をバンドルと呼ばれる 1 つのファイルにまとめられます。このスクリプトは、リポジトリごとにバンドルを作って検証します。<code>Save-RepoHistory.ps1</code> という名前で保存してください。"
+ },
+ "473c9b5a7eff": {
+  "en": "It uses your own Git sign-in, so private repositories work if you can clone them on that computer.",
+  "t": "自分の Git のサインイン情報を使うので、そのコンピューターでクローンできるなら、非公開リポジトリでも動きます。"
+ },
+ "4a22d0bc6cb8": {
+  "en": "It covers public repositories only.",
+  "t": "対象は公開リポジトリだけです。"
+ },
+ "5379af6c8a9c": {
+  "en": "Give your AI agents an account or a key that can’t delete repositories. The best backup is the one that you don’t need.",
+  "t": "AI エージェントには、リポジトリを削除できないアカウントかキーを渡します。いちばん良いバックアップは、使わずに済むバックアップです。"
+ },
+ "63929648f05f": {
+  "en": "The Github Backups folder on a home server in Windows Explorer: four full backups from November and December 2026, each in a folder named after its date, next to the script and its runner",
+  "t": "Windows エクスプローラーで開いた自宅サーバーの Github Backups フォルダー。2026 年 11 月と 12 月のフルバックアップが 4 つ、それぞれ日付の名前が付いたフォルダーに入っていて、その横にスクリプトと実行用ファイルがある"
+ },
+ "678bb6502c46": {
+  "en": "<strong>Bundles don’t include large files.</strong> Files stored with Git LFS are missing from Step 2. Step 1 covers them for public repositories.",
+  "t": "<strong>バンドルには大きなファイルが含まれません。</strong>Git LFS で保存されたファイルは、ステップ 2 では抜け落ちます。公開リポジトリについては、ステップ 1 がカバーします。"
+ },
+ "704e3d3e1f8c": {
+  "en": "These are the dated folders of the first script on my own server:",
+  "t": "これは、私のサーバーにある、1 つ目のスクリプトの日付付きフォルダーです。"
+ },
+ "71ce2828fca2": {
+  "en": "In a test with two of my public repositories, it gave this, along with a line from Git that says that each file is okay:",
+  "t": "私の公開リポジトリ 2 つでテストしたところ、次のように表示され、各ファイルが正常だという Git からのメッセージも 1 行ずつ出ました。"
+ },
+ "7751afdce219": {
+  "en": "Write the addresses of your repositories in <code>repos.txt</code>, one on each line, and run it:",
+  "t": "リポジトリのアドレスを <code>repos.txt</code> に 1 行に 1 つずつ書いて、実行します。"
+ },
+ "7a10f1146ce8": {
+  "en": "It is tempting to keep one copy and update it every night. If someone deletes a branch by mistake, that copy faithfully deletes it too. Both scripts make a new folder for each day, so yesterday’s version is still there. Delete old folders by hand, or keep one for each month.",
+  "t": "コピーを 1 つだけ持って毎晩更新したくなるものです。しかし、誰かが間違ってブランチを削除したら、そのコピーも忠実に削除します。どちらのスクリプトも日ごとに新しいフォルダーを作るので、昨日のバージョンが残ります。古いフォルダーは手作業で削除するか、月ごとに 1 つ残してください。"
+ },
+ "7f1fc1923052": {
+  "en": "“It’s on GitHub” describes where your work is. It doesn’t say that you have a backup. An evening with two scripts gives you a copy that depends on nobody’s account, and a restore that you have seen with your own eyes.",
+  "t": "「GitHub にある」は、成果物がどこにあるかを示しているだけです。バックアップがあるという意味ではありません。2 つのスクリプトに一晩かければ、誰のアカウントにも依存しないコピーと、自分の目で確かめた復元が手に入ります。"
+ },
+ "80e6ff328667": {
+  "en": "You have thirty repositories on GitHub. Four of them are on your computer. The rest exist in one place, behind one account. If you lose that account, or an AI agent with too much access cleans up the wrong repository, you have no other copy to go back to.",
+  "t": "GitHub に 30 個のリポジトリがあります。そのうち 4 個は自分のコンピューターにもあります。残りは 1 か所、1 つのアカウントの向こうにしかありません。そのアカウントを失ったり、権限を持ちすぎた AI エージェントが間違ったリポジトリを片付けてしまったりしたら、戻れるコピーはほかにありません。"
+ },
+ "8e3432090bcd": {
+  "en": "Step 3: Restore one",
+  "t": "ステップ 3：1 つ復元してみる"
+ },
+ "98a5dd4053f3": {
+  "en": "<strong>Secrets aren’t included.</strong> The keys that your GitHub Actions use can’t be read back from GitHub. Keep them in a password manager.",
+  "t": "<strong>シークレットは含まれません。</strong>GitHub Actions が使うキーは、GitHub から読み戻すことができません。パスワードマネージャーに保管してください。"
+ },
+ "a32bd1ade126": {
+  "en": "Step 1: Save the files",
+  "t": "ステップ 1：ファイルを保存する"
+ },
+ "a44a548b447f": {
+  "en": "Step 2: Save the history",
+  "t": "ステップ 2：履歴を保存する"
+ },
+ "a7b401ac3d4d": {
+  "en": "<strong>Issues, pull requests and settings aren’t in Git.</strong> The discussions about why something was built stay on GitHub. <a href=\"https://docs.github.com/en/repositories/archiving-a-github-repository/backing-up-a-repository\">GitHub’s page about backups</a> lists other ways to get some of it.",
+  "t": "<strong>Issue、プルリクエスト、設定は Git に入っていません。</strong>なぜそれが作られたのかという議論は GitHub に残ったままです。その一部を取り出すほかの方法は、<a href=\"https://docs.github.com/en/repositories/archiving-a-github-repository/backing-up-a-repository\">GitHub のバックアップに関するページ</a>に載っています。"
+ },
+ "ab6ca6f11840": {
+  "en": "<strong>It marks what is unfinished.</strong> While a repository is being copied, its folder has a file called <code>_BACKUP-INCOMPLETE.txt</code>. If the power goes out, you can see it, and the next run on that day does that repository again.",
+  "t": "<strong>未完了のものに印を付けます。</strong>リポジトリのコピー中は、そのフォルダーに <code>_BACKUP-INCOMPLETE.txt</code> というファイルがあります。停電が起きてもそれを見ればわかり、その日の次の実行でそのリポジトリをやり直します。"
+ },
+ "b5e06eb6a6f6": {
+  "en": "Step 4: Keep more than one date",
+  "t": "ステップ 4：複数の日付を残す"
+ },
+ "b93006240265": {
+  "en": "<strong>Option A: Trust GitHub.</strong> GitHub protects its own computers well. It can’t protect you from your own mistakes, from a stolen password or from a locked account.",
+  "t": "<strong>選択肢 A：GitHub を信頼する。</strong>GitHub は自社のコンピューターをしっかり守っています。しかし、自分自身のミス、盗まれたパスワード、ロックされたアカウントからは守ってくれません。"
+ },
+ "ce3b31cd67c0": {
+  "en": "Two PowerShell scripts that back up all your GitHub repositories: one saves plain files, the other saves the full history and checks it.",
+  "t": "すべての GitHub リポジトリをバックアップする 2 つの PowerShell スクリプト。1 つは普通のファイルを保存し、もう 1 つは全履歴を保存して検証します。"
+ },
+ "cf90fff4098b": {
+  "en": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/PowerShell/Backup-GitHubRepos\">Backup-GitHubRepos</a> asks GitHub for the list of your repositories, so you never have to keep that list yourself. A project that you started yesterday is in tonight’s backup.",
+  "t": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/PowerShell/Backup-GitHubRepos\">Backup-GitHubRepos</a> は GitHub にリポジトリの一覧を問い合わせるので、自分で一覧を管理する必要はありません。昨日始めたプロジェクトも、今夜のバックアップに入ります。"
+ },
+ "cfb7a9302478": {
+  "en": "<strong>It writes a summary.</strong> <code>_backup-summary.csv</code> has a line for each repository, with its size and what went wrong.",
+  "t": "<strong>サマリーを書き出します。</strong><code>_backup-summary.csv</code> にはリポジトリごとに 1 行あり、サイズと、何がうまくいかなかったかが記録されます。"
+ },
+ "d97bb2baa861": {
+  "en": "This article shows how to back up all of your repositories to a disk of your own, in two forms: files that you can open, and history that you can restore.",
+  "t": "この記事では、すべてのリポジトリを自分のディスクに 2 つの形でバックアップする方法を紹介します。開けるファイルと、復元できる履歴です。"
+ },
+ "da8cd25fc289": {
+  "en": "<strong>It is still one more copy in one place.</strong> Keep one outside your office too.",
+  "t": "<strong>それでも、1 か所にコピーが 1 つ増えただけです。</strong>オフィスの外にも 1 つ置いてください。"
+ },
+ "e1a25df29f05": {
+  "en": "Keep plain files you can open and history you can restore, on a disk that you control.",
+  "t": "開ける普通のファイルと、復元できる履歴を、自分で管理するディスクに残しましょう。"
+ },
+ "e2188a50e4cd": {
+  "en": "<strong>Option B: Download the files.</strong> You get the newest version of each project as normal folders. Anyone can open them without Git. The history is gone.",
+  "t": "<strong>選択肢 B：ファイルをダウンロードする。</strong>各プロジェクトの最新バージョンが、普通のフォルダーとして手に入ります。Git がなくても誰でも開けます。履歴は残りません。"
+ },
+ "e897a635b431": {
+  "en": "The first script runs on Windows, macOS and Linux. The second one was tested with PowerShell 7 on Linux.",
+  "t": "1 つ目のスクリプトは Windows、macOS、Linux で動きます。2 つ目は Linux 上の PowerShell 7 でテストしました。"
+ },
+ "eb417e2a6256": {
+  "en": "<strong>It includes large files.</strong> Files stored with Git LFS are easy to forget, because a normal download has only a small text file in their place. You need Git LFS installed for this.",
+  "t": "<strong>大きなファイルも含めます。</strong>Git LFS で保存されたファイルは忘れられがちです。普通にダウンロードすると、代わりに小さなテキストファイルが入っているだけだからです。このためには Git LFS のインストールが必要です。"
+ },
+ "f7653ff1e1d8": {
+  "en": "If your company’s code lives in one account that one person controls, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you change that before it matters.",
+  "t": "会社のコードが、1 人が管理する 1 つのアカウントにあるなら、問題になる前に変えられるよう <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> がお手伝いします。"
+ },
+ "fb7d3a0dafc0": {
+  "en": "When GitHub Holds Your Only Copy: Backing Up Every Repository · Blog",
+  "t": "唯一のコピーが GitHub にあるとき：すべてのリポジトリをバックアップする · ブログ"
+ }
+}

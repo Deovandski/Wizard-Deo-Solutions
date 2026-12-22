@@ -1,0 +1,158 @@
+{
+ "07d4023d3e30": {
+  "en": "Step 3: Keep it up to date",
+  "t": "ステップ 3：最新に保つ"
+ },
+ "08c4581fe32c": {
+  "en": "When a Version Tag Isn't a Version: Locking Your GitHub Actions · Blog",
+  "t": "バージョンタグがバージョンではないとき：GitHub Actions を固定する · ブログ"
+ },
+ "0cac1e7e191e": {
+  "en": "This website uses the lockfile instead. At the time of writing, my other projects still use tags.",
+  "t": "このウェブサイトは、代わりにロックファイルを使っています。執筆時点では、ほかのプロジェクトはまだタグを使っています。"
+ },
+ "298594d3d3b3": {
+  "en": "Compare that list with your privacy policy. If the policy doesn’t mention a site on the list, one of the two is wrong.",
+  "t": "その一覧をプライバシーポリシーと比べてください。一覧にあるサイトがポリシーに出てこなければ、どちらかが間違っています。"
+ },
+ "2a376695f520": {
+  "en": "<strong>It doesn’t cover everything a build downloads.</strong> A step that fetches a program with <code>curl</code> needs its own check against a known checksum.",
+  "t": "<strong>ビルドがダウンロードするすべてをカバーするわけではありません。</strong><code>curl</code> でプログラムを取得するステップには、既知のチェックサムと照合する専用のチェックが必要です。"
+ },
+ "2cafbd89e789": {
+  "en": "You need the GitHub command line tool, <code>gh</code>.",
+  "t": "GitHub のコマンドラインツール <code>gh</code> が必要です。"
+ },
+ "2f28f170d4e1": {
+  "en": "Your build uses an action written by someone else. The line in your workflow says <code>@v7</code>, and you reviewed that version when you added it. This morning the same line ran different code, because somebody moved the tag. Nothing in your repository changed, so there was nothing to review.",
+  "t": "ビルドは、ほかの人が書いたアクションを使っています。ワークフローの行には <code>@v7</code> とあり、加えたときにそのバージョンをレビューしました。今朝、同じ行が別のコードを実行しました。誰かがタグを移したからです。リポジトリでは何も変わらなかったので、レビューするものもありませんでした。"
+ },
+ "2fafd4936c13": {
+  "en": "The code in your build can change without a commit. Here is how to stop that.",
+  "t": "ビルドの中のコードは、コミットなしで変わることがあります。それを止める方法を紹介します。"
+ },
+ "37c98c2bf283": {
+  "en": "This was the standard advice for years, and it is still far better than a tag. It has two weak spots. Nobody can read the number, so everyone relies on the comment being right. And if that action uses other actions inside, those can still move.",
+  "t": "これは長年の標準的な助言で、今でもタグよりはるかに優れています。弱点は 2 つあります。番号は誰にも読めないので、全員がコメントの正しさに頼ることになります。そして、そのアクションが内部でほかのアクションを使っていれば、それらはまだ移される可能性があります。"
+ },
+ "3f4b1d73c88f": {
+  "en": "If your repository can use a lockfile, choose Option C. If it can’t, choose Option B.",
+  "t": "リポジトリでロックファイルを使えるなら、選択肢 C を選んでください。使えないなら、選択肢 B を選んでください。"
+ },
+ "435888fc3775": {
+  "en": "What locking doesn’t do",
+  "t": "固定ではできないこと"
+ },
+ "5870c6a4795a": {
+  "en": "An open source Python script in my collection, <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Pin-GitHubActions\">Pin-GitHubActions</a>, looks up the commit behind each tag and writes Option B for you:",
+  "t": "私のコレクションにあるオープンソースの Python スクリプト <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Pin-GitHubActions\">Pin-GitHubActions</a> は、各タグの裏にあるコミットを調べ、選択肢 B を代わりに書いてくれます。"
+ },
+ "5966a01b84b0": {
+  "en": "<strong>Run the outside contact check on every pull request.</strong> With a small rule file, it fails when a new site appears.",
+  "t": "<strong>すべてのプルリクエストで外部通信のチェックを実行する。</strong>小さなルールファイルがあれば、新しいサイトが現れたときに失敗します。"
+ },
+ "6358a099e40d": {
+  "en": "If you want an AI agent to go through this with you, I published <a href=\"https://www.agensi.io/skills/ci-supply-chain-lockdown\">CI Supply Chain Lockdown</a>. It uses Option B, commit pinning, and also checks downloaded tools and outside contacts.",
+  "t": "AI エージェントと一緒にこれを進めたいなら、<a href=\"https://www.agensi.io/skills/ci-supply-chain-lockdown\">CI Supply Chain Lockdown</a> を公開しています。選択肢 B のコミットの固定を使い、ダウンロードしたツールと外部との通信もチェックします。"
+ },
+ "659b60c63723": {
+  "en": "<strong>Option B: Pin the commit.</strong> A full commit number can’t be moved:",
+  "t": "<strong>選択肢 B：コミットを固定する。</strong>完全なコミット番号は移せません。"
+ },
+ "69b732092ef1": {
+  "en": "<strong>Option C: Use a lockfile.</strong> Since October 28, 2026, GitHub has a <a href=\"https://blog.github.com/changelog/2026-10-28-github-actions-workflow-lockfiles-are-generally-available/\">lockfile for workflows</a>. It records the exact commit of every action you use, including the ones they use themselves, and GitHub checks it on every run. GitHub’s own guide calls it <a href=\"https://docs.github.com/en/actions/reference/security/secure-use\">the strongest protection available</a>, ahead of commit pinning.",
+  "t": "<strong>選択肢 C：ロックファイルを使う。</strong>2026 年 10 月 28 日から、GitHub には<a href=\"https://blog.github.com/changelog/2026-10-28-github-actions-workflow-lockfiles-are-generally-available/\">ワークフロー用のロックファイル</a>があります。アクションが内部で使うものも含めて、使用するすべてのアクションの正確なコミットを記録し、GitHub が実行のたびにチェックします。GitHub 自身のガイドは、コミットの固定を上回る、<a href=\"https://docs.github.com/en/actions/reference/security/secure-use\">利用できる最も強力な保護</a>と呼んでいます。"
+ },
+ "6bceebba9b32": {
+  "en": "Read the whole diff before you commit. You are choosing the code that will run with access to your repository.",
+  "t": "コミットする前に、差分をすべて読んでください。リポジトリへのアクセス権を持って動くコードを選んでいるのです。"
+ },
+ "776be1675f80": {
+  "en": "It opens a pull request for new releases and updates the lockfile with it. After you add or remove an action yourself, run <code>gh actions-lock</code> again.",
+  "t": "新しいリリースがあるとプルリクエストを開き、ロックファイルも一緒に更新します。自分でアクションを加えたり取り除いたりした後は、<code>gh actions-lock</code> をもう一度実行してください。"
+ },
+ "7dc491debaa4": {
+  "en": "This is not a theory. In March 2025, attackers moved the version tags of a popular action, <code>tj-actions/changed-files</code>, to code that <a href=\"https://socket.dev/blog/github-actions-supply-chain-attack-puts-thousands-of-projects-at-risk\">printed secrets into the build logs</a>. More than 23,000 repositories were using it at the time.",
+  "t": "これは机上の話ではありません。2025 年 3 月、攻撃者が、人気のアクション <code>tj-actions/changed-files</code> のバージョンタグを、<a href=\"https://socket.dev/blog/github-actions-supply-chain-attack-puts-thousands-of-projects-at-risk\">シークレットをビルドログに表示する</a>コードに移しました。当時、23,000 を超えるリポジトリがそれを使っていました。"
+ },
+ "878ee7eeaaf5": {
+  "en": "Locked code doesn’t fix its own bugs. Turn on Dependabot for actions in <code>.github/dependabot.yml</code>:",
+  "t": "固定したコードは、自分のバグを自分で直しません。<code>.github/dependabot.yml</code> で、アクション用の Dependabot を有効にしてください。"
+ },
+ "8c7d9e8c6804": {
+  "en": "Step 2: Create the lockfile",
+  "t": "ステップ 2：ロックファイルを作る"
+ },
+ "93409236d191": {
+  "en": "<strong>It doesn’t make the code safe.</strong> You lock whatever is there today. If it is already bad, you have locked that in.",
+  "t": "<strong>コードが安全になるわけではありません。</strong>固定するのは、今日そこにあるものです。すでに悪いものなら、悪いまま固定したことになります。"
+ },
+ "95bd63c8cfd2": {
+  "en": "<strong>Use fewer actions.</strong> Every action you replace with two lines of shell is one you no longer have to watch.",
+  "t": "<strong>使うアクションを減らす。</strong>シェル 2 行に置き換えたアクションは、もう見張らなくて済むアクションです。"
+ },
+ "95c2a3bad844": {
+  "en": "This article shows how to fix the exact code your workflows run, and how to find every other outside site your project talks to.",
+  "t": "この記事では、ワークフローが実行するコードを正確に固定する方法と、プロジェクトがやり取りするほかの外部サイトをすべて見つける方法を紹介します。"
+ },
+ "a0a22a60d021": {
+  "en": "My fishing game is pinned this way, and its build runs the check. It reports:",
+  "t": "私の釣りゲームはこの方法で固定されていて、ビルドがこのチェックを実行します。報告は次のとおりです。"
+ },
+ "a5c28048455b": {
+  "en": "These steps follow <a href=\"https://docs.github.com/en/actions/how-tos/secure-your-work/lock-workflow-dependencies\">GitHub’s guide</a>. This website is locked this way, and you can read <a href=\"https://github.com/Deovandski/Wizard-Deo-Solutions/blob/main/.github/workflows/actions.lock\">its lockfile</a>.",
+  "t": "これらの手順は <a href=\"https://docs.github.com/en/actions/how-tos/secure-your-work/lock-workflow-dependencies\">GitHub のガイド</a>に沿っています。このウェブサイトもこの方法で固定していて、<a href=\"https://github.com/Deovandski/Wizard-Deo-Solutions/blob/main/.github/workflows/actions.lock\">そのロックファイル</a>を読めます。"
+ },
+ "a84529895fdb": {
+  "en": "You review the code that your team writes. The code that builds and publishes it deserves the same. Locking it takes a few minutes and turns a silent change into a pull request that someone can read.",
+  "t": "チームが書くコードはレビューしています。それをビルドして公開するコードも、同じ扱いに値します。固定するのは数分で済み、静かに起きる変更が、誰かが読めるプルリクエストに変わります。"
+ },
+ "ac22eb6b1054": {
+  "en": "This writes <code>.github/workflows/actions.lock</code>. It also changes your workflow files to name the exact release, so <code>@v7</code> can become <code>@v7.0.1</code>. An entry looks like this in GitHub’s documentation:",
+  "t": "これで <code>.github/workflows/actions.lock</code> が書き出されます。ワークフローファイルも正確なリリースを指すように変わるので、<code>@v7</code> が <code>@v7.0.1</code> になることがあります。GitHub のドキュメントでは、項目は次のようになっています。"
+ },
+ "bb800b002214": {
+  "en": "Your workflows are only half of it",
+  "t": "ワークフローは半分にすぎない"
+ },
+ "bc0a0b427b7d": {
+  "en": "Another script in the same collection, <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Find-OutboundContacts\">Find-OutboundContacts</a>, reads your source files and lists those places:",
+  "t": "同じコレクションの別のスクリプト <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Find-OutboundContacts\">Find-OutboundContacts</a> は、ソースファイルを読み、そうした場所を一覧にします。"
+ },
+ "bf3a42db9a73": {
+  "en": "Lock the versions you want to keep, so update old actions first. Then, in your repository:",
+  "t": "使い続けたいバージョンを固定するので、古いアクションは先に更新してください。それから、リポジトリで次を実行します。"
+ },
+ "c3a6aa345960": {
+  "en": "Step 1: Install the extension",
+  "t": "ステップ 1：拡張機能をインストールする"
+ },
+ "d4952ab723b8": {
+  "en": "<strong>Option A: Trust the tag.</strong> <code>actions/checkout@v7</code> is easy to read and gets fixes by itself. It is also a pointer that its owner, or whoever takes over the owner’s account, can move at any time.",
+  "t": "<strong>選択肢 A：タグを信頼する。</strong><code>actions/checkout@v7</code> は読みやすく、修正も自動で届きます。しかしそれは、所有者や、所有者のアカウントを乗っ取った人が、いつでも移せるポインターでもあります。"
+ },
+ "ddecd6c15659": {
+  "en": "<strong>Require it.</strong> GitHub has a policy that refuses to run workflows that are not in the lockfile. Start with one repository.",
+  "t": "<strong>必須にする。</strong>GitHub には、ロックファイルにないワークフローの実行を拒否するポリシーがあります。まず 1 つのリポジトリから始めてください。"
+ },
+ "de8a3798c31a": {
+  "en": "If you can’t use a lockfile",
+  "t": "ロックファイルを使えない場合"
+ },
+ "e237fb9d0b72": {
+  "en": "<strong>It doesn’t limit what an action may do.</strong> Give each workflow the smallest <code>permissions</code> it needs.",
+  "t": "<strong>アクションにできることを制限するわけではありません。</strong>各ワークフローには、必要最小限の <code>permissions</code> を与えてください。"
+ },
+ "e8ddbf2f2555": {
+  "en": "Setting up the lockfile",
+  "t": "ロックファイルを設定する"
+ },
+ "f55c59ae1c7d": {
+  "en": "For a small test page, it printed this:",
+  "t": "小さなテストページでは、次のように表示されました。"
+ },
+ "f9ac693be808": {
+  "en": "Your website may load code from outside as well. A font, a script or a counter from another company can change just like a tag can.",
+  "t": "ウェブサイトも、外部からコードを読み込んでいるかもしれません。別の会社のフォント、スクリプト、カウンターは、タグと同じように変わることがあります。"
+ }
+}

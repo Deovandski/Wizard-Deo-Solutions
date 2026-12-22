@@ -1,0 +1,218 @@
+{
+ "003dcda87fa7": {
+  "en": "0.8 MB",
+  "t": "0,8 MB"
+ },
+ "01f2bc4bf649": {
+  "en": "With NAudio",
+  "t": "Với NAudio"
+ },
+ "04340e783eb2": {
+  "en": "There is also a middle way. <a href=\"https://github.com/microsoft/CsWin32\">CsWin32</a> from Microsoft is a package that writes the declarations for you while the app builds. You list the names you need, and no extra library ships with your app.",
+  "t": "Còn có một con đường ở giữa. <a href=\"https://github.com/microsoft/CsWin32\">CsWin32</a> của Microsoft là một gói viết các khai báo cho bạn trong lúc ứng dụng build. Bạn liệt kê những tên mình cần, và không có thư viện nào thêm vào khi phát hành ứng dụng."
+ },
+ "0b11209991a2": {
+  "en": "The package is still there. Both classes implement the same small interface, and an environment variable switches back to the package if a module misbehaves. That makes it easy to find out whether the new code is at fault.",
+  "t": "Gói vẫn còn đó. Cả hai lớp đều cài đặt cùng một interface nhỏ, và một biến môi trường sẽ chuyển lại về gói nếu một mô-đun hoạt động bất thường. Nhờ vậy, rất dễ tìm ra liệu mã mới có phải là thủ phạm không."
+ },
+ "0bc49393e3b0": {
+  "en": "The same app talks to its LED modules over a serial port. Microsoft’s <code>System.IO.Ports</code> package does that well, but for each open port it also <a href=\"https://github.com/dotnet/runtime/blob/main/src/libraries/System.IO.Ports/src/System/IO/Ports/SerialStream.Windows.cs\">starts a task</a> that waits for events the app never uses. The app now uses its own class of about 150 lines on top of the Windows functions.",
+  "t": "Cũng ứng dụng đó giao tiếp với các mô-đun LED qua cổng nối tiếp. Gói <code>System.IO.Ports</code> của Microsoft làm tốt việc này, nhưng với mỗi cổng đang mở, nó còn <a href=\"https://github.com/dotnet/runtime/blob/main/src/libraries/System.IO.Ports/src/System/IO/Ports/SerialStream.Windows.cs\">khởi động một task</a> chờ những sự kiện mà ứng dụng không bao giờ dùng. Giờ ứng dụng dùng một lớp của riêng nó, khoảng 150 dòng, dựa trên các hàm Windows."
+ },
+ "0f1556407d4b": {
+  "en": "<strong>It has to run on more than Windows.</strong> These calls only work there.",
+  "t": "<strong>Nó phải chạy ở nơi khác ngoài Windows.</strong> Những lời gọi này chỉ hoạt động ở đó."
+ },
+ "1199572879c1": {
+  "en": "195.5 MB",
+  "t": "195,5 MB"
+ },
+ "187a8a106458": {
+  "en": "Direct calls",
+  "t": "Gọi trực tiếp"
+ },
+ "193963817e29": {
+  "en": "With the Windows SDK for .NET",
+  "t": "Với Windows SDK cho .NET"
+ },
+ "1c395ebdd5d8": {
+  "en": "<strong>Nobody will maintain the direct version.</strong> If nobody on the team can read it, the package is safer.",
+  "t": "<strong>Sẽ không ai bảo trì phiên bản trực tiếp.</strong> Nếu không ai trong nhóm đọc được nó, gói sẽ an toàn hơn."
+ },
+ "20b5378b3c73": {
+  "en": "Look for the Windows function behind the package. For the speaker volume it is <a href=\"https://learn.microsoft.com/en-us/windows/win32/coreaudio/core-audio-apis-in-windows-vista\">Core Audio</a>, and it takes three steps: get the list of devices, get the default speakers, read the volume.",
+  "t": "Hãy tìm hàm Windows đằng sau gói đó. Với âm lượng loa, đó là <a href=\"https://learn.microsoft.com/en-us/windows/win32/coreaudio/core-audio-apis-in-windows-vista\">Core Audio</a>, và nó cần ba bước: lấy danh sách thiết bị, lấy loa mặc định, đọc âm lượng."
+ },
+ "27c7af56dd40": {
+  "en": "This article shows how to get that number from Windows itself, what it saves, what it costs, and when the package is still the better choice.",
+  "t": "Bài viết này hướng dẫn cách lấy con số đó từ chính Windows, nó tiết kiệm được gì, tốn gì, và khi nào gói vẫn là lựa chọn tốt hơn."
+ },
+ "2d8fe5a6b86e": {
+  "en": "<strong>Option B: Turn on the Windows SDK for .NET.</strong> Changing the target from <code>net10.0-windows</code> to <code>net10.0-windows10.0.19041.0</code> gives C# access to the modern Windows API. It is Microsoft’s own code, and it covers a lot. It also adds a large file to an app that ships with .NET included.",
+  "t": "<strong>Phương án B: Bật Windows SDK cho .NET.</strong> Đổi target từ <code>net10.0-windows</code> sang <code>net10.0-windows10.0.19041.0</code> cho C# quyền truy cập vào Windows API hiện đại. Đó là mã của chính Microsoft, và nó bao quát rất nhiều. Nó cũng thêm một tệp lớn vào một ứng dụng phát hành kèm sẵn .NET."
+ },
+ "2da600bf9404": {
+  "en": "Version",
+  "t": "Phiên bản"
+ },
+ "3b8838c618bc": {
+  "en": "139.5 MB",
+  "t": "139,5 MB"
+ },
+ "4a902d22a8db": {
+  "en": "Ask your assistant directly: “Which Windows API does this package call for this one feature?” Then check its answer on Microsoft Learn.",
+  "t": "Hỏi thẳng trợ lý của bạn: “Gói này gọi Windows API nào cho riêng tính năng này?” Rồi kiểm tra câu trả lời của nó trên Microsoft Learn."
+ },
+ "5135f097cb33": {
+  "en": "<strong>A mistake would be dangerous.</strong> Never write your own encryption or sign-in.",
+  "t": "<strong>Sai sót sẽ nguy hiểm.</strong> Đừng bao giờ tự viết phần mã hóa hoặc đăng nhập."
+ },
+ "6099f77ad287": {
+  "en": "Step 1: Find the smallest API that answers the question",
+  "t": "Bước 1: Tìm API nhỏ nhất trả lời được câu hỏi"
+ },
+ "611ce6c0c700": {
+  "en": "Step 3: Read the parts that can hurt you",
+  "t": "Bước 3: Đọc những phần có thể gây hại cho bạn"
+ },
+ "638aa80d8a1a": {
+  "en": "Print it with one line:",
+  "t": "In nó ra bằng một dòng:"
+ },
+ "649b241d6196": {
+  "en": "138.8 MB",
+  "t": "138,8 MB"
+ },
+ "6de4a896a176": {
+  "en": "When the package is the right choice",
+  "t": "Khi gói là lựa chọn đúng"
+ },
+ "70f5046400b6": {
+  "en": "This is a shorter version of the code in the app:",
+  "t": "Đây là phiên bản ngắn hơn của mã trong ứng dụng:"
+ },
+ "7b2f0c2b3582": {
+  "en": "<strong>Option A: Add the package.</strong> This is the fastest way, and somebody else has already found the strange cases. You take on the package, the packages it needs, their licenses and their updates.",
+  "t": "<strong>Phương án A: Thêm gói.</strong> Đây là cách nhanh nhất, và đã có người khác tìm ra các trường hợp kỳ lạ. Bạn nhận về gói đó, những gói mà nó cần, giấy phép và các bản cập nhật của chúng."
+ },
+ "7d119473507e": {
+  "en": "56.7 MB",
+  "t": "56,7 MB"
+ },
+ "7fb5fb0f2d2b": {
+  "en": "<strong>It never reaches the user.</strong> The tests in the same repository use xUnit, and there is no reason to replace it.",
+  "t": "<strong>Nó không bao giờ đến tay người dùng.</strong> Các bài kiểm thử trong cùng repository dùng xUnit, và không có lý do gì để thay nó."
+ },
+ "883f88f4547f": {
+  "en": "A package is a good answer to a big problem. For a small one, look at what it calls before you add it. Sometimes the answer is three functions that Windows already has, and you will understand your own app better for having called them.",
+  "t": "Một gói là câu trả lời tốt cho một vấn đề lớn. Với vấn đề nhỏ, hãy xem nó gọi những gì trước khi thêm vào. Đôi khi câu trả lời là ba hàm mà Windows đã có sẵn, và bạn sẽ hiểu ứng dụng của mình hơn nhờ đã tự gọi chúng."
+ },
+ "89c97f66c100": {
+  "en": "Your app needs one number, the volume of the speakers. You ask an AI assistant, and it adds a package. The code is four lines long and it works. You now ship an audio library that can record, mix and convert sound, and you will follow its updates for as long as your app exists.",
+  "t": "Ứng dụng của bạn cần một con số, âm lượng của loa. Bạn hỏi một trợ lý AI, và nó thêm một gói. Đoạn mã dài bốn dòng và chạy được. Giờ bạn phát hành kèm một thư viện âm thanh có thể thu, trộn và chuyển đổi âm thanh, và bạn sẽ phải theo các bản cập nhật của nó chừng nào ứng dụng còn tồn tại."
+ },
+ "8b876e9c82af": {
+  "en": "The table shows two things. The Windows SDK is a heavy way to make one call. The audio package is not heavy at all, so size is not the reason to remove it. The reason is that the app needed three calls, and a library is one more thing to trust, license and update.",
+  "t": "Bảng này cho thấy hai điều. Windows SDK là một cách nặng nề để thực hiện một lời gọi. Còn gói âm thanh chẳng nặng chút nào, nên dung lượng không phải là lý do để gỡ nó. Lý do là ứng dụng chỉ cần ba lời gọi, và một thư viện là thêm một thứ phải tin tưởng, cấp phép và cập nhật."
+ },
+ "8e48df2cf255": {
+  "en": "<strong>You release what you open.</strong> The <code>finally</code> block does that. This runs twice a second in the app, so a leak would add up.",
+  "t": "<strong>Bạn giải phóng những gì bạn mở.</strong> Khối <code>finally</code> làm việc đó. Đoạn này chạy hai lần mỗi giây trong ứng dụng, nên một chỗ rò rỉ sẽ tích lại dần."
+ },
+ "8ec13e306b10": {
+  "en": "Step 5: Write the rule down",
+  "t": "Bước 5: Viết quy tắc ra"
+ },
+ "8f01415c3de2": {
+  "en": "<strong>The order of the methods matters.</strong> Windows finds a method by its position in the interface and not by its name. That is why the code declares methods that it never calls. If you leave one out, the app calls the wrong function and may crash.",
+  "t": "<strong>Thứ tự các phương thức rất quan trọng.</strong> Windows tìm một phương thức theo vị trí của nó trong interface chứ không theo tên. Đó là lý do mã khai báo cả những phương thức mà nó không bao giờ gọi. Nếu bạn bỏ sót một cái, ứng dụng sẽ gọi nhầm hàm và có thể sập."
+ },
+ "9002d4353909": {
+  "en": "Option C: Call Windows directly",
+  "t": "Phương án C: Gọi Windows trực tiếp"
+ },
+ "92b495ed8e32": {
+  "en": "Step 2: Write the call",
+  "t": "Bước 2: Viết lời gọi"
+ },
+ "956118e53a09": {
+  "en": "Three calls to Windows can replace a library, as long as you know what you are taking on.",
+  "t": "Ba lời gọi đến Windows có thể thay thế cả một thư viện, miễn là bạn biết mình đang nhận lấy điều gì."
+ },
+ "a060947322ba": {
+  "en": "AI assistants tend to reach for a package or a ready-made solution first. As I wrote <a href=\"https://community.frame.work/t/led-matrix-windows-app-white-rabbit/85889/11\">in the Framework forum</a>, you have to push them to talk to Windows or to the USB device directly.",
+  "t": "Trợ lý AI có xu hướng với lấy một gói hoặc một giải pháp có sẵn trước tiên. Như tôi đã viết <a href=\"https://community.frame.work/t/led-matrix-windows-app-white-rabbit/85889/11\">trên diễn đàn Framework</a>, bạn phải thúc chúng nói chuyện trực tiếp với Windows hoặc với thiết bị USB."
+ },
+ "a2b145932abd": {
+  "en": "In December, a contributor named <a href=\"https://github.com/radivent\">radivent</a> added <a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager/pull/1\">battery and volume meters</a>. It is a good feature and I merged it. The volume came from NAudio, a well-known .NET audio library. Before the next release, <a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager/commit/c062ea8\">a follow-up change</a> kept the meters and replaced the library with three calls to Windows.",
+  "t": "Vào tháng 12, một người đóng góp tên là <a href=\"https://github.com/radivent\">radivent</a> đã thêm <a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager/pull/1\">đồng hồ đo pin và âm lượng</a>. Đó là một tính năng hay và tôi đã merge nó. Âm lượng được lấy từ NAudio, một thư viện âm thanh .NET nổi tiếng. Trước bản phát hành tiếp theo, <a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager/commit/c062ea8\">một thay đổi sau đó</a> giữ lại các đồng hồ đo và thay thư viện bằng ba lời gọi đến Windows."
+ },
+ "a4a1f0526f09": {
+  "en": "<strong>Compare notes with similar projects.</strong> In the same forum thread, Kingof_9x, who makes the White Rabbit app for the same modules, reported saving a few MB of memory by calling Windows directly instead of loading libraries for performance counters. Moving the app from Python to Rust saved far more, from 66 MB down to 4 MB, so a package is not always the biggest cost.",
+  "t": "<strong>So sánh ghi chú với các dự án tương tự.</strong> Trong cùng chủ đề diễn đàn đó, Kingof_9x, người làm ứng dụng White Rabbit cho cùng loại mô-đun, cho biết đã tiết kiệm được vài MB bộ nhớ bằng cách gọi Windows trực tiếp thay vì nạp thư viện cho bộ đếm hiệu năng. Chuyển ứng dụng từ Python sang Rust tiết kiệm được nhiều hơn hẳn, từ 66 MB xuống còn 4 MB, nên gói không phải lúc nào cũng là chi phí lớn nhất."
+ },
+ "a7fe9b71c19c": {
+  "en": "If you skip this step, the next feature brings the next package. Add a rule like this to the file your assistant reads:",
+  "t": "Nếu bạn bỏ qua bước này, tính năng tiếp theo sẽ mang đến gói tiếp theo. Hãy thêm một quy tắc như thế này vào tệp mà trợ lý của bạn đọc:"
+ },
+ "ad1cc91862ed": {
+  "en": "Step 4: Keep a way back",
+  "t": "Bước 4: Giữ một đường lui"
+ },
+ "af0c75de9648": {
+  "en": "A real example",
+  "t": "Một ví dụ thật"
+ },
+ "b08c04446324": {
+  "en": "Here is what each one adds to this app, published for Windows with .NET included:",
+  "t": "Đây là những gì mỗi cách thêm vào ứng dụng này, khi publish cho Windows kèm sẵn .NET:"
+ },
+ "b224f195091c": {
+  "en": "<strong>You handle the normal failures.</strong> A laptop may have no speakers, or be switching to headphones at that moment.",
+  "t": "<strong>Bạn xử lý các lỗi thông thường.</strong> Một chiếc laptop có thể không có loa, hoặc đang chuyển sang tai nghe đúng lúc đó."
+ },
+ "b5ca46fbc51e": {
+  "en": "If you have a .NET app that has grown heavier than it should be, <a href=\"https://www.wizarddeosolutions.com/\">get in touch</a>.",
+  "t": "Nếu bạn có một ứng dụng .NET đã trở nên nặng hơn mức cần thiết, <a href=\"https://www.wizarddeosolutions.com/\">hãy liên hệ với tôi</a>."
+ },
+ "b68734c25910": {
+  "en": "Added",
+  "t": "Thêm"
+ },
+ "b7152342a267": {
+  "en": "Size",
+  "t": "Kích thước"
+ },
+ "bb269663c269": {
+  "en": "<strong>Measure before and after.</strong> The app can write a file with its processor and memory use for each minute, which shows whether a change helped.",
+  "t": "<strong>Đo trước và sau.</strong> Ứng dụng có thể ghi một tệp về mức dùng bộ xử lý và bộ nhớ của nó theo từng phút, cho thấy một thay đổi có giúp ích hay không."
+ },
+ "bf948a0de69d": {
+  "en": "<strong>You use most of it.</strong> An app that records, mixes or converts sound should use an audio library.",
+  "t": "<strong>Bạn dùng phần lớn của nó.</strong> Một ứng dụng thu, trộn hoặc chuyển đổi âm thanh nên dùng thư viện âm thanh."
+ },
+ "c9b72f15853a": {
+  "en": "<strong>Look at what runs all the time first.</strong> A library used once a month matters less than one that runs every second.",
+  "t": "<strong>Xem trước tiên những gì chạy suốt.</strong> Một thư viện dùng mỗi tháng một lần ít quan trọng hơn thứ chạy mỗi giây."
+ },
+ "de22b1dfe5b7": {
+  "en": "What was and wasn’t tested",
+  "t": "Những gì đã và chưa được kiểm thử"
+ },
+ "e154f9293f5d": {
+  "en": "You can check what a project really brings in with one command:",
+  "t": "Bạn có thể kiểm tra một dự án thật sự kéo theo những gì bằng một lệnh:"
+ },
+ "e56f720c9306": {
+  "en": "The sizes come from publishing the app from its repository with the .NET 10 SDK. They measure files and not memory or battery use. The shorter sample compiles without warnings, but it has not been run on Windows. The full version is the one in the app.",
+  "t": "Các con số dung lượng có được khi publish ứng dụng từ repository của nó bằng .NET 10 SDK. Chúng đo tệp chứ không đo bộ nhớ hay mức dùng pin. Đoạn mẫu rút gọn biên dịch không có cảnh báo, nhưng chưa được chạy trên Windows. Phiên bản đầy đủ là bản trong ứng dụng."
+ },
+ "e821c72bec6c": {
+  "en": "I maintain an <a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager\">LED Matrix Manager</a> for the Framework Laptop 16. It sits in the Windows tray all day, so its requirements say that it should use almost no resources and have no third-party packages at run time.",
+  "t": "Tôi bảo trì một <a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager\">LED Matrix Manager</a> cho Framework Laptop 16. Nó nằm trong khay hệ thống Windows suốt cả ngày, nên yêu cầu đặt ra là nó gần như không dùng tài nguyên và không có gói bên thứ ba nào khi chạy."
+ },
+ "f21452bb7c44": {
+  "en": "When a NuGet Package Does Too Much: Calling Windows Directly from C# · Blog",
+  "t": "Khi một gói NuGet làm quá nhiều: Gọi Windows trực tiếp từ C# · Blog"
+ }
+}

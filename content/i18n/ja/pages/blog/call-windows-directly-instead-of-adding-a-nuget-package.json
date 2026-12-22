@@ -1,0 +1,218 @@
+{
+ "003dcda87fa7": {
+  "en": "0.8 MB",
+  "t": "0.8 MB"
+ },
+ "01f2bc4bf649": {
+  "en": "With NAudio",
+  "t": "NAudio あり"
+ },
+ "04340e783eb2": {
+  "en": "There is also a middle way. <a href=\"https://github.com/microsoft/CsWin32\">CsWin32</a> from Microsoft is a package that writes the declarations for you while the app builds. You list the names you need, and no extra library ships with your app.",
+  "t": "中間の道もあります。Microsoft の <a href=\"https://github.com/microsoft/CsWin32\">CsWin32</a> は、アプリのビルド中に宣言を代わりに書いてくれるパッケージです。必要な名前を並べるだけで、アプリに余分なライブラリは同梱されません。"
+ },
+ "0b11209991a2": {
+  "en": "The package is still there. Both classes implement the same small interface, and an environment variable switches back to the package if a module misbehaves. That makes it easy to find out whether the new code is at fault.",
+  "t": "パッケージも残っています。どちらのクラスも同じ小さなインターフェイスを実装していて、モジュールの調子が悪ければ、環境変数でパッケージに切り替えられます。新しいコードに原因があるのかどうかを、簡単に突き止められます。"
+ },
+ "0bc49393e3b0": {
+  "en": "The same app talks to its LED modules over a serial port. Microsoft’s <code>System.IO.Ports</code> package does that well, but for each open port it also <a href=\"https://github.com/dotnet/runtime/blob/main/src/libraries/System.IO.Ports/src/System/IO/Ports/SerialStream.Windows.cs\">starts a task</a> that waits for events the app never uses. The app now uses its own class of about 150 lines on top of the Windows functions.",
+  "t": "同じアプリは、シリアルポート経由で LED モジュールとやり取りします。Microsoft の <code>System.IO.Ports</code> パッケージはそれをうまくこなしますが、開いたポートごとに、アプリが決して使わないイベントを待つ<a href=\"https://github.com/dotnet/runtime/blob/main/src/libraries/System.IO.Ports/src/System/IO/Ports/SerialStream.Windows.cs\">タスクも開始します</a>。今のアプリは、Windows の関数の上に作った約 150 行の自前のクラスを使っています。"
+ },
+ "0f1556407d4b": {
+  "en": "<strong>It has to run on more than Windows.</strong> These calls only work there.",
+  "t": "<strong>Windows 以外でも動く必要がある。</strong>これらの呼び出しは Windows でしか動きません。"
+ },
+ "1199572879c1": {
+  "en": "195.5 MB",
+  "t": "195.5 MB"
+ },
+ "187a8a106458": {
+  "en": "Direct calls",
+  "t": "直接呼び出し"
+ },
+ "193963817e29": {
+  "en": "With the Windows SDK for .NET",
+  "t": ".NET 用の Windows SDK あり"
+ },
+ "1c395ebdd5d8": {
+  "en": "<strong>Nobody will maintain the direct version.</strong> If nobody on the team can read it, the package is safer.",
+  "t": "<strong>直接呼び出し版を保守する人がいない。</strong>チームの誰も読めないなら、パッケージのほうが安全です。"
+ },
+ "20b5378b3c73": {
+  "en": "Look for the Windows function behind the package. For the speaker volume it is <a href=\"https://learn.microsoft.com/en-us/windows/win32/coreaudio/core-audio-apis-in-windows-vista\">Core Audio</a>, and it takes three steps: get the list of devices, get the default speakers, read the volume.",
+  "t": "パッケージの裏にある Windows の関数を探します。スピーカーの音量なら <a href=\"https://learn.microsoft.com/en-us/windows/win32/coreaudio/core-audio-apis-in-windows-vista\">Core Audio</a> で、手順は 3 つです。デバイスの一覧を取得し、既定のスピーカーを取得し、音量を読み取ります。"
+ },
+ "27c7af56dd40": {
+  "en": "This article shows how to get that number from Windows itself, what it saves, what it costs, and when the package is still the better choice.",
+  "t": "この記事では、その数字を Windows 自体から得る方法、それで節約できるもの、かかる代償、そしてパッケージのほうが良い場合を紹介します。"
+ },
+ "2d8fe5a6b86e": {
+  "en": "<strong>Option B: Turn on the Windows SDK for .NET.</strong> Changing the target from <code>net10.0-windows</code> to <code>net10.0-windows10.0.19041.0</code> gives C# access to the modern Windows API. It is Microsoft’s own code, and it covers a lot. It also adds a large file to an app that ships with .NET included.",
+  "t": "<strong>選択肢 B：.NET 用の Windows SDK を有効にする。</strong>ターゲットを <code>net10.0-windows</code> から <code>net10.0-windows10.0.19041.0</code> に変えると、C# から最新の Windows API を使えるようになります。Microsoft 自身のコードで、広い範囲をカバーします。ただし、.NET を同梱して出荷するアプリには、大きなファイルも加わります。"
+ },
+ "2da600bf9404": {
+  "en": "Version",
+  "t": "バージョン"
+ },
+ "3b8838c618bc": {
+  "en": "139.5 MB",
+  "t": "139.5 MB"
+ },
+ "4a902d22a8db": {
+  "en": "Ask your assistant directly: “Which Windows API does this package call for this one feature?” Then check its answer on Microsoft Learn.",
+  "t": "アシスタントに直接聞いてください。「この 1 つの機能のために、このパッケージはどの Windows API を呼び出している？」それから、答えを Microsoft Learn で確認します。"
+ },
+ "5135f097cb33": {
+  "en": "<strong>A mistake would be dangerous.</strong> Never write your own encryption or sign-in.",
+  "t": "<strong>ミスが危険につながる。</strong>暗号化やサインインを自分で書いてはいけません。"
+ },
+ "6099f77ad287": {
+  "en": "Step 1: Find the smallest API that answers the question",
+  "t": "ステップ 1：問いに答えられる最小の API を見つける"
+ },
+ "611ce6c0c700": {
+  "en": "Step 3: Read the parts that can hurt you",
+  "t": "ステップ 3：痛い目に遭いかねない部分を読む"
+ },
+ "638aa80d8a1a": {
+  "en": "Print it with one line:",
+  "t": "1 行で表示できます。"
+ },
+ "649b241d6196": {
+  "en": "138.8 MB",
+  "t": "138.8 MB"
+ },
+ "6de4a896a176": {
+  "en": "When the package is the right choice",
+  "t": "パッケージが正しい選択になるとき"
+ },
+ "70f5046400b6": {
+  "en": "This is a shorter version of the code in the app:",
+  "t": "これは、アプリにあるコードの短いバージョンです。"
+ },
+ "7b2f0c2b3582": {
+  "en": "<strong>Option A: Add the package.</strong> This is the fastest way, and somebody else has already found the strange cases. You take on the package, the packages it needs, their licenses and their updates.",
+  "t": "<strong>選択肢 A：パッケージを追加する。</strong>いちばん速い方法で、変わったケースはすでに誰かが見つけてくれています。その代わり、パッケージ、それが必要とするパッケージ、それらのライセンスと更新を引き受けることになります。"
+ },
+ "7d119473507e": {
+  "en": "56.7 MB",
+  "t": "56.7 MB"
+ },
+ "7fb5fb0f2d2b": {
+  "en": "<strong>It never reaches the user.</strong> The tests in the same repository use xUnit, and there is no reason to replace it.",
+  "t": "<strong>ユーザーには届かない。</strong>同じリポジトリのテストは xUnit を使っていて、置き換える理由はありません。"
+ },
+ "883f88f4547f": {
+  "en": "A package is a good answer to a big problem. For a small one, look at what it calls before you add it. Sometimes the answer is three functions that Windows already has, and you will understand your own app better for having called them.",
+  "t": "パッケージは、大きな問題への良い答えです。小さな問題なら、追加する前に、それが何を呼び出しているかを見てください。答えは、Windows がすでに持っている 3 つの関数かもしれません。そして自分で呼び出せば、自分のアプリをもっとよく理解できます。"
+ },
+ "89c97f66c100": {
+  "en": "Your app needs one number, the volume of the speakers. You ask an AI assistant, and it adds a package. The code is four lines long and it works. You now ship an audio library that can record, mix and convert sound, and you will follow its updates for as long as your app exists.",
+  "t": "アプリに必要なのは、スピーカーの音量という 1 つの数字です。AI アシスタントに頼むと、パッケージを追加してくれます。コードは 4 行で、動きます。こうして、録音し、ミックスし、音声を変換できるオーディオライブラリを出荷することになり、アプリがある限りその更新を追うことになります。"
+ },
+ "8b876e9c82af": {
+  "en": "The table shows two things. The Windows SDK is a heavy way to make one call. The audio package is not heavy at all, so size is not the reason to remove it. The reason is that the app needed three calls, and a library is one more thing to trust, license and update.",
+  "t": "この表からは 2 つのことがわかります。Windows SDK は、呼び出し 1 つのためには重い方法です。オーディオのパッケージはまったく重くないので、サイズは取り除く理由になりません。理由は、アプリに必要なのは 3 回の呼び出しだけで、ライブラリは、信頼し、ライセンスを管理し、更新するものをもう 1 つ増やすからです。"
+ },
+ "8e48df2cf255": {
+  "en": "<strong>You release what you open.</strong> The <code>finally</code> block does that. This runs twice a second in the app, so a leak would add up.",
+  "t": "<strong>開いたものは自分で解放します。</strong>それを行うのが <code>finally</code> ブロックです。アプリではこれが 1 秒に 2 回動くので、リークがあれば積み重なっていきます。"
+ },
+ "8ec13e306b10": {
+  "en": "Step 5: Write the rule down",
+  "t": "ステップ 5：ルールを書き留める"
+ },
+ "8f01415c3de2": {
+  "en": "<strong>The order of the methods matters.</strong> Windows finds a method by its position in the interface and not by its name. That is why the code declares methods that it never calls. If you leave one out, the app calls the wrong function and may crash.",
+  "t": "<strong>メソッドの順番が重要です。</strong>Windows は、メソッドを名前ではなく、インターフェイス内の位置で見つけます。そのため、コードは決して呼び出さないメソッドも宣言しています。1 つ省くと、アプリは間違った関数を呼び出し、クラッシュするかもしれません。"
+ },
+ "9002d4353909": {
+  "en": "Option C: Call Windows directly",
+  "t": "選択肢 C：Windows を直接呼び出す"
+ },
+ "92b495ed8e32": {
+  "en": "Step 2: Write the call",
+  "t": "ステップ 2：呼び出しを書く"
+ },
+ "956118e53a09": {
+  "en": "Three calls to Windows can replace a library, as long as you know what you are taking on.",
+  "t": "何を引き受けるのかをわかっていれば、Windows への 3 回の呼び出しでライブラリを置き換えられます。"
+ },
+ "a060947322ba": {
+  "en": "AI assistants tend to reach for a package or a ready-made solution first. As I wrote <a href=\"https://community.frame.work/t/led-matrix-windows-app-white-rabbit/85889/11\">in the Framework forum</a>, you have to push them to talk to Windows or to the USB device directly.",
+  "t": "AI アシスタントは、まずパッケージや既製の解決策に手を伸ばしがちです。<a href=\"https://community.frame.work/t/led-matrix-windows-app-white-rabbit/85889/11\">Framework のフォーラムに書いた</a>ように、Windows や USB デバイスと直接やり取りするよう、こちらから強く促す必要があります。"
+ },
+ "a2b145932abd": {
+  "en": "In December, a contributor named <a href=\"https://github.com/radivent\">radivent</a> added <a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager/pull/1\">battery and volume meters</a>. It is a good feature and I merged it. The volume came from NAudio, a well-known .NET audio library. Before the next release, <a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager/commit/c062ea8\">a follow-up change</a> kept the meters and replaced the library with three calls to Windows.",
+  "t": "12 月に、<a href=\"https://github.com/radivent\">radivent</a> というコントリビューターが<a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager/pull/1\">バッテリーと音量のメーター</a>を追加しました。良い機能なので、マージしました。音量は、よく知られた .NET のオーディオライブラリ NAudio から取得していました。次のリリースの前に、<a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager/commit/c062ea8\">続きの変更</a>でメーターはそのまま残し、ライブラリを Windows への 3 回の呼び出しに置き換えました。"
+ },
+ "a4a1f0526f09": {
+  "en": "<strong>Compare notes with similar projects.</strong> In the same forum thread, Kingof_9x, who makes the White Rabbit app for the same modules, reported saving a few MB of memory by calling Windows directly instead of loading libraries for performance counters. Moving the app from Python to Rust saved far more, from 66 MB down to 4 MB, so a package is not always the biggest cost.",
+  "t": "<strong>似たプロジェクトと情報を交換する。</strong>同じフォーラムのスレッドで、同じモジュール用の White Rabbit アプリを作っている Kingof_9x は、パフォーマンスカウンターのライブラリを読み込む代わりに Windows を直接呼び出して、メモリを数 MB 節約したと報告していました。アプリを Python から Rust に移したほうがはるかに効果が大きく、66 MB から 4 MB に減ったそうです。つまり、パッケージがいつも最大のコストとは限りません。"
+ },
+ "a7fe9b71c19c": {
+  "en": "If you skip this step, the next feature brings the next package. Add a rule like this to the file your assistant reads:",
+  "t": "このステップを飛ばすと、次の機能が次のパッケージを連れてきます。アシスタントが読むファイルに、次のようなルールを加えてください。"
+ },
+ "ad1cc91862ed": {
+  "en": "Step 4: Keep a way back",
+  "t": "ステップ 4：戻る道を残す"
+ },
+ "af0c75de9648": {
+  "en": "A real example",
+  "t": "実際の例"
+ },
+ "b08c04446324": {
+  "en": "Here is what each one adds to this app, published for Windows with .NET included:",
+  "t": ".NET を同梱して Windows 向けに発行したこのアプリに、それぞれがどれだけ加えるかを示します。"
+ },
+ "b224f195091c": {
+  "en": "<strong>You handle the normal failures.</strong> A laptop may have no speakers, or be switching to headphones at that moment.",
+  "t": "<strong>普通に起きる失敗を処理します。</strong>ノート PC にはスピーカーがないかもしれませんし、ちょうどヘッドホンに切り替わる瞬間かもしれません。"
+ },
+ "b5ca46fbc51e": {
+  "en": "If you have a .NET app that has grown heavier than it should be, <a href=\"https://www.wizarddeosolutions.com/\">get in touch</a>.",
+  "t": "必要以上に重くなった .NET アプリがあるなら、<a href=\"https://www.wizarddeosolutions.com/\">ご連絡ください</a>。"
+ },
+ "b68734c25910": {
+  "en": "Added",
+  "t": "追加"
+ },
+ "b7152342a267": {
+  "en": "Size",
+  "t": "サイズ"
+ },
+ "bb269663c269": {
+  "en": "<strong>Measure before and after.</strong> The app can write a file with its processor and memory use for each minute, which shows whether a change helped.",
+  "t": "<strong>前後で測る。</strong>アプリは、1 分ごとのプロセッサとメモリの使用量をファイルに書き出せるので、変更に効果があったかどうかがわかります。"
+ },
+ "bf948a0de69d": {
+  "en": "<strong>You use most of it.</strong> An app that records, mixes or converts sound should use an audio library.",
+  "t": "<strong>その大半を使う。</strong>録音、ミックス、音声変換をするアプリなら、オーディオライブラリを使うべきです。"
+ },
+ "c9b72f15853a": {
+  "en": "<strong>Look at what runs all the time first.</strong> A library used once a month matters less than one that runs every second.",
+  "t": "<strong>常に動いているものから見る。</strong>月に 1 回使うライブラリより、毎秒動くライブラリのほうが重要です。"
+ },
+ "de22b1dfe5b7": {
+  "en": "What was and wasn’t tested",
+  "t": "テストしたこと、していないこと"
+ },
+ "e154f9293f5d": {
+  "en": "You can check what a project really brings in with one command:",
+  "t": "プロジェクトが実際に何を取り込んでいるかは、1 つのコマンドで確認できます。"
+ },
+ "e56f720c9306": {
+  "en": "The sizes come from publishing the app from its repository with the .NET 10 SDK. They measure files and not memory or battery use. The shorter sample compiles without warnings, but it has not been run on Windows. The full version is the one in the app.",
+  "t": "サイズは、.NET 10 SDK を使って、アプリをリポジトリから発行して得たものです。測ったのはファイルで、メモリやバッテリーの使用量ではありません。短いサンプルは警告なしでコンパイルできますが、Windows では実行していません。アプリに入っているのは完全版です。"
+ },
+ "e821c72bec6c": {
+  "en": "I maintain an <a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager\">LED Matrix Manager</a> for the Framework Laptop 16. It sits in the Windows tray all day, so its requirements say that it should use almost no resources and have no third-party packages at run time.",
+  "t": "私は Framework Laptop 16 用の <a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager\">LED Matrix Manager</a> を保守しています。一日中 Windows のトレイに常駐するので、リソースをほとんど使わないこと、実行時にサードパーティのパッケージを使わないことを要件にしています。"
+ },
+ "f21452bb7c44": {
+  "en": "When a NuGet Package Does Too Much: Calling Windows Directly from C# · Blog",
+  "t": "NuGet パッケージが大げさすぎるとき：C# から Windows を直接呼び出す · ブログ"
+ }
+}

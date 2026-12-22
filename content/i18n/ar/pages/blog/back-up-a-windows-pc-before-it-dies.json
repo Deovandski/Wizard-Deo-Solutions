@@ -1,0 +1,210 @@
+{
+ "1049acf6a845": {
+  "en": "It should run as administrator for a reason. Windows can then make a snapshot of the disk, and the script copies from it. Without the snapshot, files that are open, such as your mailbox, may be skipped.",
+  "t": "هناك سبب لتشغيله كمسؤول. فعندها يستطيع Windows أخذ لقطة للقرص، فينسخ السكربت منها. ومن دون اللقطة، قد يتم تخطي الملفات المفتوحة، مثل صندوق بريدك."
+ },
+ "14579e42e4d9": {
+  "en": "<strong>Saved browser passwords may not open on another PC.</strong> Browsers protect them with your Windows account. Use a password manager, and don’t count on the copied file.",
+  "t": "<strong>قد لا تُفتح كلمات المرور المحفوظة في المتصفح على حاسوب آخر.</strong> فالمتصفحات تحميها بحسابك على Windows. استخدم مدير كلمات مرور، ولا تعتمد على الملف المنسوخ."
+ },
+ "145a9fc8973e": {
+  "en": "Leave out",
+  "t": "اترك"
+ },
+ "18030811778d": {
+  "en": "<strong>Option C: Copy your files and settings, and write a list of the rest.</strong> You get normal folders that you can open anywhere. Programs are installed again from the list.",
+  "t": "<strong>الخيار ج: انسخ ملفاتك وإعداداتك، واكتب قائمة بالباقي.</strong> تحصل على مجلدات عادية يمكنك فتحها في أي مكان. أما البرامج فتُثبَّت من جديد اعتمادًا على القائمة."
+ },
+ "25707c96c8d8": {
+  "en": "Back up a Windows PC to your own server with a PowerShell script, keep a list of your programs, and test that the files really come back.",
+  "t": "انسخ حاسوبك العامل بنظام Windows احتياطيًا إلى خادمك الخاص بسكربت PowerShell، واحتفظ بقائمة برامجك، واختبر أن الملفات تعود فعلًا."
+ },
+ "2a58ab6b0446": {
+  "en": "<strong>It doesn’t encrypt.</strong> The copy contains private files, and possibly keys and browser profiles. Limit who can open the share.",
+  "t": "<strong>لا يشفّر.</strong> تحتوي النسخة على ملفات خاصة، وربما على مفاتيح وملفات المتصفح الشخصية. قيّد من يستطيع فتح المجلد المشترك."
+ },
+ "2ef662d42404": {
+  "en": "When Your PC Dies: Backing Up What Windows Forgets",
+  "t": "عندما يموت حاسوبك: نسخ ما ينساه Windows احتياطيًا"
+ },
+ "3564fc048365": {
+  "en": "A backup is a promise until you have opened a file from it. This script picks 50 random files from a folder and compares their content with the backup. Save it as <code>Test-Backup.ps1</code>:",
+  "t": "النسخة الاحتياطية مجرد وعد حتى تفتح ملفًا منها. يختار هذا السكربت 50 ملفًا عشوائيًا من مجلد ويقارن محتواها بالنسخة الاحتياطية. احفظه باسم <code>Test-Backup.ps1</code>:"
+ },
+ "3613ca56508d": {
+  "en": "When Your PC Dies: Backing Up What Windows Forgets · Blog",
+  "t": "عندما يموت حاسوبك: نسخ ما ينساه Windows احتياطيًا · المدونة"
+ },
+ "3b73c755728b": {
+  "en": "I use Option C, with <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/PowerShell/Backup-PC\">a script</a> that is free to copy.",
+  "t": "أستخدم الخيار ج، مع <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/PowerShell/Backup-PC\">سكربت</a> يمكنك نسخه مجانًا."
+ },
+ "3d287a3cef02": {
+  "en": "<strong>Option A: Sync your folders to the cloud.</strong> It is easy, and it covers most documents. It is not a complete backup. A file that you delete or damage is soon deleted or damaged in the cloud too, and you depend on how long your provider keeps old versions.",
+  "t": "<strong>الخيار أ: زامِن مجلداتك مع السحابة.</strong> هذا سهل، ويغطي معظم المستندات. لكنه ليس نسخة احتياطية كاملة. فالملف الذي تحذفه أو تتلفه سرعان ما يُحذف أو يتلف في السحابة أيضًا، وتبقى رهن المدة التي يحتفظ فيها مزوّد الخدمة بالإصدارات القديمة."
+ },
+ "3e5d9c1dd9a5": {
+  "en": "A file that you changed after the backup is left out by <code>-Before</code>. A <code>MISSING</code> file can also be one that the backup skips on purpose, such as an installer.",
+  "t": "الملف الذي غيّرته بعد النسخ الاحتياطي يُستبعد بفضل <code>-Before</code>. وقد يكون ملف <code>MISSING</code> أيضًا ملفًا تتخطاه النسخة الاحتياطية عمدًا، مثل برنامج تثبيت."
+ },
+ "4198a8e292e4": {
+  "en": "Settings of your programs",
+  "t": "إعدادات برامجك"
+ },
+ "43b37f384790": {
+  "en": "Each run goes into a folder with the name of the PC and the date. <code>-KeepLast 8</code> deletes older backups once there are more than eight. Leave it out, and the script never deletes a backup.",
+  "t": "يذهب كل تشغيل إلى مجلد يحمل اسم الحاسوب والتاريخ. يحذف <code>-KeepLast 8</code> النسخ الأقدم متى زاد عددها على ثمانٍ. وإذا لم تكتبه، فلن يحذف السكربت أي نسخة احتياطية أبدًا."
+ },
+ "48949fa356e6": {
+  "en": "<strong>Files that exist only in the cloud are skipped,</strong> so the backup doesn’t download your whole OneDrive.",
+  "t": "<strong>يتم تخطي الملفات الموجودة في السحابة فقط،</strong> حتى لا ينزّل النسخ الاحتياطي كل ما في OneDrive لديك."
+ },
+ "498699012313": {
+  "en": "This is the backup folder on my own server. Each computer has its own folder, and the script sits next to them, so every PC on the network can run the same copy.",
+  "t": "هذا هو مجلد النسخ الاحتياطي على خادمي. لكل حاسوب مجلده، والسكربت موجود بجوارها، فيستطيع كل حاسوب على الشبكة تشغيل النسخة نفسها منه."
+ },
+ "499002b61599": {
+  "en": "It writes a list of what it would copy. Read it. This is the moment to notice that your project folder is on <code>D:</code>, which you can add with <code>-AdditionalPaths 'D:\\Projects'</code>.",
+  "t": "يكتب السكربت قائمة بما كان سينسخه. اقرأها. هذه هي اللحظة المناسبة لتلاحظ أن مجلد مشاريعك موجود على <code>D:</code>، ويمكنك إضافته باستخدام <code>-AdditionalPaths 'D:\\Projects'</code>."
+ },
+ "4b81666c48c8": {
+  "en": "Let the task send you a message when it fails. The script ends with a different number for a clean run, for skipped files and for a failure.",
+  "t": "اجعل المهمة ترسل إليك رسالة عندما تفشل. ينتهي السكربت برقم مختلف للتشغيل السليم، وللملفات المتخطاة، وللفشل."
+ },
+ "5daa19c47587": {
+  "en": "Step 2: Run it",
+  "t": "الخطوة 2: شغّله"
+ },
+ "5defa327369f": {
+  "en": "The laptop doesn’t turn on. Your documents are in OneDrive, so you buy a new one and sign in. Then the questions start. Which programs did you have? Where was the export folder of the accounting program? Which printer settings made the labels fit? Nobody ever wrote that down, because it was all on the laptop.",
+  "t": "الحاسوب المحمول لا يعمل. مستنداتك في OneDrive، فتشتري جهازًا جديدًا وتسجّل الدخول. ثم تبدأ الأسئلة. ما البرامج التي كانت لديك؟ أين كان مجلد التصدير الخاص ببرنامج المحاسبة؟ ما إعدادات الطابعة التي جعلت الملصقات تأتي بالمقاس الصحيح؟ لم يدوّن أحد ذلك قط، لأنه كان كله على الحاسوب المحمول."
+ },
+ "5f2c53c9e111": {
+  "en": "Code that is already in Git",
+  "t": "الشيفرة الموجودة أصلًا في Git"
+ },
+ "6099a7e4abf1": {
+  "en": "<strong>It isn’t enough on its own.</strong> A fire or a thief takes the PC and the server together, and an attacker who controls your PC may reach the share. Keep one more copy somewhere else, and disconnect it.",
+  "t": "<strong>لا يكفي وحده.</strong> الحريق أو اللص يأخذ الحاسوب والخادم معًا، والمهاجم الذي يسيطر على حاسوبك قد يصل إلى المجلد المشترك. احتفظ بنسخة إضافية في مكان آخر، وافصلها عن الشبكة."
+ },
+ "70a3290f3563": {
+  "en": "Inside the backup, the <code>_System</code> folder has the part that a synced folder doesn’t give you:",
+  "t": "داخل النسخة الاحتياطية، يحتوي مجلد <code>_System</code> على الجزء الذي لا يمنحك إياه المجلد المتزامن:"
+ },
+ "81c175281a31": {
+  "en": "What is worth saving",
+  "t": "ما الذي يستحق الحفظ"
+ },
+ "87634db79f3f": {
+  "en": "The right column matters as much as the left one. A backup that copies every cache takes hours, and a backup that takes hours gets switched off.",
+  "t": "العمود الثاني لا يقل أهمية عن الأول. فالنسخ الاحتياطي الذي ينسخ كل ذاكرة تخزين مؤقت يستغرق ساعات، والنسخ الاحتياطي الذي يستغرق ساعات ينتهي به الأمر إلى الإيقاف."
+ },
+ "8c427ad3d1f1": {
+  "en": "If nobody in your company knows what would happen if one important PC died tonight, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you find out calmly.",
+  "t": "إذا لم يكن أحد في شركتك يعرف ما سيحدث لو مات حاسوب مهم الليلة، فيمكن لـ <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> مساعدتك على اكتشاف ذلك بهدوء."
+ },
+ "91b877d227c2": {
+  "en": "<strong>Option B: Make an image of the whole disk.</strong> It brings back everything, exactly as it was. It is large, it is slow, and it is awkward when you only want one folder or when the new PC is a different model.",
+  "t": "<strong>الخيار ب: أنشئ صورة للقرص كله.</strong> تعيد كل شيء كما كان تمامًا. لكنها كبيرة وبطيئة، وغير عملية حين تريد مجلدًا واحدًا فقط أو حين يكون الحاسوب الجديد من طراز مختلف."
+ },
+ "9377634186af": {
+  "en": "In a test, one file was deleted from the copy and another one was damaged:",
+  "t": "في اختبار، حُذف ملف من النسخة وأُتلف ملف آخر:"
+ },
+ "9b2b3dd93304": {
+  "en": "There are also lists of your printers, network drives and environment variables.",
+  "t": "وهناك أيضًا قوائم بطابعاتك ومحركات أقراص الشبكة ومتغيرات البيئة."
+ },
+ "9ea57d4db76a": {
+  "en": "Add the folders of the programs that are special to your business to the test in Step 4.",
+  "t": "أضف مجلدات البرامج الخاصة بعملك إلى الاختبار في الخطوة 4."
+ },
+ "a04e1be89cc3": {
+  "en": "The script’s page has the commands for a weekly task. Then put a date in your calendar, twice a year, to restore one folder by hand. A task that quietly stopped in March is a very common way to lose a year.",
+  "t": "تحتوي صفحة السكربت على الأوامر اللازمة لمهمة أسبوعية. ثم ضع موعدًا في تقويمك، مرتين في السنة، لاستعادة مجلد واحد يدويًا. فالمهمة التي توقفت بصمت في مارس طريقة شائعة جدًا لخسارة سنة كاملة."
+ },
+ "a212b2e719ef": {
+  "en": "Caches and temporary files",
+  "t": "ذاكرات التخزين المؤقت والملفات المؤقتة"
+ },
+ "b22983a4b6c2": {
+  "en": "Step 4: Check that the files come back",
+  "t": "الخطوة 4: تحقق من أن الملفات تعود"
+ },
+ "b3904cb7d890": {
+  "en": "<code>winget-packages.json</code> can install many of them again with one command: <code>winget import -i winget-packages.json</code>. It only covers the programs that <a href=\"https://learn.microsoft.com/en-us/windows/package-manager/winget/export\">winget</a> recognizes.",
+  "t": "<code>winget-packages.json</code> يمكنه تثبيت كثير منها من جديد بأمر واحد: <code>winget import -i winget-packages.json</code>. وهو يغطي فقط البرامج التي يتعرف عليها <a href=\"https://learn.microsoft.com/en-us/windows/package-manager/winget/export\">winget</a>."
+ },
+ "b52964fd5602": {
+  "en": "This check was tested with PowerShell 7 on Linux, on a small folder. It uses only standard commands, but run it once on a folder that you know before you rely on it.",
+  "t": "اختُبر هذا الفحص باستخدام PowerShell 7 على Linux، على مجلد صغير. وهو لا يستخدم سوى أوامر قياسية، لكن شغّله مرة على مجلد تعرفه قبل أن تعتمد عليه."
+ },
+ "b6345fe78c28": {
+  "en": "Download the script, open PowerShell as administrator, and start with a dry run. Replace the destination with a folder on your own server or on an external disk.",
+  "t": "نزّل السكربت، وافتح PowerShell كمسؤول، وابدأ بتشغيل تجريبي. استبدل الوجهة بمجلد على خادمك الخاص أو على قرص خارجي."
+ },
+ "bc525589cd2b": {
+  "en": "Documents, pictures, desktop",
+  "t": "المستندات والصور وسطح المكتب"
+ },
+ "c6cf9c1b97ee": {
+  "en": "<strong>It doesn’t bring back Windows.</strong> You start with a fresh installation.",
+  "t": "<strong>لا يعيد Windows.</strong> ستبدأ بتثبيت جديد."
+ },
+ "ca274c03010d": {
+  "en": "The PC Backup folder on a home server in Windows Explorer: three folders, one for each computer, with their names covered, next to the Backup-PC script and its runner",
+  "t": "مجلد PC Backup على خادم منزلي في مستكشف Windows: ثلاثة مجلدات، واحد لكل حاسوب، وأسماؤها مغطاة، بجوار سكربت Backup-PC وملف تشغيله"
+ },
+ "cb4774843d62": {
+  "en": "Step 5: Put it on a schedule",
+  "t": "الخطوة 5: ضعه على جدول زمني"
+ },
+ "d8a62b25a257": {
+  "en": "<code>installed-programs.csv</code> lists every program that Windows knows about.",
+  "t": "<code>installed-programs.csv</code> يسرد كل برنامج يعرفه Windows."
+ },
+ "d91ebab8da4f": {
+  "en": "Windows itself",
+  "t": "نظام Windows نفسه"
+ },
+ "da856c9c850c": {
+  "en": "Your documents are the easy part. The list of programs, the settings and the proof that it works are the rest.",
+  "t": "مستنداتك هي الجزء السهل. أما الباقي فهو قائمة البرامج والإعدادات والدليل على أن النسخة تعمل."
+ },
+ "dbcc78a57639": {
+  "en": "Step 3: Look at the list of programs",
+  "t": "الخطوة 3: ألقِ نظرة على قائمة البرامج"
+ },
+ "ebce73ff249d": {
+  "en": "Programs you can install again",
+  "t": "البرامج التي يمكنك تثبيتها من جديد"
+ },
+ "efc007a393f6": {
+  "en": "Save",
+  "t": "احفظ"
+ },
+ "f40d73595229": {
+  "en": "People plan for losing their files, and then spend a week on everything else. A list of programs takes no space and saves days. A backup that you have tested once is worth more than ten that you haven’t.",
+  "t": "يخطط الناس لفقدان ملفاتهم، ثم يقضون أسبوعًا في كل ما عداها. قائمة البرامج لا تأخذ أي مساحة وتوفّر أيامًا. والنسخة الاحتياطية التي اختبرتها مرة أثمن من عشر نسخ لم تختبرها."
+ },
+ "f87886307ea4": {
+  "en": "Write one page about how to restore, and print it. You will need it when the PC doesn’t start.",
+  "t": "اكتب صفحة واحدة عن طريقة الاستعادة، واطبعها. ستحتاج إليها عندما لا يعمل الحاسوب."
+ },
+ "f8f8ccabd37a": {
+  "en": "A list of your programs",
+  "t": "قائمة ببرامجك"
+ },
+ "fc91eeb9b89d": {
+  "en": "Step 1: Try it without copying anything",
+  "t": "الخطوة 1: جرّبه دون نسخ أي شيء"
+ },
+ "fca1ecacd7df": {
+  "en": "Bookmarks and profiles",
+  "t": "الإشارات المرجعية والملفات الشخصية"
+ },
+ "fe9545a33ff1": {
+  "en": "This article shows how to back up a Windows PC to a server in your own network, including the things that a synced folder leaves out, and how to check that the backup is good.",
+  "t": "يوضح هذا المقال كيف تنسخ حاسوبًا بنظام Windows احتياطيًا إلى خادم في شبكتك، بما في ذلك الأشياء التي يغفلها المجلد المتزامن، وكيف تتحقق من أن النسخة الاحتياطية سليمة."
+ }
+}

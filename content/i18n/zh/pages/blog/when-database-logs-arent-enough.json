@@ -1,0 +1,150 @@
+{
+ "1c3df08c45f3": {
+  "en": "Option A - Database Log",
+  "t": "方案 A - 数据库日志"
+ },
+ "328357f26b33": {
+  "en": "LogDataBefore, LogDataAfter &amp; LogStackTrace = (Memo) String Size",
+  "t": "LogDataBefore、LogDataAfter 和 LogStackTrace =（备注）字符串大小"
+ },
+ "34612e00ec4a": {
+  "en": "SQL query results from DBOperTraceLog: an insert, an update and a delete of one ProjStageTable record, with the data before, the data after and the stack trace of each",
+  "t": "来自 DBOperTraceLog 的 SQL 查询结果：对一条 ProjStageTable 记录的一次插入、一次更新和一次删除，以及每次操作之前的数据、之后的数据和堆栈跟踪"
+ },
+ "3e4beb6bffb7": {
+  "en": "Step 4 - Review gathered data",
+  "t": "第 4 步 - 查看收集到的数据"
+ },
+ "3e7b062acade": {
+  "en": "This article compares the standard auditing options available in Dynamics 365 Finance &amp; Operations and then walks through a custom trace framework that captures before/after values and the X++ call stack.",
+  "t": "本文比较 Dynamics 365 Finance &amp; Operations 中可用的标准审计选项，然后逐步讲解一个自定义跟踪框架，它会记录修改前后的值和 X++ 调用堆栈。"
+ },
+ "408d9ffe1e76": {
+  "en": "Create Index (Allows Duplicates) for LogTableId, LogCreatedDateTime",
+  "t": "为 LogTableId、LogCreatedDateTime 创建索引（允许重复）"
+ },
+ "47baf778b461": {
+  "en": "The DBOperTraceLog table in the Visual Studio designer: nine Log fields, and an index on LogTableId and CreatedDateTime",
+  "t": "Visual Studio 设计器中的 DBOperTraceLog 表：九个 Log 字段，以及一个建立在 LogTableId 和 CreatedDateTime 上的索引"
+ },
+ "4d33e94f885f": {
+  "en": "LogTableId = TableId EDT",
+  "t": "LogTableId = TableId EDT"
+ },
+ "4e4a974c0d6d": {
+  "en": "Why Execution Context Matters",
+  "t": "为什么执行上下文很重要"
+ },
+ "4fda8e319ba1": {
+  "en": "Create a custom table named DBOperTraceLog. Store RecId, TableId, TableName, operation type, before JSON, after JSON and stack trace text. Use memo fields for the JSON payloads and call stack.",
+  "t": "创建一个名为 DBOperTraceLog 的自定义表。存储 RecId、TableId、TableName、操作类型、修改前的 JSON、修改后的 JSON 和堆栈跟踪文本。JSON 内容和调用堆栈请使用备注字段。"
+ },
+ "55209cc96fa9": {
+  "en": "The index in this screenshot uses CreatedDateTime. Use LogCreatedDateTime, the field <code>canLog</code> filters on in Step 2.",
+  "t": "这张截图里的索引用的是 CreatedDateTime。请使用 LogCreatedDateTime，也就是第 2 步中 <code>canLog</code> 用来筛选的字段。"
+ },
+ "58f3d02adcee": {
+  "en": "This screenshot calls the logging class <code>LogChanges</code>. The code below calls <code>DBOperTraceService</code>, from Step 2.",
+  "t": "这张截图里的日志类叫 <code>LogChanges</code>。下面的代码调用的是第 2 步的 <code>DBOperTraceService</code>。"
+ },
+ "5b556fae3dac": {
+  "en": "You’re dealing with an intermittent issue. Users report that a record changed unexpectedly, but nobody can reproduce it on demand, and gathering a trace has been elusive. Standard auditing tells you who changed the record and when, yet the most important detail is still missing: what code path actually performed the update.",
+  "t": "你正在处理一个间歇性的问题。用户报告说某条记录意外地变了，但没有人能按需重现，也一直抓不到跟踪。标准审计能告诉你是谁在什么时候改了记录，但最重要的细节仍然缺失：究竟是哪条代码路径执行了更新。"
+ },
+ "5de0f1209f84": {
+  "en": "Option B - FastPath Audit Trail Data Changes",
+  "t": "方案 B - FastPath Audit Trail 数据更改"
+ },
+ "661ab8a06b13": {
+  "en": "The real question is rarely who changed a record. The real question is what process changed it. An update could originate from a form, workflow, SysOperation batch, OData import, Data Entity, Power Platform integration, custom service, recurring integration or custom code. Without a stack trace, developers are often forced into lengthy reproduction efforts.",
+  "t": "真正的问题很少是谁改了记录，而是哪个过程改了它。一次更新可能来自窗体、工作流、SysOperation 批处理、OData 导入、数据实体、Power Platform 集成、自定义服务、定期集成或自定义代码。没有堆栈跟踪，开发人员往往不得不花很长时间去重现问题。"
+ },
+ "704448691c0f": {
+  "en": "LogTableName = TableName EDT",
+  "t": "LogTableName = TableName EDT"
+ },
+ "747c88501716": {
+  "en": "Step 2 - Create DBOperTraceService",
+  "t": "第 2 步 - 创建 DBOperTraceService"
+ },
+ "82a77dfabea9": {
+  "en": "X++ class ProjStageTable_Extension in Visual Studio, with event handlers for the Deleted, Inserted and Updating events that call LogDelete, LogInsert and LogUpdate on a LogChanges object",
+  "t": "Visual Studio 中的 X++ 类 ProjStageTable_Extension，其中 Deleted、Inserted 和 Updating 事件的处理程序在一个 LogChanges 对象上调用 LogDelete、LogInsert 和 LogUpdate"
+ },
+ "85a548b3ed81": {
+  "en": "When Database Logs Aren't Enough: Building a Deep Trace Audit Framework in Dynamics 365 Finance & Operations · Blog",
+  "t": "当数据库日志不够用：在 Dynamics 365 Finance & Operations 中构建深度跟踪审计框架 · 博客"
+ },
+ "8b704b86a0e0": {
+  "en": "LogRecId = RecId EDT",
+  "t": "LogRecId = RecId EDT"
+ },
+ "8cd7ac5e7cff": {
+  "en": "Navigation: System administration &gt; Inquiries &gt; Database &gt; Database log. The standard Database Log framework records inserts, updates, deletes and key field changes. It is excellent for auditing because it captures users, timestamps and old/new values. However, it was designed as an audit feature, not as a development troubleshooting framework. When trying to determine which class, batch job, integration, workflow or service changed a record, Database Log does not provide the X++ stack trace that developers often need.",
+  "t": "导航：系统管理 &gt; 查询 &gt; 数据库 &gt; 数据库日志。标准的数据库日志框架会记录插入、更新、删除和关键字段的更改。它非常适合审计，因为它会记录用户、时间戳和新旧值。但它是作为审计功能设计的，而不是开发排错框架。当你想确定是哪个类、批处理作业、集成、工作流或服务更改了记录时，数据库日志并不提供开发人员常常需要的 X++ 堆栈跟踪。"
+ },
+ "982e1e10186c": {
+  "en": "Recommended further Enhancements",
+  "t": "建议的进一步改进"
+ },
+ "a82d126dfc29": {
+  "en": "Step 3 - Hook Table Events",
+  "t": "第 3 步 - 挂接表事件"
+ },
+ "af638cf218fa": {
+  "en": "Centralize all logging logic in a service class so every table implementation reuses the same framework. The service should handle insert, update and delete operations as well as throttling logic.",
+  "t": "把所有日志逻辑集中到一个服务类里，让每个表的实现都复用同一个框架。这个服务应该处理插入、更新和删除操作，以及限流逻辑。"
+ },
+ "b437924c36fb": {
+  "en": "Use DataEventHandler methods for Inserted, Updating and Deleted events. This remains extension friendly and avoids modifications to base application objects.",
+  "t": "为 Inserted、Updating 和 Deleted 事件使用 DataEventHandler 方法。这样对扩展保持友好，也避免修改基础应用程序对象。"
+ },
+ "b8a88897a573": {
+  "en": "Option C - Build a Deep Trace Logger",
+  "t": "方案 C - 构建深度跟踪记录器"
+ },
+ "b8f756d3e5b1": {
+  "en": "LogCreatedDateTime &amp; LogModifiedDateTime = UtcDateTime",
+  "t": "LogCreatedDateTime 和 LogModifiedDateTime = UtcDateTime"
+ },
+ "c7e54f277bd6": {
+  "en": "Database Log and FastPath are fantastic tools for finding who changed data. When you need to know exactly what code changed the data, add stack trace logging. Once the issue recurs, the captured execution chain typically identifies the offending customization, integration or process in minutes rather than days.",
+  "t": "数据库日志和 FastPath 是查明谁改了数据的绝佳工具。当你需要确切知道是哪段代码改了数据时，就加上堆栈跟踪日志。一旦问题再次出现，记录下来的执行链通常能在几分钟之内，而不是几天之后，就指出出错的自定义、集成或过程。"
+ },
+ "d688c9ef2fae": {
+  "en": "LogOperationType = Custom Enum EDT for operations (Insert, Update, Delete)",
+  "t": "LogOperationType = 表示操作的自定义枚举 EDT（Insert、Update、Delete）"
+ },
+ "d838706f468e": {
+  "en": "FastPath Audit Trail extends visibility into data changes and compliance reporting. It provides strong change tracking, user accountability and before/after analysis. For audit and SOX purposes it is extremely valuable. However, like most auditing products, it focuses on what changed rather than the execution context that caused the change.",
+  "t": "FastPath Audit Trail 扩展了数据更改的可见性和合规报告。它提供强大的更改跟踪、用户问责和前后对比分析。对于审计和 SOX 用途，它极有价值。但和大多数审计产品一样，它关注的是改了什么，而不是导致更改的执行上下文。"
+ },
+ "e31af423e3c6": {
+  "en": "Finding the code path behind intermittent data modifications",
+  "t": "找出间歇性数据修改背后的代码路径"
+ },
+ "e8b685271238": {
+  "en": "Fields",
+  "t": "字段"
+ },
+ "ed5f6ebff781": {
+  "en": "Compare the standard auditing options in Dynamics 365 Finance & Operations, then build a custom trace framework that captures before/after values and the X++ call stack.",
+  "t": "比较 Dynamics 365 Finance & Operations 的标准审计选项，然后构建一个自定义跟踪框架，记录修改前后的值和 X++ 调用堆栈。"
+ },
+ "f37effd4c393": {
+  "en": "A custom logging framework can capture record snapshots together with xSession::xppCallStack(). This effectively creates a forensic trail that points directly to the responsible code path.",
+  "t": "自定义日志框架可以在记录快照的同时保存 xSession::xppCallStack()。这样就形成了一条取证线索，直接指向负责的代码路径。"
+ },
+ "f4c9a97c5a58": {
+  "en": "Add retention policies, parameter-driven enablement, allowlists, company filters and cleanup batch jobs. For very large records consider excluding selected fields from serialization.",
+  "t": "加入保留策略、由参数控制的启用开关、允许列表、公司筛选器和清理批处理作业。对于非常大的记录，可以考虑把选定的字段排除在序列化之外。"
+ },
+ "f642ee196088": {
+  "en": "Indexes",
+  "t": "索引"
+ },
+ "fe7e14fa2e4f": {
+  "en": "Step 1 - Create DBOperTraceLog",
+  "t": "第 1 步 - 创建 DBOperTraceLog"
+ }
+}

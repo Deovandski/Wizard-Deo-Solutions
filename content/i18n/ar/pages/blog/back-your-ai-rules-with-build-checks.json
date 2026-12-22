@@ -1,0 +1,146 @@
+{
+ "095acd7ea3d2": {
+  "en": "Then fix the value and run it again:",
+  "t": "ثم أصلِح القيمة وشغّله مرة أخرى:"
+ },
+ "1124f9fd08e0": {
+  "en": "Option C: Let the build check it",
+  "t": "الخيار ج: دع البناء يتحقق منها"
+ },
+ "14d7539a664e": {
+  "en": "Step 5: Break it on purpose",
+  "t": "الخطوة 5: اكسره عمدًا"
+ },
+ "1d85ae8997af": {
+  "en": "The exception matters. Without one, somebody will switch the whole check off the first time a real exception comes up.",
+  "t": "الاستثناء مهم. فمن دونه، سيعطّل أحدهم الفحص كله أول مرة يظهر فيها استثناء حقيقي."
+ },
+ "1ef8b454ca6f": {
+  "en": "<strong>Warn first.</strong> For an old project with hundreds of problems, print a warning at first, fix them in batches, and only then make it fail.",
+  "t": "<strong>حذّر أولًا.</strong> في مشروع قديم فيه مئات المشكلات، اطبع تحذيرًا في البداية، وأصلِحها على دفعات، وبعدها فقط اجعل الفحص يفشل."
+ },
+ "20f0b8334ded": {
+  "en": "You wrote the rules down. Your AI assistant reads them at the start of every task. Three weeks later you open your own website and find four different text sizes for the same kind of paragraph, because one rule out of two hundred was missed on a busy day.",
+  "t": "لقد دوّنت القواعد. ويقرؤها مساعدك الذكي في بداية كل مهمة. وبعد ثلاثة أسابيع تفتح موقعك فتجد أربعة أحجام نص مختلفة للنوع نفسه من الفقرات، لأن قاعدة واحدة من بين مئتين فاتته في يوم مزدحم."
+ },
+ "297ca3e16d52": {
+  "en": "In <code>package.json</code>, a script named <code>prebuild</code> runs by itself every time you run <code>npm run build</code>:",
+  "t": "في <code>package.json</code>، يعمل السكربت المسمى <code>prebuild</code> من تلقاء نفسه كلما شغّلت <code>npm run build</code>:"
+ },
+ "311bea620e1e": {
+  "en": "I still write rules down, because the reason behind a rule can’t be put in a script. For the few that keep getting broken, a small check does what a stronger sentence can’t. Every time you correct your AI for the same thing twice, ask whether the build could have done it.",
+  "t": "ما زلت أدوّن القواعد، لأن السبب وراء القاعدة لا يمكن وضعه في سكربت. أما القواعد القليلة التي تتكرر مخالفتها، ففحص صغير يفعل ما لا تستطيعه جملة أقوى. وكلما صحّحت للذكاء الاصطناعي الشيء نفسه مرتين، فاسأل نفسك هل كان بإمكان البناء أن يفعل ذلك."
+ },
+ "3f5e1976959a": {
+  "en": "A build check is a small script that looks for the broken rule and stops with an error. It never gets tired, and it reads every file every time. It also tells the AI exactly what to fix, so the AI usually repairs its own mistake before you see it.",
+  "t": "فحص البناء سكربت صغير يبحث عن مخالفة القاعدة ويتوقف مع رسالة خطأ. لا يتعب أبدًا، ويقرأ كل ملف في كل مرة. كما يخبر الذكاء الاصطناعي بما يجب إصلاحه بالضبط، فيصلح عادةً خطأه بنفسه قبل أن تراه."
+ },
+ "4be24916edfb": {
+  "en": "When Your AI Ignores the Rules: Backing CLAUDE.md with Build Checks · Blog",
+  "t": "عندما يتجاهل ذكاؤك الاصطناعي القواعد: دعم CLAUDE.md بفحوص البناء · المدونة"
+ },
+ "4f4c88458f94": {
+  "en": "This is a simpler version of the script on my site, which only looks at certain kinds of text. Save it as <code>scripts/check-text-sizes.mjs</code>. It needs Node.js 20 or later and nothing else.",
+  "t": "هذه نسخة أبسط من السكربت الموجود في موقعي، الذي ينظر فقط إلى أنواع معينة من النصوص. احفظه باسم <code>scripts/check-text-sizes.mjs</code>. يحتاج إلى Node.js 20 أو أحدث ولا شيء غير ذلك."
+ },
+ "596089e0bab2": {
+  "en": "A rule in a document is a request. A failed build is a rule.",
+  "t": "القاعدة في مستند مجرد طلب. أما البناء الفاشل فقاعدة."
+ },
+ "5ab74f20df8b": {
+  "en": "Step 4: Run it before every build",
+  "t": "الخطوة 4: شغّله قبل كل بناء"
+ },
+ "64e2b9281b9f": {
+  "en": "<strong>Option B: Review every change by hand.</strong> You should review what matters. A person reading their tenth change of the day will not notice that a font size is 19 pixels instead of 17, and that is a poor use of the person anyway.",
+  "t": "<strong>الخيار ب: راجع كل تغيير يدويًا.</strong> عليك أن تراجع ما يهم. لكن الشخص الذي يقرأ التغيير العاشر في يومه لن يلاحظ أن حجم الخط 19 بكسل بدلًا من 17، وهذا على أي حال استخدام سيئ لوقته."
+ },
+ "6c33d8c42a53": {
+  "en": "<strong>Remove checks too.</strong> If a check only ever finds false alarms, delete it. People and agents both learn to ignore noise.",
+  "t": "<strong>أزل الفحوص أيضًا.</strong> إذا كان الفحص لا يجد سوى إنذارات كاذبة، فاحذفه. فالبشر والوكلاء على حد سواء يتعلمون تجاهل الضوضاء."
+ },
+ "799038130d35": {
+  "en": "Not every rule can be checked. “Write clearly” can’t. These can:",
+  "t": "لا يمكن فحص كل قاعدة. «اكتب بوضوح» لا يمكن فحصها. أما هذه فيمكن:"
+ },
+ "838bb9030431": {
+  "en": "Step 3: Write the check",
+  "t": "الخطوة 3: اكتب الفحص"
+ },
+ "8623a6eee559": {
+  "en": "When Your AI Ignores the Rules: Backing CLAUDE.md with Build Checks",
+  "t": "عندما يتجاهل ذكاؤك الاصطناعي القواعد: دعم CLAUDE.md بفحوص البناء"
+ },
+ "875f3843f75d": {
+  "en": "This article shows how to turn a written rule into a check that stops the build. The examples come from <a href=\"https://github.com/Deovandski/Deovandski\">deovandski.com</a>, my personal website, where Claude does most of the coding.",
+  "t": "يوضح هذا المقال كيف تحوّل قاعدة مكتوبة إلى فحص يوقف البناء. الأمثلة مأخوذة من <a href=\"https://github.com/Deovandski/Deovandski\">deovandski.com</a>، موقعي الشخصي، حيث يتولى Claude معظم البرمجة."
+ },
+ "88788bec06d6": {
+  "en": "Two places that must agree, such as a link that must have a link back.",
+  "t": "موضعان يجب أن يتوافقا، مثل رابط يجب أن يقابله رابط عودة."
+ },
+ "957069fa7a4c": {
+  "en": "AI coding agents miss written rules. See how to pick the rules worth enforcing, turn one into a small script, and stop the build when it is broken.",
+  "t": "وكلاء البرمجة بالذكاء الاصطناعي يغفلون عن القواعد المكتوبة. تعرّف على كيفية اختيار القواعد التي تستحق الفرض، وتحويل إحداها إلى سكربت صغير، وإيقاف البناء عند مخالفتها."
+ },
+ "9fe001181cab": {
+  "en": "Start with a rule that has already been broken once. On my site, the opening text of one page came out bigger than the same text on the others. I asked for a rule to stop that from happening again. The rule and its check went in together.",
+  "t": "ابدأ بقاعدة خولفت مرة بالفعل. في موقعي، ظهر النص الافتتاحي لإحدى الصفحات أكبر من النص نفسه في الصفحات الأخرى. فطلبت قاعدة تمنع تكرار ذلك. ودخلت القاعدة وفحصها معًا."
+ },
+ "a6ba53243b28": {
+  "en": "If you have a project whose rules exist only in your head, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you write them down and enforce the ones that matter.",
+  "t": "إذا كان لديك مشروع لا توجد قواعده إلا في رأسك، فيمكن لـ <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> مساعدتك على تدوينها وفرض المهم منها."
+ },
+ "b02130239963": {
+  "en": "Something that must exist, such as a description on every page.",
+  "t": "شيء يجب أن يكون موجودًا، مثل وصف في كل صفحة."
+ },
+ "b4261de9630c": {
+  "en": "Keep the written rule short, and name the script that checks it:",
+  "t": "اجعل القاعدة المكتوبة قصيرة، واذكر اسم السكربت الذي يفحصها:"
+ },
+ "ba20c9cf0168": {
+  "en": "Three things make a check useful: it names the file and line, it says what to do instead, and it points to the written rule. An AI agent that reads this message has everything it needs to fix the problem.",
+  "t": "ثلاثة أمور تجعل الفحص مفيدًا: أنه يذكر الملف والسطر، ويقول ما يجب فعله بدلًا من ذلك، ويشير إلى القاعدة المكتوبة. ووكيل الذكاء الاصطناعي الذي يقرأ هذه الرسالة لديه كل ما يلزم لإصلاح المشكلة."
+ },
+ "bf850787ee66": {
+  "en": "If your site is built by GitHub Actions, it now runs there too, because the workflow uses the same command.",
+  "t": "إذا كان موقعك يُبنى بواسطة GitHub Actions، فالفحص يعمل الآن هناك أيضًا، لأن سير العمل يستخدم الأمر نفسه."
+ },
+ "c54db224544e": {
+  "en": "Step 1: Pick the right rules",
+  "t": "الخطوة 1: اختر القواعد المناسبة"
+ },
+ "cdf924eac2a6": {
+  "en": "<strong>Run it sooner.</strong> Many coding agents can run a script right after they edit a file, so the mistake is caught within seconds.",
+  "t": "<strong>شغّله في وقت أبكر.</strong> يستطيع كثير من وكلاء البرمجة تشغيل سكربت فور تعديلهم ملفًا، فيُكتشف الخطأ خلال ثوانٍ."
+ },
+ "d65003b08890": {
+  "en": "<strong>Option A: Write the rule more firmly.</strong> Capital letters and “never” help a little. They also make the file longer, and a longer file gives every other rule less attention.",
+  "t": "<strong>الخيار أ: اكتب القاعدة بحزم أكبر.</strong> الأحرف الكبيرة وكلمة «أبدًا» تساعد قليلًا. لكنها تطيل الملف أيضًا، والملف الأطول يقلل الانتباه الذي تناله كل قاعدة أخرى."
+ },
+ "d9704ccd12fd": {
+  "en": "A second example",
+  "t": "مثال ثانٍ"
+ },
+ "e8cb5aace488": {
+  "en": "Step 2: Write the rule in one place",
+  "t": "الخطوة 2: اكتب القاعدة في مكان واحد"
+ },
+ "f15cb90ef793": {
+  "en": "A value that must come from a fixed list, such as a text size or a colour.",
+  "t": "قيمة يجب أن تأتي من قائمة ثابتة، مثل حجم نص أو لون."
+ },
+ "f71f30a9e7a1": {
+  "en": "Something that must never appear, such as a password or a direct download link.",
+  "t": "شيء يجب ألا يظهر أبدًا، مثل كلمة مرور أو رابط تنزيل مباشر."
+ },
+ "f8992282b9fc": {
+  "en": "A check that has never failed may not work at all. Add a bad value, run the build, and read the message:",
+  "t": "الفحص الذي لم يفشل قط ربما لا يعمل أصلًا. أضف قيمة خاطئة، وشغّل البناء، واقرأ الرسالة:"
+ },
+ "ff1c540d77dd": {
+  "en": "My site has many tabs that link to each other, and I wanted every link to go both ways. As a written rule, that is easy to forget, because the missing half is on a page you are not looking at. The build now reads the list of links and stops when one has no link back. When the AI adds one side, the build asks for the other.",
+  "t": "في موقعي ألسنة تبويب كثيرة يرتبط بعضها ببعض، وأردت أن يعمل كل رابط في الاتجاهين. كقاعدة مكتوبة، من السهل نسيان ذلك، لأن النصف الناقص يكون في صفحة لا تنظر إليها. أما الآن فيقرأ البناء قائمة الروابط ويتوقف عندما لا يكون لأحدها رابط عودة. وحين يضيف الذكاء الاصطناعي أحد الطرفين، يطالبه البناء بالآخر."
+ }
+}

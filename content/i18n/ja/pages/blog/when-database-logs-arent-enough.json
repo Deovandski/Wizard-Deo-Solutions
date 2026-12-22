@@ -1,0 +1,150 @@
+{
+ "1c3df08c45f3": {
+  "en": "Option A - Database Log",
+  "t": "選択肢 A：データベースログ"
+ },
+ "328357f26b33": {
+  "en": "LogDataBefore, LogDataAfter &amp; LogStackTrace = (Memo) String Size",
+  "t": "LogDataBefore、LogDataAfter、LogStackTrace = 文字列サイズ（メモ）"
+ },
+ "34612e00ec4a": {
+  "en": "SQL query results from DBOperTraceLog: an insert, an update and a delete of one ProjStageTable record, with the data before, the data after and the stack trace of each",
+  "t": "DBOperTraceLog の SQL クエリ結果。1 つの ProjStageTable レコードの挿入、更新、削除と、それぞれの変更前のデータ、変更後のデータ、スタックトレース"
+ },
+ "3e4beb6bffb7": {
+  "en": "Step 4 - Review gathered data",
+  "t": "ステップ 4：集まったデータを確認する"
+ },
+ "3e7b062acade": {
+  "en": "This article compares the standard auditing options available in Dynamics 365 Finance &amp; Operations and then walks through a custom trace framework that captures before/after values and the X++ call stack.",
+  "t": "この記事では、Dynamics 365 Finance &amp; Operations で使える標準の監査オプションを比べ、それから、変更前後の値と X++ のコールスタックを記録するカスタムのトレースフレームワークを順を追って説明します。"
+ },
+ "408d9ffe1e76": {
+  "en": "Create Index (Allows Duplicates) for LogTableId, LogCreatedDateTime",
+  "t": "LogTableId、LogCreatedDateTime のインデックス（重複を許可）を作成"
+ },
+ "47baf778b461": {
+  "en": "The DBOperTraceLog table in the Visual Studio designer: nine Log fields, and an index on LogTableId and CreatedDateTime",
+  "t": "Visual Studio デザイナーの DBOperTraceLog テーブル。9 つの Log フィールドと、LogTableId と CreatedDateTime のインデックスがある"
+ },
+ "4d33e94f885f": {
+  "en": "LogTableId = TableId EDT",
+  "t": "LogTableId = TableId EDT"
+ },
+ "4e4a974c0d6d": {
+  "en": "Why Execution Context Matters",
+  "t": "実行コンテキストが重要な理由"
+ },
+ "4fda8e319ba1": {
+  "en": "Create a custom table named DBOperTraceLog. Store RecId, TableId, TableName, operation type, before JSON, after JSON and stack trace text. Use memo fields for the JSON payloads and call stack.",
+  "t": "DBOperTraceLog という名前のカスタムテーブルを作ります。RecId、TableId、TableName、操作の種類、変更前の JSON、変更後の JSON、スタックトレースのテキストを保存します。JSON のペイロードとコールスタックにはメモ型のフィールドを使います。"
+ },
+ "55209cc96fa9": {
+  "en": "The index in this screenshot uses CreatedDateTime. Use LogCreatedDateTime, the field <code>canLog</code> filters on in Step 2.",
+  "t": "このスクリーンショットのインデックスは CreatedDateTime を使っています。ステップ 2 の <code>canLog</code> が絞り込みに使うフィールド、LogCreatedDateTime を使ってください。"
+ },
+ "58f3d02adcee": {
+  "en": "This screenshot calls the logging class <code>LogChanges</code>. The code below calls <code>DBOperTraceService</code>, from Step 2.",
+  "t": "このスクリーンショットは、<code>LogChanges</code> というログクラスを呼び出しています。下のコードは、ステップ 2 の <code>DBOperTraceService</code> を呼び出します。"
+ },
+ "5b556fae3dac": {
+  "en": "You’re dealing with an intermittent issue. Users report that a record changed unexpectedly, but nobody can reproduce it on demand, and gathering a trace has been elusive. Standard auditing tells you who changed the record and when, yet the most important detail is still missing: what code path actually performed the update.",
+  "t": "断続的に起きる問題に対処しています。レコードが思いがけず変わったとユーザーは報告しますが、求められて再現できる人は誰もおらず、トレースもなかなか取れません。標準の監査は、誰がいつレコードを変えたかを教えてくれますが、いちばん大切なことが抜けています。実際に更新を行ったのは、どのコードパスなのかということです。"
+ },
+ "5de0f1209f84": {
+  "en": "Option B - FastPath Audit Trail Data Changes",
+  "t": "選択肢 B：FastPath Audit Trail のデータ変更"
+ },
+ "661ab8a06b13": {
+  "en": "The real question is rarely who changed a record. The real question is what process changed it. An update could originate from a form, workflow, SysOperation batch, OData import, Data Entity, Power Platform integration, custom service, recurring integration or custom code. Without a stack trace, developers are often forced into lengthy reproduction efforts.",
+  "t": "本当の問いが「誰がレコードを変えたか」であることは、めったにありません。本当の問いは「どのプロセスが変えたか」です。更新の出どころは、フォーム、ワークフロー、SysOperation バッチ、OData インポート、データエンティティ、Power Platform 統合、カスタムサービス、定期的な統合、カスタムコードのどれでもありえます。スタックトレースがないと、開発者は長い再現作業を強いられることがよくあります。"
+ },
+ "704448691c0f": {
+  "en": "LogTableName = TableName EDT",
+  "t": "LogTableName = TableName EDT"
+ },
+ "747c88501716": {
+  "en": "Step 2 - Create DBOperTraceService",
+  "t": "ステップ 2：DBOperTraceService を作る"
+ },
+ "82a77dfabea9": {
+  "en": "X++ class ProjStageTable_Extension in Visual Studio, with event handlers for the Deleted, Inserted and Updating events that call LogDelete, LogInsert and LogUpdate on a LogChanges object",
+  "t": "Visual Studio の X++ クラス ProjStageTable_Extension。Deleted、Inserted、Updating イベントのハンドラーが、LogChanges オブジェクトの LogDelete、LogInsert、LogUpdate を呼び出している"
+ },
+ "85a548b3ed81": {
+  "en": "When Database Logs Aren't Enough: Building a Deep Trace Audit Framework in Dynamics 365 Finance & Operations · Blog",
+  "t": "データベースログでは足りないとき：Dynamics 365 Finance & Operations で詳細なトレース監査フレームワークを作る · ブログ"
+ },
+ "8b704b86a0e0": {
+  "en": "LogRecId = RecId EDT",
+  "t": "LogRecId = RecId EDT"
+ },
+ "8cd7ac5e7cff": {
+  "en": "Navigation: System administration &gt; Inquiries &gt; Database &gt; Database log. The standard Database Log framework records inserts, updates, deletes and key field changes. It is excellent for auditing because it captures users, timestamps and old/new values. However, it was designed as an audit feature, not as a development troubleshooting framework. When trying to determine which class, batch job, integration, workflow or service changed a record, Database Log does not provide the X++ stack trace that developers often need.",
+  "t": "ナビゲーション：システム管理 &gt; 照会 &gt; データベース &gt; データベースログ。標準のデータベースログフレームワークは、挿入、更新、削除、キーフィールドの変更を記録します。ユーザー、タイムスタンプ、変更前後の値を記録するので、監査には優れています。しかし、監査機能として設計されたもので、開発時のトラブルシューティング用のフレームワークではありません。どのクラス、バッチジョブ、統合、ワークフロー、サービスがレコードを変更したのかを突き止めようとしても、開発者がよく必要とする X++ のスタックトレースは、データベースログからは得られません。"
+ },
+ "982e1e10186c": {
+  "en": "Recommended further Enhancements",
+  "t": "さらに改善するなら（推奨）"
+ },
+ "a82d126dfc29": {
+  "en": "Step 3 - Hook Table Events",
+  "t": "ステップ 3：テーブルイベントにフックする"
+ },
+ "af638cf218fa": {
+  "en": "Centralize all logging logic in a service class so every table implementation reuses the same framework. The service should handle insert, update and delete operations as well as throttling logic.",
+  "t": "ログのロジックをすべてサービスクラスに集め、どのテーブルの実装も同じフレームワークを再利用するようにします。サービスは、挿入、更新、削除の操作に加えて、スロットリングのロジックも処理する必要があります。"
+ },
+ "b437924c36fb": {
+  "en": "Use DataEventHandler methods for Inserted, Updating and Deleted events. This remains extension friendly and avoids modifications to base application objects.",
+  "t": "Inserted、Updating、Deleted の各イベントに DataEventHandler メソッドを使います。これなら拡張機能の考え方に沿ったままで、基本アプリケーションのオブジェクトを変更せずに済みます。"
+ },
+ "b8a88897a573": {
+  "en": "Option C - Build a Deep Trace Logger",
+  "t": "選択肢 C：詳細なトレースロガーを作る"
+ },
+ "b8f756d3e5b1": {
+  "en": "LogCreatedDateTime &amp; LogModifiedDateTime = UtcDateTime",
+  "t": "LogCreatedDateTime と LogModifiedDateTime = UtcDateTime"
+ },
+ "c7e54f277bd6": {
+  "en": "Database Log and FastPath are fantastic tools for finding who changed data. When you need to know exactly what code changed the data, add stack trace logging. Once the issue recurs, the captured execution chain typically identifies the offending customization, integration or process in minutes rather than days.",
+  "t": "データベースログと FastPath は、誰がデータを変えたかを見つけるための素晴らしいツールです。どのコードがデータを変えたのかを正確に知る必要があるときは、スタックトレースの記録を加えてください。問題が再発すれば、記録された実行の連鎖から、原因となったカスタマイズ、統合、プロセスが、たいてい数日ではなく数分で特定できます。"
+ },
+ "d688c9ef2fae": {
+  "en": "LogOperationType = Custom Enum EDT for operations (Insert, Update, Delete)",
+  "t": "LogOperationType = 操作用のカスタム列挙型 EDT（Insert、Update、Delete）"
+ },
+ "d838706f468e": {
+  "en": "FastPath Audit Trail extends visibility into data changes and compliance reporting. It provides strong change tracking, user accountability and before/after analysis. For audit and SOX purposes it is extremely valuable. However, like most auditing products, it focuses on what changed rather than the execution context that caused the change.",
+  "t": "FastPath Audit Trail は、データ変更の可視性とコンプライアンスレポートを広げます。強力な変更追跡、ユーザーの説明責任、変更前後の分析を提供します。監査と SOX の目的には非常に価値があります。しかし、ほとんどの監査製品と同じように、変更を引き起こした実行コンテキストよりも、何が変わったかに重点を置いています。"
+ },
+ "e31af423e3c6": {
+  "en": "Finding the code path behind intermittent data modifications",
+  "t": "断続的なデータ変更の裏にあるコードパスを見つける"
+ },
+ "e8b685271238": {
+  "en": "Fields",
+  "t": "フィールド"
+ },
+ "ed5f6ebff781": {
+  "en": "Compare the standard auditing options in Dynamics 365 Finance & Operations, then build a custom trace framework that captures before/after values and the X++ call stack.",
+  "t": "Dynamics 365 Finance & Operations の標準の監査オプションを比べ、変更前後の値と X++ のコールスタックを記録するカスタムのトレースフレームワークを作ります。"
+ },
+ "f37effd4c393": {
+  "en": "A custom logging framework can capture record snapshots together with xSession::xppCallStack(). This effectively creates a forensic trail that points directly to the responsible code path.",
+  "t": "カスタムのログフレームワークなら、xSession::xppCallStack() と一緒にレコードのスナップショットを記録できます。これにより、原因となったコードパスを直接指し示す、証拠としての足跡が残ります。"
+ },
+ "f4c9a97c5a58": {
+  "en": "Add retention policies, parameter-driven enablement, allowlists, company filters and cleanup batch jobs. For very large records consider excluding selected fields from serialization.",
+  "t": "保持ポリシー、パラメーターによる有効化、許可リスト、会社フィルター、クリーンアップのバッチジョブを加えます。非常に大きなレコードでは、選んだフィールドをシリアル化から除外することを検討してください。"
+ },
+ "f642ee196088": {
+  "en": "Indexes",
+  "t": "インデックス"
+ },
+ "fe7e14fa2e4f": {
+  "en": "Step 1 - Create DBOperTraceLog",
+  "t": "ステップ 1：DBOperTraceLog を作る"
+ }
+}

@@ -1,0 +1,150 @@
+{
+ "080465462e33": {
+  "en": "<strong>A hidden entry.</strong> My first version had a second, hidden entry so that the app could start quietly with Windows. The Store calls that a “headless app” and turned it down. A startup task attached to the one visible entry did the job.",
+  "t": "<strong>숨은 항목이 있다.</strong> 제 첫 버전에는 앱이 Windows와 함께 조용히 시작되도록 숨긴 두 번째 항목이 있었습니다. Store는 그것을 “헤드리스 앱”이라고 부르며 거절했습니다. 눈에 보이는 하나의 항목에 시작 작업을 연결하는 것으로 해결했습니다."
+ },
+ "104cfade2e4a": {
+  "en": "Step 5: Try it before you upload",
+  "t": "5단계: 올리기 전에 써 보기"
+ },
+ "24fbb1129ef9": {
+  "en": "You need the .NET SDK and the Windows SDK, which you can add in the Visual Studio Installer. The commands below come from <a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager/blob/main/tools/Build-StorePackage.ps1\">the script that builds my app’s Store package</a>. I shortened them for this article, and the short version has not been run on its own, so keep the full script at hand.",
+  "t": ".NET SDK와 Windows SDK가 필요하며, Visual Studio Installer에서 추가할 수 있습니다. 아래 명령은 <a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager/blob/main/tools/Build-StorePackage.ps1\">제 앱의 Store 패키지를 빌드하는 스크립트</a>에서 가져왔습니다. 이 글에 맞게 줄였고, 줄인 버전만 따로 실행해 보지는 않았으니 전체 스크립트를 곁에 두세요."
+ },
+ "258a15182308": {
+  "en": "When Windows Warns People About Your App: Publishing a .NET App to the Microsoft Store · Blog",
+  "t": "Windows가 내 앱을 조심하라고 경고할 때: .NET 앱을 Microsoft Store에 게시하기 · 블로그"
+ },
+ "341bde6918e8": {
+  "en": "Let the Store sign it, install it and update it, without putting your identity in Git.",
+  "t": "서명, 설치, 업데이트는 Store에 맡기고, 내 신원 정보는 Git에 넣지 마세요."
+ },
+ "39c16c4d1a6a": {
+  "en": "Step 6: Submit",
+  "t": "6단계: 제출하기"
+ },
+ "40133cecd6f6": {
+  "en": "<strong>Option A: Share the installer as it is.</strong> This costs nothing and works everywhere. Every new user meets the warning, and some companies block unsigned apps completely.",
+  "t": "<strong>옵션 A: 설치 파일을 그대로 공유한다.</strong> 비용이 없고 어디서나 됩니다. 하지만 새 사용자는 모두 경고를 만나고, 서명되지 않은 앱을 완전히 차단하는 회사도 있습니다."
+ },
+ "42afa318f73a": {
+  "en": "Step 4: Build it",
+  "t": "4단계: 빌드하기"
+ },
+ "44b6bb1bc34c": {
+  "en": "Store the real values in <code>packaging\\store-identity.json</code>:",
+  "t": "실제 값은 <code>packaging\\store-identity.json</code>에 저장하세요."
+ },
+ "4c2a770b7d04": {
+  "en": "Building the package",
+  "t": "패키지 만들기"
+ },
+ "4c71e17ed033": {
+  "en": "You can offer both. My app has an installer on GitHub and a Store version, built from the same code.",
+  "t": "둘 다 제공할 수도 있습니다. 제 앱은 같은 코드로 빌드한 GitHub의 설치 파일과 Store 버전이 모두 있습니다."
+ },
+ "4e1eed302030": {
+  "en": "<strong>The version isn’t higher.</strong> Every upload needs a higher version than the last one. The fourth number stays 0.",
+  "t": "<strong>버전이 더 높지 않다.</strong> 올릴 때마다 지난번보다 높은 버전이어야 합니다. 네 번째 숫자는 0으로 둡니다."
+ },
+ "51293cdbfe42": {
+  "en": "<strong>Let your app notice where it came from.</strong> Mine shows a link to the Windows startup settings in the Store version and a checkbox in the other one.",
+  "t": "<strong>앱이 어디서 설치되었는지 스스로 알게 하세요.</strong> 제 앱은 Store 버전에서는 Windows 시작 설정 링크를, 다른 버전에서는 체크박스를 보여 줍니다."
+ },
+ "5c69676581e3": {
+  "en": "Most of the work is done once. After the first submission, a new version is one higher number, one script and one upload. In return, people can install your app without being told to be afraid of it.",
+  "t": "일의 대부분은 한 번이면 끝납니다. 첫 제출 뒤에는, 새 버전을 내는 일이 더 높은 숫자 하나, 스크립트 하나, 업로드 한 번입니다. 그 대가로 사람들은 앱을 두려워하라는 말을 듣지 않고 설치할 수 있습니다."
+ },
+ "6b0269c650c4": {
+  "en": "Then add these lines to <code>.gitignore</code>:",
+  "t": "그런 다음 <code>.gitignore</code>에 이 줄들을 추가하세요."
+ },
+ "6c975d3848f9": {
+  "en": "Upload the <code>.msix</code> file in Partner Center, add screenshots and a description, and answer the questions about age rating and privacy. Certification can take up to three business days.",
+  "t": "Partner Center에 <code>.msix</code> 파일을 올리고, 스크린샷과 설명을 추가하고, 연령 등급과 개인정보에 관한 질문에 답하세요. 인증에는 영업일 기준 최대 3일이 걸릴 수 있습니다."
+ },
+ "864f82d214cd": {
+  "en": "Turn on Developer Mode in the Windows settings. Then install the unpacked version:",
+  "t": "Windows 설정에서 개발자 모드를 켜세요. 그런 다음 압축을 풀어 둔 버전을 설치합니다."
+ },
+ "8dcd78190e48": {
+  "en": "The full script also uses <code>makepri</code>, so that Windows can choose between several sizes of each logo.",
+  "t": "전체 스크립트는 <code>makepri</code>도 사용해서, Windows가 로고마다 여러 크기 중에서 고를 수 있게 합니다."
+ },
+ "8e8a0c9700d4": {
+  "en": "<strong><code>runFullTrust</code> needs a reason.</strong> A normal desktop app needs this permission, and Partner Center asks why. Explain in a sentence or two what your app does that requires it.",
+  "t": "<strong><code>runFullTrust</code>에는 이유가 필요하다.</strong> 일반 데스크톱 앱에는 이 권한이 필요하고, Partner Center는 이유를 묻습니다. 앱의 어떤 기능 때문에 필요한지 한두 문장으로 설명하세요."
+ },
+ "9b33d6fc4f36": {
+  "en": "This article shows how to put a .NET desktop app in the Microsoft Store, where that warning goes away. The example is my own <a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager\">LED Matrix Manager</a>, a free app for the Framework Laptop 16 that has been in the Store since November 2026.",
+  "t": "이 글에서는 .NET 데스크톱 앱을 그런 경고가 사라지는 Microsoft Store에 올리는 방법을 소개합니다. 예시는 제 <a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager\">LED Matrix Manager</a>로, Framework Laptop 16용 무료 앱이며 2026년 11월부터 Store에 있습니다."
+ },
+ "9dcecd6d2498": {
+  "en": "Step 1: Reserve the name",
+  "t": "1단계: 이름 예약하기"
+ },
+ "a974705ccb1b": {
+  "en": "<strong>Build the package in GitHub Actions.</strong> Keep the four identity values in the repository’s settings.",
+  "t": "<strong>GitHub Actions에서 패키지를 빌드하세요.</strong> 신원 정보 값 네 개는 저장소 설정에 보관하세요."
+ },
+ "ac4132218e97": {
+  "en": "These values are not secret, because Windows shows them for every installed app. Anyone who copies your open source project should still fill in their own.",
+  "t": "설치된 앱이라면 Windows가 모두 보여 주는 값이므로 비밀은 아닙니다. 그래도 오픈 소스 프로젝트를 복사해 간 사람은 자기 값을 채워 넣어야 합니다."
+ },
+ "b886b25a0991": {
+  "en": "<strong>Point your GitHub page at the Store.</strong> It is the easiest route for most people.",
+  "t": "<strong>GitHub 페이지에서 Store를 안내하세요.</strong> 대부분의 사람에게 가장 쉬운 길입니다."
+ },
+ "bb35e3440e08": {
+  "en": "Put your three logos in <code>packaging\\Assets</code>: 50, 150 and 44 pixels square, with the names used above.",
+  "t": "로고 세 개를 <code>packaging\\Assets</code>에 넣으세요. 가로세로 50, 150, 44픽셀이고, 이름은 위에서 쓴 대로 하면 됩니다."
+ },
+ "bff162c98c1c": {
+  "en": "Step 3: Keep your identity out of Git",
+  "t": "3단계: 신원 정보를 Git에 넣지 않기"
+ },
+ "c648060315c7": {
+  "en": "I packaged this process as a free skill for AI coding agents, with the scripts and the manifest template: <a href=\"https://www.agensi.io/skills/msix-store-packaging\">MSIX Store Packaging</a>.",
+  "t": "이 과정을 스크립트와 매니페스트 템플릿과 함께 AI 코딩 에이전트용 무료 스킬로 묶었습니다: <a href=\"https://www.agensi.io/skills/msix-store-packaging\">MSIX Store Packaging</a>."
+ },
+ "cd2ceea85b97": {
+  "en": "<strong>Option C: Publish through the Microsoft Store.</strong> You upload a package, and <a href=\"https://learn.microsoft.com/en-us/windows/apps/publish/faq/get-started-with-the-microsoft-store\">the Store signs it with a Microsoft certificate</a>. It also handles installs and updates. Registration is free for <a href=\"https://blogs.windows.com/windowsdeveloper/2025/09/10/free-developer-registration-for-individual-developers-on-microsoft-store/\">individuals</a> and, since 2026, for <a href=\"https://blogs.windows.com/windowsdeveloper/2026/05/07/publish-to-microsoft-store-as-a-company-now-with-free-registration-and-faster-onboarding/\">companies</a>. The cost is a review for every version and a few rules to follow.",
+  "t": "<strong>옵션 C: Microsoft Store로 게시한다.</strong> 패키지를 올리면 <a href=\"https://learn.microsoft.com/en-us/windows/apps/publish/faq/get-started-with-the-microsoft-store\">Store가 Microsoft 인증서로 서명해 줍니다</a>. 설치와 업데이트도 처리합니다. 등록은 <a href=\"https://blogs.windows.com/windowsdeveloper/2025/09/10/free-developer-registration-for-individual-developers-on-microsoft-store/\">개인</a>에게 무료이고, 2026년부터는 <a href=\"https://blogs.windows.com/windowsdeveloper/2026/05/07/publish-to-microsoft-store-as-a-company-now-with-free-registration-and-faster-onboarding/\">회사</a>에도 무료입니다. 대가는 버전마다 받는 심사와 지켜야 할 규칙 몇 가지입니다."
+ },
+ "ce8a142c9dde": {
+  "en": "In the Developer PowerShell for Visual Studio, from your project folder:",
+  "t": "Developer PowerShell for Visual Studio를 열고 프로젝트 폴더에서 실행하세요."
+ },
+ "d72ffbb01fc8": {
+  "en": "In Partner Center, create your app and reserve its name. Then open <strong>Product identity</strong> and note three values: the package name, the publisher and the publisher display name.",
+  "t": "Partner Center에서 앱을 만들고 이름을 예약하세요. 그런 다음 <strong>Product identity</strong>를 열고 세 가지 값을 적어 두세요. 패키지 이름, 게시자, 게시자 표시 이름입니다."
+ },
+ "d7736a3c8441": {
+  "en": "You finish a small Windows app and send a friend the installer. Windows shows a blue warning, says the publisher is unknown, and hides the button to continue. Your friend asks if you have been hacked.",
+  "t": "작은 Windows 앱을 완성해 친구에게 설치 파일을 보냅니다. Windows는 파란 경고를 띄우고, 게시자를 알 수 없다고 하고, 계속하는 버튼을 숨깁니다. 친구가 혹시 해킹당했느냐고 묻습니다."
+ },
+ "df65971f3858": {
+  "en": "<strong>Option B: Buy a certificate and sign it yourself.</strong> Your name appears instead of “unknown publisher”. Certificates cost money every year, and a new one may still show warnings until enough people have installed your app.",
+  "t": "<strong>옵션 B: 인증서를 사서 직접 서명한다.</strong> “알 수 없는 게시자” 대신 내 이름이 나옵니다. 인증서에는 해마다 돈이 들고, 새 인증서는 충분히 많은 사람이 앱을 설치할 때까지 여전히 경고가 나올 수 있습니다."
+ },
+ "e3a2f50d62d1": {
+  "en": "Start it from the Start menu, use it for a while, and remove it in <strong>Settings</strong>, under <strong>Apps</strong>.",
+  "t": "시작 메뉴에서 실행해 한동안 써 보고, <strong>설정</strong>의 <strong>앱</strong>에서 제거하세요."
+ },
+ "e53406fce2b6": {
+  "en": "<strong>The name doesn’t match.</strong> <code>DisplayName</code> has to be exactly the name you reserved.",
+  "t": "<strong>이름이 일치하지 않는다.</strong> <code>DisplayName</code>은 예약한 이름과 정확히 같아야 합니다."
+ },
+ "ec6246640e78": {
+  "en": "Step 2: Write a manifest with blanks",
+  "t": "2단계: 빈칸이 있는 매니페스트 쓰기"
+ },
+ "f6d93e8e27b8": {
+  "en": "Save this as <code>packaging\\AppxManifest.template.xml</code> and change <code>MyApp.exe</code> and the description:",
+  "t": "<code>packaging\\AppxManifest.template.xml</code>로 저장하고, <code>MyApp.exe</code>와 설명을 바꾸세요."
+ },
+ "f85b36d156f0": {
+  "en": "Rejections you can avoid",
+  "t": "피할 수 있는 거절 사유"
+ }
+}

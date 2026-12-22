@@ -1,0 +1,118 @@
+{
+ "076abf8df2c4": {
+  "en": "<strong>Option A: Call the API from the page.</strong> The data is always current, and there is nothing to run. It is a good choice when the limit is generous and the service allows calls from a browser. Each visitor spends calls, though, and waits for the answer.",
+  "t": "<strong>Opsi A: Panggil API dari halaman.</strong> Datanya selalu terkini, dan tidak ada yang perlu dijalankan. Ini pilihan yang bagus ketika batasnya longgar dan layanannya mengizinkan panggilan dari browser. Namun, setiap pengunjung menghabiskan panggilan dan menunggu jawabannya."
+ },
+ "0d11add1730d": {
+  "en": "Now only the people who press the button spend calls, and when the limit is used up they keep the list they had.",
+  "t": "Sekarang hanya orang yang menekan tombol yang menghabiskan panggilan, dan ketika batasnya habis, mereka tetap memegang daftar yang sudah ada."
+ },
+ "186fe6b39c56": {
+  "en": "Step 1: Write the script",
+  "t": "Langkah 1: Tulis skripnya"
+ },
+ "1c40e1410008": {
+  "en": "<strong>Keep the last good copy.</strong> If the job fails, download yesterday’s file from your own website before you build.",
+  "t": "<strong>Pertahankan salinan bagus yang terakhir.</strong> Kalau job-nya gagal, unduh file kemarin dari situs web Anda sendiri sebelum menjalankan build."
+ },
+ "2d9f84d407a8": {
+  "en": "GitHub creates that token for each run, so there is no key to store. It allows <a href=\"https://docs.github.com/en/rest/using-the-rest-api/rate-limits-for-the-rest-api\">1,000 calls an hour</a> for each repository. The time is in UTC unless you set a time zone. The example starts at 17 minutes past the hour because GitHub says that <a href=\"https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows\">scheduled runs can be delayed</a> at busy times, and the start of each hour is one of them.",
+  "t": "GitHub membuat token itu untuk setiap run, jadi tidak ada kunci yang perlu disimpan. Token itu mengizinkan <a href=\"https://docs.github.com/en/rest/using-the-rest-api/rate-limits-for-the-rest-api\">1.000 panggilan per jam</a> untuk setiap repositori. Waktunya dalam UTC kecuali Anda mengatur zona waktu. Contohnya dimulai pada menit ke-17 karena GitHub mengatakan bahwa <a href=\"https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows\">run terjadwal bisa tertunda</a> pada waktu sibuk, dan awal setiap jam adalah salah satunya."
+ },
+ "3fa9a26b25db": {
+  "en": "The sentence with the time is not decoration. If the job stops working, it is the only thing on the page that tells anyone.",
+  "t": "Kalimat dengan waktu itu bukan hiasan. Kalau job-nya berhenti bekerja, itulah satu-satunya hal di halaman yang memberi tahu siapa pun."
+ },
+ "425eb42384bd": {
+  "en": "<strong>Not every service allows copies.</strong> Read the terms before you store somebody else’s data.",
+  "t": "<strong>Tidak semua layanan mengizinkan salinan.</strong> Baca ketentuannya sebelum menyimpan data milik orang lain."
+ },
+ "4df38eb0dca6": {
+  "en": "If your pages depend on a service that keeps saying no, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you design around it.",
+  "t": "Kalau halaman Anda bergantung pada layanan yang terus menolak, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> dapat membantu Anda merancang jalan keluarnya."
+ },
+ "58b81cd6a906": {
+  "en": "Step 2: Run it every night",
+  "t": "Langkah 2: Jalankan setiap malam"
+ },
+ "5a7d71ce1412": {
+  "en": "In a test, this script and this page ran against a stand-in for GitHub’s answers, including a refusal and a missing copy. This exact workflow has not been run on GitHub.",
+  "t": "Dalam pengujian, skrip dan halaman ini dijalankan terhadap pengganti jawaban GitHub, termasuk sebuah penolakan dan salinan yang hilang. Alur kerja yang persis ini belum pernah dijalankan di GitHub."
+ },
+ "60e9eb96feb1": {
+  "en": "Your page shows the latest releases of the tools you support, straight from GitHub. It worked while you were testing. Then a customer opened it from an office where forty people share one internet connection, and the list was empty. GitHub allows <a href=\"https://docs.github.com/en/rest/using-the-rest-api/rate-limits-for-the-rest-api\">60 calls an hour</a> without a key, and the office had used them up.",
+  "t": "Halaman Anda menampilkan rilis terbaru dari alat-alat yang Anda dukung, langsung dari GitHub. Semuanya berfungsi selagi Anda mengujinya. Lalu seorang pelanggan membukanya dari kantor tempat empat puluh orang berbagi satu koneksi internet, dan daftarnya kosong. GitHub mengizinkan <a href=\"https://docs.github.com/en/rest/using-the-rest-api/rate-limits-for-the-rest-api\">60 panggilan per jam</a> tanpa kunci, dan kantor itu sudah menghabiskannya."
+ },
+ "653eedeebe5f": {
+  "en": "<strong>It isn’t for data that changes by the minute.</strong> Stock, prices and bookings need Option A or B.",
+  "t": "<strong>Cara ini bukan untuk data yang berubah setiap menit.</strong> Stok, harga, dan pemesanan membutuhkan Opsi A atau B."
+ },
+ "72fc29f3680a": {
+  "en": "When Every Visitor Calls the API: Building a Nightly Copy · Blog",
+  "t": "Saat Setiap Pengunjung Memanggil API: Membuat Salinan Setiap Malam · Blog"
+ },
+ "75e0f7194015": {
+  "en": "Save this as <code>tools/snapshot.mjs</code>. It needs Node 18 or newer and nothing else.",
+  "t": "Simpan ini sebagai <code>tools/snapshot.mjs</code>. Skrip ini membutuhkan Node 18 atau yang lebih baru dan tidak butuh yang lain."
+ },
+ "7c88c3516e39": {
+  "en": "Ask yourself how old the answer may be before somebody makes a wrong decision. If one day is fine, one call a night can serve everyone.",
+  "t": "Tanyakan pada diri Anda seberapa usang jawabannya boleh menjadi sebelum seseorang mengambil keputusan yang salah. Kalau satu hari tidak masalah, satu panggilan semalam bisa melayani semua orang."
+ },
+ "964e03a634ea": {
+  "en": "<strong>Option B: Put a small server in between.</strong> The server holds the key and remembers the answer for a few minutes. This is the right design when the data changes all day. It also gives you a server to pay for, update and watch.",
+  "t": "<strong>Opsi B: Pasang server kecil di antaranya.</strong> Server memegang kuncinya dan mengingat jawabannya selama beberapa menit. Ini rancangan yang tepat ketika datanya berubah sepanjang hari. Ini juga memberi Anda sebuah server yang harus dibayar, diperbarui, dan diawasi."
+ },
+ "975bee6f37d4": {
+  "en": "In the workflow that publishes your website, add a schedule and one step before the build:",
+  "t": "Di alur kerja yang menerbitkan situs web Anda, tambahkan jadwal dan satu langkah sebelum build:"
+ },
+ "a6e9c52b69b5": {
+  "en": "<strong>It can stop without telling you.</strong> In a public repository, GitHub turns off scheduled runs after <a href=\"https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows\">60 days without activity</a>.",
+  "t": "<strong>Cara ini bisa berhenti tanpa memberi tahu Anda.</strong> Di repositori publik, GitHub mematikan run terjadwal setelah <a href=\"https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows\">60 hari tanpa aktivitas</a>."
+ },
+ "b0d31814b8f4": {
+  "en": "My personal website had this problem with three lists about my own GitHub projects. They needed about 40 calls for one of the lists alone. Now <a href=\"https://github.com/Deovandski/Deovandski/blob/main/scripts/github-tracker.mjs\">a script</a> runs before each deploy, and the deploy is set to run every night. Each list opens with that copy, and has a button that asks GitHub live.",
+  "t": "Situs web pribadi saya punya masalah ini dengan tiga daftar tentang proyek GitHub saya sendiri. Satu daftar saja membutuhkan sekitar 40 panggilan. Sekarang <a href=\"https://github.com/Deovandski/Deovandski/blob/main/scripts/github-tracker.mjs\">sebuah skrip</a> berjalan sebelum setiap deploy, dan deploy-nya diatur berjalan setiap malam. Setiap daftar dibuka dengan salinan itu, dan punya tombol yang bertanya langsung ke GitHub."
+ },
+ "c4990e4c5bab": {
+  "en": "Step 4: Keep a button for live data",
+  "t": "Langkah 4: Sediakan tombol untuk data langsung"
+ },
+ "c6555fe19107": {
+  "en": "Step 3: Show the copy, and say how old it is",
+  "t": "Langkah 3: Tampilkan salinannya, dan sebutkan seberapa lama umurnya"
+ },
+ "cacfefdb187a": {
+  "en": "<strong>It makes the data public.</strong> The key stays private, but the file doesn’t. If the token can see private projects, choose the fields with care.",
+  "t": "<strong>Cara ini membuat datanya publik.</strong> Kuncinya tetap privat, tetapi filenya tidak. Kalau tokennya bisa melihat proyek privat, pilih kolomnya dengan hati-hati."
+ },
+ "cb86b6f99222": {
+  "en": "Add this before the closing <code>&lt;/script&gt;</code>:",
+  "t": "Tambahkan ini sebelum penutup <code>&lt;/script&gt;</code>:"
+ },
+ "d6a3e9d5e3d5": {
+  "en": "Ask once a night, save the answer, and let every visitor read the same file.",
+  "t": "Bertanya sekali semalam, simpan jawabannya, dan biarkan setiap pengunjung membaca file yang sama."
+ },
+ "d9043b9b40fa": {
+  "en": "<strong>Warn when the copy is old.</strong> If <code>fetched</code> is more than two days ago, show a different sentence.",
+  "t": "<strong>Beri peringatan ketika salinannya sudah lama.</strong> Kalau <code>fetched</code> lebih dari dua hari yang lalu, tampilkan kalimat yang berbeda."
+ },
+ "dc1a803a50f2": {
+  "en": "Two decisions are worth a second look. The script writes the file only after every answer arrived, so visitors never get half a list. And when GitHub fails, it warns and lets the build go on, because a missing list shouldn’t stop you from publishing the rest of the site.",
+  "t": "Dua keputusan layak dilihat lagi. Skrip menulis filenya hanya setelah setiap jawaban tiba, jadi pengunjung tidak pernah mendapat daftar yang setengah jadi. Dan ketika GitHub gagal, skrip memberi peringatan dan membiarkan build berlanjut, karena daftar yang hilang tidak seharusnya menghalangi Anda menerbitkan bagian lain dari situs."
+ },
+ "ec0f9232e4fa": {
+  "en": "<strong>Option C: A nightly copy.</strong> A scheduled job asks the API with a key, keeps the few fields you show, and saves them as a file. Visitors read the file, which costs them no calls at all.",
+  "t": "<strong>Opsi C: Salinan setiap malam.</strong> Sebuah job terjadwal bertanya ke API dengan kunci, mempertahankan beberapa kolom yang Anda tampilkan, dan menyimpannya sebagai file. Pengunjung membaca filenya, yang sama sekali tidak menghabiskan panggilan mereka."
+ },
+ "f8f5f80c8c5b": {
+  "en": "This article shows how to ask for the data once a night, keep a copy next to your page, and leave a button for people who need it live.",
+  "t": "Artikel ini menunjukkan cara meminta data sekali semalam, menyimpan salinannya di sebelah halaman Anda, dan menyediakan tombol untuk orang yang membutuhkan data langsung."
+ },
+ "fb0afe56068c": {
+  "en": "<strong>Share the code.</strong> The list of projects is written twice above. In a real project, keep it in one file that both parts read.",
+  "t": "<strong>Pakai kode bersama.</strong> Daftar proyeknya ditulis dua kali di atas. Di proyek sungguhan, simpan di satu file yang dibaca kedua bagian."
+ }
+}

@@ -1,0 +1,138 @@
+{
+ "01851cf4195e": {
+  "en": "Step 2: Use placeholders that nobody could mean",
+  "t": "चरण 2: ऐसे प्लेसहोल्डर रखें जिन्हें कोई सचमुच न लिखे"
+ },
+ "02479250a494": {
+  "en": "<strong>Option C: A GitHub template repository.</strong> It is an ordinary repository with a <strong>Use this template</strong> button. New projects start with its files and <a href=\"https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template\">a single commit</a>, without its history. It can be built, tested and improved like any other project.",
+  "t": "<strong>विकल्प C: GitHub टेम्पलेट रिपॉज़िटरी।</strong> यह एक सामान्य रिपॉज़िटरी है जिसमें <strong>Use this template</strong> बटन होता है। नए प्रोजेक्ट इसकी फ़ाइलों और <a href=\"https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template\">एक ही कमिट</a> के साथ शुरू होते हैं, इसके इतिहास के बिना। इसे किसी भी दूसरे प्रोजेक्ट की तरह बिल्ड, टेस्ट और बेहतर किया जा सकता है।"
+ },
+ "044744e58cd2": {
+  "en": "On GitHub, open the repository’s <strong>Settings</strong> and select <strong>Template repository</strong>. Then write down what GitHub doesn’t copy. My template’s README has a step for creating a label by hand, because labels don’t come along, and one of my rules needs it.",
+  "t": "GitHub पर रिपॉज़िटरी की <strong>Settings</strong> खोलें और <strong>Template repository</strong> चुनें। फिर लिख लें कि GitHub क्या कॉपी नहीं करता। मेरे टेम्पलेट के README में एक लेबल हाथ से बनाने का चरण है, क्योंकि लेबल साथ नहीं आते, और मेरे एक नियम को उसकी ज़रूरत है।"
+ },
+ "06793f3ea3ec": {
+  "en": "Step 1: Put in decisions, and leave out features",
+  "t": "चरण 1: फ़ैसले डालें, और फ़ीचर छोड़ दें"
+ },
+ "0ce8a468b0fb": {
+  "en": "When Every Project Starts from Zero: Building a Template Repository · Blog",
+  "t": "जब हर प्रोजेक्ट शून्य से शुरू हो: टेम्पलेट रिपॉज़िटरी बनाना · ब्लॉग"
+ },
+ "0ce8f10ad8c4": {
+  "en": "<strong>Option A: Copy your last project.</strong> Everybody does this once. You get the setup, along with the old project’s name in eleven files and a feature that you didn’t want.",
+  "t": "<strong>विकल्प A: अपना पिछला प्रोजेक्ट कॉपी करें।</strong> यह हर कोई एक बार करता है। आपको सेटअप मिलता है, और साथ में ग्यारह फ़ाइलों में पुराने प्रोजेक्ट का नाम और एक फ़ीचर जो आपको नहीं चाहिए था।"
+ },
+ "0d2a48d5653e": {
+  "en": "Step 3: Fill them in with one command",
+  "t": "चरण 3: उन्हें एक कमांड से भरें"
+ },
+ "12d4ea131454": {
+  "en": "A good test is whether you would be annoyed to find it missing in a new project. Mine has:",
+  "t": "अच्छी कसौटी यह है कि नए प्रोजेक्ट में उसे न पाकर आपको खीझ होगी या नहीं। मेरे टेम्पलेट में है:"
+ },
+ "137657d6927d": {
+  "en": "This article shows how to put those decisions into a template repository, how to fill in the blanks for a new project, and what to do about the projects you started last year.",
+  "t": "यह लेख दिखाता है कि उन फ़ैसलों को टेम्पलेट रिपॉज़िटरी में कैसे डालें, नए प्रोजेक्ट के लिए खाली जगहें कैसे भरें, और उन प्रोजेक्ट का क्या करें जो आपने पिछले साल शुरू किए थे।"
+ },
+ "33a16dac11d3": {
+  "en": "Move the parts that change often out of the template. My <a href=\"https://github.com/Deovandski/Deo-Scripts\">separate scripts</a> can be used without the rest.",
+  "t": "जो हिस्से अक्सर बदलते हैं उन्हें टेम्पलेट से बाहर ले जाएँ। मेरी <a href=\"https://github.com/Deovandski/Deo-Scripts\">अलग स्क्रिप्ट</a> बाकी के बिना भी इस्तेमाल की जा सकती हैं।"
+ },
+ "443ea5039415": {
+  "en": "<strong>One working page.</strong> It proves that the setup builds, and it is easy to replace.",
+  "t": "<strong>एक चलता हुआ पेज।</strong> यह साबित करता है कि सेटअप बिल्ड होता है, और इसे बदलना आसान है।"
+ },
+ "526a6bced6fc": {
+  "en": "<strong>It doesn’t update the projects you already have.</strong> This is the big one. A new project is a copy, and it has no link back. When I fix something in the template, each older website needs its own pull request.",
+  "t": "<strong>यह आपके मौजूदा प्रोजेक्ट को अपडेट नहीं करता।</strong> यह सबसे बड़ी बात है। नया प्रोजेक्ट एक कॉपी है, और उसका पीछे की ओर कोई संबंध नहीं होता। जब मैं टेम्पलेट में कुछ ठीक करता हूँ, तो हर पुरानी वेबसाइट को अपनी अलग पुल रिक्वेस्ट चाहिए होती है।"
+ },
+ "56cfd1060260": {
+  "en": "<strong>Checks that run on every change,</strong> such as types, secrets in the code and photos that carry a location.",
+  "t": "<strong>हर बदलाव पर चलने वाली जाँचें,</strong> जैसे टाइप, कोड में सीक्रेट और ऐसी फ़ोटो जिनमें जगह की जानकारी हो।"
+ },
+ "5aa2473b4fda": {
+  "en": "Write a line about each fix that older projects need, with a list of the projects that have it. An AI agent can then work through the list, one pull request at a time.",
+  "t": "हर उस सुधार पर एक पंक्ति लिखें जिसकी पुराने प्रोजेक्ट को ज़रूरत है, साथ में उन प्रोजेक्ट की सूची जिनमें वह आ चुका है। फिर कोई AI एजेंट उस सूची पर एक-एक पुल रिक्वेस्ट करके काम कर सकता है।"
+ },
+ "638603d9685f": {
+  "en": "Step 4: Catch the ones you forgot",
+  "t": "चरण 4: जो आप भूल गए उन्हें पकड़ें"
+ },
+ "6515496c6770": {
+  "en": "Step 5: Turn it into a template",
+  "t": "चरण 5: इसे टेम्पलेट में बदलें"
+ },
+ "79ca38fa31d8": {
+  "en": "<strong>It spreads mistakes too.</strong> A weak setting in the template is a weak setting in everything you start from it.",
+  "t": "<strong>यह गलतियाँ भी फैलाता है।</strong> टेम्पलेट की कमज़ोर सेटिंग हर उस चीज़ की कमज़ोर सेटिंग है जो आप उससे शुरू करते हैं।"
+ },
+ "82fb267c2495": {
+  "en": "<strong>Honest documents,</strong> with a privacy policy, a security policy and a statement about how AI was used.",
+  "t": "<strong>ईमानदार दस्तावेज़,</strong> निजता नीति, सुरक्षा नीति और इस बयान के साथ कि AI का इस्तेमाल कैसे हुआ।"
+ },
+ "8317eec08523": {
+  "en": "<strong>It can’t include large files stored with Git LFS.</strong> GitHub <a href=\"https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-template-repository\">says so</a>.",
+  "t": "<strong>इसमें Git LFS से रखी गई बड़ी फ़ाइलें नहीं आ सकतीं।</strong> GitHub <a href=\"https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-template-repository\">खुद यह कहता है</a>।"
+ },
+ "84ac897ecf55": {
+  "en": "A template is a list of lessons that you don’t want to learn again. Start with the three that hurt most and add the next one when it happens.",
+  "t": "टेम्पलेट उन सबकों की सूची है जिन्हें आप दोबारा नहीं सीखना चाहते। उन तीन से शुरू करें जिन्होंने सबसे ज़्यादा तकलीफ़ दी, और अगला तब जोड़ें जब वह सामने आए।"
+ },
+ "940405f554bc": {
+  "en": "It changes only text files that Git knows about, so it never touches your pictures or your installed packages. It works in the folder you start it in, so run it from the top of the repository.",
+  "t": "यह सिर्फ़ वे टेक्स्ट फ़ाइलें बदलती है जिन्हें Git जानता है, इसलिए यह आपकी तस्वीरों या इंस्टॉल किए हुए पैकेज को कभी नहीं छूती। यह उसी फ़ोल्डर में काम करती है जिसमें आप इसे शुरू करते हैं, इसलिए इसे रिपॉज़िटरी के सबसे ऊपर वाले फ़ोल्डर से चलाएँ।"
+ },
+ "9ee38dc69826": {
+  "en": "Save this as <code>tools/init.mjs</code>. It needs Node 18 or newer and Git.",
+  "t": "इसे <code>tools/init.mjs</code> नाम से सहेजें। इसे Node 18 या नया वर्शन और Git चाहिए।"
+ },
+ "a3b4452da88d": {
+  "en": "Build the template on every change, like a real project, so you find out that it is broken before you need it.",
+  "t": "टेम्पलेट को हर बदलाव पर असली प्रोजेक्ट की तरह बिल्ड करें, ताकि उसके टूटे होने का पता ज़रूरत पड़ने से पहले चले।"
+ },
+ "ad07fcb8527d": {
+  "en": "Wherever the project’s name belongs, write a word that can’t appear by accident. Mine is <code>REPO-NAME</code>. A friendly placeholder like <code>my-app</code> will still be there in two years, because it looks like a choice.",
+  "t": "जहाँ भी प्रोजेक्ट का नाम आता है, वहाँ ऐसा शब्द लिखें जो संयोग से आ ही न सके। मेरा <code>REPO-NAME</code> है। <code>my-app</code> जैसा भला-सा प्लेसहोल्डर दो साल बाद भी वहीं रहेगा, क्योंकि वह सोच-समझकर चुना हुआ लगता है।"
+ },
+ "b7db61cec2ff": {
+  "en": "If your company has many small projects and each one is set up differently, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you agree on one start and bring the others along.",
+  "t": "अगर आपकी कंपनी में कई छोटे प्रोजेक्ट हैं और हर एक का सेटअप अलग है, तो <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> एक साझी शुरुआत तय करने और बाकी को साथ लाने में आपकी मदद कर सकता है।"
+ },
+ "bdd1b3abad04": {
+  "en": "You start a new project and ask your AI assistant to set it up. It does a good job, and it does a different job than last time. The new project has no secrets check, because you forgot to ask. It has no rules file, because that is in the other project. A month later you have three projects, three ways of building them and three lists of things to fix.",
+  "t": "आप नया प्रोजेक्ट शुरू करते हैं और अपने AI सहायक से उसे सेट अप करने को कहते हैं। वह अच्छा काम करता है, और पिछली बार से अलग काम करता है। नए प्रोजेक्ट में सीक्रेट की जाँच नहीं है, क्योंकि आप कहना भूल गए। उसमें नियमों की फ़ाइल नहीं है, क्योंकि वह दूसरे प्रोजेक्ट में है। एक महीने बाद आपके पास तीन प्रोजेक्ट हैं, उन्हें बिल्ड करने के तीन तरीके और सुधारने की चीज़ों की तीन सूचियाँ।"
+ },
+ "d593677b3134": {
+  "en": "<strong>Rules for AI agents,</strong> such as what to run before a pull request and what to do with code from strangers.",
+  "t": "<strong>AI एजेंटों के लिए नियम,</strong> जैसे पुल रिक्वेस्ट से पहले क्या चलाना है और अजनबियों के कोड का क्या करना है।"
+ },
+ "e220bbea9d93": {
+  "en": "Skip this check in the template itself, where the placeholders belong. In GitHub Actions, that is one line on the job: <code>if: github.repository != 'your-name/your-template'</code>.",
+  "t": "यह जाँच खुद टेम्पलेट में न चलाएँ, जहाँ प्लेसहोल्डर होने ही चाहिए। GitHub Actions में इसके लिए जॉब पर एक पंक्ति काफ़ी है: <code>if: github.repository != 'your-name/your-template'</code>।"
+ },
+ "e37cc66d5ed6": {
+  "en": "Run <code>node tools/init.mjs --check</code> in the CI of the new project. Before the names were filled in, a test gave this and ended with an error:",
+  "t": "नए प्रोजेक्ट के CI में <code>node tools/init.mjs --check</code> चलाएँ। नाम भरे जाने से पहले एक टेस्ट ने यह दिया और एरर के साथ खत्म हुआ:"
+ },
+ "e8d21d9e55d2": {
+  "en": "A template repository gives each new project your rules, checks and setup from day one. How to build one, and the two problems it leaves you with.",
+  "t": "टेम्पलेट रिपॉज़िटरी हर नए प्रोजेक्ट को पहले दिन से आपके नियम, जाँचें और सेटअप देती है। उसे कैसे बनाएँ, और वह कौन-सी दो समस्याएँ छोड़ जाती है।"
+ },
+ "e8ff7ff6c67f": {
+  "en": "Put the decisions you have already made in one place, and start the next project from there.",
+  "t": "जो फ़ैसले आप पहले ही ले चुके हैं उन्हें एक जगह रखें, और अगला प्रोजेक्ट वहीं से शुरू करें।"
+ },
+ "ed568b501373": {
+  "en": "<strong>Option B: A generator.</strong> A command asks questions and writes the files. It suits a team that starts projects every week, and it is a program that you now have to maintain.",
+  "t": "<strong>विकल्प B: जनरेटर।</strong> एक कमांड सवाल पूछता है और फ़ाइलें लिखता है। यह उस टीम के लिए ठीक है जो हर हफ़्ते प्रोजेक्ट शुरू करती है, और यह एक ऐसा प्रोग्राम है जिसका रखरखाव अब आपको करना है।"
+ },
+ "f019dd5a7457": {
+  "en": "I use Option C. <a href=\"https://github.com/Deovandski/Deovandski-repo-template\">My template</a> started in November, and it carries what three earlier websites had settled on. The website that you are reading was made from it.",
+  "t": "मैं विकल्प C इस्तेमाल करता हूँ। <a href=\"https://github.com/Deovandski/Deovandski-repo-template\">मेरा टेम्पलेट</a> नवंबर में शुरू हुआ, और उसमें वह सब है जो पहले की तीन वेबसाइटों में तय हो चुका था। जो वेबसाइट आप पढ़ रहे हैं, वह उसी से बनी है।"
+ },
+ "f88ef4edfb1c": {
+  "en": "When Every Project Starts from Zero: Building a Template Repository",
+  "t": "जब हर प्रोजेक्ट शून्य से शुरू हो: टेम्पलेट रिपॉज़िटरी बनाना"
+ }
+}

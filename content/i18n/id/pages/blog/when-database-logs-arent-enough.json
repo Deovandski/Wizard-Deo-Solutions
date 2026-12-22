@@ -1,0 +1,150 @@
+{
+ "1c3df08c45f3": {
+  "en": "Option A - Database Log",
+  "t": "Opsi A - Database Log"
+ },
+ "328357f26b33": {
+  "en": "LogDataBefore, LogDataAfter &amp; LogStackTrace = (Memo) String Size",
+  "t": "LogDataBefore, LogDataAfter &amp; LogStackTrace = String Size (Memo)"
+ },
+ "34612e00ec4a": {
+  "en": "SQL query results from DBOperTraceLog: an insert, an update and a delete of one ProjStageTable record, with the data before, the data after and the stack trace of each",
+  "t": "Hasil kueri SQL dari DBOperTraceLog: satu penyisipan, satu pembaruan, dan satu penghapusan dari satu record ProjStageTable, dengan data sebelum, data sesudah, dan stack trace masing-masing"
+ },
+ "3e4beb6bffb7": {
+  "en": "Step 4 - Review gathered data",
+  "t": "Langkah 4 - Tinjau data yang terkumpul"
+ },
+ "3e7b062acade": {
+  "en": "This article compares the standard auditing options available in Dynamics 365 Finance &amp; Operations and then walks through a custom trace framework that captures before/after values and the X++ call stack.",
+  "t": "Artikel ini membandingkan opsi audit standar yang tersedia di Dynamics 365 Finance &amp; Operations, lalu memandu Anda melalui kerangka pelacakan kustom yang merekam nilai sebelum/sesudah dan call stack X++."
+ },
+ "408d9ffe1e76": {
+  "en": "Create Index (Allows Duplicates) for LogTableId, LogCreatedDateTime",
+  "t": "Buat indeks (mengizinkan duplikat) untuk LogTableId, LogCreatedDateTime"
+ },
+ "47baf778b461": {
+  "en": "The DBOperTraceLog table in the Visual Studio designer: nine Log fields, and an index on LogTableId and CreatedDateTime",
+  "t": "Tabel DBOperTraceLog di perancang Visual Studio: sembilan kolom Log, dan sebuah indeks pada LogTableId dan CreatedDateTime"
+ },
+ "4d33e94f885f": {
+  "en": "LogTableId = TableId EDT",
+  "t": "LogTableId = EDT TableId"
+ },
+ "4e4a974c0d6d": {
+  "en": "Why Execution Context Matters",
+  "t": "Mengapa Konteks Eksekusi Penting"
+ },
+ "4fda8e319ba1": {
+  "en": "Create a custom table named DBOperTraceLog. Store RecId, TableId, TableName, operation type, before JSON, after JSON and stack trace text. Use memo fields for the JSON payloads and call stack.",
+  "t": "Buat tabel kustom bernama DBOperTraceLog. Simpan RecId, TableId, TableName, jenis operasi, JSON sebelum, JSON sesudah, dan teks stack trace. Pakai kolom memo untuk muatan JSON dan call stack-nya."
+ },
+ "55209cc96fa9": {
+  "en": "The index in this screenshot uses CreatedDateTime. Use LogCreatedDateTime, the field <code>canLog</code> filters on in Step 2.",
+  "t": "Indeks di tangkapan layar ini memakai CreatedDateTime. Pakailah LogCreatedDateTime, kolom yang difilter oleh <code>canLog</code> di Langkah 2."
+ },
+ "58f3d02adcee": {
+  "en": "This screenshot calls the logging class <code>LogChanges</code>. The code below calls <code>DBOperTraceService</code>, from Step 2.",
+  "t": "Tangkapan layar ini menyebut kelas pencatatannya <code>LogChanges</code>. Kode di bawah memanggil <code>DBOperTraceService</code>, dari Langkah 2."
+ },
+ "5b556fae3dac": {
+  "en": "You’re dealing with an intermittent issue. Users report that a record changed unexpectedly, but nobody can reproduce it on demand, and gathering a trace has been elusive. Standard auditing tells you who changed the record and when, yet the most important detail is still missing: what code path actually performed the update.",
+  "t": "Anda sedang menghadapi masalah yang muncul sesekali. Pengguna melaporkan bahwa sebuah record berubah secara tak terduga, tetapi tidak ada yang bisa mereproduksinya sesuai permintaan, dan mengumpulkan trace-nya pun sulit. Audit standar memberi tahu Anda siapa yang mengubah record itu dan kapan, tetapi detail yang paling penting masih hilang: jalur kode mana yang sebenarnya melakukan pembaruan itu."
+ },
+ "5de0f1209f84": {
+  "en": "Option B - FastPath Audit Trail Data Changes",
+  "t": "Opsi B - FastPath Audit Trail Data Changes"
+ },
+ "661ab8a06b13": {
+  "en": "The real question is rarely who changed a record. The real question is what process changed it. An update could originate from a form, workflow, SysOperation batch, OData import, Data Entity, Power Platform integration, custom service, recurring integration or custom code. Without a stack trace, developers are often forced into lengthy reproduction efforts.",
+  "t": "Pertanyaan yang sebenarnya jarang tentang siapa yang mengubah sebuah record. Pertanyaan yang sebenarnya adalah proses apa yang mengubahnya. Sebuah pembaruan bisa berasal dari formulir, alur kerja, batch SysOperation, impor OData, Data Entity, integrasi Power Platform, layanan kustom, integrasi berulang, atau kode kustom. Tanpa stack trace, pengembang sering terpaksa melakukan upaya reproduksi yang panjang."
+ },
+ "704448691c0f": {
+  "en": "LogTableName = TableName EDT",
+  "t": "LogTableName = EDT TableName"
+ },
+ "747c88501716": {
+  "en": "Step 2 - Create DBOperTraceService",
+  "t": "Langkah 2 - Buat DBOperTraceService"
+ },
+ "82a77dfabea9": {
+  "en": "X++ class ProjStageTable_Extension in Visual Studio, with event handlers for the Deleted, Inserted and Updating events that call LogDelete, LogInsert and LogUpdate on a LogChanges object",
+  "t": "Kelas X++ ProjStageTable_Extension di Visual Studio, dengan event handler untuk peristiwa Deleted, Inserted, dan Updating yang memanggil LogDelete, LogInsert, dan LogUpdate pada objek LogChanges"
+ },
+ "85a548b3ed81": {
+  "en": "When Database Logs Aren't Enough: Building a Deep Trace Audit Framework in Dynamics 365 Finance & Operations · Blog",
+  "t": "Saat Log Basis Data Tidak Cukup: Membangun Kerangka Audit Pelacakan Mendalam di Dynamics 365 Finance & Operations · Blog"
+ },
+ "8b704b86a0e0": {
+  "en": "LogRecId = RecId EDT",
+  "t": "LogRecId = EDT RecId"
+ },
+ "8cd7ac5e7cff": {
+  "en": "Navigation: System administration &gt; Inquiries &gt; Database &gt; Database log. The standard Database Log framework records inserts, updates, deletes and key field changes. It is excellent for auditing because it captures users, timestamps and old/new values. However, it was designed as an audit feature, not as a development troubleshooting framework. When trying to determine which class, batch job, integration, workflow or service changed a record, Database Log does not provide the X++ stack trace that developers often need.",
+  "t": "Navigasi: System administration &gt; Inquiries &gt; Database &gt; Database log. Kerangka Database Log standar mencatat penyisipan, pembaruan, penghapusan, dan perubahan kolom kunci. Ini sangat bagus untuk audit karena merekam pengguna, cap waktu, dan nilai lama/baru. Namun, kerangka ini dirancang sebagai fitur audit, bukan sebagai kerangka pemecahan masalah untuk pengembangan. Ketika Anda mencoba menentukan kelas, batch job, integrasi, alur kerja, atau layanan mana yang mengubah sebuah record, Database Log tidak menyediakan stack trace X++ yang sering dibutuhkan pengembang."
+ },
+ "982e1e10186c": {
+  "en": "Recommended further Enhancements",
+  "t": "Penyempurnaan lebih lanjut yang disarankan"
+ },
+ "a82d126dfc29": {
+  "en": "Step 3 - Hook Table Events",
+  "t": "Langkah 3 - Kaitkan ke Peristiwa Tabel"
+ },
+ "af638cf218fa": {
+  "en": "Centralize all logging logic in a service class so every table implementation reuses the same framework. The service should handle insert, update and delete operations as well as throttling logic.",
+  "t": "Pusatkan semua logika pencatatan di sebuah kelas layanan supaya setiap implementasi tabel memakai ulang kerangka yang sama. Layanan itu harus menangani operasi penyisipan, pembaruan, dan penghapusan serta logika pembatasan laju (throttling)."
+ },
+ "b437924c36fb": {
+  "en": "Use DataEventHandler methods for Inserted, Updating and Deleted events. This remains extension friendly and avoids modifications to base application objects.",
+  "t": "Pakai metode DataEventHandler untuk peristiwa Inserted, Updating, dan Deleted. Cara ini tetap ramah ekstensi dan menghindari modifikasi pada objek aplikasi dasar."
+ },
+ "b8a88897a573": {
+  "en": "Option C - Build a Deep Trace Logger",
+  "t": "Opsi C - Bangun Deep Trace Logger"
+ },
+ "b8f756d3e5b1": {
+  "en": "LogCreatedDateTime &amp; LogModifiedDateTime = UtcDateTime",
+  "t": "LogCreatedDateTime &amp; LogModifiedDateTime = UtcDateTime"
+ },
+ "c7e54f277bd6": {
+  "en": "Database Log and FastPath are fantastic tools for finding who changed data. When you need to know exactly what code changed the data, add stack trace logging. Once the issue recurs, the captured execution chain typically identifies the offending customization, integration or process in minutes rather than days.",
+  "t": "Database Log dan FastPath adalah alat yang luar biasa untuk menemukan siapa yang mengubah data. Ketika Anda perlu tahu persis kode apa yang mengubah datanya, tambahkan pencatatan stack trace. Begitu masalahnya terulang, rantai eksekusi yang terekam biasanya menunjukkan kustomisasi, integrasi, atau proses yang bersalah dalam hitungan menit, bukan hari."
+ },
+ "d688c9ef2fae": {
+  "en": "LogOperationType = Custom Enum EDT for operations (Insert, Update, Delete)",
+  "t": "LogOperationType = EDT Enum kustom untuk operasi (Insert, Update, Delete)"
+ },
+ "d838706f468e": {
+  "en": "FastPath Audit Trail extends visibility into data changes and compliance reporting. It provides strong change tracking, user accountability and before/after analysis. For audit and SOX purposes it is extremely valuable. However, like most auditing products, it focuses on what changed rather than the execution context that caused the change.",
+  "t": "FastPath Audit Trail memperluas visibilitas atas perubahan data dan pelaporan kepatuhan. Alat ini menyediakan pelacakan perubahan yang kuat, akuntabilitas pengguna, dan analisis sebelum/sesudah. Untuk keperluan audit dan SOX, alat ini sangat berharga. Namun, seperti sebagian besar produk audit, fokusnya adalah apa yang berubah, bukan konteks eksekusi yang menyebabkan perubahan itu."
+ },
+ "e31af423e3c6": {
+  "en": "Finding the code path behind intermittent data modifications",
+  "t": "Menemukan jalur kode di balik perubahan data yang terjadi sesekali"
+ },
+ "e8b685271238": {
+  "en": "Fields",
+  "t": "Kolom"
+ },
+ "ed5f6ebff781": {
+  "en": "Compare the standard auditing options in Dynamics 365 Finance & Operations, then build a custom trace framework that captures before/after values and the X++ call stack.",
+  "t": "Bandingkan opsi audit standar di Dynamics 365 Finance & Operations, lalu bangun kerangka pelacakan kustom yang merekam nilai sebelum/sesudah dan call stack X++."
+ },
+ "f37effd4c393": {
+  "en": "A custom logging framework can capture record snapshots together with xSession::xppCallStack(). This effectively creates a forensic trail that points directly to the responsible code path.",
+  "t": "Kerangka pencatatan kustom bisa merekam snapshot record bersama xSession::xppCallStack(). Ini secara efektif menciptakan jejak forensik yang menunjuk langsung ke jalur kode yang bertanggung jawab."
+ },
+ "f4c9a97c5a58": {
+  "en": "Add retention policies, parameter-driven enablement, allowlists, company filters and cleanup batch jobs. For very large records consider excluding selected fields from serialization.",
+  "t": "Tambahkan kebijakan retensi, pengaktifan berbasis parameter, daftar yang diizinkan, filter perusahaan, dan batch job pembersihan. Untuk record yang sangat besar, pertimbangkan untuk mengecualikan kolom tertentu dari serialisasi."
+ },
+ "f642ee196088": {
+  "en": "Indexes",
+  "t": "Indeks"
+ },
+ "fe7e14fa2e4f": {
+  "en": "Step 1 - Create DBOperTraceLog",
+  "t": "Langkah 1 - Buat DBOperTraceLog"
+ }
+}

@@ -1,0 +1,158 @@
+{
+ "07d4023d3e30": {
+  "en": "Step 3: Keep it up to date",
+  "t": "الخطوة 3: أبقِه محدّثًا"
+ },
+ "08c4581fe32c": {
+  "en": "When a Version Tag Isn't a Version: Locking Your GitHub Actions · Blog",
+  "t": "عندما لا يكون وسم الإصدار إصدارًا: تثبيت GitHub Actions لديك · المدونة"
+ },
+ "0cac1e7e191e": {
+  "en": "This website uses the lockfile instead. At the time of writing, my other projects still use tags.",
+  "t": "أما هذا الموقع فيستخدم ملف القفل بدلًا من ذلك. ووقت كتابة هذا المقال، ما زالت مشاريعي الأخرى تستخدم الوسوم."
+ },
+ "298594d3d3b3": {
+  "en": "Compare that list with your privacy policy. If the policy doesn’t mention a site on the list, one of the two is wrong.",
+  "t": "قارن تلك القائمة بسياسة الخصوصية لديك. إذا كانت السياسة لا تذكر موقعًا في القائمة، فأحد الاثنين خاطئ."
+ },
+ "2a376695f520": {
+  "en": "<strong>It doesn’t cover everything a build downloads.</strong> A step that fetches a program with <code>curl</code> needs its own check against a known checksum.",
+  "t": "<strong>لا يغطي كل ما ينزّله البناء.</strong> الخطوة التي تجلب برنامجًا باستخدام <code>curl</code> تحتاج إلى فحصها الخاص مقابل مجموع اختباري معروف."
+ },
+ "2cafbd89e789": {
+  "en": "You need the GitHub command line tool, <code>gh</code>.",
+  "t": "تحتاج إلى أداة سطر الأوامر من GitHub، <code>gh</code>."
+ },
+ "2f28f170d4e1": {
+  "en": "Your build uses an action written by someone else. The line in your workflow says <code>@v7</code>, and you reviewed that version when you added it. This morning the same line ran different code, because somebody moved the tag. Nothing in your repository changed, so there was nothing to review.",
+  "t": "يستخدم البناء لديك action كتبه شخص آخر. يقول السطر في سير العمل <code>@v7</code>، وقد راجعت ذلك الإصدار عندما أضفته. وهذا الصباح شغّل السطر نفسه شيفرة مختلفة، لأن أحدهم نقل الوسم. لم يتغير شيء في مستودعك، فلم يكن هناك ما تراجعه."
+ },
+ "2fafd4936c13": {
+  "en": "The code in your build can change without a commit. Here is how to stop that.",
+  "t": "قد تتغير الشيفرة في البناء لديك دون أي commit. إليك كيف توقف ذلك."
+ },
+ "37c98c2bf283": {
+  "en": "This was the standard advice for years, and it is still far better than a tag. It has two weak spots. Nobody can read the number, so everyone relies on the comment being right. And if that action uses other actions inside, those can still move.",
+  "t": "كانت هذه النصيحة القياسية لسنوات، وما زالت أفضل بكثير من الوسم. ولها نقطتا ضعف. لا يستطيع أحد قراءة الرقم، فيعتمد الجميع على صحة التعليق. وإذا كان ذلك الـ action يستخدم actions أخرى بداخله، فما زال من الممكن نقل تلك."
+ },
+ "3f4b1d73c88f": {
+  "en": "If your repository can use a lockfile, choose Option C. If it can’t, choose Option B.",
+  "t": "إذا كان مستودعك يستطيع استخدام ملف قفل، فاختر الخيار ج. وإن لم يستطع، فاختر الخيار ب."
+ },
+ "435888fc3775": {
+  "en": "What locking doesn’t do",
+  "t": "ما لا يفعله القفل"
+ },
+ "5870c6a4795a": {
+  "en": "An open source Python script in my collection, <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Pin-GitHubActions\">Pin-GitHubActions</a>, looks up the commit behind each tag and writes Option B for you:",
+  "t": "سكربت Python مفتوح المصدر في مجموعتي، <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Pin-GitHubActions\">Pin-GitHubActions</a>، يبحث عن الـ commit الكامن خلف كل وسم ويكتب الخيار ب عنك:"
+ },
+ "5966a01b84b0": {
+  "en": "<strong>Run the outside contact check on every pull request.</strong> With a small rule file, it fails when a new site appears.",
+  "t": "<strong>شغّل فحص الاتصالات الخارجية في كل طلب سحب.</strong> مع ملف قواعد صغير، يفشل عندما يظهر موقع جديد."
+ },
+ "6358a099e40d": {
+  "en": "If you want an AI agent to go through this with you, I published <a href=\"https://www.agensi.io/skills/ci-supply-chain-lockdown\">CI Supply Chain Lockdown</a>. It uses Option B, commit pinning, and also checks downloaded tools and outside contacts.",
+  "t": "إذا أردت أن يمرّ وكيل ذكاء اصطناعي معك على هذا، فقد نشرت <a href=\"https://www.agensi.io/skills/ci-supply-chain-lockdown\">CI Supply Chain Lockdown</a>. يستخدم الخيار ب، أي التثبيت على commit، ويفحص أيضًا الأدوات المنزَّلة والاتصالات الخارجية."
+ },
+ "659b60c63723": {
+  "en": "<strong>Option B: Pin the commit.</strong> A full commit number can’t be moved:",
+  "t": "<strong>الخيار ب: ثبّت على الـ commit.</strong> لا يمكن نقل رقم commit كامل:"
+ },
+ "69b732092ef1": {
+  "en": "<strong>Option C: Use a lockfile.</strong> Since October 28, 2026, GitHub has a <a href=\"https://blog.github.com/changelog/2026-10-28-github-actions-workflow-lockfiles-are-generally-available/\">lockfile for workflows</a>. It records the exact commit of every action you use, including the ones they use themselves, and GitHub checks it on every run. GitHub’s own guide calls it <a href=\"https://docs.github.com/en/actions/reference/security/secure-use\">the strongest protection available</a>, ahead of commit pinning.",
+  "t": "<strong>الخيار ج: استخدم ملف قفل.</strong> منذ 28 أكتوبر 2026، لدى GitHub <a href=\"https://blog.github.com/changelog/2026-10-28-github-actions-workflow-lockfiles-are-generally-available/\">ملف قفل لسير العمل</a>. يسجل الـ commit الدقيق لكل action تستخدمه، بما فيها تلك التي يستخدمها هو نفسه، ويتحقق منه GitHub في كل تشغيل. ويصفه دليل GitHub نفسه بأنه <a href=\"https://docs.github.com/en/actions/reference/security/secure-use\">أقوى حماية متاحة</a>، متقدمًا على التثبيت على commit."
+ },
+ "6bceebba9b32": {
+  "en": "Read the whole diff before you commit. You are choosing the code that will run with access to your repository.",
+  "t": "اقرأ الـ diff كاملًا قبل الـ commit. فأنت تختار الشيفرة التي ستعمل ولديها وصول إلى مستودعك."
+ },
+ "776be1675f80": {
+  "en": "It opens a pull request for new releases and updates the lockfile with it. After you add or remove an action yourself, run <code>gh actions-lock</code> again.",
+  "t": "يفتح طلب سحب للإصدارات الجديدة ويحدّث ملف القفل معه. وبعد أن تضيف action أو تزيله بنفسك، شغّل <code>gh actions-lock</code> مرة أخرى."
+ },
+ "7dc491debaa4": {
+  "en": "This is not a theory. In March 2025, attackers moved the version tags of a popular action, <code>tj-actions/changed-files</code>, to code that <a href=\"https://socket.dev/blog/github-actions-supply-chain-attack-puts-thousands-of-projects-at-risk\">printed secrets into the build logs</a>. More than 23,000 repositories were using it at the time.",
+  "t": "ليست هذه مجرد نظرية. في مارس 2025، نقل مهاجمون وسوم إصدارات action شائع، هو <code>tj-actions/changed-files</code>، إلى شيفرة <a href=\"https://socket.dev/blog/github-actions-supply-chain-attack-puts-thousands-of-projects-at-risk\">طبعت الأسرار في سجلات البناء</a>. وكان أكثر من 23,000 مستودع يستخدمه في ذلك الوقت."
+ },
+ "878ee7eeaaf5": {
+  "en": "Locked code doesn’t fix its own bugs. Turn on Dependabot for actions in <code>.github/dependabot.yml</code>:",
+  "t": "الشيفرة المقفلة لا تصلح أخطاءها بنفسها. فعّل Dependabot للـ actions في <code>.github/dependabot.yml</code>:"
+ },
+ "8c7d9e8c6804": {
+  "en": "Step 2: Create the lockfile",
+  "t": "الخطوة 2: أنشئ ملف القفل"
+ },
+ "93409236d191": {
+  "en": "<strong>It doesn’t make the code safe.</strong> You lock whatever is there today. If it is already bad, you have locked that in.",
+  "t": "<strong>لا يجعل الشيفرة آمنة.</strong> فأنت تقفل ما هو موجود اليوم. وإذا كان سيئًا أصلًا، فقد ثبّتّ ذلك السوء."
+ },
+ "95bd63c8cfd2": {
+  "en": "<strong>Use fewer actions.</strong> Every action you replace with two lines of shell is one you no longer have to watch.",
+  "t": "<strong>استخدم actions أقل.</strong> كل action تستبدله بسطرين من shell هو واحد لم تعد مضطرًا إلى مراقبته."
+ },
+ "95c2a3bad844": {
+  "en": "This article shows how to fix the exact code your workflows run, and how to find every other outside site your project talks to.",
+  "t": "يوضح هذا المقال كيف تثبّت الشيفرة التي يشغّلها سير العمل لديك بالضبط، وكيف تعثر على كل موقع خارجي آخر يتخاطب معه مشروعك."
+ },
+ "a0a22a60d021": {
+  "en": "My fishing game is pinned this way, and its build runs the check. It reports:",
+  "t": "لعبة الصيد الخاصة بي مثبّتة بهذه الطريقة، والبناء فيها يشغّل الفحص. وهو يبلّغ:"
+ },
+ "a5c28048455b": {
+  "en": "These steps follow <a href=\"https://docs.github.com/en/actions/how-tos/secure-your-work/lock-workflow-dependencies\">GitHub’s guide</a>. This website is locked this way, and you can read <a href=\"https://github.com/Deovandski/Wizard-Deo-Solutions/blob/main/.github/workflows/actions.lock\">its lockfile</a>.",
+  "t": "تتبع هذه الخطوات <a href=\"https://docs.github.com/en/actions/how-tos/secure-your-work/lock-workflow-dependencies\">دليل GitHub</a>. وهذا الموقع مقفل بهذه الطريقة، ويمكنك قراءة <a href=\"https://github.com/Deovandski/Wizard-Deo-Solutions/blob/main/.github/workflows/actions.lock\">ملف القفل الخاص به</a>."
+ },
+ "a84529895fdb": {
+  "en": "You review the code that your team writes. The code that builds and publishes it deserves the same. Locking it takes a few minutes and turns a silent change into a pull request that someone can read.",
+  "t": "أنت تراجع الشيفرة التي يكتبها فريقك. والشيفرة التي تبنيها وتنشرها تستحق الشيء نفسه. يستغرق قفلها بضع دقائق ويحوّل تغييرًا صامتًا إلى طلب سحب يستطيع أحدهم قراءته."
+ },
+ "ac22eb6b1054": {
+  "en": "This writes <code>.github/workflows/actions.lock</code>. It also changes your workflow files to name the exact release, so <code>@v7</code> can become <code>@v7.0.1</code>. An entry looks like this in GitHub’s documentation:",
+  "t": "يكتب هذا <code>.github/workflows/actions.lock</code>. كما يغيّر ملفات سير العمل لديك لتسمية الإصدار الدقيق، فقد يصبح <code>@v7</code> هو <code>@v7.0.1</code>. ويبدو الإدخال هكذا في توثيق GitHub:"
+ },
+ "bb800b002214": {
+  "en": "Your workflows are only half of it",
+  "t": "سير العمل لديك نصف المسألة فقط"
+ },
+ "bc0a0b427b7d": {
+  "en": "Another script in the same collection, <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Find-OutboundContacts\">Find-OutboundContacts</a>, reads your source files and lists those places:",
+  "t": "سكربت آخر في المجموعة نفسها، <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Find-OutboundContacts\">Find-OutboundContacts</a>، يقرأ ملفاتك المصدرية ويسرد تلك المواضع:"
+ },
+ "bf3a42db9a73": {
+  "en": "Lock the versions you want to keep, so update old actions first. Then, in your repository:",
+  "t": "اقفل الإصدارات التي تريد الاحتفاظ بها، لذا حدّث الـ actions القديمة أولًا. ثم، في مستودعك:"
+ },
+ "c3a6aa345960": {
+  "en": "Step 1: Install the extension",
+  "t": "الخطوة 1: ثبّت الإضافة"
+ },
+ "d4952ab723b8": {
+  "en": "<strong>Option A: Trust the tag.</strong> <code>actions/checkout@v7</code> is easy to read and gets fixes by itself. It is also a pointer that its owner, or whoever takes over the owner’s account, can move at any time.",
+  "t": "<strong>الخيار أ: ثق بالوسم.</strong> <code>actions/checkout@v7</code> سهل القراءة ويحصل على الإصلاحات من تلقاء نفسه. لكنه أيضًا مؤشر يستطيع مالكه، أو من يستولي على حساب المالك، نقله في أي وقت."
+ },
+ "ddecd6c15659": {
+  "en": "<strong>Require it.</strong> GitHub has a policy that refuses to run workflows that are not in the lockfile. Start with one repository.",
+  "t": "<strong>اجعله إلزاميًا.</strong> لدى GitHub سياسة ترفض تشغيل سير العمل غير الموجود في ملف القفل. ابدأ بمستودع واحد."
+ },
+ "de8a3798c31a": {
+  "en": "If you can’t use a lockfile",
+  "t": "إذا كنت لا تستطيع استخدام ملف قفل"
+ },
+ "e237fb9d0b72": {
+  "en": "<strong>It doesn’t limit what an action may do.</strong> Give each workflow the smallest <code>permissions</code> it needs.",
+  "t": "<strong>لا يحدّ مما يجوز لـ action أن يفعله.</strong> امنح كل سير عمل أصغر <code>permissions</code> يحتاج إليها."
+ },
+ "e8ddbf2f2555": {
+  "en": "Setting up the lockfile",
+  "t": "إعداد ملف القفل"
+ },
+ "f55c59ae1c7d": {
+  "en": "For a small test page, it printed this:",
+  "t": "لصفحة اختبار صغيرة، طبع هذا:"
+ },
+ "f9ac693be808": {
+  "en": "Your website may load code from outside as well. A font, a script or a counter from another company can change just like a tag can.",
+  "t": "قد يحمّل موقعك أيضًا شيفرة من الخارج. فالخط أو السكربت أو العدّاد القادم من شركة أخرى يمكن أن يتغير تمامًا كما يتغير الوسم."
+ }
+}

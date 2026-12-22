@@ -63,7 +63,8 @@ jobs:
       - name: Look for REPO-NAME left over from the template
         shell: bash
         run: |
-          left=$(git grep -l 'REPO-NAME' -- ':!README.md' || true)
+          # The files left out here talk about the placeholder on purpose.
+          left=$(git grep -l 'REPO-NAME' -- ':!README.md' ':!CLAUDE.md' ':!.github/workflows' ':!tools/init.ts' || true)
           if [ -n "$left" ]; then
             echo "::warning::REPO-NAME is still in these files; see 'Starting a new repo' in README.md:"
             echo "$left"

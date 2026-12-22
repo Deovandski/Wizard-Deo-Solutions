@@ -23,11 +23,11 @@
 // (Saving each shared file once, #23, changed no rule, so it stays v2.)
 const VERSION = 'v2';
 const SCOPE = new URL(self.registration.scope);
-const PREFIX = `site${SCOPE.pathname}`;         // "site/REPO-NAME/": one name per site on a shared origin
+const PREFIX = `site${SCOPE.pathname}`;         // "site/Wizard-Deo-Solutions/": one name per site on a shared origin
 const CACHE = `${PREFIX}${VERSION}`;
 const HOME = SCOPE.href;
 const EXTRA = ['manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png',
-  'icons/apple-touch-icon.png', 'icon.svg'].map((p) => new URL(p, SCOPE).href);
+  'icons/apple-touch-icon.png', 'favicon.ico'].map((p) => new URL(p, SCOPE).href);
 const WAIT_MS = 4000;
 const HASHED = new URL('_astro/', SCOPE).href;  // Astro's build files: a new name whenever their content changes
 

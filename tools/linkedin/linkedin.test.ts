@@ -6,7 +6,7 @@ import path from 'node:path';
 import { test, type TestContext } from 'node:test';
 import { deflateRawSync } from 'node:zlib';
 import { publish, review, type Dirs } from '../linkedin.ts';
-import { cleanText, linkedInUrl, parseCsv, readExport, toDate } from './export.ts';
+import { cleanText, linkedInUrl, parseCsv, readExport, restoreParagraphs, toDate } from './export.ts';
 
 const SAMPLE = path.join(import.meta.dirname, 'sample');
 
@@ -51,6 +51,12 @@ test("text loses the export's marks and keeps its own quotes", () => {
   assert.equal(cleanText('One. "\n""\n"Two'), 'One.\n\nTwo');
   assert.equal(cleanText('He said "yes"\nand left'), 'He said "yes"\nand left');
   assert.equal(cleanText('Hi {hashtag|\\#|AI}'), 'Hi #AI');
+});
+
+test('two spaces are a paragraph break only when other sentences have one', () => {
+  assert.equal(restoreParagraphs('One. Two.  Three. Four.'), 'One. Two.\n\nThree. Four.');
+  assert.equal(restoreParagraphs('One.  Two.  Three.'), 'One.  Two.  Three.');
+  assert.equal(restoreParagraphs('One.\nTwo. Three.  Four.'), 'One.\nTwo. Three.  Four.');
 });
 
 test('only https links to LinkedIn are kept', () => {

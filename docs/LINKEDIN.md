@@ -39,12 +39,16 @@ This repository is public.
 - Pictures from posts aren't imported.
 - The newest comes first.
 
-## Guesses, until the first real export
-LinkedIn doesn't publish the layout of these files. It was worked out from other people's open source importers and one
-real `Shares.csv`. Each guess is marked `GUESS` in [tools/linkedin/export.ts](../tools/linkedin/export.ts):
-- the file names, and the extra id some exports add to them;
-- slashed dates have the month first (`03/14/25`);
-- `VISIBLE` is the status of a recommendation shown on your profile;
+## The two archives
+There is a **Basic** archive (`Basic_LinkedInDataExport_…zip`) and a larger one. The Basic one from 2026-12-22 had the
+recommendations but no `Shares.csv`, so posts need the larger one. Run the review step on each one as it comes.
+
+## What's still a guess
+LinkedIn doesn't publish the layout of these files. The recommendations file was checked against Deo's export from
+2026-12-22. The posts file comes from other people's open source importers and one real `Shares.csv`, and is still to be
+checked. Each guess is marked `GUESS` in [tools/linkedin/export.ts](../tools/linkedin/export.ts):
+- two spaces inside a recommendation were a paragraph break, because LinkedIn leaves the breaks out of that file;
+- some exports add an id to the file names;
 - hashtags can arrive as `{hashtag|\#|Name}`, and mentions in the same shape.
 
 A file whose columns don't match stops the import and says which columns it found.

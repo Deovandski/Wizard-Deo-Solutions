@@ -1,0 +1,24 @@
+---
+// The Bug storm minigame: the cat in the middle, bugs from every side (Deovandski, 2026-12-22, after playing it: "Both are
+// awesome! Make both available"). The game is BugStorm; the other one has a page of its own.
+import { Image } from 'astro:assets';
+import Base from '../layouts/Base.astro';
+import BugStorm from '../components/reusable/BugStorm.astro';
+import { SITE_NAME, STORAGE_KEY, url } from '../lib/site';
+import cat from '../assets/home/wizard-cat.webp';
+---
+<Base title="Bug storm" section={SITE_NAME} description="A minigame: bugs come at the server from every side, and the Wizard Deo Solutions cat stops them with his spells. Five waves, for touch, mouse or keyboard." bodyClass="page-full">
+  <div class="game">
+    <BugStorm store={STORAGE_KEY} next={{ href: url('#contact'), label: 'Let’s Talk' }} back={{ href: url(), label: 'Back to the map' }}>
+      <h1 slot="title">Bug storm</h1>
+      <Image slot="wizard" src={cat} alt="" width={520} quality={88} loading="eager" />
+    </BugStorm>
+  </div>
+</Base>
+
+<style>
+  /* Edge to edge: the bugs come in from the sides of the window, not from the page's margins. */
+  .game { margin-inline: calc(50% - 50vw); --bugstorm-accent: var(--band); --bugstorm-font: var(--display); --bugstorm-scale: var(--scale); --bugstorm-gutter: max(4vw, 16px); }
+  /* A phone on its side: the game is as tall as the window, and Play brings all of it on screen. */
+  @media (max-height: 560px) { :global(.page-full main) { height: max(320px, 100vh); height: max(320px, 100dvh); } }
+</style>

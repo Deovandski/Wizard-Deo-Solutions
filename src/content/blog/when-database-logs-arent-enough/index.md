@@ -18,8 +18,6 @@ Navigation: System administration > Inquiries > Database > Database log. The sta
 
 FastPath Audit Trail extends visibility into data changes and compliance reporting. It provides strong change tracking, user accountability and before/after analysis. For audit and SOX purposes it is extremely valuable. However, like most auditing products, it focuses on what changed rather than the execution context that caused the change.
 
-![X++ class ProjStageTable_Extension in Visual Studio, with event handlers for the Deleted, Inserted and Updating events that call LogDelete, LogInsert and LogUpdate on a LogChanges object](./event-handlers.png)
-
 ## Why Execution Context Matters
 
 The real question is rarely who changed a record. The real question is what process changed it. An update could originate from a form, workflow, SysOperation batch, OData import, Data Entity, Power Platform integration, custom service, recurring integration or custom code. Without a stack trace, developers are often forced into lengthy reproduction efforts.
@@ -35,16 +33,19 @@ Create a custom table named DBOperTraceLog. Store RecId, TableId, TableName, ope
 **Fields**
 
 - LogRecId = RecId EDT
-- LogTable = TableId EDT
+- LogTableId = TableId EDT
 - LogTableName = TableName EDT
-- LogOperationType = Custom Emun EDT for operations (Insert, Update, Delete)
-- LogDateBefore, LogDataAfter & LogStackTrace = (Memo) String Size
+- LogOperationType = Custom Enum EDT for operations (Insert, Update, Delete)
+- LogCreatedDateTime & LogModifiedDateTime = UtcDateTime
+- LogDataBefore, LogDataAfter & LogStackTrace = (Memo) String Size
 
 **Indexes**
 
-- Create Index (Allows Duplicates) for LogTableId, CreatedDateTime
+- Create Index (Allows Duplicates) for LogTableId, LogCreatedDateTime
 
 ![The DBOperTraceLog table in the Visual Studio designer: nine Log fields, and an index on LogTableId and CreatedDateTime](./table-design.png)
+
+*The index in this screenshot uses CreatedDateTime. Use LogCreatedDateTime, the field `canLog` filters on in Step 2.*
 
 ## Step 2 - Create DBOperTraceService
 
@@ -210,6 +211,10 @@ public class DBOperTraceService
 ## Step 3 - Hook Table Events
 
 Use DataEventHandler methods for Inserted, Updating and Deleted events. This remains extension friendly and avoids modifications to base application objects.
+
+![X++ class ProjStageTable_Extension in Visual Studio, with event handlers for the Deleted, Inserted and Updating events that call LogDelete, LogInsert and LogUpdate on a LogChanges object](./event-handlers.png)
+
+*This screenshot calls the logging class `LogChanges`. The code below calls `DBOperTraceService`, from Step 2.*
 
 ```xpp
 [ExtensionOf(tableStr(ProjStageTable))]

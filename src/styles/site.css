@@ -22,7 +22,7 @@
   --accent: #8eb6dc;
   --accent-2: #8eb6dc;
   --focus: #8eb6dc;
-  --band: #35d3ea; /* the band of the cat's hat: the home page and the minigame */
+  --band: #35d3ea; /* the band of the cat's hat: the home page and the minigames */
   --radius: 18px;
   --scale: 1;
   --sans: "Nunito Sans", "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
@@ -142,7 +142,7 @@ html:lang(ja) main { word-break: auto-phrase; }
   .gear { width: 32px; height: 32px; }
 }
 
-/* ---------- One-screen pages (<Base bodyClass="page-full">: the home page, the minigame) ----------
+/* ---------- One-screen pages (<Base bodyClass="page-full">: the home page, the minigames) ----------
    The header, <main> and a one-line footer fill the window exactly, so there is nothing to scroll. On phones and very
    short windows the footer comes just after the first screen. The night sky (CircuitSky) shows through. */
 .page-full { background: var(--sky-far, #030a1c); overflow-x: clip; }

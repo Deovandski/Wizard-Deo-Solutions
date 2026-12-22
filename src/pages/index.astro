@@ -16,6 +16,8 @@ import { COMPANY, SITE_DESCRIPTION, SITE_NAME, url } from '../lib/site';
 import cat from '../assets/home/wizard-cat.webp';
 import atDesk from '../assets/home/deovandski-at-his-desk.jpg';
 import stoneHands from '../assets/home/deovandski-stone-hands.jpg';
+import bugStorm from '../assets/games/bug-storm.webp';
+import bugsVsWizard from '../assets/games/bugs-vs-wizard.webp';
 
 const portraits = [
   { src: atDesk, alt: 'Deovandski smiling at his desk, with the Wizard Deo Solutions cat on both monitors' },
@@ -24,12 +26,18 @@ const portraits = [
 const posts = published(await getCollection('blog')).slice(0, 3);
 const hasLinkedIn = (await getCollection('recommendations')).length + (await getCollection('linkedinPosts')).length > 0;
 
+/** The minigames a visitor can pick from. Deovandski, 2026-12-22: "Make both available". */
+const games = [
+  { href: url('bugs-vs-wizard/'), src: bugsVsWizard, name: 'Bugs vs. Wizard', line: 'Guard five servers, lane by lane.' },
+  { href: url('bug-storm/'), src: bugStorm, name: 'Bug storm', line: 'Bugs from every side. Hold, aim and cast!' },
+];
+
 const nodes = [
   { href: '#philosophy', label: 'Our philosophy', hint: `How we work, at $${RATE}/hour` },
   ...(hasLinkedIn ? [{ href: '#linkedin', label: 'Recommendations', hint: 'From LinkedIn' }] : []),
   { href: '#ceo', label: 'CEO & Founder', hint: 'Meet Deo' },
   { href: '#blog', label: 'Blog', hint: 'The newest posts' },
-  { href: url('fix-the-slop/'), label: 'Fix the slop', hint: 'Play the minigame', play: true },
+  { href: '#games', label: 'Minigames', hint: 'Pick one and play', play: true },
   { href: '#contact', label: 'Let’s Talk', hint: 'We’ll get back ASAP!' },
 ];
 ---
@@ -83,6 +91,18 @@ const nodes = [
       <a class="btn" href={url('blog/')}>All posts</a>
     </section>
 
+    <section id="games">
+      <h2>Minigames</h2>
+      <ul class="games">
+        {games.map((g) => (
+          <li><a href={g.href}>
+            <Image src={g.src} alt="" widths={[360, 720, 1000]} sizes="(max-width: 760px) 88vw, 380px" quality={80} />
+            <b>{g.name}</b><span>{g.line}</span>
+          </a></li>
+        ))}
+      </ul>
+    </section>
+
     <section id="contact">
       <h2>Let's Talk 🧙</h2>
       <p>We’ll get back ASAP!</p>
@@ -128,6 +148,18 @@ const nodes = [
   .btn:hover { background: #fff; }
   .posts-short { list-style: none; margin: 0 0 20px; padding: 0; display: grid; gap: 18px; }
   .posts-short h3 { margin: 0 0 6px; font-size: calc(clamp(19px, 4cqi, 26px) * var(--scale)); }
+  .games { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 16px; }
+  .games a { display: grid; height: 100%; align-content: start; gap: 2px; padding-bottom: 14px; border-radius: 16px; overflow: hidden; background: #0a1f4d; box-shadow: 0 0 0 3px var(--band); color: #fff; text-decoration: none; }
+  .games a:hover { background: var(--band); color: #04202c; }
+  .games img { display: block; width: 100%; height: auto; margin-bottom: 10px; }
+  .games :is(b, span) { padding: 0 16px; }
+  .games b { font: 700 calc(clamp(20px, 4.6cqi, 28px) * var(--scale))/1.15 var(--display); }
+  @container (max-width: 540px) { /* phones: picture beside the words, so both games show at once */
+    .games a { grid-template: "p b" auto "p s" 1fr / 42% minmax(0, 1fr); padding: 0; }
+    .games img { grid-area: p; height: 100%; min-height: 116px; margin: 0; object-fit: cover; object-position: 60% 50%; }
+    .games b { grid-area: b; padding: 14px 14px 2px; }
+    .games span { grid-area: s; padding: 0 14px 12px; }
+  }
   #address { margin: 32px 0 6px; font-size: calc(20px * var(--scale)); }
   address { font-style: normal; }
   address span { display: block; }

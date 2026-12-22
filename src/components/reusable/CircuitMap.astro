@@ -17,7 +17,7 @@
  *   label  the menu's name for screen readers. Default "Sections".
  *   back   the text of the button that closes a section. Default "Back".
  *   class  extra class.
- * Slots: title (over the picture), core (the picture), default (one <section id> per "#" chip).
+ * Slots: core (the picture), title (on a plate across the picture's lower edge, so the two read as one logo), default (one <section id> per "#" chip).
  *
  * Give it a height (it fills its parent). The open section is in the address (/#about), so it can be linked to and the
  * browser's Back button closes it. A #id inside a section opens that section too. Esc closes, and focus goes back to the
@@ -38,8 +38,12 @@ const { nodes, label = 'Sections', back = 'Back', class: className } = Astro.pro
   <script is:inline>document.currentScript.parentElement.classList.add('cmap--live');</script>
   <div class="cmap__board">
     <svg class="cmap__traces" aria-hidden="true"></svg>
-    <div class="cmap__title"><slot name="title" /></div>
-    <div class="cmap__core" data-no-zoom><div class="cmap__disc"><slot name="core" /></div></div>
+    <div class="cmap__core" data-no-zoom>
+      <div class="cmap__disc">
+        <div class="cmap__pic"><slot name="core" /></div>
+        <div class="cmap__title"><slot name="title" /></div>
+      </div>
+    </div>
     <nav class="cmap__nodes" aria-label={label}>
       {nodes.map((n) => (
         <a class:list={['cmap__node', { 'cmap__node--play': n.play }]} href={n.href}>
@@ -59,18 +63,21 @@ const { nodes, label = 'Sections', back = 'Back', class: className } = Astro.pro
 
 <style>
   .cmap { --_a: var(--cmap-accent, #35d3ea); --_on: var(--cmap-on-accent, #04202c); --_t: var(--cmap-trace, #2f7fae); --_s: var(--cmap-scale, 1); position: relative; container-type: inline-size; }
-  .cmap__board { position: relative; display: grid; grid-template: "a t b" auto "c m d" minmax(0, 1fr) "e m f" auto / minmax(0, 1fr) minmax(0, 1.25fr) minmax(0, 1fr); gap: 20px 24px; min-height: 520px; }
+  .cmap__board { position: relative; display: grid; grid-template: "a m b" auto "c m d" minmax(0, 1fr) "e m f" auto / minmax(0, 1fr) minmax(0, 1.5fr) minmax(0, 1fr); gap: 20px 24px; min-height: 520px; }
   .cmap__traces { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
   .cmap__traces :global(path) { fill: none; stroke: var(--_t); stroke-width: 2.5; transition: stroke .2s; }
   .cmap__traces :global(path.is-on) { stroke: var(--_a); stroke-width: 5; }
   .cmap__traces :global(circle) { fill: #dffcff; }
-  .cmap__title { grid-area: t; position: relative; text-align: center; }
   .cmap__core { grid-area: m; position: relative; display: grid; place-items: center; container-type: size; }
-  .cmap__disc { width: min(100cqw, 100cqh); aspect-ratio: 1; border-radius: 50%; overflow: hidden; background: radial-gradient(circle at 40% 45%, #1f63b5, #0a1f4d 70%); box-shadow: 0 0 0 3px var(--_a); }
-  .cmap__disc :global(img) { display: block; width: 86%; height: auto; margin: 9% auto 0; }
+  /* The picture and the title are one logo: the disc sits in the exact middle, and the plate starts at
+     its lower quarter and grows down, so a longer title never covers the picture. --_hang is the room kept for it. */
+  .cmap__disc { --_hang: 26px; position: relative; width: min(94cqw, 100cqh - 2 * var(--_hang)); aspect-ratio: 1; }
+  .cmap__title { position: absolute; top: 75%; left: 50%; transform: translateX(-50%); box-sizing: border-box; width: max-content; max-width: 100cqw; padding: 12px 24px 14px; border-radius: 20px; background: var(--cmap-chip, #0a1f4d); box-shadow: 0 0 0 3px var(--_a), 0 10px 30px #0008; text-align: center; }
+  .cmap__pic { height: 100%; border-radius: 50%; overflow: hidden; background: radial-gradient(circle at 40% 45%, #1f63b5, #0a1f4d 70%); box-shadow: 0 0 0 3px var(--_a); }
+  .cmap__pic :global(img) { display: block; width: 84%; height: auto; margin: 4% auto 0; }
 
   .cmap__nodes { display: contents; }
-  .cmap__node { position: relative; place-self: center; display: grid; gap: 2px; max-width: 100%; padding: 14px 20px; border-radius: 14px; background: var(--cmap-chip, #0a1f4d); box-shadow: 0 0 0 2px var(--_t); color: #fff; text-decoration: none; overflow-wrap: break-word; transition: background .2s, box-shadow .2s, color .2s; }
+  .cmap__node { position: relative; place-self: center; box-sizing: border-box; display: grid; gap: 2px; width: min(100%, calc(17.5em * var(--_s))); padding: 14px 20px; border-radius: 14px; background: var(--cmap-chip, #0a1f4d); box-shadow: 0 0 0 2px var(--_t); color: #fff; text-decoration: none; overflow-wrap: break-word; transition: background .2s, box-shadow .2s, color .2s; }
   .cmap__node b { font-family: var(--cmap-font, inherit); font-weight: 700; font-size: calc(clamp(19px, 2.1cqi, 28px) * var(--_s)); line-height: 1.1; }
   .cmap__node span { color: var(--cmap-muted, #c3d3e8); font-size: calc(15px * var(--_s)); line-height: 1.3; transition: color .2s; }
   .cmap__node:nth-child(1) { grid-area: a; } .cmap__node:nth-child(2) { grid-area: b; } .cmap__node:nth-child(3) { grid-area: c; }
@@ -101,10 +108,10 @@ const { nodes, label = 'Sections', back = 'Back', class: className } = Astro.pro
   .cmap--live .cmap__body > :global(section.is-open) { display: block; }
   .cmap--live .cmap__body :global([id]) { scroll-margin-top: 100vh; } /* a link to a section doesn't move the page */
   .cmap--open .cmap__panel { display: grid; grid-template-rows: auto minmax(0, 1fr); animation: cmap-in .42s cubic-bezier(.2, .9, .2, 1); }
-  .cmap--open .cmap__board { margin-inline-end: 58%; gap: 12px; grid-template: "a t b" auto "c m d" minmax(0, 1fr) "e m f" auto / auto minmax(0, 1fr) auto; grid-template-areas: "a . b" "c m d" "e . f"; }
-  .cmap--open .cmap__title { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
-  .cmap--open .cmap__disc { max-width: 220px; }
-  .cmap--open .cmap__node { padding: 11px 13px; max-width: 11em; }
+  .cmap--open .cmap__board { margin-inline-end: 58%; gap: 12px; grid-template: "a . b" auto "c m d" minmax(0, 1fr) "e . f" auto / auto minmax(0, 1fr) auto; }
+  .cmap--open .cmap__title { width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); }
+  .cmap--open .cmap__disc { --_hang: 0px; max-width: 220px; }
+  .cmap--open .cmap__node { padding: 11px 13px; width: auto; max-width: 11em; }
   .cmap--open .cmap__node b { font-size: calc(17px * var(--_s)); }
   .cmap--open .cmap__node span { display: none; }
   @keyframes cmap-in { from { opacity: 0; transform: translateX(60px); } }
@@ -112,8 +119,10 @@ const { nodes, label = 'Sections', back = 'Back', class: className } = Astro.pro
   @keyframes cmap-in-rtl { from { opacity: 0; transform: translateX(-60px); } }
 
   @media (max-width: 700px), (max-width: 1000px) and (orientation: portrait) {
-    .cmap__board { grid-template: "t t" auto "a b" auto "m m" minmax(120px, 1fr) "c d" auto "e f" auto / 1fr 1fr; gap: 16px 14px; padding-bottom: 6px; }
-    .cmap__node { padding: 11px 13px; }
+    .cmap__board { grid-template: "a b" auto "m m" minmax(200px, 1fr) "c d" auto "e f" auto / 1fr 1fr; gap: 14px; padding-bottom: 6px; }
+    .cmap__node { place-self: stretch; align-content: center; width: auto; padding: 11px 13px; }
+    .cmap__disc { --_hang: 42px; width: min(58cqw, 100cqh - 2 * var(--_hang)); margin-bottom: var(--_hang); }
+    .cmap__title { top: 73%; padding: 9px 16px 11px; border-radius: 16px; }
     .cmap__node b { font-size: min(calc(clamp(16.5px, 4.9cqi, 28px) * var(--_s)), 5.7cqi); }
     .cmap__node span { font-size: calc(13.5px * var(--_s)); }
     .cmap__node:nth-child(n) { margin-block: 0; }
@@ -122,8 +131,8 @@ const { nodes, label = 'Sections', back = 'Back', class: className } = Astro.pro
     .cmap--live .cmap__panel { width: 100%; top: 212px; }
     .cmap--open .cmap__board { height: 200px; margin: 0; gap: 8px; padding: 0; grid-template: "a . b" auto "c m d" 1fr "e . f" auto / auto minmax(0, 1fr) auto; }
     .cmap--open .cmap__core { grid-area: 1 / 2 / 4 / 3; }
-    .cmap--open .cmap__disc { max-width: 104px; }
-    .cmap--open .cmap__node { padding: 8px 10px; min-height: 44px; align-content: center; max-width: 9.5em; }
+    .cmap--open .cmap__disc { width: min(100cqw, 100cqh); max-width: 104px; margin: 0; }
+    .cmap--open .cmap__node { place-self: center; padding: 8px 10px; min-height: 44px; align-content: center; max-width: 9.5em; }
     .cmap--open .cmap__node b { font-size: min(calc(14px * var(--_s)), 4.3cqi); }
   }
   @media (prefers-reduced-motion: reduce) {

@@ -38,7 +38,7 @@ const nodes = [
   <div class="home">
   <CircuitMap nodes={nodes}>
     <h1 slot="title">{HEADLINE}</h1>
-    <Image slot="core" src={cat} alt="" widths={[260, 520, 813]} sizes="(max-width: 760px) 200px, 340px" quality={85} loading="eager" />
+    <Image slot="core" class="cat" src={cat} alt="" widths={[260, 520, 813]} sizes="(max-width: 760px) 200px, 340px" quality={85} loading="eager" />
 
     <section id="philosophy">
       <h2>Our philosophy</h2>
@@ -103,7 +103,8 @@ const nodes = [
     --accent: var(--band); --share-accent: #fff; --rule: #ffffff66; --ink-soft: #dbe7f7;
     --hour-cost-accent: var(--band); --hour-cost-font: var(--display);
   }
-  h1 { margin: 0 auto; max-width: 17em; color: #fff; font-size: calc(clamp(22px, min(2.5vw, 4vh), 38px) * var(--scale)); text-wrap: balance; }
+  h1 { margin: 0 auto; max-width: 12.6em; color: #fff; font-size: min(calc(clamp(20px, max(min(2.5vw, 4vh), min(5.2vw, 3vh)), 36px) * var(--scale)), 40px); text-wrap: balance; }
+  .cat { position: relative; left: 1.8%; } /* the staff on his other side pulls his face off the middle */
   h2 { margin: 0 0 14px; color: #fff; font-size: calc(clamp(32px, 7cqi, 54px) * var(--scale)); line-height: 1.05; }
   h3 { color: #fff; }
   p { margin: 0 0 12px; max-width: 42rem; }

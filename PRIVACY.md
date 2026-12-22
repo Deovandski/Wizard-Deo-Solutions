@@ -6,7 +6,7 @@ The website at https://deovandski.github.io/Wizard-Deo-Solutions/ has no cookies
 
 The Settings menu (the gear, top right) saves your Language and Text size choices in your browser's local storage, under the key `Wizard-Deo-Solutions-site`, so they are remembered next time. They never leave your device; clearing the site's data removes them.
 
-**Fix the slop.** The minigame saves your best time in the same place (`slopBest`). It never leaves your device either.
+**Minigames.** Bugs vs. Wizard and Bug storm remember in the same place if you muted the sound (`gameSound`). Bug storm also saves your best score (`bugStormBest`). These never leave your device either. If you played Fix the slop, the minigame they replaced, your best time (`slopBest`) stays there until you clear the site's data.
 
 **Contact form and invoices.** These are on [Squarespace](https://www.squarespace.com/privacy), a separate service with its own privacy policy. This website only links to the form.
 

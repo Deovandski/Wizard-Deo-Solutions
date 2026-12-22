@@ -1,6 +1,5 @@
-// The words of the home page that are used in more than one place: the circuit map (src/pages/index.astro) and the
-// Fix the slop minigame (src/pages/fix-the-slop.astro), which shows them as the repaired page. They are Deovandski's,
-// from the Squarespace site: change them only when he asks.
+// The words of the home page (src/pages/index.astro). They are Deovandski's, from the Squarespace site: change them only
+// when he asks.
 
 export const HEADLINE = 'Vibeslop fixer! From F&O to PHP and React.js, Deo is here to make it happen!🧙';
 

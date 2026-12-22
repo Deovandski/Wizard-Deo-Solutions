@@ -1,8 +1,7 @@
 # Recommendations and posts from LinkedIn
 
 A LinkedIn data export goes in, and the home page gets two sections: **Recommendations** and **From LinkedIn**. Both open from
-the Recommendations chip on the home page's map. The newest recommendation's shortest sentence is also on a card in the
-Fix the slop minigame. Nothing shows until Deo picks it. A section with nothing picked isn't on the page at all.
+the Recommendations chip on the home page's map. Nothing shows until Deo picks it. A section with nothing picked isn't on the page at all.
 
 ## Steps
 1. **Ask LinkedIn for the export.** Me › Settings & Privacy › Data privacy › Get a copy of your data, then the larger

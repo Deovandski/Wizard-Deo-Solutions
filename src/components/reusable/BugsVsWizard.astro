@@ -1,0 +1,282 @@
+---
+/**
+ * BugsVsWizard: a lane defense minigame. Software bugs march down the lanes of a circuit board to five servers, and the
+ * wizard cat throws spells at them. Bugs you squash earn guardrails to put on the lanes. Five short waves, the last with
+ * a boss; about three minutes. New here (no game in Deovandski's other repos works like it).
+ *
+ *   <BugsVsWizard cat={src} store="My-Site" next={{ href: '/#contact', label: 'Contact us' }} back={{ href: '/', label: 'Back' }}
+ *     links={{ wall: '/blog/build-checks/' }}>
+ *     <h1 slot="title">Bugs vs. Wizard</h1>
+ *   </BugsVsWizard>
+ *
+ * Props:
+ *   cat    the address of the wizard's picture: clear background, about 640px wide, its staff on the left with the tip
+ *          about 8% in and 51% down (staff() in bugs-vs-wizard/game.ts).
+ *   store  a localStorage key holding a JSON object; `gameSound: "off"` is kept in it when sound is muted. Leave it out
+ *          and nothing is saved.
+ *   links  where each guardrail leads on the winning screen: { wall, test, rule, trace, sign }, all optional.
+ *   next, back  links at the end: { href, label }. `next` is the big button.
+ *   class  extra class.
+ * Slot: title (the page's or section's heading).
+ *
+ * Give it a height (it fills its parent, at least 320px). On a wide box the lanes run sideways, on a tall one downwards.
+ * The game's code (bugs-vs-wizard/) is only downloaded once it is on screen. It stops when it isn't, and pauses itself.
+ * Mouse, touch and keyboard: press the bugs (or hold); drag a guardrail onto a lane, or press it and then a tile. Keys:
+ * arrows aim, Space casts, 1 to 5 pick a guardrail, Enter puts it down, P pauses. Sound starts with the first press and has a button.
+ * Reduced motion: the title stands still, and there is no shaking, blinking or trails. All its words are in the markup,
+ * so they get translated. The bugs, guardrails and servers are drawn in code.
+ * Theming (all with fallbacks): --bvw-accent (#35d3ea), --bvw-on-accent (#04122f), --bvw-panel (#0b1f4e), --bvw-line
+ * (#2b6fa8), --bvw-danger (#ff4b4b), --bvw-font (headings), --bvw-scale (1).
+ */
+type Rail = 'wall' | 'test' | 'rule' | 'trace' | 'sign';
+interface Link { href: string; label: string }
+interface Props { cat: string; store?: string; links?: Partial<Record<Rail, string>>; next?: Link; back?: Link; class?: string }
+const { cat, store, links = {}, next, back, class: className } = Astro.props;
+
+// In the order they are unlocked. game.ts has their strength.
+const RAILS: { k: Rail; name: string; say: string }[] = [
+  { k: 'wall', name: 'Build check', say: 'Blocks one lane.' },
+  { k: 'test', name: 'Tests', say: 'Shoots down its lane.' },
+  { k: 'rule', name: 'AI rules', say: 'Zaps everything nearby.' },
+  { k: 'trace', name: 'Trace log', say: 'Slows bugs. Shows hidden ones.' },
+  { k: 'sign', name: 'Human sign‑off', say: 'Clears a whole lane, once.' },
+];
+const BUGS = [
+  { k: 'typo', name: 'Typo', trick: 'Small, but they never stop.' },
+  { k: 'null', name: 'Null pointer', trick: 'Fast. Flies over walls.' },
+  { k: 'leak', name: 'Memory leak', trick: 'Grows until you stop it.' },
+  { k: 'ghost', name: 'Heisenbug', trick: 'Vanishes when you look.' },
+  { k: 'merge', name: 'Merge conflict', trick: 'Splits in two.' },
+  { k: 'boss', name: 'Vibe slop', trick: 'The big one. Three lanes wide.' },
+];
+const how = RAILS.filter((r) => links[r.k]);
+---
+<div class:list={['bvw', className]} data-store={store} data-cat={cat}>
+  <div class="bvw__stage">
+    <canvas class="bvw__cv" tabindex="0" role="application" aria-label="Game board. Arrow keys aim, Space casts a spell, 1 to 5 pick a guardrail, Enter puts it down, P pauses."></canvas>
+    <div class="bvw__top">
+      <div class="bvw__name"><slot name="title" /></div>
+      <div class="bvw__waves" role="img" aria-label="Wave 1 of 5"><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="bvw__btns">
+        <button type="button" class="bvw__sound" aria-label="Sound" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="bvw__horn" d="M4 9v6h4l5 4V5L8 9z"></path><path class="bvw__on" d="M16.500 8.500q3 3.500 0 7M18.500 6q5.500 6 0 12"></path><path class="bvw__off" d="M16.500 9.500l5 5M21.500 9.500l-5 5"></path></svg></button>
+        <button type="button" class="bvw__pause" aria-label="Pause" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M16 5v14"></path></svg></button>
+      </div>
+    </div>
+    <div class="bvw__cat"><p class="bvw__say" aria-live="polite" hidden></p></div>
+    <div class="bvw__board"></div>
+    <div class="bvw__meet" aria-live="polite" hidden><canvas width="260" height="220" aria-hidden="true"></canvas><p><b></b><span></span></p></div>
+    <div class="bvw__tray">
+      <div class="bvw__meter">
+        <span class="bvw__pips" aria-hidden="true">{Array.from({ length: 10 }, (_, i) => <i hidden={i > 4}></i>)}</span>
+        <span class="bvw__tokens" hidden><b data-n="tokens" translate="no">1</b> to place</span>
+      </div>
+      <div class="bvw__rails" role="group" aria-label="Guardrails">
+        {RAILS.map((r) => (
+          <button type="button" class="bvw__rail" data-k={r.k} data-state="locked" aria-pressed="false" disabled>
+            <canvas width="116" height="128" aria-hidden="true"></canvas><span>{r.name}</span>
+          </button>
+        ))}
+      </div>
+    </div>
+
+    <div class="bvw__screen" data-screen="title">
+      <p class="bvw__big">Bugs vs. Wizard</p>
+      <p>Tap the bugs. Save the servers.</p>
+      <button type="button" class="bvw__go" data-do="play" hidden>Play</button>
+      <noscript><p>The game needs JavaScript.</p></noscript>
+    </div>
+    <div class="bvw__screen" data-screen="pause" hidden>
+      <p class="bvw__big">Paused</p>
+      <button type="button" class="bvw__go" data-do="resume">Keep going</button>
+      <button type="button" class="bvw__alt" data-do="play">Start over</button>
+    </div>
+    <div class="bvw__screen bvw__screen--end" data-screen="lost" hidden>
+      <p class="bvw__big">Server down!</p>
+      <p>Wave <span data-n="wave" translate="no">1</span> of 5. Bugs squashed: <span data-n="kills" translate="no">0</span>.</p>
+      <div class="bvw__row">
+        <button type="button" class="bvw__go" data-do="retry">Restore the backup</button>
+        <button type="button" class="bvw__alt" data-do="play">Start over</button>
+      </div>
+      {back && <a class="bvw__back" href={back.href}>{back.label}</a>}
+    </div>
+    <div class="bvw__screen bvw__screen--end" data-screen="won" hidden>
+      <p class="bvw__big">Servers saved!</p>
+      <div class="bvw__servers" aria-hidden="true">{Array.from({ length: 5 }, () => <canvas width="104" height="132"></canvas>)}</div>
+      <p data-safe="all">Bugs squashed: <span data-n="kills" translate="no">0</span>. Not one got in.</p>
+      <p data-safe="some" hidden>Bugs squashed: <span data-n="kills" translate="no">0</span>. Servers untouched: <span data-n="safe" translate="no">0</span> of 5.</p>
+      <div class="bvw__row">
+        {next && <a class="bvw__go" href={next.href}>{next.label}</a>}
+        <button type="button" class="bvw__alt" data-do="play">Play again</button>
+      </div>
+      {how.length > 0 && <p>Your guardrails are real. Tap one to see how it works.</p>}
+      {how.length > 0 && (
+        <div class="bvw__how">
+          {how.map((r) => <a href={links[r.k]}><canvas width="116" height="128" data-k={r.k} aria-hidden="true"></canvas><span>{r.name}</span></a>)}
+        </div>
+      )}
+      {back && <a class="bvw__back" href={back.href}>{back.label}</a>}
+    </div>
+  </div>
+
+  <!-- What the cat says, and the bugs' names. game.ts reads them, so they are translated with the page. -->
+  <div hidden data-llms-skip>
+    <span data-w="tap">Tap the bugs!</span>
+    <span data-w="drag">Drag the wall onto a lane!</span>
+    <span data-w="nice">Nice! Keep zapping.</span>
+    <span data-w="ready">Guardrail ready!</span>
+    <span data-w="more">Zap more bugs first!</span>
+    <span data-w="taken">That tile is taken.</span>
+    <span data-w="new">New: {'{name}'}!</span>
+    <span data-w="backup">Backup used!</span>
+    <span data-w="retry">Backup restored. Again!</span>
+    <span data-w="won">Not on my watch!</span>
+    <span data-w="lost">We have a backup!</span>
+    <span data-w="wave">Wave {'{n}'} of 5</span>
+    {RAILS.map((r) => <span data-rail-say={r.k}>{r.say}</span>)}
+    {BUGS.map((b) => <div data-bug={b.k}><b>{b.name}</b><span>{b.trick}</span></div>)}
+  </div>
+</div>
+
+<style>
+  .bvw { --_a: var(--bvw-accent, #35d3ea); --_on: var(--bvw-on-accent, #04122f); --_p: var(--bvw-panel, #0b1f4e); --_l: var(--bvw-line, #2b6fa8); --_s: var(--bvw-scale, 1); --_f: var(--bvw-font, inherit); position: relative; height: 100%; min-height: 320px; container: bvw / size; color: #fff; line-height: 1.4; }
+  .bvw [hidden] { display: none !important; }
+  .bvw p { margin: 0; }
+  /* The board isn't mirrored right to left (the cat, the lanes and the drawing belong together); the words are. */
+  .bvw__stage { position: relative; height: 100%; direction: ltr; display: grid; grid-template: "h h" 48px "c b" minmax(0, 1fr) "c t" auto / 27% minmax(0, 1fr); user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
+  .bvw:dir(rtl) :is(.bvw__say, .bvw__meet p, .bvw__screen) { direction: rtl; }
+  .bvw__say, .bvw__meet :is(b, span) { unicode-bidi: plaintext; } /* words that aren't translated yet keep their own direction */
+  .bvw__cv { position: absolute; inset: 0; width: 100%; height: 100%; touch-action: none; }
+  .bvw__cv:focus-visible { outline: 0; } /* the aim on the board shows where the keyboard is */
+  .bvw__top, .bvw__cat, .bvw__board, .bvw__tray, .bvw__meet, .bvw__screen { position: relative; z-index: 1; }
+  .bvw__cat, .bvw__board, .bvw__meet, .bvw__top { pointer-events: none; }
+  .bvw :is(button, a) { font: inherit; color: inherit; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+  .bvw :is(button, a):focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+
+  .bvw__top { grid-area: h; display: flex; align-items: center; gap: 12px; }
+  .bvw__name { flex: 1; unicode-bidi: plaintext; }
+  .bvw__name > :global(:is(h1, h2)) { margin: 0; }
+  .bvw__waves { display: flex; gap: 7px; }
+  .bvw__waves i { width: 30px; height: 9px; border-radius: 9px; background: #ffffff2e; transition: background .3s; }
+  .bvw__waves [data-state="done"] { background: var(--_a); }
+  .bvw__waves [data-state="now"] { background: var(--bvw-danger, #ff4b4b); }
+  .bvw__btns { flex: 1; display: flex; justify-content: flex-end; }
+  .bvw__btns button { pointer-events: auto; width: 44px; height: 44px; padding: 10px; border: 0; border-radius: 50%; background: none; }
+  .bvw__btns button:hover { background: #ffffff1f; }
+  .bvw__btns svg { display: block; width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+  .bvw__horn { fill: currentColor; }
+  .bvw__sound[aria-pressed="true"] .bvw__off, .bvw__sound[aria-pressed="false"] .bvw__on { display: none; }
+
+  .bvw__cat { grid-area: c; }
+  .bvw__say { position: absolute; bottom: calc(var(--_cat, 60%) + 8px); left: 0; width: max-content; max-width: 94%; padding: 10px 15px; border-radius: 16px; background: #fff; color: #0a1a3e; font: 700 calc(clamp(16px, 1.8cqw, 23px) * var(--_s))/1.15 var(--_f); }
+  .bvw__say::after { content: ""; position: absolute; left: 58%; top: 100%; border: 9px solid transparent; border-top: 12px solid #fff; border-bottom: 0; }
+  .bvw__board { grid-area: b; margin: 4px 8px 8px 0; }
+
+  .bvw__tray { grid-area: t; display: grid; gap: 7px; margin-right: 8px; }
+  .bvw__meter { display: flex; align-items: center; gap: 10px; min-height: 22px; padding-left: 2px; }
+  .bvw__pips { display: flex; gap: 7px; }
+  .bvw__pips i { width: 17px; height: 17px; transform: rotate(45deg) scale(.82); border: 2px solid var(--_l); border-radius: 3px; background: #071536; }
+  .bvw__pips .is-on { background: var(--_a); border-color: #c8f7ff; }
+  .bvw__tokens { color: var(--_a); font: 700 calc(17px * var(--_s))/1 var(--_f); unicode-bidi: plaintext; }
+  .bvw__rails { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 9px; }
+  .bvw__rail { display: flex; align-items: center; justify-content: center; gap: 6px; min-height: 74px; padding: 3px 8px; border: 2px solid var(--_l); border-radius: 14px; background: var(--_p); touch-action: none; transition: transform .12s; }
+  .bvw .bvw__rail { font: 700 min(calc(17px * var(--_s)), 2.1cqw)/1.05 var(--_f); }
+  .bvw__rail canvas { flex: none; width: 56px; height: 62px; }
+  .bvw__rail :is(canvas, span) { pointer-events: none; }
+  .bvw__rail span { overflow-wrap: anywhere; unicode-bidi: plaintext; }
+  .bvw__rail[data-state="locked"] { border-style: dashed; border-color: #2b6fa866; background: #0b1f4e55; cursor: default; }
+  .bvw__rail[data-state="locked"] > * { visibility: hidden; }
+  .bvw__rail[data-state="waiting"] > * { opacity: .5; }
+  .bvw__rail[data-state="ready"] { border-color: var(--_a); background: #10337a; }
+  .bvw__rail[data-state="ready"]:hover { transform: translateY(-3px); }
+  .bvw .bvw__rail[data-state="picked"] { border-color: #fff; background: #fff; color: #0a1a3e; }
+  .bvw__rail.is-hint { animation: bvw-hint 1s infinite alternate; }
+  @keyframes bvw-hint { to { box-shadow: 0 0 0 6px #35d3ea66; transform: translateY(-5px); } }
+
+  .bvw__meet { grid-area: b; place-self: center; display: flex; align-items: center; gap: 6px; max-width: 94%; padding: 8px 26px 8px 10px; border-radius: 22px; background: #fff; color: #1c0710; box-shadow: 0 12px 0 #00000040; animation: bvw-drop .35s cubic-bezier(.2, 1.5, .5, 1); }
+  .bvw__meet canvas { flex: none; width: 130px; height: 110px; }
+  .bvw__meet b { display: block; color: #c3142b; font: 700 calc(clamp(24px, 3.2cqw, 34px) * var(--_s))/1.05 var(--_f); }
+  .bvw__meet span { font-size: calc(17px * var(--_s)); }
+  @keyframes bvw-drop { from { transform: translateY(-40px) scale(.7); opacity: 0; } }
+
+  .bvw__screen { grid-area: b / b / t / t; z-index: 2; display: grid; align-content: safe center; justify-items: center; gap: 12px; overflow: auto; margin: 4px 8px 0 0; padding: 14px; border-radius: 20px; text-align: center; font-size: calc(clamp(17px, 1.7cqw, 20px) * var(--_s)); background: radial-gradient(closest-side, #030a1cf2 40%, #030a1cbb 75%, #030a1c55); }
+  .bvw__screen[data-screen="title"] { background: radial-gradient(closest-side, #030a1ce0 25%, #030a1c00); text-shadow: 0 2px 6px #030a1c; }
+  .bvw__screen--end { background: #030a1cf2; }
+  .bvw__screen > p { color: #c3d3e8; text-wrap: balance; }
+  .bvw__screen .bvw__big { color: #fff; font: 700 calc(clamp(34px, 5cqw, 58px) * var(--_s))/1.02 var(--_f); }
+  .bvw__screen[data-screen="title"] .bvw__big { font-size: calc(clamp(38px, 6.4cqw, 76px) * var(--_s)); }
+  .bvw .bvw__go { display: inline-block; padding: 14px 34px; border: 0; border-radius: 99px; background: var(--_a); color: var(--_on); box-shadow: 0 6px 0 #14809a; font: 700 calc(24px * var(--_s))/1.05 var(--_f); text-decoration: none; text-shadow: none; }
+  .bvw__go:hover { filter: brightness(1.12); }
+  .bvw__go:active { transform: translateY(4px); box-shadow: 0 2px 0 #14809a; }
+  .bvw .bvw__alt { padding: 13px 24px; border: 2px solid var(--_l); border-radius: 99px; background: var(--_p); font: 700 calc(19px * var(--_s))/1.05 var(--_f); }
+  .bvw__alt:hover { border-color: var(--_a); }
+  .bvw__row { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 14px; }
+  .bvw__servers { display: flex; gap: 10px; }
+  .bvw__servers canvas { width: 52px; height: 66px; }
+  .bvw__how { display: grid; grid-template-columns: repeat(5, minmax(0, 104px)); justify-content: center; width: 100%; gap: 4px; }
+  .bvw .bvw__how a { padding: 6px 2px; border-radius: 12px; font: 700 calc(16px * var(--_s))/1.05 var(--_f); text-decoration: none; overflow-wrap: anywhere; }
+  .bvw__how a:hover { background: #ffffff1f; }
+  .bvw__how canvas { display: block; margin: auto; width: 58px; height: 64px; }
+  .bvw__back { padding: 6px; }
+
+  /* A narrow window: the names go under the pictures. */
+  @container bvw (max-width: 900px) {
+    .bvw__rail { flex-direction: column; justify-content: flex-start; gap: 0; min-height: 84px; padding: 2px; text-align: center; }
+    .bvw .bvw__rail { font-size: min(calc(14px * var(--_s)), 3.9cqw); }
+    .bvw__rail canvas { width: 46px; height: 50px; }
+  }
+  /* A phone on its side. */
+  @container bvw (max-height: 520px) and (min-aspect-ratio: 9/10) {
+    .bvw__stage { grid-template-rows: 44px minmax(0, 1fr) auto; }
+    .bvw__tray { grid-template-columns: auto minmax(0, 1fr); align-items: center; }
+    .bvw__meter { flex-direction: column; gap: 5px; }
+    .bvw__pips { flex-wrap: wrap; width: 75px; gap: 3px; }
+    .bvw__pips i { width: 12px; height: 12px; }
+    .bvw__rails { gap: 6px; }
+    .bvw__rail { flex-direction: row; justify-content: center; min-height: 50px; }
+    .bvw .bvw__rail { font-size: 13px; }
+    .bvw__rail canvas { width: 27px; height: 30px; }
+    .bvw__screen { gap: 7px; padding: 6px; }
+    .bvw__screen .bvw__big, .bvw__screen[data-screen="title"] .bvw__big { font-size: 34px; }
+    .bvw .bvw__go { padding: 11px 26px; font-size: 20px; }
+    .bvw .bvw__alt { padding: 10px 20px; font-size: 17px; }
+    .bvw__servers canvas { width: 32px; height: 41px; }
+    .bvw__how canvas { width: 36px; height: 40px; }
+    .bvw .bvw__how a { padding: 2px; font-size: 14px; }
+    .bvw__say { padding: 7px 11px; font-size: 15px; }
+  }
+  /* A tall box, like a phone: the bugs come down, the cat stands under the servers. game.ts turns the board at the same
+     shape (`tall` in layout()): change both. */
+  @container bvw (max-aspect-ratio: 9/10) {
+    .bvw__stage { grid-template: "h" 44px "b" minmax(0, 1fr) "c" clamp(84px, 15cqh, 124px) "t" auto / minmax(0, 1fr); }
+    .bvw__top { padding: 0 4px 0 14px; }
+    .bvw__btns { flex: none; }
+    .bvw__waves i { width: 16px; }
+    .bvw__board { margin: 0 12px 2px; }
+    .bvw__say { top: 24%; bottom: auto; left: 132px; max-width: calc(100% - 144px); font-size: calc(18px * var(--_s)); }
+    .bvw__say::after { left: auto; right: 100%; top: calc(50% - 8px); border: 8px solid transparent; border-right: 12px solid #fff; border-left: 0; }
+    .bvw__tray { margin: 0; padding: 7px 10px 9px; border-top: 3px solid var(--_l); background: #06143a; }
+    .bvw__meter { justify-content: center; }
+    .bvw__rails { gap: 6px; }
+    .bvw__screen { grid-area: b / b / c / c; margin: 0; padding: 10px; border-radius: 0; }
+    .bvw__screen--end { grid-area: b / b / t / t; }
+    .bvw__meet { padding-right: 18px; }
+    .bvw__how { gap: 0; }
+    .bvw .bvw__how a { padding: 6px 1px; font-size: min(calc(14px * var(--_s)), 3.9cqw); }
+    .bvw__how canvas { width: 48px; height: 53px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .bvw *, .bvw *::after { animation: none !important; transition: none !important; }
+  }
+</style>
+
+<script>
+  // The game itself is only downloaded once it is on screen.
+  document.querySelectorAll<HTMLElement>('.bvw').forEach((root) => {
+    const seen = new IntersectionObserver((entries) => {
+      if (!entries.some((e) => e.isIntersecting)) return;
+      seen.disconnect();
+      void import('./bugs-vs-wizard/game.ts').then((m) => m.mount(root));
+    });
+    seen.observe(root);
+  });
+</script>

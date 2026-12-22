@@ -10,7 +10,7 @@ It is being moved here from Squarespace. The **contact form** and **invoicing** 
 
 - Astro and TypeScript, published on GitHub Pages. The reasons are in [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
 - The home page is `src/pages/index.astro`: one screen, a circuit map whose chips open each part. Its words are in that file and in `src/lib/home.ts`.
-- **Fix the slop** (`src/pages/fix-the-slop.astro`) is a minigame: an AI broke the page, and you fix it.
+- **Minigames** on the home page offers two games: **Bugs vs. Wizard** (`src/pages/bugs-vs-wizard.astro`), where you guard five servers lane by lane, and **Bug storm** (`src/pages/bug-storm.astro`), where bugs come from every side. They replaced Fix the slop, and its address leads to them.
 - The company's address, email and links are in `COMPANY` in `src/lib/site.ts`.
 - Blog posts are Markdown files in `src/content/blog/`.
 - The site is set up for 15 languages. Everything is translated except the blog posts, which are in English, and the recommendations, which stay as their authors wrote them ([CLAUDE.md](CLAUDE.md), "Translations").

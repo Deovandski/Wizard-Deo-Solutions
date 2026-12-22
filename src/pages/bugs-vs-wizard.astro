@@ -1,0 +1,45 @@
+---
+// The Bugs vs. Wizard minigame (Deovandski picked it from a prototype, 2026-12-22). Opened from Minigames on the circuit
+// map. The game is in BugsVsWizard; this page gives it the cat, the links and the site's colours.
+import { getEntry } from 'astro:content';
+import { getImage } from 'astro:assets';
+import Base from '../layouts/Base.astro';
+import BugsVsWizard from '../components/reusable/BugsVsWizard.astro';
+import CircuitSky from '../components/reusable/CircuitSky.astro';
+import { SITE_NAME, STORAGE_KEY, url } from '../lib/site';
+import cat from '../assets/home/wizard-cat.webp';
+
+const wizard = await getImage({ src: cat, width: 640, format: 'webp', quality: 85 });
+
+// Each guardrail leads to a post on how the real one works. A post that is renamed or unpublished stops the build here.
+const post = async (id: string) => {
+  const entry = await getEntry('blog', id);
+  if (!entry || entry.data.draft) throw new Error(`bugs-vs-wizard.astro links to the post "${id}", which isn't published.`);
+  return url(`blog/${id}/`);
+};
+const links = {
+  wall: await post('back-your-ai-rules-with-build-checks'),
+  test: await post('build-an-app-with-ai-under-a-real-architecture'),
+  rule: await post('write-ai-rules-for-an-xpp-project'),
+  trace: await post('when-database-logs-arent-enough'),
+  sign: await post('check-ai-answers-before-anyone-sees-them'),
+};
+---
+<Base title="Bugs vs. Wizard" section={SITE_NAME} description="A minigame: software bugs are marching on five servers. Zap them with the wizard cat's spells and set up guardrails to hold the lanes." bodyClass="page-full">
+  <CircuitSky />
+  <div class="game">
+    <BugsVsWizard cat={wizard.src} store={STORAGE_KEY} links={links}
+      next={{ href: url('#contact'), label: 'Got real bugs? Let’s Talk' }} back={{ href: url('#games'), label: 'More minigames' }}>
+      <h1 slot="title">Bugs vs. Wizard</h1>
+    </BugsVsWizard>
+  </div>
+</Base>
+
+<style>
+  .game { --bvw-accent: var(--band); --bvw-font: var(--display); --bvw-scale: var(--scale); min-width: 0; }
+  h1 { color: #fff; font-size: calc(clamp(19px, 2.4vw, 30px) * var(--scale)); }
+  /* On phones the game uses the full width: .wrap's side gutter is max(4vw, 22px). */
+  @media (max-width: 700px) { .game { margin-inline: calc(-1 * max(4vw, 22px)); } }
+  /* A phone on its side: the game is as tall as the screen, and Play scrolls it into place. */
+  @media (max-height: 560px) and (orientation: landscape) { :global(main:has(> .game)) { flex: none; height: max(320px, 100vh); height: max(320px, 100dvh); } }
+</style>

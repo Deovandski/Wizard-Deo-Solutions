@@ -1,7 +1,8 @@
 ---
 /**
  * CircuitMap: a page's parts as chips on a circuit board. A round picture sits in the middle, a trace with a light pulse
- * runs from it to every chip, and pressing a chip opens its part beside the board, so the page never gets long.
+ * runs from it to every chip, and pressing a chip opens its part on a card, so the page never gets long. The traces fold
+ * into one line on the way: the picture at its head, every chip on it, and the pressed one lit like a breadcrumb.
  * New here. The motherboard idea comes from HeroCarousel in Deovandski/Deovandski; that one slides photos, this one is a menu.
  *
  *   <CircuitMap nodes={[{ href: '#about', label: 'About', hint: 'Who we are' }, { href: '/play/', label: 'Play' }]}>
@@ -15,7 +16,7 @@
  *          "#id" opens the <section id="id"> of the default slot; any other address is a normal link. `play` draws a chip
  *          in the accent colour, for something to try.
  *   label  the menu's name for screen readers. Default "Sections".
- *   back   the text of the button that closes a section. Default "Back".
+ *   close  what the × on the card is called for screen readers. Default "Close".
  *   class  extra class.
  * Slots: core (the picture), title (on a plate across the picture's lower edge, so the two read as one logo), default (one <section id> per "#" chip).
  *
@@ -24,15 +25,21 @@
  * chip. A section taller than the board scrolls inside its own box.
  * Without JavaScript the chips are links and the sections follow one after the other, which is also what search engines
  * and tools/llms.ts read: nothing is `hidden` in the HTML.
- * Phones and upright tablets: the map is only as tall as it needs to be (put it in a grid or flex box to stretch it). Chips in pairs over and under the picture; an open section takes the lower part and the board shrinks on top.
- * Right to left: the board mirrors by itself. Reduced motion: no pulses, no sliding.
- * The traces are measured and drawn when a size changes (a ResizeObserver), never in a loop.
+ * Open, on a wide screen: the line runs down the start side and the card slides in from the end side. Another chip on the
+ * line changes the card's content in one press.
+ * Phones and upright tablets: the map is only as tall as it needs to be (put it in a grid or flex box to stretch it). Chips in pairs over and under the picture. Open, the line runs across the top (it scrolls sideways, with the open chip first) and the card rises from the bottom.
+ * Right to left: everything mirrors by itself. Reduced motion: no pulses, no sliding.
+ * How it moves: CSS lays out the map and the line, and the script only plays the way from one to the other. It notes where
+ * everything is, switches the class, notes where everything went, and moves it from the first place to the second. So a
+ * long language or another text size needs nothing here, and a press halfway just goes on from where things are.
+ * The traces are measured and drawn when a size changes (a ResizeObserver). A frame loop runs only while the map moves.
  * Theming (all with fallbacks): --cmap-accent (#35d3ea), --cmap-on-accent (#04202c), --cmap-trace (#2f7fae), --cmap-chip
- * (#0a1f4d), --cmap-panel (#2257a6), --cmap-muted (#c3d3e8), --cmap-font (headings on the chips), --cmap-scale (1).
+ * (#0a1f4d), --cmap-panel (#2257a6), --cmap-muted (#c3d3e8), --cmap-font (headings on the chips), --cmap-scale (1),
+ * --cmap-bleed (0px: the page's side margin, so that the phone line runs on to the edge of the screen).
  */
 interface Node { href: string; label: string; hint?: string; play?: boolean }
-interface Props { nodes: Node[]; label?: string; back?: string; class?: string }
-const { nodes, label = 'Sections', back = 'Back', class: className } = Astro.props;
+interface Props { nodes: Node[]; label?: string; close?: string; class?: string }
+const { nodes, label = 'Sections', close = 'Close', class: className } = Astro.props;
 ---
 <div class:list={['cmap', className]}>
   <script is:inline>document.currentScript.parentElement.classList.add('cmap--live');</script>
@@ -52,10 +59,10 @@ const { nodes, label = 'Sections', back = 'Back', class: className } = Astro.pro
       ))}
     </nav>
   </div>
+  <svg class="cmap__traces cmap__traces--top" aria-hidden="true"></svg>
   <div class="cmap__panel">
-    <button type="button" class="cmap__back">
-      <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M10 3L5 8l5 5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
-      <span>{back}</span>
+    <button type="button" class="cmap__close" aria-label={close}>
+      <svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><path d="M4 4l12 12M16 4L4 16" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"></path></svg>
     </button>
     <div class="cmap__body"><slot /></div>
   </div>
@@ -65,10 +72,11 @@ const { nodes, label = 'Sections', back = 'Back', class: className } = Astro.pro
   .cmap { --_a: var(--cmap-accent, #35d3ea); --_on: var(--cmap-on-accent, #04202c); --_t: var(--cmap-trace, #2f7fae); --_s: var(--cmap-scale, 1); position: relative; container-type: inline-size; }
   .cmap__board { position: relative; display: grid; grid-template: "a m b" auto "c m d" minmax(0, 1fr) "e m f" auto / minmax(0, 1fr) minmax(0, 1.5fr) minmax(0, 1fr); gap: 20px 24px; min-height: 520px; }
   .cmap__traces { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
-  .cmap__traces :global(path) { fill: none; stroke: var(--_t); stroke-width: 2.5; transition: stroke .2s; }
+  .cmap__traces--top { z-index: 5; } /* the lit trace: it crosses the card while things move */
+  .cmap__traces :global(path) { fill: none; stroke: var(--_t); stroke-width: 2.5; stroke-linejoin: round; transition: stroke .2s, stroke-width .2s; }
   .cmap__traces :global(path.is-on) { stroke: var(--_a); stroke-width: 5; }
-  .cmap__traces :global(circle) { fill: #dffcff; }
-  .cmap__core { grid-area: m; position: relative; display: grid; place-items: center; container-type: size; }
+  .cmap__traces :global(circle) { fill: #dffcff; transition: opacity .3s; }
+  .cmap__core { grid-area: m; position: relative; z-index: 7; display: grid; place-items: center; container-type: size; }
   /* The picture and the title are one logo: the disc sits in the exact middle, and the plate starts at
      its lower quarter and grows down, so a longer title never covers the picture. --_hang is the room kept for it. */
   .cmap__disc { --_hang: 26px; position: relative; width: min(94cqw, 100cqh - 2 * var(--_hang)); aspect-ratio: 1; }
@@ -77,46 +85,54 @@ const { nodes, label = 'Sections', back = 'Back', class: className } = Astro.pro
   .cmap__pic :global(img) { display: block; width: 84%; height: auto; margin: 4% auto 0; }
 
   .cmap__nodes { display: contents; }
-  .cmap__node { position: relative; place-self: center; box-sizing: border-box; display: grid; gap: 2px; width: min(100%, calc(17.5em * var(--_s))); padding: 14px 20px; border-radius: 14px; background: var(--cmap-chip, #0a1f4d); box-shadow: 0 0 0 2px var(--_t); color: #fff; text-decoration: none; overflow-wrap: break-word; transition: background .2s, box-shadow .2s, color .2s; }
+  .cmap__node { position: relative; z-index: 2; place-self: center; box-sizing: border-box; display: grid; gap: 2px; width: min(100%, calc(17.5em * var(--_s))); padding: 14px 20px; border-radius: 14px; color: #fff; text-decoration: none; overflow-wrap: break-word; transition: color .2s; }
+  /* The chip's box is drawn apart from its words, so it can grow and shrink on the way without stretching them. */
+  .cmap__node::before { content: ""; position: absolute; z-index: -1; top: 0; left: 0; width: var(--_w, 100%); height: var(--_h, 100%); border-radius: 14px; background: var(--cmap-chip, #0a1f4d); box-shadow: 0 0 0 2px var(--_t); transition: background .2s, box-shadow .2s; }
+  .cmap__node--hot { z-index: 6; }
   .cmap__node b { font-family: var(--cmap-font, inherit); font-weight: 700; font-size: calc(clamp(19px, 2.1cqi, 28px) * var(--_s)); line-height: 1.1; }
   .cmap__node span { color: var(--cmap-muted, #c3d3e8); font-size: calc(15px * var(--_s)); line-height: 1.3; transition: color .2s; }
   .cmap__node:nth-child(1) { grid-area: a; } .cmap__node:nth-child(2) { grid-area: b; } .cmap__node:nth-child(3) { grid-area: c; }
   .cmap__node:nth-child(4) { grid-area: d; } .cmap__node:nth-child(5) { grid-area: e; } .cmap__node:nth-child(6) { grid-area: f; }
   .cmap__node:nth-child(-n+2) { margin-top: 26px; } .cmap__node:nth-child(n+5) { margin-bottom: 26px; }
-  .cmap__node--play { box-shadow: 0 0 0 3px var(--_a); }
+  .cmap__node--play::before { box-shadow: 0 0 0 3px var(--_a); }
   .cmap__node--play b { color: var(--_a); }
-  .cmap__node:hover, .cmap__node[aria-current] { background: var(--_a); box-shadow: 0 0 0 2px #fff; color: var(--_on); text-decoration: none; }
+  .cmap__node:hover, .cmap__node[aria-current] { color: var(--_on); text-decoration: none; }
+  .cmap__node:hover::before, .cmap__node[aria-current]::before { background: var(--_a); box-shadow: 0 0 0 2px #fff; }
   .cmap__node:hover :is(b, span), .cmap__node[aria-current] :is(b, span) { color: inherit; }
-  .cmap__node:focus-visible { outline: 3px solid #fff; outline-offset: 4px; }
+  .cmap__node:focus-visible { outline: 3px solid #fff; outline-offset: 4px; border-radius: 14px; }
 
   .cmap__panel { background: var(--cmap-panel, #2257a6); border-radius: 18px; color: #fff; }
-  .cmap__back { display: none; align-items: center; gap: 8px; justify-self: start; margin: 16px 0 0 20px; margin-inline: 20px 0; padding: 0 18px 0 12px; min-height: 44px; border: 0; border-radius: 99px; box-shadow: inset 0 0 0 1px #ffffff99; background: none; color: inherit; font: inherit; font-weight: 700; cursor: pointer; }
-  .cmap__back:hover { background: #ffffff29; }
-  .cmap__back:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
-  .cmap__back svg:dir(rtl) { transform: scaleX(-1); }
+  .cmap__close { display: none; position: absolute; z-index: 1; top: 16px; inset-inline-end: 18px; place-items: center; width: 48px; height: 48px; padding: 0; border: 0; border-radius: 50%; background: #fff; color: #123a78; cursor: pointer; }
+  .cmap__close:hover { background: var(--_a); color: var(--_on); }
+  .cmap__close:focus-visible { outline: 3px solid var(--_on); outline-offset: -6px; }
   .cmap__body { padding: 8px 28px 28px; container-type: inline-size; }
   .cmap__body > :global(section) { padding: 24px 0; }
   .cmap__body > :global(section:focus) { outline: 0; }
 
-  /* With JavaScript: the board alone, then the board and one section side by side. */
-  .cmap--live { height: 100%; }
-  .cmap--live .cmap__board { height: 100%; min-height: 0; margin-inline-end: 0; transition: margin .45s cubic-bezier(.3, .8, .3, 1); }
-  .cmap--live .cmap__panel { display: none; position: absolute; inset-block: 0; inset-inline-end: 0; width: 56%; }
-  .cmap--live .cmap__back { display: inline-flex; }
+  /* With JavaScript: the board alone, then the line and the card. --moving is on while things are on their way. */
+  .cmap--live { --_c: clamp(64px, 15vh, 108px); --_rail: clamp(278px, 25%, 310px); height: 100%; }
+  .cmap--live .cmap__board { height: 100%; min-height: 0; }
+  .cmap--live .cmap__panel { display: none; position: absolute; z-index: 4; inset-block: 0; inset-inline: calc(var(--_rail) + 20px) 0; }
+  .cmap--live:is(.cmap--open, .cmap--moving) .cmap__panel { display: grid; grid-template: minmax(0, 1fr) / minmax(0, 1fr); }
+  .cmap--live .cmap__close { display: grid; }
   .cmap--live .cmap__body { overflow: auto; overscroll-behavior: contain; }
+  .cmap--live .cmap__body::before { content: ""; float: inline-end; width: 48px; height: 52px; } /* the first words stay clear of the × */
   .cmap--live .cmap__body > :global(section) { display: none; margin: 0; padding: 12px 0 8px; }
   .cmap--live .cmap__body > :global(section.is-open) { display: block; }
   .cmap--live .cmap__body :global([id]) { scroll-margin-top: 100vh; } /* a link to a section doesn't move the page */
-  .cmap--open .cmap__panel { display: grid; grid-template-rows: auto minmax(0, 1fr); animation: cmap-in .42s cubic-bezier(.2, .9, .2, 1); }
-  .cmap--open .cmap__board { margin-inline-end: 58%; gap: 12px; grid-template: "a . b" auto "c m d" minmax(0, 1fr) "e . f" auto / auto minmax(0, 1fr) auto; }
-  .cmap--open .cmap__title { width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); }
-  .cmap--open .cmap__disc { --_hang: 0px; max-width: 220px; }
-  .cmap--open .cmap__node { padding: 11px 13px; width: auto; max-width: 11em; }
-  .cmap--open .cmap__node b { font-size: calc(17px * var(--_s)); }
-  .cmap--open .cmap__node span { display: none; }
-  @keyframes cmap-in { from { opacity: 0; transform: translateX(60px); } }
-  .cmap__panel:dir(rtl) { animation-name: cmap-in-rtl; }
-  @keyframes cmap-in-rtl { from { opacity: 0; transform: translateX(-60px); } }
+  .cmap--open .cmap__board { box-sizing: border-box; width: var(--_rail); padding: 3px 0 0; padding-inline-start: 3px; gap: 20px; grid-template: "m" var(--_c) "n" minmax(0, 1fr) / minmax(0, 1fr); }
+  .cmap--open .cmap__core { justify-items: start; }
+  .cmap--open .cmap__disc { width: var(--_c); }
+  .cmap--open .cmap__title { position: absolute; }
+  .cmap--open:not(.cmap--moving) .cmap__title { width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); }
+  .cmap--open .cmap__nodes { grid-area: n; display: flex; flex-direction: column; align-items: flex-start; gap: clamp(6px, 2.4vh, 24px); padding-inline-start: calc(var(--_c) / 2 + 30px); }
+  .cmap--open .cmap__node:nth-child(n) { place-self: auto; margin: 0; align-content: center; width: auto; min-width: 0; max-width: 100%; min-height: 44px; padding: 8px 16px; }
+  .cmap--open .cmap__node b { font-size: calc(19px * var(--_s)); }
+  .cmap--open .cmap__node span { position: absolute; }
+  .cmap--open:not(.cmap--moving) .cmap__node span { display: none; }
+  .cmap--moving .cmap__node b { transform-origin: 0 0; }
+  .cmap--moving .cmap__node:focus-visible { outline-color: transparent; }
+  .cmap--moving .cmap__traces :global(circle) { opacity: 0; }
 
   @media (max-width: 700px), (max-width: 1000px) and (orientation: portrait) {
     /* Only as tall as the chips and the picture need, so it fits a short screen. In a taller one the spare room is shared out evenly. */
@@ -133,31 +149,68 @@ const { nodes, label = 'Sections', back = 'Back', class: className } = Astro.pro
     .cmap__node:nth-child(n) { margin-block: 0; }
     .cmap__body { padding: 4px 18px 18px; }
     .cmap__back { margin: 12px 0 0; margin-inline-start: 14px; }
-    .cmap--live .cmap__panel { width: 100%; top: 212px; }
-    .cmap--open .cmap__board { height: 200px; align-self: start; align-content: normal; margin: 0; gap: 8px; padding: 0; grid-template: "a . b" auto "c m d" 1fr "e . f" auto / auto minmax(0, 1fr) auto; }
-    .cmap--open .cmap__core { grid-area: 1 / 2 / 4 / 3; container-type: size; }
-    .cmap--open .cmap__disc { display: block; width: min(100cqw, 100cqh); max-width: 104px; aspect-ratio: 1; }
+    .cmap--live { --_c: 66px; }
+    .cmap--live .cmap__panel { inset: calc(var(--_c) + 18px) 0 0; }
+    .cmap__close { top: 10px; inset-inline-end: 10px; width: 44px; height: 44px; }
+    .cmap--open .cmap__board { width: auto; height: calc(var(--_c) + 6px); min-height: 0; padding-block: 3px; align-self: start; align-content: normal; gap: 0; grid-template: "m n" minmax(0, 1fr) / var(--_c) minmax(0, 1fr); }
+    .cmap--open .cmap__disc { display: block; height: var(--_c); }
     .cmap--open .cmap__pic { width: 100%; height: 100%; }
-    .cmap--open .cmap__title { position: absolute; margin: 0; }
-    .cmap--open .cmap__node { place-self: center; padding: 8px 10px; min-height: 44px; align-content: center; max-width: 9.5em; }
-    .cmap--open .cmap__node b { font-size: min(calc(14px * var(--_s)), 4.3cqi); }
+    .cmap--open .cmap__title { margin: 0; }
+    /* The line scrolls sideways, and its chips pass behind the picture. */
+    .cmap--open .cmap__nodes { flex-direction: row; align-items: center; gap: 16px; margin-inline: calc(var(--_c) / -2) calc(-1 * var(--cmap-bleed, 0px)); padding-inline: calc(var(--_c) / 2 + 30px) max(8px, var(--cmap-bleed, 0px)); overflow: auto hidden; overscroll-behavior-x: contain; scrollbar-width: none; }
+    .cmap--moving .cmap__nodes { overflow: visible; }
+    .cmap--open .cmap__node:nth-child(n) { flex: none; max-width: none; padding: 8px 14px; white-space: nowrap; }
+    .cmap--open .cmap__node[aria-current] { order: -1; }
+    .cmap--open .cmap__node:focus-visible { outline-offset: -5px; outline-color: var(--_a); }
+    .cmap--open .cmap__node[aria-current]:focus-visible { outline-color: var(--_on); }
+    .cmap--open .cmap__node b { font-size: calc(17px * var(--_s)); }
+    /* At rest each chip carries its own piece of the line, so the line scrolls with them and needs no script. */
+    .cmap--open:not(.cmap--moving) .cmap__traces { display: none; }
+    .cmap--open:not(.cmap--moving) .cmap__node::after { content: ""; position: absolute; z-index: -2; inset-inline-end: 100%; top: calc(50% - 5px); width: 16px; height: 10px; background: linear-gradient(var(--_t), var(--_t)) 0 50% / 100% 2.5px no-repeat; }
+    .cmap--open:not(.cmap--moving) .cmap__node[aria-current]::after { width: 30px; background: radial-gradient(circle, #dffcff 4.5px, #dffcff00 5px) 0 50% / 10px 10px no-repeat, linear-gradient(var(--_a), var(--_a)) 0 50% / 100% 5px no-repeat; animation: cmap-pulse 2.4s linear infinite; }
+    .cmap--open .cmap__node:dir(rtl)::after { animation-direction: reverse; }
   }
+  @keyframes cmap-pulse { from { background-position: -10px 50%, 0 50%; } to { background-position: 30px 50%, 0 50%; } }
   @media (prefers-reduced-motion: reduce) {
-    .cmap .cmap__board, .cmap .cmap__node { transition: none; }
-    .cmap--open .cmap__panel { animation: none; }
+    .cmap .cmap__node, .cmap .cmap__node::before, .cmap__traces :global(path) { transition: none; }
+    .cmap .cmap__node::after { animation: none !important; background-position: 10px 50%, 0 50% !important; }
     .cmap__traces :global(circle) { display: none; }
   }
 </style>
 
 <script>
   const SVG = 'http://www.w3.org/2000/svg';
+  type Box = { x: number; y: number; w: number; h: number };
+  /** A chip: its box, where its words start, and their size. */
+  type Chip = Box & { tx: number; ty: number; size: number };
+  /** A trace between the picture and its chip: where it leaves the picture (in picture widths from the middle), and its three corners. */
+  type Wire = [number, number, number, number, number, number, number, number];
+  /** Where everything is at one moment, on the screen. `shown`: how visible the title, the chips' small lines, the card's words and the × are. */
+  type Frame = { pic: Box; chips: Chip[]; wires: Wire[]; card: [number, number]; shown: { title: number; hint: number; words: number; close: number } };
+
+  // Milliseconds: how long the whole move takes, and when each part of it runs. Closing plays the same times backwards.
+  const LENGTH = 640;
+  const TIMES = { pic: [40, 470], chip: [40, 450], card: [170, 640], words: [330, 640], close: [470, 640], title: [0, 150], hint: [0, 110] } as const;
+  const CHIP_DELAY = 24;
+  const mix = (a: number, b: number, t: number) => a + (b - a) * t;
+  const slow = (t: number) => 1 - (1 - t) ** 4; // quick start, soft landing
+  const swing = (t: number) => (t < 0.5 ? 8 * t ** 4 : 1 - 8 * (1 - t) ** 4); // soft at both ends
+  const calm = matchMedia('(prefers-reduced-motion: reduce)');
+
   document.querySelectorAll<HTMLElement>('.cmap').forEach((root) => {
     const board = root.querySelector<HTMLElement>('.cmap__board')!;
+    const disc = root.querySelector<HTMLElement>('.cmap__disc')!;
     const core = root.querySelector<HTMLElement>('.cmap__pic')!;
-    const svg = root.querySelector<SVGSVGElement>('.cmap__traces')!;
+    const title = root.querySelector<HTMLElement>('.cmap__title')!;
+    const [low, top] = root.querySelectorAll<SVGSVGElement>('.cmap__traces') as unknown as [SVGSVGElement, SVGSVGElement];
+    const line = root.querySelector<HTMLElement>('.cmap__nodes')!;
+    const panel = root.querySelector<HTMLElement>('.cmap__panel')!;
+    const shut = root.querySelector<HTMLElement>('.cmap__close')!;
     const body = root.querySelector<HTMLElement>('.cmap__body')!;
     const nodes = [...root.querySelectorAll<HTMLAnchorElement>('.cmap__node')];
+    const words = nodes.map((n) => n.querySelector('b')!), hints = nodes.map((n) => n.querySelector('span'));
     const sections = [...body.children].filter((el): el is HTMLElement => el instanceof HTMLElement && !!el.id);
+    let open: HTMLElement | undefined;
 
     // ---- the traces: one path a chip, with a pulse that follows it ----
     const traces = nodes.map((_, i) => {
@@ -168,47 +221,185 @@ const { nodes, label = 'Sections', back = 'Back', class: className } = Astro.pro
       dot.append(move);
       return { path, dot, move };
     });
-    svg.append(...traces.map((t) => t.path), ...traces.map((t) => t.dot));
-    function wire(): void {
-      const b = board.getBoundingClientRect(), c = core.getBoundingClientRect();
-      if (!b.width) return;
-      const cx = c.left + c.width / 2 - b.left, cy = c.top + c.height / 2 - b.top;
-      nodes.forEach((node, i) => {
-        const n = node.getBoundingClientRect(), x = n.left + n.width / 2 - b.left, y = n.top + n.height / 2 - b.top;
-        const dx = x - cx, dy = y - cy, sx = Math.sign(dx) || 1, sy = Math.sign(dy) || 1;
-        let d: string;
-        if (Math.abs(dx) >= Math.abs(dy)) {
-          // To the side: straight out of the picture, a 45° bend, then straight into the chip.
-          const from = cy + Math.max(-1, Math.min(1, dy / 90)) * c.height * 0.2, rise = Math.abs(y - from);
-          const room = Math.max(0, Math.abs(dx) - n.width / 2 - c.width / 2 - 16), bend = Math.min(rise, room);
-          const turn = x - sx * (n.width / 2 + 12 + bend);
-          d = `M${cx} ${from}H${turn}l${sx * bend} ${sy * bend}V${y}H${x}`;
-        } else {
-          // Up or down: along the middle, a small bend, then across to the chip.
-          const from = cx + sx * 7, bend = Math.min(20, Math.abs(x - from));
-          d = `M${from} ${cy}V${y - sy * bend}l${sx * bend} ${sy * bend}H${x}`;
-        }
+    low.append(...traces.map((t) => t.path), ...traces.map((t) => t.dot));
+
+    /** Is the line across the top (phones), and not down the side? Only true while a section is open. */
+    const across = () => getComputedStyle(line).flexDirection === 'row' && !!open;
+    /** The corners of the trace from the picture to a chip. */
+    function route(pic: Box, n: Box): Wire {
+      const cx = pic.x + pic.w / 2, cy = pic.y + pic.h / 2, x = n.x + n.w / 2, y = n.y + n.h / 2;
+      const dx = x - cx, dy = y - cy, sx = Math.sign(dx) || 1, sy = Math.sign(dy) || 1;
+      if (open) {
+        if (across()) return [0, 0, mix(cx, x, 0.3), cy, mix(cx, x, 0.5), cy, mix(cx, x, 0.7), cy];
+        return [0, 0, cx, cy + pic.h * 0.4, cx, y - 14, cx + sx * 14, y]; // down the line, then a small bend into the chip
+      }
+      if (Math.abs(dx) >= Math.abs(dy)) {
+        // To the side: straight out of the picture, a 45° bend, then straight into the chip.
+        const from = Math.max(-1, Math.min(1, dy / 90)) * pic.h * 0.2, rise = Math.abs(dy - from);
+        const room = Math.max(0, Math.abs(dx) - n.w / 2 - pic.w / 2 - 16), bend = Math.min(rise, room);
+        const turn = x - sx * (n.w / 2 + 12 + bend);
+        return [0, from / pic.h, turn, cy + from, turn + sx * bend, cy + from + sy * bend, turn + sx * bend, y];
+      }
+      // Up or down: along the middle, a small bend, then across to the chip.
+      const from = cx + sx * 7, bend = Math.min(20, Math.abs(x - from));
+      return [(sx * 7) / pic.w, 0, from, y - sy * bend, from + sx * bend, y, from + sx * bend, y];
+    }
+    /** Where the two drawings start on the screen: the lower one is as wide as the board, the top one as the whole map. */
+    const origins = () => ({ low: low.getBoundingClientRect(), top: top.getBoundingClientRect() });
+    function drawTraces(f: Frame, from: ReturnType<typeof origins>): void {
+      f.wires.forEach(([ox, oy, ...c], i) => {
+        const at = traces[i]!.path.parentNode === top ? from.top : from.low;
+        const p = (x: number, y: number) => `${(x - at.left).toFixed(1)} ${(y - at.top).toFixed(1)}`;
+        const n = f.chips[i]!, start = p(f.pic.x + f.pic.w * (0.5 + ox), f.pic.y + f.pic.h * (0.5 + oy));
+        const d = `M${start}L${p(c[0], c[1])}L${p(c[2], c[3])}L${p(c[4], c[5])}L${p(n.x + n.w / 2, n.y + n.h / 2)}`;
         traces[i]!.path.setAttribute('d', d);
-        traces[i]!.move.setAttribute('path', d);
+        if (!frame) traces[i]!.move.setAttribute('path', d); // the pulses are hidden on the way
       });
+    }
+
+    // ---- where things are ----
+    const box = (el: Element): Box => { const r = el.getBoundingClientRect(); return { x: r.left, y: r.top, w: r.width, h: r.height }; };
+    const range = document.createRange();
+    /** Everything's place as CSS laid it out. Call it only while nothing is pushed around by draw(). */
+    function measure(): Frame {
+      const pic = box(core);
+      const chips = nodes.map((n, i) => {
+        range.selectNodeContents(words[i]!);
+        const t = range.getBoundingClientRect();
+        return { ...box(n), tx: t.left, ty: t.top, size: parseFloat(getComputedStyle(words[i]!).fontSize) };
+      });
+      const on = open ? 1 : 0;
+      return { pic, chips, wires: chips.map((n) => route(pic, n)), card: [0, 0], shown: { title: 1 - on, hint: 1 - on, words: on, close: on } };
+    }
+    function wire(): void {
+      if (frame || !board.offsetWidth) return; // the end of the move draws them
+      const at = origins();
+      if (at.low.width) drawTraces(measure(), at); // nothing to draw while the phone line carries its own pieces
     }
     const sizes = new ResizeObserver(wire);
     [board, core, ...nodes].forEach((el) => sizes.observe(el));
 
+    // ---- the way between the map and the line ----
+    let frame = 0, now: Frame | undefined, plate: Box | undefined, card: Box | undefined, hot: HTMLElement | undefined;
+    const pushed = [core, title, panel, body, shut, ...nodes, ...words, ...hints.filter((h) => h !== null)];
+    /** Take off everything draw() put on. */
+    function settle(): void {
+      cancelAnimationFrame(frame);
+      frame = 0;
+      now = undefined;
+      root.classList.remove('cmap--moving');
+      pushed.forEach((el) => el.removeAttribute('style'));
+    }
+    /** The lit chip and its trace go over the card; the others stay under it. */
+    function lift(chip?: HTMLElement): void {
+      hot = chip;
+      nodes.forEach((n, i) => {
+        const layer = n === chip ? top : low;
+        n.classList.toggle('cmap__node--hot', n === chip);
+        if (traces[i]!.path.parentNode !== layer) layer.append(traces[i]!.path, traces[i]!.dot);
+      });
+    }
+    /** Change the page with `change`, then move everything from where it was to where it went. */
+    function travel(change: () => void): void {
+      const wasOpen = !!open, rest = frame ? undefined : measure(), from = now ?? rest!;
+      if (rest && !wasOpen) plate = box(title);
+      if (rest && wasOpen) card = box(panel);
+      const lit = nodes.find((n) => n.hasAttribute('aria-current'));
+      settle();
+      change();
+      root.classList.add('cmap--moving');
+      const to = measure(), at = origins(), closing = !open, rtl = getComputedStyle(root).direction === 'rtl';
+      if (open) card = box(panel); else plate = box(title);
+      lift(closing ? hot ?? lit : nodes.find((n) => n.hasAttribute('aria-current')));
+      // The card waits off the end side of the screen, or below it when the line is across the top.
+      const c = card!, home = box(root), upward = c.w > home.w * 0.9;
+      const away: [number, number] = upward ? [0, innerHeight - c.y + 20] : [rtl ? -(c.x + c.w + 30) : innerWidth - c.x + 30, 0];
+      if (closing) {
+        to.card = away;
+        // Closed, the card has no place of its own any more: hold it where it was.
+        panel.style.cssText = `inset:auto;left:${c.x - home.x}px;top:${c.y - home.y}px;width:${c.w}px;height:${c.h}px`;
+      } else {
+        if (!wasOpen && rest) from.card = away;
+        const d = box(disc), b = plate!;
+        title.style.cssText = `inset:auto;left:${b.x - d.x}px;top:${b.y - d.y}px;width:${b.w}px;max-width:none;transform:none`;
+        if (wasOpen) from.shown = { ...from.shown, words: 0 }; // another section: its words come in, the card stays
+      }
+      // The small lines keep their place under the words until they are gone.
+      const natural = nodes.map((n, i) => ({ words: box(words[i]!), hint: hints[i] ? box(hints[i]!) : null, node: box(n) }));
+      const start = performance.now();
+      const step = (time: number) => {
+        const ms = Math.max(0, time - start);
+        const part = ([a, b]: readonly [number, number] | readonly number[], ease: (t: number) => number, wait = 0): number => {
+          const x = a! + wait, y = b! + wait;
+          return ease(Math.max(0, Math.min(1, closing ? (ms - (LENGTH - y)) / (y - x) : (ms - x) / (y - x))));
+        };
+        const boxAt = (a: Box, b: Box, t: number): Box => ({ x: mix(a.x, b.x, t), y: mix(a.y, b.y, t), w: mix(a.w, b.w, t), h: mix(a.h, b.h, t) });
+        const shown = { ...to.shown };
+        for (const key of ['title', 'hint', 'words', 'close'] as const) shown[key] = mix(from.shown[key], to.shown[key], part(TIMES[key], slow));
+        const slide = part(TIMES.card, slow);
+        now = {
+          pic: boxAt(from.pic, to.pic, part(TIMES.pic, swing)),
+          chips: to.chips.map((n, i) => {
+            const t = part(TIMES.chip, swing, i * CHIP_DELAY), a = from.chips[i]!;
+            return { ...boxAt(a, n, t), tx: mix(a.tx, n.tx, t), ty: mix(a.ty, n.ty, t), size: mix(a.size, n.size, t) };
+          }),
+          wires: to.wires.map((w, i) => { const t = part(TIMES.chip, swing, i * CHIP_DELAY); return w.map((v, k) => mix(from.wires[i]![k]!, v, t)) as Wire; }),
+          card: [mix(from.card[0], to.card[0], slide), mix(from.card[1], to.card[1], slide)],
+          shown,
+        };
+        draw(now);
+        if (ms < LENGTH) { frame = requestAnimationFrame(step); return; }
+        settle();
+        if (closing) { sections.forEach((s) => s.classList.remove('is-open')); lift(); }
+        wire();
+      };
+      const draw = (f: Frame) => {
+        core.style.transformOrigin = '0 0';
+        core.style.transform = `translate(${f.pic.x - to.pic.x}px, ${f.pic.y - to.pic.y}px) scale(${f.pic.w / to.pic.w})`;
+        title.style.opacity = `${f.shown.title}`;
+        panel.style.transform = `translate(${f.card[0]}px, ${f.card[1]}px)`;
+        body.style.opacity = `${f.shown.words}`;
+        if (!upward) body.style.transform = `translateX(${(1 - f.shown.words) * (rtl ? -40 : 40)}px)`;
+        shut.style.opacity = `${f.shown.close}`;
+        shut.style.transform = `scale(${f.shown.close}) rotate(${(f.shown.close - 1) * 90}deg)`;
+        f.chips.forEach((n, i) => {
+          const node = nodes[i]!, word = words[i]!, hint = hints[i], end = to.chips[i]!, own = natural[i]!, k = n.size / end.size;
+          const x = n.x - end.x, y = n.y - end.y;
+          node.style.transform = `translate(${x}px, ${y}px)`;
+          node.style.setProperty('--_w', `${n.w}px`);
+          node.style.setProperty('--_h', `${n.h}px`);
+          word.style.transform = `translate(${n.tx - k * (end.tx - own.words.x) - own.words.x - x}px, ${n.ty - k * (end.ty - own.words.y) - own.words.y - y}px) scale(${k})`;
+          if (hint && own.hint) {
+            hint.style.opacity = `${f.shown.hint}`;
+            if (!closing) hint.style.transform = `translate(${rtl ? 0 : n.tx - own.hint.x - x}px, ${n.ty + n.size * 1.12 + 2 - own.hint.y - y}px)`;
+          }
+        });
+        drawTraces(f, at);
+      };
+      step(start);
+    }
+
     // ---- opening and closing: the address decides ----
-    let open: HTMLElement | undefined;
     const light = (on?: Element | null) => nodes.forEach((n, i) => traces[i]!.path.classList.toggle('is-on', n === on || n.hasAttribute('aria-current')));
-    function show(focus: boolean): void {
+    /** `focus`: move the keyboard along too. `slide`: play the way there. */
+    function show(focus: boolean, slide = focus): void {
       let id = '';
       try { id = decodeURIComponent(location.hash.slice(1)); } catch { /* not one of ours */ }
       const target = id ? document.getElementById(id) : null, next = sections.find((s) => target && s.contains(target)), before = open;
       if (next === open) return;
-      open = next;
-      sections.forEach((s) => s.classList.toggle('is-open', s === open));
-      nodes.forEach((n) => (open && n.getAttribute('href') === `#${open.id}` ? n.setAttribute('aria-current', 'true') : n.removeAttribute('aria-current')));
-      root.classList.toggle('cmap--open', !!open);
-      light();
-      wire();
+      const moves = slide && !calm.matches && board.offsetWidth > 0;
+      const change = () => {
+        open = next;
+        // On the way out the section stays on the card until the card is gone.
+        if (open || !moves) sections.forEach((s) => s.classList.toggle('is-open', s === open));
+        nodes.forEach((n) => (open && n.getAttribute('href') === `#${open.id}` ? n.setAttribute('aria-current', 'true') : n.removeAttribute('aria-current')));
+        root.classList.toggle('cmap--open', !!open);
+        panel.inert = !open;
+        line.scrollLeft = 0;
+        light();
+      };
+      if (moves) travel(change);
+      else { settle(); change(); lift(nodes.find((n) => n.hasAttribute('aria-current'))); wire(); }
       if (open) {
         body.scrollTop = 0;
         open.tabIndex = -1;
@@ -221,16 +412,29 @@ const { nodes, label = 'Sections', back = 'Back', class: className } = Astro.pro
       history.pushState(null, '', location.pathname + location.search);
       show(true);
     }
-    root.querySelector('.cmap__back')!.addEventListener('click', close);
-    core.addEventListener('click', close); // a bonus for the mouse; the Back button is the real one
+    shut.addEventListener('click', close);
+    core.addEventListener('click', close); // a bonus for the mouse; the × is the real one
     root.addEventListener('keydown', (e) => { if (e.key === 'Escape') close(); });
     nodes.forEach((n) => {
-      n.addEventListener('click', (e) => { if (n.hasAttribute('aria-current')) { e.preventDefault(); close(); } });
       for (const type of ['pointerenter', 'focus']) n.addEventListener(type, () => light(n));
       for (const type of ['pointerleave', 'blur']) n.addEventListener(type, () => light());
     });
-    addEventListener('hashchange', () => show(true));
-    addEventListener('popstate', () => show(true));
+    // The address changes here and not by the browser's own jump, which would scroll the page after a card that is still off the screen.
+    root.addEventListener('click', (e) => {
+      const link = (e.target as Element).closest<HTMLAnchorElement>('a[href^="#"]');
+      if (!link || e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      const target = document.getElementById(decodeURIComponent(link.hash.slice(1)));
+      if (!target || !body.contains(target)) return;
+      if (nodes.includes(link) && link.hasAttribute('aria-current')) { e.preventDefault(); close(); return; }
+      if (open?.contains(target)) return; // further down the open section: the browser scrolls there
+      e.preventDefault();
+      if (link.hash !== location.hash) history.pushState(null, '', link.hash);
+      show(true);
+    });
+    // The browser's own Back and Forward, or an address typed in: closing slides, and opening shows at once, for the same reason.
+    const moved = () => show(true, !location.hash);
+    addEventListener('hashchange', moved);
+    addEventListener('popstate', moved);
     show(false);
   });
 </script>

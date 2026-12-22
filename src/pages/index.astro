@@ -121,7 +121,7 @@ const nodes = [
   /* The map's colours are the logo's: the hat's blue, its band, the night around the cat. */
   .home {
     display: grid;
-    --cmap-font: var(--display); --cmap-scale: var(--scale);
+    --cmap-font: var(--display); --cmap-scale: var(--scale); --cmap-bleed: max(4vw, 22px); /* .wrap's side margin in site.css: change both */
     --accent: var(--band); --share-accent: #fff; --rule: #ffffff66; --ink-soft: #dbe7f7;
     --hour-cost-accent: var(--band); --hour-cost-font: var(--display);
   }

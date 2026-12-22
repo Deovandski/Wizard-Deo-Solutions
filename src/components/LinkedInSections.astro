@@ -1,0 +1,29 @@
+---
+// The Recommendations and LinkedIn posts sections. Put <LinkedInSections /> on a page: each section shows only when
+// something was picked for it (docs/LINKEDIN.md), so with nothing picked the page has no empty headings.
+import { getCollection } from 'astro:content';
+import QuoteCards from './reusable/QuoteCards.astro';
+
+const newest = (a: { data: { date?: string } }, b: { data: { date?: string } }) => (b.data.date ?? '').localeCompare(a.data.date ?? '');
+const recommendations = (await getCollection('recommendations')).sort(newest);
+const posts = (await getCollection('linkedinPosts')).sort(newest);
+---
+{recommendations.length > 0 && (
+  <section id="recommendations" class="linkedin">
+    <h2>Recommendations</h2>
+    <p class="lede">Written on LinkedIn by people Deovandski has worked with.</p>
+    <QuoteCards items={recommendations.map(({ data: r }) => ({ ...r, by: r.name, detail: [r.jobTitle, r.company].filter(Boolean).join(', ') }))} />
+  </section>
+)}
+{posts.length > 0 && (
+  <section id="linkedin-posts" class="linkedin">
+    <h2>From LinkedIn</h2>
+    <p class="lede">A few of Deovandski's posts.</p>
+    <QuoteCards items={posts.map(({ data: p }) => ({ ...p, href: p.link }))} max={320} linkLabel="Read it on LinkedIn" />
+  </section>
+)}
+
+<style>
+  /* --share-accent is the site's accent for text: dark enough to read on the light background. */
+  .linkedin { --quote-border: var(--rule); --quote-text: var(--ink); --quote-muted: var(--ink-soft); --quote-accent: var(--share-accent); }
+</style>

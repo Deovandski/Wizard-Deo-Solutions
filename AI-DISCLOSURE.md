@@ -3,7 +3,7 @@
 This repository was built with an AI assistant, **Claude** (by Anthropic), working from Deovandski's originals and direction. This page says plainly which parts are human work, which parts the AI wrote, and how the two fit together. Keep it up to date as the project grows.
 
 ## The short version
-- **The business and its words are human-made.** The services, the rates, the philosophy and the text of the home page are Deovandski Skibinski Junior's. They were copied word for word from the company's Squarespace site.
+- **The business and its words are human-made.** The services, the rates, the philosophy and the text of the home page are Deovandski Skibinski Junior's. They were copied word for word from the company's Squarespace site. The one exception is the short story under CEO & Founder, in the table below.
 - **The logo and photos come from the same site.** Deovandski supplied them. The AI only resized and converted them.
 - **Most blog posts are drafted by the AI** from Deovandski's own projects and direction. The table below says which.
 - **Some things are AI-written, and they're labeled.** The website's code and its own text (menus, buttons, picture descriptions, the Privacy page), the build and translation tools, and the docs.
@@ -24,6 +24,7 @@ Modeled on the questions in IBM's [AI Attribution Toolkit](https://www.research.
 | Path | Where it comes from | What the AI did |
 |---|---|---|
 | [src/](src) | The text, colours and typefaces of the Squarespace site. Deovandski picked the circuit map layout and the minigames from ideas the AI proposed. | Designed and coded the home page's layout, and coded the components, pages, the Settings menu (Language, Text size) and the styles. The site's own interface text is AI-written. |
+| `FOUNDER_STORY` in [src/lib/home.ts](src/lib/home.ts), the story under CEO & Founder | Deovandski's own words and facts on [deovandski.com](https://deovandski.com/). He asked for it and reviews it. | **Drafted by the AI**: picked the facts, shortened them and joined them. |
 | [src/content/blog/](src/content/blog) | Posts and screenshots supplied by Deovandski (the first one as a Word document). | Converted to Markdown, with the descriptions and picture alt texts written by the AI. Corrections to a post are listed in the pull request that makes them. |
 | [src/content/blog/](src/content/blog), the posts dated December 22, 2026 and later | Deovandski's public repositories: their code, rules, decisions and history. He picked the subjects from a list the AI proposed, and gave direction on the drafts. | **Drafted by the AI** in the structure of his first post, then checked against the repositories and the pages they link to. Each is published when he merges its pull request. |
 | [src/components/reusable/BugStorm.astro](src/components/reusable/BugStorm.astro) and [bug-storm/](src/components/reusable/bug-storm) | Deovandski's idea: his cat in the middle, casting spells at red bugs from every side, like Asteroids. He approved it after playing a prototype. The cat is the one from the company logo. | Designed and coded the Bug storm minigame, drew the bugs in code, made the sounds in code, and named the bugs and the spells. The game draws moving eyes over the cat's picture. |

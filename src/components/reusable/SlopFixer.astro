@@ -1,0 +1,526 @@
+---
+/**
+ * SlopFixer: a minigame. A tidy little page hides under a broken, AI-looking one. Zap each broken piece with the wizard's
+ * staff to bring the tidy piece back, before the "AI helper" flies in and breaks it again. Three rounds, against the clock.
+ * New here (no game in Deovandski's other repos works like it).
+ *
+ *   <SlopFixer headline="We fix websites" cards={[{ title: 'About us', href: '/#about', lines: ['Who', 'Why'] }, …six]}
+ *     tip={[0.08, 0.5]} store="My-Site" back={{ href: '/', label: 'Back' }} next={{ href: '/#contact', label: 'Contact us' }}>
+ *     <h1 slot="title">Fix the slop</h1>
+ *     <img slot="wizard" src="cat.webp" alt="" />
+ *   </SlopFixer>
+ *
+ * Props:
+ *   headline  the tidy page's headline.
+ *   cards     six pieces of the tidy page: { title, href, big?, unit?, lines?, note?, quote?, image? }. The first is the
+ *             big one; `quote` marks someone's own words (never translated); `image` fills the card.
+ *   tip       where the wizard shoots from, as [x, y] parts of its picture. Default [0.5, 0.5].
+ *   store     a localStorage key holding a JSON object; the best time is kept in it as `slopBest` (seconds). Leave it out
+ *             and nothing is saved.
+ *   back, next  links shown at the end: { href, label }. `next` also takes `text`, a line in front of it.
+ *   class     extra class.
+ * Slots: title (the page's or section's heading), wizard (a picture, best with a clear background).
+ *
+ * Give it a height (it fills its parent, at least 480px). Nothing runs until it's on screen, and it stops when it isn't.
+ * Mouse, touch and keyboard: every broken piece is a button (Tab moves the light, Enter zaps). It can't be lost, and the
+ * helper slows down each time it breaks something, so slow players finish too. Reduced motion: no light trails, sparks or
+ * sliding; the game is the same. Without JavaScript the tidy page shows, with its cards as links.
+ * All its words are in the markup, so they get translated. The jokes on the broken page are fake text: translate="no".
+ * The text inside the two little pages scales with the window they're in, like a picture; the rest follows --slopfix-scale.
+ * Theming (all with fallbacks): --slopfix-accent (#35d3ea), --slopfix-on-accent (#04202c), --slopfix-bg (#071637),
+ * --slopfix-card (#2257a6), --slopfix-font (headings), --slopfix-photo (which part of a card's image shows, 50% 30%), --slopfix-scale (1).
+ */
+import { Image } from 'astro:assets';
+import type { ImageMetadata } from 'astro';
+interface Card { title: string; href: string; big?: string; unit?: string; lines?: string[]; note?: string; quote?: boolean; image?: ImageMetadata }
+interface Link { href: string; label: string; text?: string }
+interface Props { headline: string; cards: Card[]; tip?: [number, number]; store?: string; back?: Link; next?: Link; class?: string }
+const { headline, cards, tip = [0.5, 0.5], store, back, next, class: className } = Astro.props;
+
+// Three kinds of slop, one a round: a headline and six pieces each, in the order of `cards`. Trusted HTML, all made up.
+const SLOP = [
+  { skin: 'purple', pieces: [
+    '<i>🚀 Introducing v2-final-FINAL</i>Unlock Seamless Synergy With Next-Gen Solutions',
+    '<em>🧠</em><b>Our Core Values</b><span>Lorem ipsum dolor sit amet. It’s not just a value, it’s a paradigm.</span><span>✅ Robust<br>✅ Robust<br>✅ undefined</span>',
+    '<b>Pro Plan <u>MOST POPULAR</u></b><strong>$NaN/mo</strong>',
+    '<b>⭐⭐⭐⭐⭐⭐</b><span>“As a large language model, I loved this product.”</span><small>[object Object], CEO</small>',
+    '<small>▨ headshot(3).png</small><b>Meet the Team</b>',
+    '<b>10 Ways to Delve Into Synergy</b><code>404: post not found</code>',
+    '<b>Get Started →</b><code>onClick={TODO}</code>',
+  ] },
+  { skin: 'cream', pieces: [
+    '<i>Est. just now</i>Software, <q>considered</q>. Quietly crafted. Thoughtfully generated.',
+    '<b>A quieter kind of value</b><span>No noise. No clutter. No idea what this company does.</span><span>01. Intention<br>02. Intention<br>03. {{value_3}}</span>',
+    '<b>The Essentials</b><strong>$∞</strong>',
+    '<span>“It didn’t just change my workflow. It changed <q>me</q>.”</span><small>Firstname Lastname</small>',
+    '<small>▨ founder_seven_fingers.jpg</small><b>Our Story</b>',
+    '<b>On Stillness, and Kubernetes</b><code>draft_draft_2.md</code>',
+    '<b>Begin the journey</b><code>href="#"</code>',
+  ] },
+  { skin: 'neon', pieces: [
+    '<i>&gt; SYSTEM.ONLINE</i>We don’t build software. We deploy the future_',
+    '<b>[ CORE_MODULES ]</b><span>Military-grade buttons. Quantum-ready footer. Blockchain in the logo.</span><span>[x] SCALE<br>[x] SCALE<br>[ ] TESTS</span>',
+    '<b>TIER_0</b><strong>0x6D</strong>',
+    '<span>“10x’d our 10x.”</span><small>user_undefined@localhost</small>',
+    '<small>▨ avatar.exe</small><b>THE_OPERATOR</b>',
+    '<b>LOG_01: Hello World</b><code>TypeError: post is null</code>',
+    '<b>INITIATE_</b><code>// add backend later</code>',
+  ] },
+];
+---
+<div class:list={['slopfix', className]} data-store={store} data-tip={tip.join(' ')}>
+  <div class="slopfix__hud">
+    <slot name="title" />
+    <p class="slopfix__stats" hidden>
+      <span>Round <b data-n="round" translate="no">1</b> of 3</span>
+      <span>Broken: <b data-n="left" translate="no">7</b></span>
+      <span class="slopfix__time"><b data-n="time" translate="no">0.0</b> s</span>
+    </p>
+  </div>
+
+  <div class="slopfix__win">
+    {SLOP.map((round, r) => (
+      <div class={`slopfix__page slopfix__slop slopfix__slop--${round.skin}`} data-round={r} data-llms-skip hidden>
+        {round.pieces.map((html, i) => <button type="button" class="slopfix__piece" data-i={i}><span class="slopfix__fake" dir="ltr" translate="no" aria-hidden="true" set:html={html} /></button>)}
+      </div>
+    ))}
+    <div class="slopfix__page slopfix__clean" data-no-zoom>
+      <p class="slopfix__piece">{headline}</p>
+      {cards.map((c) => (
+        <a class:list={['slopfix__piece', { 'slopfix__piece--img': c.image }]} href={c.href}>
+          {c.image && <Image src={c.image} alt="" widths={[220, 440]} sizes="220px" quality={78} loading="lazy" />}
+          <b translate={c.quote ? 'no' : undefined} dir={c.quote ? 'auto' : undefined}>{c.title}</b>
+          {c.big && <strong translate="no" dir="ltr">{c.big}{c.unit && <small>{c.unit}</small>}</strong>}
+          {c.lines && <span class="slopfix__lines">{c.lines.map((l) => <span>{l}</span>)}</span>}
+          {c.note && <span translate={c.quote ? 'no' : undefined}>{c.note}</span>}
+        </a>
+      ))}
+    </div>
+    <button type="button" class="slopfix__bot" hidden>
+      <span class="slopfix__botsay">Let me improve that!</span>
+      <span class="slopfix__botface" aria-hidden="true">✨</span>
+    </button>
+  </div>
+
+  <div class="slopfix__wizard" data-no-zoom>
+    <p class="slopfix__say" dir="auto" aria-live="polite" hidden></p>
+    <div class="slopfix__cat"><slot name="wizard" /></div>
+  </div>
+  <canvas class="slopfix__fx" aria-hidden="true"></canvas>
+
+  <div class="slopfix__card" data-card="start" hidden>
+    <p>An AI broke this page three times. Zap the broken pieces, and keep the AI helper from “improving” them again.</p>
+    <button type="button" class="slopfix__go">Start</button>
+  </div>
+  <div class="slopfix__card" data-card="round" hidden>
+    <p class="slopfix__big">Fixed!</p>
+    <p data-for="1">Next: cream and serif AI. Some pieces need two hits, and the AI helper is faster.</p>
+    <p data-for="2">Last one: black and neon AI. Everything needs two hits.</p>
+    <button type="button" class="slopfix__go">Next round</button>
+  </div>
+  <div class="slopfix__card" data-card="end" hidden>
+    <p class="slopfix__big">All fixed in <span data-n="total" translate="no">0</span> s!</p>
+    <p data-best="old">Your best time is <b data-n="best" translate="no">0</b> s.</p>
+    <p data-best="new">That’s your best time so far.</p>
+    <button type="button" class="slopfix__go">Play again</button>
+    {(next || back) && (
+      <p class="slopfix__links">
+        {next && <span>{next.text} <a href={next.href}>{next.label}</a></span>}
+        {back && <a href={back.href}>{back.label}</a>}
+      </p>
+    )}
+  </div>
+
+  <!-- What the wizard says and what screen readers hear, read by the script. -->
+  <div hidden data-words>
+    <span data-w="hello">Ugh, vibeslop. Let’s fix it.</span>
+    <span data-w="go">Zap the broken pieces!</span>
+    <span data-w="crack">Cracked it. Hit it again!</span>
+    <span data-w="fix0">Got it!</span>
+    <span data-w="fix1">Much better.</span>
+    <span data-w="fix2">Who approved that one?</span>
+    <span data-w="fix3">Next!</span>
+    <span data-w="wind">Quick, zap the AI helper!</span>
+    <span data-w="broke">It broke it again. Fix it!</span>
+    <span data-w="bot">Not today, helper.</span>
+    <span data-w="round">Clean! Ready for more?</span>
+    <span data-w="end">That’s how it’s done.</span>
+    <span data-w="piece">Zap the broken piece:</span>
+  </div>
+</div>
+
+<style>
+  .slopfix { --_a: var(--slopfix-accent, #35d3ea); --_on: var(--slopfix-on-accent, #04202c); --_s: var(--slopfix-scale, 1); position: relative; box-sizing: border-box; height: 100%; min-height: 480px; display: grid; grid-template: auto minmax(0, 1fr) / minmax(0, 1fr) 27%; gap: 10px 20px; color: #fff; }
+  .slopfix [hidden] { display: none !important; }
+  .slopfix__hud { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 2px 28px; min-height: 40px; }
+  .slopfix__hud > :global(:is(h1, h2)) { margin: 0; }
+  .slopfix__stats { display: flex; flex-wrap: wrap; gap: 0 26px; margin: 0; font-size: calc(17px * var(--_s)); }
+  .slopfix__stats b { font-variant-numeric: tabular-nums; }
+  .slopfix__time { min-width: 4.2em; text-align: end; }
+
+  /* The window: two pages on one grid, so every piece lies exactly over its twin. */
+  .slopfix__win { position: relative; overflow: hidden; border-radius: 18px; container-type: size; box-shadow: 0 0 0 2px #ffffff40; touch-action: manipulation; }
+  .slopfix__page { --f: clamp(20px, min(6.1cqw, 8cqh), 62px); position: absolute; inset: 0; box-sizing: border-box; padding: 3.4cqh 3cqw; display: grid; gap: clamp(8px, 2cqh, 14px); line-height: 1.25;
+    grid-template: "h h h h" calc(var(--f) * 3.3) "p p r r" 1.15fr "p p q q" 1fr "c b b t" 1fr / minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1fr); }
+  .slopfix__piece { box-sizing: border-box; min-width: 0; min-height: 0; margin: 0; overflow: hidden; text-align: start; }
+  .slopfix__piece:nth-child(1) { grid-area: h; } .slopfix__piece:nth-child(2) { grid-area: p; } .slopfix__piece:nth-child(3) { grid-area: r; } .slopfix__piece:nth-child(4) { grid-area: q; }
+  .slopfix__piece:nth-child(5) { grid-area: c; } .slopfix__piece:nth-child(6) { grid-area: b; } .slopfix__piece:nth-child(7) { grid-area: t; }
+
+  /* the tidy page */
+  .slopfix__clean { background: var(--slopfix-bg, #071637); }
+  .slopfix__clean > p { align-self: stretch; display: grid; align-content: safe center; font: 700 var(--f)/1.06 var(--slopfix-font, inherit); text-wrap: balance; }
+  .slopfix__clean > a { position: relative; display: flex; flex-direction: column; justify-content: space-between; gap: 4px; padding: clamp(8px, 2cqh, 18px) clamp(10px, 2.2cqw, 20px); border-radius: 14px; background: #0d2a66; color: #fff; text-decoration: none; font-size: clamp(12.5px, min(1.9cqw, 2.4cqh), 17px); }
+  .slopfix__clean b { font: 700 clamp(16px, min(3.1cqw, 4cqh), 28px)/1.12 var(--slopfix-font, inherit); }
+  .slopfix__clean > a:nth-child(2) { background: var(--slopfix-card, #2257a6); }
+  .slopfix__clean > a:nth-child(2) b { font-size: clamp(20px, min(4.6cqw, 6cqh), 44px); }
+  .slopfix__lines > span { display: block; padding: clamp(3px, .9cqh, 9px) 0; border-top: 1px solid #ffffff59; }
+  .slopfix__clean strong { font: 700 clamp(30px, min(7.6cqw, 9cqh), 74px)/.95 var(--slopfix-font, inherit); color: var(--_a); }
+  .slopfix__clean strong small { font-size: .36em; color: #dbe7f7; }
+  .slopfix__clean > a:nth-child(4) { background: #3b36a0; }
+  .slopfix__clean > a:nth-child(7) { background: var(--_a); color: var(--_on); }
+  .slopfix__clean > .slopfix__piece--img { justify-content: end; }
+  .slopfix__piece--img img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: var(--slopfix-photo, 50% 30%); }
+  .slopfix__piece--img::after { content: ""; position: absolute; inset: 40% 0 0; background: linear-gradient(transparent, #030a1ce6); }
+  .slopfix__piece--img b { position: relative; z-index: 1; font-size: clamp(14px, 2.2cqw, 20px); }
+  .slopfix__clean > a:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
+
+  /* the slop: one bad style a round */
+  .slopfix--live .slopfix__clean { pointer-events: none; clip-path: inset(100%); }
+  .slopfix__slop { user-select: none; -webkit-user-select: none; cursor: crosshair; }
+  .slopfix__slop > button { border: 0; padding: clamp(6px, 1.6cqh, 16px) clamp(10px, 2.2cqw, 18px); background: none; color: inherit; font: inherit; font-size: clamp(12px, min(1.9cqw, 2.4cqh), 16px); line-height: 1.3; cursor: inherit; }
+  .slopfix__slop > button:focus-visible { outline: 4px solid #fff; outline-offset: -4px; box-shadow: inset 0 0 0 7px #000; }
+  .slopfix__slop > button.is-hit { animation: slopfix-hit .3s; }
+  .slopfix__fake { height: 100%; display: flex; flex-direction: column; justify-content: center; align-items: start; gap: .3em; overflow-wrap: anywhere; }
+  .slopfix__slop > :first-child { padding: 0 4px; font-size: calc(var(--f) * .9); line-height: 1.08; }
+  .slopfix__slop > :first-child .slopfix__fake { display: block; height: auto; }
+  .slopfix__slop :global(i) { display: table; margin-bottom: 6px; padding: .5em .9em; border-radius: 99px; background: #ffffff38; font: 600 clamp(11px, 1.7cqw, 14px)/1 system-ui, sans-serif; letter-spacing: 0; }
+  .slopfix__slop :global(b) { font-size: 1.25em; line-height: 1.15; }
+  .slopfix__slop :global(em) { font-style: normal; font-size: 2.2em; line-height: 1; }
+  .slopfix__slop :global(strong) { font-size: clamp(28px, min(6.6cqw, 8cqh), 60px); line-height: 1; letter-spacing: -.04em; }
+  .slopfix__slop :global(q) { quotes: none; font-style: italic; }
+  .slopfix__slop :global(u) { padding: .3em .8em; border-radius: 99px; background: linear-gradient(90deg, #f0f, #80f); color: #fff; font-size: .55em; text-decoration: none; vertical-align: middle; white-space: nowrap; }
+  .slopfix__slop :global(code) { font: 12.5px/1.3 ui-monospace, Consolas, monospace; background: none; padding: 0; overflow-wrap: anywhere; }
+
+  .slopfix__slop--purple { background: linear-gradient(135deg, #667eea, #764ba2 55%, #f093fb); font-family: Inter, system-ui, sans-serif; color: #fff; }
+  .slopfix__slop--purple > :first-child { font-weight: 800; letter-spacing: -.03em; transform: rotate(-.8deg); }
+  .slopfix__slop--purple > :not(:first-child) { background: #ffffffeb; color: #3b2a63; border-radius: 26px; box-shadow: 0 14px 30px #3b0a7a55; }
+  .slopfix__slop--purple :global(strong) { color: #7c3aed; } .slopfix__slop--purple :global(code) { color: #c4002b; }
+  .slopfix__slop--cream { background: #f3ecdf; font-family: Georgia, "Times New Roman", serif; color: #2b211a; }
+  .slopfix__slop--cream > :not(:first-child) { background: #fffaf0; border-inline-start: 6px solid #c8643c; box-shadow: 0 2px 0 #d9cbb4; }
+  .slopfix__slop--cream :global(i) { background: #a84a26; color: #fff; } .slopfix__slop--cream :global(:is(q, strong, code)) { color: #a84a26; }
+  .slopfix__slop--cream > button:focus-visible, .slopfix__slop--purple > button:focus-visible { outline-color: #000; box-shadow: inset 0 0 0 7px #fff; }
+  .slopfix__slop--neon { background: #050505; font-family: ui-monospace, Consolas, monospace; color: #d9ffd9; }
+  .slopfix__slop--neon > :first-child { color: #39ff14; font-size: calc(var(--f) * .78); }
+  .slopfix__slop--neon > :not(:first-child) { background: #0d0d0d; border-radius: 4px; box-shadow: inset 0 0 0 1px #39ff14; }
+  .slopfix__slop--neon :global(i) { border-radius: 0; background: #39ff14; color: #000; } .slopfix__slop--neon :global(strong) { color: #39ff14; } .slopfix__slop--neon :global(code) { color: #ff7a94; }
+  .slopfix__slop--purple > :nth-child(2) { transform: rotate(-1.8deg); } .slopfix__slop > :nth-child(3) { transform: rotate(1.3deg); } .slopfix__slop > :nth-child(4) { transform: rotate(-1deg); }
+  .slopfix__slop > :nth-child(5) { transform: rotate(2.4deg); } .slopfix__slop > :nth-child(6) { transform: rotate(-1.3deg); } .slopfix__slop > :nth-child(7) { transform: rotate(2deg); }
+  @keyframes slopfix-hit { 25% { translate: -7px 3px; } 60% { translate: 6px -2px; } }
+
+  /* the AI helper */
+  .slopfix__bot { position: absolute; z-index: 3; left: 0; top: 0; width: 76px; height: 76px; margin: -38px 0 0 -38px; padding: 0; border: 0; border-radius: 50%; background: none; color: #fff; cursor: crosshair; transition: left .55s cubic-bezier(.3, .7, .3, 1), top .55s cubic-bezier(.3, .7, .3, 1); }
+  .slopfix__botface { display: grid; place-items: center; width: 100%; height: 100%; border-radius: 50%; background: conic-gradient(from 45deg, #ff5fa2, #ffb03a, #7c5cff, #ff5fa2); box-shadow: 0 0 0 4px #fff, 0 6px 24px #000a; font-size: 34px; }
+  .slopfix__bot::after { content: ""; position: absolute; inset: -16px; border-radius: 50%; border: 5px solid #ff3b6b; opacity: 0; }
+  .slopfix__bot.is-winding::after { opacity: 1; animation: slopfix-wind var(--wind, 2s) linear forwards; }
+  .slopfix__bot.is-winding .slopfix__botface { animation: slopfix-shake .16s linear infinite; }
+  .slopfix__bot:focus-visible { outline: 4px solid #fff; outline-offset: 6px; }
+  .slopfix__botsay { position: absolute; bottom: calc(100% + 30px); left: 50%; transform: translateX(-50%); padding: 6px 12px; border-radius: 12px; background: #fff; color: #3b1a6b; font: 700 calc(14px * var(--_s))/1.2 system-ui, sans-serif; width: max-content; max-width: 160px; }
+  .slopfix__bot.is-low .slopfix__botsay { bottom: auto; top: calc(100% + 30px); }
+  .slopfix__bot.is-left .slopfix__botsay { left: 0; transform: none; } .slopfix__bot.is-right .slopfix__botsay { left: auto; right: 0; transform: none; }
+  @keyframes slopfix-wind { from { transform: scale(1.5); } to { transform: scale(.78); } }
+  @keyframes slopfix-shake { 25% { transform: translate(2px, -2px); } 75% { transform: translate(-2px, 2px); } }
+
+  /* the wizard, the light and the cards */
+  .slopfix__wizard { display: flex; flex-direction: column; justify-content: end; align-items: center; min-height: 0; min-width: 0; pointer-events: none; }
+  .slopfix__cat { width: 118%; margin-bottom: -8px; transform-origin: 60% 100%; }
+  .slopfix__cat :global(img) { display: block; width: 100%; height: auto; max-height: 58vh; object-fit: contain; }
+  .slopfix__cat.is-zap { animation: slopfix-zap .34s; }
+  @keyframes slopfix-zap { 30% { transform: rotate(-5deg) translate(-8px, 6px); } 65% { transform: rotate(2deg); } }
+  .slopfix__say { position: relative; margin: 0 0 18px; max-width: 100%; padding: 12px 18px; border-radius: 18px; background: #fff; color: #0b1838; font: 700 calc(clamp(16px, 1.6vw, 22px) * var(--_s))/1.2 var(--slopfix-font, inherit); text-align: center; text-wrap: balance; }
+  .slopfix__say::after { content: ""; position: absolute; top: 100%; left: 50%; border: 10px solid transparent; border-top-color: #fff; border-left-width: 0; }
+  .slopfix__fx { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 4; }
+  .slopfix__card { grid-area: 2 / 1; z-index: 5; place-self: center; width: min(27em, 88%); max-height: 94%; overflow: auto; box-sizing: border-box; padding: 24px 28px; border-radius: 20px; background: #030a1cf2; box-shadow: 0 0 0 3px var(--_a), 0 24px 60px #000a; text-align: center; font-size: calc(17px * var(--_s)); line-height: 1.4; animation: slopfix-in .5s cubic-bezier(.2, .9, .2, 1); }
+  .slopfix__win { grid-area: 2 / 1; }
+  .slopfix__card p { margin: 0 0 14px; text-wrap: balance; }
+  .slopfix__card .slopfix__big { font: 700 calc(32px * var(--_s))/1.1 var(--slopfix-font, inherit); }
+  .slopfix__go { min-height: 52px; padding: 8px 34px; border: 0; border-radius: 99px; background: var(--_a); color: var(--_on); font: 700 calc(20px * var(--_s))/1.2 var(--slopfix-font, inherit); cursor: pointer; }
+  .slopfix__go:hover { background: #fff; }
+  .slopfix__go:focus-visible, .slopfix__card a:focus-visible { outline: 3px solid #fff; outline-offset: 4px; }
+  .slopfix__card .slopfix__links { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 22px; margin: 18px 0 0; }
+  .slopfix__links a { color: var(--_a); font-weight: 700; display: inline-block; padding: 4px 0; }
+  @keyframes slopfix-in { from { opacity: 0; transform: translateY(20px); pointer-events: none; } to { pointer-events: auto; } }
+
+  @media (max-width: 700px), (max-width: 1000px) and (orientation: portrait) {
+    .slopfix { grid-template: auto minmax(0, 1fr) 124px / minmax(0, 1fr); gap: 8px; }
+    .slopfix__hud { gap: 0 16px; }
+    .slopfix__stats { gap: 0 16px; font-size: calc(15px * var(--_s)); }
+    .slopfix__page { --f: clamp(20px, min(7.6cqw, 5.4cqh), 58px); padding: 12px; gap: 8px; grid-template: "h h" calc(var(--f) * 3.9) "p p" 1.6fr "r r" .8fr "q q" 1fr "c b" 1.1fr "t t" .62fr / 2fr 3fr; }
+    .slopfix__clean > a { font-size: clamp(12.5px, 2.2cqh, 19px); padding-block: 6px; }
+    .slopfix__clean b { font-size: clamp(15px, 3cqh, 28px); } .slopfix__clean > a:nth-child(2) b { font-size: clamp(19px, 3.8cqh, 36px); }
+    .slopfix__clean > a:is(:nth-child(3), :nth-child(7)) { flex-direction: row; align-items: center; }
+    .slopfix__lines > span { padding: .25cqh 0; line-height: 1.15; }
+    .slopfix__slop > button { font-size: clamp(12px, 2.1cqh, 18px); }
+    .slopfix__slop > :nth-child(n+3):nth-child(-n+7) .slopfix__fake { gap: .1em; }
+    .slopfix__slop > :is(:nth-child(3), :nth-child(7)) .slopfix__fake { flex-direction: row; align-items: center; justify-content: space-between; }
+    .slopfix__slop :global(em) { display: none; }
+    .slopfix__clean strong, .slopfix__slop :global(strong) { font-size: clamp(28px, 6cqh, 56px); }
+    .slopfix__wizard { flex-direction: row; justify-content: space-between; align-items: end; gap: 26px; }
+    .slopfix__cat { order: -1; flex: none; width: 108px; margin: 0; }
+    .slopfix__cat :global(img) { max-height: none; }
+    .slopfix__say { flex: 1; margin: 0; align-self: center; font-size: calc(17px * var(--_s)); padding: 10px 14px; }
+    .slopfix__say::after { top: 50%; left: auto; inset-inline-end: 100%; margin-top: -8px; border: 8px solid transparent; border-inline-end-color: #fff; border-inline-start-width: 0; }
+    .slopfix__card { padding: 20px 18px; }
+    .slopfix__bot { width: 64px; height: 64px; margin: -32px 0 0 -32px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .slopfix *, .slopfix *::after { animation: none !important; transition: none !important; }
+  }
+</style>
+
+<script>
+  type Point = { x: number; y: number };
+  type Box = Point & { w: number; h: number };
+  interface Piece { btn: HTMLButtonElement; box: Box; hp: number; k: number }   // k: how much of the tidy piece shows, 0 to 1
+  // hp: hits each piece needs (headline first); every: seconds between the helper's visits; wind: seconds to stop it.
+  const ROUNDS = [
+    { hp: [1, 1, 1, 1, 1, 1, 1], every: 3.4, wind: 2.4 },
+    { hp: [2, 2, 1, 2, 1, 1, 1], every: 2.8, wind: 1.9 },
+    { hp: [2, 2, 2, 2, 2, 2, 2], every: 2.2, wind: 1.6 },
+  ];
+  const calm = matchMedia('(prefers-reduced-motion: reduce)');
+
+  document.querySelectorAll<HTMLElement>('.slopfix').forEach((root) => {
+    const $ = <T extends Element = HTMLElement>(s: string) => root.querySelector<T>(s)!;
+    const win = $('.slopfix__win'), clean = $('.slopfix__clean'), cat = $('.slopfix__cat'), sayBox = $('.slopfix__say'), bot = $<HTMLButtonElement>('.slopfix__bot');
+    const fx = $<HTMLCanvasElement>('.slopfix__fx'), pen = fx.getContext('2d')!, stats = $('.slopfix__stats');
+    const slops = [...root.querySelectorAll<HTMLElement>('.slopfix__slop')], twins = [...clean.children] as HTMLElement[];
+    const tip = (root.dataset.tip ?? '').split(' ').map(Number), accent = getComputedStyle(root).getPropertyValue('--_a').trim() || '#35d3ea';
+    const word = (k: string) => $(`[data-w="${k}"]`).textContent!.trim();
+    const say = (k: string) => { sayBox.hidden = false; sayBox.textContent = word(k); };
+    const num = (k: string, v: string) => root.querySelectorAll(`[data-n="${k}"]`).forEach((el) => { if (el.textContent !== v) el.textContent = v; });
+    const pick = <T,>(list: T[]) => list[Math.floor(Math.random() * list.length)]!;
+
+    let mode: 'idle' | 'play' | 'flood' | 'card' = 'idle';
+    let round = 0, time = 0, pieces: Piece[] = [], W = 0, H = 0, off: Point = { x: 0, y: 0 }, gem: Point = { x: 0, y: 0 };
+    let flood = 0, aimed = false, seen = false, raf = 0, last = 0, clock = 0;
+    const lens = { x: 0, y: 0, r: 0, tx: 0, ty: 0 };                    // the staff's light, in window coordinates
+    const helper = { at: 'away' as 'away' | 'fly' | 'wind', t: 0, slow: 1, target: null as Piece | null };
+    let beams: (Point & { a: number })[] = [], sparks: (Point & { vx: number; vy: number; l: number; z: number; c: string })[] = [];
+
+    root.classList.add('slopfix--live');
+    clean.setAttribute('aria-hidden', 'true');
+    clean.inert = true;
+    slops.forEach((s) => [...s.children].forEach((b, i) => b.setAttribute('aria-label', `${word('piece')} ${twins[i]!.querySelector('b')?.textContent ?? twins[i]!.textContent}`)));
+
+    // ---- sizes: measured when they change, never in a loop ----
+    function measure(): void {
+      const a = root.getBoundingClientRect(), b = win.getBoundingClientRect(), img = cat.querySelector('img');
+      if (!a.width) return;
+      W = b.width; H = b.height; off = { x: b.left - a.left, y: b.top - a.top };
+      if (img) {
+        // The picture's own box: object-fit: contain may leave room around it.
+        const c = img.getBoundingClientRect(), ratio = (img.naturalWidth || img.width) / (img.naturalHeight || img.height) || 1;
+        const w = Math.min(c.width, c.height * ratio), h = w / ratio;
+        gem = { x: c.left + (c.width - w) / 2 + w * tip[0]! - b.left, y: c.top + (c.height - h) / 2 + h * tip[1]! - b.top };
+      }
+      // A long headline (another language) gets smaller until it fits.
+      const head = twins[0]!;
+      head.style.fontSize = '';
+      for (let k = 1; k > 0.6 && head.scrollHeight > head.clientHeight + 1; k -= 0.06) head.style.fontSize = `calc(var(--f) * ${k.toFixed(2)})`;
+      twins.forEach((t, i) => { if (pieces[i]) pieces[i]!.box = { x: t.offsetLeft, y: t.offsetTop, w: t.offsetWidth, h: t.offsetHeight }; });
+      const d = Math.min(2, devicePixelRatio || 1);
+      fx.width = Math.round(a.width * d); fx.height = Math.round(a.height * d);
+      pen.setTransform(d, 0, 0, d, 0, 0);
+      paint(0);
+    }
+    const sizes = new ResizeObserver(measure);
+    sizes.observe(root); sizes.observe(win); sizes.observe(cat);
+
+    // ---- drawing: the tidy page shows through holes, and light goes on the canvas ----
+    function paint(dt: number): void {
+      const n = (v: number) => v.toFixed(1), circle = (x: number, y: number, r: number) => `M${n(x - r)} ${n(y)}a${n(r)} ${n(r)} 0 1 1 ${n(2 * r)} 0a${n(r)} ${n(r)} 0 1 1 ${n(-2 * r)} 0Z`;
+      const holes = pieces.filter((p) => p.k > 0.01).map(({ box: b, k }) => {
+        const w = (b.w + 8) * k, h = (b.h + 8) * k, x = b.x + b.w / 2 - w / 2, y = b.y + b.h / 2 - h / 2, r = Math.min(16, w / 2, h / 2);
+        return `M${n(x + r)} ${n(y)}h${n(w - 2 * r)}a${n(r)} ${n(r)} 0 0 1 ${n(r)} ${n(r)}v${n(h - 2 * r)}a${n(r)} ${n(r)} 0 0 1 ${n(-r)} ${n(r)}h${n(2 * r - w)}a${n(r)} ${n(r)} 0 0 1 ${n(-r)} ${n(-r)}v${n(2 * r - h)}a${n(r)} ${n(r)} 0 0 1 ${n(r)} ${n(-r)}Z`;
+      });
+      if (lens.r > 1) holes.push(circle(lens.x, lens.y, lens.r));
+      if (flood) holes.push(circle(gem.x, gem.y, flood));
+      clean.style.clipPath = holes.length ? `path("${holes.join('')}")` : 'inset(100%)';
+
+      const { x: ox, y: oy } = off;
+      pen.clearRect(0, 0, fx.width, fx.height);
+      pen.lineCap = 'round';
+      const ring = (x: number, y: number, r: number) => {
+        for (const [w, c, a] of [[9, accent, 0.45], [3, '#eaffff', 0.95]] as const) { pen.globalAlpha = a; pen.strokeStyle = c; pen.lineWidth = w; pen.beginPath(); pen.arc(x, y, r, 0, 7); pen.stroke(); }
+      };
+      if (lens.r > 1) {
+        const a = Math.atan2(lens.y - gem.y, lens.x - gem.x);
+        pen.globalAlpha = 0.5; pen.strokeStyle = '#bff8ff'; pen.lineWidth = 1.5; pen.setLineDash([2, 9]);
+        pen.beginPath(); pen.moveTo(gem.x + ox, gem.y + oy); pen.lineTo(lens.x + ox - Math.cos(a) * lens.r, lens.y + oy - Math.sin(a) * lens.r); pen.stroke(); pen.setLineDash([]);
+        ring(lens.x + ox, lens.y + oy, lens.r);
+      }
+      for (const b of beams) {
+        b.a -= dt * 3.4;
+        if (b.a <= 0) continue;
+        for (const [w, c] of [[16, accent], [6, '#eaffff']] as const) {
+          pen.globalAlpha = b.a * (w > 9 ? 0.45 : 1); pen.strokeStyle = c; pen.lineWidth = w * b.a; pen.beginPath(); pen.moveTo(gem.x + ox, gem.y + oy);
+          for (let i = 1; i < 6; i++) pen.lineTo(gem.x + ox + (b.x - gem.x) * i / 6 + (Math.random() - 0.5) * 26, gem.y + oy + (b.y - gem.y) * i / 6 + (Math.random() - 0.5) * 26);
+          pen.lineTo(b.x + ox, b.y + oy); pen.stroke();
+        }
+      }
+      for (const s of sparks) {
+        s.l -= dt; s.x += s.vx * dt; s.y += s.vy * dt; s.vy += 520 * dt;
+        pen.globalAlpha = Math.max(0, Math.min(1, s.l * 1.6)); pen.fillStyle = s.c; pen.fillRect(s.x + ox - s.z / 2, s.y + oy - s.z / 2, s.z, s.z);
+      }
+      pen.globalAlpha = 1;
+      beams = beams.filter((b) => b.a > 0); sparks = sparks.filter((s) => s.l > 0);
+    }
+    function boom(x: number, y: number, n = 30, colours = ['#eaffff', accent, '#8f8bff', '#fff']): void {
+      if (calm.matches) return;
+      beams.push({ x, y, a: 1 });
+      for (let i = 0; i < n; i++) {
+        const a = Math.random() * 7, v = 90 + Math.random() * 400;
+        sparks.push({ x, y, vx: Math.cos(a) * v, vy: Math.sin(a) * v - 120, l: 0.35 + Math.random() * 0.55, z: 3 + Math.random() * 7, c: pick(colours) });
+      }
+      cat.classList.remove('is-zap'); void cat.offsetWidth; cat.classList.add('is-zap');
+    }
+
+    // ---- the loop: runs only on screen, and only while the light, the clock or a spark moves ----
+    function tick(now: number): void {
+      raf = 0;
+      const dt = Math.min(0.25, Math.max(0, (now - last) / 1000)), still = calm.matches;
+      last = now; clock += dt;
+      if (mode === 'play') { time += dt; num('time', time.toFixed(1)); help(dt); }
+      if (mode === 'idle' && !still) { lens.tx = W * (0.5 + Math.sin(clock * 0.9) * 0.38); lens.ty = H * (0.5 + Math.sin(clock * 1.37) * 0.36); }
+      const size = mode === 'play' ? Math.min(W, H) * 0.13 * (aimed ? 1 : 0) : mode === 'idle' && !still ? Math.min(W, H) * 0.2 : 0;
+      const ease = (speed: number) => (still ? 1 : 1 - Math.exp(-dt * speed));
+      lens.x += (lens.tx - lens.x) * ease(mode === 'play' ? 26 : 4); lens.y += (lens.ty - lens.y) * ease(mode === 'play' ? 26 : 4);
+      lens.r += (size - lens.r) * ease(10);
+      pieces.forEach((p, i) => { p.k += ((p.hp <= 0 ? 1 : p.hp < ROUNDS[round]!.hp[i]! ? 0.55 : 0) - p.k) * ease(13); });
+      if (mode === 'flood') {
+        const all = Math.hypot(W, H) * 1.6;
+        flood = still ? all : flood + dt * all * 1.5;
+        if (flood >= all) finish();
+      }
+      paint(dt);
+      if (mode === 'play' || mode === 'flood' || (mode === 'idle' && !still) || beams.length || sparks.length) wake();
+    }
+    function wake(): void { if (!raf && seen) { if (!last || performance.now() - last > 300) last = performance.now(); raf = requestAnimationFrame(tick); } }
+
+    // ---- the AI helper: flies to a repaired piece, winds up, and breaks it again unless it's zapped ----
+    function place(p: Point): void {
+      bot.style.left = `${p.x}px`; bot.style.top = `${p.y}px`;
+      bot.classList.toggle('is-low', p.y < 130); bot.classList.toggle('is-left', p.x < 90); bot.classList.toggle('is-right', p.x > W - 90);
+    }
+    const middle = ({ box: b }: Piece): Point => ({ x: b.x + b.w / 2, y: b.y + b.h / 2 });
+    function away(seconds: number): void {
+      if (document.activeElement === bot) focusNext();
+      Object.assign(helper, { at: 'away', t: seconds, target: null });
+      bot.classList.remove('is-winding'); bot.hidden = true;
+    }
+    function help(dt: number): void {
+      helper.t -= dt;
+      if (helper.t > 0) return;
+      const r = ROUNDS[round]!;
+      if (helper.at === 'away') {
+        const fixed = pieces.filter((p) => p.hp <= 0);
+        if (!fixed.length) { helper.t = 0.4; return; }
+        helper.target = pick(fixed); helper.at = 'fly'; helper.t = 0.6;
+        place({ x: W * Math.random(), y: -60 }); bot.hidden = false; void bot.offsetWidth; place(middle(helper.target));
+      } else if (helper.at === 'fly') {
+        helper.at = 'wind'; helper.t = r.wind * helper.slow;
+        bot.style.setProperty('--wind', `${helper.t}s`); bot.classList.add('is-winding'); say('wind');
+      } else if (helper.target) {
+        const p = helper.target;
+        p.hp = r.hp[pieces.indexOf(p)]!; p.btn.disabled = false; left(); say('broke');
+        helper.slow *= 1.3; away(r.every * helper.slow);
+      }
+    }
+    bot.addEventListener('click', () => {
+      if (mode !== 'play') return;
+      const w = win.getBoundingClientRect(), b = bot.getBoundingClientRect();
+      boom(b.left + b.width / 2 - w.left, b.top + b.height / 2 - w.top, 44, ['#ff5fa2', '#ffb03a', '#7c5cff', '#fff']);
+      say('bot'); away(ROUNDS[round]!.every * helper.slow + 1.2); wake();
+    });
+
+    // ---- playing ----
+    const left = () => { const n = pieces.filter((p) => p.hp > 0).length; num('left', String(n)); return n; };
+    const focusNext = () => pieces.find((p) => p.hp > 0)?.btn.focus({ preventScroll: true });
+    function aim(x: number, y: number): void { if (!aimed) { lens.x = x; lens.y = y; } aimed = true; lens.tx = x; lens.ty = y; wake(); }
+    function hit(p: Piece): void {
+      if (mode !== 'play' || p.hp <= 0) return;
+      const c = middle(p);
+      p.hp--;
+      boom(c.x, c.y);
+      p.btn.classList.remove('is-hit'); void p.btn.offsetWidth; p.btn.classList.add('is-hit');
+      if (p.hp > 0) { say('crack'); return wake(); }
+      const keyboard = document.activeElement === p.btn && p.btn.matches(':focus-visible');
+      p.btn.disabled = true;
+      if (left()) { say(`fix${Math.floor(Math.random() * 4)}`); if (keyboard) focusNext(); } else {
+        mode = 'flood'; flood = 1; away(99);
+        boom(c.x, c.y, 60);
+      }
+      wake();
+    }
+    slops.forEach((s) => s.addEventListener('click', (e) => {
+      const btn = (e.target as Element).closest('button'), p = pieces.find((q) => q.btn === btn);
+      if (p) hit(p);
+    }));
+    win.addEventListener('focusin', (e) => { const p = pieces.find((q) => q.btn === e.target); if (p && mode === 'play' && p.btn.matches(':focus-visible')) { const c = middle(p); aim(c.x, c.y); } });
+    win.addEventListener('click', () => { if (mode === 'idle' && pieces.length) start(0, false); }); // a press on the broken page starts it too
+    for (const type of ['pointermove', 'pointerdown'] as const) win.addEventListener(type, (e) => { if (mode === 'play') { const w = win.getBoundingClientRect(); aim(e.clientX - w.left, e.clientY - w.top); } });
+
+    const card = (name?: string) => root.querySelectorAll<HTMLElement>('[data-card]').forEach((c) => { c.hidden = c.dataset.card !== name; });
+    function set(r: number): void {
+      round = r; flood = 0; aimed = false; lens.r = 0;
+      slops.forEach((s, i) => { s.hidden = i !== r; s.inert = mode !== 'play'; });
+      pieces = [...slops[r]!.children].map((b, i) => { const btn = b as HTMLButtonElement; btn.disabled = false; return { btn, box: { x: 0, y: 0, w: 0, h: 0 }, hp: ROUNDS[r]!.hp[i]!, k: 0 }; });
+      helper.slow = 1; away(ROUNDS[r]!.every);
+      num('round', String(r + 1)); left(); measure();
+    }
+    function start(r: number, keyboard: boolean): void {
+      if (r === 0) { time = 0; num('time', '0.0'); }
+      mode = 'play'; stats.hidden = false;
+      card(); set(r); say('go');
+      if (keyboard) focusNext();
+      wake();
+    }
+    function finish(): void {
+      mode = 'card'; slops[round]!.inert = true;
+      const last = round === ROUNDS.length - 1;
+      if (last) {
+        const total = Math.round(time * 10) / 10, best = record(total);
+        num('total', total.toFixed(1)); num('best', best.toFixed(1));
+        root.querySelectorAll<HTMLElement>('[data-best]').forEach((el) => { el.hidden = (el.dataset.best === 'new') !== (total <= best); });
+      }
+      root.querySelectorAll<HTMLElement>('[data-for]').forEach((el) => { el.hidden = el.dataset.for !== String(round + 1); });
+      say(last ? 'end' : 'round');
+      card(last ? 'end' : 'round');
+      $(`[data-card="${last ? 'end' : 'round'}"] .slopfix__go`).focus({ preventScroll: true });
+    }
+    /** Keeps the best time next to whatever else is saved under that key, and returns it. */
+    function record(total: number): number {
+      let saved: Record<string, unknown> = {};
+      const key = root.dataset.store;
+      try { if (key) saved = JSON.parse(localStorage.getItem(key) || '{}') as Record<string, unknown>; } catch { /* nothing saved, or private mode */ }
+      const old = Number(saved.slopBest) || bestHere, best = old ? Math.min(old, total) : total;
+      bestHere = best;
+      try { if (key) localStorage.setItem(key, JSON.stringify({ ...saved, slopBest: best })); } catch { /* private mode: kept until the page closes */ }
+      return best;
+    }
+    let bestHere = 0;
+    root.querySelectorAll<HTMLButtonElement>('.slopfix__go').forEach((b) => b.addEventListener('click', () => {
+      start(mode === 'card' && round < ROUNDS.length - 1 ? round + 1 : 0, usedKeys);
+    }));
+    let usedKeys = false;
+    root.addEventListener('keydown', () => { usedKeys = true; });
+    root.addEventListener('pointerdown', () => { usedKeys = false; });
+
+    new IntersectionObserver((entries) => {
+      const now = entries.some((e) => e.isIntersecting), first = now && !pieces.length;
+      seen = now;
+      if (first) { set(0); say('hello'); card('start'); paint(0); }
+      if (now) wake(); else { cancelAnimationFrame(raf); raf = 0; }
+    }).observe(root);
+  });
+</script>

@@ -9,7 +9,9 @@ It is being moved here from Squarespace. The **contact form** and **invoicing** 
 ## How it is built
 
 - Astro and TypeScript, published on GitHub Pages. The reasons are in [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
-- The home page is `src/pages/index.astro`. The company's address, email and links are in `COMPANY` in `src/lib/site.ts`.
+- The home page is `src/pages/index.astro`: one screen, a circuit map whose chips open each part. Its words are in that file and in `src/lib/home.ts`.
+- **Fix the slop** (`src/pages/fix-the-slop.astro`) is a minigame: an AI broke the page, and you fix it.
+- The company's address, email and links are in `COMPANY` in `src/lib/site.ts`.
 - Blog posts are Markdown files in `src/content/blog/`.
 - The site is set up for 15 languages. The menu, settings and footer are translated. The home page text shows in English until its translations are written ([CLAUDE.md](CLAUDE.md), "Translations").
 - Every build also writes `llms.txt`, a Markdown copy of each page and `sitemap.xml`.

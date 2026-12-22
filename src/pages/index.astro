@@ -1,12 +1,19 @@
 ---
-// The home page: the words, order and look of wizarddeosolutions.com as it was on Squarespace on 2026-12-21.
+// The home page: one screen, no long scroll. The business is a circuit map around the cat (Deovandski's pick,
+// 2026-12-21), and each chip opens its part in place. The words come from the Squarespace site (src/lib/home.ts).
 // The contact form and invoicing stay on Squarespace; COMPANY.contactForm in src/lib/site.ts is the link to the form.
+import { getCollection } from 'astro:content';
 import { Image } from 'astro:assets';
 import Base from '../layouts/Base.astro';
 import LinkedInSections from '../components/LinkedInSections.astro';
+import CircuitMap from '../components/reusable/CircuitMap.astro';
+import CircuitSky from '../components/reusable/CircuitSky.astro';
 import FastTab from '../components/reusable/FastTab.astro';
-import { COMPANY, SITE_DESCRIPTION, SITE_NAME } from '../lib/site';
-import logo from '../assets/home/wizard-deo-solutions-logo.jpg';
+import HourCost from '../components/reusable/HourCost.astro';
+import { HEADLINE, PHILOSOPHY, RATE, RATE_STEP } from '../lib/home';
+import { published } from '../lib/blog';
+import { COMPANY, SITE_DESCRIPTION, SITE_NAME, url } from '../lib/site';
+import cat from '../assets/home/wizard-cat.webp';
 import atDesk from '../assets/home/deovandski-at-his-desk.jpg';
 import stoneHands from '../assets/home/deovandski-stone-hands.jpg';
 
@@ -14,138 +21,112 @@ const portraits = [
   { src: atDesk, alt: 'Deovandski smiling at his desk, with the Wizard Deo Solutions cat on both monitors' },
   { src: stoneHands, alt: 'Deovandski with his palms together on a foggy bridge, in front of giant stone hands' },
 ];
+const posts = published(await getCollection('blog')).slice(0, 3);
+const hasLinkedIn = (await getCollection('recommendations')).length + (await getCollection('linkedinPosts')).length > 0;
+
+const nodes = [
+  { href: '#philosophy', label: 'Our philosophy', hint: `How we work, at $${RATE}/hour` },
+  ...(hasLinkedIn ? [{ href: '#linkedin', label: 'Recommendations', hint: 'From LinkedIn' }] : []),
+  { href: '#ceo', label: 'CEO & Founder', hint: 'Meet Deo' },
+  { href: '#blog', label: 'Blog', hint: 'The newest posts' },
+  { href: url('fix-the-slop/'), label: 'Fix the slop', hint: 'Play the minigame', play: true },
+  { href: '#contact', label: 'Let’s Talk', hint: 'We’ll get back ASAP!' },
+];
 ---
-<Base title={`${SITE_NAME} | Transform Your Business Today`} description={SITE_DESCRIPTION}>
+<Base title={`${SITE_NAME} | Transform Your Business Today`} description={SITE_DESCRIPTION} bodyClass="page-full">
+  <CircuitSky />
   <div class="home">
-    <section class="intro">
-      <h1>Vibeslop fixer! From F&amp;O to PHP and React.js, Deo is here to make it happen!🧙</h1>
-      <Image class="round intro__logo" src={logo} widths={[270, 540, 1080]} sizes="270px" quality={85}
-        alt="A cartoon black and white cat wearing a blue wizard hat and glasses, holding a blue crystal staff, with a digital network background. Text reads 'Wizard Deo Solutions'." />
-    </section>
+  <CircuitMap nodes={nodes}>
+    <h1 slot="title">{HEADLINE}</h1>
+    <Image slot="core" src={cat} alt="" widths={[260, 520, 813]} sizes="(max-width: 760px) 200px, 340px" quality={85} loading="eager" />
 
-    <section class="split" id="philosophy">
-      <h2 class="big">Our philosophy</h2>
+    <section id="philosophy">
+      <h2>Our philosophy</h2>
       <div class="points">
-        <FastTab title="Async Availability" icon="plus" open>
-          <h3 slot="title">Async Availability</h3>
-          <p>Our business provides ad hoc support across many technology stacks, with a focus on x++, React.js, C# &amp; PHP.</p>
-          <p>We are your go-to contact for complex issues your in-house devs can’t solve, or for lower-priority items you don’t need on a tight deadline.</p>
-          <p>If you need 24/7 F&amp;O support or don’t have in-house personnel to support the system, consider companies like Stoneridge Software. They were the CEO’s stepping stone to becoming an F&amp;O-certified technical architect.</p>
+        <FastTab title="Services" icon="plus" id="services" name="philosophy" summary={`$${RATE}/hour`} open>
+          <h3 slot="title">Services</h3>
+          <p>We have a simple and straightforward fee structure! No subscriptions, no special rates, or tailored contracts.</p>
+          <p><strong>Hourly (Ad hoc)</strong>: ${RATE}/hour.</p>
+          <HourCost rate={RATE} step={RATE_STEP} />
+          <p class="small">All work is billed in {RATE_STEP}h increments.</p>
+          <p class="small">We will send all invoices through Squarespace. NET30 unless agreed otherwise. We accept ACH/Credit cards, and we are PCI Compliant!</p>
         </FastTab>
-        <FastTab title="AI is a tool, not the solution" icon="plus">
-          <h3 slot="title">AI is a tool, not the solution</h3>
-          <p>AI, like the internet itself, is a tool. We will use it to increase efficiency and cut costs, but we won't push it on everything without a second thought just because it’s the new hot thing everyone talks about.</p>
-          <p>That is why we also specialize in fixing vibe slop! We know how to get the most out of AI tooling!</p>
-          <p>Claude Code is our favorite tool to assist with coding.</p>
-        </FastTab>
-        <FastTab title="Long term friends and partners" icon="plus">
-          <h3 slot="title">Long term friends and partners</h3>
-          <p>We’re here long-term, and we want to connect and help each other grow! It brings us satisfaction to collaborate and have a partner happy to see the fruits of our labor!</p>
-        </FastTab>
-        <FastTab title="Straight to the point!" icon="plus">
-          <h3 slot="title">Straight to the point!</h3>
-          <p>Software should make life easier. We like money, but we’ll still tell you when a requirement is unfeasible, creates <strong>massive technical debt</strong>, or wastes development budget.</p>
-          <p>If something threatens the long‑term health of your architecture, we’ll help you assess the fit, explore alternatives, and bring in additional wizards to evaluate third‑party tools that reduce custom code and maintenance.</p>
-          <p>Our goal is simple: deliver the strongest solution using your business needs, technical realities, and the best tools available.</p>
-        </FastTab>
+        {PHILOSOPHY.map((point) => (
+          <FastTab title={point.title} icon="plus" name="philosophy">
+            <h3 slot="title">{point.title}</h3>
+            {point.paragraphs.map((p) => <p set:html={p} />)}
+          </FastTab>
+        ))}
       </div>
     </section>
 
-    <section class="split split--services" id="services">
-      <h2 class="big">Services</h2>
-      <div>
-        <p>We have a simple and straightforward fee structure! No subscriptions, no special rates, or tailored contracts.</p>
-        <p><strong>Hourly (Ad hoc)</strong>: $109/hour.</p>
-        <p class="small">We will send all invoices through Squarespace. NET30 unless agreed otherwise. We accept ACH/Credit cards, and we are PCI Compliant!</p>
-        <p class="small">All work is billed in 0.5h increments.</p>
-      </div>
-    </section>
+    {hasLinkedIn && <section id="linkedin"><LinkedInSections /></section>}
 
-    <LinkedInSections />
-
-    <section class="talk" id="contact">
-      <h2 class="big">Let's Talk 🧙</h2>
-      <p>We’ll get back ASAP!</p>
-      <a class="btn" href={COMPANY.contactForm}>Open the contact form</a>
-    </section>
-
-    <section class="ceo" id="ceo">
-      <div class="ceo__text">
-        <h2>CEO &amp; Founder:</h2>
-        <p class="ceo__name" translate="no">Deovandski Skibinski Junior</p>
+    <section id="ceo">
+      <h2>CEO &amp; Founder:</h2>
+      <p class="name" translate="no">Deovandski Skibinski Junior</p>
+      <div class="photos">
+        {portraits.map((p) => <Image src={p.src} alt={p.alt} widths={[280, 560, 800]} sizes="(max-width: 760px) 44vw, 340px" quality={82} />)}
       </div>
-      <div class="ceo__photos">
-        {portraits.map((p) => <Image class="round" src={p.src} alt={p.alt} widths={[280, 560, 800]} sizes="(max-width: 760px) 44vw, 280px" quality={82} />)}
-      </div>
-      <div class="ceo__links">
+      <div class="links">
         <a class="btn" href={COMPANY.linkedin} translate="no">LinkedIn</a>
         <a class="btn" href={COMPANY.blog}>Blog</a>
       </div>
     </section>
 
-    <section class="company" id="address">
-      <h2 translate="no">{COMPANY.legalName}</h2>
+    <section id="blog">
+      <h2>Blog</h2>
+      <ul class="posts-short">
+        {posts.map((p) => <li><h3><a href={url(`blog/${p.id}/`)}>{p.data.title}</a></h3><p>{p.data.description}</p></li>)}
+      </ul>
+      <a class="btn" href={url('blog/')}>All posts</a>
+    </section>
+
+    <section id="contact">
+      <h2>Let's Talk 🧙</h2>
+      <p>We’ll get back ASAP!</p>
+      <a class="btn" href={COMPANY.contactForm}>Open the contact form</a>
+      <h3 id="address" translate="no">{COMPANY.legalName}</h3>
       <address translate="no" dir="ltr">
         {COMPANY.address.map((line) => <span>{line}</span>)}
         <a href={`mailto:${COMPANY.email}`}>{COMPANY.email}</a>
       </address>
     </section>
+  </CircuitMap>
   </div>
 </Base>
 
 <style>
-  .home { --h-big: calc(clamp(48px, 4.85vw, 72px) * var(--scale)); --h-mid: calc(clamp(35px, 3.4vw, 50px) * var(--scale)); }
-  .home section { padding: 0; }
-  h1, .home h2, .ceo__name { font-size: var(--h-mid); margin: 0; }
-  .home h2.big { font-size: var(--h-big); }
-  p { margin: 0 0 16px; }
-  p:last-child { margin-bottom: 0; }
-  .small { font-size: .9em; }
-  .round { display: block; aspect-ratio: 1; height: auto; object-fit: cover; border-radius: 50%; }
-
-  .intro { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; }
-  .intro__logo { width: 182px; justify-self: center; }
-
-  .split { display: grid; grid-template-columns: 1fr 1fr; gap: 24px 60px; margin-top: 110px; }
+  /* The map's colours are the logo's: the hat's blue, its band, the night around the cat. */
+  .home {
+    --cmap-font: var(--display); --cmap-scale: var(--scale);
+    --accent: var(--band); --share-accent: #fff; --rule: #ffffff66; --ink-soft: #dbe7f7;
+    --hour-cost-accent: var(--band); --hour-cost-font: var(--display);
+  }
+  h1 { margin: 0 auto; max-width: 17em; color: #fff; font-size: calc(clamp(22px, min(2.5vw, 4vh), 38px) * var(--scale)); text-wrap: balance; }
+  h2 { margin: 0 0 14px; color: #fff; font-size: calc(clamp(32px, 7cqi, 54px) * var(--scale)); line-height: 1.05; }
+  h3 { color: #fff; }
+  p { margin: 0 0 12px; max-width: 42rem; }
+  .small { font-size: .9em; color: var(--ink-soft); }
   .points {
-    --fasttab-title-font: var(--display); --fasttab-title-color: var(--accent); --fasttab-accent: var(--accent);
-    --fasttab-title-size: calc(clamp(29px, 2.7vw, 40px) * var(--scale)); --fasttab-line: #fff; --fasttab-icon: #fff; --fasttab-pad: 0px;
-    border-top: 1px solid #fff;
+    --fasttab-title-font: var(--display); --fasttab-title-size: calc(clamp(20px, 4cqi, 27px) * var(--scale)); --fasttab-accent: #fff; --fasttab-line: #ffffff80;
+    --fasttab-icon: #fff; --fasttab-muted: #fff; --fasttab-hover: #ffffff1f; --fasttab-pad: 4px;
+    border-top: 1px solid #ffffff80;
   }
-  .points p { font-size: .9em; max-width: 26rem; }
-  .points p:first-child { margin-top: 12px; }
-  .points p:last-child { margin-bottom: 18px; }
-  .split--services { grid-template-columns: 1.3fr 1fr; align-items: center; margin-top: 160px; }
-
-  /* LinkedInSections: its own component, so its sections take this page's spacing and heading size from here. */
-  .home :global(.linkedin) { padding: 0; margin-top: 110px; }
-  .home :global(.linkedin h2) { font-size: var(--h-big); margin-bottom: 12px; }
-  .talk { margin-top: 72px; }
-  .talk h2 { margin-bottom: 12px; }
-  .talk .btn { margin-top: 12px; }
-
-  .ceo { display: grid; grid-template-columns: 1fr 1fr; grid-template-areas: "text photos" "links photos"; gap: 28px 14px; align-items: center; margin-top: 140px; }
-  .ceo__text { grid-area: text; display: grid; gap: 28px; align-self: end; }
-  .ceo__name { font-family: var(--display); font-weight: 700; line-height: 1.12; letter-spacing: -.01em; color: var(--accent); }
-  .ceo__photos { grid-area: photos; display: grid; grid-template-columns: repeat(2, minmax(0, 280px)); gap: 16px; justify-content: end; }
-  .ceo__photos .round { width: 100%; }
-  .ceo__links { grid-area: links; display: grid; grid-template-columns: repeat(2, minmax(0, 237px)); gap: 16px 8%; align-self: start; }
-
-  .company { text-align: center; margin-top: 72px; }
-  .company address { font-style: normal; margin-top: 24px; }
-  .company span { display: block; }
-  .company a { display: inline-block; margin-top: 16px; color: var(--accent); overflow-wrap: anywhere; }
-
-  @media (max-width: 760px) {
-    .intro, .split, .split--services { grid-template-columns: minmax(0, 1fr); }
-    .intro { gap: 12px; }
-    .intro__logo { width: min(270px, 70vw); order: -1; }
-    .split { margin-top: 70px; gap: 40px; }
-    .split--services { margin-top: 110px; gap: 18px; }
-    .home :global(.linkedin h2) { font-size: var(--h-mid); } /* "Recommendations" is one long word */
-    .talk { margin-top: 48px; }
-    .ceo { grid-template-columns: minmax(0, 1fr); grid-template-areas: "text" "photos" "links"; margin-top: 90px; gap: 44px; }
-    .ceo__photos { justify-content: stretch; grid-template-columns: 1fr 1fr; gap: 12px; }
-    .ceo__links { grid-template-columns: 1fr; gap: 12px; }
-  }
+  .points :global(.hour-cost) { max-width: 42rem; margin: 4px 0 14px; }
+  .points :global(p:last-child) { margin-bottom: 0; }
+  #linkedin > :global(.linkedin) { padding: 0 0 16px; }
+  #linkedin :global(h2) { margin: 0 0 8px; color: #fff; font-size: calc(clamp(30px, 7cqi, 54px) * var(--scale)); line-height: 1.05; }
+  .name { font: 700 calc(clamp(20px, 4.4cqi, 32px) * var(--scale))/1.12 var(--display); color: var(--ink-soft); }
+  .photos { display: grid; grid-template-columns: repeat(2, minmax(0, 340px)); gap: 14px; margin: 16px 0; }
+  .photos img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: 14px; }
+  .links { display: flex; flex-wrap: wrap; gap: 12px; }
+  .btn { padding: 15px 26px; }
+  .btn:hover { background: #fff; }
+  .posts-short { list-style: none; margin: 0 0 20px; padding: 0; display: grid; gap: 18px; }
+  .posts-short h3 { margin: 0 0 6px; font-size: calc(clamp(19px, 4cqi, 26px) * var(--scale)); }
+  #address { margin: 32px 0 6px; font-size: calc(20px * var(--scale)); }
+  address { font-style: normal; }
+  address span { display: block; }
+  address a { display: inline-block; margin-top: 10px; overflow-wrap: anywhere; }
 </style>

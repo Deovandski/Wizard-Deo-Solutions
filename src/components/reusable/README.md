@@ -14,6 +14,10 @@ Copy one into another repo as is.
 | [PixelLoader.astro](PixelLoader.astro) | A full-screen "one moment" cover while a page loads: a pixel-art sprite (drawn from shapes on a 32 × 32 grid at build time, no image file) under a speech bubble. Lifts once the page's scripts and fonts are ready. From Deovandski/Deovandski (Deovandski#337), unchanged. | Every page (first in `Base.astro`): Peeta, "Please wait a sec" (#21) |
 | [TerminalScreen.astro](TerminalScreen.astro) | An old-school computer terminal (green on black, amber headings, scan lines, blinking cursor) that types its text out one character at a time, fast. Click or any key shows it all; reduced motion shows it all at once. New here (nothing like it in the other repos). | Stats for nerds (`/debug/`, #19) |
 | [QuoteCards.astro](QuoteCards.astro) | Cards of someone's own words: a quote with who said it, or a post with its date and a link to the original. Columns by width, no script. New here (nothing like it in the other repos). | Recommendations and LinkedIn posts (`LinkedInSections.astro`) |
+| [CircuitMap.astro](CircuitMap.astro) | A page's parts as chips on a circuit board around a round picture, wired to it with light pulses. A chip opens its part beside the board, so the page never gets long; the open part is in the address, and Back and Esc close it. Without JavaScript the parts follow one after the other. New here (the wiring idea is HeroCarousel's, Deovandski/Deovandski). | The home page |
+| [CircuitSky.astro](CircuitSky.astro) | A still night sky with stars and circuit traces behind the whole page, after the logo's background. Drawn once per size. New here. | The home page, Fix the slop |
+| [HourCost.astro](HourCost.astro) | A slider for how many hours, and what they cost at a rate. New here. | Services, on the home page |
+| [SlopFixer.astro](SlopFixer.astro) | A minigame: zap the broken pieces of an AI-looking page to bring the tidy one back, before the AI helper breaks them again. Three rounds against the clock; mouse, touch or keyboard. New here. | Fix the slop |
 
 ## NavMenu
 
@@ -196,3 +200,7 @@ import QuoteCards from './reusable/QuoteCards.astro';
 
 The words, names and dates are `translate="no"`: they stay as their author wrote them. Theme with `--quote-bg`,
 `--quote-border`, `--quote-text`, `--quote-muted`, `--quote-accent` and `--quote-min` (the narrowest card, `19rem`).
+
+## CircuitMap, CircuitSky, HourCost and SlopFixer
+
+The comment at the top of each file has a usage example, every prop and slot, and its theming variables.

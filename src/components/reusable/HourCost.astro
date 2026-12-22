@@ -1,0 +1,44 @@
+---
+/**
+ * HourCost: a slider for "how many hours?" that shows what they cost at an hourly rate. New here.
+ *
+ *   <HourCost rate={109} step={0.5} />
+ *
+ * Props: rate (per hour, required), step (hours, default 0.5), max (default 40), start (default 8), currency (default
+ * "USD"), label (default "How many hours?"), class.
+ * The amount is written the way the page's language writes money. Nothing is saved or sent. Without JavaScript the
+ * slider stays hidden. Works several times on a page.
+ * Theming: --hour-cost-bg (#030a1c), --hour-cost-accent (#35d3ea), --hour-cost-font (inherit).
+ */
+interface Props { rate: number; step?: number; max?: number; start?: number; currency?: string; label?: string; class?: string }
+const { rate, step = 0.5, max = 40, start = 8, currency = 'USD', label = 'How many hours?', class: className } = Astro.props;
+---
+<div class:list={['hour-cost', className]} data-rate={rate} data-currency={currency} hidden>
+  <label>
+    <span class="hour-cost__top"><span>{label}</span> <b data-hours translate="no">{start}</b></span>
+    <input type="range" min={step} max={max} step={step} value={start} />
+  </label>
+  <output translate="no"></output>
+</div>
+
+<style>
+  .hour-cost { display: grid; gap: 4px; padding: 16px 20px; border-radius: 14px; background: var(--hour-cost-bg, #030a1c); }
+  .hour-cost__top { display: flex; justify-content: space-between; gap: 12px; }
+  .hour-cost input { display: block; width: 100%; height: 36px; margin: 0; accent-color: var(--hour-cost-accent, #35d3ea); cursor: pointer; }
+  .hour-cost output { font: 700 1.8em/1.1 var(--hour-cost-font, inherit); }
+</style>
+
+<script>
+  document.querySelectorAll<HTMLElement>('.hour-cost').forEach((root) => {
+    const input = root.querySelector('input')!, hours = root.querySelector('[data-hours]')!, output = root.querySelector('output')!;
+    const lang = document.documentElement.lang || 'en', count = new Intl.NumberFormat(lang);
+    const show = () => {
+      const total = input.valueAsNumber * Number(root.dataset.rate);
+      hours.textContent = count.format(input.valueAsNumber);
+      output.textContent = new Intl.NumberFormat(lang, { style: 'currency', currency: root.dataset.currency, minimumFractionDigits: Number.isInteger(total) ? 0 : 2 }).format(total);
+    };
+    input.addEventListener('input', show);
+    show();
+    root.hidden = false;
+  });
+</script>

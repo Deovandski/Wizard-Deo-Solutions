@@ -22,10 +22,11 @@ Modeled on the questions in IBM's [AI Attribution Toolkit](https://www.research.
 
 | Path | Where it comes from | What the AI did |
 |---|---|---|
-| [src/](src) | The text, colours, typefaces and layout of the Squarespace site. | Rebuilt that page in code, and coded the layout, components, pages, the Settings menu (Language, Text size) and the styles. The site's own interface text is AI-written. |
+| [src/](src) | The text, colours and typefaces of the Squarespace site. Deovandski picked the circuit map layout and the minigame from ideas the AI proposed. | Designed and coded the home page's layout, and coded the components, pages, the Settings menu (Language, Text size) and the styles. The site's own interface text is AI-written. |
 | [src/content/blog/](src/content/blog) | Posts and screenshots supplied by Deovandski (the first one as a Word document). | Converted to Markdown, with the descriptions and picture alt texts written by the AI. Corrections to a post are listed in the pull request that makes them. |
+| [src/components/reusable/SlopFixer.astro](src/components/reusable/SlopFixer.astro) | The page it repairs shows Deovandski's words. | Designed and coded the Fix the slop minigame, and wrote its jokes and what the cat says. |
 | [tools/](tools) | `i18n.ts` is a TypeScript port of [HusbandOutWorld's](https://github.com/Deovandski/HusbandOutWorld) `tools/i18n.py`. | Written by the AI. |
-| [src/assets/home/](src/assets/home) | The logo and photos on the Squarespace site, supplied by Deovandski. | Logo made smaller and converted from PNG to JPEG. The photos are unchanged. |
+| [src/assets/home/](src/assets/home) | The logo and photos on the Squarespace site, supplied by Deovandski. | Logo made smaller and converted from PNG to JPEG. The cat on the home page and in the minigame is cut out of the logo, not redrawn. The photos are unchanged. |
 | [public/icons/](public/icons) | The company logo. | Cropped to a square and converted to app icons. |
 | [content/i18n](content/i18n) | The website's English. | **Translated by the AI**, segment by segment. Name spellings in each `glossary.json` follow the author's rule (by sound, never translated) and match HusbandOutWorld's. |
 | [.github/](.github) | The workflows of Deovandski's other repositories. | Written by the AI. |

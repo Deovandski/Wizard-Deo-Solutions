@@ -1,0 +1,66 @@
+---
+/**
+ * CircuitSky: a still night sky behind the whole page, with stars and circuit-board traces running out to both sides,
+ * after the background of the Wizard Deo Solutions logo. Drawn in code, no image file.
+ * New here. Deovandski/Deovandski has a twinkling Starfield; this one has the traces and doesn't move.
+ *
+ *   <CircuitSky />
+ *
+ * Put it once on a page. It sits behind everything (position: fixed, z-index: -1), so the page's own background has to be
+ * see-through. Drawn once, and again only when its size changes (a ResizeObserver); nothing runs in between. Without
+ * JavaScript there is still the plain glow. Decoration only: screen readers skip it.
+ * Theming (CSS custom properties, all with fallbacks): --sky-far (#030a1c), --sky-mid (#082454), --sky-near (#0f4a8c),
+ * --sky-trace (#4fd4e4), --sky-star (#cfe2ff).
+ */
+---
+<canvas class="circuit-sky" aria-hidden="true"></canvas>
+
+<style>
+  .circuit-sky {
+    position: fixed; inset: 0; z-index: -1; width: 100%; height: 100%; pointer-events: none;
+    background: radial-gradient(circle at 50% 55%, var(--sky-near, #0f4a8c), var(--sky-mid, #082454) 45%, var(--sky-far, #030a1c)) var(--sky-far, #030a1c);
+  }
+</style>
+
+<script>
+  document.querySelectorAll<HTMLCanvasElement>('.circuit-sky').forEach((canvas) => {
+    const draw = () => {
+      const w = canvas.clientWidth, h = canvas.clientHeight, x = canvas.getContext('2d');
+      if (!w || !h || !x) return;
+      const css = getComputedStyle(canvas), color = (name: string, or: string) => css.getPropertyValue(name).trim() || or;
+      const dpr = Math.min(devicePixelRatio || 1, 2);
+      canvas.width = w * dpr;
+      canvas.height = h * dpr;
+      x.scale(dpr, dpr);
+      // The same "random" numbers every time, so the sky doesn't jump when the window changes size.
+      let seed = 7;
+      const random = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+      const cx = w / 2, cy = h * 0.55, trace = color('--sky-trace', '#4fd4e4'), star = color('--sky-star', '#cfe2ff');
+      for (let i = 0; i < (w * h) / 3200; i++) {
+        x.globalAlpha = 0.25 + random() * 0.75;
+        x.fillStyle = random() < 0.3 ? trace : star;
+        x.beginPath();
+        x.arc(random() * w, random() * h, random() ** 3 * 1.7 + 0.4, 0, 7);
+        x.fill();
+      }
+      x.lineWidth = 2;
+      x.strokeStyle = x.fillStyle = trace;
+      for (let i = 0; i < 22; i++) {
+        const side = i % 2 ? 1 : -1, off = (i - 11) * h * 0.03;
+        const turn = cx + side * (0.12 + random() * 0.1) * w, rise = Math.abs(off), end = turn + side * (rise + w * (0.06 + random() * 0.24));
+        x.globalAlpha = 0.22;
+        x.beginPath();
+        x.moveTo(cx + side * w * 0.05, cy + off);
+        x.lineTo(turn, cy + off);
+        x.lineTo(turn + side * rise, cy + off * 2);
+        x.lineTo(end, cy + off * 2);
+        x.stroke();
+        x.globalAlpha = 0.5;
+        x.beginPath();
+        x.arc(end, cy + off * 2, 3.5, 0, 7);
+        x.fill();
+      }
+    };
+    new ResizeObserver(draw).observe(canvas);
+  });
+</script>

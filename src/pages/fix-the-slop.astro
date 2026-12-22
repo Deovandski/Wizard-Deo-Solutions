@@ -1,0 +1,44 @@
+---
+// The minigame: the home page's headline, broken by an AI, and the visitor fixes it. Opened from its chip on the circuit
+// map (Deovandski, 2026-12-21: "Fix the Slop as a full minigame on the website, an option they click"). The repaired
+// page's words are the home page's; the broken page's jokes are in SlopFixer.
+import { getCollection } from 'astro:content';
+import { Image } from 'astro:assets';
+import Base from '../layouts/Base.astro';
+import CircuitSky from '../components/reusable/CircuitSky.astro';
+import SlopFixer from '../components/reusable/SlopFixer.astro';
+import { HEADLINE, PHILOSOPHY, RATE } from '../lib/home';
+import { published } from '../lib/blog';
+import { SITE_NAME, STORAGE_KEY, url } from '../lib/site';
+import cat from '../assets/home/wizard-cat.webp';
+import atDesk from '../assets/home/deovandski-at-his-desk.jpg';
+
+// The shortest whole sentence of the newest recommendation, word for word: the card is small.
+const rec = (await getCollection('recommendations')).sort((a, b) => (b.data.date ?? '').localeCompare(a.data.date ?? ''))[0]?.data;
+const line = rec?.text.join(' ').split(/(?<=[.!?])\s+/).filter((s) => s.length >= 25).sort((a, b) => a.length - b.length)[0];
+const post = published(await getCollection('blog'))[0];
+
+const cards = [
+  { title: 'Our philosophy', lines: PHILOSOPHY.map((p) => p.title), href: url('#philosophy') },
+  { title: 'Services', big: `$${RATE}`, unit: '/hour', href: url('#services') },
+  line ? { title: line, note: rec?.name, quote: true, href: url('#linkedin') } : { title: 'Straight to the point!', href: url('#philosophy') },
+  { title: 'CEO & Founder', image: atDesk, href: url('#ceo') },
+  { title: post?.data.title.split(':')[0] ?? 'Blog', note: post && 'Blog', href: url('#blog') },
+  { title: 'Let’s Talk', href: url('#contact') },
+];
+---
+<Base title="Fix the slop" section={SITE_NAME} description="A minigame: an AI broke the Wizard Deo Solutions page. Zap the broken pieces before the AI helper breaks them again." bodyClass="page-full">
+  <CircuitSky />
+  <div class="game">
+    <SlopFixer headline={HEADLINE} cards={cards} tip={[0.076, 0.513]} store={STORAGE_KEY}
+      next={{ text: 'Got real slop?', href: url('#contact'), label: 'Let’s Talk' }} back={{ href: url(), label: 'Back to the map' }}>
+      <h1 slot="title">Fix the slop</h1>
+      <Image slot="wizard" src={cat} alt="" widths={[220, 440, 813]} sizes="(max-width: 700px) 110px, 32vw" quality={85} loading="eager" />
+    </SlopFixer>
+  </div>
+</Base>
+
+<style>
+  .game { --slopfix-accent: var(--band); --slopfix-font: var(--display); --slopfix-scale: var(--scale); --slopfix-photo: 20% 62%; min-width: 0; }
+  h1 { color: #fff; font-size: calc(clamp(24px, 3vw, 34px) * var(--scale)); }
+</style>

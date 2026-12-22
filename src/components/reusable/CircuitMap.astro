@@ -1,0 +1,220 @@
+---
+/**
+ * CircuitMap: a page's parts as chips on a circuit board. A round picture sits in the middle, a trace with a light pulse
+ * runs from it to every chip, and pressing a chip opens its part beside the board, so the page never gets long.
+ * New here. The motherboard idea comes from HeroCarousel in Deovandski/Deovandski; that one slides photos, this one is a menu.
+ *
+ *   <CircuitMap nodes={[{ href: '#about', label: 'About', hint: 'Who we are' }, { href: '/play/', label: 'Play' }]}>
+ *     <h1 slot="title">Hello</h1>
+ *     <img slot="core" src="cat.webp" alt="" />
+ *     <section id="about">…</section>
+ *   </CircuitMap>
+ *
+ * Props:
+ *   nodes  the chips: { href, label, hint?, play? }, up to 6, in the order they're read: start side, end side, next row.
+ *          "#id" opens the <section id="id"> of the default slot; any other address is a normal link. `play` draws a chip
+ *          in the accent colour, for something to try.
+ *   label  the menu's name for screen readers. Default "Sections".
+ *   back   the text of the button that closes a section. Default "Back".
+ *   class  extra class.
+ * Slots: title (over the picture), core (the picture), default (one <section id> per "#" chip).
+ *
+ * Give it a height (it fills its parent). The open section is in the address (/#about), so it can be linked to and the
+ * browser's Back button closes it. A #id inside a section opens that section too. Esc closes, and focus goes back to the
+ * chip. A section taller than the board scrolls inside its own box.
+ * Without JavaScript the chips are links and the sections follow one after the other, which is also what search engines
+ * and tools/llms.ts read: nothing is `hidden` in the HTML.
+ * Phones and upright tablets: chips in pairs over and under the picture; an open section takes the lower part and the board shrinks on top.
+ * Right to left: the board mirrors by itself. Reduced motion: no pulses, no sliding.
+ * The traces are measured and drawn when a size changes (a ResizeObserver), never in a loop.
+ * Theming (all with fallbacks): --cmap-accent (#35d3ea), --cmap-on-accent (#04202c), --cmap-trace (#2f7fae), --cmap-chip
+ * (#0a1f4d), --cmap-panel (#2257a6), --cmap-muted (#c3d3e8), --cmap-font (headings on the chips), --cmap-scale (1).
+ */
+interface Node { href: string; label: string; hint?: string; play?: boolean }
+interface Props { nodes: Node[]; label?: string; back?: string; class?: string }
+const { nodes, label = 'Sections', back = 'Back', class: className } = Astro.props;
+---
+<div class:list={['cmap', className]}>
+  <script is:inline>document.currentScript.parentElement.classList.add('cmap--live');</script>
+  <div class="cmap__board">
+    <svg class="cmap__traces" aria-hidden="true"></svg>
+    <div class="cmap__title"><slot name="title" /></div>
+    <div class="cmap__core" data-no-zoom><div class="cmap__disc"><slot name="core" /></div></div>
+    <nav class="cmap__nodes" aria-label={label}>
+      {nodes.map((n) => (
+        <a class:list={['cmap__node', { 'cmap__node--play': n.play }]} href={n.href}>
+          <b>{n.label}</b>{n.hint && <span>{n.hint}</span>}
+        </a>
+      ))}
+    </nav>
+  </div>
+  <div class="cmap__panel">
+    <button type="button" class="cmap__back">
+      <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M10 3L5 8l5 5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+      <span>{back}</span>
+    </button>
+    <div class="cmap__body"><slot /></div>
+  </div>
+</div>
+
+<style>
+  .cmap { --_a: var(--cmap-accent, #35d3ea); --_on: var(--cmap-on-accent, #04202c); --_t: var(--cmap-trace, #2f7fae); --_s: var(--cmap-scale, 1); position: relative; container-type: inline-size; }
+  .cmap__board { position: relative; display: grid; grid-template: "a t b" auto "c m d" minmax(0, 1fr) "e m f" auto / minmax(0, 1fr) minmax(0, 1.25fr) minmax(0, 1fr); gap: 20px 24px; min-height: 520px; }
+  .cmap__traces { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
+  .cmap__traces :global(path) { fill: none; stroke: var(--_t); stroke-width: 2.5; transition: stroke .2s; }
+  .cmap__traces :global(path.is-on) { stroke: var(--_a); stroke-width: 5; }
+  .cmap__traces :global(circle) { fill: #dffcff; }
+  .cmap__title { grid-area: t; position: relative; text-align: center; }
+  .cmap__core { grid-area: m; position: relative; display: grid; place-items: center; container-type: size; }
+  .cmap__disc { width: min(100cqw, 100cqh); aspect-ratio: 1; border-radius: 50%; overflow: hidden; background: radial-gradient(circle at 40% 45%, #1f63b5, #0a1f4d 70%); box-shadow: 0 0 0 3px var(--_a); }
+  .cmap__disc :global(img) { display: block; width: 86%; height: auto; margin: 9% auto 0; }
+
+  .cmap__nodes { display: contents; }
+  .cmap__node { position: relative; place-self: center; display: grid; gap: 2px; max-width: 100%; padding: 14px 20px; border-radius: 14px; background: var(--cmap-chip, #0a1f4d); box-shadow: 0 0 0 2px var(--_t); color: #fff; text-decoration: none; overflow-wrap: break-word; transition: background .2s, box-shadow .2s, color .2s; }
+  .cmap__node b { font-family: var(--cmap-font, inherit); font-weight: 700; font-size: calc(clamp(19px, 2.1cqi, 28px) * var(--_s)); line-height: 1.1; }
+  .cmap__node span { color: var(--cmap-muted, #c3d3e8); font-size: calc(15px * var(--_s)); line-height: 1.3; transition: color .2s; }
+  .cmap__node:nth-child(1) { grid-area: a; } .cmap__node:nth-child(2) { grid-area: b; } .cmap__node:nth-child(3) { grid-area: c; }
+  .cmap__node:nth-child(4) { grid-area: d; } .cmap__node:nth-child(5) { grid-area: e; } .cmap__node:nth-child(6) { grid-area: f; }
+  .cmap__node:nth-child(-n+2) { margin-top: 26px; } .cmap__node:nth-child(n+5) { margin-bottom: 26px; }
+  .cmap__node--play { box-shadow: 0 0 0 3px var(--_a); }
+  .cmap__node--play b { color: var(--_a); }
+  .cmap__node:hover, .cmap__node[aria-current] { background: var(--_a); box-shadow: 0 0 0 2px #fff; color: var(--_on); text-decoration: none; }
+  .cmap__node:hover :is(b, span), .cmap__node[aria-current] :is(b, span) { color: inherit; }
+  .cmap__node:focus-visible { outline: 3px solid #fff; outline-offset: 4px; }
+
+  .cmap__panel { background: var(--cmap-panel, #2257a6); border-radius: 18px; color: #fff; }
+  .cmap__back { display: none; align-items: center; gap: 8px; justify-self: start; margin: 16px 0 0 20px; margin-inline: 20px 0; padding: 0 18px 0 12px; min-height: 44px; border: 0; border-radius: 99px; box-shadow: inset 0 0 0 1px #ffffff99; background: none; color: inherit; font: inherit; font-weight: 700; cursor: pointer; }
+  .cmap__back:hover { background: #ffffff29; }
+  .cmap__back:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
+  .cmap__back svg:dir(rtl) { transform: scaleX(-1); }
+  .cmap__body { padding: 8px 28px 28px; container-type: inline-size; }
+  .cmap__body > :global(section) { padding: 24px 0; }
+  .cmap__body > :global(section:focus) { outline: 0; }
+
+  /* With JavaScript: the board alone, then the board and one section side by side. */
+  .cmap--live { height: 100%; }
+  .cmap--live .cmap__board { height: 100%; min-height: 0; margin-inline-end: 0; transition: margin .45s cubic-bezier(.3, .8, .3, 1); }
+  .cmap--live .cmap__panel { display: none; position: absolute; inset-block: 0; inset-inline-end: 0; width: 56%; }
+  .cmap--live .cmap__back { display: inline-flex; }
+  .cmap--live .cmap__body { overflow: auto; overscroll-behavior: contain; }
+  .cmap--live .cmap__body > :global(section) { display: none; margin: 0; padding: 12px 0 8px; }
+  .cmap--live .cmap__body > :global(section.is-open) { display: block; }
+  .cmap--live .cmap__body :global([id]) { scroll-margin-top: 100vh; } /* a link to a section doesn't move the page */
+  .cmap--open .cmap__panel { display: grid; grid-template-rows: auto minmax(0, 1fr); animation: cmap-in .42s cubic-bezier(.2, .9, .2, 1); }
+  .cmap--open .cmap__board { margin-inline-end: 58%; gap: 12px; grid-template: "a t b" auto "c m d" minmax(0, 1fr) "e m f" auto / auto minmax(0, 1fr) auto; grid-template-areas: "a . b" "c m d" "e . f"; }
+  .cmap--open .cmap__title { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .cmap--open .cmap__disc { max-width: 220px; }
+  .cmap--open .cmap__node { padding: 11px 13px; max-width: 11em; }
+  .cmap--open .cmap__node b { font-size: calc(17px * var(--_s)); }
+  .cmap--open .cmap__node span { display: none; }
+  @keyframes cmap-in { from { opacity: 0; transform: translateX(60px); } }
+  .cmap__panel:dir(rtl) { animation-name: cmap-in-rtl; }
+  @keyframes cmap-in-rtl { from { opacity: 0; transform: translateX(-60px); } }
+
+  @media (max-width: 700px), (max-width: 1000px) and (orientation: portrait) {
+    .cmap__board { grid-template: "t t" auto "a b" auto "m m" minmax(120px, 1fr) "c d" auto "e f" auto / 1fr 1fr; gap: 16px 14px; padding-bottom: 6px; }
+    .cmap__node { padding: 11px 13px; }
+    .cmap__node b { font-size: min(calc(clamp(16.5px, 4.9cqi, 28px) * var(--_s)), 5.7cqi); }
+    .cmap__node span { font-size: calc(13.5px * var(--_s)); }
+    .cmap__node:nth-child(n) { margin-block: 0; }
+    .cmap__body { padding: 4px 18px 18px; }
+    .cmap__back { margin: 12px 0 0; margin-inline-start: 14px; }
+    .cmap--live .cmap__panel { width: 100%; top: 212px; }
+    .cmap--open .cmap__board { height: 200px; margin: 0; gap: 8px; padding: 0; grid-template: "a . b" auto "c m d" 1fr "e . f" auto / auto minmax(0, 1fr) auto; }
+    .cmap--open .cmap__core { grid-area: 1 / 2 / 4 / 3; }
+    .cmap--open .cmap__disc { max-width: 104px; }
+    .cmap--open .cmap__node { padding: 8px 10px; min-height: 44px; align-content: center; max-width: 9.5em; }
+    .cmap--open .cmap__node b { font-size: min(calc(14px * var(--_s)), 4.3cqi); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .cmap .cmap__board, .cmap .cmap__node { transition: none; }
+    .cmap--open .cmap__panel { animation: none; }
+    .cmap__traces :global(circle) { display: none; }
+  }
+</style>
+
+<script>
+  const SVG = 'http://www.w3.org/2000/svg';
+  document.querySelectorAll<HTMLElement>('.cmap').forEach((root) => {
+    const board = root.querySelector<HTMLElement>('.cmap__board')!;
+    const core = root.querySelector<HTMLElement>('.cmap__disc')!;
+    const svg = root.querySelector<SVGSVGElement>('.cmap__traces')!;
+    const body = root.querySelector<HTMLElement>('.cmap__body')!;
+    const nodes = [...root.querySelectorAll<HTMLAnchorElement>('.cmap__node')];
+    const sections = [...body.children].filter((el): el is HTMLElement => el instanceof HTMLElement && !!el.id);
+
+    // ---- the traces: one path a chip, with a pulse that follows it ----
+    const traces = nodes.map((_, i) => {
+      const path = document.createElementNS(SVG, 'path'), dot = document.createElementNS(SVG, 'circle'), move = document.createElementNS(SVG, 'animateMotion');
+      dot.setAttribute('r', '5');
+      move.setAttribute('dur', `${2.2 + i * 0.35}s`);
+      move.setAttribute('repeatCount', 'indefinite');
+      dot.append(move);
+      return { path, dot, move };
+    });
+    svg.append(...traces.map((t) => t.path), ...traces.map((t) => t.dot));
+    function wire(): void {
+      const b = board.getBoundingClientRect(), c = core.getBoundingClientRect();
+      if (!b.width) return;
+      const cx = c.left + c.width / 2 - b.left, cy = c.top + c.height / 2 - b.top;
+      nodes.forEach((node, i) => {
+        const n = node.getBoundingClientRect(), x = n.left + n.width / 2 - b.left, y = n.top + n.height / 2 - b.top;
+        const dx = x - cx, dy = y - cy, sx = Math.sign(dx) || 1, sy = Math.sign(dy) || 1;
+        let d: string;
+        if (Math.abs(dx) >= Math.abs(dy)) {
+          // To the side: straight out of the picture, a 45° bend, then straight into the chip.
+          const from = cy + Math.max(-1, Math.min(1, dy / 90)) * c.height * 0.2, rise = Math.abs(y - from);
+          const room = Math.max(0, Math.abs(dx) - n.width / 2 - c.width / 2 - 16), bend = Math.min(rise, room);
+          const turn = x - sx * (n.width / 2 + 12 + bend);
+          d = `M${cx} ${from}H${turn}l${sx * bend} ${sy * bend}V${y}H${x}`;
+        } else {
+          // Up or down: along the middle, a small bend, then across to the chip.
+          const from = cx + sx * 7, bend = Math.min(20, Math.abs(x - from));
+          d = `M${from} ${cy}V${y - sy * bend}l${sx * bend} ${sy * bend}H${x}`;
+        }
+        traces[i]!.path.setAttribute('d', d);
+        traces[i]!.move.setAttribute('path', d);
+      });
+    }
+    const sizes = new ResizeObserver(wire);
+    [board, core, ...nodes].forEach((el) => sizes.observe(el));
+
+    // ---- opening and closing: the address decides ----
+    let open: HTMLElement | undefined;
+    const light = (on?: Element | null) => nodes.forEach((n, i) => traces[i]!.path.classList.toggle('is-on', n === on || n.hasAttribute('aria-current')));
+    function show(focus: boolean): void {
+      let id = '';
+      try { id = decodeURIComponent(location.hash.slice(1)); } catch { /* not one of ours */ }
+      const target = id ? document.getElementById(id) : null, next = sections.find((s) => target && s.contains(target)), before = open;
+      if (next === open) return;
+      open = next;
+      sections.forEach((s) => s.classList.toggle('is-open', s === open));
+      nodes.forEach((n) => (open && n.getAttribute('href') === `#${open.id}` ? n.setAttribute('aria-current', 'true') : n.removeAttribute('aria-current')));
+      root.classList.toggle('cmap--open', !!open);
+      light();
+      wire();
+      if (open) {
+        body.scrollTop = 0;
+        open.tabIndex = -1;
+        if (focus) open.focus({ preventScroll: true });
+        if (target && target !== open) body.scrollTop = target.getBoundingClientRect().top - body.getBoundingClientRect().top;
+      } else if (focus && before) nodes.find((n) => n.getAttribute('href') === `#${before.id}`)?.focus({ preventScroll: true });
+    }
+    function close(): void {
+      if (!open) return;
+      history.pushState(null, '', location.pathname + location.search);
+      show(true);
+    }
+    root.querySelector('.cmap__back')!.addEventListener('click', close);
+    core.addEventListener('click', close); // a bonus for the mouse; the Back button is the real one
+    root.addEventListener('keydown', (e) => { if (e.key === 'Escape') close(); });
+    nodes.forEach((n) => {
+      n.addEventListener('click', (e) => { if (n.hasAttribute('aria-current')) { e.preventDefault(); close(); } });
+      for (const type of ['pointerenter', 'focus']) n.addEventListener(type, () => light(n));
+      for (const type of ['pointerleave', 'blur']) n.addEventListener(type, () => light());
+    });
+    addEventListener('hashchange', () => show(true));
+    addEventListener('popstate', () => show(true));
+    show(false);
+  });
+</script>

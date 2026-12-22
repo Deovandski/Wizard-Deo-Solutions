@@ -1,6 +1,6 @@
 // The rules, the drawing and the controls of BugsVsWizard. Its words are in the markup (BugsVsWizard.astro), so they
 // get translated; this file only picks which ones show. It is loaded when the game first comes on screen.
-import { BI, BUG, INK, RAIL, TAU, el, pa, server, star, type Kind, type Rail } from './sprites.ts';
+import { BI, BUG, INK, LOOP, RAIL, RAIL_LOOP, TAU, el, lights, pa, server, star, type Kind, type Rail } from './sprites.ts';
 
 type Mode = 'title' | 'play' | 'won' | 'lost';
 type Point = [number, number];
@@ -42,6 +42,8 @@ const WAVES: { meet: Kind[]; gap: number; mix: Partial<Record<Kind, number>> }[]
   { meet: ['boss'], gap: 0.66, mix: { typo: 15, null: 11, leak: 6, ghost: 8, merge: 8 } },
 ];
 const LAST = WAVES.length - 1;
+/** On a very big window the picture is drawn a little coarser, so that a graphics chip without much power keeps up. */
+const MAX_PIXELS = 5e6;
 const calm = matchMedia('(prefers-reduced-motion: reduce)');
 const rnd = Math.random, clamp = (v: number, a: number, b: number) => Math.max(a, Math.min(b, v));
 const key = (l: number, d: number) => l * 10 + d;
@@ -59,7 +61,7 @@ const fresh = (): State => ({
 export function mount(root: HTMLElement) {
   const $ = <T extends Element = HTMLElement>(s: string) => root.querySelector<T>(s)!;
   const $$ = <T extends Element = HTMLElement>(s: string) => [...root.querySelectorAll<T>(s)];
-  const stage = $('.bvw__stage'), cv = $<HTMLCanvasElement>('.bvw__cv'), g = cv.getContext('2d')!;
+  const stage = $('.bvw__stage'), cv = $<HTMLCanvasElement>('.bvw__cv'), g = cv.getContext('2d')!, bg = $<HTMLCanvasElement>('.bvw__bg');
   const say = $('.bvw__say'), meetBox = $('.bvw__meet'), tray = $('.bvw__rails'), meter = $('.bvw__meter'), pauseBtn = $<HTMLButtonElement>('.bvw__pause'), soundBtn = $('.bvw__sound');
   const cards = $$<HTMLButtonElement>('.bvw__rail'), pips = $$('.bvw__pips i'), waves = $('.bvw__waves'), screens = $$('.bvw__screen');
   const word = (k: string) => $(`[data-w="${k}"]`).textContent!.trim();
@@ -72,7 +74,6 @@ export function mount(root: HTMLElement) {
   // ---------- where things are. A lane runs from its server (0) to the port the bugs come out of (N). ----------
   let W = 1, H = 1, dpr = 1, tall = false, cw = 1, ch = 1, u = 1, A = Math.PI, aim = 0;
   let B = { x: 0, y: 0, w: 1, h: 1 }, C = B;
-  let bg = document.createElement('canvas');
   const at = (l: number, d: number): Point => (tall ? [B.x + (l + 0.5) * cw, B.y + B.h - (d + 1.15) * ch] : [B.x + (d + 1.15) * cw, B.y + (l + 0.5) * ch]);
   const un = (x: number, y: number): Point => (tall ? [(x - B.x) / cw - 0.5, (B.y + B.h - y) / ch - 1.15] : [(y - B.y) / ch - 0.5, (x - B.x) / cw - 1.15]);
   const tileAt = (x: number, y: number): Point | null => { const [l, d] = un(x, y), L = Math.round(l), D = Math.floor(d); return L >= 0 && L < LANES && D >= 0 && D < N ? [L, D] : null; };
@@ -80,13 +81,14 @@ export function mount(root: HTMLElement) {
   function layout(): void {
     W = stage.clientWidth; H = stage.clientHeight;
     if (!W || !H) return;
-    dpr = Math.min(devicePixelRatio || 1, 2);
+    dpr = Math.min(devicePixelRatio || 1, 2, Math.sqrt(MAX_PIXELS / (W * H)));
     cv.width = W * dpr; cv.height = H * dpr;
     tall = W / H <= 0.9; // the same shape as the @container rule in BugsVsWizard.astro: change both
     B = box($('.bvw__board')); C = box($('.bvw__cat'));
     const len = N + 1.6;
     if (tall) { cw = B.w / LANES; ch = B.h / len; } else { cw = B.w / len; ch = B.h / LANES; }
     u = Math.min(cw, ch) * 0.5; A = tall ? Math.PI / 2 : Math.PI; aim = tall ? 0 : 1.15;
+    poses.clear(); meterAt = null;
     root.style.setProperty('--_cat', `${Math.round(catBox().h)}px`);
     paintBoard();
     cards.forEach((b) => icon(b.querySelector('canvas')!, b.dataset.k as Rail));
@@ -103,9 +105,8 @@ export function mount(root: HTMLElement) {
   /** The tip of the staff. The cat is mirrored on wide screens, so it points at the lanes. */
   const staff = (): Point => { const b = catBox(); return [b.x + b.w * (tall ? 0.076 : 0.924), b.y + b.h * 0.51]; };
 
-  /** The motherboard never moves, so it is painted once per size. */
+  /** The motherboard never moves, so it has a canvas of its own under the game's and is painted once per size. */
   function paintBoard(): void {
-    bg = document.createElement('canvas');
     bg.width = cv.width; bg.height = cv.height;
     const c = bg.getContext('2d')!;
     c.scale(dpr, dpr);
@@ -218,7 +219,7 @@ export function mount(root: HTMLElement) {
     return b;
   }
   const covers = (b: Bug, l: number) => Math.abs(l - b.l) < (b.k === 'boss' ? 1.5 : 0.5);
-  const lit = (b: Bug) => [...S.rails.values()].some((r) => r.k === 'trace' && Math.abs(r.l - b.l) <= 1);
+  const lit = (b: Bug) => { for (const r of S.rails.values()) if (r.k === 'trace' && Math.abs(r.l - b.l) <= 1) return true; return false; };
   function burst(x: number, y: number, n: number, k: Kind | 'bolt'): void {
     const colors = k === 'bolt' ? ['#c8f7ff', '#35d3ea', '#fff'] : ['#ff3b3f', '#bd1530', '#ffb0a4', '#5a0a18'];
     for (let i = 0; i < (calm.matches ? Math.min(n, 6) : n); i++) {
@@ -381,18 +382,52 @@ export function mount(root: HTMLElement) {
   }
 
   // ---------- drawing ----------
+  /** Pictures of everything that is on the board many times or that seldom changes, drawn once at the size they're shown. */
+  const poses = new Map<string, HTMLCanvasElement>();
+  function pose(id: string, w: number, h: number, paint: (c: CanvasRenderingContext2D) => void): HTMLCanvasElement {
+    let p = poses.get(id);
+    if (!p) {
+      p = document.createElement('canvas'); p.width = Math.ceil(w * dpr); p.height = Math.ceil(h * dpr);
+      const c = p.getContext('2d')!;
+      c.scale(p.width / w, p.height / h); paint(c);
+      poses.set(id, p);
+    }
+    return p;
+  }
+  /** Copies such a picture to the middle of c, where one unit is z pixels. It reaches r units each way; `at`: the size it's kept in. */
+  function stamp(c: CanvasRenderingContext2D, id: string, r: number, at: number, paint: (c: CanvasRenderingContext2D) => void): void {
+    const w = r * 2 * at;
+    c.drawImage(pose(id, w, w, (p) => { p.scale(at, at); p.translate(r, r); paint(p); }), -r, -r, r * 2, r * 2);
+  }
+  const frameOf = (t: number, k: { loop: number; poses: number }) => Math.floor(((t % k.loop) / k.loop) * k.poses);
+  function paintRail(c: CanvasRenderingContext2D, k: Rail, t: number, hp: number, fired: number): void {
+    const m = RAIL_LOOP[k], f = frameOf(t, m), look = k === 'wall' ? (hp < 0.38 ? 2 : hp < 0.7 ? 1 : 0) : k === 'rule' && fired > 0.05 ? 1 : 0;
+    if (k === 'test' && fired > 0) { RAIL.test(c, (f / m.poses) * m.loop, hp, fired, aim); return; } // it kicks back for a moment
+    stamp(c, `${k}${f}/${look}`, m.r, u * 0.92, (p) => RAIL[k](p, (f / m.poses) * m.loop, [1, 0.5, 0.2][look], k === 'rule' ? look : 0, aim));
+  }
+  /** A round glow that fades out evenly. */
+  function glow(c: CanvasRenderingContext2D, x: number, y: number, r: number, color: string): void {
+    c.drawImage(pose(color, 128, 128, (p) => { const q = p.createRadialGradient(64, 64, 0, 64, 64, 64); q.addColorStop(0, color); q.addColorStop(1, '#5ff0ff00'); p.fillStyle = q; p.fillRect(0, 0, 128, 128); }), x - r, y - r, r * 2, r * 2);
+  }
+  /** Where the bugs' lights fly to. Measuring the page is slow, so only once per size. */
+  let meterAt: { x: number; y: number } | null = null;
+  let shook = false;
   function draw(): void {
     const c = g, t = clock, still = calm.matches;
     c.setTransform(dpr, 0, 0, dpr, 0, 0);
     c.clearRect(0, 0, W, H);
     c.save();
-    if (S.shake > 0) c.translate(Math.sin(t * 70) * S.shake * 9, Math.cos(t * 61) * S.shake * 7);
-    c.drawImage(bg, 0, 0, W, H);
-    if (!still) for (let l = 0; l < LANES; l++) for (const s of [-1, 1]) { el(c, ...at(l + s * 0.3, N - ((t * 0.9 + l * 1.7 + (s > 0 ? 3.1 : 0)) % N)), u * 0.09); c.fillStyle = '#bff4ff'; c.fill(); }
+    if (S.shake > 0 || shook) {
+      const x = Math.sin(t * 70) * S.shake * 9, y = Math.cos(t * 61) * S.shake * 7;
+      shook = S.shake > 0; c.translate(x, y); bg.style.transform = shook ? `translate(${x}px, ${y}px)` : '';
+    }
+    if (!still) {
+      c.beginPath(); c.fillStyle = '#bff4ff';
+      for (let l = 0; l < LANES; l++) for (const s of [-1, 1]) { const [x, y] = at(l + s * 0.3, N - ((t * 0.9 + l * 1.7 + (s > 0 ? 3.1 : 0)) % N)); c.moveTo(x + u * 0.09, y); c.arc(x, y, u * 0.09, 0, TAU); }
+      c.fill();
+    }
     for (const r of S.rails.values()) if (r.k === 'trace') {
-      const [x, y] = at(r.l, r.d + 0.5), z = u * 3.4, q = c.createRadialGradient(x, y, 0, x, y, z);
-      q.addColorStop(0, '#5ff0ff55'); q.addColorStop(1, '#5ff0ff00');
-      c.fillStyle = q; c.fillRect(x - z, y - z, z * 2, z * 2);
+      glow(c, ...at(r.l, r.d + 0.5), u * 3.4, '#5ff0ff55');
       c.fillStyle = '#5ff0ff14';
       for (let l = Math.max(0, r.l - 1); l <= Math.min(LANES - 1, r.l + 1); l++) { const a = at(l - 0.5, 0), b = at(l + 0.5, N); c.fillRect(Math.min(a[0], b[0]), Math.min(a[1], b[1]), Math.abs(a[0] - b[0]), Math.abs(a[1] - b[1])); }
     }
@@ -406,13 +441,15 @@ export function mount(root: HTMLElement) {
     }
     S.servers.forEach((up, l) => {
       const z = tall ? Math.min(ch * 0.56, cw * 0.62) : Math.min(ch * 0.43, cw * 0.72);
-      c.save(); c.translate(...at(l, -0.62)); c.scale(z, z); server(c, t + l, up, S.hit[l]); c.restore();
+      c.save(); c.translate(...at(l, -0.62)); c.scale(z, z);
+      if (S.hit[l]) server(c, t + l, up, S.hit[l]); else stamp(c, `server${up}${lights(t + l, up)}`, 1.25, z, (p) => server(p, t + l, up));
+      c.restore();
     });
     // Far things first, so near ones overlap them. The boss goes under everything, so the small bugs on it can be seen.
     const list: { y: number; paint: () => void }[] = [];
     for (const r of S.rails.values()) {
       const [x, y] = at(r.l, r.d + 0.5), b = still ? 1 : Math.min(1, r.born * 5), z = u * 0.92 * (b < 1 ? 0.6 + b * 0.5 : 1);
-      list.push({ y: y + 0.1, paint: () => { c.save(); c.translate(x + Math.sin(t * 50) * r.jolt * u * 0.06, y); c.scale(z, z); RAIL[r.k](c, t + r.l, r.hp / RAIL_HP[r.k], r.fired, aim); c.restore(); } });
+      list.push({ y: y + 0.1, paint: () => { c.save(); c.translate(x + Math.sin(t * 50) * r.jolt * u * 0.06, y); c.scale(z, z); paintRail(c, r.k, t + r.l, r.hp / RAIL_HP[r.k], r.fired); c.restore(); } });
     }
     for (const b of S.bugs) { const p = at(b.l, b.d); list.push({ y: b.k === 'boss' ? -1 : p[1], paint: () => paintBug(c, b, p) }); }
     list.sort((a, b) => a.y - b.y).forEach((o) => o.paint());
@@ -423,12 +460,12 @@ export function mount(root: HTMLElement) {
     c.globalAlpha = 1;
     paintCat(c, t);
     if (S.orbs.length) {
-      const m = box(meter);
+      const m = (meterAt ??= box(meter));
       for (const o of S.orbs) { const k = o.t * o.t * (3 - 2 * o.t), x = o.x + (m.x + 50 - o.x) * k, y = o.y + (m.y + 11 - o.y) * k - Math.sin(o.t * Math.PI) * 40; star(c, x, y, u * 0.34, '#35d3ea'); star(c, x, y, u * 0.19, '#fff'); }
     }
     if (sel && ptr && (ptr.mouse || ptr.drag || byKey) && (over || ptr.drag)) {
       const [x, y] = over ? at(over[0], over[1] + 0.5) : [ptr.x, ptr.y - u * 0.4];
-      c.save(); c.globalAlpha = 0.85; c.translate(x, y); c.scale(u * 0.8, u * 0.8); RAIL[sel](c, t, 1, 0, aim); c.restore();
+      c.save(); c.globalAlpha = 0.85; c.translate(x, y); c.scale(u * 0.8, u * 0.8); paintRail(c, sel, t, 1, 0); c.restore();
     } else if (!sel && mode === 'play' && !paused && ptr?.on && (ptr.mouse || byKey)) {
       const r = u * 0.5 * (S.cast < 0.12 ? 0.8 : 1);
       for (const [w, color] of [[5, '#030a1caa'], [2.5, '#c8f7ff']] as const) {
@@ -449,7 +486,11 @@ export function mount(root: HTMLElement) {
     c.scale(z, z);
     if (b.k === 'ghost') c.globalAlpha = clamp(b.see, 0.1, 1);
     if (b.d > N - 0.05) { const k = 0.6 + 0.4 * clamp((N + 0.1 - b.d) / 0.15, 0, 1); c.scale(k, k); }
-    BUG[b.k](c, b.t, A, b.v);
+    if (b.k === 'boss') BUG.boss(c, b.t, A);
+    else {
+      const k = b.k, m = LOOP[k], f = frameOf(b.t, m); // a leak is kept at its biggest
+      stamp(c, `${k}${b.v}/${f}`, m.r, u * KIND[k].r * 2.05 * (k === 'leak' ? 1.22 : 1), (p) => BUG[k](p, (f / m.poses) * m.loop, A, b.v));
+    }
     if (b.flash > 0) { c.globalAlpha = 0.55; el(c, 0, 0, 0.95, 0.8); c.fillStyle = '#fff'; c.fill(); }
     c.restore();
     if (b.hp < b.max - 0.5 || boss) {
@@ -494,22 +535,20 @@ export function mount(root: HTMLElement) {
   }
   function paintCat(c: CanvasRenderingContext2D, t: number): void {
     if (!cat.naturalWidth) return;
-    const b = catBox(), still = calm.matches, k = clamp(1 - S.cast / 0.2, 0, 1), breath = still ? 0 : Math.sin(t * 2.2) * 0.008, e = b.w / cat.naturalWidth;
+    const b = catBox(), still = calm.matches, k = clamp(1 - S.cast / 0.2, 0, 1), breath = still ? 0 : Math.sin(t * 2.2) * 0.008;
     c.save();
     c.translate(b.x + b.w / 2, b.y + b.h);
     if (!still) c.rotate((tall ? -1 : 1) * k * 0.045);
     c.scale((tall ? 1 : -1) * (1 - breath), 1 + breath + k * 0.02);
-    c.drawImage(cat, -b.w / 2, -b.h, b.w, b.h);
+    c.drawImage(pose('cat', b.w, b.h, (p) => { p.imageSmoothingQuality = 'high'; p.drawImage(cat, 0, 0, b.w, b.h); }), -b.w / 2, -b.h, b.w, b.h);
     if (!still && t % 4.3 < 0.13) for (const [px, py, r] of [[0.332, 0.461, 0.18], [0.606, 0.467, -0.1]] as const) { // a blink
       const x = px * b.w - b.w / 2, y = py * b.h - b.h, z = b.w / 813;
       el(c, x, y, 52 * z, 62 * z, r); c.fillStyle = '#2b2f33'; c.fill();
       c.beginPath(); c.arc(x, y - 4 * z, 42 * z, 0.35, 2.8); c.strokeStyle = '#000'; c.lineWidth = 9 * z; c.stroke();
     }
     c.restore();
-    if (!e) return;
-    const [x, y] = staff(), q = c.createRadialGradient(x, y, 0, x, y, b.w * (0.17 + k * 0.14)), z = b.w * 0.35;
-    q.addColorStop(0, k ? '#e8fdffee' : '#5ff0ff77'); q.addColorStop(1, '#5ff0ff00');
-    c.fillStyle = q; c.fillRect(x - z, y - z, z * 2, z * 2);
+    const [x, y] = staff();
+    glow(c, x, y, b.w * (0.17 + k * 0.14), k ? '#e8fdffee' : '#5ff0ff77');
     if (k) star(c, x, y, b.w * 0.14 * k, '#fff');
   }
 
@@ -519,8 +558,11 @@ export function mount(root: HTMLElement) {
     c.setTransform(1, 0, 0, 1, 0, 0); c.clearRect(0, 0, e.width, e.height); c.translate(e.width / 2, e.height * 0.64); c.scale(z, z);
     RAIL[k](c, 1, 1, 0, 0.35);
   }
+  let shown = '';
   function hud(): void {
-    const n = unlocked();
+    const n = unlocked(), now = [mode, S.wave, S.tokens, S.pips, S.sel, S.first].join();
+    if (now === shown) return; // the page is only touched when something on it changes
+    shown = now;
     cards.forEach((b, i) => {
       const k = RAILS[i]!, locked = i >= n;
       b.disabled = locked;
@@ -532,9 +574,9 @@ export function mount(root: HTMLElement) {
     pips.forEach((e, i) => { e.hidden = i >= need; e.classList.toggle('is-on', i < S.pips); });
     $('.bvw__tokens').hidden = !S.tokens;
     num('tokens', S.tokens);
-    const now = mode === 'title' ? -1 : S.wave;
-    [...waves.children].forEach((e, i) => { (e as HTMLElement).dataset.state = i < now || mode === 'won' ? 'done' : i === now ? 'now' : ''; });
-    waves.setAttribute('aria-label', word('wave').replace('{n}', String(Math.max(1, now + 1))));
+    const wave = mode === 'title' ? -1 : S.wave;
+    [...waves.children].forEach((e, i) => { (e as HTMLElement).dataset.state = i < wave || mode === 'won' ? 'done' : i === wave ? 'now' : ''; });
+    waves.setAttribute('aria-label', word('wave').replace('{n}', String(Math.max(1, wave + 1))));
     pauseBtn.hidden = mode !== 'play';
   }
   function pick(k: Rail): void {

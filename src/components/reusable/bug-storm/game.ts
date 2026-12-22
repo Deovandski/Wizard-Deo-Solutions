@@ -23,7 +23,12 @@ interface Stats { fixed: number; streak: number }
 export interface Game { readonly state: { screen: Screen; wave: number; score: number; hearts: number; charge: number; aim: number; S: number; center: Point; bugs: Bug[]; own: Record<Spell, number> }; step(frames: number): void }
 export const games = new WeakMap<HTMLElement, Game>();
 
+/** The longest step the rules take at once. Each frame moves everything by the time that passed, so it's as smooth on a 90 or
+ *  120 Hz screen as on a 60 Hz one; only a late frame is cut into several steps. */
+const LONGEST = 1 / 50;
 const DT = 1 / 60, FRAMES = 8;
+/** On a very big window the picture is drawn a little coarser, so that a graphics chip without much power keeps up. */
+const MAX_PIXELS = 5e6;
 const rnd = (a = 1, b = 0): number => b + Math.random() * (a - b);
 const pick = <T,>(list: readonly T[]): T => list[Math.floor(Math.random() * list.length)]!;
 const clamp = (v: number, a: number, b: number): number => Math.max(a, Math.min(b, v));
@@ -47,13 +52,14 @@ export function startGame(root: HTMLElement): void {
   const picture = root.querySelector<HTMLImageElement>('.bugstorm__cat img');
   const pips = $('.bugstorm__pips'), bossBox = $('.bugstorm__boss'), bannerBox = $('.bugstorm__banner'), hintBox = $('.bugstorm__hint');
   const word = (k: string): string => $(`[data-w="${k}"]`).textContent!.trim();
-  const num = (k: string, v: number | string): void => all(`[data-n="${k}"]`).forEach((el) => { el.textContent = typeof v === 'number' ? v.toLocaleString(document.documentElement.lang || 'en') : v; });
+  const digits = new Intl.NumberFormat(document.documentElement.lang || 'en');
+  const num = (k: string, v: number | string): void => all(`[data-n="${k}"]`).forEach((el) => { el.textContent = typeof v === 'number' ? digits.format(v) : v; });
   const calm = matchMedia('(prefers-reduced-motion: reduce)');
   const font = getComputedStyle($('.bugstorm__score')).fontFamily;
 
   // ---------- State ----------
   let W = 0, H = 0, S = 1, dpr = 1, cx = 0, cy = 0, HW = 1, HH = 1;
-  let screen: Screen = 'start', demo = true, visible = false, raf = 0, last = 0, left = 0;
+  let screen: Screen = 'start', demo = true, visible = false, raf = 0, last = 0;
   let time = 0, slow = 1, wave = 0, waveT = 0, clearT = 0, total = 1, tries = 0;
   let queue: { at: number; type: BugType; a: number }[] = [];
   let score = 0, hearts = HEARTS, charge = 0, combo = 0, comboT = 0, bossStage = 0, won = false;
@@ -104,15 +110,36 @@ export function startGame(root: HTMLElement): void {
     x.scale(k, k); x.translate(d, d); bugArt[type](x, f / FRAMES, hurt);
     return (frames[id] = p);
   }
+  /** Bugs about to come on for the first time. One of their pictures is drawn each frame, so no frame has to draw many. */
+  let soon: [BugType, number, boolean][] = [];
+  const expect = (types: BugType[]): void => { soon = types.flatMap((type) => Array.from({ length: type === 'beetle' ? FRAMES * 2 : FRAMES }, (_, i): [BugType, number, boolean] => [type, (i % FRAMES + 0.5) / FRAMES, i >= FRAMES])); };
+  function warm(): void {
+    for (let next = soon.shift(); next; next = soon.shift()) {
+      const f = Math.floor(next[1] * FRAMES), had = frames[`${next[0]}${f}${next[2]}`];
+      if (!had) { c.drawImage(sprite(...next), -9999, -9999, 1, 1); return; } // copied off screen: that is what makes the browser really draw it
+    }
+  }
+  /** Any other picture that is shown again and again. Drawn once, in the game's units, x and y from the middle. */
+  let stamps = new Map<string, HTMLCanvasElement>();
+  function stamp(id: string, x: number, y: number, w: number, h: number, paint: (x: CanvasRenderingContext2D) => void): void {
+    let p = stamps.get(id);
+    if (!p) {
+      const k = S * dpr, [n, q] = canvas(w * k, h * k);
+      q.scale(n.width / w, n.height / h); q.translate(-x, -y); paint(q);
+      if (stamps.size > 300) stamps.clear();
+      stamps.set(id, (p = n));
+    }
+    c.drawImage(p, x, y, w, h);
+  }
   const glows: Record<string, HTMLCanvasElement> = {};
-  function glow(x: number, y: number, r: number, color: string, alpha = 1): void {
+  function glow(x: number, y: number, r: number, color: string, alpha = 1, on = c): void {
     let g = glows[color];
     if (!g) {
       const [p, q] = canvas(128, 128), m = q.createRadialGradient(64, 64, 0, 64, 64, 64);
       m.addColorStop(0, color); m.addColorStop(0.35, `${color}88`); m.addColorStop(1, `${color}00`);
       q.fillStyle = m; q.fillRect(0, 0, 128, 128); g = glows[color] = p;
     }
-    c.globalAlpha = clamp(alpha, 0, 1); c.drawImage(g, x - r, y - r, r * 2, r * 2); c.globalAlpha = 1;
+    on.globalAlpha = clamp(alpha, 0, 1); on.drawImage(g, x - r, y - r, r * 2, r * 2); on.globalAlpha = 1;
   }
 
   // ---------- The circuit board behind it all: traces run from the server to the edges ----------
@@ -144,14 +171,19 @@ export function startGame(root: HTMLElement): void {
       x.globalAlpha = 0.6; x.beginPath(); x.arc(...pts[3]!, 5, 0, TAU); x.fill();
       traces.push(pts);
     }
+    // It fades out at the top and the bottom, into whatever is around the game. Done here and not with a CSS mask, which the browser would work out again every frame.
+    x.setTransform(dpr, 0, 0, dpr, 0, 0); x.globalAlpha = 1; x.globalCompositeOperation = 'destination-in';
+    const fade = x.createLinearGradient(0, 0, 0, H), edgeAt = Math.min(0.5, 56 / H);
+    fade.addColorStop(0, '#0000'); fade.addColorStop(edgeAt, '#000'); fade.addColorStop(1 - edgeAt, '#000'); fade.addColorStop(1, '#0000');
+    x.fillStyle = fade; x.fillRect(0, 0, W, H);
   }
   function resize(): void {
     W = root.clientWidth; H = root.clientHeight;
     if (!W || !H) return;
-    dpr = Math.min(devicePixelRatio || 1, 2);
+    dpr = Math.min(devicePixelRatio || 1, 2, Math.sqrt(MAX_PIXELS / (W * H)));
     S = clamp(0.35 + Math.sqrt(W * H) / 1400, 0.55, 1.45) * clamp(H / 560, 0.6, 1);
     cx = W / 2; cy = H * (H > W ? 0.46 : 0.5); HW = W / 2 / S; HH = H / 2 / S;
-    field.width = W * dpr; field.height = H * dpr; frames = {}; catCopy = null;
+    field.width = W * dpr; field.height = H * dpr; frames = {}; catCopy = null; stamps.clear();
     drawSky(); draw();
   }
 
@@ -317,7 +349,7 @@ export function startGame(root: HTMLElement): void {
   const crystal = (i: number): Point => { const a = time * 0.8 + (i / own.tests) * TAU; return [Math.cos(a) * (RING + 34), Math.sin(a) * (RING + 34)]; };
   const bolt = (x: number, y: number, a: number, speed: number, more: Partial<Bolt> = {}): void => { bolts.push({ x, y, vx: Math.cos(a) * speed, vy: Math.sin(a) * speed, r: 7, dmg: 1, through: 0, mini: false, was: [], dead: false, ...more }); };
   function shoot(): void {
-    castT = rapid > 0 ? FIRE * 0.55 : FIRE; glint = 0.12;
+    castT = Math.max(castT, -LONGEST) + (rapid > 0 ? FIRE * 0.55 : FIRE); glint = 0.12; // counts what's left over, so it's as fast on every screen
     // A small pull towards the closest bug in the line of fire: more for a finger than for a mouse.
     let a = aim, near = touch ? 0.13 : 0.06;
     for (const b of bugs) { const to = Math.atan2(b.y, b.x), d = Math.abs(turn(to - aim)); if (b.fade > 0.4 && d < near) { near = d; a = to; } }
@@ -386,36 +418,47 @@ export function startGame(root: HTMLElement): void {
   const reach = (r: Ring): number => r.r + (r.to - r.r) * (1 - (1 - Math.min(1, r.t / r.len)) ** 2.4);
 
   // ---------- Drawing ----------
-  function blob(pts: Point[]): void { // a smooth closed line around the points
+  function blob(pts: Point[], c: CanvasRenderingContext2D): void { // a smooth closed line around the points
     const mid = (a: Point, b: Point): Point => [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2];
     c.beginPath(); c.moveTo(...mid(pts[pts.length - 1]!, pts[0]!));
     pts.forEach((p, i) => c.quadraticCurveTo(...p, ...mid(p, pts[(i + 1) % pts.length]!)));
     c.closePath();
   }
-  const shape = (pts: Point[]): void => { c.beginPath(); pts.forEach((p, i) => (i ? c.lineTo(...p) : c.moveTo(...p))); c.closePath(); };
-  const outline = (w: number, color = INK): void => { c.lineWidth = w; c.strokeStyle = color; c.lineJoin = 'round'; c.stroke(); };
-  function heart(x: number, y: number, s: number, on: boolean): void {
+  const shape = (pts: Point[], x = c): void => { x.beginPath(); pts.forEach((p, i) => (i ? x.lineTo(...p) : x.moveTo(...p))); x.closePath(); };
+  const outline = (w: number, color = INK, x = c): void => { x.lineWidth = w; x.strokeStyle = color; x.lineJoin = 'round'; x.stroke(); };
+  function heart(x: number, y: number, s: number, on: boolean, c: CanvasRenderingContext2D): void {
     c.beginPath(); c.moveTo(x, y + s);
     c.bezierCurveTo(x - s * 1.7, y - s * 0.2, x - s * 0.9, y - s * 1.3, x, y - s * 0.4); c.bezierCurveTo(x + s * 0.9, y - s * 1.3, x + s * 1.7, y - s * 0.2, x, y + s);
-    c.closePath(); c.fillStyle = on ? '#ff4257' : '#16305f'; c.fill(); outline(3);
+    c.closePath(); c.fillStyle = on ? '#ff4257' : '#16305f'; c.fill(); outline(3, INK, c);
   }
   function gem(x: number, y: number, a: number, s: number, bright: boolean): void {
     const body: Point[] = [[0, -20], [11, -3], [7, 13], [-7, 13], [-11, -3]];
-    c.save(); c.translate(x, y); c.rotate(a + Math.PI / 2); c.scale(s, s);
-    for (const [pts, color] of [[body, '#3b36b4'], [[[0, -20], [-11, -3], [-2, -1]], '#8fb4ff'], [[[-2, -1], [11, -3], [7, 13], [1, 13]], bright ? '#7be7f6' : '#5b57e0']] as [Point[], string][]) { shape(pts); c.fillStyle = color; c.fill(); }
-    shape(body); outline(3); c.restore();
+    c.save(); c.translate(x, y); c.rotate(a + Math.PI / 2); c.scale(s / 1.25, s / 1.25); // kept at the biggest size it's shown
+    stamp(`gem${bright}`, -20, -32, 40, 55, (c) => {
+      c.scale(1.25, 1.25);
+      for (const [pts, color] of [[body, '#3b36b4'], [[[0, -20], [-11, -3], [-2, -1]], '#8fb4ff'], [[[-2, -1], [11, -3], [7, 13], [1, 13]], bright ? '#7be7f6' : '#5b57e0']] as [Point[], string][]) { shape(pts, c); c.fillStyle = color; c.fill(); }
+      shape(body, c); outline(3, INK, c);
+    });
+    c.restore();
   }
+  /** His eyes look one of 48 ways. Each is drawn once, because cutting the pupils to the shape of the eye is slow. */
   function drawEyes(shut: boolean): void {
-    const dx = Math.cos(aim) * (face < 0 ? -1 : 1) * 16, dy = Math.sin(aim) * 13;
+    const way = shut ? 0 : Math.round(((turn(aim) + Math.PI) / TAU) * 48) % 48, side = face < 0 ? -1 : 1, k = CAT.scale;
+    const dx = Math.cos((way / 48) * TAU - Math.PI) * side * 16, dy = Math.sin((way / 48) * TAU - Math.PI) * 13;
+    c.save(); c.scale(1 / k, 1 / k);
+    stamp(shut ? 'shut' : `eyes${way}/${side}`, 205 * k, 365 * k, 370 * k, 155 * k, (c) => { c.scale(k, k); paintEyes(c, shut, dx, dy); });
+    c.restore();
+  }
+  function paintEyes(c: CanvasRenderingContext2D, shut: boolean, dx: number, dy: number): void {
     for (const e of EYES) {
-      blob(e.lid); c.save(); c.clip(); c.fillStyle = shut ? '#22282b' : '#bde56b'; c.fillRect(200, 370, 380, 150);
+      blob(e.lid, c); c.save(); c.clip(); c.fillStyle = shut ? '#22282b' : '#bde56b'; c.fillRect(200, 370, 380, 150);
       if (!shut) {
         const x = e.at[0] + dx, y = e.at[1] + dy;
-        c.beginPath(); c.ellipse(x, y, ...e.r, 0, 0, TAU); c.fillStyle = '#101010'; c.fill(); outline(5, '#000');
+        c.beginPath(); c.ellipse(x, y, ...e.r, 0, 0, TAU); c.fillStyle = '#101010'; c.fill(); outline(5, '#000', c);
         c.beginPath(); c.ellipse(x + 4, y - 26, 12, 14, 0, 0, TAU); c.fillStyle = '#fff'; c.fill();
       }
-      c.restore(); blob(e.lid); outline(9, '#000');
-      if (shut) { c.beginPath(); c.arc(e.at[0], e.at[1] - 8, e.r[0], 0.2, Math.PI - 0.2); c.lineCap = 'round'; outline(11, '#fff'); }
+      c.restore(); blob(e.lid, c); outline(9, '#000', c);
+      if (shut) { c.beginPath(); c.arc(e.at[0], e.at[1] - 8, e.r[0], 0.2, Math.PI - 0.2); c.lineCap = 'round'; outline(11, '#fff', c); }
     }
   }
   function drawCat(): void {
@@ -434,10 +477,13 @@ export function startGame(root: HTMLElement): void {
       c.restore();
     }
     // The server he stands behind. Its lights are his hearts.
-    c.beginPath(); c.roundRect(-84, 54, 168, 48, 11); c.fillStyle = sad ? '#8f1026' : '#1b4a93'; c.fill(); outline(4);
-    c.beginPath(); c.roundRect(-84, 54, 168, 11, [11, 11, 0, 0]); c.fillStyle = '#5fb4ee'; c.fill(); outline(4);
-    c.beginPath(); c.roundRect(-74, 71, 148, 24, 6); c.fillStyle = '#071a40'; c.fill();
-    for (let i = 0; i < HEARTS; i++) heart(-56 + i * 28, 82, 9.5 + (hearts === 1 && !i && !calm.matches ? Math.sin(time * 9) * 1.8 : 0), i < hearts);
+    stamp(`server${sad}${hearts}`, -88, 50, 176, 56, (c) => {
+      c.beginPath(); c.roundRect(-84, 54, 168, 48, 11); c.fillStyle = sad ? '#8f1026' : '#1b4a93'; c.fill(); outline(4, INK, c);
+      c.beginPath(); c.roundRect(-84, 54, 168, 11, [11, 11, 0, 0]); c.fillStyle = '#5fb4ee'; c.fill(); outline(4, INK, c);
+      c.beginPath(); c.roundRect(-74, 71, 148, 24, 6); c.fillStyle = '#071a40'; c.fill();
+      for (let i = 0; i < HEARTS; i++) if (i || hearts !== 1) heart(-56 + i * 28, 82, 9.5, i < hearts, c);
+    });
+    if (hearts === 1) heart(-56, 82, 9.5 + (calm.matches ? 0 : Math.sin(time * 9) * 1.8), true, c); // the last one beats
     const x = Math.cos(aim), y = Math.sin(aim), d = RING - (glint > 0 ? 7 : 0);
     glow(x * RING, y * RING, 42, '#7be7f6', rapid > 0 ? 1 : 0.7); gem(x * d, y * d, aim, 1.25, glint > 0);
   }
@@ -456,10 +502,17 @@ export function startGame(root: HTMLElement): void {
     c.restore();
     if (b.type === 'boss') write(BOSS[b.stage - 1]!.version, b.x - Math.cos(b.dir) * 24 * b.scale, b.y - Math.sin(b.dir) * 24 * b.scale, 30 * b.scale, '#ffe3dc', INK);
   }
+  /** Letters with an edge are slow to draw, so each word is drawn once. */
   function write(text: string, x: number, y: number, size: number, color: string, edgeColor: string): void {
-    c.font = `700 ${size}px ${font}`; c.textAlign = 'center'; c.textBaseline = 'middle'; c.lineJoin = 'round';
-    c.lineWidth = 6; c.strokeStyle = edgeColor; c.strokeText(text, x, y); c.fillStyle = color; c.fillText(text, x, y);
+    const id = `${text}|${size}|${color}`, set = (c: CanvasRenderingContext2D): void => { c.font = `700 ${size}px ${font}`; c.textAlign = 'center'; c.textBaseline = 'middle'; c.lineJoin = 'round'; };
+    let w = widths.get(id);
+    if (!w) { set(c); if (widths.size > 300) widths.clear(); widths.set(id, (w = c.measureText(text).width / 2 + size * 0.2 + 5)); }
+    const h = size * 0.75 + 5;
+    c.save(); c.translate(x, y);
+    stamp(id, -w, -h, w * 2, h * 2, (c) => { set(c); c.lineWidth = 6; c.strokeStyle = edgeColor; c.strokeText(text, 0, 0); c.fillStyle = color; c.fillText(text, 0, 0); });
+    c.restore();
   }
+  const widths = new Map<string, number>();
   function draw(): void {
     const jolt = (): number => (shake > 0.3 ? rnd(shake, -shake) * 0.5 : 0);
     c.setTransform(dpr, 0, 0, dpr, 0, 0); c.clearRect(0, 0, W, H); c.save(); c.translate(cx + jolt(), cy + jolt()); c.scale(S, S);
@@ -468,7 +521,7 @@ export function startGame(root: HTMLElement): void {
       if (k < 1) glow(t[j]![0] + (t[j + 1]![0] - t[j]![0]) * f, t[j]![1] + (t[j + 1]![1] - t[j]![1]) * f, 13, '#7be7f6', 0.7);
     });
     const busy = screen !== 'pick' && screen !== 'end'; // the spells' things leave room for the words there
-    if (own.trace && busy) { c.beginPath(); c.arc(0, 0, 290, 0, TAU); c.fillStyle = '#8fb4ff12'; c.fill(); c.setLineDash([16, 13]); c.lineDashOffset = -time * 26; outline(3, '#8fb4ff99'); c.setLineDash([]); }
+    if (own.trace && busy) { c.beginPath(); c.arc(0, 0, 290, 0, TAU); c.fillStyle = '#8fb4ff12'; c.fill(); c.setLineDash([16, 13]); c.lineDashOffset = -time * 26; outline(3, '#8fb4ff99'); c.setLineDash([]); } // a picture of it would be big, and slower to turn than this
     for (const w of warns) { const d = edge(w.a) - 6; glow(Math.cos(w.a) * d, Math.sin(w.a) * d, 70 + w.t * 60, '#ff4257', 0.9 * Math.sin(Math.min(1, w.t / 0.55) * Math.PI * 0.8)); }
     for (const r of rings) {
       const k = 1 - r.t / r.len;
@@ -485,10 +538,15 @@ export function startGame(root: HTMLElement): void {
     c.globalCompositeOperation = 'lighter'; c.lineCap = 'round';
     for (const o of bolts) {
       if (!o.mini && Math.hypot(o.x, o.y) < RING - 6) continue;
-      const l = Math.hypot(o.vx, o.vy) / (o.r * 4);
-      glow(o.x, o.y, o.r * 3.4, o.mini ? '#8fb4ff' : '#35d3ea', 0.95);
-      c.beginPath(); c.moveTo(o.x - o.vx / l, o.y - o.vy / l); c.lineTo(o.x, o.y); outline(o.r * 1.1, '#7be7f6aa');
-      c.beginPath(); c.arc(o.x, o.y, o.r * 0.62, 0, TAU); c.fillStyle = '#fff'; c.fill();
+      const q = o.r * 3.4; // the glow; the tail is a bit longer
+      c.save(); c.translate(o.x, o.y); c.rotate(Math.atan2(o.vy, o.vx));
+      stamp(`bolt${o.r}${o.mini}`, -o.r * 4.6, -q, q + o.r * 4.6, q * 2, (c) => {
+        c.globalCompositeOperation = 'lighter'; c.lineCap = 'round';
+        glow(0, 0, o.r * 3.4, o.mini ? '#8fb4ff' : '#35d3ea', 0.95, c);
+        c.beginPath(); c.moveTo(-o.r * 4, 0); c.lineTo(0, 0); outline(o.r * 1.1, '#7be7f6aa', c);
+        c.beginPath(); c.arc(0, 0, o.r * 0.62, 0, TAU); c.fillStyle = '#fff'; c.fill();
+      });
+      c.restore();
     }
     for (const z of zaps) {
       c.globalAlpha = Math.max(0, 1 - z.t / 0.2); c.beginPath(); c.moveTo(z.x, z.y);
@@ -501,11 +559,12 @@ export function startGame(root: HTMLElement): void {
     for (const d of drops) {
       const y = d.y + Math.sin(d.t * 4 + d.seed) * 4;
       glow(d.x, y, 40, d.heart ? '#ff8087' : '#ffe08a', 0.8);
-      if (d.heart) heart(d.x, y, 13, true); else { shape(([[3, -18], [-11, 3], [-2, 3], [-5, 18], [11, -5], [2, -5]] as Point[]).map(([a, b]) => [d.x + a, y + b])); c.fillStyle = '#ffd84d'; c.fill(); outline(3); }
+      if (d.heart) heart(d.x, y, 13, true, c); else { shape(([[3, -18], [-11, 3], [-2, 3], [-5, 18], [11, -5], [2, -5]] as Point[]).map(([a, b]) => [d.x + a, y + b])); c.fillStyle = '#ffd84d'; c.fill(); outline(3); }
     }
     for (const p of pops) { c.globalAlpha = clamp((0.85 - p.t) * 4, 0, 1); write(p.text, p.x, p.y, p.size / clamp(S, 0.8, 1), p.color, '#04102b'); }
     c.globalAlpha = 1; c.restore();
     if (flash && !calm.matches) { c.globalAlpha = Math.abs(flash) * 0.55; c.fillStyle = flash > 0 ? '#bff4ff' : '#ff1f3d'; c.fillRect(0, 0, W, H); c.globalAlpha = 1; }
+    warm(); writeHud();
   }
 
   // ---------- Words and screens ----------
@@ -516,11 +575,18 @@ export function startGame(root: HTMLElement): void {
     bannerBox.querySelector('p')!.textContent = text; bannerBox.classList.add('is-on');
     clearTimeout(bannerT); bannerT = window.setTimeout(() => bannerBox.classList.remove('is-on'), secs * 1000);
   }
-  function hud(): void { num('score', score); num('mult', mult() > 1 ? `x${mult()}` : ''); }
+  /** The score on the page. A blast fixes many bugs at once, so it's written once a frame, by draw(). */
+  let hudDue = true;
+  function hud(): void { hudDue = true; }
+  function writeHud(): void { if (!hudDue) return; hudDue = false; num('score', score); num('mult', mult() > 1 ? `x${mult()}` : ''); }
+  const parts: string[] = [];
   function progress(): void {
     const boss = bugs.find((b) => b.type === 'boss'), todo = queue.length + warns.length + bugs.length;
     const part = wave === WAVES.length - 1 ? (bossStage - (boss ? boss.hp / boss.max : 0)) / BOSS.length : 1 - todo / Math.max(total, todo, 1);
-    [...pips.children].forEach((el, i) => (el as HTMLElement).style.setProperty('--p', `${(i < wave ? 1 : i > wave ? 0 : clamp(part, 0, 1)) * 100}%`));
+    for (let i = 0; i < WAVES.length; i++) {
+      const p = `${(i < wave ? 1 : i > wave ? 0 : clamp(part, 0, 1)) * 100}%`;
+      if (parts[i] !== p) (pips.children[i] as HTMLElement).style.setProperty('--p', (parts[i] = p));
+    }
   }
   function show(name: Screen): void {
     screen = root.dataset.screen = name;
@@ -536,7 +602,7 @@ export function startGame(root: HTMLElement): void {
   function letGo(): void { casting = false; keys.left = keys.right = keys.cast = false; }
 
   function begin(n: number): void {
-    demo = false; won = false; wave = n; waveT = clearT = ouch = combo = comboT = bossStage = 0; safe = 1; slow = 1;
+    demo = false; won = false; wave = n; expect([...new Set([...WAVES[n]!.meet, ...WAVES[n]!.groups.map((g) => g[1])])]); waveT = clearT = ouch = combo = comboT = bossStage = 0; safe = 1; slow = 1;
     bugs = []; bolts = []; warns = []; drops = []; zaps = []; rings = []; bossBox.hidden = true;
     check = { score, charge, own: { ...own }, stats: { ...stats } };
     const w = WAVES[n]!;
@@ -639,9 +705,11 @@ export function startGame(root: HTMLElement): void {
     raf = 0;
     const el = clamp((now - last) / 1000, 0, 0.1);
     last = now; slow += (1 - slow) * Math.min(1, el * 1.6);
-    if (screen === 'start' || screen === 'play') for (left += el * slow; left >= DT; left -= DT) step(DT);
-    else {
-      time += el; ouch -= el; blink = (blink - el) < -0.13 ? rnd(4.5, 1.6) : blink - el; left = 0; drift(el);
+    if (screen === 'start' || screen === 'play') {
+      const n = Math.ceil((el * slow) / LONGEST), dt = (el * slow) / n;
+      for (let i = 0; i < n; i++) step(dt);
+    } else {
+      time += el; ouch -= el; blink = (blink - el) < -0.13 ? rnd(4.5, 1.6) : blink - el; drift(el);
       if (screen === 'end' && won && !calm.matches && Math.random() < el * 5) burst(rnd(HW, -HW), rnd(HH, -HH), 22, ['#35d3ea', '#fff', '#ffd84d', '#8fb4ff'], 320, 9);
     }
     shake *= 1 - Math.min(1, el * 7); flash = Math.abs(flash) < 0.02 ? 0 : flash * (1 - Math.min(1, el * 5));
@@ -657,6 +725,6 @@ export function startGame(root: HTMLElement): void {
   root.classList.add('is-live');
   new ResizeObserver(resize).observe(root);
   picture?.addEventListener('load', () => { catCopy = null; draw(); });
-  document.fonts.ready.then(draw, () => { /* the fallback font is fine */ });
+  document.fonts.ready.then(() => { stamps.clear(); widths.clear(); draw(); }, () => { /* the fallback font is fine */ });
   new IntersectionObserver((entries) => { visible = entries[entries.length - 1]!.isIntersecting; if (visible) run(); else { cancelAnimationFrame(raf); raf = 0; pause(); } }).observe(root);
 }

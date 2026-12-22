@@ -7,7 +7,7 @@ export const HEARTS = 5;
 /** Bugs to fix before the big blast is ready. */
 export const CHARGE = 14;
 /** Seconds between two bolts. */
-export const FIRE = 0.17;
+export const FIRE = 0.183;
 
 /** r: size it's hit at, hp: hits it takes, v: units a second, size: half its picture, big: how large a leak grows. */
 export const BUGS: Record<BugType, { r: number; hp: number; v: number; pts: number; size: number; big?: number }> = {

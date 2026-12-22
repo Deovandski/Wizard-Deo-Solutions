@@ -23,9 +23,9 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7.0.1
 
-      - uses: actions/setup-node@v7
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version: "22"
           cache: npm
@@ -40,7 +40,7 @@ jobs:
       # every run re-encodes every picture (on the Deovandski site: about 5.5 minutes down to 36 seconds). Restored after
       # npm ci. A new cache is saved per commit, and the prefix brings back the latest, so only new pictures get encoded.
       - name: Restore resized pictures from the last build
-        uses: actions/cache@v6
+        uses: actions/cache@v6.1.0
         with:
           path: node_modules/.astro
           key: astro-${{ runner.os }}-${{ github.sha }}
@@ -71,9 +71,9 @@ jobs:
           echo "Deploying ${mb} MB (GitHub Pages limit: 1024 MB)." | tee -a "$GITHUB_STEP_SUMMARY"
           if [ "$mb" -gt 800 ]; then echo "::warning::The site is ${mb} MB, close to GitHub Pages' 1 GB limit. See 'Building and deploying' in CLAUDE.md."; fi
 
-      - uses: actions/configure-pages@v6
+      - uses: actions/configure-pages@v6.0.0
 
-      - uses: actions/upload-pages-artifact@v5
+      - uses: actions/upload-pages-artifact@v5.0.1
         with:
           path: _site
 
@@ -85,4 +85,4 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - id: deployment
-        uses: actions/deploy-pages@v5
+        uses: actions/deploy-pages@v5.0.1

@@ -30,7 +30,7 @@ If your repository can use a lockfile, choose Option C. If it can't, choose Opti
 
 ## Setting up the lockfile
 
-These steps follow [GitHub's guide](https://docs.github.com/en/actions/how-tos/secure-your-work/lock-workflow-dependencies). I haven't put a lockfile in my own repositories yet, so treat this part as a summary of that guide.
+These steps follow [GitHub's guide](https://docs.github.com/en/actions/how-tos/secure-your-work/lock-workflow-dependencies). This website is locked this way, and you can read [its lockfile](https://github.com/Deovandski/Wizard-Deo-Solutions/blob/main/.github/workflows/actions.lock).
 
 ### Step 1: Install the extension
 
@@ -92,7 +92,7 @@ My fishing game is pinned this way, and its build runs the check. It reports:
 14 actions in 5 files, all pinned to a commit.
 ```
 
-At the time of writing, my other projects still use tags, including this website.
+This website uses the lockfile instead. At the time of writing, my other projects still use tags.
 
 ## Your workflows are only half of it
 

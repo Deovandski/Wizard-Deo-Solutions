@@ -29,8 +29,21 @@ const toJson = (item: Item, old: string | null) =>
   `${JSON.stringify(publicFields(item, old === null ? undefined : JSON.parse(old).lang), null, 2)}\n`;
 const readOld = (file: string) => (fs.existsSync(file) ? fs.readFileSync(file, 'utf8') : null);
 
+/** A recommendation typed in before an export has it (docs/LINKEDIN.md) has no time of day, and its date can be a day off
+ *  (time zones). So one by the same person with the same words, or dated within a day, is the one already on the site. */
+function idOnSite(rec: Recommendation, dirs: Dirs): string | undefined {
+  const dir = path.join(dirs.content, 'recommendations');
+  const words = (lines: string[]) => lines.join(' ').replace(/\s+/g, ' ').trim();
+  const day = (d?: string) => Date.parse(d ?? '') / 86_400_000;
+  return (fs.existsSync(dir) ? fs.readdirSync(dir) : []).filter((f) => f.endsWith('.json')).find((f) => {
+    const old = JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8'));
+    return old.name === rec.name && (words(old.text) === words([rec.text]) || Math.abs(day(old.date) - day(rec.date)) <= 1);
+  })?.replace(/\.json$/, '');
+}
+
 export function review(inputs: string[], dirs = DIRS): Items {
   const items = readExport(inputs);
+  for (const r of items.recommendations) r.id = idOnSite(r, dirs) ?? r.id;
   const file = path.join(dirs.private, 'review.md');
   const ticks = readTicks(file);
 

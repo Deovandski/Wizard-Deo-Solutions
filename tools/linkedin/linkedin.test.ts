@@ -126,6 +126,24 @@ test('the next export keeps the picks and a hand-set language; unticking takes o
   assert.deepEqual(publish(d).removed, [rec.id]);
 });
 
+test('one typed in early is the same one when the export brings it, even a day off', (t) => {
+  const d = temp(t);
+  const csv = path.join(d.root, 'Recommendations_Received.csv');
+  const write = (...rows: string[]) => fs.writeFileSync(csv, ['First Name,Last Name,Company,Job Title,Text,Creation Date,Status', ...rows, ''].join('\n'));
+  write('Sample,Early,Acme,Role,One. Two.,12/21/26,VISIBLE');
+  const { recommendations: [early] } = review([csv], d);
+  tick(d.review, early.id);
+  publish(d);
+  fs.rmSync(d.private, { recursive: true });
+  // The export: its own time and the next day, plus an older one by the same person, which is a different one.
+  write('Sample,Early,Acme,Role,One.  Two.,"12/22/26, 02:10 AM",VISIBLE', 'Sample,Early,Acme,Role,Older.,"01/05/20, 09:00 AM",VISIBLE');
+  const { recommendations } = review([csv], d);
+  assert.equal(recommendations[0].id, early.id);
+  assert.notEqual(recommendations[1].id, early.id);
+  publish(d);
+  assert.equal(published(d).length, 1);
+});
+
 test('a post cannot tick a box, and a broken line stops the publish', (t) => {
   const d = temp(t);
   const csv = path.join(d.root, 'Shares.csv');

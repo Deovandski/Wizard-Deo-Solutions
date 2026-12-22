@@ -41,9 +41,11 @@ export const PHILOSOPHY: { title: string; paragraphs: string[] }[] = [
   },
 ];
 
-/** CEO & Founder: Deo's short story, paragraphs as HTML. Every fact comes from deovandski.com (Family, Miku, Dev, Author
- *  and Multilingual tabs, Deovandski/Deovandski); Claude put it together and Deo reviews it (asked for 2026-12-22). */
+/** CEO & Founder: Deo's short story, paragraphs as HTML. The facts and most of the words are his, from deovandski.com
+ *  (Family, Miku, Dev, Author and Multilingual tabs) and from a LinkedIn post about him that he sent on 2026-12-22.
+ *  Claude put them together and Deo reviews it. */
 export const FOUNDER_STORY: string[] = [
-  'I was born in a gold mine in the Brazilian Amazon, in a family that came from nothing. My parents fought tooth and nail to give me a chance they never had, and I took full advantage of it: I came to the United States for college, and Fargo, North Dakota, has been my hometown since 2013.',
-  'Today I’m a Senior Software Engineer and Dynamics 365 F&amp;O Architect, fully bilingual in English and Portuguese, and I run Wizard Deo Solutions. I’m also the author of the <span translate="no">#HusbandOutWorld</span> light novels, a game maker, mentor, world traveler and cat dad.',
+  'I was born in a gold mine in the Brazilian Amazon, in a family that came from nothing. My parents fought tooth and nail to give me a chance they never had, and I took full advantage of it: I came to the United States for college, and stayed. Fargo, North Dakota, has been my hometown since 2013, and voluntarily spending weekends ice fishing was not on my childhood bingo card.',
+  'I’ve spent my career in software development, architecture and consulting, across retail, manufacturing, supply chain, agriculture and ERP systems. I built large-scale retail solutions at Scheels and partnered with agriculture clients at Stoneridge Software. Then I launched Wizard Deo Solutions, to keep learning from organizations across many industries.',
+  'Today I’m a Senior Software Engineer and Dynamics 365 F&amp;O Architect, fully bilingual in English and Portuguese. Outside of technology, I’m the author of the <span translate="no">#HusbandOutWorld</span> light novels, a game maker, mentor, world traveler and cat dad.',
 ];

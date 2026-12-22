@@ -10,6 +10,7 @@ export const TOPICS = {
   'rules': { label: 'Rules', about: 'Posts about rules for AI coding agents.' },
   'agensi': { label: 'Agensi.IO', about: 'Posts about Agensi.IO.' },
   'fo': { label: 'F&O', about: 'Posts about Dynamics 365 Finance & Operations.' },
+  'power-platform': { label: 'Power Platform', about: 'Posts about Microsoft Power Platform and Dataverse.' },
 } as const;
 
 export type Topic = keyof typeof TOPICS;

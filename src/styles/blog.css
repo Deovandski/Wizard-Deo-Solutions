@@ -26,6 +26,8 @@
 .prose .post-subtitle { color: var(--ink-soft); }
 .post h2 { font-size: calc(26px * var(--scale)); line-height: 1.25; margin: 44px 0 12px; }
 .post img { display: block; max-width: 100%; height: auto; margin: 24px 0; border: 1px solid var(--rule); border-radius: 8px; }
+/* On Arabic pages, a list item still in English has its bullet on the left: leave room for it on both sides. */
+html[dir="rtl"] .post ul { padding-inline: 28px; }
 
 /* Code: Shiki writes both themes' colours into the page (astro.config.mjs); dark mode switches to the second. Code
    always runs left to right, also on the Arabic pages. */

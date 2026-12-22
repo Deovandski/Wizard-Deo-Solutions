@@ -2,7 +2,8 @@
 // never opened. Used by tools/linkedin.ts; how to run it is in docs/LINKEDIN.md.
 //
 // LinkedIn doesn't publish the layout of these files. What's here comes from other people's open source importers and
-// one real Shares.csv, so each GUESS below is to be checked against the first real export.
+// one real Shares.csv. Recommendations were checked against a real export on 2026-12-22; it had no posts, so each GUESS below
+// is still to be checked against the first real export with a Shares.csv.
 import { createHash } from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -68,7 +69,7 @@ const NEEDED: Record<Kind, string[]> = {
   posts: ['date', 'sharecommentary'],
 };
 
-/** "03/14/25, 10:12 AM" or "2025-03-14 10:12:00" -> "2025-03-14". GUESS: slashes mean month first, as in the public samples. */
+/** "03/14/25, 10:12 AM" or "2025-03-14 10:12:00" -> "2025-03-14". Slashes mean month first. */
 export function toDate(raw: string): string | undefined {
   const us = /^(\d{1,2})\/(\d{1,2})\/(\d{4}|\d{2})\b/.exec(raw);
   const iso = us
@@ -88,6 +89,13 @@ export function cleanText(raw: string): string {
   if (breaks && (s.match(/"\n"/g)?.length ?? 0) === breaks) s = s.replace(/"\n"/g, '\n');
   s = s.replace(/\{(\w+)\|([^|{}]*)\|([^{}]*)\}/g, (_, type: string, _mark, label: string) => (type === 'hashtag' ? `#${label}` : label));
   return s.replace(/[ \t]+$/gm, '').replace(/\n{3,}/g, '\n\n').trim();
+}
+
+/** Recommendations_Received.csv has no line breaks: the real export had two spaces where a new subject started. GUESS:
+ *  those were paragraph breaks. Someone who types two spaces after every sentence keeps one paragraph. */
+export function restoreParagraphs(text: string): string {
+  if (text.includes('\n') || !/[.!?] (?=\S)/.test(text)) return text;
+  return text.replace(/([.!?]) {2,}(?=\S)/g, '$1\n\n');
 }
 
 const oneLine = (s: string | undefined) => s?.replace(/\s+/g, ' ').trim() || undefined;
@@ -159,10 +167,10 @@ export function readExport(inputs: string[]): Items {
 
     for (const r of table(source.csv, NEEDED[kind]) ?? []) {
       if (kind === 'recommendations') {
-        const text = cleanText(r.text);
+        const text = restoreParagraphs(cleanText(r.text));
         const name = oneLine(`${r.firstname} ${r.lastname}`);
         if (!text || !name) { empty++; continue; }
-        // GUESS: VISIBLE is the only status for one you show on your profile. The others are left out.
+        // VISIBLE is the status of one you show on your profile. Anything else is left out.
         if (r.status !== undefined && r.status.toUpperCase() !== 'VISIBLE') { hidden++; continue; }
         const id = idFor('rec', name, r.creationdate);
         recommendations.set(id, { id, name, jobTitle: oneLine(r.jobtitle), company: oneLine(r.company), text, date: toDate(r.creationdate ?? '') });

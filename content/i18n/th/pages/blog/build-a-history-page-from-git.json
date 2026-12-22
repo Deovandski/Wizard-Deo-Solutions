@@ -1,0 +1,138 @@
+{
+ "03c519026290": {
+  "en": "Save this as <code>count-versions.mjs</code>. It needs Node 18 or newer and Git, and it reads your repository without changing it. Change <code>CODE</code> to the kinds of files that you write yourself.",
+  "t": "บันทึกเป็น <code>count-versions.mjs</code> ต้องใช้ Node 18 ขึ้นไปกับ Git และมันอ่าน repository ของคุณโดยไม่เปลี่ยนอะไร เปลี่ยน <code>CODE</code> เป็นชนิดไฟล์ที่คุณเขียนเอง"
+ },
+ "08aea28a21c8": {
+  "en": "Step 1: Write down your versions",
+  "t": "ขั้นตอนที่ 1: จดเวอร์ชันของคุณ"
+ },
+ "0cb061192510": {
+  "en": "Dates would be easier to write. Commits are exact, and nobody has to ask what “early December” included.",
+  "t": "เขียนเป็นวันที่จะง่ายกว่า แต่ commit แม่นยำ และไม่มีใครต้องถามว่า “ต้นเดือนธันวาคม” รวมอะไรบ้าง"
+ },
+ "1a8bc19253f5": {
+  "en": "Turn your Git history into a public page with the dates, changes and size of each version, using two short scripts and one file you write yourself.",
+  "t": "เปลี่ยนประวัติ Git ของคุณเป็นหน้าเว็บสาธารณะที่มีวันที่ การเปลี่ยนแปลง และขนาดของแต่ละเวอร์ชัน ด้วยสคริปต์สั้นๆ สองตัวและไฟล์หนึ่งไฟล์ที่คุณเขียนเอง"
+ },
+ "1b2be77f3216": {
+  "en": "Your client asks what happened in the last three months. You know that it was a lot. You open the list of changes, and it says “fix”, “fix again” and “update packages”. The work is all there, and none of it is visible.",
+  "t": "ลูกค้าถามว่าสามเดือนที่ผ่านมาเกิดอะไรขึ้นบ้าง คุณรู้ว่ามีเยอะมาก คุณเปิดรายการการเปลี่ยนแปลง แล้วมันเขียนว่า “fix”, “fix again” และ “update packages” งานอยู่ในนั้นครบ แต่ไม่มีอะไรที่มองเห็นได้เลย"
+ },
+ "278cb1e562ec": {
+  "en": "What the numbers don’t say",
+  "t": "สิ่งที่ตัวเลขไม่ได้บอก"
+ },
+ "3d247d67f095": {
+  "en": "Use the same numbers in your monthly report to a client, so both come from one place.",
+  "t": "ใช้ตัวเลขชุดเดียวกันในรายงานประจำเดือนที่ส่งให้ลูกค้า เพื่อให้ทั้งสองมาจากที่เดียวกัน"
+ },
+ "41d161e7e1a9": {
+  "en": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Get-GitHistoryStats\">Get-GitHistoryStats</a> is a longer version of the first script. It also counts issues from GitHub and lists in data files.",
+  "t": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Get-GitHistoryStats\">Get-GitHistoryStats</a> เป็นเวอร์ชันที่ยาวกว่าของสคริปต์ตัวแรก มันยังนับ issue จาก GitHub และรายการในไฟล์ข้อมูลด้วย"
+ },
+ "430d38777f68": {
+  "en": "Save this as <code>history-page.mjs</code>:",
+  "t": "บันทึกเป็น <code>history-page.mjs</code>:"
+ },
+ "479d8a6c1713": {
+  "en": "Count what your users care about, such as reports, languages or supported devices. If they are in a data file, Git can read that file at every version.",
+  "t": "นับสิ่งที่ผู้ใช้ของคุณสนใจ เช่น รายงาน ภาษา หรืออุปกรณ์ที่รองรับ ถ้าข้อมูลอยู่ในไฟล์ข้อมูล Git ก็อ่านไฟล์นั้นได้ในทุกเวอร์ชัน"
+ },
+ "4a84208a2d80": {
+  "en": "Run both scripts before each deploy, and the numbers of the current version stay up to date.",
+  "t": "รันสคริปต์ทั้งสองก่อน deploy ทุกครั้ง แล้วตัวเลขของเวอร์ชันปัจจุบันจะทันสมัยอยู่เสมอ"
+ },
+ "6638a6d286d0": {
+  "en": "With the four versions of my game, it gives this:",
+  "t": "กับสี่เวอร์ชันของเกมผม มันให้ผลลัพธ์นี้:"
+ },
+ "67432fd18e5a": {
+  "en": "<strong>Commits aren’t effort.</strong> With AI agents, a day can have a hundred of them. My game’s counts are high for that reason, and <a href=\"../write-an-honest-ai-disclosure/\">the disclosure</a> says who wrote the code.",
+  "t": "<strong>commit ไม่ใช่ความพยายาม</strong> เมื่อมี AI เอเจนต์ วันหนึ่งอาจมีเป็นร้อย commit ตัวเลขของเกมผมสูงด้วยเหตุผลนั้น และ<a href=\"../write-an-honest-ai-disclosure/\">หน้าเปิดเผยข้อมูล</a>บอกไว้ว่าใครเขียนโค้ด"
+ },
+ "6c3c09e4f121": {
+  "en": "Create <code>versions.json</code> with the first and last commit of each version. The current one has no end yet.",
+  "t": "สร้าง <code>versions.json</code> โดยใส่ commit แรกและ commit สุดท้ายของแต่ละเวอร์ชัน เวอร์ชันปัจจุบันยังไม่มีจุดจบ"
+ },
+ "74cb69911bb7": {
+  "en": "When Progress Is Hard to Show: Building a History Page from Git · Blog",
+  "t": "เมื่อความคืบหน้าแสดงให้เห็นได้ยาก: สร้างหน้าประวัติจาก Git · บล็อก"
+ },
+ "860d17e427aa": {
+  "en": "When Progress Is Hard to Show: Building a History Page from Git",
+  "t": "เมื่อความคืบหน้าแสดงให้เห็นได้ยาก: สร้างหน้าประวัติจาก Git"
+ },
+ "8932242df497": {
+  "en": "<strong>Option B: Generate a changelog from commits.</strong> It never forgets. It also publishes every “fix again”, and few clients want to read that.",
+  "t": "<strong>ทางเลือก B: สร้าง changelog จาก commit</strong> มันไม่เคยลืม แต่มันก็เผยแพร่ “fix again” ทุกอัน และมีลูกค้าไม่กี่คนที่อยากอ่านแบบนั้น"
+ },
+ "8fdcf7e77278": {
+  "en": "Two decisions are worth a second look:",
+  "t": "การตัดสินใจสองข้อที่ควรดูให้ดีอีกครั้ง:"
+ },
+ "94845bc34bae": {
+  "en": "<strong>Option A: Write a changelog by hand.</strong> It has the best sentences, and it is the first thing to be skipped in a busy week.",
+  "t": "<strong>ทางเลือก A: เขียน changelog ด้วยมือ</strong> มีประโยคที่ดีที่สุด และเป็นสิ่งแรกที่ถูกข้ามในสัปดาห์ที่งานยุ่ง"
+ },
+ "985add1f899e": {
+  "en": "People forget what a project looked like at the start, and the people who built it forget first. The history is already in your repository. It needs one honest sentence for each version, and someone to count.",
+  "t": "คนเราลืมว่าโปรเจกต์หน้าตาเป็นอย่างไรตอนเริ่มต้น และคนที่สร้างมันก็ลืมก่อนใคร ประวัติอยู่ใน repository ของคุณแล้ว มันต้องการแค่ประโยคที่ซื่อตรงหนึ่งประโยคต่อเวอร์ชัน กับใครสักคนมานับ"
+ },
+ "a62f5e5ae700": {
+  "en": "If you need to show a client or an owner where the time went, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you build that view from what you already have.",
+  "t": "ถ้าคุณต้องแสดงให้ลูกค้าหรือเจ้าของกิจการเห็นว่าเวลาหายไปกับอะไร <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> ช่วยคุณสร้างมุมมองนั้นจากสิ่งที่คุณมีอยู่แล้วได้"
+ },
+ "ae02a2726ed7": {
+  "en": "Step 2: Count",
+  "t": "ขั้นตอนที่ 2: นับ"
+ },
+ "aea565bb4147": {
+  "en": "<strong>A finished version keeps its numbers.</strong> The script skips a version that has an end and has been counted. Your page doesn’t change its story when you later clean up the repository.",
+  "t": "<strong>เวอร์ชันที่จบแล้วเก็บตัวเลขของมันไว้</strong> สคริปต์ข้ามเวอร์ชันที่มีจุดจบและถูกนับแล้ว หน้าของคุณจึงไม่เปลี่ยนเรื่องเล่าเมื่อคุณจัดระเบียบ repository ในภายหลัง"
+ },
+ "af37b3ffac5a": {
+  "en": "<strong>It counts merged pull requests by their title.</strong> Git has no such number. The script looks for the titles that GitHub writes, and a team that renames them will get a zero.",
+  "t": "<strong>มันนับ pull request ที่ merge แล้วจากชื่อเรื่อง</strong> Git ไม่มีตัวเลขแบบนี้ สคริปต์มองหาชื่อเรื่องที่ GitHub เขียนให้ และทีมที่เปลี่ยนชื่อเหล่านั้นจะได้เลขศูนย์"
+ },
+ "b8e1b97cfd66": {
+  "en": "Let the project count its own work, and keep the numbers of finished versions as they were.",
+  "t": "ให้โปรเจกต์นับงานของมันเอง และเก็บตัวเลขของเวอร์ชันที่จบแล้วไว้ตามเดิม"
+ },
+ "bdd34c7cc2e3": {
+  "en": "<strong>Lines of code aren’t progress.</strong> A good cleanup makes the number smaller. I show it because it gives a feeling for size, next to numbers that mean more to a player, such as how many kinds of fish there are.",
+  "t": "<strong>จำนวนบรรทัดของโค้ดไม่ใช่ความคืบหน้า</strong> การเก็บกวาดที่ดีทำให้ตัวเลขลดลง ผมแสดงมันเพราะมันให้ความรู้สึกเรื่องขนาด ควบคู่กับตัวเลขที่มีความหมายต่อผู้เล่นมากกว่า เช่น มีปลากี่ชนิด"
+ },
+ "cfab279b7712": {
+  "en": "<strong>Option C: Your words, counted numbers.</strong> You write one sentence for each version. A script adds the dates, the merged changes and the size.",
+  "t": "<strong>ทางเลือก C: คำของคุณ ตัวเลขจากการนับ</strong> คุณเขียนหนึ่งประโยคต่อเวอร์ชัน แล้วสคริปต์เพิ่มวันที่ การเปลี่ยนแปลงที่ merge แล้ว และขนาดให้"
+ },
+ "d303a733490a": {
+  "en": "Step 4: Add a picture of each version",
+  "t": "ขั้นตอนที่ 4: เพิ่มรูปของแต่ละเวอร์ชัน"
+ },
+ "d6531ed920a1": {
+  "en": "This article shows how to build a history page that counts the work from your Git repository, and adds the one thing that Git can’t know: what each version meant.",
+  "t": "บทความนี้แสดงวิธีสร้างหน้าประวัติที่นับงานจาก Git repository ของคุณ และเพิ่มสิ่งเดียวที่ Git ไม่มีทางรู้: แต่ละเวอร์ชันมีความหมายอย่างไร"
+ },
+ "ea724f7ca196": {
+  "en": "Numbers convince people who already care. A screenshot shows the progress to everyone else. Take them when a version ends, because it is much harder later. For my game, a script goes back to an old commit, starts the game as it was then and takes the pictures again.",
+  "t": "ตัวเลขโน้มน้าวคนที่สนใจอยู่แล้ว ส่วนภาพหน้าจอแสดงความคืบหน้าให้คนอื่นทุกคนเห็น ถ่ายไว้ตอนที่เวอร์ชันจบ เพราะทำทีหลังยากกว่ามาก สำหรับเกมของผม มีสคริปต์ที่ย้อนกลับไปยัง commit เก่า เริ่มเกมตามที่เป็นในตอนนั้น แล้วถ่ายรูปใหม่"
+ },
+ "eb9b28ee0c71": {
+  "en": "My fishing game has <a href=\"https://deovandski.github.io/Sinoi-the-fisherman/history.html\">such a page</a>. The reason was simple: “This is history in the making so I want to preserve the progress.” Each version has its numbers, what a player could do in it, and screenshots.",
+  "t": "เกมตกปลาของผมมี<a href=\"https://deovandski.github.io/Sinoi-the-fisherman/history.html\">หน้าแบบนี้</a> เหตุผลนั้นเรียบง่าย: “นี่คือประวัติศาสตร์ที่กำลังถูกสร้างขึ้น ผมจึงอยากเก็บความคืบหน้าไว้” แต่ละเวอร์ชันมีตัวเลขของมัน สิ่งที่ผู้เล่นทำได้ในเวอร์ชันนั้น และภาพหน้าจอ"
+ },
+ "f841d55c2c6c": {
+  "en": "<strong>It refuses to count half a history.</strong> Build services often download only the newest commit, and every number would be wrong without any error. In GitHub Actions, set <code>fetch-depth: 0</code> on the checkout step.",
+  "t": "<strong>มันไม่ยอมนับประวัติครึ่งเดียว</strong> บริการ build มักดาวน์โหลดแค่ commit ล่าสุด และตัวเลขทุกตัวจะผิดโดยไม่มีข้อผิดพลาดใดๆ ใน GitHub Actions ให้ตั้ง <code>fetch-depth: 0</code> ที่ขั้นตอน checkout"
+ },
+ "fc98c938b39a": {
+  "en": "<strong>It publishes your pace.</strong> Think about whether clients should see a quiet month before you make the page public.",
+  "t": "<strong>มันเผยแพร่จังหวะการทำงานของคุณ</strong> คิดให้ดีว่าลูกค้าควรเห็นเดือนที่เงียบๆ หรือไม่ ก่อนเปิดหน้านี้ให้สาธารณะ"
+ },
+ "fcf45be56fd5": {
+  "en": "Step 3: Write the page",
+  "t": "ขั้นตอนที่ 3: เขียนหน้าเว็บ"
+ }
+}

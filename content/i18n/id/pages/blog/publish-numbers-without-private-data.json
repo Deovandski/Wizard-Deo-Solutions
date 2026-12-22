@@ -1,0 +1,134 @@
+{
+ "01fefce0f8ba": {
+  "en": "<strong>Option C: A script that keeps only what you list.</strong> You download the export, run a script, and commit a small file with the totals. The website reads that file and never talks to the shop.",
+  "t": "<strong>Opsi C: Skrip yang hanya mempertahankan apa yang Anda daftarkan.</strong> Anda mengunduh hasil ekspor, menjalankan skrip, dan meng-commit file kecil berisi totalnya. Situs web membaca file itu dan tidak pernah berbicara dengan sistem toko."
+ },
+ "131d4c44e5da": {
+  "en": "Step 3: Check the result",
+  "t": "Langkah 3: Periksa hasilnya"
+ },
+ "14fd370c9dd5": {
+  "en": "This article shows how to keep the private file on your own computer, publish only the numbers, and have the build check that nothing else got in.",
+  "t": "Artikel ini menunjukkan cara menyimpan file pribadi di komputer Anda sendiri, menerbitkan angkanya saja, dan membuat build memeriksa bahwa tidak ada hal lain yang ikut masuk."
+ },
+ "25c052e6a87c": {
+  "en": "Save this as <code>tools/orders.py</code>. It reads the file from your Downloads folder, so the export itself never enters the project:",
+  "t": "Simpan ini sebagai <code>tools/orders.py</code>. Skrip ini membaca file dari folder Downloads Anda, jadi hasil ekspornya sendiri tidak pernah masuk ke proyek:"
+ },
+ "2734c2f9474a": {
+  "en": "<strong>It checks names, not values.</strong> An email address inside a field called <code>month</code> would pass. Look at the file before you commit it.",
+  "t": "<strong>Cara ini memeriksa nama, bukan nilai.</strong> Alamat email di dalam kolom bernama <code>month</code> akan lolos. Lihat filenya sebelum meng-commit."
+ },
+ "387ad17a510a": {
+  "en": "<strong>Round what you keep.</strong> A month says less than a day, and a region says less than a street.",
+  "t": "<strong>Bulatkan apa yang Anda pertahankan.</strong> Bulan mengungkapkan lebih sedikit daripada hari, dan wilayah mengungkapkan lebih sedikit daripada jalan."
+ },
+ "3b9a23d47029": {
+  "en": "Write down what each export keeps and what it never keeps, and let the build check it.",
+  "t": "Tuliskan apa yang dipertahankan setiap ekspor dan apa yang tidak pernah dipertahankannya, dan biarkan build memeriksanya."
+ },
+ "3d0e8d847400": {
+  "en": "<strong>The numbers are only as fresh as your last run.</strong> That suits a chart of months. It doesn’t suit stock levels.",
+  "t": "<strong>Angkanya hanya sesegar proses terakhir Anda.</strong> Itu cocok untuk bagan bulanan. Itu tidak cocok untuk tingkat stok."
+ },
+ "4099c9486534": {
+  "en": "When You Want the Numbers but Not the Private Data: Building Safe Exports · Blog",
+  "t": "Saat Anda Menginginkan Angkanya tetapi Bukan Data Pribadinya: Membangun Ekspor yang Aman · Blog"
+ },
+ "447d13d03d62": {
+  "en": "The date is part of the file, so the page can say how old the numbers are.",
+  "t": "Tanggalnya adalah bagian dari file, jadi halaman bisa menyebutkan seberapa lama angka-angka itu."
+ },
+ "460e9b14e8f6": {
+  "en": "Before any code, save this as <code>data/exports.json</code>:",
+  "t": "Sebelum ada kode apa pun, simpan ini sebagai <code>data/exports.json</code>:"
+ },
+ "47e7dc122578": {
+  "en": "<strong>Name an owner and a schedule.</strong> An export that nobody runs turns into an old number that looks new.",
+  "t": "<strong>Tunjuk pemilik dan jadwalnya.</strong> Ekspor yang tidak dijalankan siapa pun berubah menjadi angka lama yang terlihat baru."
+ },
+ "4963b4448d8d": {
+  "en": "Run the same command on your own computer before you commit. The build only sees a file after it was pushed, and in a public repository that is already too late.",
+  "t": "Jalankan perintah yang sama di komputer Anda sendiri sebelum meng-commit. Build baru melihat sebuah file setelah file itu didorong, dan di repositori publik itu sudah terlambat."
+ },
+ "4e520bd9432b": {
+  "en": "The safest private data is the data that never entered the project. Decide what you keep before you write the script, and let the build hold you to it.",
+  "t": "Data pribadi yang paling aman adalah data yang tidak pernah masuk ke proyek. Putuskan apa yang Anda pertahankan sebelum menulis skripnya, dan biarkan build menagih janji itu."
+ },
+ "5c55f9651708": {
+  "en": "<strong>It isn’t legal advice.</strong> If you handle customer data, ask someone who knows the rules that apply to you.",
+  "t": "<strong>Ini bukan nasihat hukum.</strong> Kalau Anda menangani data pelanggan, tanyakan kepada orang yang mengetahui aturan yang berlaku bagi Anda."
+ },
+ "7b9983ac9edb": {
+  "en": "<code>keeps</code> is for the check in Step 3. <code>never</code> is for people. When you ask an AI assistant to change the script, it reads this file too, and the limits are already written down.",
+  "t": "<code>keeps</code> adalah untuk pemeriksaan di Langkah 3. <code>never</code> adalah untuk manusia. Ketika Anda meminta asisten AI mengubah skripnya, asisten itu membaca file ini juga, dan batasannya sudah tertulis."
+ },
+ "7bac2e0316b9": {
+  "en": "Now suppose somebody asks an assistant to “add the customers to the monthly data”. The script changes, the page works, and the check says no:",
+  "t": "Sekarang misalkan seseorang meminta asisten untuk “menambahkan pelanggan ke data bulanan”. Skripnya berubah, halamannya berfungsi, dan pemeriksaannya berkata tidak:"
+ },
+ "7e9e0a411961": {
+  "en": "You want a chart of your busiest months on the website. The shop system has an Export button, and the file it gives you has every order, with the customer’s name, email and city. The chart needs two numbers for each month. The quickest way to build it is to put the whole file next to the page, and that is how private data ends up in a public repository.",
+  "t": "Anda menginginkan bagan bulan-bulan tersibuk Anda di situs web. Sistem toko punya tombol Ekspor, dan file yang diberikannya memuat setiap pesanan, dengan nama, email, dan kota pelanggan. Bagannya membutuhkan dua angka untuk setiap bulan. Cara tercepat membangunnya adalah menaruh seluruh file di sebelah halamannya, dan begitulah data pribadi berakhir di repositori publik."
+ },
+ "87fd092b0574": {
+  "en": "Add the usual file names to <code>.gitignore</code>, in case somebody saves the export in the wrong folder:",
+  "t": "Tambahkan nama file yang biasa ke <code>.gitignore</code>, untuk berjaga-jaga kalau seseorang menyimpan hasil ekspor di folder yang salah:"
+ },
+ "897f28ead893": {
+  "en": "With five sample orders, it prints <code>5 orders in 2 months</code> and writes this:",
+  "t": "Dengan lima pesanan contoh, skrip menampilkan <code>5 orders in 2 months</code> dan menulis ini:"
+ },
+ "9347eb3773c3": {
+  "en": "Step 1: Write the promise first",
+  "t": "Langkah 1: Tulis janjinya lebih dulu"
+ },
+ "972eff8059ec": {
+  "en": "Step 5: Keep the export out by name",
+  "t": "Langkah 5: Cegah hasil ekspor masuk berdasarkan namanya"
+ },
+ "abeebd940dbb": {
+  "en": "<strong>Option A: Call the service from the page.</strong> The numbers are always fresh. The page also needs a key, and anything a page can read, a visitor can read too. The chart breaks whenever the service is down.",
+  "t": "<strong>Opsi A: Panggil layanannya dari halaman.</strong> Angkanya selalu segar. Halaman itu juga membutuhkan kunci, dan apa pun yang bisa dibaca halaman bisa dibaca pengunjung juga. Bagannya rusak setiap kali layanannya tumbang."
+ },
+ "ac075003cbc1": {
+  "en": "Step 4: Run it before each commit and in the build",
+  "t": "Langkah 4: Jalankan sebelum setiap commit dan di dalam build"
+ },
+ "af801f15bfae": {
+  "en": "Step 2: Reduce the export",
+  "t": "Langkah 2: Ringkas hasil ekspornya"
+ },
+ "b9092e13a0e8": {
+  "en": "You can still decide to allow it. You would have to add <code>customers</code> to the list, in a change that somebody reads.",
+  "t": "Anda tetap bisa memutuskan untuk mengizinkannya. Anda harus menambahkan <code>customers</code> ke daftar, dalam perubahan yang dibaca seseorang."
+ },
+ "cda62e4f5df6": {
+  "en": "It builds new rows from the totals. It does not copy a row and delete columns, because then a column that the shop adds next year would be published on its own.",
+  "t": "Skrip ini membangun baris baru dari totalnya. Skrip tidak menyalin baris lalu menghapus kolom, karena dengan begitu kolom yang ditambahkan toko tahun depan akan terbit dengan sendirinya."
+ },
+ "de0c56839a9e": {
+  "en": "<strong>Show the list on your website.</strong> Mine has a page with a card for each export, built from the same file, so visitors can read what is kept.",
+  "t": "<strong>Tampilkan daftarnya di situs web Anda.</strong> Situs saya punya halaman dengan kartu untuk setiap ekspor, dibangun dari file yang sama, sehingga pengunjung bisa membaca apa yang dipertahankan."
+ },
+ "e2079d476db8": {
+  "en": "<strong>Option B: Commit the export and hide the private columns.</strong> The page looks right, and the names are still in the file. Deleting them later doesn’t help much, because Git keeps the old version.",
+  "t": "<strong>Opsi B: Commit hasil ekspornya dan sembunyikan kolom pribadinya.</strong> Halamannya terlihat benar, dan nama-namanya masih ada di dalam file. Menghapusnya belakangan tidak banyak membantu, karena Git menyimpan versi lama."
+ },
+ "ec9531d30962": {
+  "en": "If you want numbers from your business systems on a page without the risk, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can set it up with you.",
+  "t": "Kalau Anda menginginkan angka dari sistem bisnis Anda di sebuah halaman tanpa risikonya, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> dapat menyiapkannya bersama Anda."
+ },
+ "f36c2cddf88c": {
+  "en": "My personal website uses Option C for <a href=\"https://github.com/Deovandski/Deovandski/blob/main/DATA-PULLS.md\">nine exports</a>, including Steam, GitHub and Google. Each one is listed in a single file that says what the script keeps and what it never keeps. For Steam, it keeps the name of each game and the minutes played, and never the key.",
+  "t": "Situs web pribadi saya memakai Opsi C untuk <a href=\"https://github.com/Deovandski/Deovandski/blob/main/DATA-PULLS.md\">sembilan ekspor</a>, termasuk Steam, GitHub, dan Google. Masing-masing terdaftar di satu file yang menyebutkan apa yang dipertahankan skrip dan apa yang tidak pernah dipertahankannya. Untuk Steam, skrip mempertahankan nama setiap gim dan jumlah menit bermain, dan tidak pernah kuncinya."
+ },
+ "f6d3cdc93892": {
+  "en": "Save this as <code>tools/check_exports.py</code>:",
+  "t": "Simpan ini sebagai <code>tools/check_exports.py</code>:"
+ },
+ "fa17d056426a": {
+  "en": "<strong>Small numbers can still point to a person.</strong> If a month has one order, its total is what that customer paid. Leave out groups that are too small, or join them together.",
+  "t": "<strong>Angka kecil tetap bisa menunjuk ke seseorang.</strong> Kalau sebuah bulan hanya punya satu pesanan, totalnya adalah jumlah yang dibayar pelanggan itu. Tinggalkan kelompok yang terlalu kecil, atau gabungkan."
+ }
+}

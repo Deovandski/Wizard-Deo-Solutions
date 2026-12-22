@@ -1,0 +1,166 @@
+{
+ "0068a5142986": {
+  "en": "First commit, with <code>VERSION</code> at 1.4",
+  "t": "Commit pertama, dengan <code>VERSION</code> di 1.4"
+ },
+ "0c1e67a77c90": {
+  "en": "The game uses a longer version of the script, <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Get-BuildVersion\">Get-BuildVersion</a>. It can read the version from a Godot, .NET or Python project file. It also makes the single growing number that Android needs, so version 1.5.1 becomes 1050001.",
+  "t": "Gim ini memakai versi skrip yang lebih panjang, <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Get-BuildVersion\">Get-BuildVersion</a>. Skrip itu bisa membaca versi dari file proyek Godot, .NET, atau Python. Skrip itu juga membuat satu angka yang terus naik yang dibutuhkan Android, jadi versi 1.5.1 menjadi 1050001."
+ },
+ "0c5b1a0e9d4e": {
+  "en": "Save this as <code>tools/version.sh</code>:",
+  "t": "Simpan ini sebagai <code>tools/version.sh</code>:"
+ },
+ "1e3cd02808d6": {
+  "en": "Step 5: Never commit the full number",
+  "t": "Langkah 5: Jangan pernah meng-commit nomor lengkapnya"
+ },
+ "2972cb57ad0a": {
+  "en": "Pull request 2 merged (two commits)",
+  "t": "Pull request 2 di-merge (dua commit)"
+ },
+ "394dd58ab0b9": {
+  "en": "This article shows how to stop writing the last number at all, and let the build work it out.",
+  "t": "Artikel ini menunjukkan cara berhenti menulis angka terakhir sama sekali, dan membiarkan build yang menghitungnya."
+ },
+ "40b6272a14cd": {
+  "en": "<strong>Option B: The build’s run number.</strong> GitHub gives each run of a workflow a number that grows by one, called <a href=\"https://docs.github.com/en/actions/reference/workflows-and-actions/variables\"><code>GITHUB_RUN_NUMBER</code></a>. It takes one line to use. Failed runs count too, so there are gaps, and you can’t work out the version on your own computer.",
+  "t": "<strong>Opsi B: Nomor run dari build.</strong> GitHub memberi setiap run dari sebuah alur kerja nomor yang bertambah satu, yang disebut <a href=\"https://docs.github.com/en/actions/reference/workflows-and-actions/variables\"><code>GITHUB_RUN_NUMBER</code></a>. Cara ini hanya butuh satu baris. Run yang gagal ikut dihitung, jadi ada celah, dan Anda tidak bisa menghitung versinya di komputer Anda sendiri."
+ },
+ "53caad9da4c8": {
+  "en": "<strong>It can change if history changes.</strong> Rewriting the main branch changes the count. Never do that after you publish a version.",
+  "t": "<strong>Nomornya bisa berubah kalau riwayatnya berubah.</strong> Menulis ulang branch utama mengubah hitungannya. Jangan pernah melakukannya setelah Anda menerbitkan sebuah versi."
+ },
+ "57d5f4a65e20": {
+  "en": "Your main branch already has a number that goes up by one with each merged pull request, which is the count of its commits. You only have to decide where to start counting.",
+  "t": "Branch utama Anda sudah punya angka yang bertambah satu dengan setiap pull request yang di-merge, yaitu jumlah commit-nya. Anda hanya perlu memutuskan dari mana mulai menghitung."
+ },
+ "679a8272b2ff": {
+  "en": "Option C: Count the merges",
+  "t": "Opsi C: Hitung merge-nya"
+ },
+ "692a7b062168": {
+  "en": "Later steps can read <code>$VERSION</code>. For a .NET project, that is <code>dotnet publish -p:Version=$VERSION</code>. If you forget <code>fetch-depth</code>, the script stops and says so, because a wrong version is worse than a failed build.",
+  "t": "Langkah berikutnya bisa membaca <code>$VERSION</code>. Untuk proyek .NET, itu berarti <code>dotnet publish -p:Version=$VERSION</code>. Kalau Anda lupa <code>fetch-depth</code>, skrip berhenti dan memberitahukannya, karena versi yang salah lebih buruk daripada build yang gagal."
+ },
+ "6e216c8005a9": {
+  "en": "Pull request 1 merged (two commits)",
+  "t": "Pull request 1 di-merge (dua commit)"
+ },
+ "70f59d2deb14": {
+  "en": "<strong>Mark test builds.</strong> Add <code>-pr</code> to the end when the build runs for a pull request, so nobody mistakes it for a release.",
+  "t": "<strong>Tandai build uji.</strong> Tambahkan <code>-pr</code> di akhir ketika build berjalan untuk pull request, supaya tidak ada yang mengiranya sebuah rilis."
+ },
+ "73916fe2da9b": {
+  "en": "No pull request touched the third number, so none of them can conflict over it.",
+  "t": "Tidak ada pull request yang menyentuh angka ketiga, jadi tidak satu pun bisa berkonflik karenanya."
+ },
+ "74e9d38b49d0": {
+  "en": "My fishing game has used this since the start of December. On December 21 it was at version 0.4.248, and nobody had typed the 248.",
+  "t": "Gim memancing saya memakainya sejak awal Desember. Pada 21 Desember versinya 0.4.248, dan tidak ada yang mengetik angka 248 itu."
+ },
+ "7661e6591fd9": {
+  "en": "What happened",
+  "t": "Apa yang terjadi"
+ },
+ "7938636247ec": {
+  "en": "<strong>Tag what you release.</strong> The build can add a Git tag with the version when it publishes.",
+  "t": "<strong>Beri tag pada yang Anda rilis.</strong> Build bisa menambahkan tag Git dengan versinya saat menerbitkan."
+ },
+ "7cd3d28b8b5c": {
+  "en": "Pull request 4 merged",
+  "t": "Pull request 4 di-merge"
+ },
+ "823b22c87615": {
+  "en": "The rule is short. A person writes the first two numbers, such as <code>1.4</code>. The third number is how many merges came after that line last changed.",
+  "t": "Aturannya singkat. Manusia menulis dua angka pertama, misalnya <code>1.4</code>. Angka ketiga adalah berapa merge yang datang setelah baris itu terakhir berubah."
+ },
+ "98c8b009a62b": {
+  "en": "Step 3: Watch it count",
+  "t": "Langkah 3: Lihat hitungannya"
+ },
+ "9ae7bea7337c": {
+  "en": "When Every Pull Request Wants the Next Version Number: Letting the Build Count · Blog",
+  "t": "Saat Setiap Pull Request Menginginkan Nomor Versi Berikutnya: Membiarkan Build yang Menghitung · Blog"
+ },
+ "a294415312ac": {
+  "en": "How it works in a real project",
+  "t": "Cara kerjanya di proyek sungguhan"
+ },
+ "a6ba1e8bf592": {
+  "en": "Step 2: Let Git count the rest",
+  "t": "Langkah 2: Biarkan Git menghitung sisanya"
+ },
+ "a7c219577ae9": {
+  "en": "In a test repository with four merged pull requests, it printed this after each step:",
+  "t": "Di repositori uji dengan empat pull request yang di-merge, inilah yang ditampilkan setelah setiap langkah:"
+ },
+ "a88eaf0ca134": {
+  "en": "<strong>Show the version in the app.</strong> When someone reports a problem, the number leads you to the exact merge.",
+  "t": "<strong>Tampilkan versinya di aplikasi.</strong> Ketika seseorang melaporkan masalah, nomor itu menuntun Anda ke merge yang tepat."
+ },
+ "b1ec854b65b5": {
+  "en": "Pull request 3 merged, and it sets <code>VERSION</code> to 1.5",
+  "t": "Pull request 3 di-merge, dan mengubah <code>VERSION</code> menjadi 1.5"
+ },
+ "bbd80cf7e2de": {
+  "en": "Build",
+  "t": "Build"
+ },
+ "bcc5a71727ca": {
+  "en": "Step 4: Use it in the build",
+  "t": "Langkah 4: Pakai di dalam build"
+ },
+ "ca3f5084ba03": {
+  "en": "The build writes the full version into the app, and that change stays in the build. If someone commits <code>1.4.3</code> to the file, the script stops with this message:",
+  "t": "Build menulis versi lengkap ke dalam aplikasi, dan perubahan itu tetap berada di dalam build. Kalau seseorang meng-commit <code>1.4.3</code> ke file itu, skrip berhenti dengan pesan ini:"
+ },
+ "d19fbd09d565": {
+  "en": "Change it when a release means something to your users. That is a decision, so a person makes it, in a pull request like any other.",
+  "t": "Ubahlah ketika sebuah rilis berarti sesuatu bagi pengguna Anda. Itu sebuah keputusan, jadi manusia yang membuatnya, di pull request seperti yang lain."
+ },
+ "d35f857c3742": {
+  "en": "GitHub downloads only the latest commit by default, and then there is nothing to count. Ask for the full history:",
+  "t": "Secara default GitHub hanya mengunduh commit terbaru, sehingga tidak ada yang bisa dihitung. Mintalah riwayat lengkapnya:"
+ },
+ "e3f6f42d5afe": {
+  "en": "Most version numbers are typed by a person who is only adding one to the last. Git already knows that number. Keep the part that is a decision, and let the build do the arithmetic.",
+  "t": "Sebagian besar nomor versi diketik oleh orang yang hanya menambahkan satu ke nomor terakhir. Git sudah tahu angka itu. Pertahankan bagian yang merupakan keputusan, dan biarkan build mengerjakan hitungannya."
+ },
+ "e494f175fadf": {
+  "en": "<strong>It needs a clean main branch.</strong> Merge with merge commits or squash merges. If you push ten small commits straight to main, they count as ten.",
+  "t": "<strong>Cara ini membutuhkan branch utama yang bersih.</strong> Lakukan merge dengan merge commit atau squash merge. Kalau Anda mendorong sepuluh commit kecil langsung ke main, semuanya dihitung sepuluh."
+ },
+ "e9f114211554": {
+  "en": "Step 1: Write the first two numbers",
+  "t": "Langkah 1: Tulis dua angka pertama"
+ },
+ "eb70d2bebb29": {
+  "en": "<strong>It says nothing about what changed.</strong> Version 1.4.7 may be a spelling fix or a new screen. If other developers rely on your version numbers to know what is safe to update, use Option A.",
+  "t": "<strong>Nomor ini tidak mengatakan apa pun tentang apa yang berubah.</strong> Versi 1.4.7 bisa berarti perbaikan ejaan atau layar baru. Kalau pengembang lain mengandalkan nomor versi Anda untuk tahu apa yang aman diperbarui, pakai Opsi A."
+ },
+ "eb7baf442ab2": {
+  "en": "Write the first two numbers by hand and let Git work out the third.",
+  "t": "Tulis dua angka pertama secara manual dan biarkan Git menghitung yang ketiga."
+ },
+ "ec5bfd02f13b": {
+  "en": "<strong>Option A: A release tool.</strong> Tools such as <a href=\"https://github.com/semantic-release/semantic-release\">semantic-release</a> read your commit messages and decide whether the next version is a fix, a feature or a breaking change. They also write release notes. This is a good choice for a library that other people depend on. In return, everyone has to write commit messages in a fixed format, and that includes your AI agents.",
+  "t": "<strong>Opsi A: Alat rilis.</strong> Alat seperti <a href=\"https://github.com/semantic-release/semantic-release\">semantic-release</a> membaca pesan commit Anda dan memutuskan apakah versi berikutnya adalah perbaikan, fitur, atau perubahan yang merusak kompatibilitas. Alat ini juga menulis catatan rilis. Ini pilihan yang bagus untuk pustaka yang diandalkan orang lain. Sebagai gantinya, semua orang harus menulis pesan commit dalam format tetap, termasuk agen AI Anda."
+ },
+ "eccef3307ce4": {
+  "en": "Version numbers are one of several lines that agents fight over. I wrote about the others in <a href=\"../build-a-merge-friendly-repo-for-ai-agents/\">building a merge-friendly repo for AI agents</a>. If you want help setting this up for your team, <a href=\"https://www.wizarddeosolutions.com/\">get in touch</a>.",
+  "t": "Nomor versi adalah satu dari beberapa baris yang diperebutkan agen. Saya menulis tentang yang lain di <a href=\"../build-a-merge-friendly-repo-for-ai-agents/\">membangun repo yang ramah merge untuk agen AI</a>. Kalau Anda ingin dibantu menyiapkan ini untuk tim Anda, <a href=\"https://www.wizarddeosolutions.com/\">hubungi saya</a>."
+ },
+ "ee0973a82744": {
+  "en": "Two pull requests are open. Both change the version from 1.4.2 to 1.4.3, because both are the next release. You merge the first one, and the second one now has a conflict on a line that has nothing to do with its work. With AI agents opening several pull requests a day, this stops being a small annoyance.",
+  "t": "Dua pull request terbuka. Keduanya mengubah versi dari 1.4.2 menjadi 1.4.3, karena keduanya adalah rilis berikutnya. Anda me-merge yang pertama, dan yang kedua sekarang berkonflik di baris yang tidak ada hubungannya dengan pekerjaannya. Dengan agen AI yang membuka beberapa pull request sehari, ini bukan lagi gangguan kecil."
+ },
+ "ee6885dff891": {
+  "en": "Create a file called <code>VERSION</code> in your repository with one line in it:",
+  "t": "Buat file bernama <code>VERSION</code> di repositori Anda dengan satu baris di dalamnya:"
+ },
+ "fb0a975b97ad": {
+  "en": "The important part is <code>--first-parent</code>. It tells Git to follow the main branch only, so a pull request counts as one, however many commits it has inside.",
+  "t": "Bagian pentingnya adalah <code>--first-parent</code>. Opsi itu menyuruh Git mengikuti branch utama saja, jadi sebuah pull request dihitung satu, berapa pun commit di dalamnya."
+ }
+}

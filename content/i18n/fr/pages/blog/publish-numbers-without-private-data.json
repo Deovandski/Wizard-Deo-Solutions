@@ -1,0 +1,134 @@
+{
+ "01fefce0f8ba": {
+  "en": "<strong>Option C: A script that keeps only what you list.</strong> You download the export, run a script, and commit a small file with the totals. The website reads that file and never talks to the shop.",
+  "t": "<strong>Option C : un script qui ne garde que ce que vous listez.</strong> Vous téléchargez l’export, vous lancez un script et vous commitez un petit fichier avec les totaux. Le site lit ce fichier et ne parle jamais à la boutique."
+ },
+ "131d4c44e5da": {
+  "en": "Step 3: Check the result",
+  "t": "Étape 3 : vérifier le résultat"
+ },
+ "14fd370c9dd5": {
+  "en": "This article shows how to keep the private file on your own computer, publish only the numbers, and have the build check that nothing else got in.",
+  "t": "Cet article montre comment garder le fichier privé sur votre propre ordinateur, ne publier que les chiffres et faire vérifier par le build que rien d’autre n’y est entré."
+ },
+ "25c052e6a87c": {
+  "en": "Save this as <code>tools/orders.py</code>. It reads the file from your Downloads folder, so the export itself never enters the project:",
+  "t": "Enregistrez ceci sous <code>tools/orders.py</code>. Il lit le fichier dans votre dossier Téléchargements, l’export lui-même n’entre donc jamais dans le projet :"
+ },
+ "2734c2f9474a": {
+  "en": "<strong>It checks names, not values.</strong> An email address inside a field called <code>month</code> would pass. Look at the file before you commit it.",
+  "t": "<strong>Cela vérifie les noms, pas les valeurs.</strong> Une adresse e-mail dans un champ appelé <code>month</code> passerait. Regardez le fichier avant de le commiter."
+ },
+ "387ad17a510a": {
+  "en": "<strong>Round what you keep.</strong> A month says less than a day, and a region says less than a street.",
+  "t": "<strong>Arrondissez ce que vous gardez.</strong> Un mois en dit moins qu’un jour, et une région en dit moins qu’une rue."
+ },
+ "3b9a23d47029": {
+  "en": "Write down what each export keeps and what it never keeps, and let the build check it.",
+  "t": "Écrivez ce que chaque export garde et ce qu’il ne garde jamais, et laissez le build le vérifier."
+ },
+ "3d0e8d847400": {
+  "en": "<strong>The numbers are only as fresh as your last run.</strong> That suits a chart of months. It doesn’t suit stock levels.",
+  "t": "<strong>Les chiffres ne sont aussi frais que votre dernière exécution.</strong> Cela convient à un graphique par mois. Cela ne convient pas à des niveaux de stock."
+ },
+ "4099c9486534": {
+  "en": "When You Want the Numbers but Not the Private Data: Building Safe Exports · Blog",
+  "t": "Quand vous voulez les chiffres mais pas les données privées : construire des exports sûrs · Blog"
+ },
+ "447d13d03d62": {
+  "en": "The date is part of the file, so the page can say how old the numbers are.",
+  "t": "La date fait partie du fichier, la page peut donc dire de quand datent les chiffres."
+ },
+ "460e9b14e8f6": {
+  "en": "Before any code, save this as <code>data/exports.json</code>:",
+  "t": "Avant tout code, enregistrez ceci sous <code>data/exports.json</code> :"
+ },
+ "47e7dc122578": {
+  "en": "<strong>Name an owner and a schedule.</strong> An export that nobody runs turns into an old number that looks new.",
+  "t": "<strong>Nommez un responsable et un calendrier.</strong> Un export que personne ne lance devient un vieux chiffre qui a l’air neuf."
+ },
+ "4963b4448d8d": {
+  "en": "Run the same command on your own computer before you commit. The build only sees a file after it was pushed, and in a public repository that is already too late.",
+  "t": "Lancez la même commande sur votre propre ordinateur avant de commiter. Le build ne voit un fichier qu’une fois celui-ci poussé, et dans un dépôt public, c’est déjà trop tard."
+ },
+ "4e520bd9432b": {
+  "en": "The safest private data is the data that never entered the project. Decide what you keep before you write the script, and let the build hold you to it.",
+  "t": "Les données privées les plus sûres sont celles qui ne sont jamais entrées dans le projet. Décidez de ce que vous gardez avant d’écrire le script, et laissez le build vous y tenir."
+ },
+ "5c55f9651708": {
+  "en": "<strong>It isn’t legal advice.</strong> If you handle customer data, ask someone who knows the rules that apply to you.",
+  "t": "<strong>Ce n’est pas un conseil juridique.</strong> Si vous traitez des données de clients, demandez à quelqu’un qui connaît les règles qui s’appliquent à vous."
+ },
+ "7b9983ac9edb": {
+  "en": "<code>keeps</code> is for the check in Step 3. <code>never</code> is for people. When you ask an AI assistant to change the script, it reads this file too, and the limits are already written down.",
+  "t": "<code>keeps</code> sert au contrôle de l’étape 3. <code>never</code> est pour les humains. Quand vous demandez à un assistant IA de modifier le script, il lit aussi ce fichier, et les limites sont déjà écrites."
+ },
+ "7bac2e0316b9": {
+  "en": "Now suppose somebody asks an assistant to “add the customers to the monthly data”. The script changes, the page works, and the check says no:",
+  "t": "Supposons maintenant que quelqu’un demande à un assistant d’« ajouter les clients aux données mensuelles ». Le script change, la page fonctionne, et le contrôle dit non :"
+ },
+ "7e9e0a411961": {
+  "en": "You want a chart of your busiest months on the website. The shop system has an Export button, and the file it gives you has every order, with the customer’s name, email and city. The chart needs two numbers for each month. The quickest way to build it is to put the whole file next to the page, and that is how private data ends up in a public repository.",
+  "t": "Vous voulez un graphique de vos mois les plus chargés sur le site. Le système de la boutique a un bouton Exporter, et le fichier qu’il vous donne contient chaque commande, avec le nom, l’e-mail et la ville du client. Le graphique a besoin de deux nombres par mois. La façon la plus rapide de le construire est de placer le fichier entier à côté de la page, et c’est ainsi que des données privées se retrouvent dans un dépôt public."
+ },
+ "87fd092b0574": {
+  "en": "Add the usual file names to <code>.gitignore</code>, in case somebody saves the export in the wrong folder:",
+  "t": "Ajoutez les noms de fichier habituels à <code>.gitignore</code>, au cas où quelqu’un enregistrerait l’export dans le mauvais dossier :"
+ },
+ "897f28ead893": {
+  "en": "With five sample orders, it prints <code>5 orders in 2 months</code> and writes this:",
+  "t": "Avec cinq commandes d’exemple, il affiche <code>5 orders in 2 months</code> et écrit ceci :"
+ },
+ "9347eb3773c3": {
+  "en": "Step 1: Write the promise first",
+  "t": "Étape 1 : écrire d’abord la promesse"
+ },
+ "972eff8059ec": {
+  "en": "Step 5: Keep the export out by name",
+  "t": "Étape 5 : tenir l’export à l’écart par son nom"
+ },
+ "abeebd940dbb": {
+  "en": "<strong>Option A: Call the service from the page.</strong> The numbers are always fresh. The page also needs a key, and anything a page can read, a visitor can read too. The chart breaks whenever the service is down.",
+  "t": "<strong>Option A : appeler le service depuis la page.</strong> Les chiffres sont toujours frais. La page a aussi besoin d’une clé, et tout ce qu’une page peut lire, un visiteur peut le lire aussi. Le graphique casse chaque fois que le service est en panne."
+ },
+ "ac075003cbc1": {
+  "en": "Step 4: Run it before each commit and in the build",
+  "t": "Étape 4 : le lancer avant chaque commit et dans le build"
+ },
+ "af801f15bfae": {
+  "en": "Step 2: Reduce the export",
+  "t": "Étape 2 : réduire l’export"
+ },
+ "b9092e13a0e8": {
+  "en": "You can still decide to allow it. You would have to add <code>customers</code> to the list, in a change that somebody reads.",
+  "t": "Vous pouvez toujours décider de l’autoriser. Il faudrait ajouter <code>customers</code> à la liste, dans un changement que quelqu’un lit."
+ },
+ "cda62e4f5df6": {
+  "en": "It builds new rows from the totals. It does not copy a row and delete columns, because then a column that the shop adds next year would be published on its own.",
+  "t": "Il construit de nouvelles lignes à partir des totaux. Il ne copie pas une ligne pour en supprimer des colonnes, car une colonne ajoutée par la boutique l’année prochaine serait alors publiée toute seule."
+ },
+ "de0c56839a9e": {
+  "en": "<strong>Show the list on your website.</strong> Mine has a page with a card for each export, built from the same file, so visitors can read what is kept.",
+  "t": "<strong>Montrez la liste sur votre site.</strong> Le mien a une page avec une carte par export, construite à partir du même fichier, pour que les visiteurs puissent lire ce qui est gardé."
+ },
+ "e2079d476db8": {
+  "en": "<strong>Option B: Commit the export and hide the private columns.</strong> The page looks right, and the names are still in the file. Deleting them later doesn’t help much, because Git keeps the old version.",
+  "t": "<strong>Option B : commiter l’export et masquer les colonnes privées.</strong> La page semble correcte, et les noms sont toujours dans le fichier. Les supprimer plus tard n’aide pas beaucoup, parce que Git garde l’ancienne version."
+ },
+ "ec9531d30962": {
+  "en": "If you want numbers from your business systems on a page without the risk, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can set it up with you.",
+  "t": "Si vous voulez des chiffres de vos systèmes de gestion sur une page sans le risque, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> peut mettre cela en place avec vous."
+ },
+ "f36c2cddf88c": {
+  "en": "My personal website uses Option C for <a href=\"https://github.com/Deovandski/Deovandski/blob/main/DATA-PULLS.md\">nine exports</a>, including Steam, GitHub and Google. Each one is listed in a single file that says what the script keeps and what it never keeps. For Steam, it keeps the name of each game and the minutes played, and never the key.",
+  "t": "Mon site personnel utilise l’option C pour <a href=\"https://github.com/Deovandski/Deovandski/blob/main/DATA-PULLS.md\">neuf exports</a>, dont Steam, GitHub et Google. Chacun est listé dans un seul fichier qui dit ce que le script garde et ce qu’il ne garde jamais. Pour Steam, il garde le nom de chaque jeu et les minutes jouées, et jamais la clé."
+ },
+ "f6d3cdc93892": {
+  "en": "Save this as <code>tools/check_exports.py</code>:",
+  "t": "Enregistrez ceci sous <code>tools/check_exports.py</code> :"
+ },
+ "fa17d056426a": {
+  "en": "<strong>Small numbers can still point to a person.</strong> If a month has one order, its total is what that customer paid. Leave out groups that are too small, or join them together.",
+  "t": "<strong>De petits nombres peuvent encore désigner une personne.</strong> Si un mois compte une seule commande, son total est ce que ce client a payé. Laissez de côté les groupes trop petits, ou regroupez-les."
+ }
+}

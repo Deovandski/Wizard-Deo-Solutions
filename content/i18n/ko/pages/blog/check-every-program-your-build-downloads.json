@@ -1,0 +1,158 @@
+{
+ "02ec97058db4": {
+  "en": "Step 3: Use it in the workflow",
+  "t": "3단계: 워크플로에서 사용하기"
+ },
+ "0fa62ce65ff6": {
+  "en": "It was found because one customer’s build compared the download with a checksum it had saved earlier. The checksum did not match, the build failed, and the customer reported it. OVHcloud says it blocked the files within 94 minutes.",
+  "t": "이 일이 발견된 것은 한 고객의 빌드가 다운로드한 파일을 미리 저장해 둔 체크섬과 비교했기 때문입니다. 체크섬이 맞지 않자 빌드가 실패했고, 고객이 신고했습니다. OVHcloud는 94분 안에 파일을 차단했다고 밝혔습니다."
+ },
+ "10415c6b70ba": {
+  "en": "Replace the <code>curl</code> line with the script:",
+  "t": "<code>curl</code>이 있는 줄을 스크립트로 바꾸세요."
+ },
+ "10cd1dcda32c": {
+  "en": "When the file is the one you approved, the log says so:",
+  "t": "파일이 승인한 것이면 로그에 이렇게 나옵니다."
+ },
+ "145559a438d5": {
+  "en": "Your build downloads a program with one line of <code>curl</code>, unpacks it and runs it. The address has a version number in it, so you feel safe. The version number is only part of a file name, though. Whoever controls that release page can put a different file behind the same address.",
+  "t": "빌드는 <code>curl</code> 한 줄로 프로그램을 내려받아 압축을 풀고 실행합니다. 주소에 버전 번호가 있으니 안전하다고 느낍니다. 하지만 버전 번호는 파일 이름의 일부일 뿐입니다. 그 릴리스 페이지를 관리하는 사람은 같은 주소 뒤에 다른 파일을 놓을 수 있습니다."
+ },
+ "158a845cc8fc": {
+  "en": "When a Download Changes Without a New Version: Checking Every Program Your Build Fetches",
+  "t": "새 버전도 없이 다운로드가 바뀔 때: 빌드가 가져오는 모든 프로그램 검사하기"
+ },
+ "19684c1dac69": {
+  "en": "My fishing game is built with Godot, and the build needs both the editor and a large set of export files. <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Get-GodotVerified\">Get-GodotVerified</a> applies the same idea to them. It reads the version from the checksum file, so the version is written in one place, and it can write the list for a new version.",
+  "t": "제 낚시 게임은 Godot로 만들고, 빌드에는 편집기와 용량이 큰 내보내기 파일 모음이 모두 필요합니다. <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Get-GodotVerified\">Get-GodotVerified</a>는 같은 아이디어를 거기에 적용합니다. 버전을 체크섬 파일에서 읽으므로 버전은 한 곳에만 적혀 있고, 새 버전용 목록도 써 줄 수 있습니다."
+ },
+ "23dbbab4f9fe": {
+  "en": "If you want an AI agent to go through your build with you, I published <a href=\"https://www.agensi.io/skills/ci-supply-chain-lockdown\">CI Supply Chain Lockdown</a>, which checks downloaded tools, actions and outside contacts.",
+  "t": "AI 에이전트와 함께 빌드를 점검하고 싶다면, 내려받은 도구, 액션, 외부 연결을 검사하는 <a href=\"https://www.agensi.io/skills/ci-supply-chain-lockdown\">CI Supply Chain Lockdown</a>을 공개해 두었습니다."
+ },
+ "25fa3541bd90": {
+  "en": "The build stops there. It also stops when a file has no line in the list, so nobody can add a new download without approving it.",
+  "t": "빌드는 거기서 멈춥니다. 목록에 줄이 없는 파일이 있을 때도 멈추므로, 승인 없이는 아무도 새 다운로드를 추가할 수 없습니다."
+ },
+ "2d046c2426fc": {
+  "en": "<strong>Fail on direct downloads.</strong> Add a build step that searches the workflow files for <code>curl</code> and stops when it finds one outside the script.",
+  "t": "<strong>직접 다운로드하면 실패하게 하세요.</strong> 워크플로 파일에서 <code>curl</code>을 검색해 스크립트 밖에서 발견하면 멈추는 빌드 단계를 추가하세요."
+ },
+ "3c746e1698c8": {
+  "en": "On October 19, 2026, someone used a developer’s GitHub account to <a href=\"https://securityonline.info/ovhcloud-cli-supply-chain-attack/\">replace the files in five existing releases</a> of the OVHcloud command line tool. The new files looked for secrets on the computer that ran them. No new version was published, so nothing looked different to anyone who downloaded version 0.11.0 to 0.15.0.",
+  "t": "2026년 10월 19일, 누군가 한 개발자의 GitHub 계정을 이용해 OVHcloud 명령줄 도구의 <a href=\"https://securityonline.info/ovhcloud-cli-supply-chain-attack/\">기존 릴리스 다섯 개의 파일을 바꿔치기했습니다</a>. 새 파일은 자신을 실행한 컴퓨터에서 비밀 값을 찾았습니다. 새 버전이 나온 것이 아니었기 때문에, 0.11.0부터 0.15.0까지의 버전을 내려받은 사람에게는 아무것도 달라 보이지 않았습니다."
+ },
+ "41f208a72f8d": {
+  "en": "Step 4: See it fail",
+  "t": "4단계: 실패하는 것 확인하기"
+ },
+ "462345e14030": {
+  "en": "A checksum is a short code worked out from the contents of a file. If one byte changes, the code changes too.",
+  "t": "체크섬은 파일 내용으로 계산한 짧은 코드입니다. 바이트 하나만 바뀌어도 코드가 바뀝니다."
+ },
+ "4f925915a47b": {
+  "en": "<strong>It doesn’t cover package managers.</strong> npm, NuGet and pip have lock files of their own. Turn those on too.",
+  "t": "<strong>패키지 관리자는 다루지 않습니다.</strong> npm, NuGet, pip에는 자체 잠금 파일이 있습니다. 그것도 켜세요."
+ },
+ "51334f8806ad": {
+  "en": "Download the file, work out its checksum, and compare it with the one the project publishes:",
+  "t": "파일을 내려받아 체크섬을 계산하고, 프로젝트가 공개한 값과 비교하세요."
+ },
+ "53369ce0a167": {
+  "en": "Save this as <code>tools/fetch.sh</code>:",
+  "t": "<code>tools/fetch.sh</code>로 저장하세요."
+ },
+ "5c04ea457a2b": {
+  "en": "This article shows how to make your build notice, with a list of approved files and a script of about 15 lines.",
+  "t": "이 글에서는 승인한 파일 목록과 약 15줄짜리 스크립트로 빌드가 이를 알아채게 하는 방법을 소개합니다."
+ },
+ "68679f8d0290": {
+  "en": "Save the result in <code>tools/checksums.txt</code>, with one line for each program:",
+  "t": "결과를 <code>tools/checksums.txt</code>에 프로그램마다 한 줄씩 저장하세요."
+ },
+ "6bd19d4eb7da": {
+  "en": "The version I use for games",
+  "t": "게임에 쓰는 버전"
+ },
+ "6e675883fc80": {
+  "en": "A check that you have never seen fail is hard to trust. Change one character in <code>checksums.txt</code> and run it again:",
+  "t": "실패하는 모습을 한 번도 본 적 없는 검사는 믿기 어렵습니다. <code>checksums.txt</code>에서 글자 하나를 바꾸고 다시 실행해 보세요."
+ },
+ "850d6b410033": {
+  "en": "<strong>Search for the other downloads.</strong> Look for <code>curl</code>, <code>wget</code> and <code>Invoke-WebRequest</code> in your workflows and scripts. There are often more than you remember.",
+  "t": "<strong>다른 다운로드도 찾아보세요.</strong> 워크플로와 스크립트에서 <code>curl</code>, <code>wget</code>, <code>Invoke-WebRequest</code>를 검색하세요. 기억하는 것보다 많을 때가 많습니다."
+ },
+ "8d21f4dd8a2c": {
+  "en": "This is the one moment when you trust the network. If the project posts its checksums in a second place, such as its own website, compare with that one as well.",
+  "t": "네트워크를 믿는 순간은 이때 한 번뿐입니다. 프로젝트가 자체 웹사이트처럼 다른 곳에도 체크섬을 올려 둔다면 그것과도 비교하세요."
+ },
+ "8d4753d7685d": {
+  "en": "<strong>It doesn’t cover the actions in your workflow.</strong> I wrote about <a href=\"../lock-your-github-actions/\">locking your GitHub Actions</a> separately.",
+  "t": "<strong>워크플로에 있는 액션은 다루지 않습니다.</strong> <a href=\"../lock-your-github-actions/\">GitHub Actions를 잠그는 방법</a>은 따로 글을 썼습니다."
+ },
+ "98bc7bd20081": {
+  "en": "A new version now needs a new line in <code>checksums.txt</code>. That is a small change in a pull request that somebody can read, and it is the point of the whole exercise. When the check fails and you did not change the version, do not update the list to make it pass. Find out why first.",
+  "t": "이제 새 버전을 쓰려면 <code>checksums.txt</code>에 새 줄이 필요합니다. 누군가 읽어 볼 수 있는 풀 리퀘스트의 작은 변경이고, 이 모든 일의 핵심이 바로 그것입니다. 버전을 바꾸지 않았는데 검사가 실패했다면, 통과시키려고 목록을 업데이트하지 마세요. 이유부터 알아내세요."
+ },
+ "9a22933782b1": {
+  "en": "<strong>Option A: Trust the version number.</strong> This is what most build scripts do. It protects you from nothing in the story above.",
+  "t": "<strong>옵션 A: 버전 번호를 믿는다.</strong> 대부분의 빌드 스크립트가 이렇게 합니다. 위 이야기에 나온 어떤 일도 막아 주지 못합니다."
+ },
+ "9a3466a2065f": {
+  "en": "Use it where you can. It only works when the project has turned that setting on, and you cannot do that for them.",
+  "t": "쓸 수 있는 곳에서는 쓰세요. 다만 그 프로젝트가 설정을 켜 두었을 때만 작동하고, 내가 대신 켜 줄 수는 없습니다."
+ },
+ "9d226f64b2a7": {
+  "en": "This happened in October",
+  "t": "10월에 있었던 일"
+ },
+ "ac1017269832": {
+  "en": "<strong>It doesn’t tell you that the file is safe.</strong> It tells you that the file is the same one you approved. If it was bad that day, it still is.",
+  "t": "<strong>파일이 안전하다고 알려 주지는 않습니다.</strong> 내가 승인한 것과 같은 파일이라고 알려 줄 뿐입니다. 그날 나쁜 파일이었다면 지금도 나쁜 파일입니다."
+ },
+ "ac9dbbf46726": {
+  "en": "This works for any file from any website, because the approved checksums are in your repository.",
+  "t": "승인한 체크섬이 내 저장소에 있으므로, 어느 웹사이트의 어떤 파일에도 통합니다."
+ },
+ "b70c8f006b6a": {
+  "en": "One customer with one saved checksum caught what everybody else had missed. It costs one line for each program, and after that your build runs the file you approved or it does not run at all.",
+  "t": "체크섬 하나를 저장해 둔 고객 한 명이 모두가 놓친 것을 잡아냈습니다. 비용은 프로그램마다 한 줄이고, 그 뒤로 빌드는 내가 승인한 파일을 실행하거나 아예 실행되지 않습니다."
+ },
+ "bf8eb36144d0": {
+  "en": "<strong>Give the build fewer secrets.</strong> A bad program can only steal what the machine has. Keep passwords and keys out of the steps that don’t need them.",
+  "t": "<strong>빌드에 비밀 값을 적게 주세요.</strong> 나쁜 프로그램은 그 컴퓨터에 있는 것만 훔칠 수 있습니다. 비밀번호와 키는 필요 없는 단계에 두지 마세요."
+ },
+ "c601eeb5994f": {
+  "en": "Step 2: Download through a script",
+  "t": "2단계: 스크립트로 다운로드하기"
+ },
+ "c895770ef5d7": {
+  "en": "<strong>Option B: Let GitHub vouch for the release.</strong> If a project turned on immutable releases, its files cannot be replaced, and <a href=\"https://docs.github.com/en/code-security/how-tos/secure-your-supply-chain/secure-your-dependencies/verify-release-integrity\">one command checks your copy</a>:",
+  "t": "<strong>옵션 B: GitHub가 릴리스를 보증하게 한다.</strong> 프로젝트가 변경 불가능한 릴리스를 켜 두었다면 파일을 바꿔치기할 수 없고, <a href=\"https://docs.github.com/en/code-security/how-tos/secure-your-supply-chain/secure-your-dependencies/verify-release-integrity\">명령 하나로 내 사본을 확인할 수 있습니다</a>."
+ },
+ "d2310b11c913": {
+  "en": "Stop your build when a downloaded program changes. A short script and a checksum file verify every tool that your GitHub Actions workflow fetches.",
+  "t": "내려받은 프로그램이 바뀌면 빌드를 멈추세요. 짧은 스크립트와 체크섬 파일이 GitHub Actions 워크플로가 가져오는 모든 도구를 검증합니다."
+ },
+ "d280f949de7f": {
+  "en": "Step 5: Update on purpose",
+  "t": "5단계: 의도적으로 업데이트하기"
+ },
+ "d3de0ead1098": {
+  "en": "Two small files that stop your build when a program is not the one you approved.",
+  "t": "내가 승인한 프로그램이 아니면 빌드를 멈추는 작은 파일 두 개입니다."
+ },
+ "ea5d391dc1b8": {
+  "en": "Option C: Keep your own list",
+  "t": "옵션 C: 나만의 목록을 유지한다"
+ },
+ "ec20eecafc8a": {
+  "en": "When a Download Changes Without a New Version: Checking Every Program Your Build Fetches · Blog",
+  "t": "새 버전도 없이 다운로드가 바뀔 때: 빌드가 가져오는 모든 프로그램 검사하기 · 블로그"
+ },
+ "ed2d831cb703": {
+  "en": "Step 1: Record the checksum once",
+  "t": "1단계: 체크섬을 한 번 기록하기"
+ }
+}

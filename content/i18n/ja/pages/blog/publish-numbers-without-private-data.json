@@ -1,0 +1,134 @@
+{
+ "01fefce0f8ba": {
+  "en": "<strong>Option C: A script that keeps only what you list.</strong> You download the export, run a script, and commit a small file with the totals. The website reads that file and never talks to the shop.",
+  "t": "<strong>選択肢 C：一覧にしたものだけを残すスクリプト。</strong>エクスポートをダウンロードし、スクリプトを実行し、合計の入った小さなファイルをコミットします。ウェブサイトはそのファイルを読むだけで、ショップとは一切やり取りしません。"
+ },
+ "131d4c44e5da": {
+  "en": "Step 3: Check the result",
+  "t": "ステップ 3：結果をチェックする"
+ },
+ "14fd370c9dd5": {
+  "en": "This article shows how to keep the private file on your own computer, publish only the numbers, and have the build check that nothing else got in.",
+  "t": "この記事では、個人的なファイルを自分のコンピューターに残し、数字だけを公開し、ほかのものが入っていないことをビルドにチェックさせる方法を紹介します。"
+ },
+ "25c052e6a87c": {
+  "en": "Save this as <code>tools/orders.py</code>. It reads the file from your Downloads folder, so the export itself never enters the project:",
+  "t": "これを <code>tools/orders.py</code> という名前で保存します。ダウンロードフォルダーからファイルを読むので、エクスポート自体がプロジェクトに入ることはありません。"
+ },
+ "2734c2f9474a": {
+  "en": "<strong>It checks names, not values.</strong> An email address inside a field called <code>month</code> would pass. Look at the file before you commit it.",
+  "t": "<strong>チェックするのは名前で、値ではありません。</strong><code>month</code> というフィールドにメールアドレスが入っていても通ってしまいます。コミットする前にファイルを見てください。"
+ },
+ "387ad17a510a": {
+  "en": "<strong>Round what you keep.</strong> A month says less than a day, and a region says less than a street.",
+  "t": "<strong>残すものを丸める。</strong>日より月、番地より地域のほうが、わかることは少なくなります。"
+ },
+ "3b9a23d47029": {
+  "en": "Write down what each export keeps and what it never keeps, and let the build check it.",
+  "t": "各エクスポートが何を残し、何を決して残さないかを書き出し、ビルドにチェックさせましょう。"
+ },
+ "3d0e8d847400": {
+  "en": "<strong>The numbers are only as fresh as your last run.</strong> That suits a chart of months. It doesn’t suit stock levels.",
+  "t": "<strong>数字の新しさは、最後に実行した時点までです。</strong>月別のグラフには向いています。在庫数には向いていません。"
+ },
+ "4099c9486534": {
+  "en": "When You Want the Numbers but Not the Private Data: Building Safe Exports · Blog",
+  "t": "数字は欲しいが個人データは要らないとき：安全なエクスポートを作る · ブログ"
+ },
+ "447d13d03d62": {
+  "en": "The date is part of the file, so the page can say how old the numbers are.",
+  "t": "日付もファイルに入っているので、ページは数字がいつのものかを示せます。"
+ },
+ "460e9b14e8f6": {
+  "en": "Before any code, save this as <code>data/exports.json</code>:",
+  "t": "コードより先に、これを <code>data/exports.json</code> という名前で保存します。"
+ },
+ "47e7dc122578": {
+  "en": "<strong>Name an owner and a schedule.</strong> An export that nobody runs turns into an old number that looks new.",
+  "t": "<strong>担当者とスケジュールを決める。</strong>誰も実行しないエクスポートは、新しく見える古い数字になります。"
+ },
+ "4963b4448d8d": {
+  "en": "Run the same command on your own computer before you commit. The build only sees a file after it was pushed, and in a public repository that is already too late.",
+  "t": "コミットする前に、自分のコンピューターで同じコマンドを実行してください。ビルドがファイルを見るのはプッシュされた後で、公開リポジトリではそれではもう遅いのです。"
+ },
+ "4e520bd9432b": {
+  "en": "The safest private data is the data that never entered the project. Decide what you keep before you write the script, and let the build hold you to it.",
+  "t": "いちばん安全な個人データは、プロジェクトに一度も入らなかったデータです。スクリプトを書く前に何を残すかを決め、ビルドにそれを守らせてください。"
+ },
+ "5c55f9651708": {
+  "en": "<strong>It isn’t legal advice.</strong> If you handle customer data, ask someone who knows the rules that apply to you.",
+  "t": "<strong>法的助言ではありません。</strong>顧客データを扱うなら、自分に適用される規則を知っている人に聞いてください。"
+ },
+ "7b9983ac9edb": {
+  "en": "<code>keeps</code> is for the check in Step 3. <code>never</code> is for people. When you ask an AI assistant to change the script, it reads this file too, and the limits are already written down.",
+  "t": "<code>keeps</code> は、ステップ 3 のチェックのためのものです。<code>never</code> は人のためのものです。AI アシスタントにスクリプトの変更を頼むと、このファイルも読むので、制限はすでに書かれていることになります。"
+ },
+ "7bac2e0316b9": {
+  "en": "Now suppose somebody asks an assistant to “add the customers to the monthly data”. The script changes, the page works, and the check says no:",
+  "t": "ここで、誰かがアシスタントに「月別データに顧客を加えて」と頼んだとします。スクリプトは変わり、ページは動き、チェックは「だめ」と言います。"
+ },
+ "7e9e0a411961": {
+  "en": "You want a chart of your busiest months on the website. The shop system has an Export button, and the file it gives you has every order, with the customer’s name, email and city. The chart needs two numbers for each month. The quickest way to build it is to put the whole file next to the page, and that is how private data ends up in a public repository.",
+  "t": "いちばん忙しい月のグラフをウェブサイトに載せたいと考えています。ショップのシステムにはエクスポートボタンがあり、そのファイルには、お客さんの名前、メール、市区町村の入った全注文が含まれています。グラフに必要なのは、月ごとに 2 つの数字です。いちばん手早い作り方は、ファイルを丸ごとページの横に置くことで、個人データが公開リポジトリに入ってしまうのは、こういうときです。"
+ },
+ "87fd092b0574": {
+  "en": "Add the usual file names to <code>.gitignore</code>, in case somebody saves the export in the wrong folder:",
+  "t": "誰かがエクスポートを間違ったフォルダーに保存した場合に備えて、よくあるファイル名を <code>.gitignore</code> に加えます。"
+ },
+ "897f28ead893": {
+  "en": "With five sample orders, it prints <code>5 orders in 2 months</code> and writes this:",
+  "t": "5 件のサンプル注文では、<code>5 orders in 2 months</code> と表示し、次の内容を書き出します。"
+ },
+ "9347eb3773c3": {
+  "en": "Step 1: Write the promise first",
+  "t": "ステップ 1：まず約束を書く"
+ },
+ "972eff8059ec": {
+  "en": "Step 5: Keep the export out by name",
+  "t": "ステップ 5：エクスポートを名前で締め出す"
+ },
+ "abeebd940dbb": {
+  "en": "<strong>Option A: Call the service from the page.</strong> The numbers are always fresh. The page also needs a key, and anything a page can read, a visitor can read too. The chart breaks whenever the service is down.",
+  "t": "<strong>選択肢 A：ページからサービスを呼び出す。</strong>数字はいつも最新です。しかしページにはキーも必要で、ページが読めるものは訪問者にも読めます。サービスが落ちるたびに、グラフも壊れます。"
+ },
+ "ac075003cbc1": {
+  "en": "Step 4: Run it before each commit and in the build",
+  "t": "ステップ 4：コミットのたびに、そしてビルドで実行する"
+ },
+ "af801f15bfae": {
+  "en": "Step 2: Reduce the export",
+  "t": "ステップ 2：エクスポートを減らす"
+ },
+ "b9092e13a0e8": {
+  "en": "You can still decide to allow it. You would have to add <code>customers</code> to the list, in a change that somebody reads.",
+  "t": "それでも許可すると決めることはできます。その場合は、誰かが読む変更で、一覧に <code>customers</code> を加えなければなりません。"
+ },
+ "cda62e4f5df6": {
+  "en": "It builds new rows from the totals. It does not copy a row and delete columns, because then a column that the shop adds next year would be published on its own.",
+  "t": "合計から新しい行を組み立てます。行をコピーして列を削除するやり方はしません。それだと、来年ショップが加えた列が、勝手に公開されてしまうからです。"
+ },
+ "de0c56839a9e": {
+  "en": "<strong>Show the list on your website.</strong> Mine has a page with a card for each export, built from the same file, so visitors can read what is kept.",
+  "t": "<strong>一覧をウェブサイトで見せる。</strong>私のサイトには、同じファイルから作った、エクスポートごとのカードのあるページがあり、何が残されているかを訪問者が読めます。"
+ },
+ "e2079d476db8": {
+  "en": "<strong>Option B: Commit the export and hide the private columns.</strong> The page looks right, and the names are still in the file. Deleting them later doesn’t help much, because Git keeps the old version.",
+  "t": "<strong>選択肢 B：エクスポートをコミットし、個人的な列を隠す。</strong>ページは正しく見えますが、名前はファイルに残っています。Git は古いバージョンを残すので、後で削除してもあまり意味がありません。"
+ },
+ "ec9531d30962": {
+  "en": "If you want numbers from your business systems on a page without the risk, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can set it up with you.",
+  "t": "業務システムの数字を、リスクなしでページに載せたいなら、<a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> が一緒に用意します。"
+ },
+ "f36c2cddf88c": {
+  "en": "My personal website uses Option C for <a href=\"https://github.com/Deovandski/Deovandski/blob/main/DATA-PULLS.md\">nine exports</a>, including Steam, GitHub and Google. Each one is listed in a single file that says what the script keeps and what it never keeps. For Steam, it keeps the name of each game and the minutes played, and never the key.",
+  "t": "私の個人サイトは、Steam、GitHub、Google を含む <a href=\"https://github.com/Deovandski/Deovandski/blob/main/DATA-PULLS.md\">9 つのエクスポート</a>で選択肢 C を使っています。それぞれが、スクリプトが何を残し、何を決して残さないかを書いた 1 つのファイルに載っています。Steam なら、残すのは各ゲームの名前とプレイ時間（分）で、キーは決して残しません。"
+ },
+ "f6d3cdc93892": {
+  "en": "Save this as <code>tools/check_exports.py</code>:",
+  "t": "これを <code>tools/check_exports.py</code> という名前で保存します。"
+ },
+ "fa17d056426a": {
+  "en": "<strong>Small numbers can still point to a person.</strong> If a month has one order, its total is what that customer paid. Leave out groups that are too small, or join them together.",
+  "t": "<strong>小さな数字は、それでも個人を指すことがあります。</strong>ある月の注文が 1 件なら、その合計はそのお客さんが払った額です。小さすぎるグループは除くか、まとめてください。"
+ }
+}

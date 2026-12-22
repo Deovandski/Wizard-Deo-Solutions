@@ -1,0 +1,146 @@
+{
+ "002df801cc59": {
+  "en": "An assistant follows a rule better when you can defend it, and so does a team. These come from Microsoft:",
+  "t": "이유를 설명할 수 있는 규칙이라면 AI 도우미도 더 잘 따르고, 팀도 그렇습니다. 다음은 Microsoft에서 온 규칙입니다."
+ },
+ "02f7d36bcc08": {
+  "en": "The class name has the prefix, <code>next</code> comes first and outside the <code>if</code>, and the message is a label. If the answer you get misses one of those, make that rule shorter or more specific, and ask again.",
+  "t": "클래스 이름에 접두사가 있고, <code>next</code>가 맨 먼저 <code>if</code> 바깥에 나오고, 메시지는 레이블입니다. 받은 답에 이 중 하나라도 빠졌다면 그 규칙을 더 짧거나 더 구체적으로 고치고 다시 부탁하세요."
+ },
+ "069e2f087db3": {
+  "en": "The <a href=\"https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/extensibility/naming-guidelines-extensions\">naming guidelines</a> ask for a prefix in every element name, so two solutions never use the same one.",
+  "t": "<a href=\"https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/extensibility/naming-guidelines-extensions\">이름 지정 지침</a>은 두 솔루션이 같은 이름을 쓰는 일이 없도록 모든 요소 이름에 접두사를 붙이라고 합니다."
+ },
+ "0949c0d3a7fd": {
+  "en": "One text file that gives your AI assistant the conventions a new developer would learn in their first month.",
+  "t": "새 개발자가 첫 달에 배울 관례를 AI 도우미에게 알려 주는 텍스트 파일 하나입니다."
+ },
+ "145e96a34a46": {
+  "en": "<strong>Date the version line.</strong> Update it with each release, because the compiler changes too.",
+  "t": "<strong>버전 줄에 날짜를 적으세요.</strong> 컴파일러도 바뀌므로 릴리스마다 업데이트하세요."
+ },
+ "15dbf53b8aea": {
+  "en": "Ask for something small and compare. This is what a request to “require the customer requisition on a sales order” should look like under these rules:",
+  "t": "작은 것을 부탁하고 비교해 보세요. 이 규칙 아래에서 “판매 주문에 고객 요청 번호를 필수로 만들어 줘”라는 요청은 이런 모습이어야 합니다."
+ },
+ "19c8f8095d49": {
+  "en": "Step 2: Copy these rules and change the names",
+  "t": "2단계: 규칙을 복사하고 이름 바꾸기"
+ },
+ "19f9d14e630a": {
+  "en": "The <a href=\"https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/extensibility/method-wrapping-coc\">Chain of Command rules</a> say that a wrapper must always call <code>next</code>, unless the method is marked as replaceable, and where that call may sit.",
+  "t": "<a href=\"https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/extensibility/method-wrapping-coc\">Chain of Command 규칙</a>은 메서드가 대체 가능으로 표시되지 않은 한 래퍼가 반드시 <code>next</code>를 호출해야 한다는 것과, 그 호출을 어디에 둘 수 있는지를 정합니다."
+ },
+ "24e5d7e2f140": {
+  "en": "GitHub Copilot reads <code>.github/copilot-instructions.md</code>. Claude Code reads <code>CLAUDE.md</code>. Several other tools read <code>AGENTS.md</code>. If your team uses more than one, keep the rules in one file and have the others point to it.",
+  "t": "GitHub Copilot은 <code>.github/copilot-instructions.md</code>를 읽습니다. Claude Code는 <code>CLAUDE.md</code>를 읽습니다. 다른 여러 도구는 <code>AGENTS.md</code>를 읽습니다. 팀에서 둘 이상을 쓴다면 규칙은 파일 하나에 두고 나머지가 그 파일을 가리키게 하세요."
+ },
+ "2a1c22495324": {
+  "en": "Replace <code>WDS</code>, <code>WDSCore</code> and the version with your own.",
+  "t": "<code>WDS</code>, <code>WDSCore</code>, 버전을 내 것으로 바꾸세요."
+ },
+ "3afc11aab308": {
+  "en": "What you may already have",
+  "t": "이미 가지고 있을 수 있는 것"
+ },
+ "40018338cd8c": {
+  "en": "<strong>Turn repeat mistakes into checks.</strong> When you correct the same thing twice, write a best practice rule for it.",
+  "t": "<strong>되풀이되는 실수를 검사로 바꾸세요.</strong> 같은 것을 두 번 바로잡았다면 그것을 위한 모범 사례 규칙을 작성하세요."
+ },
+ "447f13aaddf7": {
+  "en": "Option C: A rules file",
+  "t": "옵션 C: 규칙 파일"
+ },
+ "47f3e941e4d2": {
+  "en": "You ask an AI assistant to add a check to a sales order. The code comes back in seconds, and it reads well. Then you look closer. The extension class has no prefix, the message is typed straight into the code, and a field name does not exist. A new developer on your team would have asked about these. The assistant did not ask, because nothing told it that your project has rules.",
+  "t": "AI 도우미에게 판매 주문에 검사를 추가해 달라고 합니다. 몇 초 만에 코드가 돌아오고, 잘 읽힙니다. 그러다 자세히 들여다봅니다. 확장 클래스에 접두사가 없고, 메시지는 코드에 그대로 입력되어 있고, 필드 이름 하나는 존재하지 않습니다. 팀에 새로 온 개발자라면 이런 것을 물어봤을 것입니다. AI 도우미는 묻지 않았습니다. 프로젝트에 규칙이 있다고 알려 준 것이 없었으니까요."
+ },
+ "5dc265970bb2": {
+  "en": "<a href=\"https://stoneridgesoftware.com/chain-of-command-vs-posthandlerfor-in-d365-finance-operations-ssrs-reports/\">Chain of Command before an event handler</a>, because a post event handler is more fragile.",
+  "t": "<a href=\"https://stoneridgesoftware.com/chain-of-command-vs-posthandlerfor-in-d365-finance-operations-ssrs-reports/\">이벤트 처리기보다 Chain of Command 먼저</a>. 사후 이벤트 처리기가 더 깨지기 쉽기 때문입니다."
+ },
+ "5f94095ec74c": {
+  "en": "<a href=\"https://stoneridgesoftware.com/troubleshooting-data-entity-errors-d365-finance-operations/\">A full model build</a>, because it clears data entity errors that a project build leaves behind.",
+  "t": "<a href=\"https://stoneridgesoftware.com/troubleshooting-data-entity-errors-d365-finance-operations/\">모델 전체 빌드</a>. 프로젝트 빌드가 남겨 두는 데이터 엔터티 오류를 없애 주기 때문입니다."
+ },
+ "712c3e25667f": {
+  "en": "Step 1: Put the file where your tool reads it",
+  "t": "1단계: 도구가 읽는 곳에 파일 두기"
+ },
+ "720f331d62e4": {
+  "en": "<strong>Option A: The best practice checker.</strong> Keep using it. It runs with the compiler, and you can <a href=\"https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/dev-tools/author-best-practice-rules\">write your own rules for it in C#</a>. It works after the code is written, and it cannot know which of two correct designs your team prefers.",
+  "t": "<strong>옵션 A: 모범 사례 검사기.</strong> 계속 쓰세요. 컴파일러와 함께 실행되고, <a href=\"https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/dev-tools/author-best-practice-rules\">C#으로 나만의 규칙을 작성할</a> 수도 있습니다. 하지만 코드가 작성된 뒤에 작동하고, 둘 다 맞는 설계 중에서 팀이 어느 쪽을 선호하는지는 알 수 없습니다."
+ },
+ "7360f4d258aa": {
+  "en": "Write a rules file for AI assistants in a Dynamics 365 Finance & Operations project, with Chain of Command, naming, data access and build rules to copy.",
+  "t": "Dynamics 365 Finance & Operations 프로젝트에서 AI 도우미를 위한 규칙 파일을 쓰세요. 복사해 쓸 수 있는 Chain of Command, 이름 짓기, 데이터 접근, 빌드 규칙이 있습니다."
+ },
+ "7a86b108f904": {
+  "en": "Your environment may need more options, such as the path to your metadata.",
+  "t": "환경에 따라 메타데이터 경로 같은 옵션이 더 필요할 수 있습니다."
+ },
+ "824a17b05652": {
+  "en": "<a href=\"https://stoneridgesoftware.com/bypassing-xds-safely-in-d365-finance-operations-using-runas-for-cross-context-data-access/\">Working with a security policy instead of disabling it</a>, because one class can get the access it needs while the policy stays on for everyone.",
+  "t": "<a href=\"https://stoneridgesoftware.com/bypassing-xds-safely-in-d365-finance-operations-using-runas-for-cross-context-data-access/\">보안 정책을 끄지 않고 함께 일하기</a>. 정책은 모두에게 켜 둔 채로 클래스 하나에만 필요한 접근 권한을 줄 수 있기 때문입니다."
+ },
+ "8310e8e91b40": {
+  "en": "A rules file covers what the other two leave out, which is your decisions. The one below follows Microsoft’s extensibility guidelines and the habits I have written about in my <a href=\"https://stoneridgesoftware.com/author/deovandskis/\">F&amp;O articles at Stoneridge Software</a>.",
+  "t": "규칙 파일은 나머지 둘이 빠뜨리는 것, 즉 여러분의 결정을 다룹니다. 아래 파일은 Microsoft의 확장성 지침과, 제가 <a href=\"https://stoneridgesoftware.com/author/deovandskis/\">Stoneridge Software에 쓴 F&amp;O 글</a>에서 다룬 습관을 따릅니다."
+ },
+ "9b2472e42d02": {
+  "en": "<strong>Option B: A metadata server.</strong> Tools such as the community project <a href=\"https://github.com/dynamics365ninja/d365fo-mcp-server\">d365fo-mcp-server</a>, which is not a Microsoft product, let an assistant look up real tables, fields and methods. That solves the invented names. It does not tell the assistant how your team works.",
+  "t": "<strong>옵션 B: 메타데이터 서버.</strong> Microsoft 제품이 아닌 커뮤니티 프로젝트 <a href=\"https://github.com/dynamics365ninja/d365fo-mcp-server\">d365fo-mcp-server</a> 같은 도구를 쓰면 AI 도우미가 실제 테이블, 필드, 메서드를 찾아볼 수 있습니다. 지어낸 이름 문제는 이것으로 해결됩니다. 하지만 팀이 어떻게 일하는지는 알려 주지 않습니다."
+ },
+ "a5cb065d043e": {
+  "en": "Step 5: Let the build have the last word",
+  "t": "5단계: 마지막 판단은 빌드에 맡기기"
+ },
+ "a6d0bb766324": {
+  "en": "Step 3: Know why each rule is there",
+  "t": "3단계: 규칙마다 이유 알기"
+ },
+ "bb8b6c6a014a": {
+  "en": "Step 4: See what the rules should produce",
+  "t": "4단계: 규칙이 어떤 결과를 내야 하는지 보기"
+ },
+ "c0e52c110936": {
+  "en": "When AI Doesn't Know Your X++ Project: Writing a Rules File for Finance & Operations · Blog",
+  "t": "AI가 내 X++ 프로젝트를 모를 때: Finance & Operations용 규칙 파일 쓰기 · 블로그"
+ },
+ "c21b8a31370d": {
+  "en": "This article shows how to write those rules in one file that the assistant reads before it writes any X++.",
+  "t": "이 글에서는 AI 도우미가 X++를 쓰기 전에 읽는 파일 하나에 그 규칙을 적는 방법을 소개합니다."
+ },
+ "c52f25b40c67": {
+  "en": "A rules file is text, and an assistant can still ignore a line. It also does not give the assistant access to your metadata, so the “look it up” rules only work when the source is in its workspace or it has a tool to search it. The X++ above has not been compiled, so treat it as an example of the shape and not as finished code.",
+  "t": "규칙 파일은 텍스트이고, AI 도우미는 여전히 한 줄을 무시할 수 있습니다. 메타데이터에 접근하게 해 주는 것도 아니어서, “찾아볼 것” 규칙은 소스가 작업 영역에 있거나 검색할 도구가 있을 때만 통합니다. 위의 X++는 컴파일해 보지 않았으니, 완성된 코드가 아니라 형태를 보여 주는 예시로 여기세요."
+ },
+ "cf7cfe69e89a": {
+  "en": "None of these rules are new. Your senior developers already follow them, and most of them live in code reviews and memory. Writing them down helps the AI assistant first, and it helps the next person who joins the team just as much.",
+  "t": "이 규칙들 중 새로운 것은 없습니다. 선임 개발자들은 이미 따르고 있고, 대부분은 코드 리뷰와 기억 속에 있습니다. 글로 적으면 먼저 AI 도우미에게 도움이 되고, 다음에 팀에 합류하는 사람에게도 똑같이 도움이 됩니다."
+ },
+ "df950850733b": {
+  "en": "These come from day to day work, and I have written about each one:",
+  "t": "다음은 일상 업무에서 나온 규칙이고, 하나하나에 대해 글을 썼습니다."
+ },
+ "e8d2ffd616ac": {
+  "en": "If you want help writing the rules for your own Finance &amp; Operations project, <a href=\"https://www.wizarddeosolutions.com/\">get in touch</a>.",
+  "t": "내 Finance &amp; Operations 프로젝트의 규칙을 쓰는 데 도움이 필요하다면 <a href=\"https://www.wizarddeosolutions.com/\">연락 주세요</a>."
+ },
+ "ecb779f0d208": {
+  "en": "<strong>Point at one good example.</strong> Name a class in your model that is written the way you like, and tell the assistant to follow it.",
+  "t": "<strong>좋은 예시 하나를 가리키세요.</strong> 내 모델에서 마음에 드는 방식으로 쓴 클래스의 이름을 알려 주고 그대로 따르라고 하세요."
+ },
+ "f471a306fcc7": {
+  "en": "Rules lower the number of mistakes, and they do not remove them. Have the assistant run the build and Microsoft’s best practice tool, and read the output, before it tells you that it is done:",
+  "t": "규칙은 실수를 줄여 줄 뿐 없애 주지는 않습니다. 다 했다고 말하기 전에 AI 도우미가 빌드와 Microsoft의 모범 사례 도구를 실행하고 출력을 읽게 하세요."
+ },
+ "fd24b6439a7d": {
+  "en": "Extensions are <a href=\"https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/extensibility/extensibility-home-page\">the only way to customize</a> these products. Overlayering is not supported.",
+  "t": "확장은 이 제품들을 <a href=\"https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/extensibility/extensibility-home-page\">사용자 지정하는 유일한 방법</a>입니다. 오버레이어링은 지원되지 않습니다."
+ },
+ "ff637b90521e": {
+  "en": "<a href=\"https://stoneridgesoftware.com/datafixes-in-d365-finance-and-supply-chain-management-common-solutions/\">Caution with direct updates</a>, because <code>doUpdate</code> skips the logic in the table’s <code>update</code> method.",
+  "t": "<a href=\"https://stoneridgesoftware.com/datafixes-in-d365-finance-and-supply-chain-management-common-solutions/\">직접 업데이트는 조심하기</a>. <code>doUpdate</code>는 테이블의 <code>update</code> 메서드에 있는 로직을 건너뛰기 때문입니다."
+ }
+}

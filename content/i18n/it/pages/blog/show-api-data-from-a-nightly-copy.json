@@ -1,0 +1,118 @@
+{
+ "076abf8df2c4": {
+  "en": "<strong>Option A: Call the API from the page.</strong> The data is always current, and there is nothing to run. It is a good choice when the limit is generous and the service allows calls from a browser. Each visitor spends calls, though, and waits for the answer.",
+  "t": "<strong>Opzione A: chiama l’API dalla pagina.</strong> I dati sono sempre attuali, e non c’è nulla da far girare. È una buona scelta quando il limite è generoso e il servizio consente le chiamate da un browser. Ogni visitatore però consuma chiamate e aspetta la risposta."
+ },
+ "0d11add1730d": {
+  "en": "Now only the people who press the button spend calls, and when the limit is used up they keep the list they had.",
+  "t": "Ora consumano chiamate solo le persone che premono il pulsante, e quando il limite è esaurito restano con l’elenco che avevano."
+ },
+ "186fe6b39c56": {
+  "en": "Step 1: Write the script",
+  "t": "Passo 1: scrivi lo script"
+ },
+ "1c40e1410008": {
+  "en": "<strong>Keep the last good copy.</strong> If the job fails, download yesterday’s file from your own website before you build.",
+  "t": "<strong>Conserva l’ultima copia buona.</strong> Se il job fallisce, scarica il file di ieri dal tuo stesso sito prima della build."
+ },
+ "2d9f84d407a8": {
+  "en": "GitHub creates that token for each run, so there is no key to store. It allows <a href=\"https://docs.github.com/en/rest/using-the-rest-api/rate-limits-for-the-rest-api\">1,000 calls an hour</a> for each repository. The time is in UTC unless you set a time zone. The example starts at 17 minutes past the hour because GitHub says that <a href=\"https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows\">scheduled runs can be delayed</a> at busy times, and the start of each hour is one of them.",
+  "t": "GitHub crea quel token per ogni esecuzione, quindi non c’è alcuna chiave da conservare. Consente <a href=\"https://docs.github.com/en/rest/using-the-rest-api/rate-limits-for-the-rest-api\">1.000 chiamate all’ora</a> per ogni repository. L’ora è in UTC, a meno che tu non imposti un fuso orario. L’esempio parte 17 minuti dopo l’inizio dell’ora, perché GitHub dice che <a href=\"https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows\">le esecuzioni programmate possono subire ritardi</a> nei momenti di traffico intenso, e l’inizio di ogni ora è uno di questi."
+ },
+ "3fa9a26b25db": {
+  "en": "The sentence with the time is not decoration. If the job stops working, it is the only thing on the page that tells anyone.",
+  "t": "La frase con l’orario non è una decorazione. Se il job smette di funzionare, è l’unica cosa nella pagina che lo dice a qualcuno."
+ },
+ "425eb42384bd": {
+  "en": "<strong>Not every service allows copies.</strong> Read the terms before you store somebody else’s data.",
+  "t": "<strong>Non tutti i servizi permettono le copie.</strong> Leggi le condizioni prima di conservare i dati di qualcun altro."
+ },
+ "4df38eb0dca6": {
+  "en": "If your pages depend on a service that keeps saying no, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you design around it.",
+  "t": "Se le tue pagine dipendono da un servizio che continua a dire di no, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> può aiutarti a progettare una soluzione che lo aggiri."
+ },
+ "58b81cd6a906": {
+  "en": "Step 2: Run it every night",
+  "t": "Passo 2: eseguilo ogni notte"
+ },
+ "5a7d71ce1412": {
+  "en": "In a test, this script and this page ran against a stand-in for GitHub’s answers, including a refusal and a missing copy. This exact workflow has not been run on GitHub.",
+  "t": "In un test, questo script e questa pagina hanno funzionato con un sostituto delle risposte di GitHub, compresi un rifiuto e una copia mancante. Questo preciso workflow non è stato eseguito su GitHub."
+ },
+ "60e9eb96feb1": {
+  "en": "Your page shows the latest releases of the tools you support, straight from GitHub. It worked while you were testing. Then a customer opened it from an office where forty people share one internet connection, and the list was empty. GitHub allows <a href=\"https://docs.github.com/en/rest/using-the-rest-api/rate-limits-for-the-rest-api\">60 calls an hour</a> without a key, and the office had used them up.",
+  "t": "La tua pagina mostra le ultime release degli strumenti che supporti, direttamente da GitHub. Durante i test funzionava. Poi un cliente l’ha aperta da un ufficio in cui quaranta persone condividono una connessione internet, e l’elenco era vuoto. GitHub consente <a href=\"https://docs.github.com/en/rest/using-the-rest-api/rate-limits-for-the-rest-api\">60 chiamate all’ora</a> senza una chiave, e l’ufficio le aveva esaurite."
+ },
+ "653eedeebe5f": {
+  "en": "<strong>It isn’t for data that changes by the minute.</strong> Stock, prices and bookings need Option A or B.",
+  "t": "<strong>Non è per i dati che cambiano di minuto in minuto.</strong> Scorte, prezzi e prenotazioni hanno bisogno dell’Opzione A o B."
+ },
+ "72fc29f3680a": {
+  "en": "When Every Visitor Calls the API: Building a Nightly Copy · Blog",
+  "t": "Quando ogni visitatore chiama l’API: costruire una copia notturna · Blog"
+ },
+ "75e0f7194015": {
+  "en": "Save this as <code>tools/snapshot.mjs</code>. It needs Node 18 or newer and nothing else.",
+  "t": "Salva questo come <code>tools/snapshot.mjs</code>. Richiede Node 18 o più recente e nient’altro."
+ },
+ "7c88c3516e39": {
+  "en": "Ask yourself how old the answer may be before somebody makes a wrong decision. If one day is fine, one call a night can serve everyone.",
+  "t": "Chiediti quanto può essere vecchia la risposta prima che qualcuno prenda una decisione sbagliata. Se un giorno va bene, una chiamata a notte può servire tutti."
+ },
+ "964e03a634ea": {
+  "en": "<strong>Option B: Put a small server in between.</strong> The server holds the key and remembers the answer for a few minutes. This is the right design when the data changes all day. It also gives you a server to pay for, update and watch.",
+  "t": "<strong>Opzione B: metti in mezzo un piccolo server.</strong> Il server tiene la chiave e ricorda la risposta per qualche minuto. È la soluzione giusta quando i dati cambiano tutto il giorno. Ti dà anche un server da pagare, aggiornare e sorvegliare."
+ },
+ "975bee6f37d4": {
+  "en": "In the workflow that publishes your website, add a schedule and one step before the build:",
+  "t": "Nel workflow che pubblica il tuo sito, aggiungi una programmazione e un passaggio prima della build:"
+ },
+ "a6e9c52b69b5": {
+  "en": "<strong>It can stop without telling you.</strong> In a public repository, GitHub turns off scheduled runs after <a href=\"https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows\">60 days without activity</a>.",
+  "t": "<strong>Può fermarsi senza dirtelo.</strong> In un repository pubblico, GitHub disattiva le esecuzioni programmate dopo <a href=\"https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows\">60 giorni senza attività</a>."
+ },
+ "b0d31814b8f4": {
+  "en": "My personal website had this problem with three lists about my own GitHub projects. They needed about 40 calls for one of the lists alone. Now <a href=\"https://github.com/Deovandski/Deovandski/blob/main/scripts/github-tracker.mjs\">a script</a> runs before each deploy, and the deploy is set to run every night. Each list opens with that copy, and has a button that asks GitHub live.",
+  "t": "Il mio sito personale aveva questo problema con tre elenchi sui miei progetti GitHub. Per uno solo di quegli elenchi servivano circa 40 chiamate. Ora <a href=\"https://github.com/Deovandski/Deovandski/blob/main/scripts/github-tracker.mjs\">uno script</a> gira prima di ogni deploy, e il deploy è programmato per ogni notte. Ogni elenco si apre con quella copia e ha un pulsante che interroga GitHub in tempo reale."
+ },
+ "c4990e4c5bab": {
+  "en": "Step 4: Keep a button for live data",
+  "t": "Passo 4: tieni un pulsante per i dati in tempo reale"
+ },
+ "c6555fe19107": {
+  "en": "Step 3: Show the copy, and say how old it is",
+  "t": "Passo 3: mostra la copia, e di’ quanto è vecchia"
+ },
+ "cacfefdb187a": {
+  "en": "<strong>It makes the data public.</strong> The key stays private, but the file doesn’t. If the token can see private projects, choose the fields with care.",
+  "t": "<strong>Rende pubblici i dati.</strong> La chiave resta privata, ma il file no. Se il token può vedere progetti privati, scegli i campi con cura."
+ },
+ "cb86b6f99222": {
+  "en": "Add this before the closing <code>&lt;/script&gt;</code>:",
+  "t": "Aggiungi questo prima del tag di chiusura <code>&lt;/script&gt;</code>:"
+ },
+ "d6a3e9d5e3d5": {
+  "en": "Ask once a night, save the answer, and let every visitor read the same file.",
+  "t": "Chiedi una volta a notte, salva la risposta e fai leggere a tutti i visitatori lo stesso file."
+ },
+ "d9043b9b40fa": {
+  "en": "<strong>Warn when the copy is old.</strong> If <code>fetched</code> is more than two days ago, show a different sentence.",
+  "t": "<strong>Avvisa quando la copia è vecchia.</strong> Se <code>fetched</code> risale a più di due giorni fa, mostra una frase diversa."
+ },
+ "dc1a803a50f2": {
+  "en": "Two decisions are worth a second look. The script writes the file only after every answer arrived, so visitors never get half a list. And when GitHub fails, it warns and lets the build go on, because a missing list shouldn’t stop you from publishing the rest of the site.",
+  "t": "Due decisioni meritano un secondo sguardo. Lo script scrive il file solo dopo che tutte le risposte sono arrivate, così i visitatori non ricevono mai mezzo elenco. E quando GitHub non risponde, avvisa e lascia proseguire la build, perché un elenco mancante non dovrebbe impedirti di pubblicare il resto del sito."
+ },
+ "ec0f9232e4fa": {
+  "en": "<strong>Option C: A nightly copy.</strong> A scheduled job asks the API with a key, keeps the few fields you show, and saves them as a file. Visitors read the file, which costs them no calls at all.",
+  "t": "<strong>Opzione C: una copia notturna.</strong> Un job programmato interroga l’API con una chiave, conserva i pochi campi che mostri e li salva in un file. I visitatori leggono il file, che non costa loro alcuna chiamata."
+ },
+ "f8f5f80c8c5b": {
+  "en": "This article shows how to ask for the data once a night, keep a copy next to your page, and leave a button for people who need it live.",
+  "t": "Questo articolo mostra come chiedere i dati una volta a notte, tenerne una copia accanto alla pagina e lasciare un pulsante per chi li vuole in tempo reale."
+ },
+ "fb0afe56068c": {
+  "en": "<strong>Share the code.</strong> The list of projects is written twice above. In a real project, keep it in one file that both parts read.",
+  "t": "<strong>Condividi il codice.</strong> Qui sopra l’elenco dei progetti è scritto due volte. In un progetto vero, tienilo in un unico file letto da entrambe le parti."
+ }
+}

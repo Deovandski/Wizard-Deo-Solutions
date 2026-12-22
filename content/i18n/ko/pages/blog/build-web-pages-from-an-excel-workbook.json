@@ -1,0 +1,150 @@
+{
+ "1572548b027e": {
+  "en": "<strong>It looks for the heading row.</strong> People add notes above a table, so the script never assumes that the data starts on row 1.",
+  "t": "<strong>제목 행을 찾습니다.</strong> 사람들은 표 위에 메모를 추가하므로, 스크립트는 데이터가 1행에서 시작한다고 절대 가정하지 않습니다."
+ },
+ "2319140ad587": {
+  "en": "Save this as <code>tools/menu_page.py</code>:",
+  "t": "<code>tools/menu_page.py</code>로 저장하세요."
+ },
+ "319d2ff606ac": {
+  "en": "<strong>It escapes the text.</strong> A product called “Salt &amp; pepper bagel” would otherwise put a broken character in your page.",
+  "t": "<strong>텍스트를 이스케이프합니다.</strong> 그러지 않으면 “Salt &amp; pepper bagel”이라는 상품이 페이지에 깨진 문자를 넣게 됩니다."
+ },
+ "37205d7d6208": {
+  "en": "<strong>Option A: Copy and paste.</strong> This works for a page that changes once a year. For anything else, it is the reason the two copies disagree.",
+  "t": "<strong>옵션 A: 복사해서 붙여넣는다.</strong> 1년에 한 번 바뀌는 페이지라면 괜찮습니다. 그 밖의 경우라면 두 사본이 어긋나는 이유가 바로 이것입니다."
+ },
+ "3763c1dd3ab5": {
+  "en": "Step 4: Break it on purpose",
+  "t": "4단계: 일부러 깨뜨려 보기"
+ },
+ "37866c5fcefb": {
+  "en": "A spreadsheet that one careful person maintains is a good source. The weak spot is the copying, so remove that and keep the spreadsheet.",
+  "t": "꼼꼼한 한 사람이 관리하는 스프레드시트는 좋은 원본입니다. 약점은 복사하는 과정이니, 그것을 없애고 스프레드시트는 그대로 두세요."
+ },
+ "418c2156ed01": {
+  "en": "<strong>Option C: Read the workbook during the build.</strong> The file stays where it is and nobody learns anything new. A script turns it into a page and stops when something looks wrong.",
+  "t": "<strong>옵션 C: 빌드 중에 통합 문서를 읽는다.</strong> 파일은 있던 곳에 그대로 있고, 아무도 새로운 것을 배우지 않아도 됩니다. 스크립트가 페이지로 바꾸고, 무언가 이상해 보이면 멈춥니다."
+ },
+ "41bc475068f8": {
+  "en": "Step 5: Put it in the build",
+  "t": "5단계: 빌드에 넣기"
+ },
+ "47d287471ea2": {
+  "en": "My fantasy series uses Option C. Its story chronology is an Excel workbook with one sheet for each volume, 115 rows in total, and <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/tools/chronology.py\">a script</a> reads it on every build. When I change a date in Excel, that is the date on the website.",
+  "t": "제 판타지 시리즈는 옵션 C를 씁니다. 이야기의 연대기는 권마다 시트가 하나씩, 모두 115행인 Excel 통합 문서이고, <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/tools/chronology.py\">스크립트</a>가 빌드할 때마다 읽습니다. 제가 Excel에서 날짜를 바꾸면 그것이 웹사이트의 날짜가 됩니다."
+ },
+ "4e3332012577": {
+  "en": "<strong>Use the colors.</strong> openpyxl can read a cell’s fill. My chronology uses the colors in the workbook’s legend to mark special rows, so a yellow row could mean “sold out” on your page.",
+  "t": "<strong>색을 활용하세요.</strong> openpyxl은 셀의 채우기 색을 읽을 수 있습니다. 제 연대기는 통합 문서 범례의 색으로 특별한 행을 표시합니다. 그러니 노란 행이 페이지에서 “품절”을 뜻하게 할 수도 있습니다."
+ },
+ "60c199078e70": {
+  "en": "Step 3: Run it",
+  "t": "3단계: 실행하기"
+ },
+ "658801cedcbd": {
+  "en": "The example is a bakery menu. The sheet has a note at the top, an empty row, and then a table with the headings Item, Size and Price.",
+  "t": "예시는 빵집 메뉴입니다. 시트 맨 위에 메모가 있고, 빈 행이 하나 있고, 그다음에 Item, Size, Price라는 제목이 있는 표가 있습니다."
+ },
+ "6932b7acd31e": {
+  "en": "<strong>It isn’t live.</strong> The website changes when the build runs, not when somebody presses Save.",
+  "t": "<strong>실시간이 아닙니다.</strong> 웹사이트는 누군가 저장을 누를 때가 아니라 빌드가 실행될 때 바뀝니다."
+ },
+ "7242e335c760": {
+  "en": "To change a price, somebody now edits the workbook and uploads it to the repository. The rest happens on its own.",
+  "t": "이제 가격을 바꾸려면 통합 문서를 고쳐 저장소에 올리기만 하면 됩니다. 나머지는 저절로 이루어집니다."
+ },
+ "7de71f0abe7c": {
+  "en": "<strong>Check the values.</strong> A price that doubled overnight is probably a typing mistake, and the script can ask before it publishes.",
+  "t": "<strong>값을 확인하세요.</strong> 하룻밤 사이에 두 배가 된 가격은 아마 입력 실수일 것이고, 스크립트가 게시하기 전에 물어볼 수 있습니다."
+ },
+ "824c8a2d5772": {
+  "en": "If your business runs on workbooks that nobody dares to replace, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can connect them to the rest of your systems.",
+  "t": "아무도 감히 바꾸지 못하는 통합 문서로 업무가 돌아가고 있다면, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a>가 나머지 시스템과 연결해 드릴 수 있습니다."
+ },
+ "91424f771482": {
+  "en": "<strong>Print what changed.</strong> Compare the new rows with the last build, and list the differences in the pull request.",
+  "t": "<strong>바뀐 것을 출력하세요.</strong> 새 행을 지난 빌드와 비교하고, 차이를 풀 리퀘스트에 나열하세요."
+ },
+ "97eec9c5f39a": {
+  "en": "Stop copying cells into a website. Let the build read the file.",
+  "t": "셀을 웹사이트로 복사하는 일은 그만두고, 빌드가 파일을 읽게 하세요."
+ },
+ "99254c102d0d": {
+  "en": "Somebody on your team keeps the price list in Excel. They know that file well, and it is always right. The website has the same prices, typed in by hand, and it is right on most days. When a customer points at the wrong price, nobody can say which copy was missed.",
+  "t": "팀의 누군가가 가격표를 Excel로 관리합니다. 그 사람은 파일을 잘 알고, 파일은 늘 맞습니다. 웹사이트에도 같은 가격이 손으로 입력되어 있고, 대부분의 날에는 맞습니다. 고객이 틀린 가격을 지적하면, 어느 쪽을 빠뜨리고 안 고쳤는지 아무도 말하지 못합니다."
+ },
+ "9ce5bf19770e": {
+  "en": "Three details in it save trouble later:",
+  "t": "나중의 수고를 덜어 주는 세부 사항이 세 가지 있습니다."
+ },
+ "9e0375b86809": {
+  "en": "A script that reads a file made by people has to expect people. Rename the Price column to “Cost” and run it again:",
+  "t": "사람이 만든 파일을 읽는 스크립트는 사람이 할 법한 일을 예상해야 합니다. Price 열의 이름을 “Cost”로 바꾸고 다시 실행해 보세요."
+ },
+ "9fa1ccc6e9be": {
+  "en": "Run the script before the step that publishes your site. In GitHub Actions, that is:",
+  "t": "사이트를 게시하는 단계 앞에서 스크립트를 실행하세요. GitHub Actions에서는 이렇게 합니다."
+ },
+ "acab3dc3aa3b": {
+  "en": "<strong>It can’t work out formulas.</strong> openpyxl reads the result that Excel saved with the file. If another program wrote the file and never calculated it, the cell comes back empty. In a test, the price check above caught that.",
+  "t": "<strong>수식을 계산하지 못합니다.</strong> openpyxl은 Excel이 파일과 함께 저장한 결과를 읽습니다. 다른 프로그램이 파일을 쓰고 한 번도 계산하지 않았다면 셀은 빈 값으로 나옵니다. 테스트에서는 위의 가격 검사가 이를 잡아냈습니다."
+ },
+ "b6a36baf2fdf": {
+  "en": "<strong>It never writes to the workbook.</strong> The person who owns the file can trust that it stays theirs.",
+  "t": "<strong>통합 문서에는 절대 쓰지 않습니다.</strong> 파일의 주인은 파일이 계속 자기 것이라고 믿어도 됩니다."
+ },
+ "b7e485d04507": {
+  "en": "The page now has a heading for each sheet and a table under it. Add your own layout around that, or save the rows as JSON and let your website’s templates do the rest.",
+  "t": "이제 페이지에 시트마다 제목이 있고 그 아래에 표가 있습니다. 둘레에 원하는 레이아웃을 입히거나, 행을 JSON으로 저장해 나머지는 웹사이트의 템플릿에 맡기세요."
+ },
+ "c043186a0d5a": {
+  "en": "Build a web page straight from an Excel workbook with a short Python script, so a price changed in the file is the price on the website.",
+  "t": "짧은 Python 스크립트로 Excel 통합 문서에서 바로 웹 페이지를 만드세요. 파일에서 바꾼 가격이 곧 웹사이트의 가격이 됩니다."
+ },
+ "c508166eed40": {
+  "en": "In both cases the build stops, so the old page stays online. A menu that is one day old is better than a menu with a missing price.",
+  "t": "두 경우 모두 빌드가 멈추므로 이전 페이지가 그대로 온라인에 남습니다. 하루 지난 메뉴가 가격이 빠진 메뉴보다 낫습니다."
+ },
+ "c92ec0855f6a": {
+  "en": "<a href=\"https://openpyxl.readthedocs.io/\">openpyxl</a> is a free Python library that opens <code>.xlsx</code> files. It doesn’t need Excel, so it also runs on a build server.",
+  "t": "<a href=\"https://openpyxl.readthedocs.io/\">openpyxl</a>은 <code>.xlsx</code> 파일을 여는 무료 Python 라이브러리입니다. Excel이 필요 없어서 빌드 서버에서도 실행됩니다."
+ },
+ "cd232392f1fa": {
+  "en": "When Excel Is the Real Source: Building Web Pages from a Workbook · Blog",
+  "t": "Excel이 진짜 원본일 때: 통합 문서로 웹 페이지 만들기 · 블로그"
+ },
+ "d03c782f67c2": {
+  "en": "When Excel Is the Real Source: Building Web Pages from a Workbook",
+  "t": "Excel이 진짜 원본일 때: 통합 문서로 웹 페이지 만들기"
+ },
+ "d23ed41f659c": {
+  "en": "Step 1: Install the reader",
+  "t": "1단계: 읽기 도구 설치하기"
+ },
+ "d545392fbc9c": {
+  "en": "Step 2: Write the script",
+  "t": "2단계: 스크립트 작성하기"
+ },
+ "d6555914b4d1": {
+  "en": "<strong>It can’t merge two edits.</strong> Git shows that the workbook changed, but not which cells. One person should own the file.",
+  "t": "<strong>두 사람의 편집을 병합하지 못합니다.</strong> Git은 통합 문서가 바뀌었다는 것은 보여 주지만 어느 셀인지는 보여 주지 않습니다. 파일은 한 사람이 맡아야 합니다."
+ },
+ "e31538cbfdb7": {
+  "en": "<strong>It publishes only the columns you name.</strong> That protects you on the page. If the repository is public, though, the whole workbook is public, with its hidden sheets and comments. Keep cost prices in another file.",
+  "t": "<strong>이름을 지정한 열만 게시합니다.</strong> 페이지에서는 이것이 보호해 줍니다. 하지만 저장소가 공개라면 숨긴 시트와 메모까지 통합 문서 전체가 공개됩니다. 원가는 다른 파일에 두세요."
+ },
+ "ed63ff9ff8fe": {
+  "en": "This article shows how to make the workbook the only copy, by letting the website’s build read it every time.",
+  "t": "이 글에서는 웹사이트를 빌드할 때마다 통합 문서를 읽게 해서, 통합 문서를 유일한 원본으로 만드는 방법을 소개합니다."
+ },
+ "ed64e4fc215c": {
+  "en": "<strong>Option B: Move the data into a database.</strong> You get an editing screen, permissions and history. You also ask the person who knows the data to give up the tool they are good at, and somebody has to build the replacement. For thousands of rows or several editors, that is worth it.",
+  "t": "<strong>옵션 B: 데이터를 데이터베이스로 옮긴다.</strong> 편집 화면, 권한, 기록이 생깁니다. 대신 데이터를 아는 사람에게 손에 익은 도구를 포기하라고 해야 하고, 누군가는 대체할 것을 만들어야 합니다. 행이 수천 개이거나 편집하는 사람이 여럿이라면 그럴 가치가 있습니다."
+ },
+ "f8a0d3f4d8bc": {
+  "en": "Leave a price empty, and you get the row to fix:",
+  "t": "가격을 비워 두면 고쳐야 할 행을 알려 줍니다."
+ }
+}

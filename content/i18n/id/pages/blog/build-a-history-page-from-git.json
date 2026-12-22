@@ -1,0 +1,138 @@
+{
+ "03c519026290": {
+  "en": "Save this as <code>count-versions.mjs</code>. It needs Node 18 or newer and Git, and it reads your repository without changing it. Change <code>CODE</code> to the kinds of files that you write yourself.",
+  "t": "Simpan ini sebagai <code>count-versions.mjs</code>. Skrip ini membutuhkan Node 18 atau yang lebih baru serta Git, dan membaca repositori Anda tanpa mengubahnya. Ubah <code>CODE</code> menjadi jenis file yang Anda tulis sendiri."
+ },
+ "08aea28a21c8": {
+  "en": "Step 1: Write down your versions",
+  "t": "Langkah 1: Tuliskan versi-versi Anda"
+ },
+ "0cb061192510": {
+  "en": "Dates would be easier to write. Commits are exact, and nobody has to ask what “early December” included.",
+  "t": "Tanggal akan lebih mudah ditulis. Commit itu tepat, dan tidak ada yang perlu bertanya apa saja yang termasuk “awal Desember”."
+ },
+ "1a8bc19253f5": {
+  "en": "Turn your Git history into a public page with the dates, changes and size of each version, using two short scripts and one file you write yourself.",
+  "t": "Ubah riwayat Git Anda menjadi halaman publik berisi tanggal, perubahan, dan ukuran setiap versi, dengan dua skrip pendek dan satu file yang Anda tulis sendiri."
+ },
+ "1b2be77f3216": {
+  "en": "Your client asks what happened in the last three months. You know that it was a lot. You open the list of changes, and it says “fix”, “fix again” and “update packages”. The work is all there, and none of it is visible.",
+  "t": "Klien Anda bertanya apa saja yang terjadi dalam tiga bulan terakhir. Anda tahu jawabannya banyak. Anda membuka daftar perubahan, dan isinya “fix”, “fix again”, dan “update packages”. Semua pekerjaannya ada di sana, dan tidak satu pun terlihat."
+ },
+ "278cb1e562ec": {
+  "en": "What the numbers don’t say",
+  "t": "Yang tidak dikatakan angka-angka itu"
+ },
+ "3d247d67f095": {
+  "en": "Use the same numbers in your monthly report to a client, so both come from one place.",
+  "t": "Pakai angka yang sama di laporan bulanan Anda kepada klien, supaya keduanya berasal dari satu tempat."
+ },
+ "41d161e7e1a9": {
+  "en": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Get-GitHistoryStats\">Get-GitHistoryStats</a> is a longer version of the first script. It also counts issues from GitHub and lists in data files.",
+  "t": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Get-GitHistoryStats\">Get-GitHistoryStats</a> adalah versi yang lebih panjang dari skrip pertama. Skrip ini juga menghitung issue dari GitHub dan daftar di dalam file data."
+ },
+ "430d38777f68": {
+  "en": "Save this as <code>history-page.mjs</code>:",
+  "t": "Simpan ini sebagai <code>history-page.mjs</code>:"
+ },
+ "479d8a6c1713": {
+  "en": "Count what your users care about, such as reports, languages or supported devices. If they are in a data file, Git can read that file at every version.",
+  "t": "Hitung apa yang penting bagi pengguna Anda, seperti laporan, bahasa, atau perangkat yang didukung. Kalau datanya ada dalam file data, Git bisa membaca file itu di setiap versi."
+ },
+ "4a84208a2d80": {
+  "en": "Run both scripts before each deploy, and the numbers of the current version stay up to date.",
+  "t": "Jalankan kedua skrip sebelum setiap deploy, dan angka versi yang sekarang akan selalu mutakhir."
+ },
+ "6638a6d286d0": {
+  "en": "With the four versions of my game, it gives this:",
+  "t": "Dengan empat versi gim saya, hasilnya seperti ini:"
+ },
+ "67432fd18e5a": {
+  "en": "<strong>Commits aren’t effort.</strong> With AI agents, a day can have a hundred of them. My game’s counts are high for that reason, and <a href=\"../write-an-honest-ai-disclosure/\">the disclosure</a> says who wrote the code.",
+  "t": "<strong>Commit bukanlah usaha.</strong> Dengan agen AI, satu hari bisa berisi seratus commit. Karena itulah angka gim saya tinggi, dan <a href=\"../write-an-honest-ai-disclosure/\">halaman pengungkapan</a> menyebutkan siapa yang menulis kodenya."
+ },
+ "6c3c09e4f121": {
+  "en": "Create <code>versions.json</code> with the first and last commit of each version. The current one has no end yet.",
+  "t": "Buat <code>versions.json</code> dengan commit pertama dan terakhir dari setiap versi. Versi yang sekarang belum punya akhir."
+ },
+ "74cb69911bb7": {
+  "en": "When Progress Is Hard to Show: Building a History Page from Git · Blog",
+  "t": "Saat Kemajuan Sulit Ditunjukkan: Membangun Halaman Riwayat dari Git · Blog"
+ },
+ "860d17e427aa": {
+  "en": "When Progress Is Hard to Show: Building a History Page from Git",
+  "t": "Saat Kemajuan Sulit Ditunjukkan: Membangun Halaman Riwayat dari Git"
+ },
+ "8932242df497": {
+  "en": "<strong>Option B: Generate a changelog from commits.</strong> It never forgets. It also publishes every “fix again”, and few clients want to read that.",
+  "t": "<strong>Opsi B: Hasilkan changelog dari commit.</strong> Cara ini tidak pernah lupa. Cara ini juga menerbitkan setiap “fix again”, dan hanya sedikit klien yang mau membacanya."
+ },
+ "8fdcf7e77278": {
+  "en": "Two decisions are worth a second look:",
+  "t": "Dua keputusan layak dilihat lagi:"
+ },
+ "94845bc34bae": {
+  "en": "<strong>Option A: Write a changelog by hand.</strong> It has the best sentences, and it is the first thing to be skipped in a busy week.",
+  "t": "<strong>Opsi A: Tulis changelog secara manual.</strong> Kalimatnya paling bagus, dan inilah hal pertama yang dilewatkan di minggu yang sibuk."
+ },
+ "985add1f899e": {
+  "en": "People forget what a project looked like at the start, and the people who built it forget first. The history is already in your repository. It needs one honest sentence for each version, and someone to count.",
+  "t": "Orang lupa seperti apa sebuah proyek di awalnya, dan orang yang membangunnya justru lupa lebih dulu. Riwayatnya sudah ada di repositori Anda. Yang dibutuhkan hanya satu kalimat jujur untuk setiap versi, dan seseorang yang menghitung."
+ },
+ "a62f5e5ae700": {
+  "en": "If you need to show a client or an owner where the time went, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you build that view from what you already have.",
+  "t": "Kalau Anda perlu menunjukkan kepada klien atau pemilik ke mana waktunya habis, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> dapat membantu Anda membangun gambaran itu dari apa yang sudah Anda punya."
+ },
+ "ae02a2726ed7": {
+  "en": "Step 2: Count",
+  "t": "Langkah 2: Hitung"
+ },
+ "aea565bb4147": {
+  "en": "<strong>A finished version keeps its numbers.</strong> The script skips a version that has an end and has been counted. Your page doesn’t change its story when you later clean up the repository.",
+  "t": "<strong>Versi yang selesai mempertahankan angkanya.</strong> Skrip melewati versi yang punya akhir dan sudah dihitung. Halaman Anda tidak mengubah ceritanya saat Anda merapikan repositori di kemudian hari."
+ },
+ "af37b3ffac5a": {
+  "en": "<strong>It counts merged pull requests by their title.</strong> Git has no such number. The script looks for the titles that GitHub writes, and a team that renames them will get a zero.",
+  "t": "<strong>Skrip menghitung pull request yang di-merge dari judulnya.</strong> Git tidak punya angka seperti itu. Skrip mencari judul yang ditulis GitHub, dan tim yang mengganti judul itu akan mendapat nol."
+ },
+ "b8e1b97cfd66": {
+  "en": "Let the project count its own work, and keep the numbers of finished versions as they were.",
+  "t": "Biarkan proyek menghitung pekerjaannya sendiri, dan pertahankan angka versi yang sudah selesai apa adanya."
+ },
+ "bdd34c7cc2e3": {
+  "en": "<strong>Lines of code aren’t progress.</strong> A good cleanup makes the number smaller. I show it because it gives a feeling for size, next to numbers that mean more to a player, such as how many kinds of fish there are.",
+  "t": "<strong>Jumlah baris kode bukanlah kemajuan.</strong> Perapian yang bagus membuat angkanya mengecil. Saya menampilkannya karena memberi gambaran tentang ukuran, di samping angka yang lebih berarti bagi pemain, seperti berapa jenis ikan yang ada."
+ },
+ "cfab279b7712": {
+  "en": "<strong>Option C: Your words, counted numbers.</strong> You write one sentence for each version. A script adds the dates, the merged changes and the size.",
+  "t": "<strong>Opsi C: Kata-kata Anda, angka yang dihitung.</strong> Anda menulis satu kalimat untuk setiap versi. Skrip menambahkan tanggal, perubahan yang di-merge, dan ukurannya."
+ },
+ "d303a733490a": {
+  "en": "Step 4: Add a picture of each version",
+  "t": "Langkah 4: Tambahkan gambar dari setiap versi"
+ },
+ "d6531ed920a1": {
+  "en": "This article shows how to build a history page that counts the work from your Git repository, and adds the one thing that Git can’t know: what each version meant.",
+  "t": "Artikel ini menunjukkan cara membangun halaman riwayat yang menghitung pekerjaan dari repositori Git Anda, dan menambahkan satu hal yang tidak bisa diketahui Git: apa arti setiap versi."
+ },
+ "ea724f7ca196": {
+  "en": "Numbers convince people who already care. A screenshot shows the progress to everyone else. Take them when a version ends, because it is much harder later. For my game, a script goes back to an old commit, starts the game as it was then and takes the pictures again.",
+  "t": "Angka meyakinkan orang yang sudah peduli. Tangkapan layar menunjukkan kemajuannya kepada semua orang lain. Ambillah saat sebuah versi berakhir, karena jauh lebih sulit melakukannya belakangan. Untuk gim saya, sebuah skrip kembali ke commit lama, menjalankan gim seperti keadaannya waktu itu, dan mengambil gambarnya lagi."
+ },
+ "eb9b28ee0c71": {
+  "en": "My fishing game has <a href=\"https://deovandski.github.io/Sinoi-the-fisherman/history.html\">such a page</a>. The reason was simple: “This is history in the making so I want to preserve the progress.” Each version has its numbers, what a player could do in it, and screenshots.",
+  "t": "Gim memancing saya punya <a href=\"https://deovandski.github.io/Sinoi-the-fisherman/history.html\">halaman seperti itu</a>. Alasannya sederhana: “Ini sejarah yang sedang dibuat, jadi saya ingin melestarikan kemajuannya.” Setiap versi punya angkanya, apa yang bisa dilakukan pemain di dalamnya, dan tangkapan layar."
+ },
+ "f841d55c2c6c": {
+  "en": "<strong>It refuses to count half a history.</strong> Build services often download only the newest commit, and every number would be wrong without any error. In GitHub Actions, set <code>fetch-depth: 0</code> on the checkout step.",
+  "t": "<strong>Skrip menolak menghitung riwayat yang setengah-setengah.</strong> Layanan build sering kali hanya mengunduh commit terbaru, dan setiap angka akan salah tanpa galat apa pun. Di GitHub Actions, atur <code>fetch-depth: 0</code> pada langkah checkout."
+ },
+ "fc98c938b39a": {
+  "en": "<strong>It publishes your pace.</strong> Think about whether clients should see a quiet month before you make the page public.",
+  "t": "<strong>Halaman ini memublikasikan laju Anda.</strong> Pikirkan apakah klien sebaiknya melihat bulan yang sepi sebelum Anda membuat halamannya publik."
+ },
+ "fcf45be56fd5": {
+  "en": "Step 3: Write the page",
+  "t": "Langkah 3: Tulis halamannya"
+ }
+}

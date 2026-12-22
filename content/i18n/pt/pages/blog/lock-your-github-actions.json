@@ -1,0 +1,158 @@
+{
+ "07d4023d3e30": {
+  "en": "Step 3: Keep it up to date",
+  "t": "Passo 3: Mantenha em dia"
+ },
+ "08c4581fe32c": {
+  "en": "When a Version Tag Isn't a Version: Locking Your GitHub Actions · Blog",
+  "t": "Quando uma tag de versão não é uma versão: travando as suas GitHub Actions · Blog"
+ },
+ "0cac1e7e191e": {
+  "en": "This website uses the lockfile instead. At the time of writing, my other projects still use tags.",
+  "t": "Este site usa o lockfile. No momento em que escrevo, os meus outros projetos ainda usam tags."
+ },
+ "298594d3d3b3": {
+  "en": "Compare that list with your privacy policy. If the policy doesn’t mention a site on the list, one of the two is wrong.",
+  "t": "Compare essa lista com a sua política de privacidade. Se a política não menciona um site da lista, uma das duas está errada."
+ },
+ "2a376695f520": {
+  "en": "<strong>It doesn’t cover everything a build downloads.</strong> A step that fetches a program with <code>curl</code> needs its own check against a known checksum.",
+  "t": "<strong>Não cobre tudo o que um build baixa.</strong> Uma etapa que baixa um programa com <code>curl</code> precisa da sua própria verificação com um checksum conhecido."
+ },
+ "2cafbd89e789": {
+  "en": "You need the GitHub command line tool, <code>gh</code>.",
+  "t": "Você precisa da ferramenta de linha de comando do GitHub, <code>gh</code>."
+ },
+ "2f28f170d4e1": {
+  "en": "Your build uses an action written by someone else. The line in your workflow says <code>@v7</code>, and you reviewed that version when you added it. This morning the same line ran different code, because somebody moved the tag. Nothing in your repository changed, so there was nothing to review.",
+  "t": "O seu build usa uma action escrita por outra pessoa. A linha no seu workflow diz <code>@v7</code>, e você revisou essa versão quando a adicionou. Hoje de manhã a mesma linha executou um código diferente, porque alguém moveu a tag. Nada no seu repositório mudou, então não havia nada para revisar."
+ },
+ "2fafd4936c13": {
+  "en": "The code in your build can change without a commit. Here is how to stop that.",
+  "t": "O código no seu build pode mudar sem um commit. Veja como impedir isso."
+ },
+ "37c98c2bf283": {
+  "en": "This was the standard advice for years, and it is still far better than a tag. It has two weak spots. Nobody can read the number, so everyone relies on the comment being right. And if that action uses other actions inside, those can still move.",
+  "t": "Esse foi o conselho padrão por anos, e ainda é muito melhor do que uma tag. Tem dois pontos fracos. Ninguém consegue ler o número, então todos dependem de o comentário estar certo. E, se essa action usa outras actions por dentro, essas ainda podem se mover."
+ },
+ "3f4b1d73c88f": {
+  "en": "If your repository can use a lockfile, choose Option C. If it can’t, choose Option B.",
+  "t": "Se o seu repositório pode usar um lockfile, escolha a Opção C. Se não pode, escolha a Opção B."
+ },
+ "435888fc3775": {
+  "en": "What locking doesn’t do",
+  "t": "O que travar não faz"
+ },
+ "5870c6a4795a": {
+  "en": "An open source Python script in my collection, <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Pin-GitHubActions\">Pin-GitHubActions</a>, looks up the commit behind each tag and writes Option B for you:",
+  "t": "Um script Python de código aberto da minha coleção, o <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Pin-GitHubActions\">Pin-GitHubActions</a>, procura o commit por trás de cada tag e escreve a Opção B para você:"
+ },
+ "5966a01b84b0": {
+  "en": "<strong>Run the outside contact check on every pull request.</strong> With a small rule file, it fails when a new site appears.",
+  "t": "<strong>Execute a verificação de contatos externos em cada pull request.</strong> Com um pequeno arquivo de regras, ela falha quando aparece um site novo."
+ },
+ "6358a099e40d": {
+  "en": "If you want an AI agent to go through this with you, I published <a href=\"https://www.agensi.io/skills/ci-supply-chain-lockdown\">CI Supply Chain Lockdown</a>. It uses Option B, commit pinning, and also checks downloaded tools and outside contacts.",
+  "t": "Se você quer que um agente de IA percorra isso com você, publiquei a <a href=\"https://www.agensi.io/skills/ci-supply-chain-lockdown\">CI Supply Chain Lockdown</a>. Ela usa a Opção B, a fixação de commits, e também verifica ferramentas baixadas e contatos externos."
+ },
+ "659b60c63723": {
+  "en": "<strong>Option B: Pin the commit.</strong> A full commit number can’t be moved:",
+  "t": "<strong>Opção B: Fixar o commit.</strong> Um número de commit completo não pode ser movido:"
+ },
+ "69b732092ef1": {
+  "en": "<strong>Option C: Use a lockfile.</strong> Since October 28, 2026, GitHub has a <a href=\"https://blog.github.com/changelog/2026-10-28-github-actions-workflow-lockfiles-are-generally-available/\">lockfile for workflows</a>. It records the exact commit of every action you use, including the ones they use themselves, and GitHub checks it on every run. GitHub’s own guide calls it <a href=\"https://docs.github.com/en/actions/reference/security/secure-use\">the strongest protection available</a>, ahead of commit pinning.",
+  "t": "<strong>Opção C: Usar um lockfile.</strong> Desde 28 de outubro de 2026, o GitHub tem um <a href=\"https://blog.github.com/changelog/2026-10-28-github-actions-workflow-lockfiles-are-generally-available/\">lockfile para workflows</a>. Ele registra o commit exato de cada action que você usa, inclusive as que elas mesmas usam, e o GitHub o verifica em cada execução. O próprio guia do GitHub o chama de <a href=\"https://docs.github.com/en/actions/reference/security/secure-use\">a proteção mais forte disponível</a>, à frente da fixação de commits."
+ },
+ "6bceebba9b32": {
+  "en": "Read the whole diff before you commit. You are choosing the code that will run with access to your repository.",
+  "t": "Leia o diff inteiro antes de fazer o commit. Você está escolhendo o código que vai rodar com acesso ao seu repositório."
+ },
+ "776be1675f80": {
+  "en": "It opens a pull request for new releases and updates the lockfile with it. After you add or remove an action yourself, run <code>gh actions-lock</code> again.",
+  "t": "Ele abre um pull request para releases novos e atualiza o lockfile junto. Depois que você mesmo adicionar ou remover uma action, execute <code>gh actions-lock</code> de novo."
+ },
+ "7dc491debaa4": {
+  "en": "This is not a theory. In March 2025, attackers moved the version tags of a popular action, <code>tj-actions/changed-files</code>, to code that <a href=\"https://socket.dev/blog/github-actions-supply-chain-attack-puts-thousands-of-projects-at-risk\">printed secrets into the build logs</a>. More than 23,000 repositories were using it at the time.",
+  "t": "Isto não é teoria. Em março de 2025, invasores moveram as tags de versão de uma action popular, <code>tj-actions/changed-files</code>, para um código que <a href=\"https://socket.dev/blog/github-actions-supply-chain-attack-puts-thousands-of-projects-at-risk\">escrevia segredos nos logs do build</a>. Mais de 23.000 repositórios a usavam na época."
+ },
+ "878ee7eeaaf5": {
+  "en": "Locked code doesn’t fix its own bugs. Turn on Dependabot for actions in <code>.github/dependabot.yml</code>:",
+  "t": "Código travado não corrige os próprios bugs. Ative o Dependabot para actions em <code>.github/dependabot.yml</code>:"
+ },
+ "8c7d9e8c6804": {
+  "en": "Step 2: Create the lockfile",
+  "t": "Passo 2: Crie o lockfile"
+ },
+ "93409236d191": {
+  "en": "<strong>It doesn’t make the code safe.</strong> You lock whatever is there today. If it is already bad, you have locked that in.",
+  "t": "<strong>Não torna o código seguro.</strong> Você trava o que estiver lá hoje. Se já é ruim, você travou isso."
+ },
+ "95bd63c8cfd2": {
+  "en": "<strong>Use fewer actions.</strong> Every action you replace with two lines of shell is one you no longer have to watch.",
+  "t": "<strong>Use menos actions.</strong> Cada action que você substitui por duas linhas de shell é uma a menos para vigiar."
+ },
+ "95c2a3bad844": {
+  "en": "This article shows how to fix the exact code your workflows run, and how to find every other outside site your project talks to.",
+  "t": "Este artigo mostra como fixar o código exato que os seus workflows executam e como encontrar todos os outros sites externos com que o seu projeto fala."
+ },
+ "a0a22a60d021": {
+  "en": "My fishing game is pinned this way, and its build runs the check. It reports:",
+  "t": "O meu jogo de pesca é fixado assim, e o build dele executa a verificação. Ela informa:"
+ },
+ "a5c28048455b": {
+  "en": "These steps follow <a href=\"https://docs.github.com/en/actions/how-tos/secure-your-work/lock-workflow-dependencies\">GitHub’s guide</a>. This website is locked this way, and you can read <a href=\"https://github.com/Deovandski/Wizard-Deo-Solutions/blob/main/.github/workflows/actions.lock\">its lockfile</a>.",
+  "t": "Estes passos seguem <a href=\"https://docs.github.com/en/actions/how-tos/secure-your-work/lock-workflow-dependencies\">o guia do GitHub</a>. Este site é travado assim, e você pode ler <a href=\"https://github.com/Deovandski/Wizard-Deo-Solutions/blob/main/.github/workflows/actions.lock\">o lockfile dele</a>."
+ },
+ "a84529895fdb": {
+  "en": "You review the code that your team writes. The code that builds and publishes it deserves the same. Locking it takes a few minutes and turns a silent change into a pull request that someone can read.",
+  "t": "Você revisa o código que a sua equipe escreve. O código que o constrói e publica merece o mesmo. Travá-lo leva alguns minutos e transforma uma mudança silenciosa em um pull request que alguém pode ler."
+ },
+ "ac22eb6b1054": {
+  "en": "This writes <code>.github/workflows/actions.lock</code>. It also changes your workflow files to name the exact release, so <code>@v7</code> can become <code>@v7.0.1</code>. An entry looks like this in GitHub’s documentation:",
+  "t": "Isso escreve <code>.github/workflows/actions.lock</code>. Também muda os seus arquivos de workflow para citar o release exato, então <code>@v7</code> pode virar <code>@v7.0.1</code>. Uma entrada tem esta cara na documentação do GitHub:"
+ },
+ "bb800b002214": {
+  "en": "Your workflows are only half of it",
+  "t": "Os seus workflows são só metade"
+ },
+ "bc0a0b427b7d": {
+  "en": "Another script in the same collection, <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Find-OutboundContacts\">Find-OutboundContacts</a>, reads your source files and lists those places:",
+  "t": "Outro script da mesma coleção, o <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Find-OutboundContacts\">Find-OutboundContacts</a>, lê os seus arquivos de código e lista esses lugares:"
+ },
+ "bf3a42db9a73": {
+  "en": "Lock the versions you want to keep, so update old actions first. Then, in your repository:",
+  "t": "Trave as versões que você quer manter, então atualize primeiro as actions antigas. Depois, no seu repositório:"
+ },
+ "c3a6aa345960": {
+  "en": "Step 1: Install the extension",
+  "t": "Passo 1: Instale a extensão"
+ },
+ "d4952ab723b8": {
+  "en": "<strong>Option A: Trust the tag.</strong> <code>actions/checkout@v7</code> is easy to read and gets fixes by itself. It is also a pointer that its owner, or whoever takes over the owner’s account, can move at any time.",
+  "t": "<strong>Opção A: Confiar na tag.</strong> <code>actions/checkout@v7</code> é fácil de ler e recebe correções sozinha. Também é um ponteiro que o dono, ou quem tomar a conta do dono, pode mover a qualquer momento."
+ },
+ "ddecd6c15659": {
+  "en": "<strong>Require it.</strong> GitHub has a policy that refuses to run workflows that are not in the lockfile. Start with one repository.",
+  "t": "<strong>Torne obrigatório.</strong> O GitHub tem uma política que se recusa a executar workflows que não estão no lockfile. Comece com um repositório."
+ },
+ "de8a3798c31a": {
+  "en": "If you can’t use a lockfile",
+  "t": "Se você não pode usar um lockfile"
+ },
+ "e237fb9d0b72": {
+  "en": "<strong>It doesn’t limit what an action may do.</strong> Give each workflow the smallest <code>permissions</code> it needs.",
+  "t": "<strong>Não limita o que uma action pode fazer.</strong> Dê a cada workflow o menor conjunto de <code>permissions</code> de que ele precisa."
+ },
+ "e8ddbf2f2555": {
+  "en": "Setting up the lockfile",
+  "t": "Configurando o lockfile"
+ },
+ "f55c59ae1c7d": {
+  "en": "For a small test page, it printed this:",
+  "t": "Para uma pequena página de teste, ele mostrou isto:"
+ },
+ "f9ac693be808": {
+  "en": "Your website may load code from outside as well. A font, a script or a counter from another company can change just like a tag can.",
+  "t": "O seu site também pode carregar código de fora. Uma fonte, um script ou um contador de outra empresa pode mudar igualzinho a uma tag."
+ }
+}

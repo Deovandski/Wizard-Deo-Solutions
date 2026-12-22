@@ -1,0 +1,122 @@
+{
+ "0fb047c39e61": {
+  "en": "Then check that the tests can fail. Remove the line <code>Kilograms = null;</code> and run them again. <code>Forgets_the_weight_when_the_cable_is_pulled</code> fails, which is the exact bug from the start of this article.",
+  "t": "จากนั้นตรวจว่าการทดสอบล้มเหลวได้จริง ลบบรรทัด <code>Kilograms = null;</code> แล้วรันอีกครั้ง <code>Forgets_the_weight_when_the_cable_is_pulled</code> จะล้มเหลว ซึ่งก็คือบั๊กเดียวกับตอนต้นบทความนี้พอดี"
+ },
+ "20af34b8ae6f": {
+  "en": "Microsoft also has a ready-made <a href=\"https://learn.microsoft.com/en-us/dotnet/core/extensions/timeprovider-testing\">FakeTimeProvider</a>. For one method, these five lines are enough.",
+  "t": "Microsoft ก็มี <a href=\"https://learn.microsoft.com/en-us/dotnet/core/extensions/timeprovider-testing\">FakeTimeProvider</a> สำเร็จรูปให้เช่นกัน แต่สำหรับเมธอดเดียว ห้าบรรทัดนี้ก็พอ"
+ },
+ "20e63cb52320": {
+  "en": "<strong>Option A: Test by hand.</strong> You need this at least once with every real device, because only the device knows how it behaves. You won’t repeat ten steps by hand after each change, though.",
+  "t": "<strong>ทางเลือก A: ทดสอบด้วยมือ</strong> คุณต้องทำแบบนี้อย่างน้อยหนึ่งครั้งกับอุปกรณ์จริงทุกเครื่อง เพราะมีแต่อุปกรณ์เท่านั้นที่รู้ว่ามันทำงานอย่างไร แต่คุณคงไม่ทำสิบขั้นตอนด้วยมือซ้ำหลังทุกการเปลี่ยนแปลง"
+ },
+ "2352ac60c3ce": {
+  "en": "Your app reads the weight from a shipping scale. It works on your desk. In the warehouse somebody pulls the cable, another program grabs the port, or the scale prints an error, and the app shows the last weight as if it were the current one. You can’t rehearse any of that, because the only scale is in the warehouse.",
+  "t": "แอปของคุณอ่านน้ำหนักจากเครื่องชั่งพัสดุ มันใช้ได้บนโต๊ะของคุณ แต่ในคลังสินค้ามีคนดึงสายออก โปรแกรมอื่นแย่งพอร์ตไป หรือเครื่องชั่งส่งข้อผิดพลาดออกมา แล้วแอปก็แสดงน้ำหนักล่าสุดราวกับเป็นค่าปัจจุบัน คุณซ้อมเรื่องพวกนี้ไม่ได้เลย เพราะเครื่องชั่งเครื่องเดียวที่มีอยู่ในคลังสินค้า"
+ },
+ "28d7bdc18118": {
+  "en": "Step 4: Pull the plug",
+  "t": "ขั้นตอนที่ 4: ดึงปลั๊ก"
+ },
+ "2dd08720a0da": {
+  "en": "<strong>Count the messages.</strong> My LED tests also check that a picture the module already shows isn’t sent again, which keeps the cable quiet.",
+  "t": "<strong>นับข้อความ</strong> การทดสอบ LED ของผมยังตรวจด้วยว่ารูปที่โมดูลแสดงอยู่แล้วจะไม่ถูกส่งซ้ำ ซึ่งช่วยให้สายเงียบ"
+ },
+ "2fb84e107bca": {
+  "en": "These tests use xUnit:",
+  "t": "การทดสอบเหล่านี้ใช้ xUnit:"
+ },
+ "467410a5df6f": {
+  "en": "This article shows how to replace the device with a small stand-in, so that you can test a pulled cable in a few milliseconds.",
+  "t": "บทความนี้แสดงวิธีแทนที่อุปกรณ์ด้วยตัวแทนเล็กๆ เพื่อให้คุณทดสอบเหตุการณ์สายหลุดได้ในไม่กี่มิลลิวินาที"
+ },
+ "46a6270ef380": {
+  "en": "You don’t need the device to test what your code does when the device misbehaves. You need one small interface, and the patience to write down how things go wrong.",
+  "t": "คุณไม่จำเป็นต้องมีอุปกรณ์เพื่อทดสอบว่าโค้ดของคุณทำอะไรเมื่ออุปกรณ์ทำงานผิดปกติ คุณต้องมีอินเทอร์เฟซเล็กๆ หนึ่งตัว กับความอดทนที่จะจดว่าสิ่งต่างๆ พังได้อย่างไร"
+ },
+ "478d7035cb34": {
+  "en": "<strong>It doesn’t cover two things happening at once.</strong> If you poll from one thread and read <code>Kilograms</code> from another, that needs its own design.",
+  "t": "<strong>มันไม่ครอบคลุมสองสิ่งที่เกิดขึ้นพร้อมกัน</strong> ถ้าคุณวนถามจากเธรดหนึ่งและอ่าน <code>Kilograms</code> จากอีกเธรดหนึ่ง เรื่องนั้นต้องมีการออกแบบของตัวเอง"
+ },
+ "4a37f159c451": {
+  "en": "When You Can't Test Without the Hardware: Building a Fake Device in C# · Blog",
+  "t": "เมื่อคุณทดสอบไม่ได้ถ้าไม่มีฮาร์ดแวร์: สร้างอุปกรณ์จำลองใน C# · บล็อก"
+ },
+ "570b02f9bcea": {
+  "en": "<strong>Record a real session.</strong> Save what the device sent for ten minutes, and play it back through the fake.",
+  "t": "<strong>บันทึกเซสชันจริง</strong> เก็บสิ่งที่อุปกรณ์ส่งมาสิบนาที แล้วเล่นกลับผ่านตัวจำลอง"
+ },
+ "5aa4ef582ba7": {
+  "en": "The comments are part of the design. They say what a busy port and a silent scale look like, so the fake and the real one behave the same way.",
+  "t": "คอมเมนต์เป็นส่วนหนึ่งของการออกแบบ มันบอกว่าพอร์ตที่ไม่ว่างและเครื่องชั่งที่เงียบหน้าตาเป็นอย่างไร ตัวจำลองกับตัวจริงจึงทำงานเหมือนกัน"
+ },
+ "5adce6148ce9": {
+  "en": "Step 3: Write the fakes",
+  "t": "ขั้นตอนที่ 3: เขียนตัวจำลอง"
+ },
+ "6bd005a9edf3": {
+  "en": "If you have a Windows app that talks to equipment and nobody dares to change it, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help.",
+  "t": "ถ้าคุณมีแอป Windows ที่คุยกับอุปกรณ์และไม่มีใครกล้าเปลี่ยนมัน <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> ช่วยได้"
+ },
+ "6bdf9ff3b537": {
+  "en": "Put as little as possible behind the interface. Save this in <code>Scale.cs</code>:",
+  "t": "วางของไว้หลังอินเทอร์เฟซให้น้อยที่สุดเท่าที่ทำได้ บันทึกโค้ดนี้ใน <code>Scale.cs</code>:"
+ },
+ "83e17d10f0eb": {
+  "en": "This class needs the <code>System.IO.Ports</code> package. It compiles, but no test touches it, so keep it as thin as this. Everything that makes a decision belongs on the other side of the line.",
+  "t": "คลาสนี้ต้องใช้แพ็กเกจ <code>System.IO.Ports</code> มันคอมไพล์ได้ แต่ไม่มีการทดสอบไหนแตะมัน ดังนั้นให้มันบางเท่านี้ไว้ ทุกอย่างที่ต้องตัดสินใจควรอยู่อีกฝั่งของเส้น"
+ },
+ "8e1760fca12f": {
+  "en": "Put a small interface between your code and the cable, and pull the plug in a test.",
+  "t": "วางอินเทอร์เฟซเล็กๆ ไว้ระหว่างโค้ดกับสาย แล้วดึงปลั๊กในการทดสอบ"
+ },
+ "9e001a753523": {
+  "en": "<strong>Option C: A fake behind an interface.</strong> Your code talks to an interface with three methods. In the app, that is the serial port. In a test, it is a class that does what you tell it to.",
+  "t": "<strong>ทางเลือก C: ตัวจำลองหลังอินเทอร์เฟซ</strong> โค้ดของคุณคุยกับอินเทอร์เฟซที่มีสามเมธอด ในแอป นั่นคือพอร์ตอนุกรม ในการทดสอบ มันคือคลาสที่ทำตามที่คุณบอก"
+ },
+ "a430ccdfa54b": {
+  "en": "With tests for a normal reading, a silent scale and a line like <code>ERR 04</code> as well, the result is:",
+  "t": "เมื่อมีการทดสอบสำหรับการอ่านค่าปกติ เครื่องชั่งที่เงียบ และบรรทัดอย่าง <code>ERR 04</code> ด้วย ผลลัพธ์คือ:"
+ },
+ "b19189481893": {
+  "en": "<strong>Start each bug with a test.</strong> When the warehouse reports something new, teach it to the fake first and watch the test fail.",
+  "t": "<strong>เริ่มทุกบั๊กด้วยการทดสอบ</strong> เมื่อคลังสินค้ารายงานเรื่องใหม่ ให้สอนตัวจำลองก่อน แล้วดูการทดสอบล้มเหลว"
+ },
+ "b1bb76002766": {
+  "en": "<strong>Option B: A virtual serial port.</strong> A program creates two ports that are connected to each other, and a second program plays the device. It tests everything, including the port itself. It is also one more thing to install on every computer, and pulling a cable in the middle of a message is hard to arrange.",
+  "t": "<strong>ทางเลือก B: พอร์ตอนุกรมเสมือน</strong> โปรแกรมหนึ่งสร้างพอร์ตสองพอร์ตที่เชื่อมถึงกัน และโปรแกรมที่สองเล่นเป็นอุปกรณ์ มันทดสอบทุกอย่างรวมถึงตัวพอร์ตเอง แต่ก็เป็นอีกสิ่งหนึ่งที่ต้องติดตั้งบนคอมพิวเตอร์ทุกเครื่อง และการดึงสายออกกลางข้อความก็จัดฉากได้ยาก"
+ },
+ "b36b0b84f321": {
+  "en": "<strong>It doesn’t test the port.</strong> The speed, the cable and the driver need Option A, on the real device. The code above has not been connected to a scale.",
+  "t": "<strong>มันไม่ทดสอบพอร์ต</strong> ความเร็ว สาย และไดรเวอร์ต้องใช้ทางเลือก A กับอุปกรณ์จริง โค้ดข้างต้นยังไม่เคยต่อกับเครื่องชั่ง"
+ },
+ "b876c2b77e3e": {
+  "en": "Step 5: Connect the real port",
+  "t": "ขั้นตอนที่ 5: ต่อพอร์ตจริง"
+ },
+ "bb3d068d1525": {
+  "en": "Step 1: Draw the line",
+  "t": "ขั้นตอนที่ 1: ขีดเส้นแบ่ง"
+ },
+ "bcac461b789e": {
+  "en": "<strong>A fake only knows what you taught it.</strong> If the real scale sends grams, every test still passes. Write down a few real answers from the device and use those in your tests.",
+  "t": "<strong>ตัวจำลองรู้แค่สิ่งที่คุณสอนมัน</strong> ถ้าเครื่องชั่งจริงส่งค่าเป็นกรัม ทุกการทดสอบก็ยังผ่าน จดคำตอบจริงไม่กี่ข้อจากอุปกรณ์ไว้แล้วใช้ในการทดสอบของคุณ"
+ },
+ "c74ea108b5e2": {
+  "en": "I used Option C for <a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager\">LED Matrix Manager</a>, a Windows app that draws on the LED modules of a Framework laptop. The modules are real hardware on a USB serial port. <a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager/blob/main/tests/LedMatrix.Core.Tests/MatrixDeviceTests.cs\">Its tests</a> need none of it: 118 of them finish in under a second, even on a Linux machine with no such laptop near it. They cover a port that another app is using, a cable that comes out, and a module that must hear from the app before it falls asleep.",
+  "t": "ผมใช้ทางเลือก C กับ <a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager\">LED Matrix Manager</a> แอป Windows ที่วาดภาพบนโมดูล LED ของแล็ปท็อป Framework โมดูลเหล่านี้เป็นฮาร์ดแวร์จริงบนพอร์ตอนุกรมแบบ USB แต่<a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager/blob/main/tests/LedMatrix.Core.Tests/MatrixDeviceTests.cs\">การทดสอบของมัน</a>ไม่ต้องใช้เลย: 118 ข้อเสร็จภายในไม่ถึงหนึ่งวินาที แม้บนเครื่อง Linux ที่ไม่มีแล็ปท็อปแบบนั้นอยู่ใกล้ๆ การทดสอบครอบคลุมพอร์ตที่แอปอื่นใช้อยู่ สายที่หลุดออก และโมดูลที่ต้องได้ยินจากแอปก่อนที่มันจะหลับไป"
+ },
+ "cf80625363a8": {
+  "en": "Step 2: Write the part that thinks",
+  "t": "ขั้นตอนที่ 2: เขียนส่วนที่คิด"
+ },
+ "d0189f1a79fe": {
+  "en": "It matters even more with an AI assistant. The assistant can’t hold a cable, so without a fake it can only tell you that the code looks right.",
+  "t": "เรื่องนี้ยิ่งสำคัญเมื่อมีผู้ช่วย AI ผู้ช่วยจับสายไม่ได้ ดังนั้นถ้าไม่มีตัวจำลอง มันก็บอกคุณได้แค่ว่าโค้ดดูถูกต้อง"
+ },
+ "d667c9e6feed": {
+  "en": "The project needs <code>System.Globalization</code> among its usings. <code>TimeProvider</code> is part of .NET 8 and later. The class asks it for the time instead of reading the clock directly, and that is what lets a test skip five seconds.",
+  "t": "โปรเจกต์ต้องมี <code>System.Globalization</code> อยู่ใน using ของมัน <code>TimeProvider</code> เป็นส่วนหนึ่งของ .NET 8 ขึ้นไป คลาสถามเวลาจากมันแทนที่จะอ่านนาฬิกาโดยตรง และนั่นคือสิ่งที่ทำให้การทดสอบข้ามไปห้าวินาทีได้"
+ }
+}

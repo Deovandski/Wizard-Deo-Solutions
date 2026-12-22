@@ -1,0 +1,126 @@
+{
+ "04361d2a7c6b": {
+  "en": "The last line matters most. Without it, a later session may tidy up the table and turn a guess into a fact.",
+  "t": "いちばん大切なのは最後の行です。それがないと、後のセッションが表を整理して、推測を事実に変えてしまうかもしれません。"
+ },
+ "045cbe9deeb7": {
+  "en": "Run it on the table from Step 1:",
+  "t": "ステップ 1 の表に対して実行します。"
+ },
+ "0dd60f310aeb": {
+  "en": "The result is a <a href=\"https://github.com/Deovandski/gassy-donkey/blob/master/docs/DESIGN.md\">design document</a> with 23 features traced to a sketch or a page of notes, and a separate table of what was decided while finishing it. Near the top it says that those choices are open to change, because the originals didn’t say.",
+  "t": "結果は<a href=\"https://github.com/Deovandski/gassy-donkey/blob/master/docs/DESIGN.md\">設計書</a>です。スケッチかメモのページまでたどれる 23 個の機能と、完成させる間に決めたことの別の表があります。冒頭近くには、オリジナルに書かれていなかったので、これらの選択は変えてよいと書いてあります。"
+ },
+ "198af0c09ca6": {
+  "en": "Save this as <code>tools/check_design.py</code>:",
+  "t": "これを <code>tools/check_design.py</code> という名前で保存します。"
+ },
+ "2bae44b2abb6": {
+  "en": "<strong>Record what you rejected too.</strong> <a href=\"../keep-an-ideas-log-your-ai-agents-can-read/\">An ideas log</a> keeps the reason, so nobody proposes it again next month.",
+  "t": "<strong>却下したものも記録する。</strong><a href=\"../keep-an-ideas-log-your-ai-agents-can-read/\">アイデアログ</a>に理由が残るので、来月また誰かが提案することはありません。"
+ },
+ "3080cc1038c1": {
+  "en": "That second table did its job. One row said that the floor never ends, because falling out of the world felt unfair on a touch screen. It was marked as inferred. When I reviewed it, I asked for pits. Claude then proposed that a fall should cost one heart, and I chose to have it end the run. Without the mark, I would have seen a floor without holes and assumed there was a reason for it.",
+  "t": "その 2 つ目の表が役に立ちました。ある行には、床は途切れないとありました。タッチ画面では、世界の外に落ちるのは不公平に感じられるから、というのが理由です。推測という印が付いていました。レビューしたとき、私は穴を頼みました。すると Claude は、落ちたらハートを 1 つ失うことにしようと提案し、私はそこでゲームが終わるほうを選びました。印がなければ、穴のない床を見て、何か理由があるのだろうと思い込んでいたでしょう。"
+ },
+ "31a2a1bbec80": {
+  "en": "An AI will fill every hole in your notes. Make it tell you where the holes were.",
+  "t": "AI は、メモの穴をすべて埋めます。どこに穴があったのかを言わせましょう。"
+ },
+ "3315942ff684": {
+  "en": "<strong>It can’t find a choice that was never written down.</strong> An AI can still decide something in the code without adding a row. When you review a change, ask “What did you decide that isn’t in the table?”",
+  "t": "<strong>書き留められなかった選択は見つけられません。</strong>AI は、行を加えずにコードの中で何かを決めることがあります。変更をレビューするとき、「表にないことで、何を決めた？」と聞いてください。"
+ },
+ "3651ba728dfc": {
+  "en": "If you have an unfinished project and a folder of old notes, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you finish it.",
+  "t": "未完成のプロジェクトと、古いメモのフォルダーがあるなら、完成させるお手伝いを <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> がします。"
+ },
+ "3c78907bb1fd": {
+  "en": "Step 3: Check it in the build",
+  "t": "ステップ 3：ビルドでチェックする"
+ },
+ "42a50bb00a66": {
+  "en": "Step 1: Write the table",
+  "t": "ステップ 1：表を書く"
+ },
+ "4580bc956e3e": {
+  "en": "Use one row for each decision, and make the last column the source. Here is a small booking app, in <code>docs/design.md</code>:",
+  "t": "決定ごとに 1 行を使い、最後の列を出どころにします。<code>docs/design.md</code> にある、小さな予約アプリの例です。"
+ },
+ "45f4dbd1a257": {
+  "en": "You hand an AI assistant the notes for an old project and ask it to finish the job. A day later it works. Customers can cancel up to 24 hours before a booking, which sounds sensible, so nobody questions it. Your notes never said 24 hours. The AI needed a number, so it picked one, and now it looks exactly like something you decided.",
+  "t": "古いプロジェクトのメモを AI アシスタントに渡し、仕事を終わらせてほしいと頼みます。1 日後には動いています。お客さんは予約の 24 時間前までキャンセルできます。もっともらしいので、誰も疑いません。メモには 24 時間とはどこにも書いてありませんでした。AI は数字が必要だったので 1 つ選び、今ではそれが、自分で決めたことと見分けがつきません。"
+ },
+ "5500fa59dba5": {
+  "en": "The two marks mean different things. <strong>Inferred</strong> means that something in the notes points that way. <strong>Chosen by AI</strong> means that nothing does.",
+  "t": "2 つの印は意味が違います。<strong>Inferred</strong> は、メモの何かがその方向を指しているという意味です。<strong>Chosen by AI</strong> は、何も指していないという意味です。"
+ },
+ "562909e55305": {
+  "en": "<strong>Sort the review by cost.</strong> Look first at anything about money, privacy or deleted data.",
+  "t": "<strong>レビューをコスト順に並べる。</strong>お金、プライバシー、データの削除に関わるものを先に見ます。"
+ },
+ "5ab49b33bd97": {
+  "en": "<strong>Do this for people as well.</strong> A new developer fills gaps in the same way, and the table works just as well for them.",
+  "t": "<strong>人に対しても同じことをする。</strong>新しい開発者も同じように穴を埋めます。表は人にも同じくらいよく効きます。"
+ },
+ "603e4c760c08": {
+  "en": "Step 2: Tell the AI the rule",
+  "t": "ステップ 2：AI にルールを伝える"
+ },
+ "65c8244eedc8": {
+  "en": "<strong>It suits decisions, not details.</strong> The color of a border doesn’t need a row. The cancellation limit does.",
+  "t": "<strong>細部ではなく、決定に向いています。</strong>枠線の色に行は要りません。キャンセルの期限には要ります。"
+ },
+ "777e0905d937": {
+  "en": "<strong>It doesn’t check that a source is true.</strong> The script sees that a page number is there. Open the page for the decisions that cost money.",
+  "t": "<strong>出どころが本当かどうかはチェックしません。</strong>スクリプトは、ページ番号があることを確認するだけです。お金に関わる決定については、そのページを開いてください。"
+ },
+ "7c1d29161d0d": {
+  "en": "This article shows how to keep a design table where every decision has a source, so that the choices an AI made for you are easy to find, review and change.",
+  "t": "この記事では、すべての決定に出どころがある設計表をつけて、AI が代わりにした選択を簡単に見つけ、レビューし、変えられるようにする方法を紹介します。"
+ },
+ "80d190c3aaef": {
+  "en": "<a href=\"https://deovandski.github.io/gassy-donkey/\">Gassy Donkey</a> is a game I sketched in 2014, planned in 2016 and never finished. In 2026 Claude finished it from those two sets of notes. The rule was that the notes win, and that anything they didn’t cover had to be written down as a new choice.",
+  "t": "<a href=\"https://deovandski.github.io/gassy-donkey/\">Gassy Donkey</a> は、私が 2014 年にスケッチし、2016 年に計画し、完成させなかったゲームです。2026 年に Claude が、その 2 組のメモから完成させました。ルールは、メモが優先され、メモがカバーしていないことはすべて新しい選択として書き留める、というものでした。"
+ },
+ "9043287ec60f": {
+  "en": "The build fails because of the time zone, which has no source at all. The two marked rows don’t fail it. They are questions for you, and the work can go on while they wait.",
+  "t": "ビルドが失敗するのはタイムゾーンのせいで、出どころがまったくありません。印の付いた 2 つの行では失敗しません。それらは自分への質問で、答えを待つ間も作業は続けられます。"
+ },
+ "98097fabcd04": {
+  "en": "<strong>Option C: Let it decide, and make it sign.</strong> The AI keeps working. Each time the notes are silent, it writes down what it chose and says that the choice was its own. You review a short list instead of the whole project.",
+  "t": "<strong>選択肢 C：AI に決めさせ、署名させる。</strong>AI は作業を続けます。メモに書かれていないことがあるたびに、何を選んだかを書き留め、それが自分の選択だと明記します。レビューするのは、プロジェクト全体ではなく短い一覧です。"
+ },
+ "ad7cc480e840": {
+  "en": "Read only the marked rows. For each one, say yes, no, or give a different answer. Then replace the mark with your name and the date, such as <code>Confirmed by Maria, 2026-12-22</code>. The row now has a real source, and it drops off the list.",
+  "t": "印の付いた行だけを読みます。1 つずつ、はい、いいえ、または別の答えを出します。それから、印を <code>Confirmed by Maria, 2026-12-22</code> のように、自分の名前と日付に置き換えます。これで行には本当の出どころができ、一覧から消えます。"
+ },
+ "b0542cb694b5": {
+  "en": "Add this to your rules file, such as <code>CLAUDE.md</code>:",
+  "t": "<code>CLAUDE.md</code> などのルールファイルに、これを加えます。"
+ },
+ "d236aa0a452b": {
+  "en": "An AI that fills a gap is doing what you asked. The trouble starts when the filled gap looks like your own decision. Ask for one extra column, and you will know which parts of the project are yours.",
+  "t": "穴を埋める AI は、頼まれたことをしているだけです。困るのは、埋めた穴が自分の決定に見えるときです。列を 1 つ余分に求めれば、プロジェクトのどの部分が自分のものかがわかります。"
+ },
+ "d2a5397c2bf8": {
+  "en": "Step 4: Review the short list",
+  "t": "ステップ 4：短い一覧をレビューする"
+ },
+ "dd9c6fb8bee8": {
+  "en": "<strong>Option A: Write a complete spec first.</strong> This is the best answer when you can do it. With an old project the person who knew the answer may be gone, and with a new one you often find the question halfway through the work.",
+  "t": "<strong>選択肢 A：まず完全な仕様を書く。</strong>できるなら、これがいちばん良い答えです。古いプロジェクトでは、答えを知っていた人がもういないかもしれません。新しいプロジェクトでは、作業の途中で初めて問題に気づくことがよくあります。"
+ },
+ "ed2b456eef4a": {
+  "en": "Where this comes from",
+  "t": "この方法が生まれたところ"
+ },
+ "f35e958400cf": {
+  "en": "<strong>Option B: Tell the AI to ask about everything.</strong> You keep control, but you also get forty questions, and most of them don’t matter. After the tenth you start answering “whatever you think”, which is where you began.",
+  "t": "<strong>選択肢 B：何でも聞くように AI に伝える。</strong>主導権は保てますが、40 個の質問も受けることになり、そのほとんどはどうでもいいものです。10 個目を過ぎると「好きにして」と答え始め、振り出しに戻ります。"
+ },
+ "fa151718e53d": {
+  "en": "When the Old Spec Has Gaps: Marking What AI Decided for You · Blog",
+  "t": "古い仕様書に穴があるとき：AI が代わりに決めたことに印を付ける · ブログ"
+ }
+}

@@ -1,0 +1,122 @@
+{
+ "0fb047c39e61": {
+  "en": "Then check that the tests can fail. Remove the line <code>Kilograms = null;</code> and run them again. <code>Forgets_the_weight_when_the_cable_is_pulled</code> fails, which is the exact bug from the start of this article.",
+  "t": "Sau đó hãy kiểm tra rằng các bài kiểm thử có thể thất bại. Xóa dòng <code>Kilograms = null;</code> và chạy lại chúng. <code>Forgets_the_weight_when_the_cable_is_pulled</code> thất bại, đó chính xác là lỗi ở đầu bài viết này."
+ },
+ "20af34b8ae6f": {
+  "en": "Microsoft also has a ready-made <a href=\"https://learn.microsoft.com/en-us/dotnet/core/extensions/timeprovider-testing\">FakeTimeProvider</a>. For one method, these five lines are enough.",
+  "t": "Microsoft cũng có sẵn một <a href=\"https://learn.microsoft.com/en-us/dotnet/core/extensions/timeprovider-testing\">FakeTimeProvider</a>. Với một phương thức duy nhất, năm dòng này là đủ."
+ },
+ "20e63cb52320": {
+  "en": "<strong>Option A: Test by hand.</strong> You need this at least once with every real device, because only the device knows how it behaves. You won’t repeat ten steps by hand after each change, though.",
+  "t": "<strong>Phương án A: Kiểm thử bằng tay.</strong> Bạn cần làm việc này ít nhất một lần với mỗi thiết bị thật, vì chỉ thiết bị mới biết nó hoạt động ra sao. Nhưng bạn sẽ không lặp lại mười bước bằng tay sau mỗi thay đổi."
+ },
+ "2352ac60c3ce": {
+  "en": "Your app reads the weight from a shipping scale. It works on your desk. In the warehouse somebody pulls the cable, another program grabs the port, or the scale prints an error, and the app shows the last weight as if it were the current one. You can’t rehearse any of that, because the only scale is in the warehouse.",
+  "t": "Ứng dụng của bạn đọc cân nặng từ một chiếc cân gửi hàng. Nó chạy tốt trên bàn làm việc của bạn. Ở nhà kho, có người rút cáp, một chương trình khác chiếm cổng, hoặc chiếc cân báo lỗi, và ứng dụng hiển thị cân nặng lần trước như thể đó là số hiện tại. Bạn không thể diễn tập bất cứ điều gì trong số đó, vì chiếc cân duy nhất nằm ở nhà kho."
+ },
+ "28d7bdc18118": {
+  "en": "Step 4: Pull the plug",
+  "t": "Bước 4: Rút phích"
+ },
+ "2dd08720a0da": {
+  "en": "<strong>Count the messages.</strong> My LED tests also check that a picture the module already shows isn’t sent again, which keeps the cable quiet.",
+  "t": "<strong>Đếm các thông điệp.</strong> Các bài kiểm thử LED của tôi còn kiểm tra rằng một hình mà mô-đun đang hiển thị sẽ không bị gửi lại, nhờ vậy sợi cáp luôn yên tĩnh."
+ },
+ "2fb84e107bca": {
+  "en": "These tests use xUnit:",
+  "t": "Các bài kiểm thử này dùng xUnit:"
+ },
+ "467410a5df6f": {
+  "en": "This article shows how to replace the device with a small stand-in, so that you can test a pulled cable in a few milliseconds.",
+  "t": "Bài viết này hướng dẫn cách thay thiết bị bằng một vật thế chỗ nhỏ, để bạn có thể kiểm thử cảnh rút cáp trong vài mili giây."
+ },
+ "46a6270ef380": {
+  "en": "You don’t need the device to test what your code does when the device misbehaves. You need one small interface, and the patience to write down how things go wrong.",
+  "t": "Bạn không cần thiết bị để kiểm thử xem mã của bạn làm gì khi thiết bị trục trặc. Bạn cần một interface nhỏ, và sự kiên nhẫn để ghi lại mọi thứ có thể hỏng ra sao."
+ },
+ "478d7035cb34": {
+  "en": "<strong>It doesn’t cover two things happening at once.</strong> If you poll from one thread and read <code>Kilograms</code> from another, that needs its own design.",
+  "t": "<strong>Nó không bao gồm hai việc xảy ra cùng lúc.</strong> Nếu bạn thăm dò từ một luồng và đọc <code>Kilograms</code> từ một luồng khác, việc đó cần thiết kế riêng."
+ },
+ "4a37f159c451": {
+  "en": "When You Can't Test Without the Hardware: Building a Fake Device in C# · Blog",
+  "t": "Khi bạn không thể kiểm thử nếu thiếu phần cứng: Tạo thiết bị giả trong C# · Blog"
+ },
+ "570b02f9bcea": {
+  "en": "<strong>Record a real session.</strong> Save what the device sent for ten minutes, and play it back through the fake.",
+  "t": "<strong>Ghi lại một phiên thật.</strong> Lưu những gì thiết bị gửi trong mười phút, và phát lại qua thứ giả."
+ },
+ "5aa4ef582ba7": {
+  "en": "The comments are part of the design. They say what a busy port and a silent scale look like, so the fake and the real one behave the same way.",
+  "t": "Các chú thích là một phần của thiết kế. Chúng cho biết một cổng đang bận và một chiếc cân im lặng trông ra sao, để thứ giả và thứ thật hoạt động giống nhau."
+ },
+ "5adce6148ce9": {
+  "en": "Step 3: Write the fakes",
+  "t": "Bước 3: Viết các thứ giả"
+ },
+ "6bd005a9edf3": {
+  "en": "If you have a Windows app that talks to equipment and nobody dares to change it, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help.",
+  "t": "Nếu bạn có một ứng dụng Windows giao tiếp với thiết bị và không ai dám thay đổi nó, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> có thể giúp."
+ },
+ "6bdf9ff3b537": {
+  "en": "Put as little as possible behind the interface. Save this in <code>Scale.cs</code>:",
+  "t": "Đặt càng ít thứ đằng sau interface càng tốt. Lưu phần này trong <code>Scale.cs</code>:"
+ },
+ "83e17d10f0eb": {
+  "en": "This class needs the <code>System.IO.Ports</code> package. It compiles, but no test touches it, so keep it as thin as this. Everything that makes a decision belongs on the other side of the line.",
+  "t": "Lớp này cần gói <code>System.IO.Ports</code>. Nó biên dịch được, nhưng không bài kiểm thử nào chạm đến nó, nên hãy giữ nó mỏng như thế này. Mọi thứ đưa ra quyết định đều thuộc về phía bên kia ranh giới."
+ },
+ "8e1760fca12f": {
+  "en": "Put a small interface between your code and the cable, and pull the plug in a test.",
+  "t": "Đặt một interface nhỏ giữa mã của bạn và sợi cáp, rồi rút phích trong một bài kiểm thử."
+ },
+ "9e001a753523": {
+  "en": "<strong>Option C: A fake behind an interface.</strong> Your code talks to an interface with three methods. In the app, that is the serial port. In a test, it is a class that does what you tell it to.",
+  "t": "<strong>Phương án C: Một thứ giả đằng sau interface.</strong> Mã của bạn nói chuyện với một interface có ba phương thức. Trong ứng dụng, đó là cổng nối tiếp. Trong bài kiểm thử, đó là một lớp làm đúng những gì bạn bảo nó làm."
+ },
+ "a430ccdfa54b": {
+  "en": "With tests for a normal reading, a silent scale and a line like <code>ERR 04</code> as well, the result is:",
+  "t": "Với cả các bài kiểm thử cho một lần đọc bình thường, một chiếc cân im lặng và một dòng như <code>ERR 04</code>, kết quả là:"
+ },
+ "b19189481893": {
+  "en": "<strong>Start each bug with a test.</strong> When the warehouse reports something new, teach it to the fake first and watch the test fail.",
+  "t": "<strong>Bắt đầu mỗi lỗi bằng một bài kiểm thử.</strong> Khi nhà kho báo điều gì mới, hãy dạy nó cho thứ giả trước và xem bài kiểm thử thất bại."
+ },
+ "b1bb76002766": {
+  "en": "<strong>Option B: A virtual serial port.</strong> A program creates two ports that are connected to each other, and a second program plays the device. It tests everything, including the port itself. It is also one more thing to install on every computer, and pulling a cable in the middle of a message is hard to arrange.",
+  "t": "<strong>Phương án B: Một cổng nối tiếp ảo.</strong> Một chương trình tạo ra hai cổng nối với nhau, và một chương trình thứ hai đóng vai thiết bị. Nó kiểm thử mọi thứ, kể cả chính cái cổng. Nó cũng là thêm một thứ phải cài trên mọi máy tính, và rất khó dàn dựng cảnh rút cáp giữa chừng một thông điệp."
+ },
+ "b36b0b84f321": {
+  "en": "<strong>It doesn’t test the port.</strong> The speed, the cable and the driver need Option A, on the real device. The code above has not been connected to a scale.",
+  "t": "<strong>Nó không kiểm thử cổng.</strong> Tốc độ, sợi cáp và trình điều khiển cần Phương án A, trên thiết bị thật. Đoạn mã ở trên chưa từng được kết nối với một chiếc cân."
+ },
+ "b876c2b77e3e": {
+  "en": "Step 5: Connect the real port",
+  "t": "Bước 5: Kết nối cổng thật"
+ },
+ "bb3d068d1525": {
+  "en": "Step 1: Draw the line",
+  "t": "Bước 1: Vạch ranh giới"
+ },
+ "bcac461b789e": {
+  "en": "<strong>A fake only knows what you taught it.</strong> If the real scale sends grams, every test still passes. Write down a few real answers from the device and use those in your tests.",
+  "t": "<strong>Thứ giả chỉ biết những gì bạn dạy nó.</strong> Nếu chiếc cân thật gửi đơn vị gam, mọi bài kiểm thử vẫn đạt. Hãy ghi lại vài câu trả lời thật từ thiết bị và dùng chúng trong các bài kiểm thử của bạn."
+ },
+ "c74ea108b5e2": {
+  "en": "I used Option C for <a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager\">LED Matrix Manager</a>, a Windows app that draws on the LED modules of a Framework laptop. The modules are real hardware on a USB serial port. <a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager/blob/main/tests/LedMatrix.Core.Tests/MatrixDeviceTests.cs\">Its tests</a> need none of it: 118 of them finish in under a second, even on a Linux machine with no such laptop near it. They cover a port that another app is using, a cable that comes out, and a module that must hear from the app before it falls asleep.",
+  "t": "Tôi đã dùng Phương án C cho <a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager\">LED Matrix Manager</a>, một ứng dụng Windows vẽ lên các mô-đun LED của laptop Framework. Các mô-đun là phần cứng thật trên một cổng nối tiếp USB. <a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager/blob/main/tests/LedMatrix.Core.Tests/MatrixDeviceTests.cs\">Các bài kiểm thử của nó</a> không cần đến chút nào: 118 bài xong trong chưa đầy một giây, ngay cả trên một máy Linux không có chiếc laptop nào như vậy ở gần. Chúng bao quát trường hợp cổng đang bị ứng dụng khác dùng, sợi cáp bị tuột, và một mô-đun phải nghe được tín hiệu từ ứng dụng trước khi nó ngủ."
+ },
+ "cf80625363a8": {
+  "en": "Step 2: Write the part that thinks",
+  "t": "Bước 2: Viết phần biết suy nghĩ"
+ },
+ "d0189f1a79fe": {
+  "en": "It matters even more with an AI assistant. The assistant can’t hold a cable, so without a fake it can only tell you that the code looks right.",
+  "t": "Điều này càng quan trọng hơn với trợ lý AI. Trợ lý không thể cầm sợi cáp, nên nếu không có thứ giả, nó chỉ có thể nói với bạn rằng mã trông có vẻ đúng."
+ },
+ "d667c9e6feed": {
+  "en": "The project needs <code>System.Globalization</code> among its usings. <code>TimeProvider</code> is part of .NET 8 and later. The class asks it for the time instead of reading the clock directly, and that is what lets a test skip five seconds.",
+  "t": "Dự án cần có <code>System.Globalization</code> trong các dòng using. <code>TimeProvider</code> là một phần của .NET 8 trở lên. Lớp này hỏi nó thời gian thay vì đọc đồng hồ trực tiếp, và chính điều đó cho phép một bài kiểm thử nhảy qua năm giây."
+ }
+}

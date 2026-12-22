@@ -1,0 +1,138 @@
+{
+ "03c519026290": {
+  "en": "Save this as <code>count-versions.mjs</code>. It needs Node 18 or newer and Git, and it reads your repository without changing it. Change <code>CODE</code> to the kinds of files that you write yourself.",
+  "t": "<code>count-versions.mjs</code>로 저장하세요. Node 18 이상과 Git이 필요하며, 저장소를 바꾸지 않고 읽기만 합니다. <code>CODE</code> 값은 직접 작성하는 파일의 종류로 바꾸세요."
+ },
+ "08aea28a21c8": {
+  "en": "Step 1: Write down your versions",
+  "t": "1단계: 버전 적어 두기"
+ },
+ "0cb061192510": {
+  "en": "Dates would be easier to write. Commits are exact, and nobody has to ask what “early December” included.",
+  "t": "날짜가 쓰기는 더 쉬울 것입니다. 하지만 커밋은 정확하고, “12월 초”에 무엇이 들어가는지 아무도 물을 필요가 없습니다."
+ },
+ "1a8bc19253f5": {
+  "en": "Turn your Git history into a public page with the dates, changes and size of each version, using two short scripts and one file you write yourself.",
+  "t": "짧은 스크립트 두 개와 직접 쓰는 파일 하나로, Git 기록을 버전별 날짜, 변경 수, 크기가 담긴 공개 페이지로 바꾸세요."
+ },
+ "1b2be77f3216": {
+  "en": "Your client asks what happened in the last three months. You know that it was a lot. You open the list of changes, and it says “fix”, “fix again” and “update packages”. The work is all there, and none of it is visible.",
+  "t": "고객이 지난 석 달 동안 무슨 일이 있었는지 묻습니다. 많은 일이 있었다는 건 압니다. 그런데 변경 목록을 열어 보니 “fix”, “fix again”, “update packages”라고 적혀 있습니다. 한 일은 전부 거기 있는데, 하나도 보이지 않습니다."
+ },
+ "278cb1e562ec": {
+  "en": "What the numbers don’t say",
+  "t": "숫자가 말해 주지 않는 것"
+ },
+ "3d247d67f095": {
+  "en": "Use the same numbers in your monthly report to a client, so both come from one place.",
+  "t": "고객에게 보내는 월간 보고서에도 같은 숫자를 쓰세요. 그러면 둘 다 한 곳에서 나옵니다."
+ },
+ "41d161e7e1a9": {
+  "en": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Get-GitHistoryStats\">Get-GitHistoryStats</a> is a longer version of the first script. It also counts issues from GitHub and lists in data files.",
+  "t": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Get-GitHistoryStats\">Get-GitHistoryStats</a>는 첫 번째 스크립트를 확장한 버전입니다. GitHub의 이슈와 데이터 파일에 있는 목록도 셉니다."
+ },
+ "430d38777f68": {
+  "en": "Save this as <code>history-page.mjs</code>:",
+  "t": "<code>history-page.mjs</code>로 저장하세요."
+ },
+ "479d8a6c1713": {
+  "en": "Count what your users care about, such as reports, languages or supported devices. If they are in a data file, Git can read that file at every version.",
+  "t": "보고서, 언어, 지원 기기처럼 사용자가 중요하게 여기는 것을 세세요. 데이터 파일에 들어 있다면 Git은 모든 버전 시점의 그 파일을 읽을 수 있습니다."
+ },
+ "4a84208a2d80": {
+  "en": "Run both scripts before each deploy, and the numbers of the current version stay up to date.",
+  "t": "배포할 때마다 먼저 두 스크립트를 실행하면 현재 버전의 숫자가 최신으로 유지됩니다."
+ },
+ "6638a6d286d0": {
+  "en": "With the four versions of my game, it gives this:",
+  "t": "제 게임의 네 버전으로는 이렇게 나옵니다."
+ },
+ "67432fd18e5a": {
+  "en": "<strong>Commits aren’t effort.</strong> With AI agents, a day can have a hundred of them. My game’s counts are high for that reason, and <a href=\"../write-an-honest-ai-disclosure/\">the disclosure</a> says who wrote the code.",
+  "t": "<strong>커밋은 노력이 아닙니다.</strong> AI 에이전트를 쓰면 하루에 커밋이 백 개가 될 수도 있습니다. 제 게임의 숫자가 큰 것도 그 때문이고, 코드를 누가 썼는지는 <a href=\"../write-an-honest-ai-disclosure/\">공개 문서</a>에 나와 있습니다."
+ },
+ "6c3c09e4f121": {
+  "en": "Create <code>versions.json</code> with the first and last commit of each version. The current one has no end yet.",
+  "t": "버전마다 첫 커밋과 마지막 커밋을 넣어 <code>versions.json</code>을 만드세요. 현재 버전에는 아직 끝이 없습니다."
+ },
+ "74cb69911bb7": {
+  "en": "When Progress Is Hard to Show: Building a History Page from Git · Blog",
+  "t": "진척을 보여 주기 어려울 때: Git으로 히스토리 페이지 만들기 · 블로그"
+ },
+ "860d17e427aa": {
+  "en": "When Progress Is Hard to Show: Building a History Page from Git",
+  "t": "진척을 보여 주기 어려울 때: Git으로 히스토리 페이지 만들기"
+ },
+ "8932242df497": {
+  "en": "<strong>Option B: Generate a changelog from commits.</strong> It never forgets. It also publishes every “fix again”, and few clients want to read that.",
+  "t": "<strong>옵션 B: 커밋에서 변경 로그를 생성한다.</strong> 절대 잊지 않습니다. 하지만 “fix again”까지 빠짐없이 공개하는데, 그걸 읽고 싶어 하는 고객은 거의 없습니다."
+ },
+ "8fdcf7e77278": {
+  "en": "Two decisions are worth a second look:",
+  "t": "두 가지 결정은 다시 살펴볼 만합니다."
+ },
+ "94845bc34bae": {
+  "en": "<strong>Option A: Write a changelog by hand.</strong> It has the best sentences, and it is the first thing to be skipped in a busy week.",
+  "t": "<strong>옵션 A: 변경 로그를 직접 쓴다.</strong> 문장은 가장 좋지만, 바쁜 주에는 가장 먼저 건너뛰게 됩니다."
+ },
+ "985add1f899e": {
+  "en": "People forget what a project looked like at the start, and the people who built it forget first. The history is already in your repository. It needs one honest sentence for each version, and someone to count.",
+  "t": "사람들은 프로젝트가 처음에 어떤 모습이었는지 잊어버리고, 만든 사람이 가장 먼저 잊습니다. 기록은 이미 저장소에 있습니다. 필요한 것은 버전마다 솔직한 문장 하나, 그리고 세어 줄 누군가입니다."
+ },
+ "a62f5e5ae700": {
+  "en": "If you need to show a client or an owner where the time went, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you build that view from what you already have.",
+  "t": "시간이 어디에 쓰였는지 고객이나 대표에게 보여 줘야 한다면, 이미 가지고 있는 것으로 그런 화면을 만들도록 <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a>가 도와드릴 수 있습니다."
+ },
+ "ae02a2726ed7": {
+  "en": "Step 2: Count",
+  "t": "2단계: 세기"
+ },
+ "aea565bb4147": {
+  "en": "<strong>A finished version keeps its numbers.</strong> The script skips a version that has an end and has been counted. Your page doesn’t change its story when you later clean up the repository.",
+  "t": "<strong>끝난 버전은 숫자를 유지합니다.</strong> 스크립트는 끝이 있고 이미 센 버전은 건너뜁니다. 나중에 저장소를 정리해도 페이지의 이야기는 바뀌지 않습니다."
+ },
+ "af37b3ffac5a": {
+  "en": "<strong>It counts merged pull requests by their title.</strong> Git has no such number. The script looks for the titles that GitHub writes, and a team that renames them will get a zero.",
+  "t": "<strong>병합된 풀 리퀘스트를 제목으로 셉니다.</strong> Git에는 그런 숫자가 없습니다. 스크립트는 GitHub가 써 주는 제목을 찾으므로, 제목을 바꾸는 팀에서는 0이 나옵니다."
+ },
+ "b8e1b97cfd66": {
+  "en": "Let the project count its own work, and keep the numbers of finished versions as they were.",
+  "t": "프로젝트가 스스로 한 일을 세게 하고, 끝난 버전의 숫자는 그대로 남겨 두세요."
+ },
+ "bdd34c7cc2e3": {
+  "en": "<strong>Lines of code aren’t progress.</strong> A good cleanup makes the number smaller. I show it because it gives a feeling for size, next to numbers that mean more to a player, such as how many kinds of fish there are.",
+  "t": "<strong>코드 줄 수는 진척이 아닙니다.</strong> 정리를 잘하면 숫자는 작아집니다. 그래도 크기를 가늠할 수 있어서, 물고기 종류가 몇 가지인지처럼 플레이어에게 더 의미 있는 숫자 옆에 함께 보여 줍니다."
+ },
+ "cfab279b7712": {
+  "en": "<strong>Option C: Your words, counted numbers.</strong> You write one sentence for each version. A script adds the dates, the merged changes and the size.",
+  "t": "<strong>옵션 C: 내 문장과 세어 낸 숫자.</strong> 버전마다 문장을 하나 씁니다. 날짜, 병합된 변경, 크기는 스크립트가 추가합니다."
+ },
+ "d303a733490a": {
+  "en": "Step 4: Add a picture of each version",
+  "t": "4단계: 버전마다 그림 추가하기"
+ },
+ "d6531ed920a1": {
+  "en": "This article shows how to build a history page that counts the work from your Git repository, and adds the one thing that Git can’t know: what each version meant.",
+  "t": "이 글에서는 Git 저장소에서 작업량을 세고, Git이 알 수 없는 단 하나, 즉 각 버전이 어떤 의미였는지를 덧붙이는 히스토리 페이지를 만드는 방법을 소개합니다."
+ },
+ "ea724f7ca196": {
+  "en": "Numbers convince people who already care. A screenshot shows the progress to everyone else. Take them when a version ends, because it is much harder later. For my game, a script goes back to an old commit, starts the game as it was then and takes the pictures again.",
+  "t": "숫자는 이미 관심 있는 사람을 설득합니다. 그 밖의 모든 사람에게는 스크린샷이 진척을 보여 줍니다. 나중에는 훨씬 어려우니 버전이 끝날 때 찍어 두세요. 제 게임에서는 스크립트가 옛 커밋으로 돌아가 당시 모습 그대로 게임을 실행하고 사진을 다시 찍습니다."
+ },
+ "eb9b28ee0c71": {
+  "en": "My fishing game has <a href=\"https://deovandski.github.io/Sinoi-the-fisherman/history.html\">such a page</a>. The reason was simple: “This is history in the making so I want to preserve the progress.” Each version has its numbers, what a player could do in it, and screenshots.",
+  "t": "제 낚시 게임에는 <a href=\"https://deovandski.github.io/Sinoi-the-fisherman/history.html\">그런 페이지</a>가 있습니다. 이유는 단순했습니다. “지금 역사가 만들어지는 중이니 그 진척을 보존하고 싶다.” 버전마다 숫자와 플레이어가 할 수 있었던 일, 스크린샷이 있습니다."
+ },
+ "f841d55c2c6c": {
+  "en": "<strong>It refuses to count half a history.</strong> Build services often download only the newest commit, and every number would be wrong without any error. In GitHub Actions, set <code>fetch-depth: 0</code> on the checkout step.",
+  "t": "<strong>반쪽짜리 기록은 세지 않습니다.</strong> 빌드 서비스는 가장 최근 커밋만 내려받는 경우가 많고, 그러면 아무 오류 없이 모든 숫자가 틀리게 됩니다. GitHub Actions에서는 checkout 단계에 <code>fetch-depth: 0</code>을 설정하세요."
+ },
+ "fc98c938b39a": {
+  "en": "<strong>It publishes your pace.</strong> Think about whether clients should see a quiet month before you make the page public.",
+  "t": "<strong>작업 속도가 공개됩니다.</strong> 페이지를 공개하기 전에, 고객이 조용했던 달을 봐도 괜찮은지 생각해 보세요."
+ },
+ "fcf45be56fd5": {
+  "en": "Step 3: Write the page",
+  "t": "3단계: 페이지 작성하기"
+ }
+}

@@ -1,0 +1,166 @@
+{
+ "0068a5142986": {
+  "en": "First commit, with <code>VERSION</code> at 1.4",
+  "t": "Premier commit, avec <code>VERSION</code> à 1.4"
+ },
+ "0c1e67a77c90": {
+  "en": "The game uses a longer version of the script, <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Get-BuildVersion\">Get-BuildVersion</a>. It can read the version from a Godot, .NET or Python project file. It also makes the single growing number that Android needs, so version 1.5.1 becomes 1050001.",
+  "t": "Le jeu utilise une version plus longue du script, <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Get-BuildVersion\">Get-BuildVersion</a>. Il peut lire la version dans un fichier de projet Godot, .NET ou Python. Il produit aussi le nombre unique et croissant dont Android a besoin, la version 1.5.1 devient ainsi 1050001."
+ },
+ "0c5b1a0e9d4e": {
+  "en": "Save this as <code>tools/version.sh</code>:",
+  "t": "Enregistrez ceci sous <code>tools/version.sh</code> :"
+ },
+ "1e3cd02808d6": {
+  "en": "Step 5: Never commit the full number",
+  "t": "Étape 5 : ne jamais commiter le numéro complet"
+ },
+ "2972cb57ad0a": {
+  "en": "Pull request 2 merged (two commits)",
+  "t": "Pull request 2 fusionnée (deux commits)"
+ },
+ "394dd58ab0b9": {
+  "en": "This article shows how to stop writing the last number at all, and let the build work it out.",
+  "t": "Cet article montre comment ne plus écrire du tout le dernier numéro, et laisser le build le calculer."
+ },
+ "40b6272a14cd": {
+  "en": "<strong>Option B: The build’s run number.</strong> GitHub gives each run of a workflow a number that grows by one, called <a href=\"https://docs.github.com/en/actions/reference/workflows-and-actions/variables\"><code>GITHUB_RUN_NUMBER</code></a>. It takes one line to use. Failed runs count too, so there are gaps, and you can’t work out the version on your own computer.",
+  "t": "<strong>Option B : le numéro d’exécution du build.</strong> GitHub donne à chaque exécution d’un workflow un numéro qui augmente de un, appelé <a href=\"https://docs.github.com/en/actions/reference/workflows-and-actions/variables\"><code>GITHUB_RUN_NUMBER</code></a>. Une ligne suffit pour l’utiliser. Les exécutions échouées comptent aussi, il y a donc des trous, et vous ne pouvez pas calculer la version sur votre propre ordinateur."
+ },
+ "53caad9da4c8": {
+  "en": "<strong>It can change if history changes.</strong> Rewriting the main branch changes the count. Never do that after you publish a version.",
+  "t": "<strong>Cela peut changer si l’historique change.</strong> Réécrire la branche principale change le compte. Ne le faites jamais après avoir publié une version."
+ },
+ "57d5f4a65e20": {
+  "en": "Your main branch already has a number that goes up by one with each merged pull request, which is the count of its commits. You only have to decide where to start counting.",
+  "t": "Votre branche principale a déjà un nombre qui augmente de un à chaque pull request fusionnée : celui de ses commits. Il vous reste seulement à décider où commencer à compter."
+ },
+ "679a8272b2ff": {
+  "en": "Option C: Count the merges",
+  "t": "Option C : compter les fusions"
+ },
+ "692a7b062168": {
+  "en": "Later steps can read <code>$VERSION</code>. For a .NET project, that is <code>dotnet publish -p:Version=$VERSION</code>. If you forget <code>fetch-depth</code>, the script stops and says so, because a wrong version is worse than a failed build.",
+  "t": "Les étapes suivantes peuvent lire <code>$VERSION</code>. Pour un projet .NET, cela donne <code>dotnet publish -p:Version=$VERSION</code>. Si vous oubliez <code>fetch-depth</code>, le script s’arrête et le dit, parce qu’une mauvaise version est pire qu’un build qui échoue."
+ },
+ "6e216c8005a9": {
+  "en": "Pull request 1 merged (two commits)",
+  "t": "Pull request 1 fusionnée (deux commits)"
+ },
+ "70f59d2deb14": {
+  "en": "<strong>Mark test builds.</strong> Add <code>-pr</code> to the end when the build runs for a pull request, so nobody mistakes it for a release.",
+  "t": "<strong>Marquez les builds de test.</strong> Ajoutez <code>-pr</code> à la fin quand le build s’exécute pour une pull request, pour que personne ne le prenne pour une version publiée."
+ },
+ "73916fe2da9b": {
+  "en": "No pull request touched the third number, so none of them can conflict over it.",
+  "t": "Aucune pull request n’a touché au troisième numéro, aucune ne peut donc entrer en conflit à cause de lui."
+ },
+ "74e9d38b49d0": {
+  "en": "My fishing game has used this since the start of December. On December 21 it was at version 0.4.248, and nobody had typed the 248.",
+  "t": "Mon jeu de pêche utilise cela depuis début décembre. Le 21 décembre, il en était à la version 0.4.248, et personne n’avait tapé le 248."
+ },
+ "7661e6591fd9": {
+  "en": "What happened",
+  "t": "Ce qui s’est passé"
+ },
+ "7938636247ec": {
+  "en": "<strong>Tag what you release.</strong> The build can add a Git tag with the version when it publishes.",
+  "t": "<strong>Mettez un tag sur ce que vous publiez.</strong> Le build peut ajouter un tag Git avec la version au moment de publier."
+ },
+ "7cd3d28b8b5c": {
+  "en": "Pull request 4 merged",
+  "t": "Pull request 4 fusionnée"
+ },
+ "823b22c87615": {
+  "en": "The rule is short. A person writes the first two numbers, such as <code>1.4</code>. The third number is how many merges came after that line last changed.",
+  "t": "La règle est courte. Une personne écrit les deux premiers numéros, comme <code>1.4</code>. Le troisième est le nombre de fusions arrivées depuis le dernier changement de cette ligne."
+ },
+ "98c8b009a62b": {
+  "en": "Step 3: Watch it count",
+  "t": "Étape 3 : le regarder compter"
+ },
+ "9ae7bea7337c": {
+  "en": "When Every Pull Request Wants the Next Version Number: Letting the Build Count · Blog",
+  "t": "Quand chaque pull request veut le prochain numéro de version : laisser le build compter · Blog"
+ },
+ "a294415312ac": {
+  "en": "How it works in a real project",
+  "t": "Comment cela fonctionne dans un vrai projet"
+ },
+ "a6ba1e8bf592": {
+  "en": "Step 2: Let Git count the rest",
+  "t": "Étape 2 : laisser Git compter le reste"
+ },
+ "a7c219577ae9": {
+  "en": "In a test repository with four merged pull requests, it printed this after each step:",
+  "t": "Dans un dépôt de test avec quatre pull requests fusionnées, il a affiché ceci après chaque étape :"
+ },
+ "a88eaf0ca134": {
+  "en": "<strong>Show the version in the app.</strong> When someone reports a problem, the number leads you to the exact merge.",
+  "t": "<strong>Affichez la version dans l’application.</strong> Quand quelqu’un signale un problème, le numéro vous mène à la fusion exacte."
+ },
+ "b1ec854b65b5": {
+  "en": "Pull request 3 merged, and it sets <code>VERSION</code> to 1.5",
+  "t": "Pull request 3 fusionnée, et elle passe <code>VERSION</code> à 1.5"
+ },
+ "bbd80cf7e2de": {
+  "en": "Build",
+  "t": "Build"
+ },
+ "bcc5a71727ca": {
+  "en": "Step 4: Use it in the build",
+  "t": "Étape 4 : l’utiliser dans le build"
+ },
+ "ca3f5084ba03": {
+  "en": "The build writes the full version into the app, and that change stays in the build. If someone commits <code>1.4.3</code> to the file, the script stops with this message:",
+  "t": "Le build écrit la version complète dans l’application, et ce changement reste dans le build. Si quelqu’un commite <code>1.4.3</code> dans le fichier, le script s’arrête avec ce message :"
+ },
+ "d19fbd09d565": {
+  "en": "Change it when a release means something to your users. That is a decision, so a person makes it, in a pull request like any other.",
+  "t": "Changez-le quand une version signifie quelque chose pour vos utilisateurs. C’est une décision, c’est donc une personne qui la prend, dans une pull request comme une autre."
+ },
+ "d35f857c3742": {
+  "en": "GitHub downloads only the latest commit by default, and then there is nothing to count. Ask for the full history:",
+  "t": "Par défaut, GitHub ne télécharge que le dernier commit, et il n’y a alors rien à compter. Demandez l’historique complet :"
+ },
+ "e3f6f42d5afe": {
+  "en": "Most version numbers are typed by a person who is only adding one to the last. Git already knows that number. Keep the part that is a decision, and let the build do the arithmetic.",
+  "t": "La plupart des numéros de version sont tapés par une personne qui ne fait qu’ajouter un au précédent. Git connaît déjà ce nombre. Gardez la partie qui est une décision, et laissez le build faire l’arithmétique."
+ },
+ "e494f175fadf": {
+  "en": "<strong>It needs a clean main branch.</strong> Merge with merge commits or squash merges. If you push ten small commits straight to main, they count as ten.",
+  "t": "<strong>Cela demande une branche principale propre.</strong> Fusionnez avec des commits de fusion ou des squash merges. Si vous poussez dix petits commits directement sur main, ils comptent pour dix."
+ },
+ "e9f114211554": {
+  "en": "Step 1: Write the first two numbers",
+  "t": "Étape 1 : écrire les deux premiers numéros"
+ },
+ "eb70d2bebb29": {
+  "en": "<strong>It says nothing about what changed.</strong> Version 1.4.7 may be a spelling fix or a new screen. If other developers rely on your version numbers to know what is safe to update, use Option A.",
+  "t": "<strong>Cela ne dit rien de ce qui a changé.</strong> La version 1.4.7 peut être une correction d’orthographe ou un nouvel écran. Si d’autres développeurs se fient à vos numéros de version pour savoir ce qu’ils peuvent mettre à jour sans risque, utilisez l’option A."
+ },
+ "eb7baf442ab2": {
+  "en": "Write the first two numbers by hand and let Git work out the third.",
+  "t": "Écrivez les deux premiers numéros à la main et laissez Git calculer le troisième."
+ },
+ "ec5bfd02f13b": {
+  "en": "<strong>Option A: A release tool.</strong> Tools such as <a href=\"https://github.com/semantic-release/semantic-release\">semantic-release</a> read your commit messages and decide whether the next version is a fix, a feature or a breaking change. They also write release notes. This is a good choice for a library that other people depend on. In return, everyone has to write commit messages in a fixed format, and that includes your AI agents.",
+  "t": "<strong>Option A : un outil de publication.</strong> Des outils comme <a href=\"https://github.com/semantic-release/semantic-release\">semantic-release</a> lisent vos messages de commit et décident si la prochaine version est une correction, une fonctionnalité ou un changement incompatible. Ils rédigent aussi des notes de version. C’est un bon choix pour une bibliothèque dont d’autres personnes dépendent. En contrepartie, tout le monde doit écrire ses messages de commit dans un format fixe, y compris vos agents IA."
+ },
+ "eccef3307ce4": {
+  "en": "Version numbers are one of several lines that agents fight over. I wrote about the others in <a href=\"../build-a-merge-friendly-repo-for-ai-agents/\">building a merge-friendly repo for AI agents</a>. If you want help setting this up for your team, <a href=\"https://www.wizarddeosolutions.com/\">get in touch</a>.",
+  "t": "Les numéros de version sont l’une des lignes que les agents se disputent. J’ai parlé des autres dans <a href=\"../build-a-merge-friendly-repo-for-ai-agents/\">construire un dépôt facile à fusionner pour les agents IA</a>. Si vous voulez de l’aide pour mettre cela en place dans votre équipe, <a href=\"https://www.wizarddeosolutions.com/\">contactez-moi</a>."
+ },
+ "ee0973a82744": {
+  "en": "Two pull requests are open. Both change the version from 1.4.2 to 1.4.3, because both are the next release. You merge the first one, and the second one now has a conflict on a line that has nothing to do with its work. With AI agents opening several pull requests a day, this stops being a small annoyance.",
+  "t": "Deux pull requests sont ouvertes. Toutes deux changent la version de 1.4.2 à 1.4.3, parce que toutes deux sont la prochaine version. Vous fusionnez la première, et la seconde a maintenant un conflit sur une ligne qui n’a rien à voir avec son travail. Avec des agents IA qui ouvrent plusieurs pull requests par jour, ce n’est plus une petite gêne."
+ },
+ "ee6885dff891": {
+  "en": "Create a file called <code>VERSION</code> in your repository with one line in it:",
+  "t": "Créez dans votre dépôt un fichier appelé <code>VERSION</code> contenant une seule ligne :"
+ },
+ "fb0a975b97ad": {
+  "en": "The important part is <code>--first-parent</code>. It tells Git to follow the main branch only, so a pull request counts as one, however many commits it has inside.",
+  "t": "La partie importante est <code>--first-parent</code>. Elle dit à Git de ne suivre que la branche principale, une pull request compte donc pour un, quel que soit le nombre de commits qu’elle contient."
+ }
+}

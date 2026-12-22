@@ -1,0 +1,150 @@
+{
+ "1c3df08c45f3": {
+  "en": "Option A - Database Log",
+  "t": "الخيار أ - Database Log"
+ },
+ "328357f26b33": {
+  "en": "LogDataBefore, LogDataAfter &amp; LogStackTrace = (Memo) String Size",
+  "t": "LogDataBefore وLogDataAfter وLogStackTrace = نص بحجم (Memo)"
+ },
+ "34612e00ec4a": {
+  "en": "SQL query results from DBOperTraceLog: an insert, an update and a delete of one ProjStageTable record, with the data before, the data after and the stack trace of each",
+  "t": "نتائج استعلام SQL من DBOperTraceLog: إدراج وتحديث وحذف لسجل واحد من ProjStageTable، مع البيانات قبل التغيير وبعده وتتبع المكدس لكل منها"
+ },
+ "3e4beb6bffb7": {
+  "en": "Step 4 - Review gathered data",
+  "t": "الخطوة 4 - راجع البيانات المجموعة"
+ },
+ "3e7b062acade": {
+  "en": "This article compares the standard auditing options available in Dynamics 365 Finance &amp; Operations and then walks through a custom trace framework that captures before/after values and the X++ call stack.",
+  "t": "يقارن هذا المقال خيارات التدقيق القياسية المتاحة في Dynamics 365 Finance &amp; Operations، ثم يشرح خطوة بخطوة إطار تتبع مخصصًا يلتقط القيم قبل التغيير وبعده ومكدس استدعاءات X++."
+ },
+ "408d9ffe1e76": {
+  "en": "Create Index (Allows Duplicates) for LogTableId, LogCreatedDateTime",
+  "t": "أنشئ فهرسًا (يسمح بالتكرار) على LogTableId وLogCreatedDateTime"
+ },
+ "47baf778b461": {
+  "en": "The DBOperTraceLog table in the Visual Studio designer: nine Log fields, and an index on LogTableId and CreatedDateTime",
+  "t": "جدول DBOperTraceLog في مصمم Visual Studio: تسعة حقول Log، وفهرس على LogTableId وCreatedDateTime"
+ },
+ "4d33e94f885f": {
+  "en": "LogTableId = TableId EDT",
+  "t": "LogTableId = EDT من نوع TableId"
+ },
+ "4e4a974c0d6d": {
+  "en": "Why Execution Context Matters",
+  "t": "لماذا يهم سياق التنفيذ"
+ },
+ "4fda8e319ba1": {
+  "en": "Create a custom table named DBOperTraceLog. Store RecId, TableId, TableName, operation type, before JSON, after JSON and stack trace text. Use memo fields for the JSON payloads and call stack.",
+  "t": "أنشئ جدولًا مخصصًا اسمه DBOperTraceLog. خزّن فيه RecId وTableId وTableName ونوع العملية وJSON ما قبل التغيير وJSON ما بعده ونص تتبع المكدس. استخدم حقول memo لمحتوى JSON ومكدس الاستدعاءات."
+ },
+ "55209cc96fa9": {
+  "en": "The index in this screenshot uses CreatedDateTime. Use LogCreatedDateTime, the field <code>canLog</code> filters on in Step 2.",
+  "t": "يستخدم الفهرس في لقطة الشاشة هذه CreatedDateTime. استخدم LogCreatedDateTime، وهو الحقل الذي يرشّح به <code>canLog</code> في الخطوة 2."
+ },
+ "58f3d02adcee": {
+  "en": "This screenshot calls the logging class <code>LogChanges</code>. The code below calls <code>DBOperTraceService</code>, from Step 2.",
+  "t": "تستدعي لقطة الشاشة هذه صنف التسجيل <code>LogChanges</code>. أما الشيفرة أدناه فتستدعي <code>DBOperTraceService</code>، من الخطوة 2."
+ },
+ "5b556fae3dac": {
+  "en": "You’re dealing with an intermittent issue. Users report that a record changed unexpectedly, but nobody can reproduce it on demand, and gathering a trace has been elusive. Standard auditing tells you who changed the record and when, yet the most important detail is still missing: what code path actually performed the update.",
+  "t": "أنت تتعامل مع مشكلة متقطعة. يبلّغ المستخدمون عن أن سجلًا تغيّر على نحو غير متوقع، لكن لا أحد يستطيع إعادة إنتاج ذلك عند الطلب، وظل الحصول على تتبع أمرًا بعيد المنال. يخبرك التدقيق القياسي بمن غيّر السجل ومتى، لكن أهم تفصيل ما زال غائبًا: ما مسار الشيفرة الذي أجرى التحديث فعلًا."
+ },
+ "5de0f1209f84": {
+  "en": "Option B - FastPath Audit Trail Data Changes",
+  "t": "الخيار ب - تغييرات البيانات في FastPath Audit Trail"
+ },
+ "661ab8a06b13": {
+  "en": "The real question is rarely who changed a record. The real question is what process changed it. An update could originate from a form, workflow, SysOperation batch, OData import, Data Entity, Power Platform integration, custom service, recurring integration or custom code. Without a stack trace, developers are often forced into lengthy reproduction efforts.",
+  "t": "نادرًا ما يكون السؤال الحقيقي هو من غيّر السجل. السؤال الحقيقي هو أي عملية غيّرته. فقد يأتي التحديث من نموذج، أو سير عمل، أو دفعة SysOperation، أو استيراد OData، أو Data Entity، أو تكامل مع Power Platform، أو خدمة مخصصة، أو تكامل متكرر، أو شيفرة مخصصة. ومن دون تتبع المكدس، كثيرًا ما يُضطر المطوّرون إلى جهود طويلة لإعادة إنتاج المشكلة."
+ },
+ "704448691c0f": {
+  "en": "LogTableName = TableName EDT",
+  "t": "LogTableName = EDT من نوع TableName"
+ },
+ "747c88501716": {
+  "en": "Step 2 - Create DBOperTraceService",
+  "t": "الخطوة 2 - أنشئ DBOperTraceService"
+ },
+ "82a77dfabea9": {
+  "en": "X++ class ProjStageTable_Extension in Visual Studio, with event handlers for the Deleted, Inserted and Updating events that call LogDelete, LogInsert and LogUpdate on a LogChanges object",
+  "t": "صنف X++ باسم ProjStageTable_Extension في Visual Studio، مع معالجات لأحداث Deleted وInserted وUpdating تستدعي LogDelete وLogInsert وLogUpdate على كائن LogChanges"
+ },
+ "85a548b3ed81": {
+  "en": "When Database Logs Aren't Enough: Building a Deep Trace Audit Framework in Dynamics 365 Finance & Operations · Blog",
+  "t": "عندما لا تكفي سجلات قاعدة البيانات: بناء إطار تدقيق بتتبع عميق في Dynamics 365 Finance & Operations · المدونة"
+ },
+ "8b704b86a0e0": {
+  "en": "LogRecId = RecId EDT",
+  "t": "LogRecId = EDT من نوع RecId"
+ },
+ "8cd7ac5e7cff": {
+  "en": "Navigation: System administration &gt; Inquiries &gt; Database &gt; Database log. The standard Database Log framework records inserts, updates, deletes and key field changes. It is excellent for auditing because it captures users, timestamps and old/new values. However, it was designed as an audit feature, not as a development troubleshooting framework. When trying to determine which class, batch job, integration, workflow or service changed a record, Database Log does not provide the X++ stack trace that developers often need.",
+  "t": "مسار التنقل: System administration &gt; Inquiries &gt; Database &gt; Database log. يسجل إطار Database Log القياسي عمليات الإدراج والتحديث والحذف وتغييرات حقول المفاتيح. وهو ممتاز للتدقيق لأنه يلتقط المستخدمين والطوابع الزمنية والقيم القديمة والجديدة. لكنه صُمّم كميزة تدقيق، لا كإطار لاستكشاف أخطاء التطوير. وعند محاولة تحديد أي صنف أو مهمة دفعية أو تكامل أو سير عمل أو خدمة غيّر سجلًا، لا يوفر Database Log تتبع مكدس X++ الذي كثيرًا ما يحتاج إليه المطوّرون."
+ },
+ "982e1e10186c": {
+  "en": "Recommended further Enhancements",
+  "t": "تحسينات إضافية موصى بها"
+ },
+ "a82d126dfc29": {
+  "en": "Step 3 - Hook Table Events",
+  "t": "الخطوة 3 - اربط أحداث الجدول"
+ },
+ "af638cf218fa": {
+  "en": "Centralize all logging logic in a service class so every table implementation reuses the same framework. The service should handle insert, update and delete operations as well as throttling logic.",
+  "t": "اجمع كل منطق التسجيل في صنف خدمة حتى يعيد كل جدول استخدام الإطار نفسه. وينبغي أن تتعامل الخدمة مع عمليات الإدراج والتحديث والحذف وكذلك مع منطق تحديد المعدل."
+ },
+ "b437924c36fb": {
+  "en": "Use DataEventHandler methods for Inserted, Updating and Deleted events. This remains extension friendly and avoids modifications to base application objects.",
+  "t": "استخدم دوال DataEventHandler لأحداث Inserted وUpdating وDeleted. يظل هذا متوافقًا مع الامتدادات ويتجنب تعديل كائنات التطبيق الأساسية."
+ },
+ "b8a88897a573": {
+  "en": "Option C - Build a Deep Trace Logger",
+  "t": "الخيار ج - ابنِ مسجّل تتبع عميق"
+ },
+ "b8f756d3e5b1": {
+  "en": "LogCreatedDateTime &amp; LogModifiedDateTime = UtcDateTime",
+  "t": "LogCreatedDateTime وLogModifiedDateTime = UtcDateTime"
+ },
+ "c7e54f277bd6": {
+  "en": "Database Log and FastPath are fantastic tools for finding who changed data. When you need to know exactly what code changed the data, add stack trace logging. Once the issue recurs, the captured execution chain typically identifies the offending customization, integration or process in minutes rather than days.",
+  "t": "Database Log وFastPath أداتان رائعتان لمعرفة من غيّر البيانات. وعندما تحتاج إلى معرفة أي شيفرة بالضبط غيّرت البيانات، أضف تسجيل تتبع المكدس. وبمجرد أن تتكرر المشكلة، تحدد سلسلة التنفيذ الملتقطة عادةً التخصيص أو التكامل أو العملية المتسببة في دقائق لا في أيام."
+ },
+ "d688c9ef2fae": {
+  "en": "LogOperationType = Custom Enum EDT for operations (Insert, Update, Delete)",
+  "t": "LogOperationType = Enum EDT مخصص للعمليات (Insert, Update, Delete)"
+ },
+ "d838706f468e": {
+  "en": "FastPath Audit Trail extends visibility into data changes and compliance reporting. It provides strong change tracking, user accountability and before/after analysis. For audit and SOX purposes it is extremely valuable. However, like most auditing products, it focuses on what changed rather than the execution context that caused the change.",
+  "t": "يوسّع FastPath Audit Trail الرؤية لتشمل تغييرات البيانات وتقارير الامتثال. ويوفر تتبعًا قويًا للتغييرات، ومساءلة للمستخدمين، وتحليلًا لما قبل التغيير وما بعده. وهو قيّم للغاية لأغراض التدقيق وSOX. لكنه، مثل معظم منتجات التدقيق، يركز على ما تغيّر لا على سياق التنفيذ الذي تسبب في التغيير."
+ },
+ "e31af423e3c6": {
+  "en": "Finding the code path behind intermittent data modifications",
+  "t": "العثور على مسار الشيفرة وراء تعديلات البيانات المتقطعة"
+ },
+ "e8b685271238": {
+  "en": "Fields",
+  "t": "الحقول"
+ },
+ "ed5f6ebff781": {
+  "en": "Compare the standard auditing options in Dynamics 365 Finance & Operations, then build a custom trace framework that captures before/after values and the X++ call stack.",
+  "t": "قارن خيارات التدقيق القياسية في Dynamics 365 Finance & Operations، ثم ابنِ إطار تتبع مخصصًا يلتقط القيم قبل التغيير وبعده ومكدس استدعاءات X++."
+ },
+ "f37effd4c393": {
+  "en": "A custom logging framework can capture record snapshots together with xSession::xppCallStack(). This effectively creates a forensic trail that points directly to the responsible code path.",
+  "t": "يستطيع إطار تسجيل مخصص التقاط لقطات للسجلات مع xSession::xppCallStack(). وهذا ينشئ عمليًا أثرًا جنائيًا يشير مباشرة إلى مسار الشيفرة المسؤول."
+ },
+ "f4c9a97c5a58": {
+  "en": "Add retention policies, parameter-driven enablement, allowlists, company filters and cleanup batch jobs. For very large records consider excluding selected fields from serialization.",
+  "t": "أضف سياسات احتفاظ، وتفعيلًا تتحكم فيه المعلمات، وقوائم سماح، ومرشحات حسب الشركة، ومهام دفعية للتنظيف. وللسجلات الكبيرة جدًا، فكّر في استبعاد حقول مختارة من التسلسل (serialization)."
+ },
+ "f642ee196088": {
+  "en": "Indexes",
+  "t": "الفهارس"
+ },
+ "fe7e14fa2e4f": {
+  "en": "Step 1 - Create DBOperTraceLog",
+  "t": "الخطوة 1 - أنشئ DBOperTraceLog"
+ }
+}

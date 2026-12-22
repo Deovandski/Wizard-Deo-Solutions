@@ -1,0 +1,138 @@
+{
+ "0792d9c09c53": {
+  "en": "Add <code>node tools/pull-stores.mjs --check</code> to your CI. It doesn’t use the network, so your build doesn’t depend on the other project being reachable. In a test, changing an opening time by hand gave this:",
+  "t": "把 <code>node tools/pull-stores.mjs --check</code> 加进你的 CI。它不使用网络，所以你的构建不依赖另一个项目能否访问。在一次测试中，手动改动一个开门时间后得到："
+ },
+ "0b0273a971d2": {
+  "en": "<strong>The fingerprint isn’t a lock.</strong> Anyone can calculate a new one. It catches accidents, and it won’t stop a person who wants to get around it.",
+  "t": "<strong>指纹不是锁。</strong>任何人都可以算出一个新的。它能抓住意外，但拦不住想绕过它的人。"
+ },
+ "119f488d14ae": {
+  "en": "Print the exceptions that your app makes, each with its reason. My game’s check lists them, so they stay visible.",
+  "t": "打印出你的应用所做的例外，每个都附上理由。我的游戏的检查会列出它们，让它们始终看得见。"
+ },
+ "1917f70b8d90": {
+  "en": "The app adds what only the app knows, in a file of its own called <code>data/app-stores.json</code>:",
+  "t": "只有应用才知道的内容，由应用写在自己的文件 <code>data/app-stores.json</code> 里："
+ },
+ "1b8fe1c94d5a": {
+  "en": "When Two Projects Need the Same Facts: Building a Copy That Can't Drift · Blog",
+  "t": "当两个项目需要同样的事实：做一份不会走样的副本 · 博客"
+ },
+ "1f96fc6e4667": {
+  "en": "Read a branch of the owner’s repository, to try a change in both projects before it is final.",
+  "t": "读取负责方仓库的某个分支，这样在改动定下来之前，就能在两个项目里试一试。"
+ },
+ "21c05f4a73f5": {
+  "en": "Step 1: Decide who owns the fact",
+  "t": "第 1 步：决定这个事实归谁"
+ },
+ "2fb8fefad1f4": {
+  "en": "<strong>It carries a fingerprint.</strong> <code>_hash</code> is calculated from the stores. If someone edits a line, it no longer matches.",
+  "t": "<strong>它带有指纹。</strong><code>_hash</code> 是根据门店数据算出来的。如果有人改了一行，它就对不上了。"
+ },
+ "313251240a76": {
+  "en": "Step 4: Tell your AI agents",
+  "t": "第 4 步：告诉你的 AI 智能体"
+ },
+ "39d1d4f67b3d": {
+  "en": "<strong>Option B: A shared package.</strong> You publish the facts as a package with version numbers. This is a good choice for many projects, or for facts that come with code. For one list, it is a lot of ceremony.",
+  "t": "<strong>方案 B：共用的包。</strong>你把事实发布成带版本号的包。如果项目很多，或者事实附带代码，这是个好选择。只为一份列表，就太兴师动众了。"
+ },
+ "3db2b6f0855e": {
+  "en": "The script settles the technical part. The harder part is the rule on top: “The game needs to obey the world lore always, if there is something discrepant we will need to fix on HusbandOutWorld.” When the two disagree, nobody has to discuss which one is right. The fix goes to the owner, and then the copy is made again.",
+  "t": "脚本解决了技术部分。更难的是在此之上的规则：“游戏必须始终服从世界设定，如果有不一致的地方，我们要在 HusbandOutWorld 上修正。”当两者不一致时，没有人需要讨论谁对谁错。修正交给负责方，然后重新生成副本。"
+ },
+ "3e42c960add8": {
+  "en": "Your website lists the opening hours of your stores. So does your ordering app. They are two projects in two repositories, and last month someone changed the hours in one of them. A customer drove to a closed store with a confirmation from your app in their hand.",
+  "t": "你的网站列出了各家门店的营业时间，你的订货应用也是。它们是两个仓库里的两个项目，而上个月有人改了其中一个的时间。一位顾客手里拿着你应用给出的确认信息，开车来到了一家关着门的店。"
+ },
+ "410efe8be3b4": {
+  "en": "Two copies of a fact aren’t the problem. Two owners are. Once everybody knows where a fact is changed, the copying is a small script, and the disagreement shows up in your build and not in front of a closed store.",
+  "t": "一个事实有两份副本并不是问题，有两个负责方才是。一旦人人都知道该在哪里修改某个事实，复制就只是一个小脚本，而不一致会出现在你的构建里，而不是关着门的店门口。"
+ },
+ "4bcd8e9bc3b5": {
+  "en": "How it works in my projects",
+  "t": "它在我的项目里是怎样运作的"
+ },
+ "4d35e57145e8": {
+  "en": "If your systems disagree about the same customers, products or prices, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you decide who owns what and connect them.",
+  "t": "如果你的几个系统在相同的客户、产品或价格上各说各话，<a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> 可以帮你决定什么归谁负责，并把它们连接起来。"
+ },
+ "5af42cff4895": {
+  "en": "Three details do most of the work:",
+  "t": "三个细节承担了大部分工作："
+ },
+ "602928a5ec4d": {
+  "en": "<strong>The copy says that it is a copy.</strong> The <code>_about</code> line is for the next person, or the next AI agent, who opens the file to change it.",
+  "t": "<strong>副本会说明自己是副本。</strong><code>_about</code> 那一行是写给下一个打开文件想要修改它的人，或者下一个 AI 智能体的。"
+ },
+ "722971af09b1": {
+  "en": "The second message is the more useful one. The copy itself was perfect, and the app would still have broken.",
+  "t": "第二条消息更有用。副本本身完全正确，但应用还是会坏掉。"
+ },
+ "727715e4b895": {
+  "en": "It refers to a store by its <code>id</code> and never repeats the city or the hours.",
+  "t": "它通过 <code>id</code> 来指代门店，从不重复城市或营业时间。"
+ },
+ "750fd66aa322": {
+  "en": "Save this in the app as <code>tools/pull-stores.mjs</code>. It needs Node 18 or newer.",
+  "t": "在应用里把它保存为 <code>tools/pull-stores.mjs</code>。它需要 Node 18 或更新版本。"
+ },
+ "78defbdfd279": {
+  "en": "Step 2: Write the copy script",
+  "t": "第 2 步：编写复制脚本"
+ },
+ "7de000e16cd7": {
+  "en": "<strong>Option C: A generated copy with a check.</strong> One repository owns the file. A script copies it into the other one, and a check in the build refuses copies that were edited by hand.",
+  "t": "<strong>方案 C：生成的副本加一项检查。</strong>由一个仓库拥有这个文件。脚本把它复制到另一个仓库，而构建中的检查会拒绝手动编辑过的副本。"
+ },
+ "81a69074c049": {
+  "en": "<strong>Private repositories need a key.</strong> The address in the script works for public ones. For a private one, use <code>--from</code> with a copy on the same computer.",
+  "t": "<strong>私有仓库需要密钥。</strong>脚本里的地址适用于公开仓库。对于私有仓库，请使用 <code>--from</code>，配合同一台电脑上的副本。"
+ },
+ "86339db9a48b": {
+  "en": "Run the script on a schedule and let it open a pull request when something changed.",
+  "t": "定时运行脚本，并在有变化时让它打开一个拉取请求。"
+ },
+ "89ede0e1ee9a": {
+  "en": "Pick one owner for each fact, copy it with a script, and let the build catch the rest.",
+  "t": "为每个事实选定一个负责方，用脚本复制它，其余的让构建来抓。"
+ },
+ "8a2f39ba24e4": {
+  "en": "Choose the project where the person who knows the answer already works. In this example, the website owns <code>data/stores.json</code>:",
+  "t": "选择知道答案的人本来就在其中工作的那个项目。在这个例子里，<code>data/stores.json</code> 归网站所有："
+ },
+ "a3aaef2489d1": {
+  "en": "<strong>Option A: Ask at run time.</strong> The app reads the hours from the website each time. They are always current, and the app stops working when the website does.",
+  "t": "<strong>方案 A：运行时去问。</strong>应用每次都从网站读取营业时间。时间总是最新的，而网站一停，应用也跟着停。"
+ },
+ "bc5c7748794a": {
+  "en": "Step 3: Check it in every build",
+  "t": "第 3 步：在每次构建中检查它"
+ },
+ "bcd9e7b89446": {
+  "en": "<strong>One store per line, sorted by <code>id</code>.</strong> A reviewer sees exactly which store changed.",
+  "t": "<strong>每家门店一行，按 <code>id</code> 排序。</strong>审查者能清楚看到是哪家门店变了。"
+ },
+ "c3f7f168bae0": {
+  "en": "Add two lines to your rules file: which project owns the facts, and that the copy is never edited by hand. An agent that is asked to fix the hours in the app will otherwise do exactly that.",
+  "t": "在你的规则文件里加两行：事实归哪个项目所有，以及副本绝不手动编辑。否则，被要求在应用里改正营业时间的智能体，就会真的那样去做。"
+ },
+ "cd3c2d5f581e": {
+  "en": "<strong>It doesn’t update by itself.</strong> The check proves that the copy is untouched, and it can’t tell that the website has moved on. Someone or something has to run the script again.",
+  "t": "<strong>它不会自行更新。</strong>检查能证明副本没有被动过，却无法得知网站已经往前走了。必须有人或某个任务再次运行脚本。"
+ },
+ "d3412e77ab40": {
+  "en": "My novel series has a public <a href=\"https://husbandoutworld.com/\">world lore</a>, and it says where every creature lives. My fishing game is in another repository, and it needs the same answers to decide where each fish bites. A game can’t read another repository while someone is playing, so <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/blob/main/tools/habitats.py\">a script</a> writes a copy into it.",
+  "t": "我的系列小说有一份公开的<a href=\"https://husbandoutworld.com/\">世界设定</a>，里面写着每种生物住在哪里。我的钓鱼游戏在另一个仓库里，它需要同样的答案来决定每种鱼在哪里咬钩。有人在玩的时候，游戏没法去读另一个仓库，所以由<a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/blob/main/tools/habitats.py\">一个脚本</a>把副本写进来。"
+ },
+ "db21708058dd": {
+  "en": "This article shows how to give each fact one owner, copy it to the other project with a script, and make the build fail when the copy is wrong.",
+  "t": "本文介绍如何让每个事实只有一个负责方，用脚本把它复制到另一个项目，并在副本有误时让构建失败。"
+ },
+ "fe075260cd53": {
+  "en": "And when the website renamed the store <code>fargo</code>, pulling the new list gave this:",
+  "t": "而当网站给门店 <code>fargo</code> 改了名，拉取新列表后得到："
+ }
+}

@@ -1,0 +1,158 @@
+{
+ "0f786e218e38": {
+  "en": "My own script does Option B. If the history matters to your business, do both. They answer different questions, and a second script is all it takes.",
+  "t": "Mon propre script fait l’option B. Si l’historique compte pour votre entreprise, faites les deux. Elles répondent à des questions différentes, et il suffit d’un second script."
+ },
+ "12604a71a732": {
+  "en": "It makes a folder with today’s date and one folder inside for each repository. Three details make it safe to rely on:",
+  "t": "Il crée un dossier à la date du jour, avec un dossier à l’intérieur pour chaque dépôt. Trois détails permettent de s’y fier :"
+ },
+ "15056480dbdc": {
+  "en": "Compare the number of repositories in the summary with last month’s. A missing one should be a decision.",
+  "t": "Comparez le nombre de dépôts du récapitulatif avec celui du mois dernier. S’il en manque un, ce doit être une décision."
+ },
+ "1764a4a750c7": {
+  "en": "In the test, the whole history came back. Try it with your most important project, build it, and only then call it a backup.",
+  "t": "Lors du test, tout l’historique est revenu. Essayez avec votre projet le plus important, compilez-le, et ce n’est qu’ensuite que vous pourrez parler de sauvegarde."
+ },
+ "2117bcd37451": {
+  "en": "<strong>Option C: Save the history.</strong> You get every version since the beginning, in a form that only Git can read.",
+  "t": "<strong>Option C : enregistrer l’historique.</strong> Vous obtenez toutes les versions depuis le début, sous une forme que seul Git peut lire."
+ },
+ "2b4b6447879a": {
+  "en": "Run both on a schedule. The page of the first script has the commands for Windows.",
+  "t": "Planifiez l’exécution des deux. La page du premier script contient les commandes pour Windows."
+ },
+ "2db492058457": {
+  "en": "When GitHub Holds Your Only Copy: Backing Up Every Repository",
+  "t": "Quand GitHub détient votre seule copie : sauvegarder tous vos dépôts"
+ },
+ "3d649534c06c": {
+  "en": "You can clone from the file as if it were a website:",
+  "t": "Vous pouvez cloner à partir du fichier comme s’il s’agissait d’un site web :"
+ },
+ "43e34cb71ac0": {
+  "en": "Git can put a whole repository into one file, called a bundle. This script makes one for each repository and checks it. Save it as <code>Save-RepoHistory.ps1</code>:",
+  "t": "Git peut mettre un dépôt entier dans un seul fichier, appelé bundle. Ce script en crée un pour chaque dépôt et le vérifie. Enregistrez-le sous <code>Save-RepoHistory.ps1</code> :"
+ },
+ "473c9b5a7eff": {
+  "en": "It uses your own Git sign-in, so private repositories work if you can clone them on that computer.",
+  "t": "Il utilise votre propre connexion Git, donc les dépôts privés fonctionnent si vous pouvez les cloner sur cet ordinateur."
+ },
+ "4a22d0bc6cb8": {
+  "en": "It covers public repositories only.",
+  "t": "Il ne couvre que les dépôts publics."
+ },
+ "5379af6c8a9c": {
+  "en": "Give your AI agents an account or a key that can’t delete repositories. The best backup is the one that you don’t need.",
+  "t": "Donnez à vos agents IA un compte ou une clé qui ne peut pas supprimer de dépôts. La meilleure sauvegarde est celle dont vous n’avez pas besoin."
+ },
+ "63929648f05f": {
+  "en": "The Github Backups folder on a home server in Windows Explorer: four full backups from November and December 2026, each in a folder named after its date, next to the script and its runner",
+  "t": "Le dossier Github Backups sur un serveur domestique dans l’Explorateur Windows : quatre sauvegardes complètes de novembre et décembre 2026, chacune dans un dossier nommé d’après sa date, à côté du script et de son lanceur"
+ },
+ "678bb6502c46": {
+  "en": "<strong>Bundles don’t include large files.</strong> Files stored with Git LFS are missing from Step 2. Step 1 covers them for public repositories.",
+  "t": "<strong>Les bundles n’incluent pas les fichiers volumineux.</strong> Les fichiers stockés avec Git LFS manquent à l’étape 2. L’étape 1 les couvre pour les dépôts publics."
+ },
+ "704e3d3e1f8c": {
+  "en": "These are the dated folders of the first script on my own server:",
+  "t": "Voici les dossiers datés du premier script sur mon propre serveur :"
+ },
+ "71ce2828fca2": {
+  "en": "In a test with two of my public repositories, it gave this, along with a line from Git that says that each file is okay:",
+  "t": "Lors d’un test avec deux de mes dépôts publics, il a donné ceci, avec en plus une ligne de Git indiquant que chaque fichier est correct :"
+ },
+ "7751afdce219": {
+  "en": "Write the addresses of your repositories in <code>repos.txt</code>, one on each line, and run it:",
+  "t": "Écrivez les adresses de vos dépôts dans <code>repos.txt</code>, une par ligne, et lancez-le :"
+ },
+ "7a10f1146ce8": {
+  "en": "It is tempting to keep one copy and update it every night. If someone deletes a branch by mistake, that copy faithfully deletes it too. Both scripts make a new folder for each day, so yesterday’s version is still there. Delete old folders by hand, or keep one for each month.",
+  "t": "Il est tentant de garder une seule copie et de la mettre à jour chaque nuit. Si quelqu’un supprime une branche par erreur, cette copie la supprime fidèlement aussi. Les deux scripts créent un nouveau dossier pour chaque jour, la version d’hier est donc toujours là. Supprimez les anciens dossiers à la main, ou gardez-en un par mois."
+ },
+ "7f1fc1923052": {
+  "en": "“It’s on GitHub” describes where your work is. It doesn’t say that you have a backup. An evening with two scripts gives you a copy that depends on nobody’s account, and a restore that you have seen with your own eyes.",
+  "t": "« C’est sur GitHub » décrit l’endroit où se trouve votre travail. Cela ne dit pas que vous avez une sauvegarde. Une soirée avec deux scripts vous donne une copie qui ne dépend du compte de personne, et une restauration que vous avez vue de vos propres yeux."
+ },
+ "80e6ff328667": {
+  "en": "You have thirty repositories on GitHub. Four of them are on your computer. The rest exist in one place, behind one account. If you lose that account, or an AI agent with too much access cleans up the wrong repository, you have no other copy to go back to.",
+  "t": "Vous avez trente dépôts sur GitHub. Quatre d’entre eux sont sur votre ordinateur. Les autres existent à un seul endroit, derrière un seul compte. Si vous perdez ce compte, ou si un agent IA doté de trop de droits fait le ménage dans le mauvais dépôt, vous n’avez aucune autre copie vers laquelle vous tourner."
+ },
+ "8e3432090bcd": {
+  "en": "Step 3: Restore one",
+  "t": "Étape 3 : en restaurer un"
+ },
+ "98a5dd4053f3": {
+  "en": "<strong>Secrets aren’t included.</strong> The keys that your GitHub Actions use can’t be read back from GitHub. Keep them in a password manager.",
+  "t": "<strong>Les secrets ne sont pas inclus.</strong> Les clés utilisées par vos GitHub Actions ne peuvent pas être relues depuis GitHub. Gardez-les dans un gestionnaire de mots de passe."
+ },
+ "a32bd1ade126": {
+  "en": "Step 1: Save the files",
+  "t": "Étape 1 : enregistrer les fichiers"
+ },
+ "a44a548b447f": {
+  "en": "Step 2: Save the history",
+  "t": "Étape 2 : enregistrer l’historique"
+ },
+ "a7b401ac3d4d": {
+  "en": "<strong>Issues, pull requests and settings aren’t in Git.</strong> The discussions about why something was built stay on GitHub. <a href=\"https://docs.github.com/en/repositories/archiving-a-github-repository/backing-up-a-repository\">GitHub’s page about backups</a> lists other ways to get some of it.",
+  "t": "<strong>Les issues, les pull requests et les paramètres ne sont pas dans Git.</strong> Les discussions sur les raisons d’un choix restent sur GitHub. <a href=\"https://docs.github.com/en/repositories/archiving-a-github-repository/backing-up-a-repository\">La page de GitHub sur les sauvegardes</a> liste d’autres moyens d’en récupérer une partie."
+ },
+ "ab6ca6f11840": {
+  "en": "<strong>It marks what is unfinished.</strong> While a repository is being copied, its folder has a file called <code>_BACKUP-INCOMPLETE.txt</code>. If the power goes out, you can see it, and the next run on that day does that repository again.",
+  "t": "<strong>Il signale ce qui n’est pas terminé.</strong> Pendant la copie d’un dépôt, son dossier contient un fichier appelé <code>_BACKUP-INCOMPLETE.txt</code>. En cas de coupure de courant, vous le voyez, et la prochaine exécution de la journée reprend ce dépôt."
+ },
+ "b5e06eb6a6f6": {
+  "en": "Step 4: Keep more than one date",
+  "t": "Étape 4 : garder plus d’une date"
+ },
+ "b93006240265": {
+  "en": "<strong>Option A: Trust GitHub.</strong> GitHub protects its own computers well. It can’t protect you from your own mistakes, from a stolen password or from a locked account.",
+  "t": "<strong>Option A : faire confiance à GitHub.</strong> GitHub protège bien ses propres ordinateurs. Il ne peut pas vous protéger de vos propres erreurs, d’un mot de passe volé ou d’un compte verrouillé."
+ },
+ "ce3b31cd67c0": {
+  "en": "Two PowerShell scripts that back up all your GitHub repositories: one saves plain files, the other saves the full history and checks it.",
+  "t": "Deux scripts PowerShell qui sauvegardent tous vos dépôts GitHub : l’un enregistre de simples fichiers, l’autre enregistre l’historique complet et le vérifie."
+ },
+ "cf90fff4098b": {
+  "en": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/PowerShell/Backup-GitHubRepos\">Backup-GitHubRepos</a> asks GitHub for the list of your repositories, so you never have to keep that list yourself. A project that you started yesterday is in tonight’s backup.",
+  "t": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/PowerShell/Backup-GitHubRepos\">Backup-GitHubRepos</a> demande à GitHub la liste de vos dépôts, vous n’avez donc jamais à tenir cette liste vous-même. Un projet que vous avez commencé hier est dans la sauvegarde de ce soir."
+ },
+ "cfb7a9302478": {
+  "en": "<strong>It writes a summary.</strong> <code>_backup-summary.csv</code> has a line for each repository, with its size and what went wrong.",
+  "t": "<strong>Il écrit un récapitulatif.</strong> <code>_backup-summary.csv</code> contient une ligne par dépôt, avec sa taille et ce qui a mal tourné."
+ },
+ "d97bb2baa861": {
+  "en": "This article shows how to back up all of your repositories to a disk of your own, in two forms: files that you can open, and history that you can restore.",
+  "t": "Cet article montre comment sauvegarder tous vos dépôts sur un disque à vous, sous deux formes : des fichiers que vous pouvez ouvrir et un historique que vous pouvez restaurer."
+ },
+ "da8cd25fc289": {
+  "en": "<strong>It is still one more copy in one place.</strong> Keep one outside your office too.",
+  "t": "<strong>Cela reste une copie de plus à un seul endroit.</strong> Gardez-en une hors de votre bureau aussi."
+ },
+ "e1a25df29f05": {
+  "en": "Keep plain files you can open and history you can restore, on a disk that you control.",
+  "t": "Gardez de simples fichiers que vous pouvez ouvrir et un historique que vous pouvez restaurer, sur un disque que vous contrôlez."
+ },
+ "e2188a50e4cd": {
+  "en": "<strong>Option B: Download the files.</strong> You get the newest version of each project as normal folders. Anyone can open them without Git. The history is gone.",
+  "t": "<strong>Option B : télécharger les fichiers.</strong> Vous obtenez la dernière version de chaque projet sous forme de dossiers normaux. N’importe qui peut les ouvrir sans Git. L’historique est perdu."
+ },
+ "e897a635b431": {
+  "en": "The first script runs on Windows, macOS and Linux. The second one was tested with PowerShell 7 on Linux.",
+  "t": "Le premier script fonctionne sous Windows, macOS et Linux. Le second a été testé avec PowerShell 7 sous Linux."
+ },
+ "eb417e2a6256": {
+  "en": "<strong>It includes large files.</strong> Files stored with Git LFS are easy to forget, because a normal download has only a small text file in their place. You need Git LFS installed for this.",
+  "t": "<strong>Il inclut les fichiers volumineux.</strong> Les fichiers stockés avec Git LFS s’oublient facilement, parce qu’un téléchargement normal ne contient qu’un petit fichier texte à leur place. Git LFS doit être installé pour cela."
+ },
+ "f7653ff1e1d8": {
+  "en": "If your company’s code lives in one account that one person controls, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you change that before it matters.",
+  "t": "Si le code de votre entreprise vit dans un seul compte contrôlé par une seule personne, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> peut vous aider à changer cela avant que cela ne devienne un problème."
+ },
+ "fb7d3a0dafc0": {
+  "en": "When GitHub Holds Your Only Copy: Backing Up Every Repository · Blog",
+  "t": "Quand GitHub détient votre seule copie : sauvegarder tous vos dépôts · Blog"
+ }
+}

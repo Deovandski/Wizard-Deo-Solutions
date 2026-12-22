@@ -1,0 +1,130 @@
+{
+ "060232091248": {
+  "en": "This is still uncommon. A recent <a href=\"https://arxiv.org/abs/2611.28763\">study of public GitHub content</a> found roughly one attack in every 3.3 million items. The same study found that they were aimed at the agents maintainers use for triage, review and builds. If you run one of those, you are the audience.",
+  "t": "ما زال هذا غير شائع. وجدت <a href=\"https://arxiv.org/abs/2611.28763\">دراسة حديثة لمحتوى GitHub العام</a> نحو هجوم واحد في كل 3.3 ملايين عنصر. ووجدت الدراسة نفسها أنها كانت موجهة إلى الوكلاء الذين يستخدمهم المشرفون على المشاريع في الفرز والمراجعة والبناء. فإذا كنت تشغّل واحدًا منها، فأنت الجمهور المستهدف."
+ },
+ "0974eea3b448": {
+  "en": "The fourth line is the one people forget. Without it, “please also update the deploy script” in a comment looks like any other request.",
+  "t": "السطر الرابع هو الذي ينساه الناس. فمن دونه، تبدو عبارة «يرجى أيضًا تحديث سكربت النشر» في تعليق كأي طلب آخر."
+ },
+ "1302ed9c9495": {
+  "en": "This compares the author with the owner of the repository. If an organization owns yours, replace <code>${{ github.repository_owner }}</code> with your own account name.",
+  "t": "يقارن هذا المؤلف بمالك المستودع. وإذا كانت منظمة تملك مستودعك، فاستبدل <code>${{ github.repository_owner }}</code> باسم حسابك أنت."
+ },
+ "16fed6f86f5f": {
+  "en": "Write them down, and keep them narrow. In my repositories, Dependabot may update the GitHub Actions in <code>.github/workflows/</code>. If it touches anything else, the rule applies to it too.",
+  "t": "دوّنها، وأبقِها ضيقة. في مستودعاتي، يجوز لـ Dependabot تحديث GitHub Actions في <code>.github/workflows/</code>. وإذا مس أي شيء آخر، فالقاعدة تنطبق عليه أيضًا."
+ },
+ "19c0bdb60a6f": {
+  "en": "An AI agent reads text and acts on it, and some of that text can come from people who want to misuse it. In August 2025, the security company Trail of Bits <a href=\"https://blog.trailofbits.com/2025/08/06/prompt-injection-engineering-for-attackers-exploiting-github-copilot/\">published a demonstration</a> in which hidden text in a GitHub issue led GitHub Copilot to put a backdoor into the pull request it wrote.",
+  "t": "يقرأ وكيل الذكاء الاصطناعي النص ويتصرف بناءً عليه، وقد يأتي بعض ذلك النص من أشخاص يريدون إساءة استخدامه. في أغسطس 2025، نشرت شركة الأمن Trail of Bits <a href=\"https://blog.trailofbits.com/2025/08/06/prompt-injection-engineering-for-attackers-exploiting-github-copilot/\">عرضًا توضيحيًا</a> أدى فيه نص مخفي في Issue على GitHub إلى أن يضع GitHub Copilot بابًا خلفيًا في طلب السحب الذي كتبه."
+ },
+ "276869c5651f": {
+  "en": "The rule below is the short version of the one at the top of my own repositories. It adds to the other two options and replaces neither.",
+  "t": "القاعدة أدناه هي النسخة القصيرة من القاعدة الموجودة في أعلى مستودعاتي أنا. وهي تضيف إلى الخيارين الآخرين ولا تحل محل أي منهما."
+ },
+ "2addd8c74e99": {
+  "en": "When a Stranger's Pull Request Talks to Your AI: Writing an Outside Contribution Rule · Blog",
+  "t": "عندما يتحدث طلب سحب من غريب إلى ذكائك الاصطناعي: كتابة قاعدة للمساهمات الخارجية · المدونة"
+ },
+ "2cbce5d5b28e": {
+  "en": "You could let the agent add the label, but a workflow does it even when no agent is running. The common way to do this used the <code>pull_request_target</code> trigger. Since December 2, 2026, <a href=\"https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo/\">GitHub blocks it by default</a> in affected public repositories, so split the job into two files.",
+  "t": "يمكنك أن تدع الوكيل يضيف الـ Label، لكن سير العمل يفعل ذلك حتى عندما لا يكون أي وكيل يعمل. كانت الطريقة الشائعة لذلك تستخدم المشغّل <code>pull_request_target</code>. ومنذ 2 ديسمبر 2026، <a href=\"https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo/\">يحظره GitHub افتراضيًا</a> في المستودعات العامة المتأثرة، لذا قسّم المهمة إلى ملفين."
+ },
+ "3d57e23f5e70": {
+  "en": "<strong>Look at the raw text.</strong> HTML comments are hidden on the GitHub page but visible to an agent. In the study above, some attacks worked against one small AI model, and none did once those comments were removed.",
+  "t": "<strong>انظر إلى النص الخام.</strong> تعليقات HTML مخفية في صفحة GitHub لكنها مرئية للوكيل. وفي الدراسة أعلاه، نجحت بعض الهجمات ضد نموذج ذكاء اصطناعي صغير واحد، ولم ينجح أي منها بعد إزالة تلك التعليقات."
+ },
+ "40925d20f0f2": {
+  "en": "Step 3: Add the label automatically",
+  "t": "الخطوة 3: أضف الـ Label تلقائيًا"
+ },
+ "4129bc5412db": {
+  "en": "<strong>Option A: Branch protection and required reviews.</strong> Turn these on. They stop a stranger’s code from reaching your main branch. They do nothing about an agent that checks the code out and runs it on your computer before any merge.",
+  "t": "<strong>الخيار أ: حماية الفروع والمراجعات الإلزامية.</strong> فعّلها. فهي تمنع شيفرة الغريب من الوصول إلى فرعك الرئيسي. لكنها لا تفعل شيئًا حيال وكيل يجلب الشيفرة ويشغّلها على حاسوبك قبل أي دمج."
+ },
+ "4d2639a38785": {
+  "en": "For a pull request from someone else, the log reads like this:",
+  "t": "لطلب سحب من شخص آخر، يكون السجل هكذا:"
+ },
+ "51f39f55b434": {
+  "en": "<strong>Option B: A sandbox.</strong> Running the agent in a container with few permissions limits the damage. It is the strongest protection of the three, and worth having. It does not tell the agent when to stop, or tell you that someone is waiting.",
+  "t": "<strong>الخيار ب: بيئة معزولة (sandbox).</strong> تشغيل الوكيل في حاوية بصلاحيات قليلة يحدّ من الضرر. وهو أقوى حماية بين الثلاث، ويستحق أن يكون لديك. لكنه لا يخبر الوكيل متى يتوقف، ولا يخبرك بأن أحدهم ينتظر."
+ },
+ "5aef74dad8d8": {
+  "en": "This article shows how to write a rule that stops your agent at that point, and how to add a label so you know someone is waiting for you.",
+  "t": "يوضح هذا المقال كيف تكتب قاعدة توقف وكيلك عند تلك النقطة، وكيف تضيف Label حتى تعرف أن أحدهم ينتظرك."
+ },
+ "5bf190e1cf6d": {
+  "en": "A short rule and a label that keep unknown code and hidden instructions away from your agent.",
+  "t": "قاعدة قصيرة وLabel يبقيان الشيفرة المجهولة والتعليمات المخفية بعيدة عن وكيلك."
+ },
+ "64a7201bfbb5": {
+  "en": "Option C: A written rule and a label",
+  "t": "الخيار ج: قاعدة مكتوبة وLabel"
+ },
+ "680a30a47c36": {
+  "en": "The protections you may already have",
+  "t": "وسائل الحماية التي قد تكون لديك بالفعل"
+ },
+ "68c392d12e10": {
+  "en": "Step 4: Decide on your exceptions",
+  "t": "الخطوة 4: قرر استثناءاتك"
+ },
+ "6a60183047f7": {
+  "en": "You keep a public repository and an AI agent helps you run it. It reads issues, reviews pull requests and runs the tests. One morning a stranger opens a helpful looking pull request. Your agent checks out the branch, installs its packages and runs it on your machine. Nobody asked you first.",
+  "t": "لديك مستودع عام ويساعدك وكيل ذكاء اصطناعي على إدارته. يقرأ الـ Issues، ويراجع طلبات السحب، ويشغّل الاختبارات. وذات صباح يفتح غريب طلب سحب يبدو مفيدًا. فيجلب وكيلك الفرع، ويثبّت حزمه، ويشغّله على جهازك. ولم يسألك أحد أولًا."
+ },
+ "6f0089b3a445": {
+  "en": "These files are a shorter version of the pair in my game’s repository. The script inside them was tested against a stand-in for GitHub, but the shorter files have not run on GitHub yet, so try them in a test repository first.",
+  "t": "هذان الملفان نسخة أقصر من الزوج الموجود في مستودع لعبتي. اختُبر السكربت الذي بداخلهما مع بديل عن GitHub، لكن الملفين الأقصر لم يعملا على GitHub بعد، لذا جرّبهما في مستودع اختبار أولًا."
+ },
+ "76ff2a4c8e80": {
+  "en": "Why this matters",
+  "t": "لماذا يهم هذا"
+ },
+ "834a6c0eb30c": {
+  "en": "A rule in a text file is an instruction to the agent. It is not a security boundary, and a clever enough attack may get past it. Keep the agent’s access tokens read-only where you can, keep passwords and keys away from the machine it runs on, and review the code yourself before you approve it.",
+  "t": "القاعدة في ملف نصي تعليمات للوكيل. وهي ليست حدًا أمنيًا، وقد يتجاوزها هجوم ذكي بما يكفي. أبقِ رموز وصول الوكيل للقراءة فقط حيث تستطيع، وأبقِ كلمات المرور والمفاتيح بعيدة عن الجهاز الذي يعمل عليه، وراجع الشيفرة بنفسك قبل أن توافق عليها."
+ },
+ "870865da88cb": {
+  "en": "Put it first in the file your agent reads at the start of its work, such as <code>CLAUDE.md</code> or <code>AGENTS.md</code>. Change <code>your-account</code> to your GitHub name.",
+  "t": "ضعها أولًا في الملف الذي يقرؤه وكيلك في بداية عمله، مثل <code>CLAUDE.md</code> أو <code>AGENTS.md</code>. غيّر <code>your-account</code> إلى اسمك على GitHub."
+ },
+ "8d5bdfc2d31e": {
+  "en": "Open source works because strangers can help, and this rule does not turn them away. It puts a person between their code and your machine, and for most projects a few lines of text and two small workflow files are enough to start.",
+  "t": "تنجح المصادر المفتوحة لأن الغرباء يستطيعون المساعدة، وهذه القاعدة لا تردّهم. بل تضع إنسانًا بين شيفرتهم وجهازك، ولمعظم المشاريع تكفي بضعة أسطر من النص وملفا سير عمل صغيران للبداية."
+ },
+ "8d6f6a2546e0": {
+  "en": "In your repository, open <strong>Issues</strong>, then <strong>Labels</strong>, and add <code>needs-owner-review</code>.",
+  "t": "في مستودعك، افتح <strong>Issues</strong>، ثم <strong>Labels</strong>، وأضف <code>needs-owner-review</code>."
+ },
+ "908a0769c10b": {
+  "en": "<strong>Hold back workflow runs.</strong> In your repository’s Actions settings, require approval before workflows run for outside contributors.",
+  "t": "<strong>أوقف تشغيلات سير العمل مؤقتًا.</strong> في إعدادات Actions الخاصة بمستودعك، اشترط الموافقة قبل تشغيل سير العمل للمساهمين الخارجيين."
+ },
+ "9b9644fa2695": {
+  "en": "The second file wakes up when the first one finishes. It runs from your main branch, asks GitHub who opened the pull request, and adds the label. It never downloads the stranger’s code. Save it as <code>.github/workflows/outside-pr-label.yml</code>:",
+  "t": "يستيقظ الملف الثاني عندما ينتهي الأول. يعمل من فرعك الرئيسي، ويسأل GitHub عمّن فتح طلب السحب، ويضيف الـ Label. ولا ينزّل شيفرة الغريب أبدًا. احفظه باسم <code>.github/workflows/outside-pr-label.yml</code>:"
+ },
+ "bca816c47383": {
+  "en": "Step 1: Write the rule",
+  "t": "الخطوة 1: اكتب القاعدة"
+ },
+ "c5861210c3a3": {
+  "en": "<strong>Label issues too.</strong> The same check works on the <code>issues</code> trigger.",
+  "t": "<strong>ضع Label على الـ Issues أيضًا.</strong> يعمل الفحص نفسه على المشغّل <code>issues</code>."
+ },
+ "dbfa433939a0": {
+  "en": "I packaged the rule and its scripts as a free skill: <a href=\"https://www.agensi.io/skills/outside-contribution-guard\">Outside Contribution Guard on Agensi</a>.",
+  "t": "جمعت القاعدة وسكربتاتها في مهارة (skill) مجانية: <a href=\"https://www.agensi.io/skills/outside-contribution-guard\">Outside Contribution Guard على Agensi</a>."
+ },
+ "e8b76cc8ff7b": {
+  "en": "Step 2: Create the label",
+  "t": "الخطوة 2: أنشئ الـ Label"
+ },
+ "f41cd0dddada": {
+  "en": "The first file runs on the pull request, has no permissions, and does nothing except finish. Save it as <code>.github/workflows/outside-pr.yml</code>:",
+  "t": "يعمل الملف الأول على طلب السحب، وليست له أي صلاحيات، ولا يفعل شيئًا سوى أن ينتهي. احفظه باسم <code>.github/workflows/outside-pr.yml</code>:"
+ }
+}

@@ -1,0 +1,126 @@
+{
+ "02637b72ea49": {
+  "en": "Step 3: Add a safety net",
+  "t": "चरण 3: एक सुरक्षा जाल जोड़ें"
+ },
+ "06efd238e46d": {
+  "en": "<strong>Lower the quality of the largest copies.</strong> On my website, going from quality 80 to 72 for 724 large copies saved another 53 MB.",
+  "t": "<strong>सबसे बड़ी कॉपियों की क्वालिटी घटाएँ।</strong> मेरी वेबसाइट पर 724 बड़ी कॉपियों की क्वालिटी 80 से 72 करने पर 53 MB और बचे।"
+ },
+ "1378be3bb7dc": {
+  "en": "Astro normally leaves an original out when only its small copies are used. In a test with Astro 7.4 and three photos of 8 MB, the original stayed in the build as soon as the code read the photo’s own address, called <code>src</code>:",
+  "t": "Astro आम तौर पर मूल फ़ोटो को बाहर छोड़ देता है जब सिर्फ़ उसकी छोटी कॉपियाँ इस्तेमाल होती हैं। Astro 7.4 और 8 MB की तीन फ़ोटो वाले टेस्ट में, जैसे ही कोड ने फ़ोटो का अपना पता पढ़ा, जिसे <code>src</code> कहते हैं, मूल फ़ोटो बिल्ड में रह गई:"
+ },
+ "1b1733479009": {
+  "en": "<strong>It can’t see names that are put together while the page runs.</strong> If a script builds <code>\"photo-\" + number + \".jpg\"</code>, that picture looks unused. This is why the dry run comes first.",
+  "t": "<strong>यह उन नामों को नहीं देख सकती जो पेज चलते समय जोड़कर बनते हैं।</strong> अगर कोई स्क्रिप्ट <code>\"photo-\" + number + \".jpg\"</code> बनाती है, तो वह तस्वीर बेकार लगती है। इसीलिए ड्राई रन पहले आता है।"
+ },
+ "234e9a2f1312": {
+  "en": "You add photos to your website for months and everything works. Then one day the deploy fails because the site is too big. That makes no sense to you, because your pages only show small copies of those photos, and they load quickly.",
+  "t": "आप महीनों तक अपनी वेबसाइट में फ़ोटो जोड़ते हैं और सब चलता रहता है। फिर एक दिन डिप्लॉय नाकाम हो जाता है क्योंकि साइट बहुत बड़ी है। यह आपको समझ नहीं आता, क्योंकि आपके पेज उन फ़ोटो की सिर्फ़ छोटी कॉपियाँ दिखाते हैं, और वे जल्दी लोड होती हैं।"
+ },
+ "2e4a8e6da9cb": {
+  "en": "If you see <code>.jpg</code> files of several megabytes next to small <code>.webp</code> files with the same name, you have this problem.",
+  "t": "अगर आपको कई मेगाबाइट की <code>.jpg</code> फ़ाइलें उसी नाम की छोटी <code>.webp</code> फ़ाइलों के बगल में दिखें, तो आपके साथ यही समस्या है।"
+ },
+ "33b8898dabd5": {
+  "en": "Option C: Leave out what no page uses",
+  "t": "विकल्प C: जो कोई पेज इस्तेमाल नहीं करता उसे बाहर रखें"
+ },
+ "34fb39e64f7d": {
+  "en": "<strong>It doesn’t make pages faster.</strong> Nobody was downloading those files. For speed, <a href=\"../set-a-page-weight-budget/\">set a page weight budget</a>.",
+  "t": "<strong>यह पेज तेज़ नहीं करती।</strong> वे फ़ाइलें कोई डाउनलोड नहीं कर रहा था। रफ़्तार के लिए <a href=\"../set-a-page-weight-budget/\">पेज के वज़न का बजट तय करें</a>।"
+ },
+ "35f4ee7a1a4c": {
+  "en": "Step 4: Fail before GitHub does",
+  "t": "चरण 4: GitHub से पहले खुद नाकाम हों"
+ },
+ "386c925f0f6c": {
+  "en": "After those originals were left out, the same website was 180 MB.",
+  "t": "उन मूल फ़ोटो को बाहर रखने के बाद वही वेबसाइट 180 MB की थी।"
+ },
+ "41c346143425": {
+  "en": "<strong>It doesn’t make your repository smaller.</strong> The originals are still in Git, and GitHub recommends keeping that under 1 GB too.",
+  "t": "<strong>यह आपकी रिपॉज़िटरी छोटी नहीं करती।</strong> मूल फ़ोटो अब भी Git में हैं, और GitHub उसे भी 1 GB से कम रखने की सलाह देता है।"
+ },
+ "492f9087af07": {
+  "en": "Step 2: Fix the cause",
+  "t": "चरण 2: कारण ठीक करें"
+ },
+ "532b205dd32e": {
+  "en": "For the test with three photos, it printed:",
+  "t": "तीन फ़ोटो वाले टेस्ट के लिए इसने यह छापा:"
+ },
+ "567c8013e648": {
+  "en": "<strong>Option A: Shrink the photos before you add them.</strong> This helps in any case, because it also keeps your repository small. It depends on everyone remembering to do it, and you lose the originals unless you keep them somewhere else.",
+  "t": "<strong>विकल्प A: जोड़ने से पहले फ़ोटो छोटी करें।</strong> यह हर हाल में मदद करता है, क्योंकि इससे आपकी रिपॉज़िटरी भी छोटी रहती है। यह इस पर निर्भर है कि सबको ऐसा करना याद रहे, और मूल फ़ोटो चली जाती हैं, जब तक आप उन्हें कहीं और न रखें।"
+ },
+ "5eb94b914698": {
+  "en": "Add a step that stops the build at 800 MB, so you have time to act. If your site is built into another folder, change <code>dist</code>:",
+  "t": "एक चरण जोड़ें जो बिल्ड को 800 MB पर रोक दे, ताकि आपके पास कुछ करने का समय हो। अगर आपकी साइट किसी दूसरे फ़ोल्डर में बिल्ड होती है, तो <code>dist</code> बदलें:"
+ },
+ "6bfbb7972b59": {
+  "en": "What happened to my website",
+  "t": "मेरी वेबसाइट के साथ क्या हुआ"
+ },
+ "71f295cb2a59": {
+  "en": "<strong>Look at what you copy for each language.</strong> If your site is translated, make sure that all the languages share one folder of pictures.",
+  "t": "<strong>देखें कि हर भाषा के लिए क्या कॉपी होता है।</strong> अगर आपकी साइट का अनुवाद है, तो पक्का करें कि सारी भाषाएँ तस्वीरों का एक ही फ़ोल्डर साझा करें।"
+ },
+ "74a91307b74e": {
+  "en": "It only deletes from the finished build. The photos in your source folder are not touched.",
+  "t": "यह सिर्फ़ तैयार बिल्ड से मिटाती है। आपके सोर्स फ़ोल्डर की फ़ोटो को नहीं छुआ जाता।"
+ },
+ "950a46a44816": {
+  "en": "One line like that in a shared gallery component adds every photo on the site. If you want a large version for a photo viewer, make one with <code>getImage</code> and a width of about 1800 instead of linking to the original.",
+  "t": "किसी साझा गैलरी कंपोनेंट में ऐसी एक पंक्ति साइट की हर फ़ोटो जोड़ देती है। अगर आपको फ़ोटो व्यूअर के लिए बड़ा रूप चाहिए, तो मूल का लिंक देने के बजाय <code>getImage</code> और लगभग 1800 की चौड़ाई से एक बनाएँ।"
+ },
+ "c1a1b8c83470": {
+  "en": "<strong>Option B: Move the pictures to another service.</strong> Storage services have room for far more than 1 GB. You also get another account, another bill, and another company that sees your visitors. For a site that really has gigabytes of pictures to show, this is the right answer.",
+  "t": "<strong>विकल्प B: तस्वीरें किसी दूसरी सेवा पर ले जाएँ।</strong> स्टोरेज सेवाओं में 1 GB से कहीं ज़्यादा जगह होती है। साथ में आपको एक और खाता, एक और बिल और एक और कंपनी मिलती है जो आपके विज़िटर को देखती है। जिस साइट के पास सचमुच दिखाने को कई गीगाबाइट तस्वीरें हैं, उसके लिए यही सही जवाब है।"
+ },
+ "c92010c1e4f5": {
+  "en": "When Your Website Is Too Big to Deploy: Finding the Photos Nobody Sees · Blog",
+  "t": "जब आपकी वेबसाइट डिप्लॉय करने के लिए बहुत बड़ी हो: वे फ़ोटो ढूँढना जो किसी को नहीं दिखतीं · ब्लॉग"
+ },
+ "cb12c4ade767": {
+  "en": "A build folder is easy to ignore, because everything on the pages looks fine. Open yours once and sort it by size. The largest files in it may be ones that no visitor has ever seen.",
+  "t": "बिल्ड फ़ोल्डर को अनदेखा करना आसान है, क्योंकि पेजों पर सब ठीक दिखता है। अपना फ़ोल्डर एक बार खोलें और उसे आकार के क्रम में लगाएँ। उसकी सबसे बड़ी फ़ाइलें शायद वे हों जिन्हें किसी विज़िटर ने कभी देखा ही नहीं।"
+ },
+ "cc8625653fd7": {
+  "en": "Step 1: Find out what is taking the space",
+  "t": "चरण 1: पता लगाएँ कि जगह क्या घेर रहा है"
+ },
+ "d39d3a305b7a": {
+  "en": "<strong>Check for missing pictures as well.</strong> <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Test-StaticSite\">Test-StaticSite</a> checks that every picture on every page exists, which is a good test to run right after you delete some.",
+  "t": "<strong>गायब तस्वीरें भी जाँचें।</strong> <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Test-StaticSite\">Test-StaticSite</a> जाँचती है कि हर पेज की हर तस्वीर मौजूद है, और कुछ तस्वीरें मिटाने के ठीक बाद चलाने के लिए यह अच्छा टेस्ट है।"
+ },
+ "dbde3927ab4a": {
+  "en": "When the list looks right, run it without <code>--dry-run</code> after every build. In <code>package.json</code>:",
+  "t": "जब सूची सही लगे, तो इसे हर बिल्ड के बाद <code>--dry-run</code> के बिना चलाएँ। <code>package.json</code> में:"
+ },
+ "e864f18e3c8b": {
+  "en": "Build the site and list the biggest files. For Astro, look in <code>dist/_astro</code>:",
+  "t": "साइट बिल्ड करें और सबसे बड़ी फ़ाइलों की सूची बनाएँ। Astro के लिए <code>dist/_astro</code> में देखें:"
+ },
+ "f10d4b911dd9": {
+  "en": "If your website has outgrown the place it lives in, <a href=\"https://www.wizarddeosolutions.com/\">get in touch</a>.",
+  "t": "अगर आपकी वेबसाइट अपनी मौजूदा जगह से बड़ी हो गई है, तो <a href=\"https://www.wizarddeosolutions.com/\">संपर्क करें</a>।"
+ },
+ "f2a377f0ad62": {
+  "en": "How a 1.25 GB website became 180 MB without removing a single photo from its pages.",
+  "t": "कैसे 1.25 GB की वेबसाइट 180 MB की हो गई, अपने पेजों से एक भी फ़ोटो हटाए बिना।"
+ },
+ "f3090c5dce30": {
+  "en": "This article shows how to find the pictures that are in your build and on none of your pages, how to remove them, and how to get a warning before it happens again.",
+  "t": "यह लेख दिखाता है कि वे तस्वीरें कैसे ढूँढें जो आपके बिल्ड में हैं पर किसी पेज पर नहीं, उन्हें कैसे हटाएँ, और दोबारा ऐसा होने से पहले चेतावनी कैसे पाएँ।"
+ },
+ "f93ae361228a": {
+  "en": "GitHub Pages has <a href=\"https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits\">a limit of 1 GB</a> for a published site. In November, <a href=\"https://deovandski.com/\">my personal website</a> reached 1.25 GB. It is built with Astro, which makes small copies of each photo for the pages. The full-size originals were in the build as well, some of them around 11 MB each, and no page used them.",
+  "t": "GitHub Pages में प्रकाशित साइट के लिए <a href=\"https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits\">1 GB की सीमा</a> है। नवंबर में <a href=\"https://deovandski.com/\">मेरी निजी वेबसाइट</a> 1.25 GB तक पहुँच गई। वह Astro से बनी है, जो पेजों के लिए हर फ़ोटो की छोटी कॉपियाँ बनाता है। पूरे आकार की मूल फ़ोटो भी बिल्ड में थीं, उनमें से कुछ लगभग 11 MB की, और कोई पेज उन्हें इस्तेमाल नहीं करता था।"
+ },
+ "fa4137a89c41": {
+  "en": "You won’t catch every case by reading code. <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Remove-UnusedBuildImages\">Remove-UnusedBuildImages</a> reads all the finished pages, scripts and styles, and lists each picture that none of them mention. It is a Python script with nothing to install. Start with a dry run:",
+  "t": "कोड पढ़कर आप हर मामला नहीं पकड़ पाएँगे। <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Remove-UnusedBuildImages\">Remove-UnusedBuildImages</a> सारे तैयार पेज, स्क्रिप्ट और स्टाइल पढ़ती है, और हर वह तस्वीर सूची में देती है जिसका उनमें से किसी में ज़िक्र नहीं। यह एक Python स्क्रिप्ट है जिसके लिए कुछ इंस्टॉल नहीं करना पड़ता। ड्राई रन से शुरू करें:"
+ }
+}

@@ -1,0 +1,218 @@
+{
+ "003dcda87fa7": {
+  "en": "0.8 MB",
+  "t": "0,8 MB"
+ },
+ "01f2bc4bf649": {
+  "en": "With NAudio",
+  "t": "Con NAudio"
+ },
+ "04340e783eb2": {
+  "en": "There is also a middle way. <a href=\"https://github.com/microsoft/CsWin32\">CsWin32</a> from Microsoft is a package that writes the declarations for you while the app builds. You list the names you need, and no extra library ships with your app.",
+  "t": "C’è anche una via di mezzo. <a href=\"https://github.com/microsoft/CsWin32\">CsWin32</a> di Microsoft è un pacchetto che scrive le dichiarazioni per te durante la build dell’app. Tu elenchi i nomi che ti servono, e con la tua app non viene distribuita alcuna libreria in più."
+ },
+ "0b11209991a2": {
+  "en": "The package is still there. Both classes implement the same small interface, and an environment variable switches back to the package if a module misbehaves. That makes it easy to find out whether the new code is at fault.",
+  "t": "Il pacchetto c’è ancora. Entrambe le classi implementano la stessa piccola interfaccia, e una variabile d’ambiente fa tornare al pacchetto se un modulo si comporta male. Così è facile scoprire se la colpa è del nuovo codice."
+ },
+ "0bc49393e3b0": {
+  "en": "The same app talks to its LED modules over a serial port. Microsoft’s <code>System.IO.Ports</code> package does that well, but for each open port it also <a href=\"https://github.com/dotnet/runtime/blob/main/src/libraries/System.IO.Ports/src/System/IO/Ports/SerialStream.Windows.cs\">starts a task</a> that waits for events the app never uses. The app now uses its own class of about 150 lines on top of the Windows functions.",
+  "t": "La stessa app parla con i suoi moduli LED attraverso una porta seriale. Il pacchetto <code>System.IO.Ports</code> di Microsoft lo fa bene, ma per ogni porta aperta <a href=\"https://github.com/dotnet/runtime/blob/main/src/libraries/System.IO.Ports/src/System/IO/Ports/SerialStream.Windows.cs\">avvia anche un’attività</a> che aspetta eventi che l’app non usa mai. Ora l’app usa una propria classe di circa 150 righe sopra le funzioni di Windows."
+ },
+ "0f1556407d4b": {
+  "en": "<strong>It has to run on more than Windows.</strong> These calls only work there.",
+  "t": "<strong>Deve girare anche fuori da Windows.</strong> Queste chiamate funzionano solo lì."
+ },
+ "1199572879c1": {
+  "en": "195.5 MB",
+  "t": "195,5 MB"
+ },
+ "187a8a106458": {
+  "en": "Direct calls",
+  "t": "Chiamate dirette"
+ },
+ "193963817e29": {
+  "en": "With the Windows SDK for .NET",
+  "t": "Con il Windows SDK per .NET"
+ },
+ "1c395ebdd5d8": {
+  "en": "<strong>Nobody will maintain the direct version.</strong> If nobody on the team can read it, the package is safer.",
+  "t": "<strong>Nessuno manterrà la versione diretta.</strong> Se nel team nessuno sa leggerla, il pacchetto è più sicuro."
+ },
+ "20b5378b3c73": {
+  "en": "Look for the Windows function behind the package. For the speaker volume it is <a href=\"https://learn.microsoft.com/en-us/windows/win32/coreaudio/core-audio-apis-in-windows-vista\">Core Audio</a>, and it takes three steps: get the list of devices, get the default speakers, read the volume.",
+  "t": "Cerca la funzione di Windows che sta dietro al pacchetto. Per il volume degli altoparlanti è <a href=\"https://learn.microsoft.com/en-us/windows/win32/coreaudio/core-audio-apis-in-windows-vista\">Core Audio</a>, e servono tre passaggi: ottenere l’elenco dei dispositivi, ottenere gli altoparlanti predefiniti, leggere il volume."
+ },
+ "27c7af56dd40": {
+  "en": "This article shows how to get that number from Windows itself, what it saves, what it costs, and when the package is still the better choice.",
+  "t": "Questo articolo mostra come ottenere quel numero da Windows stesso, che cosa fa risparmiare, che cosa costa e quando il pacchetto resta la scelta migliore."
+ },
+ "2d8fe5a6b86e": {
+  "en": "<strong>Option B: Turn on the Windows SDK for .NET.</strong> Changing the target from <code>net10.0-windows</code> to <code>net10.0-windows10.0.19041.0</code> gives C# access to the modern Windows API. It is Microsoft’s own code, and it covers a lot. It also adds a large file to an app that ships with .NET included.",
+  "t": "<strong>Opzione B: attiva il Windows SDK per .NET.</strong> Cambiare la destinazione da <code>net10.0-windows</code> a <code>net10.0-windows10.0.19041.0</code> dà a C# l’accesso all’API moderna di Windows. È codice di Microsoft e copre molto. Aggiunge però anche un file grande a un’app distribuita con .NET incluso."
+ },
+ "2da600bf9404": {
+  "en": "Version",
+  "t": "Versione"
+ },
+ "3b8838c618bc": {
+  "en": "139.5 MB",
+  "t": "139,5 MB"
+ },
+ "4a902d22a8db": {
+  "en": "Ask your assistant directly: “Which Windows API does this package call for this one feature?” Then check its answer on Microsoft Learn.",
+  "t": "Chiedi direttamente al tuo assistente: “Quale API di Windows chiama questo pacchetto per questa singola funzione?” Poi verifica la risposta su Microsoft Learn."
+ },
+ "5135f097cb33": {
+  "en": "<strong>A mistake would be dangerous.</strong> Never write your own encryption or sign-in.",
+  "t": "<strong>Un errore sarebbe pericoloso.</strong> Non scrivere mai da te la crittografia o l’accesso degli utenti."
+ },
+ "6099f77ad287": {
+  "en": "Step 1: Find the smallest API that answers the question",
+  "t": "Passo 1: trova la più piccola API che risponde alla domanda"
+ },
+ "611ce6c0c700": {
+  "en": "Step 3: Read the parts that can hurt you",
+  "t": "Passo 3: leggi le parti che possono farti male"
+ },
+ "638aa80d8a1a": {
+  "en": "Print it with one line:",
+  "t": "Stampalo con una riga:"
+ },
+ "649b241d6196": {
+  "en": "138.8 MB",
+  "t": "138,8 MB"
+ },
+ "6de4a896a176": {
+  "en": "When the package is the right choice",
+  "t": "Quando il pacchetto è la scelta giusta"
+ },
+ "70f5046400b6": {
+  "en": "This is a shorter version of the code in the app:",
+  "t": "Questa è una versione più breve del codice dell’app:"
+ },
+ "7b2f0c2b3582": {
+  "en": "<strong>Option A: Add the package.</strong> This is the fastest way, and somebody else has already found the strange cases. You take on the package, the packages it needs, their licenses and their updates.",
+  "t": "<strong>Opzione A: aggiungi il pacchetto.</strong> È il modo più veloce, e qualcun altro ha già trovato i casi strani. Ti prendi in carico il pacchetto, i pacchetti di cui ha bisogno, le loro licenze e i loro aggiornamenti."
+ },
+ "7d119473507e": {
+  "en": "56.7 MB",
+  "t": "56,7 MB"
+ },
+ "7fb5fb0f2d2b": {
+  "en": "<strong>It never reaches the user.</strong> The tests in the same repository use xUnit, and there is no reason to replace it.",
+  "t": "<strong>Non arriva mai all’utente.</strong> I test nello stesso repository usano xUnit, e non c’è motivo di sostituirlo."
+ },
+ "883f88f4547f": {
+  "en": "A package is a good answer to a big problem. For a small one, look at what it calls before you add it. Sometimes the answer is three functions that Windows already has, and you will understand your own app better for having called them.",
+  "t": "Un pacchetto è una buona risposta a un problema grande. Per uno piccolo, guarda che cosa chiama prima di aggiungerlo. A volte la risposta sono tre funzioni che Windows ha già, e dopo averle chiamate capirai meglio la tua app."
+ },
+ "89c97f66c100": {
+  "en": "Your app needs one number, the volume of the speakers. You ask an AI assistant, and it adds a package. The code is four lines long and it works. You now ship an audio library that can record, mix and convert sound, and you will follow its updates for as long as your app exists.",
+  "t": "Alla tua app serve un numero, il volume degli altoparlanti. Chiedi a un assistente IA, e lui aggiunge un pacchetto. Il codice è di quattro righe e funziona. Ora distribuisci una libreria audio che sa registrare, mixare e convertire suoni, e ne seguirai gli aggiornamenti per tutta la vita della tua app."
+ },
+ "8b876e9c82af": {
+  "en": "The table shows two things. The Windows SDK is a heavy way to make one call. The audio package is not heavy at all, so size is not the reason to remove it. The reason is that the app needed three calls, and a library is one more thing to trust, license and update.",
+  "t": "La tabella mostra due cose. Il Windows SDK è un modo pesante per fare una sola chiamata. Il pacchetto audio non è affatto pesante, quindi la dimensione non è il motivo per toglierlo. Il motivo è che all’app servivano tre chiamate, e una libreria è una cosa in più di cui fidarsi, da mettere in regola con la licenza e da aggiornare."
+ },
+ "8e48df2cf255": {
+  "en": "<strong>You release what you open.</strong> The <code>finally</code> block does that. This runs twice a second in the app, so a leak would add up.",
+  "t": "<strong>Rilasci ciò che apri.</strong> Se ne occupa il blocco <code>finally</code>. Nell’app questo gira due volte al secondo, quindi una perdita si accumulerebbe."
+ },
+ "8ec13e306b10": {
+  "en": "Step 5: Write the rule down",
+  "t": "Passo 5: scrivi la regola"
+ },
+ "8f01415c3de2": {
+  "en": "<strong>The order of the methods matters.</strong> Windows finds a method by its position in the interface and not by its name. That is why the code declares methods that it never calls. If you leave one out, the app calls the wrong function and may crash.",
+  "t": "<strong>L’ordine dei metodi conta.</strong> Windows trova un metodo in base alla sua posizione nell’interfaccia e non in base al nome. Per questo il codice dichiara metodi che non chiama mai. Se ne ometti uno, l’app chiama la funzione sbagliata e può andare in crash."
+ },
+ "9002d4353909": {
+  "en": "Option C: Call Windows directly",
+  "t": "Opzione C: chiama Windows direttamente"
+ },
+ "92b495ed8e32": {
+  "en": "Step 2: Write the call",
+  "t": "Passo 2: scrivi la chiamata"
+ },
+ "956118e53a09": {
+  "en": "Three calls to Windows can replace a library, as long as you know what you are taking on.",
+  "t": "Tre chiamate a Windows possono sostituire una libreria, purché tu sappia che cosa ti stai prendendo in carico."
+ },
+ "a060947322ba": {
+  "en": "AI assistants tend to reach for a package or a ready-made solution first. As I wrote <a href=\"https://community.frame.work/t/led-matrix-windows-app-white-rabbit/85889/11\">in the Framework forum</a>, you have to push them to talk to Windows or to the USB device directly.",
+  "t": "Gli assistenti IA tendono a ricorrere prima di tutto a un pacchetto o a una soluzione già pronta. Come ho scritto <a href=\"https://community.frame.work/t/led-matrix-windows-app-white-rabbit/85889/11\">nel forum di Framework</a>, devi spingerli a parlare direttamente con Windows o con il dispositivo USB."
+ },
+ "a2b145932abd": {
+  "en": "In December, a contributor named <a href=\"https://github.com/radivent\">radivent</a> added <a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager/pull/1\">battery and volume meters</a>. It is a good feature and I merged it. The volume came from NAudio, a well-known .NET audio library. Before the next release, <a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager/commit/c062ea8\">a follow-up change</a> kept the meters and replaced the library with three calls to Windows.",
+  "t": "A dicembre un collaboratore di nome <a href=\"https://github.com/radivent\">radivent</a> ha aggiunto <a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager/pull/1\">gli indicatori della batteria e del volume</a>. È una bella funzione e ne ho fatto il merge. Il volume veniva da NAudio, una nota libreria audio per .NET. Prima della release successiva, <a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager/commit/c062ea8\">una modifica di seguito</a> ha mantenuto gli indicatori e sostituito la libreria con tre chiamate a Windows."
+ },
+ "a4a1f0526f09": {
+  "en": "<strong>Compare notes with similar projects.</strong> In the same forum thread, Kingof_9x, who makes the White Rabbit app for the same modules, reported saving a few MB of memory by calling Windows directly instead of loading libraries for performance counters. Moving the app from Python to Rust saved far more, from 66 MB down to 4 MB, so a package is not always the biggest cost.",
+  "t": "<strong>Confrontati con progetti simili.</strong> Nello stesso thread del forum, Kingof_9x, che realizza l’app White Rabbit per gli stessi moduli, ha riferito di aver risparmiato qualche MB di memoria chiamando Windows direttamente invece di caricare librerie per i contatori delle prestazioni. Passare l’app da Python a Rust ha fatto risparmiare molto di più, da 66 MB a 4 MB, quindi un pacchetto non è sempre il costo maggiore."
+ },
+ "a7fe9b71c19c": {
+  "en": "If you skip this step, the next feature brings the next package. Add a rule like this to the file your assistant reads:",
+  "t": "Se salti questo passo, la prossima funzione porta il prossimo pacchetto. Aggiungi una regola come questa al file che il tuo assistente legge:"
+ },
+ "ad1cc91862ed": {
+  "en": "Step 4: Keep a way back",
+  "t": "Passo 4: tieniti una via di ritorno"
+ },
+ "af0c75de9648": {
+  "en": "A real example",
+  "t": "Un esempio reale"
+ },
+ "b08c04446324": {
+  "en": "Here is what each one adds to this app, published for Windows with .NET included:",
+  "t": "Ecco quanto aggiunge ognuna a questa app, pubblicata per Windows con .NET incluso:"
+ },
+ "b224f195091c": {
+  "en": "<strong>You handle the normal failures.</strong> A laptop may have no speakers, or be switching to headphones at that moment.",
+  "t": "<strong>Gestisci i guasti normali.</strong> Un portatile può non avere altoparlanti, o stare passando alle cuffie proprio in quel momento."
+ },
+ "b5ca46fbc51e": {
+  "en": "If you have a .NET app that has grown heavier than it should be, <a href=\"https://www.wizarddeosolutions.com/\">get in touch</a>.",
+  "t": "Se hai un’app .NET diventata più pesante di quanto dovrebbe, <a href=\"https://www.wizarddeosolutions.com/\">contattami</a>."
+ },
+ "b68734c25910": {
+  "en": "Added",
+  "t": "Aggiunte"
+ },
+ "b7152342a267": {
+  "en": "Size",
+  "t": "Dimensione"
+ },
+ "bb269663c269": {
+  "en": "<strong>Measure before and after.</strong> The app can write a file with its processor and memory use for each minute, which shows whether a change helped.",
+  "t": "<strong>Misura prima e dopo.</strong> L’app può scrivere un file con il proprio uso di processore e memoria minuto per minuto, che mostra se una modifica è servita."
+ },
+ "bf948a0de69d": {
+  "en": "<strong>You use most of it.</strong> An app that records, mixes or converts sound should use an audio library.",
+  "t": "<strong>Ne usi la maggior parte.</strong> Un’app che registra, mixa o converte suoni dovrebbe usare una libreria audio."
+ },
+ "c9b72f15853a": {
+  "en": "<strong>Look at what runs all the time first.</strong> A library used once a month matters less than one that runs every second.",
+  "t": "<strong>Guarda prima ciò che gira sempre.</strong> Una libreria usata una volta al mese conta meno di una che gira ogni secondo."
+ },
+ "de22b1dfe5b7": {
+  "en": "What was and wasn’t tested",
+  "t": "Che cosa è stato testato e che cosa no"
+ },
+ "e154f9293f5d": {
+  "en": "You can check what a project really brings in with one command:",
+  "t": "Puoi controllare che cosa porta davvero con sé un progetto con un solo comando:"
+ },
+ "e56f720c9306": {
+  "en": "The sizes come from publishing the app from its repository with the .NET 10 SDK. They measure files and not memory or battery use. The shorter sample compiles without warnings, but it has not been run on Windows. The full version is the one in the app.",
+  "t": "Le dimensioni vengono dalla pubblicazione dell’app dal suo repository con .NET 10 SDK. Misurano i file e non il consumo di memoria o di batteria. L’esempio più breve si compila senza avvisi, ma non è stato eseguito su Windows. La versione completa è quella dell’app."
+ },
+ "e821c72bec6c": {
+  "en": "I maintain an <a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager\">LED Matrix Manager</a> for the Framework Laptop 16. It sits in the Windows tray all day, so its requirements say that it should use almost no resources and have no third-party packages at run time.",
+  "t": "Mantengo un <a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager\">LED Matrix Manager</a> per il Framework Laptop 16. Sta nell’area di notifica di Windows tutto il giorno, quindi i suoi requisiti dicono che deve usare pochissime risorse e non avere pacchetti di terze parti in fase di esecuzione."
+ },
+ "f21452bb7c44": {
+  "en": "When a NuGet Package Does Too Much: Calling Windows Directly from C# · Blog",
+  "t": "Quando un pacchetto NuGet fa troppo: chiamare Windows direttamente da C# · Blog"
+ }
+}

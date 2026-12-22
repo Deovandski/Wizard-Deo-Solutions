@@ -1,0 +1,146 @@
+{
+ "095acd7ea3d2": {
+  "en": "Then fix the value and run it again:",
+  "t": "Lalu perbaiki nilainya dan jalankan lagi:"
+ },
+ "1124f9fd08e0": {
+  "en": "Option C: Let the build check it",
+  "t": "Opsi C: Biarkan build yang memeriksanya"
+ },
+ "14d7539a664e": {
+  "en": "Step 5: Break it on purpose",
+  "t": "Langkah 5: Langgar dengan sengaja"
+ },
+ "1d85ae8997af": {
+  "en": "The exception matters. Without one, somebody will switch the whole check off the first time a real exception comes up.",
+  "t": "Pengecualian itu penting. Tanpanya, seseorang akan mematikan seluruh pemeriksaan begitu pengecualian sungguhan pertama muncul."
+ },
+ "1ef8b454ca6f": {
+  "en": "<strong>Warn first.</strong> For an old project with hundreds of problems, print a warning at first, fix them in batches, and only then make it fail.",
+  "t": "<strong>Beri peringatan dulu.</strong> Untuk proyek lama dengan ratusan masalah, tampilkan peringatan dulu, perbaiki secara bertahap, dan baru setelah itu buat pemeriksaannya gagal."
+ },
+ "20f0b8334ded": {
+  "en": "You wrote the rules down. Your AI assistant reads them at the start of every task. Three weeks later you open your own website and find four different text sizes for the same kind of paragraph, because one rule out of two hundred was missed on a busy day.",
+  "t": "Anda sudah menuliskan aturannya. Asisten AI Anda membacanya di awal setiap tugas. Tiga minggu kemudian, Anda membuka situs web sendiri dan menemukan empat ukuran teks yang berbeda untuk jenis paragraf yang sama, karena satu aturan dari dua ratus terlewat pada hari yang sibuk."
+ },
+ "297ca3e16d52": {
+  "en": "In <code>package.json</code>, a script named <code>prebuild</code> runs by itself every time you run <code>npm run build</code>:",
+  "t": "Di <code>package.json</code>, skrip bernama <code>prebuild</code> berjalan dengan sendirinya setiap kali Anda menjalankan <code>npm run build</code>:"
+ },
+ "311bea620e1e": {
+  "en": "I still write rules down, because the reason behind a rule can’t be put in a script. For the few that keep getting broken, a small check does what a stronger sentence can’t. Every time you correct your AI for the same thing twice, ask whether the build could have done it.",
+  "t": "Saya tetap menuliskan aturan, karena alasan di balik sebuah aturan tidak bisa dimasukkan ke dalam skrip. Untuk segelintir aturan yang terus dilanggar, pemeriksaan kecil melakukan apa yang tidak bisa dilakukan kalimat yang lebih tegas. Setiap kali Anda mengoreksi AI untuk hal yang sama dua kali, tanyakan apakah build bisa melakukannya."
+ },
+ "3f5e1976959a": {
+  "en": "A build check is a small script that looks for the broken rule and stops with an error. It never gets tired, and it reads every file every time. It also tells the AI exactly what to fix, so the AI usually repairs its own mistake before you see it.",
+  "t": "Pemeriksaan build adalah skrip kecil yang mencari pelanggaran aturan dan berhenti dengan galat. Skrip ini tidak pernah lelah, dan membaca setiap file setiap kali. Skrip juga memberi tahu AI persis apa yang harus diperbaiki, sehingga AI biasanya memperbaiki kesalahannya sendiri sebelum Anda melihatnya."
+ },
+ "4be24916edfb": {
+  "en": "When Your AI Ignores the Rules: Backing CLAUDE.md with Build Checks · Blog",
+  "t": "Saat AI Anda Mengabaikan Aturan: Memperkuat CLAUDE.md dengan Pemeriksaan Build · Blog"
+ },
+ "4f4c88458f94": {
+  "en": "This is a simpler version of the script on my site, which only looks at certain kinds of text. Save it as <code>scripts/check-text-sizes.mjs</code>. It needs Node.js 20 or later and nothing else.",
+  "t": "Ini versi yang lebih sederhana dari skrip di situs saya, yang hanya melihat jenis teks tertentu. Simpan sebagai <code>scripts/check-text-sizes.mjs</code>. Skrip ini membutuhkan Node.js 20 atau yang lebih baru, dan tidak butuh yang lain."
+ },
+ "596089e0bab2": {
+  "en": "A rule in a document is a request. A failed build is a rule.",
+  "t": "Aturan di dalam dokumen adalah permintaan. Build yang gagal adalah aturan."
+ },
+ "5ab74f20df8b": {
+  "en": "Step 4: Run it before every build",
+  "t": "Langkah 4: Jalankan sebelum setiap build"
+ },
+ "64e2b9281b9f": {
+  "en": "<strong>Option B: Review every change by hand.</strong> You should review what matters. A person reading their tenth change of the day will not notice that a font size is 19 pixels instead of 17, and that is a poor use of the person anyway.",
+  "t": "<strong>Opsi B: Tinjau setiap perubahan secara manual.</strong> Anda memang harus meninjau yang penting. Orang yang membaca perubahan kesepuluhnya hari itu tidak akan menyadari bahwa ukuran font-nya 19 piksel, bukan 17, dan lagi pula itu pemborosan tenaga manusia."
+ },
+ "6c33d8c42a53": {
+  "en": "<strong>Remove checks too.</strong> If a check only ever finds false alarms, delete it. People and agents both learn to ignore noise.",
+  "t": "<strong>Hapus juga pemeriksaan.</strong> Kalau sebuah pemeriksaan hanya pernah menemukan alarm palsu, hapus saja. Manusia dan agen sama-sama belajar mengabaikan kebisingan."
+ },
+ "799038130d35": {
+  "en": "Not every rule can be checked. “Write clearly” can’t. These can:",
+  "t": "Tidak semua aturan bisa diperiksa. “Tulislah dengan jelas” tidak bisa. Yang berikut ini bisa:"
+ },
+ "838bb9030431": {
+  "en": "Step 3: Write the check",
+  "t": "Langkah 3: Tulis pemeriksaannya"
+ },
+ "8623a6eee559": {
+  "en": "When Your AI Ignores the Rules: Backing CLAUDE.md with Build Checks",
+  "t": "Saat AI Anda Mengabaikan Aturan: Memperkuat CLAUDE.md dengan Pemeriksaan Build"
+ },
+ "875f3843f75d": {
+  "en": "This article shows how to turn a written rule into a check that stops the build. The examples come from <a href=\"https://github.com/Deovandski/Deovandski\">deovandski.com</a>, my personal website, where Claude does most of the coding.",
+  "t": "Artikel ini menunjukkan cara mengubah aturan tertulis menjadi pemeriksaan yang menghentikan build. Contohnya berasal dari <a href=\"https://github.com/Deovandski/Deovandski\">deovandski.com</a>, situs web pribadi saya, tempat Claude mengerjakan sebagian besar kodenya."
+ },
+ "88788bec06d6": {
+  "en": "Two places that must agree, such as a link that must have a link back.",
+  "t": "Dua tempat yang harus selaras, seperti tautan yang harus punya tautan balik."
+ },
+ "957069fa7a4c": {
+  "en": "AI coding agents miss written rules. See how to pick the rules worth enforcing, turn one into a small script, and stop the build when it is broken.",
+  "t": "Agen AI yang menulis kode kadang melewatkan aturan tertulis. Lihat cara memilih aturan yang layak ditegakkan, mengubah satu di antaranya menjadi skrip kecil, dan menghentikan build saat aturan itu dilanggar."
+ },
+ "9fe001181cab": {
+  "en": "Start with a rule that has already been broken once. On my site, the opening text of one page came out bigger than the same text on the others. I asked for a rule to stop that from happening again. The rule and its check went in together.",
+  "t": "Mulailah dengan aturan yang sudah pernah dilanggar sekali. Di situs saya, teks pembuka satu halaman tampil lebih besar daripada teks yang sama di halaman lain. Saya meminta aturan agar hal itu tidak terjadi lagi. Aturan dan pemeriksaannya masuk bersamaan."
+ },
+ "a6ba53243b28": {
+  "en": "If you have a project whose rules exist only in your head, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you write them down and enforce the ones that matter.",
+  "t": "Kalau Anda punya proyek yang aturannya hanya ada di kepala Anda, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> dapat membantu Anda menuliskannya dan menegakkan yang penting."
+ },
+ "b02130239963": {
+  "en": "Something that must exist, such as a description on every page.",
+  "t": "Sesuatu yang harus ada, seperti deskripsi di setiap halaman."
+ },
+ "b4261de9630c": {
+  "en": "Keep the written rule short, and name the script that checks it:",
+  "t": "Buat aturan tertulisnya tetap singkat, dan sebutkan skrip yang memeriksanya:"
+ },
+ "ba20c9cf0168": {
+  "en": "Three things make a check useful: it names the file and line, it says what to do instead, and it points to the written rule. An AI agent that reads this message has everything it needs to fix the problem.",
+  "t": "Tiga hal membuat pemeriksaan berguna: menyebutkan file dan barisnya, memberi tahu apa yang harus dilakukan, dan menunjuk ke aturan tertulisnya. Agen AI yang membaca pesan ini punya semua yang dibutuhkan untuk memperbaiki masalahnya."
+ },
+ "bf850787ee66": {
+  "en": "If your site is built by GitHub Actions, it now runs there too, because the workflow uses the same command.",
+  "t": "Kalau situs Anda di-build oleh GitHub Actions, skrip itu sekarang berjalan di sana juga, karena alur kerjanya memakai perintah yang sama."
+ },
+ "c54db224544e": {
+  "en": "Step 1: Pick the right rules",
+  "t": "Langkah 1: Pilih aturan yang tepat"
+ },
+ "cdf924eac2a6": {
+  "en": "<strong>Run it sooner.</strong> Many coding agents can run a script right after they edit a file, so the mistake is caught within seconds.",
+  "t": "<strong>Jalankan lebih awal.</strong> Banyak agen penulis kode bisa menjalankan skrip tepat setelah mengedit file, sehingga kesalahannya tertangkap dalam hitungan detik."
+ },
+ "d65003b08890": {
+  "en": "<strong>Option A: Write the rule more firmly.</strong> Capital letters and “never” help a little. They also make the file longer, and a longer file gives every other rule less attention.",
+  "t": "<strong>Opsi A: Tulis aturannya lebih tegas.</strong> Huruf kapital dan kata “jangan pernah” sedikit membantu. Itu juga membuat filenya lebih panjang, dan file yang lebih panjang mengurangi perhatian untuk setiap aturan lainnya."
+ },
+ "d9704ccd12fd": {
+  "en": "A second example",
+  "t": "Contoh kedua"
+ },
+ "e8cb5aace488": {
+  "en": "Step 2: Write the rule in one place",
+  "t": "Langkah 2: Tulis aturan di satu tempat"
+ },
+ "f15cb90ef793": {
+  "en": "A value that must come from a fixed list, such as a text size or a colour.",
+  "t": "Nilai yang harus berasal dari daftar tetap, seperti ukuran teks atau warna."
+ },
+ "f71f30a9e7a1": {
+  "en": "Something that must never appear, such as a password or a direct download link.",
+  "t": "Sesuatu yang tidak boleh muncul, seperti kata sandi atau tautan unduhan langsung."
+ },
+ "f8992282b9fc": {
+  "en": "A check that has never failed may not work at all. Add a bad value, run the build, and read the message:",
+  "t": "Pemeriksaan yang belum pernah gagal mungkin sama sekali tidak bekerja. Tambahkan nilai yang salah, jalankan build, dan baca pesannya:"
+ },
+ "ff1c540d77dd": {
+  "en": "My site has many tabs that link to each other, and I wanted every link to go both ways. As a written rule, that is easy to forget, because the missing half is on a page you are not looking at. The build now reads the list of links and stops when one has no link back. When the AI adds one side, the build asks for the other.",
+  "t": "Situs saya punya banyak tab yang saling bertaut, dan saya ingin setiap tautan berlaku dua arah. Sebagai aturan tertulis, itu mudah terlupakan, karena separuh yang hilang ada di halaman yang tidak sedang Anda lihat. Sekarang build membaca daftar tautan dan berhenti kalau ada yang tidak punya tautan balik. Saat AI menambahkan satu sisi, build meminta sisi yang lain."
+ }
+}

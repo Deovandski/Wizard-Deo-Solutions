@@ -1,0 +1,138 @@
+{
+ "0792d9c09c53": {
+  "en": "Add <code>node tools/pull-stores.mjs --check</code> to your CI. It doesn’t use the network, so your build doesn’t depend on the other project being reachable. In a test, changing an opening time by hand gave this:",
+  "t": "CI に <code>node tools/pull-stores.mjs --check</code> を加えます。ネットワークを使わないので、もう一方のプロジェクトに接続できるかどうかにビルドが左右されません。テストで開店時間を手で変えると、次のようになりました。"
+ },
+ "0b0273a971d2": {
+  "en": "<strong>The fingerprint isn’t a lock.</strong> Anyone can calculate a new one. It catches accidents, and it won’t stop a person who wants to get around it.",
+  "t": "<strong>フィンガープリントは鍵ではありません。</strong>新しいものは誰でも計算できます。事故は見つけますが、すり抜けようとする人は止められません。"
+ },
+ "119f488d14ae": {
+  "en": "Print the exceptions that your app makes, each with its reason. My game’s check lists them, so they stay visible.",
+  "t": "アプリが設けている例外を、それぞれの理由とともに表示します。私のゲームのチェックはそれらを一覧にするので、いつも目に見えます。"
+ },
+ "1917f70b8d90": {
+  "en": "The app adds what only the app knows, in a file of its own called <code>data/app-stores.json</code>:",
+  "t": "アプリは、アプリだけが知っていることを、<code>data/app-stores.json</code> という自分のファイルに加えます。"
+ },
+ "1b8fe1c94d5a": {
+  "en": "When Two Projects Need the Same Facts: Building a Copy That Can't Drift · Blog",
+  "t": "2 つのプロジェクトに同じ事実が必要なとき：ずれないコピーを作る · ブログ"
+ },
+ "1f96fc6e4667": {
+  "en": "Read a branch of the owner’s repository, to try a change in both projects before it is final.",
+  "t": "持ち主のリポジトリのブランチを読み込み、確定する前に両方のプロジェクトで変更を試します。"
+ },
+ "21c05f4a73f5": {
+  "en": "Step 1: Decide who owns the fact",
+  "t": "ステップ 1：事実の持ち主を決める"
+ },
+ "2fb8fefad1f4": {
+  "en": "<strong>It carries a fingerprint.</strong> <code>_hash</code> is calculated from the stores. If someone edits a line, it no longer matches.",
+  "t": "<strong>フィンガープリントが付いています。</strong><code>_hash</code> は店舗のデータから計算されます。誰かが 1 行でも編集すると、一致しなくなります。"
+ },
+ "313251240a76": {
+  "en": "Step 4: Tell your AI agents",
+  "t": "ステップ 4：AI エージェントに伝える"
+ },
+ "39d1d4f67b3d": {
+  "en": "<strong>Option B: A shared package.</strong> You publish the facts as a package with version numbers. This is a good choice for many projects, or for facts that come with code. For one list, it is a lot of ceremony.",
+  "t": "<strong>選択肢 B：共有パッケージ。</strong>事実を、バージョン番号付きのパッケージとして公開します。プロジェクトが多い場合や、コードを伴う事実には良い選択です。一覧 1 つのためには大がかりすぎます。"
+ },
+ "3db2b6f0855e": {
+  "en": "The script settles the technical part. The harder part is the rule on top: “The game needs to obey the world lore always, if there is something discrepant we will need to fix on HusbandOutWorld.” When the two disagree, nobody has to discuss which one is right. The fix goes to the owner, and then the copy is made again.",
+  "t": "技術的な部分はスクリプトが解決します。難しいのは、その上にあるルールです。「ゲームは常に世界設定に従わなければならない。食い違いがあれば、HusbandOutWorld のほうを直す。」2 つが食い違っても、どちらが正しいかを議論する必要はありません。持ち主のほうを直し、それからもう一度コピーを作ります。"
+ },
+ "3e42c960add8": {
+  "en": "Your website lists the opening hours of your stores. So does your ordering app. They are two projects in two repositories, and last month someone changed the hours in one of them. A customer drove to a closed store with a confirmation from your app in their hand.",
+  "t": "ウェブサイトには店舗の営業時間が載っています。注文アプリにも載っています。2 つのリポジトリにある 2 つのプロジェクトで、先月、誰かが片方だけ営業時間を変えました。あるお客さんは、アプリの確認画面を手に、閉まっている店まで車で来ました。"
+ },
+ "410efe8be3b4": {
+  "en": "Two copies of a fact aren’t the problem. Two owners are. Once everybody knows where a fact is changed, the copying is a small script, and the disagreement shows up in your build and not in front of a closed store.",
+  "t": "事実のコピーが 2 つあることは問題ではありません。持ち主が 2 人いることが問題なのです。事実をどこで変えるのかを全員が知っていれば、コピーは小さなスクリプトで済み、食い違いは閉まった店の前ではなくビルドで見つかります。"
+ },
+ "4bcd8e9bc3b5": {
+  "en": "How it works in my projects",
+  "t": "私のプロジェクトでの仕組み"
+ },
+ "4d35e57145e8": {
+  "en": "If your systems disagree about the same customers, products or prices, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you decide who owns what and connect them.",
+  "t": "同じ顧客、製品、価格について、システム同士が食い違っているなら、何の持ち主がどれかを決めてつなぐお手伝いを <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> がします。"
+ },
+ "5af42cff4895": {
+  "en": "Three details do most of the work:",
+  "t": "仕事のほとんどは、次の 3 つの工夫がしています。"
+ },
+ "602928a5ec4d": {
+  "en": "<strong>The copy says that it is a copy.</strong> The <code>_about</code> line is for the next person, or the next AI agent, who opens the file to change it.",
+  "t": "<strong>コピーには、コピーだと書いてあります。</strong><code>_about</code> の行は、変更しようとファイルを開く次の人、または次の AI エージェントのためのものです。"
+ },
+ "722971af09b1": {
+  "en": "The second message is the more useful one. The copy itself was perfect, and the app would still have broken.",
+  "t": "役に立つのは 2 つ目のメッセージのほうです。コピー自体は完璧で、それでもアプリは壊れていたはずです。"
+ },
+ "727715e4b895": {
+  "en": "It refers to a store by its <code>id</code> and never repeats the city or the hours.",
+  "t": "店舗は <code>id</code> で参照し、市や営業時間を繰り返すことはありません。"
+ },
+ "750fd66aa322": {
+  "en": "Save this in the app as <code>tools/pull-stores.mjs</code>. It needs Node 18 or newer.",
+  "t": "これを、アプリ側に <code>tools/pull-stores.mjs</code> という名前で保存します。Node 18 以降が必要です。"
+ },
+ "78defbdfd279": {
+  "en": "Step 2: Write the copy script",
+  "t": "ステップ 2：コピーするスクリプトを書く"
+ },
+ "7de000e16cd7": {
+  "en": "<strong>Option C: A generated copy with a check.</strong> One repository owns the file. A script copies it into the other one, and a check in the build refuses copies that were edited by hand.",
+  "t": "<strong>選択肢 C：チェック付きの生成されたコピー。</strong>1 つのリポジトリがファイルの持ち主になります。スクリプトがそれをもう一方にコピーし、ビルドのチェックが、手で編集されたコピーを拒否します。"
+ },
+ "81a69074c049": {
+  "en": "<strong>Private repositories need a key.</strong> The address in the script works for public ones. For a private one, use <code>--from</code> with a copy on the same computer.",
+  "t": "<strong>非公開リポジトリにはキーが必要です。</strong>スクリプトのアドレスは、公開リポジトリで使えるものです。非公開のものには、同じコンピューターにあるコピーを指定して <code>--from</code> を使ってください。"
+ },
+ "86339db9a48b": {
+  "en": "Run the script on a schedule and let it open a pull request when something changed.",
+  "t": "スクリプトをスケジュールで実行し、何か変わったらプルリクエストを開かせます。"
+ },
+ "89ede0e1ee9a": {
+  "en": "Pick one owner for each fact, copy it with a script, and let the build catch the rest.",
+  "t": "事実ごとに持ち主を 1 つ決め、スクリプトでコピーし、残りはビルドに見つけさせましょう。"
+ },
+ "8a2f39ba24e4": {
+  "en": "Choose the project where the person who knows the answer already works. In this example, the website owns <code>data/stores.json</code>:",
+  "t": "答えを知っている人がすでに働いているプロジェクトを選びます。この例では、ウェブサイトが <code>data/stores.json</code> の持ち主です。"
+ },
+ "a3aaef2489d1": {
+  "en": "<strong>Option A: Ask at run time.</strong> The app reads the hours from the website each time. They are always current, and the app stops working when the website does.",
+  "t": "<strong>選択肢 A：実行時に問い合わせる。</strong>アプリは毎回、ウェブサイトから営業時間を読みます。いつも最新ですが、ウェブサイトが止まるとアプリも止まります。"
+ },
+ "bc5c7748794a": {
+  "en": "Step 3: Check it in every build",
+  "t": "ステップ 3：毎回のビルドでチェックする"
+ },
+ "bcd9e7b89446": {
+  "en": "<strong>One store per line, sorted by <code>id</code>.</strong> A reviewer sees exactly which store changed.",
+  "t": "<strong>1 行に 1 店舗、<code>id</code> 順に並んでいます。</strong>レビューする人には、どの店舗が変わったかが正確に見えます。"
+ },
+ "c3f7f168bae0": {
+  "en": "Add two lines to your rules file: which project owns the facts, and that the copy is never edited by hand. An agent that is asked to fix the hours in the app will otherwise do exactly that.",
+  "t": "ルールのファイルに 2 行加えます。どのプロジェクトが事実の持ち主か、そしてコピーは決して手で編集しないことです。そうしないと、アプリの営業時間を直すよう頼まれたエージェントは、まさにそれをしてしまいます。"
+ },
+ "cd3c2d5f581e": {
+  "en": "<strong>It doesn’t update by itself.</strong> The check proves that the copy is untouched, and it can’t tell that the website has moved on. Someone or something has to run the script again.",
+  "t": "<strong>自動では更新されません。</strong>チェックは、コピーに手が加えられていないことを証明しますが、ウェブサイトが先に進んだことはわかりません。誰か、または何かが、もう一度スクリプトを実行しなければなりません。"
+ },
+ "d3412e77ab40": {
+  "en": "My novel series has a public <a href=\"https://husbandoutworld.com/\">world lore</a>, and it says where every creature lives. My fishing game is in another repository, and it needs the same answers to decide where each fish bites. A game can’t read another repository while someone is playing, so <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/blob/main/tools/habitats.py\">a script</a> writes a copy into it.",
+  "t": "私の小説シリーズには、公開された<a href=\"https://husbandoutworld.com/\">世界設定</a>があり、すべての生き物がどこに住んでいるかが書かれています。私の釣りゲームは別のリポジトリにあり、どの魚がどこで釣れるかを決めるために同じ答えを必要とします。誰かが遊んでいる間にゲームが別のリポジトリを読むことはできないので、<a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/blob/main/tools/habitats.py\">スクリプト</a>がコピーを書き込みます。"
+ },
+ "db21708058dd": {
+  "en": "This article shows how to give each fact one owner, copy it to the other project with a script, and make the build fail when the copy is wrong.",
+  "t": "この記事では、事実ごとに持ち主を 1 つ決め、スクリプトでもう一方のプロジェクトにコピーし、コピーが間違っていたらビルドを失敗させる方法を紹介します。"
+ },
+ "fe075260cd53": {
+  "en": "And when the website renamed the store <code>fargo</code>, pulling the new list gave this:",
+  "t": "また、ウェブサイトが店舗 <code>fargo</code> の名前を変えたとき、新しい一覧を取り込むと次のようになりました。"
+ }
+}

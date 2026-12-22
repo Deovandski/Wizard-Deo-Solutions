@@ -1,0 +1,130 @@
+{
+ "060232091248": {
+  "en": "This is still uncommon. A recent <a href=\"https://arxiv.org/abs/2611.28763\">study of public GitHub content</a> found roughly one attack in every 3.3 million items. The same study found that they were aimed at the agents maintainers use for triage, review and builds. If you run one of those, you are the audience.",
+  "t": "เรื่องนี้ยังพบไม่บ่อย <a href=\"https://arxiv.org/abs/2611.28763\">งานวิจัยเนื้อหาสาธารณะบน GitHub</a> เมื่อไม่นานมานี้พบการโจมตีประมาณหนึ่งครั้งในทุก 3.3 ล้านรายการ งานวิจัยเดียวกันพบว่ามันมุ่งเป้าไปที่เอเจนต์ที่ผู้ดูแลโปรเจกต์ใช้คัดแยก ตรวจทาน และ build ถ้าคุณรันเอเจนต์แบบนั้น คุณคือกลุ่มเป้าหมาย"
+ },
+ "0974eea3b448": {
+  "en": "The fourth line is the one people forget. Without it, “please also update the deploy script” in a comment looks like any other request.",
+  "t": "บรรทัดที่สี่คือบรรทัดที่คนลืม ถ้าไม่มีมัน “ช่วยอัปเดตสคริปต์ deploy ด้วย” ในความคิดเห็นจะดูเหมือนคำขออื่นๆ ทั่วไป"
+ },
+ "1302ed9c9495": {
+  "en": "This compares the author with the owner of the repository. If an organization owns yours, replace <code>${{ github.repository_owner }}</code> with your own account name.",
+  "t": "ไฟล์นี้เทียบผู้เขียนกับเจ้าของ repository ถ้า repository ของคุณเป็นขององค์กร ให้แทนที่ <code>${{ github.repository_owner }}</code> ด้วยชื่อบัญชีของคุณเอง"
+ },
+ "16fed6f86f5f": {
+  "en": "Write them down, and keep them narrow. In my repositories, Dependabot may update the GitHub Actions in <code>.github/workflows/</code>. If it touches anything else, the rule applies to it too.",
+  "t": "จดไว้ และทำให้แคบที่สุด ใน repository ของผม Dependabot อัปเดต GitHub Actions ใน <code>.github/workflows/</code> ได้ ถ้ามันแตะอย่างอื่น กฎก็ใช้กับมันด้วย"
+ },
+ "19c0bdb60a6f": {
+  "en": "An AI agent reads text and acts on it, and some of that text can come from people who want to misuse it. In August 2025, the security company Trail of Bits <a href=\"https://blog.trailofbits.com/2025/08/06/prompt-injection-engineering-for-attackers-exploiting-github-copilot/\">published a demonstration</a> in which hidden text in a GitHub issue led GitHub Copilot to put a backdoor into the pull request it wrote.",
+  "t": "AI เอเจนต์อ่านข้อความแล้วลงมือทำตาม และข้อความบางส่วนอาจมาจากคนที่อยากใช้มันในทางที่ผิด ในเดือนสิงหาคม 2025 บริษัทความปลอดภัย Trail of Bits <a href=\"https://blog.trailofbits.com/2025/08/06/prompt-injection-engineering-for-attackers-exploiting-github-copilot/\">เผยแพร่การสาธิต</a>ที่ข้อความซ่อนใน GitHub issue ทำให้ GitHub Copilot ใส่ backdoor ลงใน pull request ที่มันเขียน"
+ },
+ "276869c5651f": {
+  "en": "The rule below is the short version of the one at the top of my own repositories. It adds to the other two options and replaces neither.",
+  "t": "กฎข้างล่างเป็นฉบับสั้นของกฎที่อยู่บนสุดใน repository ของผมเอง มันเสริมอีกสองทางเลือกและไม่ได้แทนที่ทางไหนเลย"
+ },
+ "2addd8c74e99": {
+  "en": "When a Stranger's Pull Request Talks to Your AI: Writing an Outside Contribution Rule · Blog",
+  "t": "เมื่อ pull request ของคนแปลกหน้าคุยกับ AI ของคุณ: เขียนกฎสำหรับการมีส่วนร่วมจากภายนอก · บล็อก"
+ },
+ "2cbce5d5b28e": {
+  "en": "You could let the agent add the label, but a workflow does it even when no agent is running. The common way to do this used the <code>pull_request_target</code> trigger. Since December 2, 2026, <a href=\"https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo/\">GitHub blocks it by default</a> in affected public repositories, so split the job into two files.",
+  "t": "คุณจะให้เอเจนต์ติด label ก็ได้ แต่ workflow ทำได้แม้ตอนที่ไม่มีเอเจนต์รันอยู่ วิธีที่ใช้กันทั่วไปเคยใช้ทริกเกอร์ <code>pull_request_target</code> แต่ตั้งแต่วันที่ 2 ธันวาคม 2026 <a href=\"https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo/\">GitHub บล็อกมันเป็นค่าเริ่มต้น</a>ใน repository สาธารณะที่ได้รับผลกระทบ ดังนั้นให้แบ่งงานเป็นสองไฟล์"
+ },
+ "3d57e23f5e70": {
+  "en": "<strong>Look at the raw text.</strong> HTML comments are hidden on the GitHub page but visible to an agent. In the study above, some attacks worked against one small AI model, and none did once those comments were removed.",
+  "t": "<strong>ดูข้อความดิบ</strong> คอมเมนต์ HTML ถูกซ่อนบนหน้า GitHub แต่เอเจนต์มองเห็น ในงานวิจัยข้างต้น การโจมตีบางอย่างได้ผลกับโมเดล AI ขนาดเล็กตัวหนึ่ง และไม่มีอันไหนได้ผลเลยเมื่อลบคอมเมนต์เหล่านั้นออก"
+ },
+ "40925d20f0f2": {
+  "en": "Step 3: Add the label automatically",
+  "t": "ขั้นตอนที่ 3: ติด label โดยอัตโนมัติ"
+ },
+ "4129bc5412db": {
+  "en": "<strong>Option A: Branch protection and required reviews.</strong> Turn these on. They stop a stranger’s code from reaching your main branch. They do nothing about an agent that checks the code out and runs it on your computer before any merge.",
+  "t": "<strong>ทางเลือก A: การป้องกัน branch และการบังคับตรวจทาน</strong> เปิดใช้สิ่งเหล่านี้ มันหยุดโค้ดของคนแปลกหน้าไม่ให้ไปถึง branch หลักของคุณ แต่ไม่ช่วยอะไรกับเอเจนต์ที่ checkout โค้ดแล้วรันบนคอมพิวเตอร์ของคุณก่อนการ merge ใดๆ"
+ },
+ "4d2639a38785": {
+  "en": "For a pull request from someone else, the log reads like this:",
+  "t": "สำหรับ pull request จากคนอื่น ล็อกจะอ่านได้แบบนี้:"
+ },
+ "51f39f55b434": {
+  "en": "<strong>Option B: A sandbox.</strong> Running the agent in a container with few permissions limits the damage. It is the strongest protection of the three, and worth having. It does not tell the agent when to stop, or tell you that someone is waiting.",
+  "t": "<strong>ทางเลือก B: sandbox</strong> การรันเอเจนต์ในคอนเทนเนอร์ที่มีสิทธิ์น้อยช่วยจำกัดความเสียหาย มันเป็นการป้องกันที่แข็งแรงที่สุดในสามทาง และควรมีไว้ แต่มันไม่ได้บอกเอเจนต์ว่าควรหยุดเมื่อไร หรือบอกคุณว่ามีคนรออยู่"
+ },
+ "5aef74dad8d8": {
+  "en": "This article shows how to write a rule that stops your agent at that point, and how to add a label so you know someone is waiting for you.",
+  "t": "บทความนี้แสดงวิธีเขียนกฎที่หยุดเอเจนต์ของคุณตรงจุดนั้น และวิธีเพิ่ม label เพื่อให้คุณรู้ว่ามีคนรอคุณอยู่"
+ },
+ "5bf190e1cf6d": {
+  "en": "A short rule and a label that keep unknown code and hidden instructions away from your agent.",
+  "t": "กฎสั้นๆ กับ label ที่กันโค้ดที่ไม่รู้ที่มาและคำสั่งที่ซ่อนอยู่ให้ห่างจากเอเจนต์ของคุณ"
+ },
+ "64a7201bfbb5": {
+  "en": "Option C: A written rule and a label",
+  "t": "ทางเลือก C: กฎที่เขียนไว้กับ label"
+ },
+ "680a30a47c36": {
+  "en": "The protections you may already have",
+  "t": "การป้องกันที่คุณอาจมีอยู่แล้ว"
+ },
+ "68c392d12e10": {
+  "en": "Step 4: Decide on your exceptions",
+  "t": "ขั้นตอนที่ 4: ตัดสินใจเรื่องข้อยกเว้น"
+ },
+ "6a60183047f7": {
+  "en": "You keep a public repository and an AI agent helps you run it. It reads issues, reviews pull requests and runs the tests. One morning a stranger opens a helpful looking pull request. Your agent checks out the branch, installs its packages and runs it on your machine. Nobody asked you first.",
+  "t": "คุณมี repository สาธารณะและมี AI เอเจนต์ช่วยดูแล มันอ่าน issue ตรวจทาน pull request และรันการทดสอบ เช้าวันหนึ่งคนแปลกหน้าเปิด pull request ที่ดูมีประโยชน์ เอเจนต์ของคุณ checkout branch นั้น ติดตั้งแพ็กเกจของมัน แล้วรันบนเครื่องของคุณ ไม่มีใครถามคุณก่อน"
+ },
+ "6f0089b3a445": {
+  "en": "These files are a shorter version of the pair in my game’s repository. The script inside them was tested against a stand-in for GitHub, but the shorter files have not run on GitHub yet, so try them in a test repository first.",
+  "t": "ไฟล์เหล่านี้เป็นฉบับที่สั้นกว่าของไฟล์คู่ใน repository เกมของผม สคริปต์ข้างในทดสอบกับตัวแทนของ GitHub แล้ว แต่ไฟล์ฉบับสั้นยังไม่เคยรันบน GitHub ดังนั้นให้ลองใน repository ทดสอบก่อน"
+ },
+ "76ff2a4c8e80": {
+  "en": "Why this matters",
+  "t": "ทำไมเรื่องนี้จึงสำคัญ"
+ },
+ "834a6c0eb30c": {
+  "en": "A rule in a text file is an instruction to the agent. It is not a security boundary, and a clever enough attack may get past it. Keep the agent’s access tokens read-only where you can, keep passwords and keys away from the machine it runs on, and review the code yourself before you approve it.",
+  "t": "กฎในไฟล์ข้อความคือคำสั่งถึงเอเจนต์ ไม่ใช่ขอบเขตความปลอดภัย และการโจมตีที่ฉลาดพออาจผ่านมันไปได้ ให้โทเค็นการเข้าถึงของเอเจนต์เป็นแบบอ่านอย่างเดียวในที่ที่ทำได้ เก็บรหัสผ่านและคีย์ให้ห่างจากเครื่องที่มันรัน และตรวจทานโค้ดด้วยตัวเองก่อนอนุมัติ"
+ },
+ "870865da88cb": {
+  "en": "Put it first in the file your agent reads at the start of its work, such as <code>CLAUDE.md</code> or <code>AGENTS.md</code>. Change <code>your-account</code> to your GitHub name.",
+  "t": "วางไว้เป็นอันดับแรกในไฟล์ที่เอเจนต์ของคุณอ่านตอนเริ่มงาน เช่น <code>CLAUDE.md</code> หรือ <code>AGENTS.md</code> เปลี่ยน <code>your-account</code> เป็นชื่อ GitHub ของคุณ"
+ },
+ "8d5bdfc2d31e": {
+  "en": "Open source works because strangers can help, and this rule does not turn them away. It puts a person between their code and your machine, and for most projects a few lines of text and two small workflow files are enough to start.",
+  "t": "โอเพนซอร์สได้ผลเพราะคนแปลกหน้าช่วยได้ และกฎนี้ไม่ได้ไล่พวกเขาไป มันวางคนคนหนึ่งไว้ระหว่างโค้ดของพวกเขากับเครื่องของคุณ และสำหรับโปรเจกต์ส่วนใหญ่ ข้อความไม่กี่บรรทัดกับไฟล์ workflow เล็กๆ สองไฟล์ก็เพียงพอสำหรับเริ่มต้น"
+ },
+ "8d6f6a2546e0": {
+  "en": "In your repository, open <strong>Issues</strong>, then <strong>Labels</strong>, and add <code>needs-owner-review</code>.",
+  "t": "ใน repository ของคุณ เปิด <strong>Issues</strong> แล้ว <strong>Labels</strong> และเพิ่ม <code>needs-owner-review</code>"
+ },
+ "908a0769c10b": {
+  "en": "<strong>Hold back workflow runs.</strong> In your repository’s Actions settings, require approval before workflows run for outside contributors.",
+  "t": "<strong>ชะลอการรัน workflow</strong> ในการตั้งค่า Actions ของ repository ให้กำหนดว่าต้องอนุมัติก่อนที่ workflow จะรันสำหรับผู้ร่วมพัฒนาจากภายนอก"
+ },
+ "9b9644fa2695": {
+  "en": "The second file wakes up when the first one finishes. It runs from your main branch, asks GitHub who opened the pull request, and adds the label. It never downloads the stranger’s code. Save it as <code>.github/workflows/outside-pr-label.yml</code>:",
+  "t": "ไฟล์ที่สองตื่นขึ้นเมื่อไฟล์แรกจบ มันรันจาก branch หลักของคุณ ถาม GitHub ว่าใครเปิด pull request แล้วติด label มันไม่เคยดาวน์โหลดโค้ดของคนแปลกหน้า บันทึกเป็น <code>.github/workflows/outside-pr-label.yml</code>:"
+ },
+ "bca816c47383": {
+  "en": "Step 1: Write the rule",
+  "t": "ขั้นตอนที่ 1: เขียนกฎ"
+ },
+ "c5861210c3a3": {
+  "en": "<strong>Label issues too.</strong> The same check works on the <code>issues</code> trigger.",
+  "t": "<strong>ติด label ให้ issue ด้วย</strong> การตรวจเดียวกันใช้ได้กับทริกเกอร์ <code>issues</code>"
+ },
+ "dbfa433939a0": {
+  "en": "I packaged the rule and its scripts as a free skill: <a href=\"https://www.agensi.io/skills/outside-contribution-guard\">Outside Contribution Guard on Agensi</a>.",
+  "t": "ผมรวมกฎและสคริปต์ของมันไว้เป็นสกิลฟรี: <a href=\"https://www.agensi.io/skills/outside-contribution-guard\">Outside Contribution Guard บน Agensi</a>"
+ },
+ "e8b76cc8ff7b": {
+  "en": "Step 2: Create the label",
+  "t": "ขั้นตอนที่ 2: สร้าง label"
+ },
+ "f41cd0dddada": {
+  "en": "The first file runs on the pull request, has no permissions, and does nothing except finish. Save it as <code>.github/workflows/outside-pr.yml</code>:",
+  "t": "ไฟล์แรกรันกับ pull request ไม่มีสิทธิ์ใดๆ และไม่ทำอะไรนอกจากจบการทำงาน บันทึกเป็น <code>.github/workflows/outside-pr.yml</code>:"
+ }
+}

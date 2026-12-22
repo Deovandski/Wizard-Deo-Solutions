@@ -1,0 +1,146 @@
+{
+ "002df801cc59": {
+  "en": "An assistant follows a rule better when you can defend it, and so does a team. These come from Microsoft:",
+  "t": "يتبع المساعد القاعدة على نحو أفضل عندما تستطيع الدفاع عنها، وكذلك الفريق. هذه من Microsoft:"
+ },
+ "02f7d36bcc08": {
+  "en": "The class name has the prefix, <code>next</code> comes first and outside the <code>if</code>, and the message is a label. If the answer you get misses one of those, make that rule shorter or more specific, and ask again.",
+  "t": "في اسم الصنف البادئة، ويأتي <code>next</code> أولًا وخارج <code>if</code>، والرسالة label. إذا افتقدت الإجابة التي تحصل عليها واحدًا من هذه، فاجعل تلك القاعدة أقصر أو أكثر تحديدًا، واسأل من جديد."
+ },
+ "069e2f087db3": {
+  "en": "The <a href=\"https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/extensibility/naming-guidelines-extensions\">naming guidelines</a> ask for a prefix in every element name, so two solutions never use the same one.",
+  "t": "تطلب <a href=\"https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/extensibility/naming-guidelines-extensions\">إرشادات التسمية</a> بادئة في اسم كل عنصر، حتى لا يستخدم حلان الاسم نفسه أبدًا."
+ },
+ "0949c0d3a7fd": {
+  "en": "One text file that gives your AI assistant the conventions a new developer would learn in their first month.",
+  "t": "ملف نصي واحد يمنح مساعدك الذكي الأعراف التي يتعلمها المطوّر الجديد في شهره الأول."
+ },
+ "145e96a34a46": {
+  "en": "<strong>Date the version line.</strong> Update it with each release, because the compiler changes too.",
+  "t": "<strong>أرّخ سطر الإصدار.</strong> حدّثه مع كل إصدار، لأن المترجم يتغير أيضًا."
+ },
+ "15dbf53b8aea": {
+  "en": "Ask for something small and compare. This is what a request to “require the customer requisition on a sales order” should look like under these rules:",
+  "t": "اطلب شيئًا صغيرًا وقارن. هكذا ينبغي أن يبدو طلب «جعل طلب شراء العميل (customer requisition) إلزاميًا في أمر المبيعات» وفق هذه القواعد:"
+ },
+ "19c8f8095d49": {
+  "en": "Step 2: Copy these rules and change the names",
+  "t": "الخطوة 2: انسخ هذه القواعد وغيّر الأسماء"
+ },
+ "19f9d14e630a": {
+  "en": "The <a href=\"https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/extensibility/method-wrapping-coc\">Chain of Command rules</a> say that a wrapper must always call <code>next</code>, unless the method is marked as replaceable, and where that call may sit.",
+  "t": "تقول <a href=\"https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/extensibility/method-wrapping-coc\">قواعد Chain of Command</a> إن الدالة المغلِّفة يجب أن تستدعي <code>next</code> دائمًا، ما لم تكن الدالة معلَّمة بأنها قابلة للاستبدال، وتحدد أين يجوز أن يقع ذلك الاستدعاء."
+ },
+ "24e5d7e2f140": {
+  "en": "GitHub Copilot reads <code>.github/copilot-instructions.md</code>. Claude Code reads <code>CLAUDE.md</code>. Several other tools read <code>AGENTS.md</code>. If your team uses more than one, keep the rules in one file and have the others point to it.",
+  "t": "يقرأ GitHub Copilot الملف <code>.github/copilot-instructions.md</code>. ويقرأ Claude Code الملف <code>CLAUDE.md</code>. وتقرأ عدة أدوات أخرى <code>AGENTS.md</code>. إذا كان فريقك يستخدم أكثر من أداة، فاحتفظ بالقواعد في ملف واحد واجعل البقية تشير إليه."
+ },
+ "2a1c22495324": {
+  "en": "Replace <code>WDS</code>, <code>WDSCore</code> and the version with your own.",
+  "t": "استبدل <code>WDS</code> و<code>WDSCore</code> والإصدار بما لديك."
+ },
+ "3afc11aab308": {
+  "en": "What you may already have",
+  "t": "ما قد يكون لديك بالفعل"
+ },
+ "40018338cd8c": {
+  "en": "<strong>Turn repeat mistakes into checks.</strong> When you correct the same thing twice, write a best practice rule for it.",
+  "t": "<strong>حوّل الأخطاء المتكررة إلى فحوص.</strong> عندما تصحح الشيء نفسه مرتين، اكتب له قاعدة أفضل ممارسات."
+ },
+ "447f13aaddf7": {
+  "en": "Option C: A rules file",
+  "t": "الخيار ج: ملف قواعد"
+ },
+ "47f3e941e4d2": {
+  "en": "You ask an AI assistant to add a check to a sales order. The code comes back in seconds, and it reads well. Then you look closer. The extension class has no prefix, the message is typed straight into the code, and a field name does not exist. A new developer on your team would have asked about these. The assistant did not ask, because nothing told it that your project has rules.",
+  "t": "تطلب من مساعد ذكي إضافة تحقق إلى أمر مبيعات. تعود الشيفرة في ثوانٍ، وهي حسنة القراءة. ثم تنظر عن قرب. ليس لصنف الامتداد بادئة، والرسالة مكتوبة مباشرة في الشيفرة، واسم أحد الحقول غير موجود. كان المطوّر الجديد في فريقك سيسأل عن هذه الأمور. أما المساعد فلم يسأل، لأن لا شيء أخبره بأن لمشروعك قواعد."
+ },
+ "5dc265970bb2": {
+  "en": "<a href=\"https://stoneridgesoftware.com/chain-of-command-vs-posthandlerfor-in-d365-finance-operations-ssrs-reports/\">Chain of Command before an event handler</a>, because a post event handler is more fragile.",
+  "t": "<a href=\"https://stoneridgesoftware.com/chain-of-command-vs-posthandlerfor-in-d365-finance-operations-ssrs-reports/\">Chain of Command قبل معالج الأحداث</a>، لأن معالج الأحداث اللاحق (post) أكثر هشاشة."
+ },
+ "5f94095ec74c": {
+  "en": "<a href=\"https://stoneridgesoftware.com/troubleshooting-data-entity-errors-d365-finance-operations/\">A full model build</a>, because it clears data entity errors that a project build leaves behind.",
+  "t": "<a href=\"https://stoneridgesoftware.com/troubleshooting-data-entity-errors-d365-finance-operations/\">بناء كامل للنموذج (model)</a>، لأنه يزيل أخطاء كيانات البيانات التي يتركها بناء المشروع وراءه."
+ },
+ "712c3e25667f": {
+  "en": "Step 1: Put the file where your tool reads it",
+  "t": "الخطوة 1: ضع الملف حيث تقرؤه أداتك"
+ },
+ "720f331d62e4": {
+  "en": "<strong>Option A: The best practice checker.</strong> Keep using it. It runs with the compiler, and you can <a href=\"https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/dev-tools/author-best-practice-rules\">write your own rules for it in C#</a>. It works after the code is written, and it cannot know which of two correct designs your team prefers.",
+  "t": "<strong>الخيار أ: مدقق أفضل الممارسات.</strong> استمر في استخدامه. يعمل مع المترجم، ويمكنك <a href=\"https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/dev-tools/author-best-practice-rules\">كتابة قواعدك الخاصة له بلغة C#</a>. لكنه يعمل بعد كتابة الشيفرة، ولا يستطيع معرفة أي تصميمين صحيحين يفضّل فريقك."
+ },
+ "7360f4d258aa": {
+  "en": "Write a rules file for AI assistants in a Dynamics 365 Finance & Operations project, with Chain of Command, naming, data access and build rules to copy.",
+  "t": "اكتب ملف قواعد للمساعدين الأذكياء في مشروع Dynamics 365 Finance & Operations، مع قواعد جاهزة للنسخ عن Chain of Command والتسمية والوصول إلى البيانات والبناء."
+ },
+ "7a86b108f904": {
+  "en": "Your environment may need more options, such as the path to your metadata.",
+  "t": "قد تحتاج بيئتك إلى خيارات أخرى، مثل المسار إلى بياناتك الوصفية."
+ },
+ "824a17b05652": {
+  "en": "<a href=\"https://stoneridgesoftware.com/bypassing-xds-safely-in-d365-finance-operations-using-runas-for-cross-context-data-access/\">Working with a security policy instead of disabling it</a>, because one class can get the access it needs while the policy stays on for everyone.",
+  "t": "<a href=\"https://stoneridgesoftware.com/bypassing-xds-safely-in-d365-finance-operations-using-runas-for-cross-context-data-access/\">العمل مع سياسة الأمان بدلًا من تعطيلها</a>، لأن صنفًا واحدًا يستطيع الحصول على الوصول الذي يحتاج إليه بينما تبقى السياسة مفعّلة للجميع."
+ },
+ "8310e8e91b40": {
+  "en": "A rules file covers what the other two leave out, which is your decisions. The one below follows Microsoft’s extensibility guidelines and the habits I have written about in my <a href=\"https://stoneridgesoftware.com/author/deovandskis/\">F&amp;O articles at Stoneridge Software</a>.",
+  "t": "يغطي ملف القواعد ما يغفله الخياران الآخران، وهو قراراتك. والملف أدناه يتبع إرشادات قابلية التوسعة من Microsoft والعادات التي كتبت عنها في <a href=\"https://stoneridgesoftware.com/author/deovandskis/\">مقالاتي عن F&amp;O لدى Stoneridge Software</a>."
+ },
+ "9b2472e42d02": {
+  "en": "<strong>Option B: A metadata server.</strong> Tools such as the community project <a href=\"https://github.com/dynamics365ninja/d365fo-mcp-server\">d365fo-mcp-server</a>, which is not a Microsoft product, let an assistant look up real tables, fields and methods. That solves the invented names. It does not tell the assistant how your team works.",
+  "t": "<strong>الخيار ب: خادم بيانات وصفية.</strong> أدوات مثل المشروع المجتمعي <a href=\"https://github.com/dynamics365ninja/d365fo-mcp-server\">d365fo-mcp-server</a>، وهو ليس منتجًا من Microsoft، تتيح للمساعد البحث عن جداول وحقول ودوال حقيقية. وهذا يحل مشكلة الأسماء المختلقة. لكنه لا يخبر المساعد كيف يعمل فريقك."
+ },
+ "a5cb065d043e": {
+  "en": "Step 5: Let the build have the last word",
+  "t": "الخطوة 5: دع الكلمة الأخيرة للبناء"
+ },
+ "a6d0bb766324": {
+  "en": "Step 3: Know why each rule is there",
+  "t": "الخطوة 3: اعرف سبب وجود كل قاعدة"
+ },
+ "bb8b6c6a014a": {
+  "en": "Step 4: See what the rules should produce",
+  "t": "الخطوة 4: شاهد ما ينبغي أن تنتجه القواعد"
+ },
+ "c0e52c110936": {
+  "en": "When AI Doesn't Know Your X++ Project: Writing a Rules File for Finance & Operations · Blog",
+  "t": "عندما لا يعرف الذكاء الاصطناعي مشروع X++ لديك: كتابة ملف قواعد لـ Finance & Operations · المدونة"
+ },
+ "c21b8a31370d": {
+  "en": "This article shows how to write those rules in one file that the assistant reads before it writes any X++.",
+  "t": "يوضح هذا المقال كيف تكتب تلك القواعد في ملف واحد يقرؤه المساعد قبل أن يكتب أي X++."
+ },
+ "c52f25b40c67": {
+  "en": "A rules file is text, and an assistant can still ignore a line. It also does not give the assistant access to your metadata, so the “look it up” rules only work when the source is in its workspace or it has a tool to search it. The X++ above has not been compiled, so treat it as an example of the shape and not as finished code.",
+  "t": "ملف القواعد نص، وقد يتجاهل المساعد سطرًا منه مع ذلك. كما أنه لا يمنح المساعد وصولًا إلى بياناتك الوصفية، لذا لا تنجح قواعد «ابحث عنه» إلا عندما يكون المصدر في مساحة عمله أو تكون لديه أداة للبحث فيه. ولم تُترجم شيفرة X++ أعلاه، لذا تعامل معها كمثال على الشكل لا كشيفرة مكتملة."
+ },
+ "cf7cfe69e89a": {
+  "en": "None of these rules are new. Your senior developers already follow them, and most of them live in code reviews and memory. Writing them down helps the AI assistant first, and it helps the next person who joins the team just as much.",
+  "t": "لا شيء جديد في هذه القواعد. فكبار المطوّرين لديك يتبعونها بالفعل، ومعظمها يعيش في مراجعات الشيفرة وفي الذاكرة. وتدوينها يساعد المساعد الذكي أولًا، ويساعد الشخص التالي الذي ينضم إلى الفريق بالقدر نفسه."
+ },
+ "df950850733b": {
+  "en": "These come from day to day work, and I have written about each one:",
+  "t": "وهذه تأتي من العمل اليومي، وقد كتبت عن كل منها:"
+ },
+ "e8d2ffd616ac": {
+  "en": "If you want help writing the rules for your own Finance &amp; Operations project, <a href=\"https://www.wizarddeosolutions.com/\">get in touch</a>.",
+  "t": "إذا أردت مساعدة في كتابة القواعد لمشروع Finance &amp; Operations الخاص بك، <a href=\"https://www.wizarddeosolutions.com/\">فتواصل معي</a>."
+ },
+ "ecb779f0d208": {
+  "en": "<strong>Point at one good example.</strong> Name a class in your model that is written the way you like, and tell the assistant to follow it.",
+  "t": "<strong>أشر إلى مثال جيد واحد.</strong> اذكر صنفًا في نموذجك مكتوبًا بالطريقة التي تحبها، واطلب من المساعد أن يحذو حذوه."
+ },
+ "f471a306fcc7": {
+  "en": "Rules lower the number of mistakes, and they do not remove them. Have the assistant run the build and Microsoft’s best practice tool, and read the output, before it tells you that it is done:",
+  "t": "تقلل القواعد عدد الأخطاء، ولا تزيلها. اجعل المساعد يشغّل البناء وأداة أفضل الممارسات من Microsoft، ويقرأ المخرجات، قبل أن يخبرك بأنه انتهى:"
+ },
+ "fd24b6439a7d": {
+  "en": "Extensions are <a href=\"https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/extensibility/extensibility-home-page\">the only way to customize</a> these products. Overlayering is not supported.",
+  "t": "الامتدادات هي <a href=\"https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/extensibility/extensibility-home-page\">الطريقة الوحيدة لتخصيص</a> هذه المنتجات. أما الـ overlayering فغير مدعوم."
+ },
+ "ff637b90521e": {
+  "en": "<a href=\"https://stoneridgesoftware.com/datafixes-in-d365-finance-and-supply-chain-management-common-solutions/\">Caution with direct updates</a>, because <code>doUpdate</code> skips the logic in the table’s <code>update</code> method.",
+  "t": "<a href=\"https://stoneridgesoftware.com/datafixes-in-d365-finance-and-supply-chain-management-common-solutions/\">الحذر مع التحديثات المباشرة</a>، لأن <code>doUpdate</code> يتخطى المنطق الموجود في دالة <code>update</code> الخاصة بالجدول."
+ }
+}

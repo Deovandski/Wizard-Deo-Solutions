@@ -1,0 +1,142 @@
+{
+ "0ed0e718128e": {
+  "en": "If you would like help designing or cleaning up a Dataverse solution, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help.",
+  "t": "अगर आप Dataverse सॉल्यूशन को डिज़ाइन करने या उसकी सफ़ाई में मदद चाहते हैं, तो <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> मदद कर सकता है।"
+ },
+ "1e4301a62743": {
+  "en": "What Microsoft gives you",
+  "t": "Microsoft आपको क्या देता है"
+ },
+ "2148fdb74cba": {
+  "en": "<strong>Change it and build again.</strong> Component IDs come from the names, so a new build is made to update the same tables instead of adding copies. Raise the version number each time.",
+  "t": "<strong>बदलें और फिर से बनाएँ।</strong> कंपोनेंट की ID नामों से बनती हैं, इसलिए नया बिल्ड नई कॉपियाँ जोड़ने के बजाय उन्हीं टेबल को अपडेट करने के लिए बना है। हर बार वर्शन नंबर बढ़ाएँ।"
+ },
+ "2771f73744d4": {
+  "en": "The dry run prints what would be created and writes nothing:",
+  "t": "ड्राई रन दिखाता है कि क्या-क्या बनेगा, और लिखता कुछ नहीं:"
+ },
+ "277bd9949d09": {
+  "en": "Describe your tables, views and roles once, and let a script write the solution for you.",
+  "t": "अपने टेबल, व्यू और रोल एक बार बताएँ, और सॉल्यूशन लिखने का काम स्क्रिप्ट पर छोड़ दें।"
+ },
+ "2e2861930e0b": {
+  "en": "This article shows how to describe a small Dataverse solution in one JSON file, check it before anything is created, and turn it into a zip file you can import.",
+  "t": "यह लेख दिखाता है कि एक JSON फ़ाइल में छोटा Dataverse सॉल्यूशन कैसे बताएँ, कुछ भी बनने से पहले उसे कैसे जाँचें, और उसे ऐसी zip फ़ाइल में कैसे बदलें जिसे आप इंपोर्ट कर सकें।"
+ },
+ "3676ddaf2132": {
+  "en": "Run the same command without <code>--dry-run</code>:",
+  "t": "वही कमांड <code>--dry-run</code> के बिना चलाएँ:"
+ },
+ "3a1c7048d4a1": {
+  "en": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/New-DataverseSolution\">New-DataverseSolution</a> is an open source Python script from my collection. It reads a JSON file and writes an unmanaged solution zip. It needs Python 3.9 or later and nothing else.",
+  "t": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/New-DataverseSolution\">New-DataverseSolution</a> मेरे संग्रह की एक ओपन सोर्स Python स्क्रिप्ट है। यह एक JSON फ़ाइल पढ़ती है और अनमैनेज्ड सॉल्यूशन की zip लिखती है। इसे Python 3.9 या उसके बाद का वर्शन चाहिए, और कुछ नहीं।"
+ },
+ "46150161b1c9": {
+  "en": "Step 4: Import it into a development environment",
+  "t": "चरण 4: इसे डेवलपमेंट एनवायरनमेंट में इंपोर्ट करें"
+ },
+ "50218637ebfb": {
+  "en": "In the maker portal, go to <strong>Solutions</strong> and select <strong>Import solution</strong>.",
+  "t": "मेकर पोर्टल में <strong>Solutions</strong> पर जाएँ और <strong>Import solution</strong> चुनें।"
+ },
+ "5f598423d96b": {
+  "en": "Microsoft also documents creating tables from code with the <a href=\"https://learn.microsoft.com/en-us/powerapps/developer/data-platform/webapi/create-update-entity-definitions-using-web-api\">Dataverse Web API</a>. It is the supported way to do this in code, and a good fit when you already have an app registration and are comfortable writing the calls.",
+  "t": "Microsoft ने <a href=\"https://learn.microsoft.com/en-us/powerapps/developer/data-platform/webapi/create-update-entity-definitions-using-web-api\">Dataverse Web API</a> से कोड के ज़रिए टेबल बनाने का दस्तावेज़ भी दिया है। कोड में यह करने का यही समर्थित तरीका है, और तब अच्छा बैठता है जब आपके पास पहले से ऐप रजिस्ट्रेशन हो और आप कॉल लिखने में सहज हों।"
+ },
+ "699b4d0e29d3": {
+  "en": "Open the table, the view and the role, and check each one. The output in this article comes from the script, so this is where you confirm the result in Dataverse.",
+  "t": "टेबल, व्यू और रोल खोलें, और हर एक को जाँचें। इस लेख का आउटपुट स्क्रिप्ट से आया है, इसलिए नतीजे की पुष्टि आप Dataverse में यहीं करते हैं।"
+ },
+ "6d628b056f52": {
+  "en": "Describe a small Dataverse solution in one JSON file, check it before anything is created, and turn it into a zip file you can import into a development environment.",
+  "t": "एक JSON फ़ाइल में छोटा Dataverse सॉल्यूशन बताएँ, कुछ भी बनने से पहले उसे जाँचें, और उसे ऐसी zip फ़ाइल में बदलें जिसे आप डेवलपमेंट एनवायरनमेंट में इंपोर्ट कर सकें।"
+ },
+ "704c0d416de2": {
+  "en": "Save this as <code>solution.json</code>. It holds one choice, one table with three extra columns, one view and one security role.",
+  "t": "इसे <code>solution.json</code> नाम से सहेजें। इसमें एक चॉइस, तीन अतिरिक्त कॉलम वाला एक टेबल, एक व्यू और एक सिक्योरिटी रोल है।"
+ },
+ "718f66ca982c": {
+  "en": "When Clicking Through the Maker Portal Isn't Enough: Building a Dataverse Solution from One JSON File",
+  "t": "जब मेकर पोर्टल में क्लिक करना काफ़ी न हो: एक JSON फ़ाइल से Dataverse सॉल्यूशन बनाना"
+ },
+ "71ca8a2c149e": {
+  "en": "Step 3: Build the zip",
+  "t": "चरण 3: zip बनाएँ"
+ },
+ "7eb4b670a671": {
+  "en": "Once it looks right, export the solution from the development environment. That export is what belongs in source control, and what you promote to test and production.",
+  "t": "जब सब सही दिखे, तो डेवलपमेंट एनवायरनमेंट से सॉल्यूशन एक्सपोर्ट करें। सोर्स कंट्रोल में वही एक्सपोर्ट होना चाहिए, और टेस्ट और प्रोडक्शन तक आप उसी को पहुँचाते हैं।"
+ },
+ "8eb5f21e8a64": {
+  "en": "Step 1: Describe the solution",
+  "t": "चरण 1: सॉल्यूशन बताएँ"
+ },
+ "921635685b34": {
+  "en": "Step 2: Check it before you build it",
+  "t": "चरण 2: बनाने से पहले जाँचें"
+ },
+ "9a0b6bde045a": {
+  "en": "<strong>Know the limits.</strong> Many-to-many relationships, alternate keys, charts, dashboards and business rules are not covered. Removing a column from the JSON does not delete it from Dataverse.",
+  "t": "<strong>सीमाएँ जान लें।</strong> मेनी-टू-मेनी संबंध, वैकल्पिक कुंजियाँ, चार्ट, डैशबोर्ड और बिज़नेस नियम इसमें शामिल नहीं हैं। JSON से कॉलम हटाने पर वह Dataverse से नहीं मिटता।"
+ },
+ "a3d6fb2b9b6b": {
+  "en": "For this example, the 45 lines of JSON become <code>ContosoProjects_1_0_0_0_unmanaged.zip</code>, with about 1,200 lines of XML inside that you did not have to write.",
+  "t": "इस उदाहरण में JSON की 45 पंक्तियाँ <code>ContosoProjects_1_0_0_0_unmanaged.zip</code> बन जाती हैं, जिसके अंदर XML की लगभग 1,200 पंक्तियाँ हैं जो आपको नहीं लिखनी पड़ीं।"
+ },
+ "a87bc98aa5f6": {
+  "en": "<strong>Option A: The maker portal.</strong> This is the right choice for a table or two. You see what you are building and Dataverse checks each step. The cost shows up later, because there is no file to review and nothing to run again.",
+  "t": "<strong>विकल्प A: मेकर पोर्टल।</strong> एक-दो टेबल के लिए यही सही चुनाव है। आप देखते हैं कि क्या बना रहे हैं और Dataverse हर कदम जाँचता है। कीमत बाद में दिखती है, क्योंकि समीक्षा के लिए कोई फ़ाइल नहीं होती और दोबारा चलाने के लिए कुछ नहीं होता।"
+ },
+ "abb5e5f0f621": {
+  "en": "The maker portal is still the best place for small changes, and the Web API is the supported route for code. A JSON file fits in between. It gives you something to review, repeat and hand to a colleague while the design is still cheap to change.",
+  "t": "छोटे बदलावों के लिए मेकर पोर्टल अब भी सबसे अच्छी जगह है, और कोड के लिए Web API समर्थित रास्ता है। JSON फ़ाइल इन दोनों के बीच बैठती है। वह आपको ऐसी चीज़ देती है जिसकी समीक्षा हो सके, जिसे दोहराया जा सके और किसी सहकर्मी को सौंपा जा सके, जब तक डिज़ाइन बदलना सस्ता है।"
+ },
+ "b4c8e1858ecc": {
+  "en": "Select <strong>Publish all customizations</strong>.",
+  "t": "<strong>Publish all customizations</strong> चुनें।"
+ },
+ "b574fb14646d": {
+  "en": "<strong>Option B: Export and unpack.</strong> The Power Platform CLI can export a solution from Dataverse and unpack it into files with <code>pac solution export</code> and <code>pac solution unpack</code>. This is how you should keep a solution in source control. It starts from a solution that already exists, though, so the first build is still by hand.",
+  "t": "<strong>विकल्प B: एक्सपोर्ट करके अनपैक करें।</strong> Power Platform CLI <code>pac solution export</code> और <code>pac solution unpack</code> से Dataverse का सॉल्यूशन एक्सपोर्ट करके उसे फ़ाइलों में अनपैक कर सकता है। सॉल्यूशन को सोर्स कंट्रोल में ऐसे ही रखना चाहिए। पर यह पहले से मौजूद सॉल्यूशन से शुरू होता है, इसलिए पहली बार का निर्माण फिर भी हाथ से ही होता है।"
+ },
+ "b9d02e7cdfca": {
+  "en": "When Clicking Through the Maker Portal Isn't Enough: Building a Dataverse Solution from One JSON File · Blog",
+  "t": "जब मेकर पोर्टल में क्लिक करना काफ़ी न हो: एक JSON फ़ाइल से Dataverse सॉल्यूशन बनाना · ब्लॉग"
+ },
+ "be953825f8b2": {
+  "en": "Pick the zip file and finish the import.",
+  "t": "zip फ़ाइल चुनें और इंपोर्ट पूरा करें।"
+ },
+ "d1d4ec9a42e7": {
+  "en": "Mistakes stop here instead of halfway through an import. If you forget the prefix on a column, you get this:",
+  "t": "गलतियाँ इंपोर्ट के बीच में नहीं, यहीं रुक जाती हैं। अगर आप किसी कॉलम पर प्रीफ़िक्स भूल जाएँ, तो यह मिलता है:"
+ },
+ "d2b40259bf7e": {
+  "en": "None of these gives you a short file that a colleague can read in two minutes and say “that column should be required” before anything exists. For prototypes, demos and first versions, that review is where most of the time is saved.",
+  "t": "इनमें से कोई भी आपको ऐसी छोटी फ़ाइल नहीं देता जिसे कोई सहकर्मी दो मिनट में पढ़ ले और कुछ भी बनने से पहले कह दे कि “वह कॉलम अनिवार्य होना चाहिए”। प्रोटोटाइप, डेमो और पहले वर्शन में सबसे ज़्यादा समय इसी समीक्षा से बचता है।"
+ },
+ "e222b65dc036": {
+  "en": "<strong>Read this before you use it.</strong> The script writes the solution’s <code>customizations.xml</code> file for you. Microsoft <a href=\"https://learn.microsoft.com/en-us/power-platform/alm/when-edit-customization-file\">does not support</a> defining tables, columns, choices or security roles by editing that file. Treat the zip as a fast way to get a first version into a development environment. Check it there, then export the solution from Dataverse and move that export forward. Never import the generated zip into production.",
+  "t": "<strong>इस्तेमाल करने से पहले यह पढ़ें।</strong> स्क्रिप्ट सॉल्यूशन की <code>customizations.xml</code> फ़ाइल आपके लिए लिखती है। Microsoft उस फ़ाइल को बदलकर टेबल, कॉलम, चॉइस या सिक्योरिटी रोल तय करने का <a href=\"https://learn.microsoft.com/en-us/power-platform/alm/when-edit-customization-file\">समर्थन नहीं करता</a>। इस zip को पहला वर्शन जल्दी से डेवलपमेंट एनवायरनमेंट में लाने का तरीका समझें। वहाँ उसे जाँचें, फिर सॉल्यूशन को Dataverse से एक्सपोर्ट करें और उसी एक्सपोर्ट को आगे ले जाएँ। स्क्रिप्ट से बनी zip को कभी प्रोडक्शन में इंपोर्ट न करें।"
+ },
+ "e39e87fc80e6": {
+  "en": "Option C: One JSON file and a script",
+  "t": "विकल्प C: एक JSON फ़ाइल और एक स्क्रिप्ट"
+ },
+ "e55fe06587ff": {
+  "en": "You need a new set of Dataverse tables. You open the maker portal, add a table, add its columns one at a time, build a choice, then a view, then a security role. A week later someone asks for the same thing in another environment with a different publisher prefix, and you start clicking again.",
+  "t": "आपको Dataverse टेबल का एक नया सेट चाहिए। आप मेकर पोर्टल खोलते हैं, एक टेबल जोड़ते हैं, एक-एक करके उसके कॉलम जोड़ते हैं, एक चॉइस बनाते हैं, फिर एक व्यू, फिर एक सिक्योरिटी रोल। एक हफ़्ते बाद कोई वही चीज़ दूसरे एनवायरनमेंट में, दूसरे प्रकाशक प्रीफ़िक्स के साथ माँगता है, और आप फिर से क्लिक करना शुरू कर देते हैं।"
+ },
+ "e5b037156219": {
+  "en": "Step 5: Export it and move the export forward",
+  "t": "चरण 5: इसे एक्सपोर्ट करें और एक्सपोर्ट को आगे ले जाएँ"
+ },
+ "e80bd5e9829d": {
+  "en": "<strong>Add more to the file.</strong> The script also handles forms, environment variables, a model-driven app, plug-in assemblies, custom APIs and cloud flows.",
+  "t": "<strong>फ़ाइल में और चीज़ें जोड़ें।</strong> स्क्रिप्ट फ़ॉर्म, एनवायरनमेंट वेरिएबल, मॉडल-ड्रिवन ऐप, प्लग-इन असेंबली, कस्टम API और क्लाउड फ़्लो भी सँभालती है।"
+ },
+ "fd620f007182": {
+  "en": "Where they fall short",
+  "t": "कमी कहाँ रह जाती है"
+ }
+}

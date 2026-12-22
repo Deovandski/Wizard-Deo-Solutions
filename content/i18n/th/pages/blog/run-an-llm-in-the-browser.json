@@ -1,0 +1,130 @@
+{
+ "0877e8c7c422": {
+  "en": "Option C: The model runs in the browser",
+  "t": "ทางเลือก C: โมเดลรันในเบราว์เซอร์"
+ },
+ "111cdabdad3e": {
+  "en": "<a href=\"https://github.com/mlc-ai/web-llm\">WebLLM</a> is an open source library that runs language models inside a web page. It uses WebGPU, which lets a page use the computer’s graphics card, and which is <a href=\"https://web.dev/blog/webgpu-supported-major-browsers\">now supported in the major browsers</a>. You publish ordinary files. Each visitor’s computer downloads the model once and does the work itself.",
+  "t": "<a href=\"https://github.com/mlc-ai/web-llm\">WebLLM</a> เป็นไลบรารีโอเพนซอร์สที่รันโมเดลภาษาภายในหน้าเว็บ มันใช้ WebGPU ซึ่งให้หน้าเว็บใช้การ์ดจอของคอมพิวเตอร์ได้ และ<a href=\"https://web.dev/blog/webgpu-supported-major-browsers\">ตอนนี้รองรับในเบราว์เซอร์หลักๆ แล้ว</a> คุณเผยแพร่ไฟล์ธรรมดา คอมพิวเตอร์ของผู้เข้าชมแต่ละคนดาวน์โหลดโมเดลครั้งเดียวแล้วทำงานเอง"
+ },
+ "14659ff754e1": {
+  "en": "<strong>Prove it.</strong> Open the browser’s developer tools, choose the Network tab, and summarize a note. After the model has loaded, you should see no request that carries your text.",
+  "t": "<strong>พิสูจน์ให้เห็น</strong> เปิดเครื่องมือนักพัฒนาของเบราว์เซอร์ เลือกแท็บ Network แล้วสรุปบันทึกสักข้อ หลังจากโมเดลโหลดแล้ว คุณไม่ควรเห็นคำขอใดที่มีข้อความของคุณอยู่"
+ },
+ "167bdde9a57f": {
+  "en": "<strong>Offer a smaller model.</strong> WebLLM includes many. Let people with weaker computers choose one.",
+  "t": "<strong>เสนอโมเดลที่เล็กกว่า</strong> WebLLM มีให้หลายตัว ให้คนที่ใช้คอมพิวเตอร์สเปกต่ำกว่าเลือกได้"
+ },
+ "250bf1fbdad8": {
+  "en": "I should be clear about what was tested. That message comes from a real run in a browser without WebGPU. The rest of this short page was tested with a stand-in for the model, because the test machine had no graphics card. SoundAlike uses the same library, worker and model. Try the page on your own hardware before you build on it.",
+  "t": "ผมควรบอกให้ชัดว่าทดสอบอะไรไปแล้ว ข้อความนั้นมาจากการรันจริงในเบราว์เซอร์ที่ไม่มี WebGPU ส่วนที่เหลือของหน้าสั้นๆ นี้ทดสอบด้วยตัวแทนของโมเดล เพราะเครื่องทดสอบไม่มีการ์ดจอ SoundAlike ใช้ไลบรารี worker และโมเดลเดียวกัน ลองหน้านี้บนฮาร์ดแวร์ของคุณเองก่อนจะต่อยอดจากมัน"
+ },
+ "3528378e1389": {
+  "en": "Two details are deliberate. The page checks the graphics card before it offers the button, so nobody downloads gigabytes for nothing. Nothing large is downloaded until the visitor asks for it.",
+  "t": "รายละเอียดสองข้อนี้ตั้งใจทำ หน้าเว็บตรวจการ์ดจอก่อนที่จะแสดงปุ่ม จึงไม่มีใครดาวน์โหลดเป็นกิกะไบต์โดยเปล่าประโยชน์ และไม่มีอะไรขนาดใหญ่ถูกดาวน์โหลดจนกว่าผู้เข้าชมจะขอ"
+ },
+ "37c83439501d": {
+  "en": "You need Node.js. In an empty folder:",
+  "t": "คุณต้องมี Node.js ในโฟลเดอร์ว่าง:"
+ },
+ "3baadc2862bc": {
+  "en": "For most tasks, a cloud model under a good contract is still the easier choice. When the text can’t leave, you no longer have to choose between buying a server and giving up. For short summaries and rewrites, the computer on the desk may be enough.",
+  "t": "สำหรับงานส่วนใหญ่ โมเดลบนคลาวด์ภายใต้สัญญาที่ดียังเป็นทางเลือกที่ง่ายกว่า แต่เมื่อข้อความออกไปไม่ได้ คุณก็ไม่ต้องเลือกแค่ระหว่างซื้อเซิร์ฟเวอร์กับยอมแพ้อีกต่อไป สำหรับการสรุปและเขียนใหม่สั้นๆ คอมพิวเตอร์บนโต๊ะอาจเพียงพอแล้ว"
+ },
+ "3d9f3cadddb4": {
+  "en": "<strong>The rest of the page counts too.</strong> Analytics, chat widgets and browser extensions may be able to read what is typed. Keep them off this page.",
+  "t": "<strong>ส่วนที่เหลือของหน้าก็นับด้วย</strong> ตัววิเคราะห์สถิติ วิดเจ็ตแชต และส่วนขยายเบราว์เซอร์อาจอ่านสิ่งที่พิมพ์ได้ อย่าใส่สิ่งเหล่านี้ไว้ในหน้านี้"
+ },
+ "3eec8094943b": {
+  "en": "A worker runs apart from the page, so typing and scrolling stay smooth while the model thinks. Save this as <code>worker.js</code>:",
+  "t": "worker รันแยกจากหน้าเว็บ การพิมพ์และการเลื่อนจึงยังลื่นไหลระหว่างที่โมเดลคิด บันทึกเป็น <code>worker.js</code>:"
+ },
+ "42bbfb524817": {
+  "en": "Keeping the text on the computer removes one risk. Whether it meets your contract or the law is still a question for the person who handles those.",
+  "t": "การเก็บข้อความไว้ในคอมพิวเตอร์ช่วยตัดความเสี่ยงไปหนึ่งข้อ ส่วนมันตรงตามสัญญาหรือกฎหมายหรือไม่ยังเป็นคำถามสำหรับคนที่ดูแลเรื่องเหล่านั้น"
+ },
+ "46a0c2ff2581": {
+  "en": "<strong>The first use is slow.</strong> The browser has to download a few gigabytes. After that, the model is kept in the browser’s storage.",
+  "t": "<strong>การใช้ครั้งแรกช้า</strong> เบราว์เซอร์ต้องดาวน์โหลดไม่กี่กิกะไบต์ หลังจากนั้นโมเดลจะถูกเก็บไว้ในพื้นที่จัดเก็บของเบราว์เซอร์"
+ },
+ "5b635bdfae43": {
+  "en": "Step 5: Run it",
+  "t": "ขั้นตอนที่ 5: รัน"
+ },
+ "7910a9ed24ad": {
+  "en": "This article shows how to run the model inside the web browser, on the computer that already has the text open. I used this approach in <a href=\"https://deovandski.github.io/HusbandOutWorld-SoundAlike/tech-specs/\">SoundAlike</a>, a free page that rewrites text in the voice of characters from my light novels. It has no server that could see what a visitor types.",
+  "t": "บทความนี้แสดงวิธีรันโมเดลภายในเว็บเบราว์เซอร์ บนคอมพิวเตอร์ที่เปิดข้อความนั้นอยู่แล้ว ผมใช้แนวทางนี้ใน <a href=\"https://deovandski.github.io/HusbandOutWorld-SoundAlike/tech-specs/\">SoundAlike</a> หน้าเว็บฟรีที่เขียนข้อความใหม่ด้วยน้ำเสียงของตัวละครจากไลต์โนเวลของผม มันไม่มีเซิร์ฟเวอร์ที่จะเห็นสิ่งที่ผู้เข้าชมพิมพ์ได้"
+ },
+ "81899b4f574b": {
+  "en": "Step 3: Put the model in a worker",
+  "t": "ขั้นตอนที่ 3: ใส่โมเดลไว้ใน worker"
+ },
+ "840de5444fa4": {
+  "en": "<strong>Lock the page down.</strong> A Content Security Policy lists the addresses that a page may contact, and the browser blocks the rest.",
+  "t": "<strong>ล็อกหน้าให้แน่น</strong> Content Security Policy ระบุที่อยู่ที่หน้าเว็บติดต่อได้ และเบราว์เซอร์จะบล็อกที่เหลือ"
+ },
+ "89fae675c8bb": {
+  "en": "Save this as <code>index.html</code>:",
+  "t": "บันทึกเป็น <code>index.html</code>:"
+ },
+ "8ed7ae68792c": {
+  "en": "The model comes to the text, so the text never has to go anywhere.",
+  "t": "โมเดลเป็นฝ่ายมาหาข้อความ ข้อความจึงไม่ต้องไปที่ไหนเลย"
+ },
+ "943a47951e15": {
+  "en": "Save this as <code>main.js</code>:",
+  "t": "บันทึกเป็น <code>main.js</code>:"
+ },
+ "a3c7d53333ff": {
+  "en": "<strong>It needs a decent graphics card.</strong> WebLLM lists this model at about 3.9 GB of graphics memory. A larger one that SoundAlike offers needs about 6.4 GB. Many office laptops and most phones will struggle.",
+  "t": "<strong>มันต้องใช้การ์ดจอที่ดีพอสมควร</strong> WebLLM ระบุว่าโมเดลนี้ใช้หน่วยความจำกราฟิกประมาณ 3.9 GB ส่วนตัวที่ใหญ่กว่าซึ่ง SoundAlike มีให้เลือกต้องใช้ประมาณ 6.4 GB แล็ปท็อปสำนักงานหลายเครื่องและโทรศัพท์ส่วนใหญ่จะรับไม่ค่อยไหว"
+ },
+ "a67ea264b504": {
+  "en": "If you have text that can’t be sent out and a task that AI could help with, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you decide which of these three options fits.",
+  "t": "ถ้าคุณมีข้อความที่ส่งออกไปไม่ได้และงานที่ AI ช่วยได้ <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> ช่วยคุณตัดสินใจได้ว่าทางเลือกไหนในสามทางนี้เหมาะ"
+ },
+ "b28cd88ff865": {
+  "en": "Step 1: Set up the project",
+  "t": "ขั้นตอนที่ 1: ตั้งค่าโปรเจกต์"
+ },
+ "bb97522cf5e3": {
+  "en": "Open the address it prints. On a computer that can’t run the model, the page says so and stops there:",
+  "t": "เปิดที่อยู่ที่มันแสดง บนคอมพิวเตอร์ที่รันโมเดลไม่ได้ หน้าเว็บจะบอกและหยุดตรงนั้น:"
+ },
+ "bd8d7f4a082f": {
+  "en": "<strong>Small models make mistakes.</strong> Check the answers, as in <a href=\"../check-ai-answers-before-anyone-sees-them/\">checking AI answers before anyone sees them</a>.",
+  "t": "<strong>โมเดลเล็กผิดพลาดได้</strong> ตรวจคำตอบ ตามที่อธิบายไว้ใน<a href=\"../check-ai-answers-before-anyone-sees-them/\">ตรวจคำตอบของ AI ก่อนที่ใครจะเห็น</a>"
+ },
+ "bdad8a7dab17": {
+  "en": "Step 2: Create the page",
+  "t": "ขั้นตอนที่ 2: สร้างหน้าเว็บ"
+ },
+ "bec36d65adcf": {
+  "en": "Step 4: Check the computer first, then load",
+  "t": "ขั้นตอนที่ 4: ตรวจคอมพิวเตอร์ก่อน แล้วค่อยโหลด"
+ },
+ "bef5a167ba33": {
+  "en": "<strong>Downloads are still visible.</strong> The model files come from Hugging Face and GitHub, so those companies see the computer’s internet address. They do not see the text. You can host the files yourself if that matters.",
+  "t": "<strong>การดาวน์โหลดยังมองเห็นได้</strong> ไฟล์โมเดลมาจาก Hugging Face และ GitHub บริษัทเหล่านั้นจึงเห็นที่อยู่อินเทอร์เน็ตของคอมพิวเตอร์ แต่ไม่เห็นข้อความ คุณโฮสต์ไฟล์เองได้ถ้าเรื่องนั้นสำคัญ"
+ },
+ "c7f524d0d355": {
+  "en": "<strong>Option A: A cloud service under contract.</strong> Business plans often come with promises about storage and training. This gives you the best models and the least work. If your contract allows it, start here.",
+  "t": "<strong>ทางเลือก A: บริการคลาวด์ภายใต้สัญญา</strong> แผนสำหรับธุรกิจมักมาพร้อมคำสัญญาเรื่องการจัดเก็บและการฝึกโมเดล วิธีนี้ให้โมเดลที่ดีที่สุดและงานน้อยที่สุด ถ้าสัญญาของคุณอนุญาต ให้เริ่มจากตรงนี้"
+ },
+ "d75dfc8b0980": {
+  "en": "When Customer Text Can't Leave the Building: Running an LLM in the Browser · Blog",
+  "t": "เมื่อข้อความของลูกค้าออกจากอาคารไม่ได้: รัน LLM ในเบราว์เซอร์ · บล็อก"
+ },
+ "e540f465a8c3": {
+  "en": "What to know before you rely on it",
+  "t": "สิ่งที่ควรรู้ก่อนพึ่งพามัน"
+ },
+ "ea333bdb5681": {
+  "en": "Your team wants AI to summarize customer notes. The notes hold names, addresses and complaints. Your contract says that they may not be sent to another company, and every AI service you look at is another company.",
+  "t": "ทีมของคุณอยากให้ AI สรุปบันทึกลูกค้า บันทึกเหล่านั้นมีชื่อ ที่อยู่ และเรื่องร้องเรียน สัญญาของคุณบอกว่าห้ามส่งไปให้บริษัทอื่น และบริการ AI ทุกแห่งที่คุณดูก็เป็นบริษัทอื่นทั้งนั้น"
+ },
+ "ed6a18d3cd97": {
+  "en": "<strong>Option B: A model on your own server.</strong> The text stays in your network. You also have to buy a graphics card, run the server, keep it secure and share it between everyone who needs it.",
+  "t": "<strong>ทางเลือก B: โมเดลบนเซิร์ฟเวอร์ของคุณเอง</strong> ข้อความอยู่ในเครือข่ายของคุณ แต่คุณก็ต้องซื้อการ์ดจอ ดูแลเซิร์ฟเวอร์ รักษาความปลอดภัย และแบ่งกันใช้ระหว่างทุกคนที่ต้องการ"
+ }
+}

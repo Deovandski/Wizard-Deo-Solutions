@@ -1,0 +1,138 @@
+{
+ "03c519026290": {
+  "en": "Save this as <code>count-versions.mjs</code>. It needs Node 18 or newer and Git, and it reads your repository without changing it. Change <code>CODE</code> to the kinds of files that you write yourself.",
+  "t": "Salve isto como <code>count-versions.mjs</code>. Precisa do Node 18 ou mais recente e do Git, e lê o seu repositório sem alterá-lo. Mude <code>CODE</code> para os tipos de arquivo que você mesmo escreve."
+ },
+ "08aea28a21c8": {
+  "en": "Step 1: Write down your versions",
+  "t": "Passo 1: Anote as suas versões"
+ },
+ "0cb061192510": {
+  "en": "Dates would be easier to write. Commits are exact, and nobody has to ask what “early December” included.",
+  "t": "Datas seriam mais fáceis de escrever. Commits são exatos, e ninguém precisa perguntar o que “início de dezembro” incluía."
+ },
+ "1a8bc19253f5": {
+  "en": "Turn your Git history into a public page with the dates, changes and size of each version, using two short scripts and one file you write yourself.",
+  "t": "Transforme o seu histórico do Git em uma página pública com as datas, as mudanças e o tamanho de cada versão, usando dois scripts curtos e um arquivo que você mesmo escreve."
+ },
+ "1b2be77f3216": {
+  "en": "Your client asks what happened in the last three months. You know that it was a lot. You open the list of changes, and it says “fix”, “fix again” and “update packages”. The work is all there, and none of it is visible.",
+  "t": "O seu cliente pergunta o que aconteceu nos últimos três meses. Você sabe que foi muita coisa. Abre a lista de mudanças e ela diz “corrigir”, “corrigir de novo” e “atualizar pacotes”. O trabalho está todo ali, e nada dele é visível."
+ },
+ "278cb1e562ec": {
+  "en": "What the numbers don’t say",
+  "t": "O que os números não dizem"
+ },
+ "3d247d67f095": {
+  "en": "Use the same numbers in your monthly report to a client, so both come from one place.",
+  "t": "Use os mesmos números no seu relatório mensal para um cliente, para que os dois venham do mesmo lugar."
+ },
+ "41d161e7e1a9": {
+  "en": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Get-GitHistoryStats\">Get-GitHistoryStats</a> is a longer version of the first script. It also counts issues from GitHub and lists in data files.",
+  "t": "O <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Get-GitHistoryStats\">Get-GitHistoryStats</a> é uma versão mais longa do primeiro script. Ele também conta issues do GitHub e listas em arquivos de dados."
+ },
+ "430d38777f68": {
+  "en": "Save this as <code>history-page.mjs</code>:",
+  "t": "Salve isto como <code>history-page.mjs</code>:"
+ },
+ "479d8a6c1713": {
+  "en": "Count what your users care about, such as reports, languages or supported devices. If they are in a data file, Git can read that file at every version.",
+  "t": "Conte o que importa para os seus usuários, como relatórios, idiomas ou dispositivos compatíveis. Se isso está em um arquivo de dados, o Git consegue ler esse arquivo em cada versão."
+ },
+ "4a84208a2d80": {
+  "en": "Run both scripts before each deploy, and the numbers of the current version stay up to date.",
+  "t": "Execute os dois scripts antes de cada deploy, e os números da versão atual ficam em dia."
+ },
+ "6638a6d286d0": {
+  "en": "With the four versions of my game, it gives this:",
+  "t": "Com as quatro versões do meu jogo, o resultado é este:"
+ },
+ "67432fd18e5a": {
+  "en": "<strong>Commits aren’t effort.</strong> With AI agents, a day can have a hundred of them. My game’s counts are high for that reason, and <a href=\"../write-an-honest-ai-disclosure/\">the disclosure</a> says who wrote the code.",
+  "t": "<strong>Commits não são esforço.</strong> Com agentes de IA, um dia pode ter uma centena deles. As contagens do meu jogo são altas por esse motivo, e <a href=\"../write-an-honest-ai-disclosure/\">a divulgação</a> diz quem escreveu o código."
+ },
+ "6c3c09e4f121": {
+  "en": "Create <code>versions.json</code> with the first and last commit of each version. The current one has no end yet.",
+  "t": "Crie o <code>versions.json</code> com o primeiro e o último commit de cada versão. A atual ainda não tem fim."
+ },
+ "74cb69911bb7": {
+  "en": "When Progress Is Hard to Show: Building a History Page from Git · Blog",
+  "t": "Quando é difícil mostrar o progresso: criando uma página de histórico a partir do Git · Blog"
+ },
+ "860d17e427aa": {
+  "en": "When Progress Is Hard to Show: Building a History Page from Git",
+  "t": "Quando é difícil mostrar o progresso: criando uma página de histórico a partir do Git"
+ },
+ "8932242df497": {
+  "en": "<strong>Option B: Generate a changelog from commits.</strong> It never forgets. It also publishes every “fix again”, and few clients want to read that.",
+  "t": "<strong>Opção B: Gerar um changelog a partir dos commits.</strong> Ele nunca esquece. Também publica cada “corrigir de novo”, e poucos clientes querem ler isso."
+ },
+ "8fdcf7e77278": {
+  "en": "Two decisions are worth a second look:",
+  "t": "Duas decisões merecem um segundo olhar:"
+ },
+ "94845bc34bae": {
+  "en": "<strong>Option A: Write a changelog by hand.</strong> It has the best sentences, and it is the first thing to be skipped in a busy week.",
+  "t": "<strong>Opção A: Escrever um changelog à mão.</strong> Tem as melhores frases e é a primeira coisa a ser pulada em uma semana corrida."
+ },
+ "985add1f899e": {
+  "en": "People forget what a project looked like at the start, and the people who built it forget first. The history is already in your repository. It needs one honest sentence for each version, and someone to count.",
+  "t": "As pessoas esquecem como um projeto era no começo, e quem o construiu esquece primeiro. O histórico já está no seu repositório. Ele precisa de uma frase honesta para cada versão e de alguém para contar."
+ },
+ "a62f5e5ae700": {
+  "en": "If you need to show a client or an owner where the time went, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you build that view from what you already have.",
+  "t": "Se você precisa mostrar a um cliente ou a um dono para onde foi o tempo, a <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> pode ajudar você a montar essa visão com o que você já tem."
+ },
+ "ae02a2726ed7": {
+  "en": "Step 2: Count",
+  "t": "Passo 2: Conte"
+ },
+ "aea565bb4147": {
+  "en": "<strong>A finished version keeps its numbers.</strong> The script skips a version that has an end and has been counted. Your page doesn’t change its story when you later clean up the repository.",
+  "t": "<strong>Uma versão concluída mantém os seus números.</strong> O script pula uma versão que tem fim e já foi contada. A sua página não muda a história quando você arruma o repositório mais tarde."
+ },
+ "af37b3ffac5a": {
+  "en": "<strong>It counts merged pull requests by their title.</strong> Git has no such number. The script looks for the titles that GitHub writes, and a team that renames them will get a zero.",
+  "t": "<strong>Ele conta os pull requests mesclados pelo título.</strong> O Git não tem esse número. O script procura os títulos que o GitHub escreve, e uma equipe que os renomeia vai obter zero."
+ },
+ "b8e1b97cfd66": {
+  "en": "Let the project count its own work, and keep the numbers of finished versions as they were.",
+  "t": "Deixe o projeto contar o próprio trabalho e mantenha os números das versões concluídas como estavam."
+ },
+ "bdd34c7cc2e3": {
+  "en": "<strong>Lines of code aren’t progress.</strong> A good cleanup makes the number smaller. I show it because it gives a feeling for size, next to numbers that mean more to a player, such as how many kinds of fish there are.",
+  "t": "<strong>Linhas de código não são progresso.</strong> Uma boa limpeza deixa o número menor. Eu o mostro porque dá uma noção de tamanho, ao lado de números que significam mais para um jogador, como quantos tipos de peixe existem."
+ },
+ "cfab279b7712": {
+  "en": "<strong>Option C: Your words, counted numbers.</strong> You write one sentence for each version. A script adds the dates, the merged changes and the size.",
+  "t": "<strong>Opção C: Suas palavras, números contados.</strong> Você escreve uma frase para cada versão. Um script acrescenta as datas, as mudanças mescladas e o tamanho."
+ },
+ "d303a733490a": {
+  "en": "Step 4: Add a picture of each version",
+  "t": "Passo 4: Adicione uma imagem de cada versão"
+ },
+ "d6531ed920a1": {
+  "en": "This article shows how to build a history page that counts the work from your Git repository, and adds the one thing that Git can’t know: what each version meant.",
+  "t": "Este artigo mostra como criar uma página de histórico que conta o trabalho a partir do seu repositório Git e acrescenta a única coisa que o Git não pode saber: o que cada versão significou."
+ },
+ "ea724f7ca196": {
+  "en": "Numbers convince people who already care. A screenshot shows the progress to everyone else. Take them when a version ends, because it is much harder later. For my game, a script goes back to an old commit, starts the game as it was then and takes the pictures again.",
+  "t": "Números convencem quem já se importa. Uma captura de tela mostra o progresso para todo o resto. Faça as capturas quando uma versão termina, porque depois é muito mais difícil. No meu jogo, um script volta a um commit antigo, inicia o jogo como ele era e faz as imagens de novo."
+ },
+ "eb9b28ee0c71": {
+  "en": "My fishing game has <a href=\"https://deovandski.github.io/Sinoi-the-fisherman/history.html\">such a page</a>. The reason was simple: “This is history in the making so I want to preserve the progress.” Each version has its numbers, what a player could do in it, and screenshots.",
+  "t": "O meu jogo de pesca tem <a href=\"https://deovandski.github.io/Sinoi-the-fisherman/history.html\">uma página assim</a>. O motivo foi simples: “Isto é história em construção, então quero preservar o progresso.” Cada versão tem os seus números, o que um jogador podia fazer nela e capturas de tela."
+ },
+ "f841d55c2c6c": {
+  "en": "<strong>It refuses to count half a history.</strong> Build services often download only the newest commit, and every number would be wrong without any error. In GitHub Actions, set <code>fetch-depth: 0</code> on the checkout step.",
+  "t": "<strong>Ele se recusa a contar metade de um histórico.</strong> Os serviços de build costumam baixar só o commit mais novo, e todos os números ficariam errados sem nenhum erro. No GitHub Actions, defina <code>fetch-depth: 0</code> na etapa de checkout."
+ },
+ "fc98c938b39a": {
+  "en": "<strong>It publishes your pace.</strong> Think about whether clients should see a quiet month before you make the page public.",
+  "t": "<strong>Ele publica o seu ritmo.</strong> Pense se os clientes devem ver um mês parado antes de tornar a página pública."
+ },
+ "fcf45be56fd5": {
+  "en": "Step 3: Write the page",
+  "t": "Passo 3: Escreva a página"
+ }
+}

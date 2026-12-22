@@ -1,0 +1,142 @@
+{
+ "02a77dd8c2bd": {
+  "en": "What a budget can’t tell you",
+  "t": "예산이 알려 줄 수 없는 것"
+ },
+ "09de98809284": {
+  "en": "Step 2: Run it on your finished site",
+  "t": "2단계: 완성된 사이트에서 실행하기"
+ },
+ "0b4fa717aaf8": {
+  "en": "If you would like an AI agent to do the review, I published a free skill that builds an Astro site, measures each page and lists the fixes in order: <a href=\"https://www.agensi.io/skills/astro-performance-review\">Astro Performance Review</a>.",
+  "t": "AI 에이전트에게 검토를 맡기고 싶다면, Astro 사이트를 빌드하고, 페이지마다 재고, 고칠 것을 순서대로 나열하는 무료 스킬을 공개해 두었습니다: <a href=\"https://www.agensi.io/skills/astro-performance-review\">Astro Performance Review</a>."
+ },
+ "0bed08a47789": {
+  "en": "It happens faster with an AI assistant, because adding things has become so easy. This article shows how to give each page a budget, check it on every build, and find what to cut first.",
+  "t": "AI 도우미를 쓰면 더 빨리 이렇게 됩니다. 무언가를 추가하는 일이 너무 쉬워졌기 때문입니다. 이 글에서는 페이지마다 예산을 정하고, 빌드할 때마다 확인하고, 무엇부터 줄일지 찾는 방법을 소개합니다."
+ },
+ "0cf703f43582": {
+  "en": "<strong>Give special pages their own limits.</strong> A page with a game may cost more than your contact page.",
+  "t": "<strong>특별한 페이지에는 따로 한도를 주세요.</strong> 게임이 있는 페이지는 연락처 페이지보다 비용이 더 들 수 있습니다."
+ },
+ "1c0e61a088ec": {
+  "en": "<strong>Show the table in the pull request.</strong> GitHub Actions can print it on the summary page of each run.",
+  "t": "<strong>풀 리퀘스트에 표를 보여 주세요.</strong> GitHub Actions는 실행마다 요약 페이지에 표를 출력할 수 있습니다."
+ },
+ "2b1c4fbd5319": {
+  "en": "Step 3: Set limits you can keep",
+  "t": "3단계: 지킬 수 있는 한도 정하기"
+ },
+ "2e512e059ccc": {
+  "en": "These are common causes, roughly in the order worth checking:",
+  "t": "흔한 원인을, 대략 확인할 만한 순서대로 적었습니다."
+ },
+ "383b1d1540f3": {
+  "en": "This script needs Node.js 20 or later. Save it as <code>page-weight.mjs</code>:",
+  "t": "이 스크립트에는 Node.js 20 이상이 필요합니다. <code>page-weight.mjs</code>로 저장하세요."
+ },
+ "5098277ac187": {
+  "en": "<strong>This short version leaves things out.</strong> It doesn’t count fonts, scripts written inside the page, or scripts that load other scripts. A <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Measure-PageWeight\">longer version in Python</a> counts the last two.",
+  "t": "<strong>이 짧은 버전은 빠뜨리는 것이 있습니다.</strong> 글꼴, 페이지 안에 쓴 스크립트, 다른 스크립트를 불러오는 스크립트는 세지 않습니다. <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Measure-PageWeight\">Python으로 쓴 더 긴 버전</a>은 뒤의 두 가지도 셉니다."
+ },
+ "5b43d8b81b16": {
+  "en": "<strong>Option B: Pay for monitoring.</strong> A service can watch your live site and send alerts. It tells you that the site became slower, after it did.",
+  "t": "<strong>옵션 B: 돈을 내고 모니터링한다.</strong> 서비스가 실제 사이트를 지켜보고 알림을 보내 줍니다. 사이트가 느려졌다는 것을, 느려진 뒤에 알려 줍니다."
+ },
+ "606200d87270": {
+  "en": "If your site lives in a subfolder of its address, add that as the second part, for example <code>/my-site</code>. On a small test site, it prints this and ends with an error:",
+  "t": "사이트가 주소의 하위 폴더에 있다면 <code>/my-site</code>처럼 두 번째 부분으로 추가하세요. 작은 테스트 사이트에서는 이렇게 출력하고 오류로 끝납니다."
+ },
+ "6094cd89bbf0": {
+  "en": "<strong>Data inside the HTML.</strong> Move anything over a few kilobytes into its own file and fetch it when needed.",
+  "t": "<strong>HTML 안의 데이터.</strong> 몇 킬로바이트가 넘는 것은 별도 파일로 옮기고 필요할 때 가져오세요."
+ },
+ "682d9513a7f8": {
+  "en": "<strong>Games and animations that start on their own.</strong> Start them when they come into view.",
+  "t": "<strong>저절로 시작되는 게임과 애니메이션.</strong> 화면에 들어올 때 시작하게 하세요."
+ },
+ "823a8c6564d1": {
+  "en": "A budget is a limit per page: so many kilobytes of HTML, of styles and of scripts, and so many pictures loaded at the start. A short script measures the finished site and stops when a page goes over. The person or AI that made the change finds out while the change is still open.",
+  "t": "예산은 페이지마다 두는 한도입니다. HTML, 스타일, 스크립트는 각각 몇 킬로바이트까지, 처음에 불러오는 그림은 몇 장까지라고 정합니다. 짧은 스크립트가 완성된 사이트를 재고, 한도를 넘는 페이지가 있으면 멈춥니다. 변경한 사람이나 AI는 그 변경이 아직 열려 있는 동안 알게 됩니다."
+ },
+ "90e21034c729": {
+  "en": "When Your Website Gets Slower Every Month: Setting a Page Weight Budget · Blog",
+  "t": "웹사이트가 달마다 느려질 때: 페이지 용량 예산 정하기 · 블로그"
+ },
+ "9e959bee8c0d": {
+  "en": "Step 1: Measure every page",
+  "t": "1단계: 모든 페이지 재기"
+ },
+ "ad4ff3c73b90": {
+  "en": "Step 5: Fix the heaviest thing first",
+  "t": "5단계: 가장 무거운 것부터 고치기"
+ },
+ "b3e24289a5d2": {
+  "en": "Nobody decides to build a slow website. Someone adds a map to one page, then a chart, then a gallery. Each change looks fine on a fast office computer. A year later, a visitor on a phone waits six seconds for your opening hours.",
+  "t": "느린 웹사이트를 만들기로 마음먹는 사람은 없습니다. 누군가 한 페이지에 지도를 추가하고, 그다음에는 차트를, 그다음에는 갤러리를 추가합니다. 변경 하나하나는 사무실의 빠른 컴퓨터에서 멀쩡해 보입니다. 1년 뒤, 휴대폰을 쓰는 방문자는 영업시간을 보려고 6초를 기다립니다."
+ },
+ "bd01b4fa9bcb": {
+  "en": "<strong>Pictures below the first screen.</strong> Add <code>loading=\"lazy\"</code>.",
+  "t": "<strong>첫 화면 아래에 있는 그림.</strong> <code>loading=\"lazy\"</code>를 추가하세요."
+ },
+ "c72448e65c73": {
+  "en": "A page rarely becomes slow in one step. A budget turns a slow decline into a clear message on the day it happens, when the fix is still small.",
+  "t": "페이지가 한 번에 느려지는 일은 드뭅니다. 예산은 서서히 나빠지는 일을, 그 일이 일어난 날에, 아직 고칠 것이 작을 때 분명한 메시지로 바꿔 줍니다."
+ },
+ "d08027380678": {
+  "en": "Run it once and look at the numbers. Set each limit a little above your heaviest normal page. The aim is to stop growth, and you can lower the limits as you improve things.",
+  "t": "한 번 실행해서 숫자를 보세요. 각 한도를 평범한 페이지 중 가장 무거운 것보다 조금 위로 정하세요. 목표는 더 커지지 않게 막는 것이고, 개선하면서 한도를 낮추면 됩니다."
+ },
+ "d35d36151ecc": {
+  "en": "Step 4: Add it to your build",
+  "t": "4단계: 빌드에 추가하기"
+ },
+ "d75c6c974f44": {
+  "en": "<strong>Option A: Run a speed test now and then.</strong> Tools such as Lighthouse are free and detailed. They are also run when somebody remembers, usually after a customer complains. By then, twenty changes are mixed together.",
+  "t": "<strong>옵션 A: 가끔 속도 테스트를 한다.</strong> Lighthouse 같은 도구는 무료이고 자세합니다. 하지만 누군가 생각났을 때, 대개는 고객이 불평한 뒤에야 실행합니다. 그때는 변경 스무 개가 뒤섞여 있습니다."
+ },
+ "df0bf2910ea3": {
+  "en": "<strong>Tell your AI agent the rule.</strong> One line in <code>CLAUDE.md</code>, such as “nothing heavy loads before the visitor opens it”, prevents most problems before the script sees them.",
+  "t": "<strong>AI 에이전트에게 규칙을 알려 주세요.</strong> <code>CLAUDE.md</code>에 “방문자가 열기 전에는 무거운 것을 불러오지 말 것” 같은 한 줄만 있어도 스크립트가 보기 전에 대부분의 문제를 막습니다."
+ },
+ "e349e33201e9": {
+  "en": "If one page needs more for a good reason, raise the limit on purpose and write down why. My rule is that this happens in the same pull request as the change, so that somebody has to agree to it.",
+  "t": "한 페이지에 타당한 이유로 더 필요하다면, 의도적으로 한도를 올리고 이유를 적으세요. 제 규칙은 그 변경과 같은 풀 리퀘스트에서 올리는 것입니다. 그래야 누군가 동의하는 절차를 거치게 됩니다."
+ },
+ "e39063d8197d": {
+  "en": "It compresses each file before measuring, because that is how most web hosts send it.",
+  "t": "웹 호스팅 서비스는 대부분 파일을 압축해서 보내므로, 스크립트도 재기 전에 파일을 하나씩 압축합니다."
+ },
+ "e6d7b125a90b": {
+  "en": "<strong>It measures size, not speed.</strong> A small script can still be slow. Use Lighthouse or real visitor data for that.",
+  "t": "<strong>속도가 아니라 크기를 잽니다.</strong> 작은 스크립트도 느릴 수 있습니다. 속도는 Lighthouse나 실제 방문자 데이터로 확인하세요."
+ },
+ "e87b4a23acba": {
+  "en": "<strong>A large library used by one feature.</strong> Load maps and charts with <code>import()</code> when the visitor opens them.",
+  "t": "<strong>기능 하나만 쓰는 큰 라이브러리.</strong> 지도와 차트는 방문자가 열 때 <code>import()</code>로 불러오세요."
+ },
+ "edf0fd57e5f8": {
+  "en": "Now every tab is a page of its own. The home page starts out with empty tabs and fetches each one the first time it is opened. It went down to 17 KB of HTML and 14 KB of scripts. The tabs still work offline once they have been opened, and each one can now be found by search engines at its own address.",
+  "t": "이제는 탭마다 자기 페이지가 있습니다. 홈페이지는 빈 탭으로 시작하고, 각 탭은 처음 열릴 때 가져옵니다. HTML은 17 KB로, 스크립트는 14 KB로 줄었습니다. 한 번 연 탭은 여전히 오프라인에서도 작동하고, 이제는 검색 엔진이 탭마다 고유한 주소로 찾을 수 있습니다."
+ },
+ "eec4f3a382f0": {
+  "en": "The home page of <a href=\"https://deovandski.com\">my personal site</a> has dozens of tabs, from cooking to aviation. Every tab used to be sent with the page, including the ones nobody opened. That came to 278 KB of HTML and 147 KB of scripts, after compression.",
+  "t": "<a href=\"https://deovandski.com\">제 개인 사이트</a>의 홈페이지에는 요리부터 항공까지 탭이 수십 개 있습니다. 예전에는 아무도 열지 않은 것까지 모든 탭이 페이지와 함께 전송되었습니다. 압축한 뒤에도 HTML이 278 KB, 스크립트가 147 KB였습니다."
+ },
+ "f27435ebf64a": {
+  "en": "<strong>It only reads finished HTML files.</strong> A site that builds its pages on a server needs a different tool.",
+  "t": "<strong>완성된 HTML 파일만 읽습니다.</strong> 서버에서 페이지를 만드는 사이트에는 다른 도구가 필요합니다."
+ },
+ "f291b091cf6e": {
+  "en": "Option C: Put a budget in your build",
+  "t": "옵션 C: 빌드에 예산을 둔다"
+ },
+ "f6129e1fc2c1": {
+  "en": "Measure what each page costs a visitor, and hear about it before they do.",
+  "t": "페이지마다 방문자에게 드는 비용을 재고, 방문자보다 먼저 알아차리세요."
+ },
+ "fe8ac2132fcd": {
+  "en": "<strong>Content that nobody has opened.</strong> Tabs, dialogs and folded sections are often sent in full with the page.",
+  "t": "<strong>아무도 열지 않은 콘텐츠.</strong> 탭, 대화 상자, 접힌 영역이 페이지와 함께 통째로 전송되는 경우가 많습니다."
+ }
+}

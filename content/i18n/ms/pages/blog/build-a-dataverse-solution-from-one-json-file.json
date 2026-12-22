@@ -1,0 +1,142 @@
+{
+ "0ed0e718128e": {
+  "en": "If you would like help designing or cleaning up a Dataverse solution, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help.",
+  "t": "Jika anda mahukan bantuan untuk mereka bentuk atau mengemaskan solution Dataverse, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> boleh membantu."
+ },
+ "1e4301a62743": {
+  "en": "What Microsoft gives you",
+  "t": "Apa yang diberikan oleh Microsoft"
+ },
+ "2148fdb74cba": {
+  "en": "<strong>Change it and build again.</strong> Component IDs come from the names, so a new build is made to update the same tables instead of adding copies. Raise the version number each time.",
+  "t": "<strong>Ubah dan bina semula.</strong> ID komponen datang daripada nama, jadi binaan baharu dibuat untuk mengemas kini jadual yang sama dan bukannya menambah salinan. Naikkan nombor versi setiap kali."
+ },
+ "2771f73744d4": {
+  "en": "The dry run prints what would be created and writes nothing:",
+  "t": "Larian percubaan memaparkan apa yang akan dicipta dan tidak menulis apa-apa:"
+ },
+ "277bd9949d09": {
+  "en": "Describe your tables, views and roles once, and let a script write the solution for you.",
+  "t": "Terangkan jadual, paparan dan peranan anda sekali, dan biarkan skrip menulis solution itu untuk anda."
+ },
+ "2e2861930e0b": {
+  "en": "This article shows how to describe a small Dataverse solution in one JSON file, check it before anything is created, and turn it into a zip file you can import.",
+  "t": "Artikel ini menunjukkan cara menerangkan solution Dataverse yang kecil dalam satu fail JSON, menyemaknya sebelum apa-apa dicipta, dan menukarkannya menjadi fail zip yang boleh anda import."
+ },
+ "3676ddaf2132": {
+  "en": "Run the same command without <code>--dry-run</code>:",
+  "t": "Jalankan perintah yang sama tanpa <code>--dry-run</code>:"
+ },
+ "3a1c7048d4a1": {
+  "en": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/New-DataverseSolution\">New-DataverseSolution</a> is an open source Python script from my collection. It reads a JSON file and writes an unmanaged solution zip. It needs Python 3.9 or later and nothing else.",
+  "t": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/New-DataverseSolution\">New-DataverseSolution</a> ialah skrip Python sumber terbuka daripada koleksi saya. Ia membaca fail JSON dan menulis zip solution tak terurus (unmanaged). Ia memerlukan Python 3.9 atau lebih baharu dan tiada yang lain."
+ },
+ "46150161b1c9": {
+  "en": "Step 4: Import it into a development environment",
+  "t": "Langkah 4: Import ke persekitaran pembangunan"
+ },
+ "50218637ebfb": {
+  "en": "In the maker portal, go to <strong>Solutions</strong> and select <strong>Import solution</strong>.",
+  "t": "Dalam portal maker, pergi ke <strong>Solutions</strong> dan pilih <strong>Import solution</strong>."
+ },
+ "5f598423d96b": {
+  "en": "Microsoft also documents creating tables from code with the <a href=\"https://learn.microsoft.com/en-us/powerapps/developer/data-platform/webapi/create-update-entity-definitions-using-web-api\">Dataverse Web API</a>. It is the supported way to do this in code, and a good fit when you already have an app registration and are comfortable writing the calls.",
+  "t": "Microsoft juga mendokumentasikan cara mencipta jadual daripada kod dengan <a href=\"https://learn.microsoft.com/en-us/powerapps/developer/data-platform/webapi/create-update-entity-definitions-using-web-api\">Dataverse Web API</a>. Itulah cara yang disokong untuk membuatnya dalam kod, dan sesuai apabila anda sudah ada pendaftaran apl dan selesa menulis panggilannya."
+ },
+ "699b4d0e29d3": {
+  "en": "Open the table, the view and the role, and check each one. The output in this article comes from the script, so this is where you confirm the result in Dataverse.",
+  "t": "Buka jadual, paparan dan peranan itu, dan semak setiap satu. Output dalam artikel ini datang daripada skrip, jadi di sinilah anda mengesahkan hasilnya dalam Dataverse."
+ },
+ "6d628b056f52": {
+  "en": "Describe a small Dataverse solution in one JSON file, check it before anything is created, and turn it into a zip file you can import into a development environment.",
+  "t": "Terangkan solution Dataverse yang kecil dalam satu fail JSON, semaknya sebelum apa-apa dicipta, dan tukarkannya menjadi fail zip yang boleh anda import ke persekitaran pembangunan."
+ },
+ "704c0d416de2": {
+  "en": "Save this as <code>solution.json</code>. It holds one choice, one table with three extra columns, one view and one security role.",
+  "t": "Simpan ini sebagai <code>solution.json</code>. Ia mengandungi satu pilihan, satu jadual dengan tiga lajur tambahan, satu paparan dan satu peranan keselamatan."
+ },
+ "718f66ca982c": {
+  "en": "When Clicking Through the Maker Portal Isn't Enough: Building a Dataverse Solution from One JSON File",
+  "t": "Apabila Mengklik dalam Portal Maker Tidak Mencukupi: Membina Solution Dataverse daripada Satu Fail JSON"
+ },
+ "71ca8a2c149e": {
+  "en": "Step 3: Build the zip",
+  "t": "Langkah 3: Bina zip"
+ },
+ "7eb4b670a671": {
+  "en": "Once it looks right, export the solution from the development environment. That export is what belongs in source control, and what you promote to test and production.",
+  "t": "Sebaik sahaja ia kelihatan betul, eksport solution itu daripada persekitaran pembangunan. Eksport itulah yang patut berada dalam kawalan sumber, dan yang anda naikkan ke ujian dan pengeluaran."
+ },
+ "8eb5f21e8a64": {
+  "en": "Step 1: Describe the solution",
+  "t": "Langkah 1: Terangkan solution"
+ },
+ "921635685b34": {
+  "en": "Step 2: Check it before you build it",
+  "t": "Langkah 2: Semak sebelum anda membinanya"
+ },
+ "9a0b6bde045a": {
+  "en": "<strong>Know the limits.</strong> Many-to-many relationships, alternate keys, charts, dashboards and business rules are not covered. Removing a column from the JSON does not delete it from Dataverse.",
+  "t": "<strong>Ketahui hadnya.</strong> Hubungan banyak-ke-banyak, kunci alternatif, carta, papan pemuka dan peraturan perniagaan tidak diliputi. Membuang lajur daripada JSON tidak memadamkannya daripada Dataverse."
+ },
+ "a3d6fb2b9b6b": {
+  "en": "For this example, the 45 lines of JSON become <code>ContosoProjects_1_0_0_0_unmanaged.zip</code>, with about 1,200 lines of XML inside that you did not have to write.",
+  "t": "Untuk contoh ini, 45 baris JSON menjadi <code>ContosoProjects_1_0_0_0_unmanaged.zip</code>, dengan kira-kira 1,200 baris XML di dalamnya yang tidak perlu anda tulis."
+ },
+ "a87bc98aa5f6": {
+  "en": "<strong>Option A: The maker portal.</strong> This is the right choice for a table or two. You see what you are building and Dataverse checks each step. The cost shows up later, because there is no file to review and nothing to run again.",
+  "t": "<strong>Pilihan A: Portal maker.</strong> Inilah pilihan yang tepat untuk satu atau dua jadual. Anda nampak apa yang sedang dibina dan Dataverse menyemak setiap langkah. Kosnya muncul kemudian, kerana tiada fail untuk disemak dan tiada apa-apa untuk dijalankan semula."
+ },
+ "abb5e5f0f621": {
+  "en": "The maker portal is still the best place for small changes, and the Web API is the supported route for code. A JSON file fits in between. It gives you something to review, repeat and hand to a colleague while the design is still cheap to change.",
+  "t": "Portal maker masih tempat terbaik untuk perubahan kecil, dan Web API ialah laluan yang disokong untuk kod. Fail JSON berada di antara kedua-duanya. Ia memberi anda sesuatu untuk disemak, diulang dan diserahkan kepada rakan sekerja sementara reka bentuk masih murah untuk diubah."
+ },
+ "b4c8e1858ecc": {
+  "en": "Select <strong>Publish all customizations</strong>.",
+  "t": "Pilih <strong>Publish all customizations</strong>."
+ },
+ "b574fb14646d": {
+  "en": "<strong>Option B: Export and unpack.</strong> The Power Platform CLI can export a solution from Dataverse and unpack it into files with <code>pac solution export</code> and <code>pac solution unpack</code>. This is how you should keep a solution in source control. It starts from a solution that already exists, though, so the first build is still by hand.",
+  "t": "<strong>Pilihan B: Eksport dan bongkar.</strong> Power Platform CLI boleh mengeksport solution daripada Dataverse dan membongkarnya menjadi fail dengan <code>pac solution export</code> dan <code>pac solution unpack</code>. Beginilah cara anda patut menyimpan solution dalam kawalan sumber. Namun ia bermula daripada solution yang sudah wujud, jadi binaan pertama masih dibuat secara manual."
+ },
+ "b9d02e7cdfca": {
+  "en": "When Clicking Through the Maker Portal Isn't Enough: Building a Dataverse Solution from One JSON File · Blog",
+  "t": "Apabila Mengklik dalam Portal Maker Tidak Mencukupi: Membina Solution Dataverse daripada Satu Fail JSON · Blog"
+ },
+ "be953825f8b2": {
+  "en": "Pick the zip file and finish the import.",
+  "t": "Pilih fail zip itu dan selesaikan import."
+ },
+ "d1d4ec9a42e7": {
+  "en": "Mistakes stop here instead of halfway through an import. If you forget the prefix on a column, you get this:",
+  "t": "Kesilapan terhenti di sini dan bukannya di pertengahan import. Jika anda terlupa awalan pada satu lajur, anda mendapat ini:"
+ },
+ "d2b40259bf7e": {
+  "en": "None of these gives you a short file that a colleague can read in two minutes and say “that column should be required” before anything exists. For prototypes, demos and first versions, that review is where most of the time is saved.",
+  "t": "Tiada satu pun daripada ini memberi anda fail pendek yang boleh dibaca oleh rakan sekerja dalam dua minit lalu berkata “lajur itu patut diwajibkan” sebelum apa-apa wujud. Untuk prototaip, demo dan versi pertama, semakan itulah yang menjimatkan paling banyak masa."
+ },
+ "e222b65dc036": {
+  "en": "<strong>Read this before you use it.</strong> The script writes the solution’s <code>customizations.xml</code> file for you. Microsoft <a href=\"https://learn.microsoft.com/en-us/power-platform/alm/when-edit-customization-file\">does not support</a> defining tables, columns, choices or security roles by editing that file. Treat the zip as a fast way to get a first version into a development environment. Check it there, then export the solution from Dataverse and move that export forward. Never import the generated zip into production.",
+  "t": "<strong>Baca ini sebelum anda menggunakannya.</strong> Skrip ini menulis fail <code>customizations.xml</code> solution itu untuk anda. Microsoft <a href=\"https://learn.microsoft.com/en-us/power-platform/alm/when-edit-customization-file\">tidak menyokong</a> penentuan jadual, lajur, pilihan atau peranan keselamatan dengan menyunting fail itu. Anggap zip itu sebagai cara pantas untuk memasukkan versi pertama ke dalam persekitaran pembangunan. Semaknya di sana, kemudian eksport solution itu daripada Dataverse dan bawa eksport tersebut ke hadapan. Jangan sekali-kali import zip yang dijana itu ke dalam pengeluaran."
+ },
+ "e39e87fc80e6": {
+  "en": "Option C: One JSON file and a script",
+  "t": "Pilihan C: Satu fail JSON dan satu skrip"
+ },
+ "e55fe06587ff": {
+  "en": "You need a new set of Dataverse tables. You open the maker portal, add a table, add its columns one at a time, build a choice, then a view, then a security role. A week later someone asks for the same thing in another environment with a different publisher prefix, and you start clicking again.",
+  "t": "Anda memerlukan satu set jadual Dataverse yang baharu. Anda membuka portal maker, menambah jadual, menambah lajurnya satu demi satu, membina pilihan, kemudian paparan, kemudian peranan keselamatan. Seminggu kemudian seseorang meminta perkara yang sama dalam persekitaran lain dengan awalan penerbit yang berbeza, dan anda mula mengklik semula."
+ },
+ "e5b037156219": {
+  "en": "Step 5: Export it and move the export forward",
+  "t": "Langkah 5: Eksport dan bawa eksport itu ke hadapan"
+ },
+ "e80bd5e9829d": {
+  "en": "<strong>Add more to the file.</strong> The script also handles forms, environment variables, a model-driven app, plug-in assemblies, custom APIs and cloud flows.",
+  "t": "<strong>Tambah lagi pada fail itu.</strong> Skrip ini juga mengendalikan borang, pemboleh ubah persekitaran, apl model-driven, himpunan plug-in, API tersuai dan aliran awan."
+ },
+ "fd620f007182": {
+  "en": "Where they fall short",
+  "t": "Di mana kekurangannya"
+ }
+}

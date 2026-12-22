@@ -1,0 +1,142 @@
+{
+ "02a77dd8c2bd": {
+  "en": "What a budget can’t tell you",
+  "t": "Lo que un presupuesto no puede decirte"
+ },
+ "09de98809284": {
+  "en": "Step 2: Run it on your finished site",
+  "t": "Paso 2: ejecútalo sobre tu sitio terminado"
+ },
+ "0b4fa717aaf8": {
+  "en": "If you would like an AI agent to do the review, I published a free skill that builds an Astro site, measures each page and lists the fixes in order: <a href=\"https://www.agensi.io/skills/astro-performance-review\">Astro Performance Review</a>.",
+  "t": "Si quieres que un agente de IA haga la revisión, he publicado una skill gratuita que construye un sitio en Astro, mide cada página y enumera los arreglos por orden: <a href=\"https://www.agensi.io/skills/astro-performance-review\">Astro Performance Review</a>."
+ },
+ "0bed08a47789": {
+  "en": "It happens faster with an AI assistant, because adding things has become so easy. This article shows how to give each page a budget, check it on every build, and find what to cut first.",
+  "t": "Con un asistente de IA ocurre más rápido, porque añadir cosas se ha vuelto facilísimo. Este artículo explica cómo dar un presupuesto a cada página, comprobarlo en cada build y encontrar qué recortar primero."
+ },
+ "0cf703f43582": {
+  "en": "<strong>Give special pages their own limits.</strong> A page with a game may cost more than your contact page.",
+  "t": "<strong>Da a las páginas especiales sus propios límites.</strong> Una página con un juego puede costar más que tu página de contacto."
+ },
+ "1c0e61a088ec": {
+  "en": "<strong>Show the table in the pull request.</strong> GitHub Actions can print it on the summary page of each run.",
+  "t": "<strong>Muestra la tabla en la pull request.</strong> GitHub Actions puede imprimirla en la página de resumen de cada ejecución."
+ },
+ "2b1c4fbd5319": {
+  "en": "Step 3: Set limits you can keep",
+  "t": "Paso 3: pon límites que puedas cumplir"
+ },
+ "2e512e059ccc": {
+  "en": "These are common causes, roughly in the order worth checking:",
+  "t": "Estas son las causas habituales, más o menos en el orden en que conviene mirarlas:"
+ },
+ "383b1d1540f3": {
+  "en": "This script needs Node.js 20 or later. Save it as <code>page-weight.mjs</code>:",
+  "t": "Este script necesita Node.js 20 o posterior. Guárdalo como <code>page-weight.mjs</code>:"
+ },
+ "5098277ac187": {
+  "en": "<strong>This short version leaves things out.</strong> It doesn’t count fonts, scripts written inside the page, or scripts that load other scripts. A <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Measure-PageWeight\">longer version in Python</a> counts the last two.",
+  "t": "<strong>Esta versión corta se deja cosas fuera.</strong> No cuenta las fuentes, los scripts escritos dentro de la página ni los scripts que cargan otros scripts. Una <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Measure-PageWeight\">versión más larga en Python</a> cuenta los dos últimos."
+ },
+ "5b43d8b81b16": {
+  "en": "<strong>Option B: Pay for monitoring.</strong> A service can watch your live site and send alerts. It tells you that the site became slower, after it did.",
+  "t": "<strong>Opción B: paga por la monitorización.</strong> Un servicio puede vigilar tu sitio en producción y enviar alertas. Te dice que el sitio se ha vuelto más lento, cuando ya ha pasado."
+ },
+ "606200d87270": {
+  "en": "If your site lives in a subfolder of its address, add that as the second part, for example <code>/my-site</code>. On a small test site, it prints this and ends with an error:",
+  "t": "Si tu sitio vive en una subcarpeta de su dirección, añádela como segunda parte, por ejemplo <code>/my-site</code>. En un pequeño sitio de prueba, muestra esto y termina con un error:"
+ },
+ "6094cd89bbf0": {
+  "en": "<strong>Data inside the HTML.</strong> Move anything over a few kilobytes into its own file and fetch it when needed.",
+  "t": "<strong>Datos dentro del HTML.</strong> Lleva todo lo que pase de unos pocos kilobytes a su propio archivo y pídelo cuando haga falta."
+ },
+ "682d9513a7f8": {
+  "en": "<strong>Games and animations that start on their own.</strong> Start them when they come into view.",
+  "t": "<strong>Juegos y animaciones que arrancan solos.</strong> Inícialos cuando aparezcan en pantalla."
+ },
+ "823a8c6564d1": {
+  "en": "A budget is a limit per page: so many kilobytes of HTML, of styles and of scripts, and so many pictures loaded at the start. A short script measures the finished site and stops when a page goes over. The person or AI that made the change finds out while the change is still open.",
+  "t": "Un presupuesto es un límite por página: tantos kilobytes de HTML, de estilos y de scripts, y tantas imágenes cargadas al principio. Un script corto mide el sitio terminado y se detiene cuando una página se pasa. La persona o la IA que hizo el cambio se entera mientras el cambio sigue abierto."
+ },
+ "90e21034c729": {
+  "en": "When Your Website Gets Slower Every Month: Setting a Page Weight Budget · Blog",
+  "t": "Cuando tu sitio web va más lento cada mes: poner un presupuesto de peso a tus páginas · Blog"
+ },
+ "9e959bee8c0d": {
+  "en": "Step 1: Measure every page",
+  "t": "Paso 1: mide cada página"
+ },
+ "ad4ff3c73b90": {
+  "en": "Step 5: Fix the heaviest thing first",
+  "t": "Paso 5: arregla primero lo más pesado"
+ },
+ "b3e24289a5d2": {
+  "en": "Nobody decides to build a slow website. Someone adds a map to one page, then a chart, then a gallery. Each change looks fine on a fast office computer. A year later, a visitor on a phone waits six seconds for your opening hours.",
+  "t": "Nadie decide crear un sitio web lento. Alguien añade un mapa a una página, luego un gráfico, luego una galería. Cada cambio se ve bien en un ordenador de oficina rápido. Un año después, un visitante con el teléfono espera seis segundos para ver tu horario."
+ },
+ "bd01b4fa9bcb": {
+  "en": "<strong>Pictures below the first screen.</strong> Add <code>loading=\"lazy\"</code>.",
+  "t": "<strong>Imágenes por debajo de la primera pantalla.</strong> Añade <code>loading=\"lazy\"</code>."
+ },
+ "c72448e65c73": {
+  "en": "A page rarely becomes slow in one step. A budget turns a slow decline into a clear message on the day it happens, when the fix is still small.",
+  "t": "Una página rara vez se vuelve lenta de golpe. Un presupuesto convierte un deterioro lento en un mensaje claro el día en que ocurre, cuando el arreglo todavía es pequeño."
+ },
+ "d08027380678": {
+  "en": "Run it once and look at the numbers. Set each limit a little above your heaviest normal page. The aim is to stop growth, and you can lower the limits as you improve things.",
+  "t": "Ejecútalo una vez y mira los números. Pon cada límite un poco por encima de tu página normal más pesada. El objetivo es frenar el crecimiento, y puedes bajar los límites a medida que mejores las cosas."
+ },
+ "d35d36151ecc": {
+  "en": "Step 4: Add it to your build",
+  "t": "Paso 4: añádelo a tu build"
+ },
+ "d75c6c974f44": {
+  "en": "<strong>Option A: Run a speed test now and then.</strong> Tools such as Lighthouse are free and detailed. They are also run when somebody remembers, usually after a customer complains. By then, twenty changes are mixed together.",
+  "t": "<strong>Opción A: haz una prueba de velocidad de vez en cuando.</strong> Herramientas como Lighthouse son gratuitas y detalladas. También se ejecutan cuando alguien se acuerda, normalmente después de que un cliente se queje. Para entonces, hay veinte cambios mezclados."
+ },
+ "df0bf2910ea3": {
+  "en": "<strong>Tell your AI agent the rule.</strong> One line in <code>CLAUDE.md</code>, such as “nothing heavy loads before the visitor opens it”, prevents most problems before the script sees them.",
+  "t": "<strong>Dile la regla a tu agente de IA.</strong> Una línea en <code>CLAUDE.md</code>, como «nada pesado se carga antes de que el visitante lo abra», evita la mayoría de los problemas antes de que los vea el script."
+ },
+ "e349e33201e9": {
+  "en": "If one page needs more for a good reason, raise the limit on purpose and write down why. My rule is that this happens in the same pull request as the change, so that somebody has to agree to it.",
+  "t": "Si una página necesita más por un buen motivo, sube el límite a propósito y escribe por qué. Mi regla es que esto ocurra en la misma pull request que el cambio, para que alguien tenga que dar su visto bueno."
+ },
+ "e39063d8197d": {
+  "en": "It compresses each file before measuring, because that is how most web hosts send it.",
+  "t": "Comprime cada archivo antes de medirlo, porque así es como lo envían la mayoría de los alojamientos web."
+ },
+ "e6d7b125a90b": {
+  "en": "<strong>It measures size, not speed.</strong> A small script can still be slow. Use Lighthouse or real visitor data for that.",
+  "t": "<strong>Mide el tamaño, no la velocidad.</strong> Un script pequeño puede ser lento de todos modos. Para eso usa Lighthouse o datos de visitantes reales."
+ },
+ "e87b4a23acba": {
+  "en": "<strong>A large library used by one feature.</strong> Load maps and charts with <code>import()</code> when the visitor opens them.",
+  "t": "<strong>Una biblioteca grande que usa una sola función.</strong> Carga los mapas y los gráficos con <code>import()</code> cuando el visitante los abra."
+ },
+ "edf0fd57e5f8": {
+  "en": "Now every tab is a page of its own. The home page starts out with empty tabs and fetches each one the first time it is opened. It went down to 17 KB of HTML and 14 KB of scripts. The tabs still work offline once they have been opened, and each one can now be found by search engines at its own address.",
+  "t": "Ahora cada pestaña es una página propia. La página de inicio empieza con las pestañas vacías y pide cada una la primera vez que se abre. Bajó a 17 KB de HTML y 14 KB de scripts. Las pestañas siguen funcionando sin conexión una vez abiertas, y ahora los buscadores pueden encontrar cada una en su propia dirección."
+ },
+ "eec4f3a382f0": {
+  "en": "The home page of <a href=\"https://deovandski.com\">my personal site</a> has dozens of tabs, from cooking to aviation. Every tab used to be sent with the page, including the ones nobody opened. That came to 278 KB of HTML and 147 KB of scripts, after compression.",
+  "t": "La página de inicio de <a href=\"https://deovandski.com\">mi sitio personal</a> tiene docenas de pestañas, desde la cocina hasta la aviación. Antes todas las pestañas se enviaban con la página, incluidas las que nadie abría. Eso sumaba 278 KB de HTML y 147 KB de scripts, después de comprimir."
+ },
+ "f27435ebf64a": {
+  "en": "<strong>It only reads finished HTML files.</strong> A site that builds its pages on a server needs a different tool.",
+  "t": "<strong>Solo lee archivos HTML terminados.</strong> Un sitio que construye sus páginas en un servidor necesita otra herramienta."
+ },
+ "f291b091cf6e": {
+  "en": "Option C: Put a budget in your build",
+  "t": "Opción C: pon un presupuesto en tu build"
+ },
+ "f6129e1fc2c1": {
+  "en": "Measure what each page costs a visitor, and hear about it before they do.",
+  "t": "Mide lo que cuesta cada página a un visitante y entérate antes que nadie."
+ },
+ "fe8ac2132fcd": {
+  "en": "<strong>Content that nobody has opened.</strong> Tabs, dialogs and folded sections are often sent in full with the page.",
+  "t": "<strong>Contenido que nadie ha abierto.</strong> Las pestañas, los cuadros de diálogo y las secciones plegadas suelen enviarse enteros con la página."
+ }
+}

@@ -1,0 +1,138 @@
+{
+ "0792d9c09c53": {
+  "en": "Add <code>node tools/pull-stores.mjs --check</code> to your CI. It doesn’t use the network, so your build doesn’t depend on the other project being reachable. In a test, changing an opening time by hand gave this:",
+  "t": "أضف <code>node tools/pull-stores.mjs --check</code> إلى الـ CI لديك. وهو لا يستخدم الشبكة، فلا يعتمد البناء على إمكانية الوصول إلى المشروع الآخر. وفي اختبار، أعطى تغيير وقت الافتتاح يدويًا هذه النتيجة:"
+ },
+ "0b0273a971d2": {
+  "en": "<strong>The fingerprint isn’t a lock.</strong> Anyone can calculate a new one. It catches accidents, and it won’t stop a person who wants to get around it.",
+  "t": "<strong>البصمة ليست قفلًا.</strong> يستطيع أي شخص حساب بصمة جديدة. فهي تلتقط الأخطاء العارضة، ولن توقف من يريد الالتفاف عليها."
+ },
+ "119f488d14ae": {
+  "en": "Print the exceptions that your app makes, each with its reason. My game’s check lists them, so they stay visible.",
+  "t": "اطبع الاستثناءات التي يجريها تطبيقك، كلًا منها مع سببه. يسردها الفحص في لعبتي، فتبقى ظاهرة."
+ },
+ "1917f70b8d90": {
+  "en": "The app adds what only the app knows, in a file of its own called <code>data/app-stores.json</code>:",
+  "t": "ويضيف التطبيق ما لا يعرفه سواه، في ملف خاص به اسمه <code>data/app-stores.json</code>:"
+ },
+ "1b8fe1c94d5a": {
+  "en": "When Two Projects Need the Same Facts: Building a Copy That Can't Drift · Blog",
+  "t": "عندما يحتاج مشروعان إلى الحقائق نفسها: بناء نسخة لا يمكن أن تنحرف · المدونة"
+ },
+ "1f96fc6e4667": {
+  "en": "Read a branch of the owner’s repository, to try a change in both projects before it is final.",
+  "t": "اقرأ فرعًا من مستودع المالك، لتجربة تغيير في المشروعين قبل أن يصبح نهائيًا."
+ },
+ "21c05f4a73f5": {
+  "en": "Step 1: Decide who owns the fact",
+  "t": "الخطوة 1: قرر من يملك الحقيقة"
+ },
+ "2fb8fefad1f4": {
+  "en": "<strong>It carries a fingerprint.</strong> <code>_hash</code> is calculated from the stores. If someone edits a line, it no longer matches.",
+  "t": "<strong>تحمل بصمة.</strong> يُحسب <code>_hash</code> من المتاجر. وإذا عدّل أحدهم سطرًا، فلن يعود متطابقًا."
+ },
+ "313251240a76": {
+  "en": "Step 4: Tell your AI agents",
+  "t": "الخطوة 4: أخبر وكلاءك الأذكياء"
+ },
+ "39d1d4f67b3d": {
+  "en": "<strong>Option B: A shared package.</strong> You publish the facts as a package with version numbers. This is a good choice for many projects, or for facts that come with code. For one list, it is a lot of ceremony.",
+  "t": "<strong>الخيار ب: حزمة مشتركة.</strong> تنشر الحقائق كحزمة لها أرقام إصدارات. وهذا اختيار جيد لمشاريع كثيرة، أو لحقائق تأتي مع شيفرة. أما لقائمة واحدة، فهو كثير من المراسم."
+ },
+ "3db2b6f0855e": {
+  "en": "The script settles the technical part. The harder part is the rule on top: “The game needs to obey the world lore always, if there is something discrepant we will need to fix on HusbandOutWorld.” When the two disagree, nobody has to discuss which one is right. The fix goes to the owner, and then the copy is made again.",
+  "t": "يحسم السكربت الجانب التقني. أما الجزء الأصعب فهو القاعدة التي فوقه: «يجب أن تطيع اللعبة مرجع العالم دائمًا، وإذا كان هناك شيء متعارض فعلينا إصلاحه في HusbandOutWorld.» عندما يختلف الاثنان، لا يضطر أحد إلى مناقشة أيهما الصحيح. يذهب الإصلاح إلى المالك، ثم تُنشأ النسخة من جديد."
+ },
+ "3e42c960add8": {
+  "en": "Your website lists the opening hours of your stores. So does your ordering app. They are two projects in two repositories, and last month someone changed the hours in one of them. A customer drove to a closed store with a confirmation from your app in their hand.",
+  "t": "يسرد موقعك ساعات عمل متاجرك. وكذلك يفعل تطبيق الطلبات لديك. هما مشروعان في مستودعين، وفي الشهر الماضي غيّر أحدهم الساعات في واحد منهما. فقاد عميل سيارته إلى متجر مغلق وفي يده تأكيد من تطبيقك."
+ },
+ "410efe8be3b4": {
+  "en": "Two copies of a fact aren’t the problem. Two owners are. Once everybody knows where a fact is changed, the copying is a small script, and the disagreement shows up in your build and not in front of a closed store.",
+  "t": "ليست المشكلة في وجود نسختين من حقيقة. بل في وجود مالكين. وعندما يعرف الجميع أين تُغيَّر الحقيقة، يصبح النسخ سكربتًا صغيرًا، ويظهر الخلاف في البناء لا أمام متجر مغلق."
+ },
+ "4bcd8e9bc3b5": {
+  "en": "How it works in my projects",
+  "t": "كيف يعمل ذلك في مشاريعي"
+ },
+ "4d35e57145e8": {
+  "en": "If your systems disagree about the same customers, products or prices, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you decide who owns what and connect them.",
+  "t": "إذا كانت أنظمتك تختلف حول العملاء أو المنتجات أو الأسعار نفسها، فيمكن لـ <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> مساعدتك على تقرير من يملك ماذا وربطها معًا."
+ },
+ "5af42cff4895": {
+  "en": "Three details do most of the work:",
+  "t": "ثلاثة تفاصيل تؤدي معظم العمل:"
+ },
+ "602928a5ec4d": {
+  "en": "<strong>The copy says that it is a copy.</strong> The <code>_about</code> line is for the next person, or the next AI agent, who opens the file to change it.",
+  "t": "<strong>تقول النسخة إنها نسخة.</strong> سطر <code>_about</code> موجّه إلى الشخص التالي، أو وكيل الذكاء الاصطناعي التالي، الذي يفتح الملف ليغيّره."
+ },
+ "722971af09b1": {
+  "en": "The second message is the more useful one. The copy itself was perfect, and the app would still have broken.",
+  "t": "الرسالة الثانية هي الأكثر فائدة. فالنسخة نفسها كانت سليمة تمامًا، وكان التطبيق سيتعطل مع ذلك."
+ },
+ "727715e4b895": {
+  "en": "It refers to a store by its <code>id</code> and never repeats the city or the hours.",
+  "t": "يشير إلى المتجر بـ <code>id</code> الخاص به ولا يكرر المدينة أو الساعات أبدًا."
+ },
+ "750fd66aa322": {
+  "en": "Save this in the app as <code>tools/pull-stores.mjs</code>. It needs Node 18 or newer.",
+  "t": "احفظ هذا في التطبيق باسم <code>tools/pull-stores.mjs</code>. يحتاج إلى Node 18 أو أحدث."
+ },
+ "78defbdfd279": {
+  "en": "Step 2: Write the copy script",
+  "t": "الخطوة 2: اكتب سكربت النسخ"
+ },
+ "7de000e16cd7": {
+  "en": "<strong>Option C: A generated copy with a check.</strong> One repository owns the file. A script copies it into the other one, and a check in the build refuses copies that were edited by hand.",
+  "t": "<strong>الخيار ج: نسخة مولَّدة مع فحص.</strong> يملك مستودع واحد الملف. وينسخه سكربت إلى الآخر، ويرفض فحص في البناء النسخ التي عُدّلت يدويًا."
+ },
+ "81a69074c049": {
+  "en": "<strong>Private repositories need a key.</strong> The address in the script works for public ones. For a private one, use <code>--from</code> with a copy on the same computer.",
+  "t": "<strong>المستودعات الخاصة تحتاج إلى مفتاح.</strong> العنوان الموجود في السكربت يصلح للعامة. وللخاص، استخدم <code>--from</code> مع نسخة على الحاسوب نفسه."
+ },
+ "86339db9a48b": {
+  "en": "Run the script on a schedule and let it open a pull request when something changed.",
+  "t": "شغّل السكربت وفق جدول زمني ودعه يفتح طلب سحب عندما يتغير شيء."
+ },
+ "89ede0e1ee9a": {
+  "en": "Pick one owner for each fact, copy it with a script, and let the build catch the rest.",
+  "t": "اختر مالكًا واحدًا لكل حقيقة، وانسخها بسكربت، ودع البناء يلتقط الباقي."
+ },
+ "8a2f39ba24e4": {
+  "en": "Choose the project where the person who knows the answer already works. In this example, the website owns <code>data/stores.json</code>:",
+  "t": "اختر المشروع الذي يعمل فيه أصلًا من يعرف الجواب. في هذا المثال، يملك الموقع <code>data/stores.json</code>:"
+ },
+ "a3aaef2489d1": {
+  "en": "<strong>Option A: Ask at run time.</strong> The app reads the hours from the website each time. They are always current, and the app stops working when the website does.",
+  "t": "<strong>الخيار أ: اسأل وقت التشغيل.</strong> يقرأ التطبيق الساعات من الموقع في كل مرة. فتكون حديثة دائمًا، لكن التطبيق يتوقف عن العمل عندما يتوقف الموقع."
+ },
+ "bc5c7748794a": {
+  "en": "Step 3: Check it in every build",
+  "t": "الخطوة 3: افحصه في كل بناء"
+ },
+ "bcd9e7b89446": {
+  "en": "<strong>One store per line, sorted by <code>id</code>.</strong> A reviewer sees exactly which store changed.",
+  "t": "<strong>متجر واحد في كل سطر، والترتيب حسب <code>id</code>.</strong> يرى المراجع بالضبط أي متجر تغيّر."
+ },
+ "c3f7f168bae0": {
+  "en": "Add two lines to your rules file: which project owns the facts, and that the copy is never edited by hand. An agent that is asked to fix the hours in the app will otherwise do exactly that.",
+  "t": "أضف سطرين إلى ملف قواعدك: أي مشروع يملك الحقائق، وأن النسخة لا تُعدَّل يدويًا أبدًا. وإلا فإن وكيلًا يُطلب منه إصلاح الساعات في التطبيق سيفعل ذلك بالضبط."
+ },
+ "cd3c2d5f581e": {
+  "en": "<strong>It doesn’t update by itself.</strong> The check proves that the copy is untouched, and it can’t tell that the website has moved on. Someone or something has to run the script again.",
+  "t": "<strong>لا يحدّث نفسه بنفسه.</strong> يثبت الفحص أن النسخة لم تُمس، ولا يستطيع أن يعرف أن الموقع قد تغيّر بعدها. يجب أن يشغّل شخص أو شيء ما السكربت من جديد."
+ },
+ "d3412e77ab40": {
+  "en": "My novel series has a public <a href=\"https://husbandoutworld.com/\">world lore</a>, and it says where every creature lives. My fishing game is in another repository, and it needs the same answers to decide where each fish bites. A game can’t read another repository while someone is playing, so <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/blob/main/tools/habitats.py\">a script</a> writes a copy into it.",
+  "t": "لسلسلة رواياتي <a href=\"https://husbandoutworld.com/\">مرجع عالم</a> علني يذكر أين يعيش كل مخلوق. ولعبة الصيد الخاصة بي في مستودع آخر، وتحتاج إلى الإجابات نفسها لتقرر أين تأكل كل سمكة الطعم. لا تستطيع اللعبة قراءة مستودع آخر أثناء اللعب، لذا يكتب <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/blob/main/tools/habitats.py\">سكربت</a> نسخة منه داخلها."
+ },
+ "db21708058dd": {
+  "en": "This article shows how to give each fact one owner, copy it to the other project with a script, and make the build fail when the copy is wrong.",
+  "t": "يوضح هذا المقال كيف تمنح كل حقيقة مالكًا واحدًا، وتنسخها إلى المشروع الآخر بسكربت، وتجعل البناء يفشل عندما تكون النسخة خاطئة."
+ },
+ "fe075260cd53": {
+  "en": "And when the website renamed the store <code>fargo</code>, pulling the new list gave this:",
+  "t": "وعندما أعاد الموقع تسمية المتجر <code>fargo</code>، أعطى سحب القائمة الجديدة هذه النتيجة:"
+ }
+}

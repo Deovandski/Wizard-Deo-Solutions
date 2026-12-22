@@ -1,0 +1,142 @@
+{
+ "09f48d308d03": {
+  "en": "Git reports a conflict when two branches change the same lines or lines right next to each other. So the goal is simple: keep unrelated changes on lines that are far apart, and stop rewriting files that did not change.",
+  "t": "Git รายงาน conflict เมื่อ branch สองอันเปลี่ยนบรรทัดเดียวกันหรือบรรทัดที่ติดกัน เป้าหมายจึงง่ายมาก: ให้การเปลี่ยนแปลงที่ไม่เกี่ยวกันอยู่คนละบรรทัดที่ห่างกัน และเลิกเขียนทับไฟล์ที่ไม่ได้เปลี่ยน"
+ },
+ "0a8b03dbef11": {
+  "en": "New entries at the end",
+  "t": "รายการใหม่อยู่ท้ายไฟล์"
+ },
+ "0b692f4abbc8": {
+  "en": "Run your generator, record the checksums, run it again and compare. Use your own script and folder names here:",
+  "t": "รันตัวสร้างไฟล์ของคุณ บันทึก checksum รันอีกครั้ง แล้วเปรียบเทียบ ใส่ชื่อสคริปต์และโฟลเดอร์ของคุณเองตรงนี้:"
+ },
+ "0d901261123f": {
+  "en": "Two new entries that land right next to each other will still conflict. It happens far less often.",
+  "t": "รายการใหม่สองรายการที่ไปอยู่ติดกันพอดีก็ยัง conflict ได้ แต่เกิดขึ้นน้อยกว่ามาก"
+ },
+ "107b18d878e5": {
+  "en": "The change itself touches a lot of files, so do it when few pull requests are open. Mine regenerated 22 files in one go. There can be a price in size too. My fonts also got a fixed set of characters, so that a new translation would not change them, and the download grew from 1.4 MB to 4.4 MB. I accepted that.",
+  "t": "ตัวการเปลี่ยนแปลงเองแตะไฟล์จำนวนมาก จึงควรทำตอนที่มี pull request เปิดอยู่ไม่กี่ตัว ของผมสร้างไฟล์ใหม่ 22 ไฟล์ในรอบเดียว อาจต้องแลกกับขนาดด้วย ฟอนต์ของผมได้ชุดอักขระที่ตายตัวด้วย เพื่อไม่ให้คำแปลใหม่ทำให้ฟอนต์เปลี่ยน และขนาดดาวน์โหลดก็เพิ่มจาก 1.4 MB เป็น 4.4 MB ผมยอมรับเรื่องนั้น"
+ },
+ "18b0403b9975": {
+  "en": "If the check fails, look for dates, random values and lists in no fixed order. For my font files, built with the fontTools library, two lines took care of the date:",
+  "t": "ถ้าการตรวจไม่ผ่าน ให้มองหาวันที่ ค่าสุ่ม และรายการที่ไม่มีลำดับแน่นอน สำหรับไฟล์ฟอนต์ของผมซึ่งสร้างด้วยไลบรารี fontTools สองบรรทัดก็จัดการเรื่องวันที่ได้:"
+ },
+ "1a28467992f9": {
+  "en": "Step 4: Stop editing the version number by hand",
+  "t": "ขั้นตอนที่ 4: เลิกแก้หมายเลขเวอร์ชันด้วยมือ"
+ },
+ "260838e8fdad": {
+  "en": "When Every Merge Breaks the Next Pull Request: Building a Merge-Friendly Repo · Blog",
+  "t": "เมื่อทุกการ merge ทำให้ pull request ถัดไปพัง: สร้าง repository ที่ merge ง่าย · บล็อก"
+ },
+ "39f7b080f885": {
+  "en": "Conflict",
+  "t": "conflict"
+ },
+ "4944f129384e": {
+  "en": "Option C: Fix the files",
+  "t": "ทางเลือก C: แก้ที่ตัวไฟล์"
+ },
+ "498d7090435d": {
+  "en": "Result of the second merge",
+  "t": "ผลของการ merge ครั้งที่สอง"
+ },
+ "4c1655ae4c2b": {
+  "en": "Step 2: Make generators give the same output twice",
+  "t": "ขั้นตอนที่ 2: ทำให้ตัวสร้างไฟล์ให้ผลลัพธ์เหมือนเดิมทุกครั้ง"
+ },
+ "5053b134db29": {
+  "en": "You have three AI agents working on the same project, each with its own pull request. You merge the first one. The other two now have conflicts. You fix the second, merge it, and the third is broken again. The agents write code faster than you can untangle it.",
+  "t": "คุณมี AI เอเจนต์สามตัวทำงานในโปรเจกต์เดียวกัน แต่ละตัวมี pull request ของตัวเอง คุณ merge ตัวแรก อีกสองตัวก็เกิด conflict คุณแก้ตัวที่สอง merge มัน แล้วตัวที่สามก็พังอีก เอเจนต์เขียนโค้ดเร็วกว่าที่คุณจะคลี่ปมได้ทัน"
+ },
+ "596c7cb3435d": {
+  "en": "<strong>Look before you start.</strong> Have the agent list the files that open pull requests already touch, and pick work that stays clear of them.",
+  "t": "<strong>ดูก่อนเริ่ม</strong> ให้เอเจนต์แสดงรายการไฟล์ที่ pull request ที่เปิดอยู่แตะไปแล้ว และเลือกงานที่ไม่ยุ่งกับไฟล์เหล่านั้น"
+ },
+ "59bd1ff6f977": {
+  "en": "What it costs",
+  "t": "ต้องแลกกับอะไร"
+ },
+ "60ac5ad148d7": {
+  "en": "<strong>Option B: Merge one at a time, or use a merge queue.</strong> A queue tests each change on top of the ones before it, which keeps the main branch healthy. It does not resolve a conflict for you. The pull request that conflicts comes out of the queue and waits.",
+  "t": "<strong>ทางเลือก B: merge ทีละตัว หรือใช้ merge queue</strong> คิวจะทดสอบแต่ละการเปลี่ยนแปลงต่อจากตัวที่มาก่อนหน้า ซึ่งช่วยให้ branch หลักแข็งแรง แต่ไม่ได้แก้ conflict ให้คุณ pull request ที่ conflict จะถูกนำออกจากคิวแล้วรอ"
+ },
+ "6481e1587c02": {
+  "en": "When two branches both add to the end of a list, they always collide. When the entries are sorted, each addition lands in its own place. In Python:",
+  "t": "เมื่อ branch สองอันต่างเพิ่มข้อมูลที่ท้ายรายการ มันจะชนกันเสมอ เมื่อรายการเรียงลำดับไว้ สิ่งที่เพิ่มแต่ละอันจะไปอยู่ในตำแหน่งของมันเอง ใน Python:"
+ },
+ "77fdf554987f": {
+  "en": "I packaged these rules as a skill for AI coding agents: <a href=\"https://www.agensi.io/skills/merge-friendly-repo-rules\">Merge-Friendly Repo Rules on Agensi</a>.",
+  "t": "ผมรวมกฎเหล่านี้เป็นสกิลสำหรับ AI เอเจนต์เขียนโค้ด: <a href=\"https://www.agensi.io/skills/merge-friendly-repo-rules\">Merge-Friendly Repo Rules บน Agensi</a>"
+ },
+ "78cd7b6f817f": {
+  "en": "<strong>Check it in your build.</strong> Run the generator in your pipeline and fail if the files change.",
+  "t": "<strong>ตรวจใน build ของคุณ</strong> รันตัวสร้างไฟล์ใน pipeline และให้ล้มเหลวถ้าไฟล์เปลี่ยน"
+ },
+ "86075198fac7": {
+  "en": "Clean merge",
+  "t": "merge ได้เรียบร้อย"
+ },
+ "8aefab655797": {
+  "en": "<strong>Measure it.</strong> Count conflicted pull requests for two weeks before and after, so you know whether it helped.",
+  "t": "<strong>วัดผล</strong> นับ pull request ที่เกิด conflict สองสัปดาห์ก่อนและหลัง เพื่อให้รู้ว่ามันช่วยหรือไม่"
+ },
+ "8d8a0d984802": {
+  "en": "Working with several agents at once exposes habits that a small team never notices. Most of the conflicts I saw came from how files were written and had nothing to do with the work itself. Sort the files, remove the dates, split the logs, and the agents mostly stay out of each other’s way.",
+  "t": "การทำงานกับเอเจนต์หลายตัวพร้อมกันเผยให้เห็นนิสัยที่ทีมเล็กไม่เคยสังเกต conflict ส่วนใหญ่ที่ผมเจอมาจากวิธีเขียนไฟล์ และไม่เกี่ยวอะไรกับตัวงานเลย เรียงลำดับไฟล์ เอาวันที่ออก แยกบันทึก แล้วเอเจนต์ก็จะไม่ค่อยขวางทางกัน"
+ },
+ "8da3dd4dba8d": {
+  "en": "An agent will happily add a timestamp back next week. Put the rules in the instruction file it reads at the start, such as <code>CLAUDE.md</code>:",
+  "t": "สัปดาห์หน้าเอเจนต์ก็จะใส่เวลาประทับกลับเข้าไปอย่างเต็มใจ เขียนกฎไว้ในไฟล์คำสั่งที่มันอ่านตอนเริ่มต้น เช่น <code>CLAUDE.md</code>:"
+ },
+ "930789faa592": {
+  "en": "A shared changelog or decision log is a magnet for conflicts, because everyone adds to the same spot. Use a folder with one small file per entry, named by date and issue number, such as <code>2026-12-07-407-fewer-conflicts.md</code>. Two agents adding two entries now create two different files.",
+  "t": "changelog หรือบันทึกการตัดสินใจที่ใช้ร่วมกันเป็นแม่เหล็กดูด conflict เพราะทุกคนเพิ่มข้อความตรงจุดเดียวกัน ใช้โฟลเดอร์ที่มีไฟล์เล็กๆ รายการละหนึ่งไฟล์ ตั้งชื่อตามวันที่และหมายเลข issue เช่น <code>2026-12-07-407-fewer-conflicts.md</code> เอเจนต์สองตัวที่เพิ่มสองรายการก็จะสร้างไฟล์คนละไฟล์"
+ },
+ "935e46dd9028": {
+  "en": "Entries sorted by key",
+  "t": "รายการเรียงตามคีย์"
+ },
+ "9aa2189f43da": {
+  "en": "Step 1: Sort what your scripts generate",
+  "t": "ขั้นตอนที่ 1: เรียงลำดับสิ่งที่สคริปต์สร้าง"
+ },
+ "b6fcd0391e0c": {
+  "en": "<strong>Option A: Update branches more often.</strong> Each agent pulls in the latest changes before it continues. This works with two pull requests. With ten, every merge means nine more updates.",
+  "t": "<strong>ทางเลือก A: อัปเดต branch ให้บ่อยขึ้น</strong> แต่ละเอเจนต์ดึงการเปลี่ยนแปลงล่าสุดเข้ามาก่อนทำต่อ วิธีนี้ใช้ได้กับ pull request สองตัว แต่ถ้ามีสิบตัว ทุกการ merge หมายถึงการอัปเดตอีกเก้าครั้ง"
+ },
+ "be8d633f4eb8": {
+  "en": "How the file is written",
+  "t": "วิธีเขียนไฟล์"
+ },
+ "c76acfd7103d": {
+  "en": "This article shows how to change the files in a repository so that two pull requests can touch the same project without stepping on each other. It comes from one of my own projects, an open source game that has had as many as 67 merges in one day.",
+  "t": "บทความนี้แสดงวิธีเปลี่ยนไฟล์ใน repository เพื่อให้ pull request สองตัวแตะโปรเจกต์เดียวกันได้โดยไม่เหยียบเท้ากัน เรื่องนี้มาจากโปรเจกต์หนึ่งของผมเอง เป็นเกมโอเพนซอร์สที่เคยมีการ merge มากถึง 67 ครั้งในหนึ่งวัน"
+ },
+ "c8f97cfc6f26": {
+  "en": "Both options treat the conflict as a timing problem. In my project, most of the conflicts were not disagreements about code. They were in generated translation files, plus six font files that got a new “modified” date every time a script ran, even when nothing in them had changed.",
+  "t": "ทั้งสองทางเลือกมองว่า conflict เป็นปัญหาเรื่องจังหวะเวลา ในโปรเจกต์ของผม conflict ส่วนใหญ่ไม่ใช่ความเห็นต่างเรื่องโค้ด มันอยู่ในไฟล์คำแปลที่สร้างอัตโนมัติ บวกกับไฟล์ฟอนต์หกไฟล์ที่ได้วันที่ “แก้ไขล่าสุด” ใหม่ทุกครั้งที่สคริปต์รัน แม้จะไม่มีอะไรข้างในเปลี่ยนเลย"
+ },
+ "cfbd320390b9": {
+  "en": "Step 5: Write the rules where your agents read them",
+  "t": "ขั้นตอนที่ 5: เขียนกฎไว้ตรงที่เอเจนต์ของคุณอ่าน"
+ },
+ "db8f8d53b029": {
+  "en": "In a test, two branches each added one entry to the same file:",
+  "t": "ในการทดสอบ branch สองอันต่างเพิ่มหนึ่งรายการลงในไฟล์เดียวกัน:"
+ },
+ "dbffcdd8e9b7": {
+  "en": "Step 3: Give each log entry its own file",
+  "t": "ขั้นตอนที่ 3: ให้บันทึกแต่ละรายการมีไฟล์ของตัวเอง"
+ },
+ "dc31fa029299": {
+  "en": "Change how your files are written, and AI agents can work side by side.",
+  "t": "เปลี่ยนวิธีเขียนไฟล์ของคุณ แล้ว AI เอเจนต์จะทำงานเคียงข้างกันได้"
+ },
+ "e5bdbccf39db": {
+  "en": "If every pull request raises the version, every pull request changes the same line. My project keeps only the major and minor number in the file, and counts merges in Git for the last part. The <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Get-BuildVersion\">Get-BuildVersion</a> script does this. Your build needs the full history for the count to be right:",
+  "t": "ถ้า pull request ทุกตัวเพิ่มเวอร์ชัน pull request ทุกตัวก็เปลี่ยนบรรทัดเดียวกัน โปรเจกต์ของผมเก็บแค่เลข major และ minor ไว้ในไฟล์ แล้วนับจำนวนการ merge ใน Git เป็นส่วนสุดท้าย สคริปต์ <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Get-BuildVersion\">Get-BuildVersion</a> ทำเรื่องนี้ build ของคุณต้องมีประวัติครบทั้งหมด ตัวเลขจึงจะถูกต้อง:"
+ }
+}

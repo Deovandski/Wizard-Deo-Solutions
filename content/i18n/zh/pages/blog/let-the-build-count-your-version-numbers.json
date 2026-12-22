@@ -1,0 +1,166 @@
+{
+ "0068a5142986": {
+  "en": "First commit, with <code>VERSION</code> at 1.4",
+  "t": "第一个提交，<code>VERSION</code> 为 1.4"
+ },
+ "0c1e67a77c90": {
+  "en": "The game uses a longer version of the script, <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Get-BuildVersion\">Get-BuildVersion</a>. It can read the version from a Godot, .NET or Python project file. It also makes the single growing number that Android needs, so version 1.5.1 becomes 1050001.",
+  "t": "游戏用的是这个脚本的加长版，<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Get-BuildVersion\">Get-BuildVersion</a>。它可以从 Godot、.NET 或 Python 的项目文件里读取版本。它还会生成 Android 需要的那个单一递增数字，所以版本 1.5.1 会变成 1050001。"
+ },
+ "0c5b1a0e9d4e": {
+  "en": "Save this as <code>tools/version.sh</code>:",
+  "t": "把它保存为 <code>tools/version.sh</code>："
+ },
+ "1e3cd02808d6": {
+  "en": "Step 5: Never commit the full number",
+  "t": "第 5 步：绝不提交完整的版本号"
+ },
+ "2972cb57ad0a": {
+  "en": "Pull request 2 merged (two commits)",
+  "t": "合并拉取请求 2（两个提交）"
+ },
+ "394dd58ab0b9": {
+  "en": "This article shows how to stop writing the last number at all, and let the build work it out.",
+  "t": "本文介绍如何干脆不再写最后一个数字，让构建来算出它。"
+ },
+ "40b6272a14cd": {
+  "en": "<strong>Option B: The build’s run number.</strong> GitHub gives each run of a workflow a number that grows by one, called <a href=\"https://docs.github.com/en/actions/reference/workflows-and-actions/variables\"><code>GITHUB_RUN_NUMBER</code></a>. It takes one line to use. Failed runs count too, so there are gaps, and you can’t work out the version on your own computer.",
+  "t": "<strong>方案 B：构建的运行编号。</strong>GitHub 给工作流的每次运行一个逐次加一的数字，叫做 <a href=\"https://docs.github.com/en/actions/reference/workflows-and-actions/variables\"><code>GITHUB_RUN_NUMBER</code></a>。用起来只要一行。但失败的运行也算在内，所以会有空缺，而且你在自己的电脑上算不出版本号。"
+ },
+ "53caad9da4c8": {
+  "en": "<strong>It can change if history changes.</strong> Rewriting the main branch changes the count. Never do that after you publish a version.",
+  "t": "<strong>历史变了，它也可能变。</strong>改写主分支会改变计数。发布版本之后，绝不要这么做。"
+ },
+ "57d5f4a65e20": {
+  "en": "Your main branch already has a number that goes up by one with each merged pull request, which is the count of its commits. You only have to decide where to start counting.",
+  "t": "你的主分支本来就有一个随着每次合并拉取请求而加一的数字，那就是它的提交数。你只需决定从哪里开始数。"
+ },
+ "679a8272b2ff": {
+  "en": "Option C: Count the merges",
+  "t": "方案 C：统计合并次数"
+ },
+ "692a7b062168": {
+  "en": "Later steps can read <code>$VERSION</code>. For a .NET project, that is <code>dotnet publish -p:Version=$VERSION</code>. If you forget <code>fetch-depth</code>, the script stops and says so, because a wrong version is worse than a failed build.",
+  "t": "后面的步骤可以读取 <code>$VERSION</code>。对于 .NET 项目，就是 <code>dotnet publish -p:Version=$VERSION</code>。如果你忘了 <code>fetch-depth</code>，脚本会停止并说明原因，因为错误的版本比失败的构建更糟。"
+ },
+ "6e216c8005a9": {
+  "en": "Pull request 1 merged (two commits)",
+  "t": "合并拉取请求 1（两个提交）"
+ },
+ "70f59d2deb14": {
+  "en": "<strong>Mark test builds.</strong> Add <code>-pr</code> to the end when the build runs for a pull request, so nobody mistakes it for a release.",
+  "t": "<strong>标记测试构建。</strong>当构建为拉取请求运行时，在末尾加上 <code>-pr</code>，这样就没有人会把它误认为正式发布。"
+ },
+ "73916fe2da9b": {
+  "en": "No pull request touched the third number, so none of them can conflict over it.",
+  "t": "没有一个拉取请求碰过第三个数字，所以它们不可能因为它而冲突。"
+ },
+ "74e9d38b49d0": {
+  "en": "My fishing game has used this since the start of December. On December 21 it was at version 0.4.248, and nobody had typed the 248.",
+  "t": "我的钓鱼游戏从十二月初开始使用这个办法。到 12 月 21 日，它的版本是 0.4.248，而那个 248 从来没有人输入过。"
+ },
+ "7661e6591fd9": {
+  "en": "What happened",
+  "t": "发生了什么"
+ },
+ "7938636247ec": {
+  "en": "<strong>Tag what you release.</strong> The build can add a Git tag with the version when it publishes.",
+  "t": "<strong>给发布的版本打标签。</strong>构建在发布时可以添加带有版本号的 Git 标签。"
+ },
+ "7cd3d28b8b5c": {
+  "en": "Pull request 4 merged",
+  "t": "合并拉取请求 4"
+ },
+ "823b22c87615": {
+  "en": "The rule is short. A person writes the first two numbers, such as <code>1.4</code>. The third number is how many merges came after that line last changed.",
+  "t": "规则很短。前两个数字由人来写，比如 <code>1.4</code>。第三个数字，是那一行上次改动之后发生了多少次合并。"
+ },
+ "98c8b009a62b": {
+  "en": "Step 3: Watch it count",
+  "t": "第 3 步：看着它计数"
+ },
+ "9ae7bea7337c": {
+  "en": "When Every Pull Request Wants the Next Version Number: Letting the Build Count · Blog",
+  "t": "当每个拉取请求都想要下一个版本号：让构建来计数 · 博客"
+ },
+ "a294415312ac": {
+  "en": "How it works in a real project",
+  "t": "它在真实项目里的表现"
+ },
+ "a6ba1e8bf592": {
+  "en": "Step 2: Let Git count the rest",
+  "t": "第 2 步：其余的让 Git 来数"
+ },
+ "a7c219577ae9": {
+  "en": "In a test repository with four merged pull requests, it printed this after each step:",
+  "t": "在一个有四个已合并拉取请求的测试仓库里，它在每一步之后打印出："
+ },
+ "a88eaf0ca134": {
+  "en": "<strong>Show the version in the app.</strong> When someone reports a problem, the number leads you to the exact merge.",
+  "t": "<strong>在应用里显示版本。</strong>当有人报告问题时，这个数字能带你找到确切的那次合并。"
+ },
+ "b1ec854b65b5": {
+  "en": "Pull request 3 merged, and it sets <code>VERSION</code> to 1.5",
+  "t": "合并拉取请求 3，它把 <code>VERSION</code> 设为 1.5"
+ },
+ "bbd80cf7e2de": {
+  "en": "Build",
+  "t": "构建版本"
+ },
+ "bcc5a71727ca": {
+  "en": "Step 4: Use it in the build",
+  "t": "第 4 步：在构建中使用它"
+ },
+ "ca3f5084ba03": {
+  "en": "The build writes the full version into the app, and that change stays in the build. If someone commits <code>1.4.3</code> to the file, the script stops with this message:",
+  "t": "构建会把完整的版本号写进应用，而那处改动只留在构建里。如果有人把 <code>1.4.3</code> 提交到文件里，脚本会停止并显示这条消息："
+ },
+ "d19fbd09d565": {
+  "en": "Change it when a release means something to your users. That is a decision, so a person makes it, in a pull request like any other.",
+  "t": "当一次发布对你的用户有意义时，就修改它。那是一个决定，所以由人来做，像其他改动一样放在拉取请求里。"
+ },
+ "d35f857c3742": {
+  "en": "GitHub downloads only the latest commit by default, and then there is nothing to count. Ask for the full history:",
+  "t": "GitHub 默认只下载最新的提交，那样就没有东西可数。请要求获取完整的历史："
+ },
+ "e3f6f42d5afe": {
+  "en": "Most version numbers are typed by a person who is only adding one to the last. Git already knows that number. Keep the part that is a decision, and let the build do the arithmetic.",
+  "t": "大多数版本号都是由人输入的，而这个人不过是在上一个数字上加一。Git 早就知道那个数字。留下属于决定的部分，算术就交给构建吧。"
+ },
+ "e494f175fadf": {
+  "en": "<strong>It needs a clean main branch.</strong> Merge with merge commits or squash merges. If you push ten small commits straight to main, they count as ten.",
+  "t": "<strong>它需要干净的主分支。</strong>请用合并提交或压缩合并。如果你把十个小提交直接推送到主分支，它们就算十个。"
+ },
+ "e9f114211554": {
+  "en": "Step 1: Write the first two numbers",
+  "t": "第 1 步：写下前两个数字"
+ },
+ "eb70d2bebb29": {
+  "en": "<strong>It says nothing about what changed.</strong> Version 1.4.7 may be a spelling fix or a new screen. If other developers rely on your version numbers to know what is safe to update, use Option A.",
+  "t": "<strong>它不会说明改了什么。</strong>版本 1.4.7 可能是一处拼写修正，也可能是一个新界面。如果其他开发者要靠你的版本号来判断更新是否安全，请用方案 A。"
+ },
+ "eb7baf442ab2": {
+  "en": "Write the first two numbers by hand and let Git work out the third.",
+  "t": "前两个数字手写，第三个交给 Git 去算。"
+ },
+ "ec5bfd02f13b": {
+  "en": "<strong>Option A: A release tool.</strong> Tools such as <a href=\"https://github.com/semantic-release/semantic-release\">semantic-release</a> read your commit messages and decide whether the next version is a fix, a feature or a breaking change. They also write release notes. This is a good choice for a library that other people depend on. In return, everyone has to write commit messages in a fixed format, and that includes your AI agents.",
+  "t": "<strong>方案 A：发布工具。</strong><a href=\"https://github.com/semantic-release/semantic-release\">semantic-release</a> 之类的工具会读取你的提交信息，判断下一个版本是修复、新功能还是破坏性变更。它们还会写发布说明。对于别人依赖的库，这是个好选择。代价是每个人都必须按固定格式写提交信息，包括你的 AI 智能体。"
+ },
+ "eccef3307ce4": {
+  "en": "Version numbers are one of several lines that agents fight over. I wrote about the others in <a href=\"../build-a-merge-friendly-repo-for-ai-agents/\">building a merge-friendly repo for AI agents</a>. If you want help setting this up for your team, <a href=\"https://www.wizarddeosolutions.com/\">get in touch</a>.",
+  "t": "版本号只是智能体们争抢的几行内容之一。其余的我写在了<a href=\"../build-a-merge-friendly-repo-for-ai-agents/\">为 AI 智能体打造便于合并的仓库</a>里。如果你想为团队设置这套办法，需要帮助，<a href=\"https://www.wizarddeosolutions.com/\">请与我联系</a>。"
+ },
+ "ee0973a82744": {
+  "en": "Two pull requests are open. Both change the version from 1.4.2 to 1.4.3, because both are the next release. You merge the first one, and the second one now has a conflict on a line that has nothing to do with its work. With AI agents opening several pull requests a day, this stops being a small annoyance.",
+  "t": "有两个拉取请求未合并。两个都把版本从 1.4.2 改成 1.4.3，因为两个都是下一次发布。你合并了第一个，于是第二个在一行与它的工作毫无关系的内容上出现了冲突。当 AI 智能体一天打开好几个拉取请求时，这就不再是小麻烦了。"
+ },
+ "ee6885dff891": {
+  "en": "Create a file called <code>VERSION</code> in your repository with one line in it:",
+  "t": "在仓库里创建一个名为 <code>VERSION</code> 的文件，里面只有一行："
+ },
+ "fb0a975b97ad": {
+  "en": "The important part is <code>--first-parent</code>. It tells Git to follow the main branch only, so a pull request counts as one, however many commits it has inside.",
+  "t": "重要的部分是 <code>--first-parent</code>。它告诉 Git 只沿着主分支走，所以无论一个拉取请求里有多少个提交，都只算一个。"
+ }
+}

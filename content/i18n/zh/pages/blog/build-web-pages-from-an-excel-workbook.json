@@ -1,0 +1,150 @@
+{
+ "1572548b027e": {
+  "en": "<strong>It looks for the heading row.</strong> People add notes above a table, so the script never assumes that the data starts on row 1.",
+  "t": "<strong>它会寻找标题行。</strong>人们会在表格上方加备注，所以脚本从不假定数据从第 1 行开始。"
+ },
+ "2319140ad587": {
+  "en": "Save this as <code>tools/menu_page.py</code>:",
+  "t": "把它保存为 <code>tools/menu_page.py</code>："
+ },
+ "319d2ff606ac": {
+  "en": "<strong>It escapes the text.</strong> A product called “Salt &amp; pepper bagel” would otherwise put a broken character in your page.",
+  "t": "<strong>它会转义文本。</strong>否则，一款名叫“Salt &amp; pepper bagel”的商品就会在你的页面上放进一个损坏的字符。"
+ },
+ "37205d7d6208": {
+  "en": "<strong>Option A: Copy and paste.</strong> This works for a page that changes once a year. For anything else, it is the reason the two copies disagree.",
+  "t": "<strong>方案 A：复制粘贴。</strong>对于一年改一次的页面，这行得通。对于其他情况，两份数据对不上正是因为它。"
+ },
+ "3763c1dd3ab5": {
+  "en": "Step 4: Break it on purpose",
+  "t": "第 4 步：故意弄坏它"
+ },
+ "37866c5fcefb": {
+  "en": "A spreadsheet that one careful person maintains is a good source. The weak spot is the copying, so remove that and keep the spreadsheet.",
+  "t": "由一个细心的人维护的电子表格，是很好的数据源。薄弱环节是复制，所以去掉复制，留下电子表格。"
+ },
+ "418c2156ed01": {
+  "en": "<strong>Option C: Read the workbook during the build.</strong> The file stays where it is and nobody learns anything new. A script turns it into a page and stops when something looks wrong.",
+  "t": "<strong>方案 C：在构建时读取工作簿。</strong>文件留在原处，没有人需要学新东西。脚本把它变成页面，发现不对劲时就停下来。"
+ },
+ "41bc475068f8": {
+  "en": "Step 5: Put it in the build",
+  "t": "第 5 步：把它放进构建"
+ },
+ "47d287471ea2": {
+  "en": "My fantasy series uses Option C. Its story chronology is an Excel workbook with one sheet for each volume, 115 rows in total, and <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/tools/chronology.py\">a script</a> reads it on every build. When I change a date in Excel, that is the date on the website.",
+  "t": "我的奇幻系列小说用的是方案 C。它的故事年表是一个 Excel 工作簿，每卷一个工作表，总共 115 行，每次构建都由<a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/tools/chronology.py\">一个脚本</a>读取。我在 Excel 里改了一个日期，网站上就是那个日期。"
+ },
+ "4e3332012577": {
+  "en": "<strong>Use the colors.</strong> openpyxl can read a cell’s fill. My chronology uses the colors in the workbook’s legend to mark special rows, so a yellow row could mean “sold out” on your page.",
+  "t": "<strong>利用颜色。</strong>openpyxl 可以读取单元格的填充色。我的年表用工作簿图例里的颜色来标记特殊的行，所以在你的页面上，黄色的行可以表示“售罄”。"
+ },
+ "60c199078e70": {
+  "en": "Step 3: Run it",
+  "t": "第 3 步：运行它"
+ },
+ "658801cedcbd": {
+  "en": "The example is a bakery menu. The sheet has a note at the top, an empty row, and then a table with the headings Item, Size and Price.",
+  "t": "例子是一家面包店的菜单。工作表顶部有一条备注，然后是一个空行，接着是一个表格，标题为 Item、Size 和 Price。"
+ },
+ "6932b7acd31e": {
+  "en": "<strong>It isn’t live.</strong> The website changes when the build runs, not when somebody presses Save.",
+  "t": "<strong>它不是实时的。</strong>网站在构建运行时才会变化，而不是在有人按下保存时。"
+ },
+ "7242e335c760": {
+  "en": "To change a price, somebody now edits the workbook and uploads it to the repository. The rest happens on its own.",
+  "t": "现在要改价格，只需有人编辑工作簿并上传到仓库，其余的会自动完成。"
+ },
+ "7de71f0abe7c": {
+  "en": "<strong>Check the values.</strong> A price that doubled overnight is probably a typing mistake, and the script can ask before it publishes.",
+  "t": "<strong>检查数值。</strong>一夜之间翻倍的价格多半是输入错误，脚本可以在发布前先问一声。"
+ },
+ "824c8a2d5772": {
+  "en": "If your business runs on workbooks that nobody dares to replace, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can connect them to the rest of your systems.",
+  "t": "如果你的业务靠着没人敢替换的工作簿运转，<a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> 可以把它们与你的其他系统连接起来。"
+ },
+ "91424f771482": {
+  "en": "<strong>Print what changed.</strong> Compare the new rows with the last build, and list the differences in the pull request.",
+  "t": "<strong>打印变化。</strong>把新的各行与上次构建作比较，并在拉取请求里列出差异。"
+ },
+ "97eec9c5f39a": {
+  "en": "Stop copying cells into a website. Let the build read the file.",
+  "t": "别再把单元格复制到网站上了。让构建去读文件。"
+ },
+ "99254c102d0d": {
+  "en": "Somebody on your team keeps the price list in Excel. They know that file well, and it is always right. The website has the same prices, typed in by hand, and it is right on most days. When a customer points at the wrong price, nobody can say which copy was missed.",
+  "t": "你的团队里有人用 Excel 维护价目表。这个人很熟悉那个文件，它永远是对的。网站上有同样的价格，是手动输入的，大多数日子也是对的。当顾客指出价格有误时，没有人说得清是哪一份漏改了。"
+ },
+ "9ce5bf19770e": {
+  "en": "Three details in it save trouble later:",
+  "t": "其中有三个细节能省去以后的麻烦："
+ },
+ "9e0375b86809": {
+  "en": "A script that reads a file made by people has to expect people. Rename the Price column to “Cost” and run it again:",
+  "t": "读取人工编写的文件的脚本，必须预料到人会做的事。把 Price 列改名为“Cost”，再运行一次："
+ },
+ "9fa1ccc6e9be": {
+  "en": "Run the script before the step that publishes your site. In GitHub Actions, that is:",
+  "t": "在发布网站的步骤之前运行脚本。在 GitHub Actions 里，就是："
+ },
+ "acab3dc3aa3b": {
+  "en": "<strong>It can’t work out formulas.</strong> openpyxl reads the result that Excel saved with the file. If another program wrote the file and never calculated it, the cell comes back empty. In a test, the price check above caught that.",
+  "t": "<strong>它不会计算公式。</strong>openpyxl 读取的是 Excel 随文件保存的结果。如果文件是另一个程序写的，而且从没计算过，那个单元格读出来就是空的。在测试中，上面的价格检查抓住了这种情况。"
+ },
+ "b6a36baf2fdf": {
+  "en": "<strong>It never writes to the workbook.</strong> The person who owns the file can trust that it stays theirs.",
+  "t": "<strong>它从不写入工作簿。</strong>文件的主人可以放心，文件始终归自己管。"
+ },
+ "b7e485d04507": {
+  "en": "The page now has a heading for each sheet and a table under it. Add your own layout around that, or save the rows as JSON and let your website’s templates do the rest.",
+  "t": "现在页面上每个工作表都有一个标题，下面是一个表格。你可以在外面加上自己的布局，也可以把各行保存为 JSON，剩下的交给网站的模板。"
+ },
+ "c043186a0d5a": {
+  "en": "Build a web page straight from an Excel workbook with a short Python script, so a price changed in the file is the price on the website.",
+  "t": "用一个简短的 Python 脚本直接从 Excel 工作簿生成网页，在文件里改了价格，网站上就是那个价格。"
+ },
+ "c508166eed40": {
+  "en": "In both cases the build stops, so the old page stays online. A menu that is one day old is better than a menu with a missing price.",
+  "t": "两种情况下构建都会停止，所以旧页面仍然在线。一份晚了一天的菜单，好过一份缺了价格的菜单。"
+ },
+ "c92ec0855f6a": {
+  "en": "<a href=\"https://openpyxl.readthedocs.io/\">openpyxl</a> is a free Python library that opens <code>.xlsx</code> files. It doesn’t need Excel, so it also runs on a build server.",
+  "t": "<a href=\"https://openpyxl.readthedocs.io/\">openpyxl</a> 是一个免费的 Python 库，可以打开 <code>.xlsx</code> 文件。它不需要 Excel，所以也能在构建服务器上运行。"
+ },
+ "cd232392f1fa": {
+  "en": "When Excel Is the Real Source: Building Web Pages from a Workbook · Blog",
+  "t": "当 Excel 才是真正的数据源：用工作簿生成网页 · 博客"
+ },
+ "d03c782f67c2": {
+  "en": "When Excel Is the Real Source: Building Web Pages from a Workbook",
+  "t": "当 Excel 才是真正的数据源：用工作簿生成网页"
+ },
+ "d23ed41f659c": {
+  "en": "Step 1: Install the reader",
+  "t": "第 1 步：安装读取工具"
+ },
+ "d545392fbc9c": {
+  "en": "Step 2: Write the script",
+  "t": "第 2 步：编写脚本"
+ },
+ "d6555914b4d1": {
+  "en": "<strong>It can’t merge two edits.</strong> Git shows that the workbook changed, but not which cells. One person should own the file.",
+  "t": "<strong>它不能合并两次编辑。</strong>Git 会显示工作簿变了，但不会显示是哪些单元格。文件应该由一个人负责。"
+ },
+ "e31538cbfdb7": {
+  "en": "<strong>It publishes only the columns you name.</strong> That protects you on the page. If the repository is public, though, the whole workbook is public, with its hidden sheets and comments. Keep cost prices in another file.",
+  "t": "<strong>它只公开你指定的列。</strong>这在页面上保护了你。但如果仓库是公开的，整个工作簿也就公开了，包括隐藏的工作表和批注。请把成本价放在另一个文件里。"
+ },
+ "ed63ff9ff8fe": {
+  "en": "This article shows how to make the workbook the only copy, by letting the website’s build read it every time.",
+  "t": "本文介绍如何让网站的构建每次都去读工作簿，使它成为唯一的一份。"
+ },
+ "ed64e4fc215c": {
+  "en": "<strong>Option B: Move the data into a database.</strong> You get an editing screen, permissions and history. You also ask the person who knows the data to give up the tool they are good at, and somebody has to build the replacement. For thousands of rows or several editors, that is worth it.",
+  "t": "<strong>方案 B：把数据搬进数据库。</strong>你会得到编辑界面、权限和历史。但你也在要求了解数据的人放弃自己擅长的工具，而且还得有人开发替代品。如果有几千行数据或多个编辑者，这是值得的。"
+ },
+ "f8a0d3f4d8bc": {
+  "en": "Leave a price empty, and you get the row to fix:",
+  "t": "把一个价格留空，它会告诉你该修哪一行："
+ }
+}

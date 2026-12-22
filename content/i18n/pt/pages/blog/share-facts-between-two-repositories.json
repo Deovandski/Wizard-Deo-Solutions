@@ -1,0 +1,138 @@
+{
+ "0792d9c09c53": {
+  "en": "Add <code>node tools/pull-stores.mjs --check</code> to your CI. It doesn’t use the network, so your build doesn’t depend on the other project being reachable. In a test, changing an opening time by hand gave this:",
+  "t": "Adicione <code>node tools/pull-stores.mjs --check</code> à sua CI. Ele não usa a rede, então o seu build não depende de o outro projeto estar acessível. Em um teste, mudar um horário de abertura à mão deu isto:"
+ },
+ "0b0273a971d2": {
+  "en": "<strong>The fingerprint isn’t a lock.</strong> Anyone can calculate a new one. It catches accidents, and it won’t stop a person who wants to get around it.",
+  "t": "<strong>A impressão digital não é uma tranca.</strong> Qualquer um pode calcular uma nova. Ela pega acidentes e não vai parar uma pessoa que queira contorná-la."
+ },
+ "119f488d14ae": {
+  "en": "Print the exceptions that your app makes, each with its reason. My game’s check lists them, so they stay visible.",
+  "t": "Mostre as exceções que o seu app faz, cada uma com o seu motivo. A verificação do meu jogo as lista, então elas continuam visíveis."
+ },
+ "1917f70b8d90": {
+  "en": "The app adds what only the app knows, in a file of its own called <code>data/app-stores.json</code>:",
+  "t": "O app adiciona o que só o app sabe, em um arquivo próprio chamado <code>data/app-stores.json</code>:"
+ },
+ "1b8fe1c94d5a": {
+  "en": "When Two Projects Need the Same Facts: Building a Copy That Can't Drift · Blog",
+  "t": "Quando dois projetos precisam dos mesmos fatos: criando uma cópia que não sai de sincronia · Blog"
+ },
+ "1f96fc6e4667": {
+  "en": "Read a branch of the owner’s repository, to try a change in both projects before it is final.",
+  "t": "Leia um branch do repositório dono, para experimentar uma mudança nos dois projetos antes que ela seja definitiva."
+ },
+ "21c05f4a73f5": {
+  "en": "Step 1: Decide who owns the fact",
+  "t": "Passo 1: Decida quem é o dono do fato"
+ },
+ "2fb8fefad1f4": {
+  "en": "<strong>It carries a fingerprint.</strong> <code>_hash</code> is calculated from the stores. If someone edits a line, it no longer matches.",
+  "t": "<strong>Ela carrega uma impressão digital.</strong> <code>_hash</code> é calculado a partir das lojas. Se alguém edita uma linha, ele deixa de corresponder."
+ },
+ "313251240a76": {
+  "en": "Step 4: Tell your AI agents",
+  "t": "Passo 4: Conte aos seus agentes de IA"
+ },
+ "39d1d4f67b3d": {
+  "en": "<strong>Option B: A shared package.</strong> You publish the facts as a package with version numbers. This is a good choice for many projects, or for facts that come with code. For one list, it is a lot of ceremony.",
+  "t": "<strong>Opção B: Um pacote compartilhado.</strong> Você publica os fatos como um pacote com números de versão. É uma boa escolha para muitos projetos ou para fatos que vêm com código. Para uma só lista, é cerimônia demais."
+ },
+ "3db2b6f0855e": {
+  "en": "The script settles the technical part. The harder part is the rule on top: “The game needs to obey the world lore always, if there is something discrepant we will need to fix on HusbandOutWorld.” When the two disagree, nobody has to discuss which one is right. The fix goes to the owner, and then the copy is made again.",
+  "t": "O script resolve a parte técnica. A parte mais difícil é a regra por cima: “O jogo precisa obedecer à lore do mundo sempre; se houver algo discrepante, vamos precisar corrigir no HusbandOutWorld.” Quando os dois discordam, ninguém precisa discutir qual está certo. A correção vai para o dono, e depois a cópia é feita de novo."
+ },
+ "3e42c960add8": {
+  "en": "Your website lists the opening hours of your stores. So does your ordering app. They are two projects in two repositories, and last month someone changed the hours in one of them. A customer drove to a closed store with a confirmation from your app in their hand.",
+  "t": "O seu site lista os horários de funcionamento das suas lojas. O seu app de pedidos também. São dois projetos em dois repositórios, e no mês passado alguém mudou os horários em um deles. Um cliente dirigiu até uma loja fechada com uma confirmação do seu app na mão."
+ },
+ "410efe8be3b4": {
+  "en": "Two copies of a fact aren’t the problem. Two owners are. Once everybody knows where a fact is changed, the copying is a small script, and the disagreement shows up in your build and not in front of a closed store.",
+  "t": "Duas cópias de um fato não são o problema. Dois donos são. Quando todos sabem onde um fato é alterado, a cópia é um pequeno script, e a discordância aparece no seu build, e não diante de uma loja fechada."
+ },
+ "4bcd8e9bc3b5": {
+  "en": "How it works in my projects",
+  "t": "Como funciona nos meus projetos"
+ },
+ "4d35e57145e8": {
+  "en": "If your systems disagree about the same customers, products or prices, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you decide who owns what and connect them.",
+  "t": "Se os seus sistemas discordam sobre os mesmos clientes, produtos ou preços, a <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> pode ajudar você a decidir quem é dono do quê e a conectá-los."
+ },
+ "5af42cff4895": {
+  "en": "Three details do most of the work:",
+  "t": "Três detalhes fazem a maior parte do trabalho:"
+ },
+ "602928a5ec4d": {
+  "en": "<strong>The copy says that it is a copy.</strong> The <code>_about</code> line is for the next person, or the next AI agent, who opens the file to change it.",
+  "t": "<strong>A cópia diz que é uma cópia.</strong> A linha <code>_about</code> é para a próxima pessoa, ou o próximo agente de IA, que abrir o arquivo para mudá-lo."
+ },
+ "722971af09b1": {
+  "en": "The second message is the more useful one. The copy itself was perfect, and the app would still have broken.",
+  "t": "A segunda mensagem é a mais útil. A cópia em si estava perfeita, e o app mesmo assim teria quebrado."
+ },
+ "727715e4b895": {
+  "en": "It refers to a store by its <code>id</code> and never repeats the city or the hours.",
+  "t": "Ele se refere a uma loja pelo <code>id</code> dela e nunca repete a cidade ou os horários."
+ },
+ "750fd66aa322": {
+  "en": "Save this in the app as <code>tools/pull-stores.mjs</code>. It needs Node 18 or newer.",
+  "t": "Salve isto no app como <code>tools/pull-stores.mjs</code>. Precisa do Node 18 ou mais recente."
+ },
+ "78defbdfd279": {
+  "en": "Step 2: Write the copy script",
+  "t": "Passo 2: Escreva o script de cópia"
+ },
+ "7de000e16cd7": {
+  "en": "<strong>Option C: A generated copy with a check.</strong> One repository owns the file. A script copies it into the other one, and a check in the build refuses copies that were edited by hand.",
+  "t": "<strong>Opção C: Uma cópia gerada com uma verificação.</strong> Um repositório é dono do arquivo. Um script o copia para o outro, e uma verificação no build recusa cópias que foram editadas à mão."
+ },
+ "81a69074c049": {
+  "en": "<strong>Private repositories need a key.</strong> The address in the script works for public ones. For a private one, use <code>--from</code> with a copy on the same computer.",
+  "t": "<strong>Repositórios privados precisam de uma chave.</strong> O endereço no script funciona para os públicos. Para um privado, use <code>--from</code> com uma cópia no mesmo computador."
+ },
+ "86339db9a48b": {
+  "en": "Run the script on a schedule and let it open a pull request when something changed.",
+  "t": "Execute o script em um agendamento e deixe-o abrir um pull request quando algo mudar."
+ },
+ "89ede0e1ee9a": {
+  "en": "Pick one owner for each fact, copy it with a script, and let the build catch the rest.",
+  "t": "Escolha um dono para cada fato, copie-o com um script e deixe o build pegar o resto."
+ },
+ "8a2f39ba24e4": {
+  "en": "Choose the project where the person who knows the answer already works. In this example, the website owns <code>data/stores.json</code>:",
+  "t": "Escolha o projeto em que a pessoa que sabe a resposta já trabalha. Neste exemplo, o site é dono de <code>data/stores.json</code>:"
+ },
+ "a3aaef2489d1": {
+  "en": "<strong>Option A: Ask at run time.</strong> The app reads the hours from the website each time. They are always current, and the app stops working when the website does.",
+  "t": "<strong>Opção A: Perguntar em tempo de execução.</strong> O app lê os horários do site todas as vezes. Eles estão sempre atuais, e o app para de funcionar quando o site para."
+ },
+ "bc5c7748794a": {
+  "en": "Step 3: Check it in every build",
+  "t": "Passo 3: Verifique em cada build"
+ },
+ "bcd9e7b89446": {
+  "en": "<strong>One store per line, sorted by <code>id</code>.</strong> A reviewer sees exactly which store changed.",
+  "t": "<strong>Uma loja por linha, ordenadas por <code>id</code>.</strong> Quem revisa vê exatamente qual loja mudou."
+ },
+ "c3f7f168bae0": {
+  "en": "Add two lines to your rules file: which project owns the facts, and that the copy is never edited by hand. An agent that is asked to fix the hours in the app will otherwise do exactly that.",
+  "t": "Adicione duas linhas ao seu arquivo de regras: qual projeto é dono dos fatos e que a cópia nunca é editada à mão. Sem isso, um agente a quem se pede que corrija os horários no app fará exatamente isso."
+ },
+ "cd3c2d5f581e": {
+  "en": "<strong>It doesn’t update by itself.</strong> The check proves that the copy is untouched, and it can’t tell that the website has moved on. Someone or something has to run the script again.",
+  "t": "<strong>Ela não se atualiza sozinha.</strong> A verificação prova que a cópia está intacta, e não consegue dizer que o site já mudou. Alguém ou algo precisa executar o script de novo."
+ },
+ "d3412e77ab40": {
+  "en": "My novel series has a public <a href=\"https://husbandoutworld.com/\">world lore</a>, and it says where every creature lives. My fishing game is in another repository, and it needs the same answers to decide where each fish bites. A game can’t read another repository while someone is playing, so <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/blob/main/tools/habitats.py\">a script</a> writes a copy into it.",
+  "t": "A minha série de novels tem uma <a href=\"https://husbandoutworld.com/\">lore do mundo</a> pública, e ela diz onde cada criatura vive. O meu jogo de pesca está em outro repositório e precisa das mesmas respostas para decidir onde cada peixe morde a isca. Um jogo não pode ler outro repositório enquanto alguém está jogando, então <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/blob/main/tools/habitats.py\">um script</a> escreve uma cópia nele."
+ },
+ "db21708058dd": {
+  "en": "This article shows how to give each fact one owner, copy it to the other project with a script, and make the build fail when the copy is wrong.",
+  "t": "Este artigo mostra como dar um dono a cada fato, copiá-lo para o outro projeto com um script e fazer o build falhar quando a cópia estiver errada."
+ },
+ "fe075260cd53": {
+  "en": "And when the website renamed the store <code>fargo</code>, pulling the new list gave this:",
+  "t": "E, quando o site renomeou a loja <code>fargo</code>, puxar a lista nova deu isto:"
+ }
+}

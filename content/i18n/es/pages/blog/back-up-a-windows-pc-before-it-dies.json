@@ -1,0 +1,210 @@
+{
+ "1049acf6a845": {
+  "en": "It should run as administrator for a reason. Windows can then make a snapshot of the disk, and the script copies from it. Without the snapshot, files that are open, such as your mailbox, may be skipped.",
+  "t": "Hay un motivo para ejecutarlo como administrador. Así Windows puede hacer una instantánea del disco y el script copia a partir de ella. Sin la instantánea, los archivos que estén abiertos, como tu buzón de correo, pueden quedar fuera."
+ },
+ "14579e42e4d9": {
+  "en": "<strong>Saved browser passwords may not open on another PC.</strong> Browsers protect them with your Windows account. Use a password manager, and don’t count on the copied file.",
+  "t": "<strong>Las contraseñas guardadas en el navegador puede que no se abran en otro PC.</strong> Los navegadores las protegen con tu cuenta de Windows. Usa un gestor de contraseñas y no cuentes con el archivo copiado."
+ },
+ "145a9fc8973e": {
+  "en": "Leave out",
+  "t": "Dejar fuera"
+ },
+ "18030811778d": {
+  "en": "<strong>Option C: Copy your files and settings, and write a list of the rest.</strong> You get normal folders that you can open anywhere. Programs are installed again from the list.",
+  "t": "<strong>Opción C: copia tus archivos y tu configuración, y escribe una lista del resto.</strong> Obtienes carpetas normales que puedes abrir en cualquier sitio. Los programas se vuelven a instalar a partir de la lista."
+ },
+ "25707c96c8d8": {
+  "en": "Back up a Windows PC to your own server with a PowerShell script, keep a list of your programs, and test that the files really come back.",
+  "t": "Haz una copia de seguridad de un PC con Windows en tu propio servidor con un script de PowerShell, guarda una lista de tus programas y comprueba que los archivos se recuperan de verdad."
+ },
+ "2a58ab6b0446": {
+  "en": "<strong>It doesn’t encrypt.</strong> The copy contains private files, and possibly keys and browser profiles. Limit who can open the share.",
+  "t": "<strong>No cifra.</strong> La copia contiene archivos privados, y quizá claves y perfiles del navegador. Limita quién puede abrir la carpeta compartida."
+ },
+ "2ef662d42404": {
+  "en": "When Your PC Dies: Backing Up What Windows Forgets",
+  "t": "Cuando tu PC se muere: copias de seguridad de lo que Windows olvida"
+ },
+ "3564fc048365": {
+  "en": "A backup is a promise until you have opened a file from it. This script picks 50 random files from a folder and compares their content with the backup. Save it as <code>Test-Backup.ps1</code>:",
+  "t": "Una copia de seguridad es una promesa hasta que has abierto un archivo de ella. Este script elige 50 archivos al azar de una carpeta y compara su contenido con la copia. Guárdalo como <code>Test-Backup.ps1</code>:"
+ },
+ "3613ca56508d": {
+  "en": "When Your PC Dies: Backing Up What Windows Forgets · Blog",
+  "t": "Cuando tu PC se muere: copias de seguridad de lo que Windows olvida · Blog"
+ },
+ "3b73c755728b": {
+  "en": "I use Option C, with <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/PowerShell/Backup-PC\">a script</a> that is free to copy.",
+  "t": "Yo uso la opción C, con <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/PowerShell/Backup-PC\">un script</a> que puedes copiar gratis."
+ },
+ "3d287a3cef02": {
+  "en": "<strong>Option A: Sync your folders to the cloud.</strong> It is easy, and it covers most documents. It is not a complete backup. A file that you delete or damage is soon deleted or damaged in the cloud too, and you depend on how long your provider keeps old versions.",
+  "t": "<strong>Opción A: sincroniza tus carpetas con la nube.</strong> Es fácil y cubre la mayoría de los documentos. No es una copia de seguridad completa. Un archivo que borras o dañas pronto queda borrado o dañado también en la nube, y dependes de cuánto tiempo guarde tu proveedor las versiones antiguas."
+ },
+ "3e5d9c1dd9a5": {
+  "en": "A file that you changed after the backup is left out by <code>-Before</code>. A <code>MISSING</code> file can also be one that the backup skips on purpose, such as an installer.",
+  "t": "<code>-Before</code> deja fuera los archivos que has cambiado después de la copia. Un archivo <code>MISSING</code> también puede ser uno que la copia se salta a propósito, como un instalador."
+ },
+ "4198a8e292e4": {
+  "en": "Settings of your programs",
+  "t": "La configuración de tus programas"
+ },
+ "43b37f384790": {
+  "en": "Each run goes into a folder with the name of the PC and the date. <code>-KeepLast 8</code> deletes older backups once there are more than eight. Leave it out, and the script never deletes a backup.",
+  "t": "Cada ejecución va a una carpeta con el nombre del PC y la fecha. <code>-KeepLast 8</code> borra las copias más antiguas cuando hay más de ocho. Si no lo pones, el script nunca borra una copia."
+ },
+ "48949fa356e6": {
+  "en": "<strong>Files that exist only in the cloud are skipped,</strong> so the backup doesn’t download your whole OneDrive.",
+  "t": "<strong>Los archivos que solo existen en la nube se omiten,</strong> así que la copia de seguridad no descarga todo tu OneDrive."
+ },
+ "498699012313": {
+  "en": "This is the backup folder on my own server. Each computer has its own folder, and the script sits next to them, so every PC on the network can run the same copy.",
+  "t": "Esta es la carpeta de copias de seguridad de mi propio servidor. Cada ordenador tiene su propia carpeta y el script está junto a ellas, así que todos los PC de la red pueden ejecutar la misma copia."
+ },
+ "499002b61599": {
+  "en": "It writes a list of what it would copy. Read it. This is the moment to notice that your project folder is on <code>D:</code>, which you can add with <code>-AdditionalPaths 'D:\\Projects'</code>.",
+  "t": "Escribe una lista de lo que copiaría. Léela. Este es el momento de darte cuenta de que la carpeta de tu proyecto está en <code>D:</code>, y puedes añadirla con <code>-AdditionalPaths 'D:\\Projects'</code>."
+ },
+ "4b81666c48c8": {
+  "en": "Let the task send you a message when it fails. The script ends with a different number for a clean run, for skipped files and for a failure.",
+  "t": "Haz que la tarea te envíe un mensaje cuando falle. El script termina con un número distinto si todo ha ido bien, si se ha omitido algún archivo o si ha fallado."
+ },
+ "5daa19c47587": {
+  "en": "Step 2: Run it",
+  "t": "Paso 2: ejecútalo"
+ },
+ "5defa327369f": {
+  "en": "The laptop doesn’t turn on. Your documents are in OneDrive, so you buy a new one and sign in. Then the questions start. Which programs did you have? Where was the export folder of the accounting program? Which printer settings made the labels fit? Nobody ever wrote that down, because it was all on the laptop.",
+  "t": "El portátil no enciende. Tus documentos están en OneDrive, así que compras otro e inicias sesión. Entonces empiezan las preguntas. ¿Qué programas tenías? ¿Dónde estaba la carpeta de exportación del programa de contabilidad? ¿Con qué ajustes de la impresora cuadraban las etiquetas? Nadie lo apuntó nunca, porque todo estaba en el portátil."
+ },
+ "5f2c53c9e111": {
+  "en": "Code that is already in Git",
+  "t": "El código que ya está en Git"
+ },
+ "6099a7e4abf1": {
+  "en": "<strong>It isn’t enough on its own.</strong> A fire or a thief takes the PC and the server together, and an attacker who controls your PC may reach the share. Keep one more copy somewhere else, and disconnect it.",
+  "t": "<strong>No basta por sí sola.</strong> Un incendio o un ladrón se llevan el PC y el servidor a la vez, y un atacante que controle tu PC puede llegar a la carpeta compartida. Guarda una copia más en otro sitio, y desconéctala."
+ },
+ "70a3290f3563": {
+  "en": "Inside the backup, the <code>_System</code> folder has the part that a synced folder doesn’t give you:",
+  "t": "Dentro de la copia de seguridad, la carpeta <code>_System</code> tiene la parte que una carpeta sincronizada no te da:"
+ },
+ "81c175281a31": {
+  "en": "What is worth saving",
+  "t": "Qué merece la pena guardar"
+ },
+ "87634db79f3f": {
+  "en": "The right column matters as much as the left one. A backup that copies every cache takes hours, and a backup that takes hours gets switched off.",
+  "t": "La columna derecha importa tanto como la izquierda. Una copia de seguridad que copia todas las cachés tarda horas, y una copia de seguridad que tarda horas acaba desactivada."
+ },
+ "8c427ad3d1f1": {
+  "en": "If nobody in your company knows what would happen if one important PC died tonight, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you find out calmly.",
+  "t": "Si nadie en tu empresa sabe qué pasaría si esta noche se muriera un PC importante, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> puede ayudarte a averiguarlo con calma."
+ },
+ "91b877d227c2": {
+  "en": "<strong>Option B: Make an image of the whole disk.</strong> It brings back everything, exactly as it was. It is large, it is slow, and it is awkward when you only want one folder or when the new PC is a different model.",
+  "t": "<strong>Opción B: haz una imagen de todo el disco.</strong> Lo recupera todo, exactamente como estaba. Es grande, es lenta y resulta incómoda cuando solo quieres una carpeta o cuando el PC nuevo es de otro modelo."
+ },
+ "9377634186af": {
+  "en": "In a test, one file was deleted from the copy and another one was damaged:",
+  "t": "En una prueba, se borró un archivo de la copia y se dañó otro:"
+ },
+ "9b2b3dd93304": {
+  "en": "There are also lists of your printers, network drives and environment variables.",
+  "t": "También hay listas de tus impresoras, unidades de red y variables de entorno."
+ },
+ "9ea57d4db76a": {
+  "en": "Add the folders of the programs that are special to your business to the test in Step 4.",
+  "t": "Añade las carpetas de los programas propios de tu negocio a la prueba del paso 4."
+ },
+ "a04e1be89cc3": {
+  "en": "The script’s page has the commands for a weekly task. Then put a date in your calendar, twice a year, to restore one folder by hand. A task that quietly stopped in March is a very common way to lose a year.",
+  "t": "La página del script tiene los comandos para una tarea semanal. Después, pon una fecha en tu calendario, dos veces al año, para restaurar una carpeta a mano. Una tarea que dejó de funcionar en marzo sin avisar es una forma muy habitual de perder un año."
+ },
+ "a212b2e719ef": {
+  "en": "Caches and temporary files",
+  "t": "Cachés y archivos temporales"
+ },
+ "b22983a4b6c2": {
+  "en": "Step 4: Check that the files come back",
+  "t": "Paso 4: comprueba que los archivos se recuperan"
+ },
+ "b3904cb7d890": {
+  "en": "<code>winget-packages.json</code> can install many of them again with one command: <code>winget import -i winget-packages.json</code>. It only covers the programs that <a href=\"https://learn.microsoft.com/en-us/windows/package-manager/winget/export\">winget</a> recognizes.",
+  "t": "<code>winget-packages.json</code> puede volver a instalar muchos de ellos con un solo comando: <code>winget import -i winget-packages.json</code>. Solo cubre los programas que <a href=\"https://learn.microsoft.com/en-us/windows/package-manager/winget/export\">winget</a> reconoce."
+ },
+ "b52964fd5602": {
+  "en": "This check was tested with PowerShell 7 on Linux, on a small folder. It uses only standard commands, but run it once on a folder that you know before you rely on it.",
+  "t": "Esta comprobación se probó con PowerShell 7 en Linux, en una carpeta pequeña. Solo usa comandos estándar, pero ejecútala una vez en una carpeta que conozcas antes de fiarte de ella."
+ },
+ "b6345fe78c28": {
+  "en": "Download the script, open PowerShell as administrator, and start with a dry run. Replace the destination with a folder on your own server or on an external disk.",
+  "t": "Descarga el script, abre PowerShell como administrador y empieza con un simulacro. Cambia el destino por una carpeta de tu propio servidor o de un disco externo."
+ },
+ "bc525589cd2b": {
+  "en": "Documents, pictures, desktop",
+  "t": "Documentos, imágenes, escritorio"
+ },
+ "c6cf9c1b97ee": {
+  "en": "<strong>It doesn’t bring back Windows.</strong> You start with a fresh installation.",
+  "t": "<strong>No recupera Windows.</strong> Partes de una instalación limpia."
+ },
+ "ca274c03010d": {
+  "en": "The PC Backup folder on a home server in Windows Explorer: three folders, one for each computer, with their names covered, next to the Backup-PC script and its runner",
+  "t": "La carpeta PC Backup de un servidor doméstico en el Explorador de Windows: tres carpetas, una por ordenador, con los nombres tapados, junto al script Backup-PC y su lanzador"
+ },
+ "cb4774843d62": {
+  "en": "Step 5: Put it on a schedule",
+  "t": "Paso 5: prográmalo"
+ },
+ "d8a62b25a257": {
+  "en": "<code>installed-programs.csv</code> lists every program that Windows knows about.",
+  "t": "<code>installed-programs.csv</code> enumera todos los programas que Windows conoce."
+ },
+ "d91ebab8da4f": {
+  "en": "Windows itself",
+  "t": "El propio Windows"
+ },
+ "da856c9c850c": {
+  "en": "Your documents are the easy part. The list of programs, the settings and the proof that it works are the rest.",
+  "t": "Tus documentos son la parte fácil. La lista de programas, la configuración y la prueba de que funciona son el resto."
+ },
+ "dbcc78a57639": {
+  "en": "Step 3: Look at the list of programs",
+  "t": "Paso 3: mira la lista de programas"
+ },
+ "ebce73ff249d": {
+  "en": "Programs you can install again",
+  "t": "Los programas que puedes volver a instalar"
+ },
+ "efc007a393f6": {
+  "en": "Save",
+  "t": "Guardar"
+ },
+ "f40d73595229": {
+  "en": "People plan for losing their files, and then spend a week on everything else. A list of programs takes no space and saves days. A backup that you have tested once is worth more than ten that you haven’t.",
+  "t": "La gente se prepara para perder sus archivos y luego pasa una semana con todo lo demás. Una lista de programas no ocupa nada y ahorra días. Una copia de seguridad que has probado una vez vale más que diez que no has probado."
+ },
+ "f87886307ea4": {
+  "en": "Write one page about how to restore, and print it. You will need it when the PC doesn’t start.",
+  "t": "Escribe una página sobre cómo restaurar, e imprímela. La necesitarás cuando el PC no arranque."
+ },
+ "f8f8ccabd37a": {
+  "en": "A list of your programs",
+  "t": "Una lista de tus programas"
+ },
+ "fc91eeb9b89d": {
+  "en": "Step 1: Try it without copying anything",
+  "t": "Paso 1: pruébalo sin copiar nada"
+ },
+ "fca1ecacd7df": {
+  "en": "Bookmarks and profiles",
+  "t": "Marcadores y perfiles"
+ },
+ "fe9545a33ff1": {
+  "en": "This article shows how to back up a Windows PC to a server in your own network, including the things that a synced folder leaves out, and how to check that the backup is good.",
+  "t": "Este artículo explica cómo hacer una copia de seguridad de un PC con Windows en un servidor de tu propia red, incluidas las cosas que una carpeta sincronizada deja fuera, y cómo comprobar que la copia es buena."
+ }
+}

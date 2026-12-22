@@ -1,0 +1,146 @@
+{
+ "095acd7ea3d2": {
+  "en": "Then fix the value and run it again:",
+  "t": "फिर मान ठीक करें और इसे दोबारा चलाएँ:"
+ },
+ "1124f9fd08e0": {
+  "en": "Option C: Let the build check it",
+  "t": "विकल्प C: जाँच बिल्ड को करने दें"
+ },
+ "14d7539a664e": {
+  "en": "Step 5: Break it on purpose",
+  "t": "चरण 5: इसे जान-बूझकर तोड़ें"
+ },
+ "1d85ae8997af": {
+  "en": "The exception matters. Without one, somebody will switch the whole check off the first time a real exception comes up.",
+  "t": "अपवाद मायने रखता है। उसके बिना, पहली बार कोई असली अपवाद आते ही कोई न कोई पूरी जाँच बंद कर देगा।"
+ },
+ "1ef8b454ca6f": {
+  "en": "<strong>Warn first.</strong> For an old project with hundreds of problems, print a warning at first, fix them in batches, and only then make it fail.",
+  "t": "<strong>पहले चेतावनी दें।</strong> सैकड़ों समस्याओं वाले पुराने प्रोजेक्ट में शुरू में सिर्फ़ चेतावनी छापें, उन्हें किस्तों में ठीक करें, और उसके बाद ही इसे बिल्ड रोकने दें।"
+ },
+ "20f0b8334ded": {
+  "en": "You wrote the rules down. Your AI assistant reads them at the start of every task. Three weeks later you open your own website and find four different text sizes for the same kind of paragraph, because one rule out of two hundred was missed on a busy day.",
+  "t": "आपने नियम लिख दिए। आपका AI सहायक हर काम की शुरुआत में उन्हें पढ़ता है। तीन हफ़्ते बाद आप अपनी ही वेबसाइट खोलते हैं और एक ही तरह के पैराग्राफ़ में टेक्स्ट के चार अलग-अलग आकार पाते हैं, क्योंकि एक व्यस्त दिन में दो सौ में से एक नियम छूट गया।"
+ },
+ "297ca3e16d52": {
+  "en": "In <code>package.json</code>, a script named <code>prebuild</code> runs by itself every time you run <code>npm run build</code>:",
+  "t": "<code>package.json</code> में <code>prebuild</code> नाम की स्क्रिप्ट हर बार <code>npm run build</code> चलाने पर अपने आप चलती है:"
+ },
+ "311bea620e1e": {
+  "en": "I still write rules down, because the reason behind a rule can’t be put in a script. For the few that keep getting broken, a small check does what a stronger sentence can’t. Every time you correct your AI for the same thing twice, ask whether the build could have done it.",
+  "t": "मैं अब भी नियम लिखता हूँ, क्योंकि नियम के पीछे की वजह स्क्रिप्ट में नहीं डाली जा सकती। जो थोड़े-से नियम बार-बार टूटते हैं, उनके लिए एक छोटी जाँच वह कर देती है जो ज़्यादा सख्त वाक्य नहीं कर सकता। जब भी आप अपने AI को एक ही बात पर दूसरी बार टोकें, खुद से पूछें कि क्या यह काम बिल्ड कर सकता था।"
+ },
+ "3f5e1976959a": {
+  "en": "A build check is a small script that looks for the broken rule and stops with an error. It never gets tired, and it reads every file every time. It also tells the AI exactly what to fix, so the AI usually repairs its own mistake before you see it.",
+  "t": "बिल्ड जाँच एक छोटी स्क्रिप्ट है जो टूटे हुए नियम को ढूँढती है और एरर देकर रुक जाती है। वह कभी थकती नहीं, और हर बार हर फ़ाइल पढ़ती है। वह AI को ठीक-ठीक यह भी बताती है कि क्या सुधारना है, इसलिए AI आम तौर पर आपके देखने से पहले ही अपनी गलती ठीक कर लेता है।"
+ },
+ "4be24916edfb": {
+  "en": "When Your AI Ignores the Rules: Backing CLAUDE.md with Build Checks · Blog",
+  "t": "जब आपका AI नियमों को अनदेखा करे: CLAUDE.md के पीछे बिल्ड जाँच लगाना · ब्लॉग"
+ },
+ "4f4c88458f94": {
+  "en": "This is a simpler version of the script on my site, which only looks at certain kinds of text. Save it as <code>scripts/check-text-sizes.mjs</code>. It needs Node.js 20 or later and nothing else.",
+  "t": "यह मेरी साइट की स्क्रिप्ट का सरल रूप है, जो सिर्फ़ कुछ खास तरह के टेक्स्ट देखती है। इसे <code>scripts/check-text-sizes.mjs</code> नाम से सहेजें। इसे Node.js 20 या उसके बाद का वर्शन चाहिए, और कुछ नहीं।"
+ },
+ "596089e0bab2": {
+  "en": "A rule in a document is a request. A failed build is a rule.",
+  "t": "दस्तावेज़ में लिखा नियम एक अनुरोध है। नाकाम बिल्ड एक नियम है।"
+ },
+ "5ab74f20df8b": {
+  "en": "Step 4: Run it before every build",
+  "t": "चरण 4: इसे हर बिल्ड से पहले चलाएँ"
+ },
+ "64e2b9281b9f": {
+  "en": "<strong>Option B: Review every change by hand.</strong> You should review what matters. A person reading their tenth change of the day will not notice that a font size is 19 pixels instead of 17, and that is a poor use of the person anyway.",
+  "t": "<strong>विकल्प B: हर बदलाव की समीक्षा हाथ से करें।</strong> जो मायने रखता है उसकी समीक्षा आपको करनी ही चाहिए। पर दिन का दसवाँ बदलाव पढ़ रहे व्यक्ति को नहीं दिखेगा कि फ़ॉन्ट का आकार 17 की जगह 19 पिक्सेल है, और वैसे भी यह उस व्यक्ति के समय का अच्छा इस्तेमाल नहीं है।"
+ },
+ "6c33d8c42a53": {
+  "en": "<strong>Remove checks too.</strong> If a check only ever finds false alarms, delete it. People and agents both learn to ignore noise.",
+  "t": "<strong>जाँचें हटाएँ भी।</strong> अगर कोई जाँच सिर्फ़ झूठे अलार्म ही देती है, तो उसे मिटा दें। लोग और एजेंट दोनों शोर को अनदेखा करना सीख जाते हैं।"
+ },
+ "799038130d35": {
+  "en": "Not every rule can be checked. “Write clearly” can’t. These can:",
+  "t": "हर नियम की जाँच नहीं हो सकती। “साफ़ लिखें” की नहीं हो सकती। इनकी हो सकती है:"
+ },
+ "838bb9030431": {
+  "en": "Step 3: Write the check",
+  "t": "चरण 3: जाँच लिखें"
+ },
+ "8623a6eee559": {
+  "en": "When Your AI Ignores the Rules: Backing CLAUDE.md with Build Checks",
+  "t": "जब आपका AI नियमों को अनदेखा करे: CLAUDE.md के पीछे बिल्ड जाँच लगाना"
+ },
+ "875f3843f75d": {
+  "en": "This article shows how to turn a written rule into a check that stops the build. The examples come from <a href=\"https://github.com/Deovandski/Deovandski\">deovandski.com</a>, my personal website, where Claude does most of the coding.",
+  "t": "यह लेख दिखाता है कि लिखे हुए नियम को ऐसी जाँच में कैसे बदलें जो बिल्ड रोक दे। उदाहरण मेरी निजी वेबसाइट <a href=\"https://github.com/Deovandski/Deovandski\">deovandski.com</a> के हैं, जहाँ ज़्यादातर कोडिंग Claude करता है।"
+ },
+ "88788bec06d6": {
+  "en": "Two places that must agree, such as a link that must have a link back.",
+  "t": "दो जगहें जिनका मेल खाना ज़रूरी है, जैसे कोई लिंक जिसका वापसी का लिंक भी होना चाहिए।"
+ },
+ "957069fa7a4c": {
+  "en": "AI coding agents miss written rules. See how to pick the rules worth enforcing, turn one into a small script, and stop the build when it is broken.",
+  "t": "AI कोडिंग एजेंट लिखे हुए नियम चूक जाते हैं। देखें कि कौन-से नियम लागू करने लायक हैं, उनमें से एक को छोटी स्क्रिप्ट में कैसे बदलें, और नियम टूटने पर बिल्ड कैसे रोकें।"
+ },
+ "9fe001181cab": {
+  "en": "Start with a rule that has already been broken once. On my site, the opening text of one page came out bigger than the same text on the others. I asked for a rule to stop that from happening again. The rule and its check went in together.",
+  "t": "ऐसे नियम से शुरू करें जो एक बार टूट चुका है। मेरी साइट पर एक पेज का शुरुआती टेक्स्ट दूसरे पेजों के वैसे ही टेक्स्ट से बड़ा निकला। मैंने ऐसा नियम माँगा जो इसे दोबारा होने से रोके। नियम और उसकी जाँच साथ-साथ जोड़े गए।"
+ },
+ "a6ba53243b28": {
+  "en": "If you have a project whose rules exist only in your head, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you write them down and enforce the ones that matter.",
+  "t": "अगर आपके किसी प्रोजेक्ट के नियम सिर्फ़ आपके दिमाग में हैं, तो <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> उन्हें लिखने और जो मायने रखते हैं उन्हें लागू करने में आपकी मदद कर सकता है।"
+ },
+ "b02130239963": {
+  "en": "Something that must exist, such as a description on every page.",
+  "t": "कुछ ऐसा जो मौजूद होना ही चाहिए, जैसे हर पेज पर विवरण।"
+ },
+ "b4261de9630c": {
+  "en": "Keep the written rule short, and name the script that checks it:",
+  "t": "लिखा हुआ नियम छोटा रखें, और उसे जाँचने वाली स्क्रिप्ट का नाम लिखें:"
+ },
+ "ba20c9cf0168": {
+  "en": "Three things make a check useful: it names the file and line, it says what to do instead, and it points to the written rule. An AI agent that reads this message has everything it needs to fix the problem.",
+  "t": "तीन बातें जाँच को काम का बनाती हैं: वह फ़ाइल और पंक्ति बताती है, यह बताती है कि इसके बदले क्या करना है, और लिखे हुए नियम की ओर इशारा करती है। इस संदेश को पढ़ने वाले AI एजेंट के पास समस्या ठीक करने के लिए सब कुछ होता है।"
+ },
+ "bf850787ee66": {
+  "en": "If your site is built by GitHub Actions, it now runs there too, because the workflow uses the same command.",
+  "t": "अगर आपकी साइट GitHub Actions से बिल्ड होती है, तो यह अब वहाँ भी चलती है, क्योंकि वर्कफ़्लो वही कमांड इस्तेमाल करता है।"
+ },
+ "c54db224544e": {
+  "en": "Step 1: Pick the right rules",
+  "t": "चरण 1: सही नियम चुनें"
+ },
+ "cdf924eac2a6": {
+  "en": "<strong>Run it sooner.</strong> Many coding agents can run a script right after they edit a file, so the mistake is caught within seconds.",
+  "t": "<strong>इसे और पहले चलाएँ।</strong> कई कोडिंग एजेंट फ़ाइल बदलते ही कोई स्क्रिप्ट चला सकते हैं, इसलिए गलती कुछ ही सेकंड में पकड़ी जाती है।"
+ },
+ "d65003b08890": {
+  "en": "<strong>Option A: Write the rule more firmly.</strong> Capital letters and “never” help a little. They also make the file longer, and a longer file gives every other rule less attention.",
+  "t": "<strong>विकल्प A: नियम को और सख्ती से लिखें।</strong> बड़े अक्षर और “कभी नहीं” थोड़ी मदद करते हैं। वे फ़ाइल को लंबा भी करते हैं, और लंबी फ़ाइल में बाकी हर नियम पर ध्यान कम जाता है।"
+ },
+ "d9704ccd12fd": {
+  "en": "A second example",
+  "t": "दूसरा उदाहरण"
+ },
+ "e8cb5aace488": {
+  "en": "Step 2: Write the rule in one place",
+  "t": "चरण 2: नियम एक ही जगह लिखें"
+ },
+ "f15cb90ef793": {
+  "en": "A value that must come from a fixed list, such as a text size or a colour.",
+  "t": "ऐसा मान जो एक तय सूची से ही आना चाहिए, जैसे टेक्स्ट का आकार या कोई रंग।"
+ },
+ "f71f30a9e7a1": {
+  "en": "Something that must never appear, such as a password or a direct download link.",
+  "t": "कुछ ऐसा जो कभी नहीं दिखना चाहिए, जैसे पासवर्ड या सीधा डाउनलोड लिंक।"
+ },
+ "f8992282b9fc": {
+  "en": "A check that has never failed may not work at all. Add a bad value, run the build, and read the message:",
+  "t": "जो जाँच कभी नाकाम नहीं हुई, हो सकता है वह काम ही न करती हो। एक गलत मान डालें, बिल्ड चलाएँ, और संदेश पढ़ें:"
+ },
+ "ff1c540d77dd": {
+  "en": "My site has many tabs that link to each other, and I wanted every link to go both ways. As a written rule, that is easy to forget, because the missing half is on a page you are not looking at. The build now reads the list of links and stops when one has no link back. When the AI adds one side, the build asks for the other.",
+  "t": "मेरी साइट में कई टैब हैं जो एक-दूसरे से जुड़ते हैं, और मैं चाहता था कि हर लिंक दोनों ओर जाए। लिखे हुए नियम के तौर पर यह आसानी से भूल जाता है, क्योंकि जो आधा हिस्सा छूटा है वह उस पेज पर है जिसे आप देख नहीं रहे। अब बिल्ड लिंकों की सूची पढ़ता है और जब किसी का वापसी का लिंक न हो तो रुक जाता है। जब AI एक तरफ़ का लिंक जोड़ता है, तो बिल्ड दूसरी तरफ़ का माँगता है।"
+ }
+}

@@ -1,0 +1,158 @@
+{
+ "02ec97058db4": {
+  "en": "Step 3: Use it in the workflow",
+  "t": "Passo 3: usalo nel workflow"
+ },
+ "0fa62ce65ff6": {
+  "en": "It was found because one customer’s build compared the download with a checksum it had saved earlier. The checksum did not match, the build failed, and the customer reported it. OVHcloud says it blocked the files within 94 minutes.",
+  "t": "È stato scoperto perché la build di un cliente confrontava il download con un checksum salvato in precedenza. Il checksum non corrispondeva, la build è fallita e il cliente lo ha segnalato. OVHcloud dice di aver bloccato i file entro 94 minuti."
+ },
+ "10415c6b70ba": {
+  "en": "Replace the <code>curl</code> line with the script:",
+  "t": "Sostituisci la riga di <code>curl</code> con lo script:"
+ },
+ "10cd1dcda32c": {
+  "en": "When the file is the one you approved, the log says so:",
+  "t": "Quando il file è quello che hai approvato, il log lo dice:"
+ },
+ "145559a438d5": {
+  "en": "Your build downloads a program with one line of <code>curl</code>, unpacks it and runs it. The address has a version number in it, so you feel safe. The version number is only part of a file name, though. Whoever controls that release page can put a different file behind the same address.",
+  "t": "La tua build scarica un programma con una riga di <code>curl</code>, lo decomprime e lo esegue. L’indirizzo contiene un numero di versione, quindi ti senti al sicuro. Il numero di versione però è solo una parte del nome di un file. Chi controlla quella pagina delle release può mettere un altro file dietro lo stesso indirizzo."
+ },
+ "158a845cc8fc": {
+  "en": "When a Download Changes Without a New Version: Checking Every Program Your Build Fetches",
+  "t": "Quando un download cambia senza una nuova versione: controllare ogni programma che la tua build scarica"
+ },
+ "19684c1dac69": {
+  "en": "My fishing game is built with Godot, and the build needs both the editor and a large set of export files. <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Get-GodotVerified\">Get-GodotVerified</a> applies the same idea to them. It reads the version from the checksum file, so the version is written in one place, and it can write the list for a new version.",
+  "t": "Il mio gioco di pesca è costruito con Godot, e la build ha bisogno sia dell’editor sia di un grande insieme di file di esportazione. <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Get-GodotVerified\">Get-GodotVerified</a> applica loro la stessa idea. Legge la versione dal file dei checksum, così la versione è scritta in un solo posto, e può scrivere l’elenco per una nuova versione."
+ },
+ "23dbbab4f9fe": {
+  "en": "If you want an AI agent to go through your build with you, I published <a href=\"https://www.agensi.io/skills/ci-supply-chain-lockdown\">CI Supply Chain Lockdown</a>, which checks downloaded tools, actions and outside contacts.",
+  "t": "Se vuoi che un agente IA esamini la tua build insieme a te, ho pubblicato <a href=\"https://www.agensi.io/skills/ci-supply-chain-lockdown\">CI Supply Chain Lockdown</a>, che controlla gli strumenti scaricati, le action e i contatti con l’esterno."
+ },
+ "25fa3541bd90": {
+  "en": "The build stops there. It also stops when a file has no line in the list, so nobody can add a new download without approving it.",
+  "t": "La build si ferma lì. Si ferma anche quando un file non ha una riga nell’elenco, quindi nessuno può aggiungere un nuovo download senza approvarlo."
+ },
+ "2d046c2426fc": {
+  "en": "<strong>Fail on direct downloads.</strong> Add a build step that searches the workflow files for <code>curl</code> and stops when it finds one outside the script.",
+  "t": "<strong>Fai fallire i download diretti.</strong> Aggiungi alla build un passaggio che cerca <code>curl</code> nei file dei workflow e si ferma quando ne trova uno fuori dallo script."
+ },
+ "3c746e1698c8": {
+  "en": "On October 19, 2026, someone used a developer’s GitHub account to <a href=\"https://securityonline.info/ovhcloud-cli-supply-chain-attack/\">replace the files in five existing releases</a> of the OVHcloud command line tool. The new files looked for secrets on the computer that ran them. No new version was published, so nothing looked different to anyone who downloaded version 0.11.0 to 0.15.0.",
+  "t": "Il 19 ottobre 2026 qualcuno ha usato l’account GitHub di uno sviluppatore per <a href=\"https://securityonline.info/ovhcloud-cli-supply-chain-attack/\">sostituire i file di cinque release esistenti</a> dello strumento a riga di comando di OVHcloud. I nuovi file cercavano segreti sul computer che li eseguiva. Non è stata pubblicata alcuna nuova versione, quindi nulla sembrava diverso a chi scaricava le versioni dalla 0.11.0 alla 0.15.0."
+ },
+ "41f208a72f8d": {
+  "en": "Step 4: See it fail",
+  "t": "Passo 4: guardalo fallire"
+ },
+ "462345e14030": {
+  "en": "A checksum is a short code worked out from the contents of a file. If one byte changes, the code changes too.",
+  "t": "Un checksum è un breve codice calcolato dal contenuto di un file. Se cambia un solo byte, cambia anche il codice."
+ },
+ "4f925915a47b": {
+  "en": "<strong>It doesn’t cover package managers.</strong> npm, NuGet and pip have lock files of their own. Turn those on too.",
+  "t": "<strong>Non copre i gestori di pacchetti.</strong> npm, NuGet e pip hanno i propri file di lock. Attiva anche quelli."
+ },
+ "51334f8806ad": {
+  "en": "Download the file, work out its checksum, and compare it with the one the project publishes:",
+  "t": "Scarica il file, calcolane il checksum e confrontalo con quello pubblicato dal progetto:"
+ },
+ "53369ce0a167": {
+  "en": "Save this as <code>tools/fetch.sh</code>:",
+  "t": "Salva questo come <code>tools/fetch.sh</code>:"
+ },
+ "5c04ea457a2b": {
+  "en": "This article shows how to make your build notice, with a list of approved files and a script of about 15 lines.",
+  "t": "Questo articolo mostra come fare in modo che la tua build se ne accorga, con un elenco di file approvati e uno script di circa 15 righe."
+ },
+ "68679f8d0290": {
+  "en": "Save the result in <code>tools/checksums.txt</code>, with one line for each program:",
+  "t": "Salva il risultato in <code>tools/checksums.txt</code>, con una riga per ogni programma:"
+ },
+ "6bd19d4eb7da": {
+  "en": "The version I use for games",
+  "t": "La versione che uso per i giochi"
+ },
+ "6e675883fc80": {
+  "en": "A check that you have never seen fail is hard to trust. Change one character in <code>checksums.txt</code> and run it again:",
+  "t": "È difficile fidarsi di un controllo che non hai mai visto fallire. Cambia un carattere in <code>checksums.txt</code> ed eseguilo di nuovo:"
+ },
+ "850d6b410033": {
+  "en": "<strong>Search for the other downloads.</strong> Look for <code>curl</code>, <code>wget</code> and <code>Invoke-WebRequest</code> in your workflows and scripts. There are often more than you remember.",
+  "t": "<strong>Cerca gli altri download.</strong> Cerca <code>curl</code>, <code>wget</code> e <code>Invoke-WebRequest</code> nei tuoi workflow e script. Spesso ce ne sono più di quanti ricordi."
+ },
+ "8d21f4dd8a2c": {
+  "en": "This is the one moment when you trust the network. If the project posts its checksums in a second place, such as its own website, compare with that one as well.",
+  "t": "Questo è l’unico momento in cui ti fidi della rete. Se il progetto pubblica i checksum anche in un secondo posto, come il proprio sito, confronta anche con quello."
+ },
+ "8d4753d7685d": {
+  "en": "<strong>It doesn’t cover the actions in your workflow.</strong> I wrote about <a href=\"../lock-your-github-actions/\">locking your GitHub Actions</a> separately.",
+  "t": "<strong>Non copre le action nel tuo workflow.</strong> Ho scritto a parte di come <a href=\"../lock-your-github-actions/\">bloccare le tue GitHub Actions</a>."
+ },
+ "98bc7bd20081": {
+  "en": "A new version now needs a new line in <code>checksums.txt</code>. That is a small change in a pull request that somebody can read, and it is the point of the whole exercise. When the check fails and you did not change the version, do not update the list to make it pass. Find out why first.",
+  "t": "Ora una nuova versione ha bisogno di una nuova riga in <code>checksums.txt</code>. È una piccola modifica in una pull request che qualcuno può leggere, ed è lo scopo di tutto l’esercizio. Quando il controllo fallisce e tu non hai cambiato versione, non aggiornare l’elenco per farlo passare. Prima scopri il perché."
+ },
+ "9a22933782b1": {
+  "en": "<strong>Option A: Trust the version number.</strong> This is what most build scripts do. It protects you from nothing in the story above.",
+  "t": "<strong>Opzione A: fidati del numero di versione.</strong> È quello che fa la maggior parte degli script di build. Non ti protegge da nulla di ciò che è successo nella storia qui sopra."
+ },
+ "9a3466a2065f": {
+  "en": "Use it where you can. It only works when the project has turned that setting on, and you cannot do that for them.",
+  "t": "Usalo dove puoi. Funziona solo quando il progetto ha attivato quell’impostazione, e non puoi farlo al posto suo."
+ },
+ "9d226f64b2a7": {
+  "en": "This happened in October",
+  "t": "È successo a ottobre"
+ },
+ "ac1017269832": {
+  "en": "<strong>It doesn’t tell you that the file is safe.</strong> It tells you that the file is the same one you approved. If it was bad that day, it still is.",
+  "t": "<strong>Non ti dice che il file è sicuro.</strong> Ti dice che il file è lo stesso che hai approvato. Se quel giorno era dannoso, lo è ancora."
+ },
+ "ac9dbbf46726": {
+  "en": "This works for any file from any website, because the approved checksums are in your repository.",
+  "t": "Questo funziona per qualsiasi file di qualsiasi sito, perché i checksum approvati sono nel tuo repository."
+ },
+ "b70c8f006b6a": {
+  "en": "One customer with one saved checksum caught what everybody else had missed. It costs one line for each program, and after that your build runs the file you approved or it does not run at all.",
+  "t": "Un solo cliente con un solo checksum salvato ha scoperto ciò che era sfuggito a tutti gli altri. Costa una riga per ogni programma, e da quel momento la tua build esegue il file che hai approvato oppure non parte affatto."
+ },
+ "bf8eb36144d0": {
+  "en": "<strong>Give the build fewer secrets.</strong> A bad program can only steal what the machine has. Keep passwords and keys out of the steps that don’t need them.",
+  "t": "<strong>Dai meno segreti alla build.</strong> Un programma dannoso può rubare solo ciò che la macchina ha. Tieni password e chiavi fuori dai passaggi che non ne hanno bisogno."
+ },
+ "c601eeb5994f": {
+  "en": "Step 2: Download through a script",
+  "t": "Passo 2: scarica attraverso uno script"
+ },
+ "c895770ef5d7": {
+  "en": "<strong>Option B: Let GitHub vouch for the release.</strong> If a project turned on immutable releases, its files cannot be replaced, and <a href=\"https://docs.github.com/en/code-security/how-tos/secure-your-supply-chain/secure-your-dependencies/verify-release-integrity\">one command checks your copy</a>:",
+  "t": "<strong>Opzione B: lascia che sia GitHub a garantire per la release.</strong> Se un progetto ha attivato le release immutabili, i suoi file non possono essere sostituiti, e <a href=\"https://docs.github.com/en/code-security/how-tos/secure-your-supply-chain/secure-your-dependencies/verify-release-integrity\">un solo comando controlla la tua copia</a>:"
+ },
+ "d2310b11c913": {
+  "en": "Stop your build when a downloaded program changes. A short script and a checksum file verify every tool that your GitHub Actions workflow fetches.",
+  "t": "Ferma la build quando un programma scaricato cambia. Un breve script e un file di checksum verificano ogni strumento scaricato dal tuo workflow di GitHub Actions."
+ },
+ "d280f949de7f": {
+  "en": "Step 5: Update on purpose",
+  "t": "Passo 5: aggiorna di proposito"
+ },
+ "d3de0ead1098": {
+  "en": "Two small files that stop your build when a program is not the one you approved.",
+  "t": "Due piccoli file che fermano la build quando un programma non è quello che hai approvato."
+ },
+ "ea5d391dc1b8": {
+  "en": "Option C: Keep your own list",
+  "t": "Opzione C: tieni un tuo elenco"
+ },
+ "ec20eecafc8a": {
+  "en": "When a Download Changes Without a New Version: Checking Every Program Your Build Fetches · Blog",
+  "t": "Quando un download cambia senza una nuova versione: controllare ogni programma che la tua build scarica · Blog"
+ },
+ "ed2d831cb703": {
+  "en": "Step 1: Record the checksum once",
+  "t": "Passo 1: registra il checksum una volta"
+ }
+}

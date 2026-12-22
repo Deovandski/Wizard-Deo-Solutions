@@ -1,0 +1,158 @@
+{
+ "02ec97058db4": {
+  "en": "Step 3: Use it in the workflow",
+  "t": "第 3 步：在工作流里使用它"
+ },
+ "0fa62ce65ff6": {
+  "en": "It was found because one customer’s build compared the download with a checksum it had saved earlier. The checksum did not match, the build failed, and the customer reported it. OVHcloud says it blocked the files within 94 minutes.",
+  "t": "它之所以被发现，是因为有一位客户的构建把下载的文件与之前保存的校验和作了比较。校验和不匹配，构建失败，客户上报了此事。OVHcloud 表示，他们在 94 分钟内封锁了这些文件。"
+ },
+ "10415c6b70ba": {
+  "en": "Replace the <code>curl</code> line with the script:",
+  "t": "用脚本替换 <code>curl</code> 那一行："
+ },
+ "10cd1dcda32c": {
+  "en": "When the file is the one you approved, the log says so:",
+  "t": "当文件就是你批准的那一个时，日志会这样写："
+ },
+ "145559a438d5": {
+  "en": "Your build downloads a program with one line of <code>curl</code>, unpacks it and runs it. The address has a version number in it, so you feel safe. The version number is only part of a file name, though. Whoever controls that release page can put a different file behind the same address.",
+  "t": "你的构建用一行 <code>curl</code> 下载一个程序，解包，然后运行。地址里有版本号，所以你觉得很安全。可是版本号只是文件名的一部分。谁控制了那个发布页面，谁就能在同一个地址后面放上不同的文件。"
+ },
+ "158a845cc8fc": {
+  "en": "When a Download Changes Without a New Version: Checking Every Program Your Build Fetches",
+  "t": "当下载内容变了，版本号却没变：检查构建获取的每一个程序"
+ },
+ "19684c1dac69": {
+  "en": "My fishing game is built with Godot, and the build needs both the editor and a large set of export files. <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Get-GodotVerified\">Get-GodotVerified</a> applies the same idea to them. It reads the version from the checksum file, so the version is written in one place, and it can write the list for a new version.",
+  "t": "我的钓鱼游戏是用 Godot 构建的，构建时既需要编辑器，也需要一大套导出文件。<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Get-GodotVerified\">Get-GodotVerified</a> 把同样的思路用在它们身上。它从校验和文件里读取版本，所以版本只写在一个地方，它还能为新版本写出清单。"
+ },
+ "23dbbab4f9fe": {
+  "en": "If you want an AI agent to go through your build with you, I published <a href=\"https://www.agensi.io/skills/ci-supply-chain-lockdown\">CI Supply Chain Lockdown</a>, which checks downloaded tools, actions and outside contacts.",
+  "t": "如果你想让 AI 智能体陪你把构建梳理一遍，我发布了 <a href=\"https://www.agensi.io/skills/ci-supply-chain-lockdown\">CI Supply Chain Lockdown</a>，它会检查下载的工具、action 和对外连接。"
+ },
+ "25fa3541bd90": {
+  "en": "The build stops there. It also stops when a file has no line in the list, so nobody can add a new download without approving it.",
+  "t": "构建到此为止。如果某个文件在清单里没有对应的行，它也会停止，所以没有人能不经批准就加入新的下载。"
+ },
+ "2d046c2426fc": {
+  "en": "<strong>Fail on direct downloads.</strong> Add a build step that searches the workflow files for <code>curl</code> and stops when it finds one outside the script.",
+  "t": "<strong>禁止直接下载。</strong>加一个构建步骤，在工作流文件里搜索 <code>curl</code>，发现脚本以外的就停止。"
+ },
+ "3c746e1698c8": {
+  "en": "On October 19, 2026, someone used a developer’s GitHub account to <a href=\"https://securityonline.info/ovhcloud-cli-supply-chain-attack/\">replace the files in five existing releases</a> of the OVHcloud command line tool. The new files looked for secrets on the computer that ran them. No new version was published, so nothing looked different to anyone who downloaded version 0.11.0 to 0.15.0.",
+  "t": "2026 年 10 月 19 日，有人利用一名开发者的 GitHub 账号，<a href=\"https://securityonline.info/ovhcloud-cli-supply-chain-attack/\">替换了五个已有版本中的文件</a>，涉及的是 OVHcloud 的命令行工具。新文件会在运行它的电脑上搜寻机密信息。没有发布新版本，所以下载 0.11.0 到 0.15.0 版本的人，谁都看不出任何异样。"
+ },
+ "41f208a72f8d": {
+  "en": "Step 4: See it fail",
+  "t": "第 4 步：看着它失败"
+ },
+ "462345e14030": {
+  "en": "A checksum is a short code worked out from the contents of a file. If one byte changes, the code changes too.",
+  "t": "校验和是根据文件内容算出的一串短代码。只要改变一个字节，代码也会跟着变。"
+ },
+ "4f925915a47b": {
+  "en": "<strong>It doesn’t cover package managers.</strong> npm, NuGet and pip have lock files of their own. Turn those on too.",
+  "t": "<strong>它不涵盖包管理器。</strong>npm、NuGet 和 pip 有自己的锁定文件。把那些也启用起来。"
+ },
+ "51334f8806ad": {
+  "en": "Download the file, work out its checksum, and compare it with the one the project publishes:",
+  "t": "下载文件，算出它的校验和，并与项目公布的校验和比较："
+ },
+ "53369ce0a167": {
+  "en": "Save this as <code>tools/fetch.sh</code>:",
+  "t": "把它保存为 <code>tools/fetch.sh</code>："
+ },
+ "5c04ea457a2b": {
+  "en": "This article shows how to make your build notice, with a list of approved files and a script of about 15 lines.",
+  "t": "本文介绍如何用一份已批准文件的清单和一个约 15 行的脚本，让你的构建察觉到这种变化。"
+ },
+ "68679f8d0290": {
+  "en": "Save the result in <code>tools/checksums.txt</code>, with one line for each program:",
+  "t": "把结果保存在 <code>tools/checksums.txt</code> 里，每个程序一行："
+ },
+ "6bd19d4eb7da": {
+  "en": "The version I use for games",
+  "t": "我做游戏用的版本"
+ },
+ "6e675883fc80": {
+  "en": "A check that you have never seen fail is hard to trust. Change one character in <code>checksums.txt</code> and run it again:",
+  "t": "从没见过它失败的检查，很难让人信任。把 <code>checksums.txt</code> 里的一个字符改掉，再运行一次："
+ },
+ "850d6b410033": {
+  "en": "<strong>Search for the other downloads.</strong> Look for <code>curl</code>, <code>wget</code> and <code>Invoke-WebRequest</code> in your workflows and scripts. There are often more than you remember.",
+  "t": "<strong>搜一搜其他下载。</strong>在你的工作流和脚本里查找 <code>curl</code>、<code>wget</code> 和 <code>Invoke-WebRequest</code>。往往比你记得的要多。"
+ },
+ "8d21f4dd8a2c": {
+  "en": "This is the one moment when you trust the network. If the project posts its checksums in a second place, such as its own website, compare with that one as well.",
+  "t": "这是你唯一一次信任网络的时刻。如果项目在另一个地方（比如自己的网站）也公布了校验和，也和那个比较一下。"
+ },
+ "8d4753d7685d": {
+  "en": "<strong>It doesn’t cover the actions in your workflow.</strong> I wrote about <a href=\"../lock-your-github-actions/\">locking your GitHub Actions</a> separately.",
+  "t": "<strong>它不涵盖你工作流里的 action。</strong>我另外写过一篇关于<a href=\"../lock-your-github-actions/\">锁定 GitHub Actions</a> 的文章。"
+ },
+ "98bc7bd20081": {
+  "en": "A new version now needs a new line in <code>checksums.txt</code>. That is a small change in a pull request that somebody can read, and it is the point of the whole exercise. When the check fails and you did not change the version, do not update the list to make it pass. Find out why first.",
+  "t": "现在，新版本需要在 <code>checksums.txt</code> 里新增一行。那是拉取请求里一处有人能读到的小改动，而这正是整件事的意义所在。当检查失败，而你并没有改变版本时，不要为了让它通过而更新清单。先查明原因。"
+ },
+ "9a22933782b1": {
+  "en": "<strong>Option A: Trust the version number.</strong> This is what most build scripts do. It protects you from nothing in the story above.",
+  "t": "<strong>方案 A：相信版本号。</strong>大多数构建脚本都是这么做的。对于上面故事里的任何事，它都保护不了你。"
+ },
+ "9a3466a2065f": {
+  "en": "Use it where you can. It only works when the project has turned that setting on, and you cannot do that for them.",
+  "t": "能用就用。它只在项目启用了那个设置时才有效，而你没法替他们启用。"
+ },
+ "9d226f64b2a7": {
+  "en": "This happened in October",
+  "t": "这事就发生在十月"
+ },
+ "ac1017269832": {
+  "en": "<strong>It doesn’t tell you that the file is safe.</strong> It tells you that the file is the same one you approved. If it was bad that day, it still is.",
+  "t": "<strong>它不会告诉你文件是安全的。</strong>它只告诉你，这个文件就是你批准过的那一个。如果那天它就是坏的，现在依然是坏的。"
+ },
+ "ac9dbbf46726": {
+  "en": "This works for any file from any website, because the approved checksums are in your repository.",
+  "t": "它适用于任何网站上的任何文件，因为已批准的校验和就在你自己的仓库里。"
+ },
+ "b70c8f006b6a": {
+  "en": "One customer with one saved checksum caught what everybody else had missed. It costs one line for each program, and after that your build runs the file you approved or it does not run at all.",
+  "t": "一位客户凭一个保存下来的校验和，抓住了其他所有人都漏掉的东西。每个程序只需一行，从此你的构建要么运行你批准过的文件，要么根本不运行。"
+ },
+ "bf8eb36144d0": {
+  "en": "<strong>Give the build fewer secrets.</strong> A bad program can only steal what the machine has. Keep passwords and keys out of the steps that don’t need them.",
+  "t": "<strong>少给构建一些机密信息。</strong>恶意程序只能偷走机器上有的东西。不需要密码和密钥的步骤，就别让它们接触到。"
+ },
+ "c601eeb5994f": {
+  "en": "Step 2: Download through a script",
+  "t": "第 2 步：通过脚本下载"
+ },
+ "c895770ef5d7": {
+  "en": "<strong>Option B: Let GitHub vouch for the release.</strong> If a project turned on immutable releases, its files cannot be replaced, and <a href=\"https://docs.github.com/en/code-security/how-tos/secure-your-supply-chain/secure-your-dependencies/verify-release-integrity\">one command checks your copy</a>:",
+  "t": "<strong>方案 B：让 GitHub 为发布版本担保。</strong>如果项目启用了不可变发布，它的文件就不能被替换，而<a href=\"https://docs.github.com/en/code-security/how-tos/secure-your-supply-chain/secure-your-dependencies/verify-release-integrity\">一条命令就能检查你手里的副本</a>："
+ },
+ "d2310b11c913": {
+  "en": "Stop your build when a downloaded program changes. A short script and a checksum file verify every tool that your GitHub Actions workflow fetches.",
+  "t": "当下载的程序发生变化时，让构建停下来。一个简短的脚本和一个校验和文件，就能验证你的 GitHub Actions 工作流获取的每一个工具。"
+ },
+ "d280f949de7f": {
+  "en": "Step 5: Update on purpose",
+  "t": "第 5 步：有意识地更新"
+ },
+ "d3de0ead1098": {
+  "en": "Two small files that stop your build when a program is not the one you approved.",
+  "t": "两个小文件，在程序不是你批准的那一个时停止构建。"
+ },
+ "ea5d391dc1b8": {
+  "en": "Option C: Keep your own list",
+  "t": "方案 C：自己保留一份清单"
+ },
+ "ec20eecafc8a": {
+  "en": "When a Download Changes Without a New Version: Checking Every Program Your Build Fetches · Blog",
+  "t": "当下载内容变了，版本号却没变：检查构建获取的每一个程序 · 博客"
+ },
+ "ed2d831cb703": {
+  "en": "Step 1: Record the checksum once",
+  "t": "第 1 步：记录一次校验和"
+ }
+}

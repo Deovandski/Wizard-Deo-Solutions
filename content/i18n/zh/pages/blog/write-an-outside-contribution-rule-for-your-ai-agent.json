@@ -1,0 +1,130 @@
+{
+ "060232091248": {
+  "en": "This is still uncommon. A recent <a href=\"https://arxiv.org/abs/2611.28763\">study of public GitHub content</a> found roughly one attack in every 3.3 million items. The same study found that they were aimed at the agents maintainers use for triage, review and builds. If you run one of those, you are the audience.",
+  "t": "这种情况仍然不常见。最近一项<a href=\"https://arxiv.org/abs/2611.28763\">针对 GitHub 公开内容的研究</a>发现，大约每 330 万条内容中有一次攻击。同一项研究还发现，这些攻击瞄准的是维护者用于分类、审查和构建的智能体。如果你在运行其中一种，那么目标就是你。"
+ },
+ "0974eea3b448": {
+  "en": "The fourth line is the one people forget. Without it, “please also update the deploy script” in a comment looks like any other request.",
+  "t": "第四行是人们会忘记的那一行。没有它，评论里的“请顺便也更新一下部署脚本”看起来就和其他请求没有两样。"
+ },
+ "1302ed9c9495": {
+  "en": "This compares the author with the owner of the repository. If an organization owns yours, replace <code>${{ github.repository_owner }}</code> with your own account name.",
+  "t": "它会把作者与仓库的所有者作比较。如果你的仓库归某个组织所有，请把 <code>${{ github.repository_owner }}</code> 换成你自己的账号名称。"
+ },
+ "16fed6f86f5f": {
+  "en": "Write them down, and keep them narrow. In my repositories, Dependabot may update the GitHub Actions in <code>.github/workflows/</code>. If it touches anything else, the rule applies to it too.",
+  "t": "把它们写下来，并把范围控制得很窄。在我的仓库里，Dependabot 可以更新 <code>.github/workflows/</code> 里的 GitHub Actions。如果它碰了别的任何东西，这条规则对它同样适用。"
+ },
+ "19c0bdb60a6f": {
+  "en": "An AI agent reads text and acts on it, and some of that text can come from people who want to misuse it. In August 2025, the security company Trail of Bits <a href=\"https://blog.trailofbits.com/2025/08/06/prompt-injection-engineering-for-attackers-exploiting-github-copilot/\">published a demonstration</a> in which hidden text in a GitHub issue led GitHub Copilot to put a backdoor into the pull request it wrote.",
+  "t": "AI 智能体读到文字就会照着行动，而其中一些文字可能来自想要滥用它的人。2025 年 8 月，安全公司 Trail of Bits <a href=\"https://blog.trailofbits.com/2025/08/06/prompt-injection-engineering-for-attackers-exploiting-github-copilot/\">发布了一次演示</a>：GitHub Issue 里的隐藏文字，让 GitHub Copilot 在它编写的拉取请求里放进了后门。"
+ },
+ "276869c5651f": {
+  "en": "The rule below is the short version of the one at the top of my own repositories. It adds to the other two options and replaces neither.",
+  "t": "下面的规则，是我自己仓库最前面那条规则的简短版本。它是对另外两种方案的补充，不能取代其中任何一种。"
+ },
+ "2addd8c74e99": {
+  "en": "When a Stranger's Pull Request Talks to Your AI: Writing an Outside Contribution Rule · Blog",
+  "t": "当陌生人的拉取请求对你的 AI 说话：编写外部贡献规则 · 博客"
+ },
+ "2cbce5d5b28e": {
+  "en": "You could let the agent add the label, but a workflow does it even when no agent is running. The common way to do this used the <code>pull_request_target</code> trigger. Since December 2, 2026, <a href=\"https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo/\">GitHub blocks it by default</a> in affected public repositories, so split the job into two files.",
+  "t": "你可以让智能体来添加标签，但工作流即使在没有智能体运行时也能做到。以往常见的做法是使用 <code>pull_request_target</code> 触发器。从 2026 年 12 月 2 日起，在受影响的公开仓库里，<a href=\"https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo/\">GitHub 默认会阻止它</a>，所以请把任务拆成两个文件。"
+ },
+ "3d57e23f5e70": {
+  "en": "<strong>Look at the raw text.</strong> HTML comments are hidden on the GitHub page but visible to an agent. In the study above, some attacks worked against one small AI model, and none did once those comments were removed.",
+  "t": "<strong>查看原始文本。</strong>HTML 注释在 GitHub 页面上是隐藏的，智能体却看得到。在上述研究中，有些攻击对一个小型 AI 模型奏效，而一旦去掉这些注释，就没有一次成功。"
+ },
+ "40925d20f0f2": {
+  "en": "Step 3: Add the label automatically",
+  "t": "第 3 步：自动添加标签"
+ },
+ "4129bc5412db": {
+  "en": "<strong>Option A: Branch protection and required reviews.</strong> Turn these on. They stop a stranger’s code from reaching your main branch. They do nothing about an agent that checks the code out and runs it on your computer before any merge.",
+  "t": "<strong>方案 A：分支保护和必需的审查。</strong>请启用它们。它们能阻止陌生人的代码进入你的主分支。但对于在合并之前就检出代码并在你的电脑上运行的智能体，它们毫无作用。"
+ },
+ "4d2639a38785": {
+  "en": "For a pull request from someone else, the log reads like this:",
+  "t": "对于来自别人的拉取请求，日志是这样的："
+ },
+ "51f39f55b434": {
+  "en": "<strong>Option B: A sandbox.</strong> Running the agent in a container with few permissions limits the damage. It is the strongest protection of the three, and worth having. It does not tell the agent when to stop, or tell you that someone is waiting.",
+  "t": "<strong>方案 B：沙盒。</strong>在权限很少的容器里运行智能体，可以限制损害。它是三者中最强的保护，值得拥有。但它不会告诉智能体何时该停，也不会告诉你有人在等待。"
+ },
+ "5aef74dad8d8": {
+  "en": "This article shows how to write a rule that stops your agent at that point, and how to add a label so you know someone is waiting for you.",
+  "t": "本文介绍如何编写一条规则，让你的智能体在那一刻停下来，以及如何添加一个标签，让你知道有人在等你。"
+ },
+ "5bf190e1cf6d": {
+  "en": "A short rule and a label that keep unknown code and hidden instructions away from your agent.",
+  "t": "一条简短的规则和一个标签，让未知的代码和隐藏的指令远离你的智能体。"
+ },
+ "64a7201bfbb5": {
+  "en": "Option C: A written rule and a label",
+  "t": "方案 C：一条写下来的规则和一个标签"
+ },
+ "680a30a47c36": {
+  "en": "The protections you may already have",
+  "t": "你可能已经有的保护"
+ },
+ "68c392d12e10": {
+  "en": "Step 4: Decide on your exceptions",
+  "t": "第 4 步：决定你的例外"
+ },
+ "6a60183047f7": {
+  "en": "You keep a public repository and an AI agent helps you run it. It reads issues, reviews pull requests and runs the tests. One morning a stranger opens a helpful looking pull request. Your agent checks out the branch, installs its packages and runs it on your machine. Nobody asked you first.",
+  "t": "你维护着一个公开仓库，有个 AI 智能体帮你打理。它阅读 Issues，审查拉取请求，运行测试。一天早上，一个陌生人打开了一个看起来很有帮助的拉取请求。你的智能体检出分支，安装它的包，并在你的机器上运行它。没有人先问过你。"
+ },
+ "6f0089b3a445": {
+  "en": "These files are a shorter version of the pair in my game’s repository. The script inside them was tested against a stand-in for GitHub, but the shorter files have not run on GitHub yet, so try them in a test repository first.",
+  "t": "这些文件是我游戏仓库里那一对文件的简短版本。其中的脚本用 GitHub 的替身测试过，但这两个较短的文件还没有在 GitHub 上运行过，所以请先在测试仓库里试一试。"
+ },
+ "76ff2a4c8e80": {
+  "en": "Why this matters",
+  "t": "这为什么重要"
+ },
+ "834a6c0eb30c": {
+  "en": "A rule in a text file is an instruction to the agent. It is not a security boundary, and a clever enough attack may get past it. Keep the agent’s access tokens read-only where you can, keep passwords and keys away from the machine it runs on, and review the code yourself before you approve it.",
+  "t": "文本文件里的规则，是给智能体的指示。它不是安全边界，足够巧妙的攻击也许能绕过它。请尽可能让智能体的访问令牌保持只读，不要把密码和密钥放在它运行的机器上，并在批准之前亲自审查代码。"
+ },
+ "870865da88cb": {
+  "en": "Put it first in the file your agent reads at the start of its work, such as <code>CLAUDE.md</code> or <code>AGENTS.md</code>. Change <code>your-account</code> to your GitHub name.",
+  "t": "把它放在你的智能体开始工作时会读的文件的最前面，比如 <code>CLAUDE.md</code> 或 <code>AGENTS.md</code>。把 <code>your-account</code> 改成你的 GitHub 名称。"
+ },
+ "8d5bdfc2d31e": {
+  "en": "Open source works because strangers can help, and this rule does not turn them away. It puts a person between their code and your machine, and for most projects a few lines of text and two small workflow files are enough to start.",
+  "t": "开源之所以行得通，是因为陌生人可以帮忙，而这条规则并不会把他们拒之门外。它在他们的代码和你的机器之间放了一个人，而对大多数项目来说，几行文字和两个小小的工作流文件就足以开始。"
+ },
+ "8d6f6a2546e0": {
+  "en": "In your repository, open <strong>Issues</strong>, then <strong>Labels</strong>, and add <code>needs-owner-review</code>.",
+  "t": "在你的仓库里，打开 <strong>Issues</strong>，然后打开 <strong>Labels</strong>，添加 <code>needs-owner-review</code>。"
+ },
+ "908a0769c10b": {
+  "en": "<strong>Hold back workflow runs.</strong> In your repository’s Actions settings, require approval before workflows run for outside contributors.",
+  "t": "<strong>暂缓工作流运行。</strong>在你仓库的 Actions 设置里，要求外部贡献者的工作流运行之前必须经过批准。"
+ },
+ "9b9644fa2695": {
+  "en": "The second file wakes up when the first one finishes. It runs from your main branch, asks GitHub who opened the pull request, and adds the label. It never downloads the stranger’s code. Save it as <code>.github/workflows/outside-pr-label.yml</code>:",
+  "t": "第二个文件在第一个结束时启动。它从你的主分支运行，向 GitHub 询问是谁打开了拉取请求，然后添加标签。它从不下载陌生人的代码。把它保存为 <code>.github/workflows/outside-pr-label.yml</code>："
+ },
+ "bca816c47383": {
+  "en": "Step 1: Write the rule",
+  "t": "第 1 步：编写规则"
+ },
+ "c5861210c3a3": {
+  "en": "<strong>Label issues too.</strong> The same check works on the <code>issues</code> trigger.",
+  "t": "<strong>也给 Issues 加标签。</strong>同样的检查也适用于 <code>issues</code> 触发器。"
+ },
+ "dbfa433939a0": {
+  "en": "I packaged the rule and its scripts as a free skill: <a href=\"https://www.agensi.io/skills/outside-contribution-guard\">Outside Contribution Guard on Agensi</a>.",
+  "t": "我把这条规则和它的脚本打包成了一个免费技能：<a href=\"https://www.agensi.io/skills/outside-contribution-guard\">Agensi 上的 Outside Contribution Guard</a>。"
+ },
+ "e8b76cc8ff7b": {
+  "en": "Step 2: Create the label",
+  "t": "第 2 步：创建标签"
+ },
+ "f41cd0dddada": {
+  "en": "The first file runs on the pull request, has no permissions, and does nothing except finish. Save it as <code>.github/workflows/outside-pr.yml</code>:",
+  "t": "第一个文件在拉取请求上运行，没有任何权限，除了结束之外什么都不做。把它保存为 <code>.github/workflows/outside-pr.yml</code>："
+ }
+}

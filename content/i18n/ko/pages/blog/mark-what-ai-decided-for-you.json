@@ -1,0 +1,126 @@
+{
+ "04361d2a7c6b": {
+  "en": "The last line matters most. Without it, a later session may tidy up the table and turn a guess into a fact.",
+  "t": "마지막 줄이 가장 중요합니다. 그 줄이 없으면 나중 세션이 표를 정리하다가 추측을 사실로 바꿔 놓을 수 있습니다."
+ },
+ "045cbe9deeb7": {
+  "en": "Run it on the table from Step 1:",
+  "t": "1단계의 표에 실행해 보세요."
+ },
+ "0dd60f310aeb": {
+  "en": "The result is a <a href=\"https://github.com/Deovandski/gassy-donkey/blob/master/docs/DESIGN.md\">design document</a> with 23 features traced to a sketch or a page of notes, and a separate table of what was decided while finishing it. Near the top it says that those choices are open to change, because the originals didn’t say.",
+  "t": "그 결과가 <a href=\"https://github.com/Deovandski/gassy-donkey/blob/master/docs/DESIGN.md\">디자인 문서</a>입니다. 스케치나 메모의 특정 쪽까지 거슬러 올라가는 기능 23개와, 게임을 완성하면서 정한 것을 따로 모은 표가 있습니다. 위쪽에는 원본에 답이 없었으므로 그 선택들은 바뀔 수 있다고 적혀 있습니다."
+ },
+ "198af0c09ca6": {
+  "en": "Save this as <code>tools/check_design.py</code>:",
+  "t": "<code>tools/check_design.py</code>로 저장하세요."
+ },
+ "2bae44b2abb6": {
+  "en": "<strong>Record what you rejected too.</strong> <a href=\"../keep-an-ideas-log-your-ai-agents-can-read/\">An ideas log</a> keeps the reason, so nobody proposes it again next month.",
+  "t": "<strong>거절한 것도 기록하세요.</strong> <a href=\"../keep-an-ideas-log-your-ai-agents-can-read/\">아이디어 로그</a>에 이유를 남겨 두면 다음 달에 아무도 다시 제안하지 않습니다."
+ },
+ "3080cc1038c1": {
+  "en": "That second table did its job. One row said that the floor never ends, because falling out of the world felt unfair on a touch screen. It was marked as inferred. When I reviewed it, I asked for pits. Claude then proposed that a fall should cost one heart, and I chose to have it end the run. Without the mark, I would have seen a floor without holes and assumed there was a reason for it.",
+  "t": "그 두 번째 표가 제 몫을 했습니다. 한 행에는 바닥이 끝없이 이어진다고 적혀 있었습니다. 터치 화면에서 세상 밖으로 떨어지는 것이 불공평하게 느껴진다는 이유였습니다. 그 행에는 추론이라는 표시가 있었습니다. 저는 검토하면서 구덩이를 넣어 달라고 했습니다. 그러자 Claude는 떨어지면 하트 하나를 잃게 하자고 제안했고, 저는 그 판이 끝나게 하는 쪽을 골랐습니다. 표시가 없었다면 구멍 없는 바닥을 보고 그럴 만한 이유가 있겠거니 했을 것입니다."
+ },
+ "31a2a1bbec80": {
+  "en": "An AI will fill every hole in your notes. Make it tell you where the holes were.",
+  "t": "AI는 메모에 있는 구멍을 전부 메웁니다. 구멍이 어디였는지 말하게 하세요."
+ },
+ "3315942ff684": {
+  "en": "<strong>It can’t find a choice that was never written down.</strong> An AI can still decide something in the code without adding a row. When you review a change, ask “What did you decide that isn’t in the table?”",
+  "t": "<strong>적히지 않은 선택은 찾지 못합니다.</strong> AI가 행을 추가하지 않고 코드에서 무언가를 정할 수도 있습니다. 변경을 검토할 때 “표에 없는 것 중에 무엇을 정했어?”라고 물어보세요."
+ },
+ "3651ba728dfc": {
+  "en": "If you have an unfinished project and a folder of old notes, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you finish it.",
+  "t": "끝내지 못한 프로젝트와 옛 메모 폴더가 있다면, 완성하도록 <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a>가 도와드릴 수 있습니다."
+ },
+ "3c78907bb1fd": {
+  "en": "Step 3: Check it in the build",
+  "t": "3단계: 빌드에서 검사하기"
+ },
+ "42a50bb00a66": {
+  "en": "Step 1: Write the table",
+  "t": "1단계: 표 작성하기"
+ },
+ "4580bc956e3e": {
+  "en": "Use one row for each decision, and make the last column the source. Here is a small booking app, in <code>docs/design.md</code>:",
+  "t": "결정마다 한 행을 쓰고, 마지막 열을 출처로 하세요. 작은 예약 앱의 예시이고, 파일은 <code>docs/design.md</code>입니다."
+ },
+ "45f4dbd1a257": {
+  "en": "You hand an AI assistant the notes for an old project and ask it to finish the job. A day later it works. Customers can cancel up to 24 hours before a booking, which sounds sensible, so nobody questions it. Your notes never said 24 hours. The AI needed a number, so it picked one, and now it looks exactly like something you decided.",
+  "t": "옛 프로젝트의 메모를 AI 도우미에게 건네고 마무리해 달라고 합니다. 하루 뒤에 작동합니다. 고객은 예약 24시간 전까지 취소할 수 있습니다. 합리적으로 들리니 아무도 의문을 품지 않습니다. 메모에는 24시간이라는 말이 없었습니다. AI에게 숫자가 필요했고, 그래서 하나 골랐고, 이제는 내가 정한 것과 똑같아 보입니다."
+ },
+ "5500fa59dba5": {
+  "en": "The two marks mean different things. <strong>Inferred</strong> means that something in the notes points that way. <strong>Chosen by AI</strong> means that nothing does.",
+  "t": "두 표시는 뜻이 다릅니다. <strong>Inferred</strong>(추론)는 메모의 무언가가 그쪽을 가리킨다는 뜻입니다. <strong>Chosen by AI</strong>(AI가 선택)는 아무 근거도 없다는 뜻입니다."
+ },
+ "562909e55305": {
+  "en": "<strong>Sort the review by cost.</strong> Look first at anything about money, privacy or deleted data.",
+  "t": "<strong>비용이 큰 순서로 검토하세요.</strong> 돈, 개인정보, 데이터 삭제에 관한 것부터 보세요."
+ },
+ "5ab49b33bd97": {
+  "en": "<strong>Do this for people as well.</strong> A new developer fills gaps in the same way, and the table works just as well for them.",
+  "t": "<strong>사람에게도 똑같이 하세요.</strong> 새로 온 개발자도 같은 방식으로 빈틈을 메우고, 이 표는 그들에게도 잘 통합니다."
+ },
+ "603e4c760c08": {
+  "en": "Step 2: Tell the AI the rule",
+  "t": "2단계: AI에게 규칙 알려 주기"
+ },
+ "65c8244eedc8": {
+  "en": "<strong>It suits decisions, not details.</strong> The color of a border doesn’t need a row. The cancellation limit does.",
+  "t": "<strong>세부 사항이 아니라 결정에 맞습니다.</strong> 테두리 색에는 행이 필요 없습니다. 취소 기한에는 필요합니다."
+ },
+ "777e0905d937": {
+  "en": "<strong>It doesn’t check that a source is true.</strong> The script sees that a page number is there. Open the page for the decisions that cost money.",
+  "t": "<strong>출처가 사실인지는 확인하지 않습니다.</strong> 스크립트는 쪽 번호가 있다는 것만 봅니다. 돈이 걸린 결정이라면 그 쪽을 직접 열어 보세요."
+ },
+ "7c1d29161d0d": {
+  "en": "This article shows how to keep a design table where every decision has a source, so that the choices an AI made for you are easy to find, review and change.",
+  "t": "이 글에서는 모든 결정에 출처가 있는 디자인 표를 유지해서, AI가 대신 내린 선택을 쉽게 찾고, 검토하고, 바꿀 수 있게 하는 방법을 소개합니다."
+ },
+ "80d190c3aaef": {
+  "en": "<a href=\"https://deovandski.github.io/gassy-donkey/\">Gassy Donkey</a> is a game I sketched in 2014, planned in 2016 and never finished. In 2026 Claude finished it from those two sets of notes. The rule was that the notes win, and that anything they didn’t cover had to be written down as a new choice.",
+  "t": "<a href=\"https://deovandski.github.io/gassy-donkey/\">Gassy Donkey</a>는 제가 2014년에 스케치하고 2016년에 기획했지만 끝내지 못한 게임입니다. 2026년에 Claude가 그 두 묶음의 메모로 게임을 완성했습니다. 규칙은 메모가 우선이고, 메모에 없는 것은 모두 새로운 선택으로 적어야 한다는 것이었습니다."
+ },
+ "9043287ec60f": {
+  "en": "The build fails because of the time zone, which has no source at all. The two marked rows don’t fail it. They are questions for you, and the work can go on while they wait.",
+  "t": "빌드는 출처가 아예 없는 시간대 때문에 실패합니다. 표시가 있는 두 행은 실패 원인이 아닙니다. 그 행들은 나에게 던지는 질문이고, 답을 기다리는 동안에도 작업은 계속할 수 있습니다."
+ },
+ "98097fabcd04": {
+  "en": "<strong>Option C: Let it decide, and make it sign.</strong> The AI keeps working. Each time the notes are silent, it writes down what it chose and says that the choice was its own. You review a short list instead of the whole project.",
+  "t": "<strong>옵션 C: AI가 정하게 하되 서명하게 한다.</strong> AI는 계속 일합니다. 메모에 답이 없을 때마다 무엇을 골랐는지 적고, 그 선택이 자기 것이라고 밝힙니다. 프로젝트 전체가 아니라 짧은 목록만 검토하면 됩니다."
+ },
+ "ad7cc480e840": {
+  "en": "Read only the marked rows. For each one, say yes, no, or give a different answer. Then replace the mark with your name and the date, such as <code>Confirmed by Maria, 2026-12-22</code>. The row now has a real source, and it drops off the list.",
+  "t": "표시된 행만 읽으세요. 하나하나에 예, 아니요로 답하거나 다른 답을 주세요. 그런 다음 표시를 <code>Confirmed by Maria, 2026-12-22</code>처럼 이름과 날짜로 바꾸세요. 이제 그 행에는 진짜 출처가 있고, 목록에서 빠집니다."
+ },
+ "b0542cb694b5": {
+  "en": "Add this to your rules file, such as <code>CLAUDE.md</code>:",
+  "t": "<code>CLAUDE.md</code> 같은 규칙 파일에 추가하세요."
+ },
+ "d236aa0a452b": {
+  "en": "An AI that fills a gap is doing what you asked. The trouble starts when the filled gap looks like your own decision. Ask for one extra column, and you will know which parts of the project are yours.",
+  "t": "빈틈을 메우는 AI는 시킨 일을 하고 있는 것입니다. 문제는 메워진 빈틈이 내 결정처럼 보일 때 시작됩니다. 열을 하나만 더 요구하면 프로젝트의 어느 부분이 내 것인지 알 수 있습니다."
+ },
+ "d2a5397c2bf8": {
+  "en": "Step 4: Review the short list",
+  "t": "4단계: 짧은 목록 검토하기"
+ },
+ "dd9c6fb8bee8": {
+  "en": "<strong>Option A: Write a complete spec first.</strong> This is the best answer when you can do it. With an old project the person who knew the answer may be gone, and with a new one you often find the question halfway through the work.",
+  "t": "<strong>옵션 A: 먼저 완전한 사양을 쓴다.</strong> 할 수만 있다면 가장 좋은 답입니다. 하지만 옛 프로젝트에서는 답을 알던 사람이 없을 수 있고, 새 프로젝트에서는 일이 절반쯤 진행된 뒤에야 질문이 떠오를 때가 많습니다."
+ },
+ "ed2b456eef4a": {
+  "en": "Where this comes from",
+  "t": "이 방법의 유래"
+ },
+ "f35e958400cf": {
+  "en": "<strong>Option B: Tell the AI to ask about everything.</strong> You keep control, but you also get forty questions, and most of them don’t matter. After the tenth you start answering “whatever you think”, which is where you began.",
+  "t": "<strong>옵션 B: 모든 것을 물어보라고 AI에게 시킨다.</strong> 통제권은 유지되지만 질문이 마흔 개쯤 쏟아지고, 대부분은 중요하지 않습니다. 열 번째쯤부터는 “알아서 해”라고 답하기 시작하고, 그러면 원점입니다."
+ },
+ "fa151718e53d": {
+  "en": "When the Old Spec Has Gaps: Marking What AI Decided for You · Blog",
+  "t": "옛 사양에 빈틈이 있을 때: AI가 대신 정한 것 표시하기 · 블로그"
+ }
+}

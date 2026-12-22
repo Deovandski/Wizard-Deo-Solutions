@@ -1,0 +1,158 @@
+{
+ "0f786e218e38": {
+  "en": "My own script does Option B. If the history matters to your business, do both. They answer different questions, and a second script is all it takes.",
+  "t": "Script của tôi làm theo Phương án B. Nếu lịch sử quan trọng với doanh nghiệp của bạn, hãy làm cả hai. Chúng trả lời những câu hỏi khác nhau, và chỉ cần thêm một script thứ hai."
+ },
+ "12604a71a732": {
+  "en": "It makes a folder with today’s date and one folder inside for each repository. Three details make it safe to rely on:",
+  "t": "Nó tạo một thư mục mang ngày hôm nay, bên trong là một thư mục cho mỗi repository. Ba chi tiết khiến nó đáng tin cậy:"
+ },
+ "15056480dbdc": {
+  "en": "Compare the number of repositories in the summary with last month’s. A missing one should be a decision.",
+  "t": "So sánh số repository trong bản tóm tắt với tháng trước. Nếu thiếu một repository, đó phải là do một quyết định."
+ },
+ "1764a4a750c7": {
+  "en": "In the test, the whole history came back. Try it with your most important project, build it, and only then call it a backup.",
+  "t": "Trong lần thử, toàn bộ lịch sử đã quay lại. Hãy thử với dự án quan trọng nhất của bạn, build nó, rồi khi đó mới gọi nó là bản sao lưu."
+ },
+ "2117bcd37451": {
+  "en": "<strong>Option C: Save the history.</strong> You get every version since the beginning, in a form that only Git can read.",
+  "t": "<strong>Phương án C: Lưu lịch sử.</strong> Bạn có mọi phiên bản từ đầu đến nay, ở một dạng mà chỉ Git đọc được."
+ },
+ "2b4b6447879a": {
+  "en": "Run both on a schedule. The page of the first script has the commands for Windows.",
+  "t": "Chạy cả hai theo lịch. Trang của script thứ nhất có các lệnh cho Windows."
+ },
+ "2db492058457": {
+  "en": "When GitHub Holds Your Only Copy: Backing Up Every Repository",
+  "t": "Khi GitHub giữ bản sao duy nhất của bạn: Sao lưu mọi repository"
+ },
+ "3d649534c06c": {
+  "en": "You can clone from the file as if it were a website:",
+  "t": "Bạn có thể clone từ tệp đó như thể nó là một trang web:"
+ },
+ "43e34cb71ac0": {
+  "en": "Git can put a whole repository into one file, called a bundle. This script makes one for each repository and checks it. Save it as <code>Save-RepoHistory.ps1</code>:",
+  "t": "Git có thể gói cả một repository vào một tệp duy nhất, gọi là bundle. Script này tạo một bundle cho mỗi repository và kiểm tra nó. Lưu nó với tên <code>Save-RepoHistory.ps1</code>:"
+ },
+ "473c9b5a7eff": {
+  "en": "It uses your own Git sign-in, so private repositories work if you can clone them on that computer.",
+  "t": "Nó dùng chính thông tin đăng nhập Git của bạn, nên repository riêng tư cũng chạy được nếu bạn clone được chúng trên máy đó."
+ },
+ "4a22d0bc6cb8": {
+  "en": "It covers public repositories only.",
+  "t": "Nó chỉ bao gồm các repository công khai."
+ },
+ "5379af6c8a9c": {
+  "en": "Give your AI agents an account or a key that can’t delete repositories. The best backup is the one that you don’t need.",
+  "t": "Hãy cấp cho tác nhân AI của bạn một tài khoản hoặc khóa không thể xóa repository. Bản sao lưu tốt nhất là bản mà bạn không cần đến."
+ },
+ "63929648f05f": {
+  "en": "The Github Backups folder on a home server in Windows Explorer: four full backups from November and December 2026, each in a folder named after its date, next to the script and its runner",
+  "t": "Thư mục Github Backups trên một máy chủ gia đình trong Windows Explorer: bốn bản sao lưu đầy đủ từ tháng 11 và tháng 12 năm 2026, mỗi bản trong một thư mục đặt tên theo ngày, nằm cạnh script và tệp chạy của nó"
+ },
+ "678bb6502c46": {
+  "en": "<strong>Bundles don’t include large files.</strong> Files stored with Git LFS are missing from Step 2. Step 1 covers them for public repositories.",
+  "t": "<strong>Bundle không bao gồm tệp lớn.</strong> Tệp lưu bằng Git LFS bị thiếu ở Bước 2. Bước 1 bao gồm chúng với các repository công khai."
+ },
+ "704e3d3e1f8c": {
+  "en": "These are the dated folders of the first script on my own server:",
+  "t": "Đây là các thư mục theo ngày của script thứ nhất trên máy chủ của tôi:"
+ },
+ "71ce2828fca2": {
+  "en": "In a test with two of my public repositories, it gave this, along with a line from Git that says that each file is okay:",
+  "t": "Trong một lần thử với hai repository công khai của tôi, nó cho ra kết quả này, kèm một dòng từ Git báo rằng từng tệp đều ổn:"
+ },
+ "7751afdce219": {
+  "en": "Write the addresses of your repositories in <code>repos.txt</code>, one on each line, and run it:",
+  "t": "Ghi địa chỉ các repository của bạn vào <code>repos.txt</code>, mỗi dòng một địa chỉ, rồi chạy:"
+ },
+ "7a10f1146ce8": {
+  "en": "It is tempting to keep one copy and update it every night. If someone deletes a branch by mistake, that copy faithfully deletes it too. Both scripts make a new folder for each day, so yesterday’s version is still there. Delete old folders by hand, or keep one for each month.",
+  "t": "Thật dễ bị cám dỗ giữ một bản duy nhất và cập nhật nó mỗi tối. Nếu ai đó lỡ tay xóa một nhánh, bản sao ấy cũng trung thành xóa theo. Cả hai script đều tạo thư mục mới cho mỗi ngày, nên phiên bản hôm qua vẫn còn đó. Hãy tự xóa các thư mục cũ, hoặc giữ mỗi tháng một thư mục."
+ },
+ "7f1fc1923052": {
+  "en": "“It’s on GitHub” describes where your work is. It doesn’t say that you have a backup. An evening with two scripts gives you a copy that depends on nobody’s account, and a restore that you have seen with your own eyes.",
+  "t": "“Nó ở trên GitHub” mô tả nơi chứa công việc của bạn. Câu đó không có nghĩa là bạn có bản sao lưu. Một buổi tối với hai script cho bạn một bản sao không phụ thuộc vào tài khoản của ai, và một lần khôi phục mà chính mắt bạn đã thấy."
+ },
+ "80e6ff328667": {
+  "en": "You have thirty repositories on GitHub. Four of them are on your computer. The rest exist in one place, behind one account. If you lose that account, or an AI agent with too much access cleans up the wrong repository, you have no other copy to go back to.",
+  "t": "Bạn có ba mươi repository trên GitHub. Bốn trong số đó nằm trên máy tính của bạn. Phần còn lại chỉ tồn tại ở một nơi, sau một tài khoản. Nếu bạn mất tài khoản đó, hoặc một tác nhân AI có quá nhiều quyền dọn nhầm repository, bạn không còn bản sao nào khác để quay về."
+ },
+ "8e3432090bcd": {
+  "en": "Step 3: Restore one",
+  "t": "Bước 3: Khôi phục một repository"
+ },
+ "98a5dd4053f3": {
+  "en": "<strong>Secrets aren’t included.</strong> The keys that your GitHub Actions use can’t be read back from GitHub. Keep them in a password manager.",
+  "t": "<strong>Không bao gồm secret.</strong> Các khóa mà GitHub Actions của bạn dùng không thể đọc lại từ GitHub. Hãy giữ chúng trong trình quản lý mật khẩu."
+ },
+ "a32bd1ade126": {
+  "en": "Step 1: Save the files",
+  "t": "Bước 1: Lưu các tệp"
+ },
+ "a44a548b447f": {
+  "en": "Step 2: Save the history",
+  "t": "Bước 2: Lưu lịch sử"
+ },
+ "a7b401ac3d4d": {
+  "en": "<strong>Issues, pull requests and settings aren’t in Git.</strong> The discussions about why something was built stay on GitHub. <a href=\"https://docs.github.com/en/repositories/archiving-a-github-repository/backing-up-a-repository\">GitHub’s page about backups</a> lists other ways to get some of it.",
+  "t": "<strong>Issue, pull request và cài đặt không nằm trong Git.</strong> Các cuộc thảo luận về lý do một thứ được xây dựng vẫn ở lại trên GitHub. <a href=\"https://docs.github.com/en/repositories/archiving-a-github-repository/backing-up-a-repository\">Trang của GitHub về sao lưu</a> liệt kê những cách khác để lấy được một phần trong số đó."
+ },
+ "ab6ca6f11840": {
+  "en": "<strong>It marks what is unfinished.</strong> While a repository is being copied, its folder has a file called <code>_BACKUP-INCOMPLETE.txt</code>. If the power goes out, you can see it, and the next run on that day does that repository again.",
+  "t": "<strong>Nó đánh dấu phần chưa xong.</strong> Trong lúc một repository đang được sao chép, thư mục của nó có một tệp tên là <code>_BACKUP-INCOMPLETE.txt</code>. Nếu mất điện, bạn sẽ thấy tệp đó, và lần chạy tiếp theo trong ngày sẽ làm lại repository ấy."
+ },
+ "b5e06eb6a6f6": {
+  "en": "Step 4: Keep more than one date",
+  "t": "Bước 4: Giữ nhiều hơn một mốc ngày"
+ },
+ "b93006240265": {
+  "en": "<strong>Option A: Trust GitHub.</strong> GitHub protects its own computers well. It can’t protect you from your own mistakes, from a stolen password or from a locked account.",
+  "t": "<strong>Phương án A: Tin tưởng GitHub.</strong> GitHub bảo vệ máy của họ rất tốt. Nhưng họ không thể bảo vệ bạn khỏi sai lầm của chính bạn, khỏi mật khẩu bị đánh cắp hay tài khoản bị khóa."
+ },
+ "ce3b31cd67c0": {
+  "en": "Two PowerShell scripts that back up all your GitHub repositories: one saves plain files, the other saves the full history and checks it.",
+  "t": "Hai script PowerShell sao lưu tất cả repository GitHub của bạn: một script lưu các tệp thông thường, script kia lưu toàn bộ lịch sử và kiểm tra nó."
+ },
+ "cf90fff4098b": {
+  "en": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/PowerShell/Backup-GitHubRepos\">Backup-GitHubRepos</a> asks GitHub for the list of your repositories, so you never have to keep that list yourself. A project that you started yesterday is in tonight’s backup.",
+  "t": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/PowerShell/Backup-GitHubRepos\">Backup-GitHubRepos</a> hỏi GitHub danh sách repository của bạn, nên bạn không bao giờ phải tự giữ danh sách đó. Một dự án bạn bắt đầu hôm qua sẽ có trong bản sao lưu tối nay."
+ },
+ "cfb7a9302478": {
+  "en": "<strong>It writes a summary.</strong> <code>_backup-summary.csv</code> has a line for each repository, with its size and what went wrong.",
+  "t": "<strong>Nó ghi một bản tóm tắt.</strong> <code>_backup-summary.csv</code> có một dòng cho mỗi repository, kèm kích thước và những gì đã trục trặc."
+ },
+ "d97bb2baa861": {
+  "en": "This article shows how to back up all of your repositories to a disk of your own, in two forms: files that you can open, and history that you can restore.",
+  "t": "Bài viết này hướng dẫn cách sao lưu tất cả repository của bạn vào một ổ đĩa của riêng bạn, dưới hai dạng: tệp mà bạn mở được, và lịch sử mà bạn khôi phục được."
+ },
+ "da8cd25fc289": {
+  "en": "<strong>It is still one more copy in one place.</strong> Keep one outside your office too.",
+  "t": "<strong>Đó vẫn chỉ là thêm một bản sao ở một nơi.</strong> Hãy giữ một bản ngoài văn phòng của bạn nữa."
+ },
+ "e1a25df29f05": {
+  "en": "Keep plain files you can open and history you can restore, on a disk that you control.",
+  "t": "Giữ những tệp thông thường mà bạn mở được và lịch sử mà bạn khôi phục được, trên một ổ đĩa do bạn kiểm soát."
+ },
+ "e2188a50e4cd": {
+  "en": "<strong>Option B: Download the files.</strong> You get the newest version of each project as normal folders. Anyone can open them without Git. The history is gone.",
+  "t": "<strong>Phương án B: Tải các tệp về.</strong> Bạn có phiên bản mới nhất của mỗi dự án dưới dạng thư mục bình thường. Ai cũng mở được mà không cần Git. Lịch sử thì mất."
+ },
+ "e897a635b431": {
+  "en": "The first script runs on Windows, macOS and Linux. The second one was tested with PowerShell 7 on Linux.",
+  "t": "Script thứ nhất chạy trên Windows, macOS và Linux. Script thứ hai đã được thử với PowerShell 7 trên Linux."
+ },
+ "eb417e2a6256": {
+  "en": "<strong>It includes large files.</strong> Files stored with Git LFS are easy to forget, because a normal download has only a small text file in their place. You need Git LFS installed for this.",
+  "t": "<strong>Nó bao gồm các tệp lớn.</strong> Tệp lưu bằng Git LFS rất dễ bị quên, vì bản tải về thông thường chỉ có một tệp văn bản nhỏ thế chỗ chúng. Bạn cần cài Git LFS để dùng được phần này."
+ },
+ "f7653ff1e1d8": {
+  "en": "If your company’s code lives in one account that one person controls, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you change that before it matters.",
+  "t": "Nếu mã nguồn của công ty bạn nằm trong một tài khoản do một người kiểm soát, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> có thể giúp bạn thay đổi điều đó trước khi nó thành chuyện."
+ },
+ "fb7d3a0dafc0": {
+  "en": "When GitHub Holds Your Only Copy: Backing Up Every Repository · Blog",
+  "t": "Khi GitHub giữ bản sao duy nhất của bạn: Sao lưu mọi repository · Blog"
+ }
+}

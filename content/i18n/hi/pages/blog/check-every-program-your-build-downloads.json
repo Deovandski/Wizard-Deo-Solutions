@@ -1,0 +1,158 @@
+{
+ "02ec97058db4": {
+  "en": "Step 3: Use it in the workflow",
+  "t": "चरण 3: इसे वर्कफ़्लो में इस्तेमाल करें"
+ },
+ "0fa62ce65ff6": {
+  "en": "It was found because one customer’s build compared the download with a checksum it had saved earlier. The checksum did not match, the build failed, and the customer reported it. OVHcloud says it blocked the files within 94 minutes.",
+  "t": "यह इसलिए पकड़ा गया क्योंकि एक ग्राहक के बिल्ड ने डाउनलोड की तुलना पहले से सहेजे हुए चेकसम से की। चेकसम मेल नहीं खाया, बिल्ड नाकाम हुआ, और ग्राहक ने इसकी सूचना दी। OVHcloud का कहना है कि उसने 94 मिनट के अंदर फ़ाइलें ब्लॉक कर दीं।"
+ },
+ "10415c6b70ba": {
+  "en": "Replace the <code>curl</code> line with the script:",
+  "t": "<code>curl</code> वाली पंक्ति की जगह स्क्रिप्ट रखें:"
+ },
+ "10cd1dcda32c": {
+  "en": "When the file is the one you approved, the log says so:",
+  "t": "जब फ़ाइल वही हो जिसे आपने मंज़ूरी दी थी, तो लॉग यह बताता है:"
+ },
+ "145559a438d5": {
+  "en": "Your build downloads a program with one line of <code>curl</code>, unpacks it and runs it. The address has a version number in it, so you feel safe. The version number is only part of a file name, though. Whoever controls that release page can put a different file behind the same address.",
+  "t": "आपका बिल्ड <code>curl</code> की एक पंक्ति से प्रोग्राम डाउनलोड करता है, उसे अनपैक करता है और चलाता है। पते में वर्शन नंबर है, इसलिए आप सुरक्षित महसूस करते हैं। पर वर्शन नंबर सिर्फ़ फ़ाइल के नाम का एक हिस्सा है। जिसके हाथ में वह रिलीज़ पेज है, वह उसी पते के पीछे कोई दूसरी फ़ाइल रख सकता है।"
+ },
+ "158a845cc8fc": {
+  "en": "When a Download Changes Without a New Version: Checking Every Program Your Build Fetches",
+  "t": "जब डाउनलोड बिना नए वर्शन के बदल जाए: बिल्ड जो भी प्रोग्राम लाता है उसे जाँचना"
+ },
+ "19684c1dac69": {
+  "en": "My fishing game is built with Godot, and the build needs both the editor and a large set of export files. <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Get-GodotVerified\">Get-GodotVerified</a> applies the same idea to them. It reads the version from the checksum file, so the version is written in one place, and it can write the list for a new version.",
+  "t": "मेरा मछली पकड़ने वाला गेम Godot से बना है, और बिल्ड को एडिटर और एक्सपोर्ट फ़ाइलों का एक बड़ा सेट, दोनों चाहिए। <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Get-GodotVerified\">Get-GodotVerified</a> इन पर यही विचार लागू करती है। यह वर्शन को चेकसम फ़ाइल से पढ़ती है, इसलिए वर्शन एक ही जगह लिखा होता है, और यह नए वर्शन की सूची भी लिख सकती है।"
+ },
+ "23dbbab4f9fe": {
+  "en": "If you want an AI agent to go through your build with you, I published <a href=\"https://www.agensi.io/skills/ci-supply-chain-lockdown\">CI Supply Chain Lockdown</a>, which checks downloaded tools, actions and outside contacts.",
+  "t": "अगर आप चाहते हैं कि कोई AI एजेंट आपके साथ आपका बिल्ड देखे, तो मैंने <a href=\"https://www.agensi.io/skills/ci-supply-chain-lockdown\">CI Supply Chain Lockdown</a> प्रकाशित किया है, जो डाउनलोड किए गए टूल, एक्शन और बाहरी संपर्क जाँचता है।"
+ },
+ "25fa3541bd90": {
+  "en": "The build stops there. It also stops when a file has no line in the list, so nobody can add a new download without approving it.",
+  "t": "बिल्ड वहीं रुक जाता है। वह तब भी रुकता है जब किसी फ़ाइल की सूची में कोई पंक्ति न हो, इसलिए कोई भी मंज़ूरी के बिना नया डाउनलोड नहीं जोड़ सकता।"
+ },
+ "2d046c2426fc": {
+  "en": "<strong>Fail on direct downloads.</strong> Add a build step that searches the workflow files for <code>curl</code> and stops when it finds one outside the script.",
+  "t": "<strong>सीधे डाउनलोड पर बिल्ड रोकें।</strong> एक ऐसा बिल्ड चरण जोड़ें जो वर्कफ़्लो फ़ाइलों में <code>curl</code> खोजे और स्क्रिप्ट के बाहर मिलने पर रुक जाए।"
+ },
+ "3c746e1698c8": {
+  "en": "On October 19, 2026, someone used a developer’s GitHub account to <a href=\"https://securityonline.info/ovhcloud-cli-supply-chain-attack/\">replace the files in five existing releases</a> of the OVHcloud command line tool. The new files looked for secrets on the computer that ran them. No new version was published, so nothing looked different to anyone who downloaded version 0.11.0 to 0.15.0.",
+  "t": "19 अक्टूबर 2026 को किसी ने एक डेवलपर के GitHub खाते का इस्तेमाल करके OVHcloud के कमांड लाइन टूल की <a href=\"https://securityonline.info/ovhcloud-cli-supply-chain-attack/\">पाँच मौजूदा रिलीज़ की फ़ाइलें बदल दीं</a>। नई फ़ाइलें उस कंप्यूटर पर सीक्रेट ढूँढती थीं जिस पर वे चलतीं। कोई नया वर्शन प्रकाशित नहीं हुआ, इसलिए वर्शन 0.11.0 से 0.15.0 डाउनलोड करने वाले किसी को कुछ अलग नहीं दिखा।"
+ },
+ "41f208a72f8d": {
+  "en": "Step 4: See it fail",
+  "t": "चरण 4: इसे नाकाम होते देखें"
+ },
+ "462345e14030": {
+  "en": "A checksum is a short code worked out from the contents of a file. If one byte changes, the code changes too.",
+  "t": "चेकसम फ़ाइल की सामग्री से निकाला गया एक छोटा कोड है। एक भी बाइट बदले, तो कोड भी बदल जाता है।"
+ },
+ "4f925915a47b": {
+  "en": "<strong>It doesn’t cover package managers.</strong> npm, NuGet and pip have lock files of their own. Turn those on too.",
+  "t": "<strong>इसमें पैकेज मैनेजर शामिल नहीं हैं।</strong> npm, NuGet और pip की अपनी लॉक फ़ाइलें होती हैं। उन्हें भी चालू करें।"
+ },
+ "51334f8806ad": {
+  "en": "Download the file, work out its checksum, and compare it with the one the project publishes:",
+  "t": "फ़ाइल डाउनलोड करें, उसका चेकसम निकालें, और उसकी तुलना प्रोजेक्ट के प्रकाशित चेकसम से करें:"
+ },
+ "53369ce0a167": {
+  "en": "Save this as <code>tools/fetch.sh</code>:",
+  "t": "इसे <code>tools/fetch.sh</code> नाम से सहेजें:"
+ },
+ "5c04ea457a2b": {
+  "en": "This article shows how to make your build notice, with a list of approved files and a script of about 15 lines.",
+  "t": "यह लेख दिखाता है कि मंज़ूर फ़ाइलों की सूची और लगभग 15 पंक्तियों की स्क्रिप्ट से अपने बिल्ड को यह पहचानना कैसे सिखाएँ।"
+ },
+ "68679f8d0290": {
+  "en": "Save the result in <code>tools/checksums.txt</code>, with one line for each program:",
+  "t": "नतीजा <code>tools/checksums.txt</code> में सहेजें, हर प्रोग्राम के लिए एक पंक्ति:"
+ },
+ "6bd19d4eb7da": {
+  "en": "The version I use for games",
+  "t": "गेम के लिए मैं जो रूप इस्तेमाल करता हूँ"
+ },
+ "6e675883fc80": {
+  "en": "A check that you have never seen fail is hard to trust. Change one character in <code>checksums.txt</code> and run it again:",
+  "t": "जिस जाँच को आपने कभी नाकाम होते नहीं देखा उस पर भरोसा करना मुश्किल है। <code>checksums.txt</code> में एक अक्षर बदलें और इसे फिर चलाएँ:"
+ },
+ "850d6b410033": {
+  "en": "<strong>Search for the other downloads.</strong> Look for <code>curl</code>, <code>wget</code> and <code>Invoke-WebRequest</code> in your workflows and scripts. There are often more than you remember.",
+  "t": "<strong>बाकी डाउनलोड ढूँढें।</strong> अपने वर्कफ़्लो और स्क्रिप्ट में <code>curl</code>, <code>wget</code> और <code>Invoke-WebRequest</code> खोजें। अक्सर वे आपकी याद से ज़्यादा निकलते हैं।"
+ },
+ "8d21f4dd8a2c": {
+  "en": "This is the one moment when you trust the network. If the project posts its checksums in a second place, such as its own website, compare with that one as well.",
+  "t": "यही वह इकलौता पल है जब आप नेटवर्क पर भरोसा करते हैं। अगर प्रोजेक्ट अपने चेकसम किसी दूसरी जगह भी देता है, जैसे अपनी वेबसाइट पर, तो उससे भी तुलना करें।"
+ },
+ "8d4753d7685d": {
+  "en": "<strong>It doesn’t cover the actions in your workflow.</strong> I wrote about <a href=\"../lock-your-github-actions/\">locking your GitHub Actions</a> separately.",
+  "t": "<strong>इसमें आपके वर्कफ़्लो के एक्शन शामिल नहीं हैं।</strong> <a href=\"../lock-your-github-actions/\">GitHub Actions को लॉक करने</a> के बारे में मैंने अलग से लिखा है।"
+ },
+ "98bc7bd20081": {
+  "en": "A new version now needs a new line in <code>checksums.txt</code>. That is a small change in a pull request that somebody can read, and it is the point of the whole exercise. When the check fails and you did not change the version, do not update the list to make it pass. Find out why first.",
+  "t": "अब नए वर्शन के लिए <code>checksums.txt</code> में नई पंक्ति चाहिए। यह पुल रिक्वेस्ट में एक छोटा बदलाव है जिसे कोई पढ़ सकता है, और इस पूरी कवायद का मकसद यही है। जब जाँच नाकाम हो और आपने वर्शन न बदला हो, तो उसे पास कराने के लिए सूची अपडेट न करें। पहले पता लगाएँ कि ऐसा क्यों हुआ।"
+ },
+ "9a22933782b1": {
+  "en": "<strong>Option A: Trust the version number.</strong> This is what most build scripts do. It protects you from nothing in the story above.",
+  "t": "<strong>विकल्प A: वर्शन नंबर पर भरोसा करें।</strong> ज़्यादातर बिल्ड स्क्रिप्ट यही करती हैं। ऊपर की कहानी में यह आपको किसी चीज़ से नहीं बचाता।"
+ },
+ "9a3466a2065f": {
+  "en": "Use it where you can. It only works when the project has turned that setting on, and you cannot do that for them.",
+  "t": "जहाँ हो सके वहाँ इसका इस्तेमाल करें। यह तभी चलता है जब प्रोजेक्ट ने वह सेटिंग चालू की हो, और यह काम आप उनके लिए नहीं कर सकते।"
+ },
+ "9d226f64b2a7": {
+  "en": "This happened in October",
+  "t": "यह अक्टूबर में हुआ"
+ },
+ "ac1017269832": {
+  "en": "<strong>It doesn’t tell you that the file is safe.</strong> It tells you that the file is the same one you approved. If it was bad that day, it still is.",
+  "t": "<strong>यह नहीं बताती कि फ़ाइल सुरक्षित है।</strong> यह बताती है कि फ़ाइल वही है जिसे आपने मंज़ूरी दी थी। अगर वह उस दिन खराब थी, तो अब भी है।"
+ },
+ "ac9dbbf46726": {
+  "en": "This works for any file from any website, because the approved checksums are in your repository.",
+  "t": "यह किसी भी वेबसाइट की किसी भी फ़ाइल के लिए चलता है, क्योंकि मंज़ूर चेकसम आपकी रिपॉज़िटरी में हैं।"
+ },
+ "b70c8f006b6a": {
+  "en": "One customer with one saved checksum caught what everybody else had missed. It costs one line for each program, and after that your build runs the file you approved or it does not run at all.",
+  "t": "एक सहेजे हुए चेकसम वाले एक ग्राहक ने वह पकड़ लिया जो बाकी सबसे छूट गया था। इसकी कीमत हर प्रोग्राम के लिए एक पंक्ति है, और उसके बाद आपका बिल्ड या तो आपकी मंज़ूर की हुई फ़ाइल चलाता है या चलता ही नहीं।"
+ },
+ "bf8eb36144d0": {
+  "en": "<strong>Give the build fewer secrets.</strong> A bad program can only steal what the machine has. Keep passwords and keys out of the steps that don’t need them.",
+  "t": "<strong>बिल्ड को कम सीक्रेट दें।</strong> बुरा प्रोग्राम वही चुरा सकता है जो मशीन के पास है। पासवर्ड और कुंजियाँ उन चरणों से बाहर रखें जिन्हें उनकी ज़रूरत नहीं।"
+ },
+ "c601eeb5994f": {
+  "en": "Step 2: Download through a script",
+  "t": "चरण 2: स्क्रिप्ट के ज़रिए डाउनलोड करें"
+ },
+ "c895770ef5d7": {
+  "en": "<strong>Option B: Let GitHub vouch for the release.</strong> If a project turned on immutable releases, its files cannot be replaced, and <a href=\"https://docs.github.com/en/code-security/how-tos/secure-your-supply-chain/secure-your-dependencies/verify-release-integrity\">one command checks your copy</a>:",
+  "t": "<strong>विकल्प B: रिलीज़ की गारंटी GitHub को देने दें।</strong> अगर किसी प्रोजेक्ट ने इम्यूटेबल रिलीज़ चालू की हैं, तो उसकी फ़ाइलें बदली नहीं जा सकतीं, और <a href=\"https://docs.github.com/en/code-security/how-tos/secure-your-supply-chain/secure-your-dependencies/verify-release-integrity\">एक कमांड आपकी कॉपी जाँच लेता है</a>:"
+ },
+ "d2310b11c913": {
+  "en": "Stop your build when a downloaded program changes. A short script and a checksum file verify every tool that your GitHub Actions workflow fetches.",
+  "t": "डाउनलोड किया गया प्रोग्राम बदल जाए तो बिल्ड रोकें। एक छोटी स्क्रिप्ट और एक चेकसम फ़ाइल हर उस टूल को सत्यापित करती हैं जिसे आपका GitHub Actions वर्कफ़्लो लाता है।"
+ },
+ "d280f949de7f": {
+  "en": "Step 5: Update on purpose",
+  "t": "चरण 5: सोच-समझकर अपडेट करें"
+ },
+ "d3de0ead1098": {
+  "en": "Two small files that stop your build when a program is not the one you approved.",
+  "t": "दो छोटी फ़ाइलें जो आपका बिल्ड रोक देती हैं जब प्रोग्राम वह न हो जिसे आपने मंज़ूरी दी थी।"
+ },
+ "ea5d391dc1b8": {
+  "en": "Option C: Keep your own list",
+  "t": "विकल्प C: अपनी सूची खुद रखें"
+ },
+ "ec20eecafc8a": {
+  "en": "When a Download Changes Without a New Version: Checking Every Program Your Build Fetches · Blog",
+  "t": "जब डाउनलोड बिना नए वर्शन के बदल जाए: बिल्ड जो भी प्रोग्राम लाता है उसे जाँचना · ब्लॉग"
+ },
+ "ed2d831cb703": {
+  "en": "Step 1: Record the checksum once",
+  "t": "चरण 1: चेकसम एक बार दर्ज करें"
+ }
+}

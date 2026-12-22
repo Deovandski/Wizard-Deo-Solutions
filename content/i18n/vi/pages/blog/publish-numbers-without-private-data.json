@@ -1,0 +1,134 @@
+{
+ "01fefce0f8ba": {
+  "en": "<strong>Option C: A script that keeps only what you list.</strong> You download the export, run a script, and commit a small file with the totals. The website reads that file and never talks to the shop.",
+  "t": "<strong>Phương án C: Một script chỉ giữ những gì bạn liệt kê.</strong> Bạn tải bản xuất về, chạy một script, và commit một tệp nhỏ chứa các tổng số. Trang web đọc tệp đó và không bao giờ nói chuyện với cửa hàng."
+ },
+ "131d4c44e5da": {
+  "en": "Step 3: Check the result",
+  "t": "Bước 3: Kiểm tra kết quả"
+ },
+ "14fd370c9dd5": {
+  "en": "This article shows how to keep the private file on your own computer, publish only the numbers, and have the build check that nothing else got in.",
+  "t": "Bài viết này hướng dẫn cách giữ tệp riêng tư trên máy của bạn, chỉ công bố các con số, và để build kiểm tra rằng không có gì khác lọt vào."
+ },
+ "25c052e6a87c": {
+  "en": "Save this as <code>tools/orders.py</code>. It reads the file from your Downloads folder, so the export itself never enters the project:",
+  "t": "Lưu phần này với tên <code>tools/orders.py</code>. Nó đọc tệp từ thư mục Tải xuống của bạn, nên bản thân bản xuất không bao giờ vào dự án:"
+ },
+ "2734c2f9474a": {
+  "en": "<strong>It checks names, not values.</strong> An email address inside a field called <code>month</code> would pass. Look at the file before you commit it.",
+  "t": "<strong>Nó kiểm tra tên, không kiểm tra giá trị.</strong> Một địa chỉ email nằm trong trường tên là <code>month</code> vẫn qua được. Hãy xem tệp trước khi commit."
+ },
+ "387ad17a510a": {
+  "en": "<strong>Round what you keep.</strong> A month says less than a day, and a region says less than a street.",
+  "t": "<strong>Làm tròn những gì bạn giữ.</strong> Một tháng nói lên ít hơn một ngày, và một vùng nói lên ít hơn một con phố."
+ },
+ "3b9a23d47029": {
+  "en": "Write down what each export keeps and what it never keeps, and let the build check it.",
+  "t": "Ghi lại những gì mỗi bản xuất giữ và những gì nó không bao giờ giữ, rồi để build kiểm tra."
+ },
+ "3d0e8d847400": {
+  "en": "<strong>The numbers are only as fresh as your last run.</strong> That suits a chart of months. It doesn’t suit stock levels.",
+  "t": "<strong>Các con số chỉ mới bằng lần chạy gần nhất của bạn.</strong> Điều đó hợp với biểu đồ theo tháng. Nó không hợp với số lượng tồn kho."
+ },
+ "4099c9486534": {
+  "en": "When You Want the Numbers but Not the Private Data: Building Safe Exports · Blog",
+  "t": "Khi bạn muốn có số liệu mà không lấy dữ liệu riêng tư: Tạo bản xuất an toàn · Blog"
+ },
+ "447d13d03d62": {
+  "en": "The date is part of the file, so the page can say how old the numbers are.",
+  "t": "Ngày tháng là một phần của tệp, nên trang có thể cho biết các con số đã cũ đến đâu."
+ },
+ "460e9b14e8f6": {
+  "en": "Before any code, save this as <code>data/exports.json</code>:",
+  "t": "Trước khi viết mã, hãy lưu phần này với tên <code>data/exports.json</code>:"
+ },
+ "47e7dc122578": {
+  "en": "<strong>Name an owner and a schedule.</strong> An export that nobody runs turns into an old number that looks new.",
+  "t": "<strong>Nêu tên người phụ trách và lịch chạy.</strong> Một bản xuất không ai chạy sẽ biến thành một con số cũ trông như mới."
+ },
+ "4963b4448d8d": {
+  "en": "Run the same command on your own computer before you commit. The build only sees a file after it was pushed, and in a public repository that is already too late.",
+  "t": "Chạy cùng lệnh đó trên máy của bạn trước khi commit. Build chỉ thấy một tệp sau khi nó đã được push, và trong một repository công khai thì như vậy đã quá muộn."
+ },
+ "4e520bd9432b": {
+  "en": "The safest private data is the data that never entered the project. Decide what you keep before you write the script, and let the build hold you to it.",
+  "t": "Dữ liệu riêng tư an toàn nhất là dữ liệu chưa bao giờ vào dự án. Hãy quyết định bạn giữ gì trước khi viết script, và để build buộc bạn giữ lời."
+ },
+ "5c55f9651708": {
+  "en": "<strong>It isn’t legal advice.</strong> If you handle customer data, ask someone who knows the rules that apply to you.",
+  "t": "<strong>Nó không phải là tư vấn pháp lý.</strong> Nếu bạn xử lý dữ liệu khách hàng, hãy hỏi người am hiểu các quy định áp dụng cho bạn."
+ },
+ "7b9983ac9edb": {
+  "en": "<code>keeps</code> is for the check in Step 3. <code>never</code> is for people. When you ask an AI assistant to change the script, it reads this file too, and the limits are already written down.",
+  "t": "<code>keeps</code> dành cho phép kiểm tra ở Bước 3. <code>never</code> dành cho con người. Khi bạn nhờ trợ lý AI thay đổi script, nó cũng đọc tệp này, và các giới hạn đã được ghi sẵn."
+ },
+ "7bac2e0316b9": {
+  "en": "Now suppose somebody asks an assistant to “add the customers to the monthly data”. The script changes, the page works, and the check says no:",
+  "t": "Giờ giả sử có người nhờ trợ lý “thêm khách hàng vào dữ liệu theo tháng”. Script thay đổi, trang hoạt động, và phép kiểm tra nói không:"
+ },
+ "7e9e0a411961": {
+  "en": "You want a chart of your busiest months on the website. The shop system has an Export button, and the file it gives you has every order, with the customer’s name, email and city. The chart needs two numbers for each month. The quickest way to build it is to put the whole file next to the page, and that is how private data ends up in a public repository.",
+  "t": "Bạn muốn có biểu đồ những tháng bận rộn nhất trên trang web. Hệ thống cửa hàng có nút Xuất, và tệp nó đưa cho bạn có mọi đơn hàng, kèm tên, email và thành phố của khách. Biểu đồ chỉ cần hai con số cho mỗi tháng. Cách nhanh nhất để làm là đặt cả tệp cạnh trang, và đó là cách dữ liệu riêng tư lọt vào một repository công khai."
+ },
+ "87fd092b0574": {
+  "en": "Add the usual file names to <code>.gitignore</code>, in case somebody saves the export in the wrong folder:",
+  "t": "Thêm các tên tệp thường gặp vào <code>.gitignore</code>, phòng khi ai đó lưu bản xuất vào nhầm thư mục:"
+ },
+ "897f28ead893": {
+  "en": "With five sample orders, it prints <code>5 orders in 2 months</code> and writes this:",
+  "t": "Với năm đơn hàng mẫu, nó in ra <code>5 orders in 2 months</code> và ghi ra nội dung này:"
+ },
+ "9347eb3773c3": {
+  "en": "Step 1: Write the promise first",
+  "t": "Bước 1: Viết lời hứa trước"
+ },
+ "972eff8059ec": {
+  "en": "Step 5: Keep the export out by name",
+  "t": "Bước 5: Chặn bản xuất theo tên"
+ },
+ "abeebd940dbb": {
+  "en": "<strong>Option A: Call the service from the page.</strong> The numbers are always fresh. The page also needs a key, and anything a page can read, a visitor can read too. The chart breaks whenever the service is down.",
+  "t": "<strong>Phương án A: Gọi dịch vụ từ trang.</strong> Các con số luôn mới. Trang cũng cần một khóa, và bất cứ thứ gì trang đọc được thì khách truy cập cũng đọc được. Biểu đồ hỏng mỗi khi dịch vụ ngừng hoạt động."
+ },
+ "ac075003cbc1": {
+  "en": "Step 4: Run it before each commit and in the build",
+  "t": "Bước 4: Chạy trước mỗi commit và trong build"
+ },
+ "af801f15bfae": {
+  "en": "Step 2: Reduce the export",
+  "t": "Bước 2: Rút gọn bản xuất"
+ },
+ "b9092e13a0e8": {
+  "en": "You can still decide to allow it. You would have to add <code>customers</code> to the list, in a change that somebody reads.",
+  "t": "Bạn vẫn có thể quyết định cho phép. Bạn sẽ phải thêm <code>customers</code> vào danh sách, trong một thay đổi mà ai đó đọc."
+ },
+ "cda62e4f5df6": {
+  "en": "It builds new rows from the totals. It does not copy a row and delete columns, because then a column that the shop adds next year would be published on its own.",
+  "t": "Nó tạo các dòng mới từ các tổng số. Nó không chép một dòng rồi xóa cột, vì nếu vậy, một cột mà cửa hàng thêm vào năm sau sẽ tự động bị công bố."
+ },
+ "de0c56839a9e": {
+  "en": "<strong>Show the list on your website.</strong> Mine has a page with a card for each export, built from the same file, so visitors can read what is kept.",
+  "t": "<strong>Hiển thị danh sách trên trang web của bạn.</strong> Trang của tôi có một trang với một thẻ cho mỗi bản xuất, được build từ cùng tệp đó, để khách truy cập đọc được những gì được giữ lại."
+ },
+ "e2079d476db8": {
+  "en": "<strong>Option B: Commit the export and hide the private columns.</strong> The page looks right, and the names are still in the file. Deleting them later doesn’t help much, because Git keeps the old version.",
+  "t": "<strong>Phương án B: Commit bản xuất và ẩn các cột riêng tư.</strong> Trang trông ổn, và các tên vẫn nằm trong tệp. Xóa chúng về sau cũng chẳng giúp được bao nhiêu, vì Git giữ phiên bản cũ."
+ },
+ "ec9531d30962": {
+  "en": "If you want numbers from your business systems on a page without the risk, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can set it up with you.",
+  "t": "Nếu bạn muốn đưa số liệu từ hệ thống doanh nghiệp lên một trang mà không gặp rủi ro, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> có thể cùng bạn thiết lập."
+ },
+ "f36c2cddf88c": {
+  "en": "My personal website uses Option C for <a href=\"https://github.com/Deovandski/Deovandski/blob/main/DATA-PULLS.md\">nine exports</a>, including Steam, GitHub and Google. Each one is listed in a single file that says what the script keeps and what it never keeps. For Steam, it keeps the name of each game and the minutes played, and never the key.",
+  "t": "Trang web cá nhân của tôi dùng Phương án C cho <a href=\"https://github.com/Deovandski/Deovandski/blob/main/DATA-PULLS.md\">chín bản xuất</a>, gồm cả Steam, GitHub và Google. Mỗi bản được liệt kê trong một tệp duy nhất ghi rõ script giữ gì và không bao giờ giữ gì. Với Steam, nó giữ tên của mỗi trò chơi và số phút đã chơi, và không bao giờ giữ khóa."
+ },
+ "f6d3cdc93892": {
+  "en": "Save this as <code>tools/check_exports.py</code>:",
+  "t": "Lưu phần này với tên <code>tools/check_exports.py</code>:"
+ },
+ "fa17d056426a": {
+  "en": "<strong>Small numbers can still point to a person.</strong> If a month has one order, its total is what that customer paid. Leave out groups that are too small, or join them together.",
+  "t": "<strong>Những con số nhỏ vẫn có thể chỉ ra một người.</strong> Nếu một tháng có một đơn hàng, tổng của nó chính là số tiền khách đó đã trả. Hãy bỏ ra những nhóm quá nhỏ, hoặc gộp chúng lại."
+ }
+}

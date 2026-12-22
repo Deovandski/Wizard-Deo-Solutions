@@ -1,0 +1,218 @@
+{
+ "003dcda87fa7": {
+  "en": "0.8 MB",
+  "t": "0.8 MB"
+ },
+ "01f2bc4bf649": {
+  "en": "With NAudio",
+  "t": "NAudio 사용"
+ },
+ "04340e783eb2": {
+  "en": "There is also a middle way. <a href=\"https://github.com/microsoft/CsWin32\">CsWin32</a> from Microsoft is a package that writes the declarations for you while the app builds. You list the names you need, and no extra library ships with your app.",
+  "t": "중간 길도 있습니다. Microsoft의 <a href=\"https://github.com/microsoft/CsWin32\">CsWin32</a>는 앱을 빌드하는 동안 선언을 대신 써 주는 패키지입니다. 필요한 이름만 나열하면 되고, 앱에 추가 라이브러리가 딸려 나가지 않습니다."
+ },
+ "0b11209991a2": {
+  "en": "The package is still there. Both classes implement the same small interface, and an environment variable switches back to the package if a module misbehaves. That makes it easy to find out whether the new code is at fault.",
+  "t": "패키지는 아직 남아 있습니다. 두 클래스는 같은 작은 인터페이스를 구현하고, 모듈이 말썽을 부리면 환경 변수로 패키지로 되돌릴 수 있습니다. 덕분에 새 코드가 원인인지 쉽게 알아낼 수 있습니다."
+ },
+ "0bc49393e3b0": {
+  "en": "The same app talks to its LED modules over a serial port. Microsoft’s <code>System.IO.Ports</code> package does that well, but for each open port it also <a href=\"https://github.com/dotnet/runtime/blob/main/src/libraries/System.IO.Ports/src/System/IO/Ports/SerialStream.Windows.cs\">starts a task</a> that waits for events the app never uses. The app now uses its own class of about 150 lines on top of the Windows functions.",
+  "t": "같은 앱은 시리얼 포트로 LED 모듈과 통신합니다. Microsoft의 <code>System.IO.Ports</code> 패키지도 이 일을 잘하지만, 포트를 열 때마다 앱이 전혀 쓰지 않는 이벤트를 기다리는 <a href=\"https://github.com/dotnet/runtime/blob/main/src/libraries/System.IO.Ports/src/System/IO/Ports/SerialStream.Windows.cs\">작업을 시작합니다</a>. 이제 앱은 Windows 함수 위에 약 150줄로 직접 작성한 클래스를 씁니다."
+ },
+ "0f1556407d4b": {
+  "en": "<strong>It has to run on more than Windows.</strong> These calls only work there.",
+  "t": "<strong>Windows 말고 다른 곳에서도 실행되어야 한다.</strong> 이 호출은 Windows에서만 작동합니다."
+ },
+ "1199572879c1": {
+  "en": "195.5 MB",
+  "t": "195.5 MB"
+ },
+ "187a8a106458": {
+  "en": "Direct calls",
+  "t": "직접 호출"
+ },
+ "193963817e29": {
+  "en": "With the Windows SDK for .NET",
+  "t": ".NET용 Windows SDK 사용"
+ },
+ "1c395ebdd5d8": {
+  "en": "<strong>Nobody will maintain the direct version.</strong> If nobody on the team can read it, the package is safer.",
+  "t": "<strong>직접 호출 버전을 관리할 사람이 없다.</strong> 팀에 그 코드를 읽을 수 있는 사람이 없다면 패키지가 더 안전합니다."
+ },
+ "20b5378b3c73": {
+  "en": "Look for the Windows function behind the package. For the speaker volume it is <a href=\"https://learn.microsoft.com/en-us/windows/win32/coreaudio/core-audio-apis-in-windows-vista\">Core Audio</a>, and it takes three steps: get the list of devices, get the default speakers, read the volume.",
+  "t": "패키지 뒤에 있는 Windows 함수를 찾아보세요. 스피커 볼륨이라면 <a href=\"https://learn.microsoft.com/en-us/windows/win32/coreaudio/core-audio-apis-in-windows-vista\">Core Audio</a>이고, 세 단계가 필요합니다. 장치 목록을 얻고, 기본 스피커를 얻고, 볼륨을 읽습니다."
+ },
+ "27c7af56dd40": {
+  "en": "This article shows how to get that number from Windows itself, what it saves, what it costs, and when the package is still the better choice.",
+  "t": "이 글에서는 그 숫자를 Windows에서 직접 얻는 방법, 그렇게 해서 아끼는 것과 치르는 것, 그래도 패키지가 더 나은 경우를 소개합니다."
+ },
+ "2d8fe5a6b86e": {
+  "en": "<strong>Option B: Turn on the Windows SDK for .NET.</strong> Changing the target from <code>net10.0-windows</code> to <code>net10.0-windows10.0.19041.0</code> gives C# access to the modern Windows API. It is Microsoft’s own code, and it covers a lot. It also adds a large file to an app that ships with .NET included.",
+  "t": "<strong>옵션 B: .NET용 Windows SDK를 켠다.</strong> 대상을 <code>net10.0-windows</code>에서 <code>net10.0-windows10.0.19041.0</code>으로 바꾸면 C#에서 최신 Windows API를 쓸 수 있습니다. Microsoft가 직접 만든 코드이고 다루는 범위도 넓습니다. 하지만 .NET을 포함해 배포하는 앱에는 큰 파일이 하나 더해집니다."
+ },
+ "2da600bf9404": {
+  "en": "Version",
+  "t": "버전"
+ },
+ "3b8838c618bc": {
+  "en": "139.5 MB",
+  "t": "139.5 MB"
+ },
+ "4a902d22a8db": {
+  "en": "Ask your assistant directly: “Which Windows API does this package call for this one feature?” Then check its answer on Microsoft Learn.",
+  "t": "AI 도우미에게 직접 물어보세요. “이 패키지는 이 기능 하나를 위해 어떤 Windows API를 호출해?” 그런 다음 Microsoft Learn에서 답을 확인하세요."
+ },
+ "5135f097cb33": {
+  "en": "<strong>A mistake would be dangerous.</strong> Never write your own encryption or sign-in.",
+  "t": "<strong>실수가 위험하다.</strong> 암호화나 로그인을 직접 작성하는 일은 절대 하지 마세요."
+ },
+ "6099f77ad287": {
+  "en": "Step 1: Find the smallest API that answers the question",
+  "t": "1단계: 질문에 답하는 가장 작은 API 찾기"
+ },
+ "611ce6c0c700": {
+  "en": "Step 3: Read the parts that can hurt you",
+  "t": "3단계: 다칠 수 있는 부분 읽기"
+ },
+ "638aa80d8a1a": {
+  "en": "Print it with one line:",
+  "t": "한 줄로 출력해 보세요."
+ },
+ "649b241d6196": {
+  "en": "138.8 MB",
+  "t": "138.8 MB"
+ },
+ "6de4a896a176": {
+  "en": "When the package is the right choice",
+  "t": "패키지가 맞는 선택일 때"
+ },
+ "70f5046400b6": {
+  "en": "This is a shorter version of the code in the app:",
+  "t": "앱에 있는 코드를 짧게 줄인 버전입니다."
+ },
+ "7b2f0c2b3582": {
+  "en": "<strong>Option A: Add the package.</strong> This is the fastest way, and somebody else has already found the strange cases. You take on the package, the packages it needs, their licenses and their updates.",
+  "t": "<strong>옵션 A: 패키지를 추가한다.</strong> 가장 빠른 길이고, 이상한 경우들은 이미 다른 사람이 찾아 두었습니다. 대신 그 패키지와, 그 패키지가 필요로 하는 패키지들, 그리고 그 라이선스와 업데이트를 떠안습니다."
+ },
+ "7d119473507e": {
+  "en": "56.7 MB",
+  "t": "56.7 MB"
+ },
+ "7fb5fb0f2d2b": {
+  "en": "<strong>It never reaches the user.</strong> The tests in the same repository use xUnit, and there is no reason to replace it.",
+  "t": "<strong>사용자에게 가지 않는다.</strong> 같은 저장소의 테스트는 xUnit을 쓰고, 바꿀 이유가 없습니다."
+ },
+ "883f88f4547f": {
+  "en": "A package is a good answer to a big problem. For a small one, look at what it calls before you add it. Sometimes the answer is three functions that Windows already has, and you will understand your own app better for having called them.",
+  "t": "패키지는 큰 문제에 대한 좋은 답입니다. 작은 문제라면 추가하기 전에 그 패키지가 무엇을 호출하는지 살펴보세요. 때로는 Windows에 이미 있는 함수 세 개가 답이고, 직접 호출해 보면 내 앱을 더 잘 이해하게 됩니다."
+ },
+ "89c97f66c100": {
+  "en": "Your app needs one number, the volume of the speakers. You ask an AI assistant, and it adds a package. The code is four lines long and it works. You now ship an audio library that can record, mix and convert sound, and you will follow its updates for as long as your app exists.",
+  "t": "앱에 필요한 것은 숫자 하나, 스피커의 볼륨입니다. AI 도우미에게 물었더니 패키지를 추가합니다. 코드는 네 줄이고 잘 작동합니다. 이제 앱에는 소리를 녹음하고, 섞고, 변환할 수 있는 오디오 라이브러리가 딸려 나가고, 앱이 있는 한 그 업데이트를 따라가야 합니다."
+ },
+ "8b876e9c82af": {
+  "en": "The table shows two things. The Windows SDK is a heavy way to make one call. The audio package is not heavy at all, so size is not the reason to remove it. The reason is that the app needed three calls, and a library is one more thing to trust, license and update.",
+  "t": "표에서 두 가지를 알 수 있습니다. Windows SDK는 호출 하나를 하기에는 무거운 방법입니다. 오디오 패키지는 전혀 무겁지 않으니, 크기는 없앨 이유가 아닙니다. 이유는 앱에 필요한 것이 호출 세 번이었고, 라이브러리는 믿고, 라이선스를 챙기고, 업데이트해야 할 것이 하나 더 느는 일이라는 데 있습니다."
+ },
+ "8e48df2cf255": {
+  "en": "<strong>You release what you open.</strong> The <code>finally</code> block does that. This runs twice a second in the app, so a leak would add up.",
+  "t": "<strong>연 것은 해제합니다.</strong> <code>finally</code> 블록이 그 일을 합니다. 앱에서는 이 코드가 1초에 두 번 실행되므로 누수가 있으면 계속 쌓입니다."
+ },
+ "8ec13e306b10": {
+  "en": "Step 5: Write the rule down",
+  "t": "5단계: 규칙 적어 두기"
+ },
+ "8f01415c3de2": {
+  "en": "<strong>The order of the methods matters.</strong> Windows finds a method by its position in the interface and not by its name. That is why the code declares methods that it never calls. If you leave one out, the app calls the wrong function and may crash.",
+  "t": "<strong>메서드의 순서가 중요합니다.</strong> Windows는 메서드를 이름이 아니라 인터페이스 안의 위치로 찾습니다. 그래서 코드에는 한 번도 호출하지 않는 메서드도 선언되어 있습니다. 하나라도 빠뜨리면 앱이 엉뚱한 함수를 호출해 충돌할 수 있습니다."
+ },
+ "9002d4353909": {
+  "en": "Option C: Call Windows directly",
+  "t": "옵션 C: Windows를 직접 호출한다"
+ },
+ "92b495ed8e32": {
+  "en": "Step 2: Write the call",
+  "t": "2단계: 호출 작성하기"
+ },
+ "956118e53a09": {
+  "en": "Three calls to Windows can replace a library, as long as you know what you are taking on.",
+  "t": "무엇을 떠안는지 알고만 있다면, Windows 호출 세 번으로 라이브러리 하나를 대신할 수 있습니다."
+ },
+ "a060947322ba": {
+  "en": "AI assistants tend to reach for a package or a ready-made solution first. As I wrote <a href=\"https://community.frame.work/t/led-matrix-windows-app-white-rabbit/85889/11\">in the Framework forum</a>, you have to push them to talk to Windows or to the USB device directly.",
+  "t": "AI 도우미는 패키지나 이미 만들어진 해결책부터 찾는 경향이 있습니다. <a href=\"https://community.frame.work/t/led-matrix-windows-app-white-rabbit/85889/11\">Framework 포럼에</a> 쓴 것처럼, Windows나 USB 장치와 직접 대화하도록 밀어붙여야 합니다."
+ },
+ "a2b145932abd": {
+  "en": "In December, a contributor named <a href=\"https://github.com/radivent\">radivent</a> added <a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager/pull/1\">battery and volume meters</a>. It is a good feature and I merged it. The volume came from NAudio, a well-known .NET audio library. Before the next release, <a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager/commit/c062ea8\">a follow-up change</a> kept the meters and replaced the library with three calls to Windows.",
+  "t": "12월에 <a href=\"https://github.com/radivent\">radivent</a>라는 기여자가 <a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager/pull/1\">배터리와 볼륨 미터</a>를 추가했습니다. 좋은 기능이라 병합했습니다. 볼륨 값은 잘 알려진 .NET 오디오 라이브러리인 NAudio에서 가져왔습니다. 다음 릴리스 전에 <a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager/commit/c062ea8\">후속 변경</a>에서 미터는 그대로 두고 라이브러리를 Windows 호출 세 번으로 바꾸었습니다."
+ },
+ "a4a1f0526f09": {
+  "en": "<strong>Compare notes with similar projects.</strong> In the same forum thread, Kingof_9x, who makes the White Rabbit app for the same modules, reported saving a few MB of memory by calling Windows directly instead of loading libraries for performance counters. Moving the app from Python to Rust saved far more, from 66 MB down to 4 MB, so a package is not always the biggest cost.",
+  "t": "<strong>비슷한 프로젝트와 경험을 나누세요.</strong> 같은 포럼 글에서, 같은 모듈용 White Rabbit 앱을 만드는 Kingof_9x는 성능 카운터 라이브러리를 불러오는 대신 Windows를 직접 호출해 메모리를 몇 MB 아꼈다고 했습니다. 앱을 Python에서 Rust로 옮긴 것은 66 MB에서 4 MB로 훨씬 많이 줄였으니, 패키지가 늘 가장 큰 비용인 것은 아닙니다."
+ },
+ "a7fe9b71c19c": {
+  "en": "If you skip this step, the next feature brings the next package. Add a rule like this to the file your assistant reads:",
+  "t": "이 단계를 건너뛰면 다음 기능이 다음 패키지를 데려옵니다. AI 도우미가 읽는 파일에 이런 규칙을 추가하세요."
+ },
+ "ad1cc91862ed": {
+  "en": "Step 4: Keep a way back",
+  "t": "4단계: 되돌아갈 길 남겨 두기"
+ },
+ "af0c75de9648": {
+  "en": "A real example",
+  "t": "실제 예시"
+ },
+ "b08c04446324": {
+  "en": "Here is what each one adds to this app, published for Windows with .NET included:",
+  "t": ".NET을 포함해 Windows용으로 게시했을 때, 각각이 이 앱에 더하는 용량입니다."
+ },
+ "b224f195091c": {
+  "en": "<strong>You handle the normal failures.</strong> A laptop may have no speakers, or be switching to headphones at that moment.",
+  "t": "<strong>흔한 실패를 처리합니다.</strong> 노트북에 스피커가 없을 수도 있고, 마침 헤드폰으로 전환하는 중일 수도 있습니다."
+ },
+ "b5ca46fbc51e": {
+  "en": "If you have a .NET app that has grown heavier than it should be, <a href=\"https://www.wizarddeosolutions.com/\">get in touch</a>.",
+  "t": "필요 이상으로 무거워진 .NET 앱이 있다면 <a href=\"https://www.wizarddeosolutions.com/\">연락 주세요</a>."
+ },
+ "b68734c25910": {
+  "en": "Added",
+  "t": "추가"
+ },
+ "b7152342a267": {
+  "en": "Size",
+  "t": "크기"
+ },
+ "bb269663c269": {
+  "en": "<strong>Measure before and after.</strong> The app can write a file with its processor and memory use for each minute, which shows whether a change helped.",
+  "t": "<strong>전후를 측정하세요.</strong> 이 앱은 분마다 프로세서와 메모리 사용량을 파일에 기록할 수 있어서, 변경이 도움이 되었는지 알 수 있습니다."
+ },
+ "bf948a0de69d": {
+  "en": "<strong>You use most of it.</strong> An app that records, mixes or converts sound should use an audio library.",
+  "t": "<strong>대부분의 기능을 쓴다.</strong> 소리를 녹음하거나 섞거나 변환하는 앱은 오디오 라이브러리를 써야 합니다."
+ },
+ "c9b72f15853a": {
+  "en": "<strong>Look at what runs all the time first.</strong> A library used once a month matters less than one that runs every second.",
+  "t": "<strong>늘 실행되는 것부터 살펴보세요.</strong> 한 달에 한 번 쓰는 라이브러리는 1초마다 실행되는 것보다 덜 중요합니다."
+ },
+ "de22b1dfe5b7": {
+  "en": "What was and wasn’t tested",
+  "t": "테스트한 것과 하지 않은 것"
+ },
+ "e154f9293f5d": {
+  "en": "You can check what a project really brings in with one command:",
+  "t": "프로젝트가 실제로 무엇을 끌어오는지는 명령 하나로 확인할 수 있습니다."
+ },
+ "e56f720c9306": {
+  "en": "The sizes come from publishing the app from its repository with the .NET 10 SDK. They measure files and not memory or battery use. The shorter sample compiles without warnings, but it has not been run on Windows. The full version is the one in the app.",
+  "t": "크기는 저장소의 앱을 .NET 10 SDK로 게시해서 얻은 값입니다. 파일 크기를 잰 것이지, 메모리나 배터리 사용량이 아닙니다. 짧은 예시 코드는 경고 없이 컴파일되지만 Windows에서 실행해 보지는 않았습니다. 앱에 들어 있는 것은 전체 버전입니다."
+ },
+ "e821c72bec6c": {
+  "en": "I maintain an <a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager\">LED Matrix Manager</a> for the Framework Laptop 16. It sits in the Windows tray all day, so its requirements say that it should use almost no resources and have no third-party packages at run time.",
+  "t": "저는 Framework Laptop 16용 <a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager\">LED Matrix Manager</a>를 관리합니다. 하루 종일 Windows 트레이에 떠 있는 앱이라, 자원을 거의 쓰지 않고 실행 시점에 서드파티 패키지가 없어야 한다는 요구 사항이 있습니다."
+ },
+ "f21452bb7c44": {
+  "en": "When a NuGet Package Does Too Much: Calling Windows Directly from C# · Blog",
+  "t": "NuGet 패키지가 너무 많은 일을 할 때: C#에서 Windows 직접 호출하기 · 블로그"
+ }
+}

@@ -1,0 +1,162 @@
+{
+ "07fa6aac1f55": {
+  "en": "Step 3: Look for leftovers",
+  "t": "3단계: 흔적 찾기"
+ },
+ "0978d09bf6c0": {
+  "en": "1. Code that chooses a tier",
+  "t": "1. 계층을 고르는 코드"
+ },
+ "12c7b1983ebf": {
+  "en": "Why X++ is harder for AI than Astro or PHP, and how to give it the context it is missing.",
+  "t": "AI에게 X++가 Astro나 PHP보다 어려운 이유와, 빠져 있는 맥락을 채워 주는 방법입니다."
+ },
+ "16c26a6f4190": {
+  "en": "In my experience, AI has a much easier time with Astro, and even with PHP, than with X++. The reason is mostly a lack of context, and it has two parts.",
+  "t": "제 경험으로는 AI가 X++보다 Astro를, 심지어 PHP도 훨씬 수월하게 다룹니다. 이유는 대부분 맥락의 부족이고, 두 가지로 나뉩니다."
+ },
+ "16d266eccc1b": {
+  "en": "<strong>Search forms and tables too.</strong> They keep their methods in the same kind of XML, under other element names.",
+  "t": "<strong>양식과 테이블도 검색하세요.</strong> 메서드가 같은 종류의 XML에 다른 요소 이름으로 들어 있습니다."
+ },
+ "19b0d826ab3a": {
+  "en": "AX 2012 ran code on a client or on a server, and a method could say which. That choice is gone, and for years the compiler ignored the keywords. As <a href=\"https://www.paragchapre.com/xpp-client-server-keywords-removal/\">Parag Chapre explains</a>, they became warnings in version 10.0.48 and are errors in 10.0.50.",
+  "t": "AX 2012는 코드를 클라이언트나 서버에서 실행했고, 메서드가 어느 쪽인지 지정할 수 있었습니다. 그 선택지는 사라졌고, 컴파일러는 몇 년 동안 그 키워드를 무시했습니다. <a href=\"https://www.paragchapre.com/xpp-client-server-keywords-removal/\">Parag Chapre의 설명</a>대로, 이 키워드는 버전 10.0.48에서 경고가 되었고 10.0.50에서는 오류입니다."
+ },
+ "1d8a81911e06": {
+  "en": "Name the version, and say that AX code is not a reference. I cover this in <a href=\"../write-ai-rules-for-an-xpp-project/\">writing a rules file for an X++ project</a>, with rules you can copy.",
+  "t": "버전을 밝히고, AX 코드는 참고 자료가 아니라고 말하세요. 이 내용은 복사해 쓸 수 있는 규칙과 함께 <a href=\"../write-ai-rules-for-an-xpp-project/\">X++ 프로젝트용 규칙 파일 쓰기</a>에서 다룹니다."
+ },
+ "21f1ca4e7ac6": {
+  "en": "<strong>Option B: Give it your metadata.</strong> A community tool such as <a href=\"https://github.com/dynamics365ninja/d365fo-mcp-server\">d365fo-mcp-server</a> lets the assistant search real tables, fields and methods. This is the best answer to the third problem. It does less for the first two.",
+  "t": "<strong>옵션 B: 내 메타데이터를 준다.</strong> <a href=\"https://github.com/dynamics365ninja/d365fo-mcp-server\">d365fo-mcp-server</a> 같은 커뮤니티 도구를 쓰면 AI 도우미가 실제 테이블, 필드, 메서드를 검색할 수 있습니다. 세 번째 문제에는 이것이 가장 좋은 답입니다. 앞의 두 문제에는 효과가 덜합니다."
+ },
+ "271e3fdb5c1b": {
+  "en": "<strong>There is little X++ to learn from.</strong> On December 22, 2026, GitHub listed about 6.6 million public PHP repositories and 354,000 for Astro. X++ is not on <a href=\"https://github.com/github-linguist/linguist/blob/main/lib/linguist/languages.yml\">GitHub’s list of languages</a>, so there is no count for it. The topic <code>d365fo</code> had 95 repositories. A <a href=\"https://arxiv.org/abs/2410.03981\">survey of 111 papers</a> on AI and less common languages describes the same gap: models score higher on languages like Python and Java than on languages with less public code.",
+  "t": "<strong>배울 X++가 적습니다.</strong> 2026년 12월 22일 GitHub에는 공개 PHP 저장소가 약 660만 개, Astro 저장소가 354,000개 있었습니다. X++는 <a href=\"https://github.com/github-linguist/linguist/blob/main/lib/linguist/languages.yml\">GitHub의 언어 목록</a>에 없으므로 집계된 수가 없습니다. <code>d365fo</code> 토픽에는 저장소가 95개 있었습니다. AI와 덜 흔한 언어에 관한 <a href=\"https://arxiv.org/abs/2410.03981\">논문 111편의 조사</a>도 같은 격차를 설명합니다. 모델은 공개 코드가 적은 언어보다 Python이나 Java 같은 언어에서 더 높은 점수를 받습니다."
+ },
+ "2911be5cd1d0": {
+  "en": "Step 4: Build the whole model",
+  "t": "4단계: 모델 전체 빌드하기"
+ },
+ "2fb54ddfd9c7": {
+  "en": "Run it on your model’s folder:",
+  "t": "내 모델의 폴더에서 실행하세요."
+ },
+ "301255a3152b": {
+  "en": "You ask an AI assistant for a small X++ method. It answers with confidence, and the code looks familiar. It looks familiar because you wrote code like that ten years ago, in AX 2012. Some of it no longer compiles, and some of it compiles and should not be there.",
+  "t": "AI 도우미에게 작은 X++ 메서드를 부탁합니다. 자신 있게 답하고, 코드는 낯이 익습니다. 낯익은 이유는 10년 전 AX 2012에서 그런 코드를 직접 썼기 때문입니다. 일부는 더 이상 컴파일되지 않고, 일부는 컴파일되지만 거기 있으면 안 되는 코드입니다."
+ },
+ "3bf6c62ff7b2": {
+  "en": "When a model has never seen your metadata, it guesses. An <a href=\"https://axm365.com/claude-code-wont-take-your-job-an-fo-developer-using-claude-code-might/\">article on AXM365</a> shows two good examples: a <code>CreditLimit</code> field that is really called <code>CreditMax</code>, and a <code>findByAccount</code> method that does not exist.",
+  "t": "모델은 내 메타데이터를 본 적이 없으면 추측합니다. <a href=\"https://axm365.com/claude-code-wont-take-your-job-an-fo-developer-using-claude-code-might/\">AXM365의 글</a>에 좋은 예시가 두 개 나옵니다. 실제 이름은 <code>CreditMax</code>인 <code>CreditLimit</code> 필드와, 존재하지 않는 <code>findByAccount</code> 메서드입니다."
+ },
+ "421d9d8f6b25": {
+  "en": "The script reads text and does not understand X++. The compiler does. Build the full model, run the best practice check, and give the errors back to the assistant with the real names in them.",
+  "t": "스크립트는 텍스트를 읽을 뿐 X++를 이해하지 못합니다. 컴파일러는 이해합니다. 모델 전체를 빌드하고, 모범 사례 검사를 실행하고, 실제 이름이 담긴 오류를 AI 도우미에게 돌려주세요."
+ },
+ "44b6cb8dd089": {
+  "en": "Why X++ is harder than Astro or PHP",
+  "t": "X++가 Astro나 PHP보다 어려운 이유"
+ },
+ "4621f1d18378": {
+  "en": "In AX 2012 you opened Microsoft’s method and edited it. Assistants still suggest that, as the author of <a href=\"https://github.com/nazmolla/XppAiCopilotCompanion\">a Copilot add-on for X++</a> reports. The other version of this mistake looks modern, but it leaves out the call to <code>next</code>, so the standard logic never runs.",
+  "t": "AX 2012에서는 Microsoft의 메서드를 열어 편집했습니다. <a href=\"https://github.com/nazmolla/XppAiCopilotCompanion\">X++용 Copilot 추가 기능</a>의 작성자가 전하듯, AI 도우미는 아직도 그렇게 하라고 제안합니다. 이 실수의 다른 버전은 최신처럼 보이지만 <code>next</code> 호출을 빠뜨려서, 표준 로직이 아예 실행되지 않습니다."
+ },
+ "49a42c8e6edb": {
+  "en": "<strong>Option A: Ask for “modern X++” in the prompt.</strong> It costs nothing and it helps a little. The model still has to know which of its examples are modern.",
+  "t": "<strong>옵션 A: 프롬프트에서 “최신 X++”를 요청한다.</strong> 비용이 들지 않고 조금은 도움이 됩니다. 하지만 자기가 본 예시 중 어느 것이 최신인지 모델이 알아야 한다는 점은 그대로입니다."
+ },
+ "52737ddfa5fb": {
+  "en": "Option C: Better context, then a check",
+  "t": "옵션 C: 더 나은 맥락을 주고, 그다음에 검사한다"
+ },
+ "5b6a5d4dbade": {
+  "en": "These examples come from published articles and documentation, not from a customer’s project. None of the X++ below has been compiled.",
+  "t": "아래 예시는 고객의 프로젝트가 아니라 공개된 글과 문서에서 가져왔습니다. 여기 나온 X++는 컴파일해 보지 않았습니다."
+ },
+ "5ed70bcb654e": {
+  "en": "The script was tested on sample files with PowerShell 7 and not on a full model. It only looks at classes, and it will flag a method that is marked as replaceable, where leaving out <code>next</code> is allowed. It cannot find code that is valid and still wrong for your business.",
+  "t": "스크립트는 전체 모델이 아니라 예시 파일로 PowerShell 7에서 테스트했습니다. 클래스만 살펴보며, <code>next</code>를 빼도 되는 대체 가능 메서드까지 지적합니다. 문법은 맞지만 내 업무에는 틀린 코드는 찾지 못합니다."
+ },
+ "6248f02e4ca1": {
+  "en": "2. Changing the standard method",
+  "t": "2. 표준 메서드 바꾸기"
+ },
+ "66468535dc3b": {
+  "en": "When AI Writes AX 2012 Code: Getting Modern X++ for Finance & Operations · Blog",
+  "t": "AI가 AX 2012 코드를 쓸 때: Finance & Operations용 최신 X++ 얻기 · 블로그"
+ },
+ "6709c9a68c9d": {
+  "en": "If you want a second pair of eyes on AI-written X++, <a href=\"https://www.wizarddeosolutions.com/\">get in touch</a>.",
+  "t": "AI가 쓴 X++를 한 번 더 봐 줄 사람이 필요하다면 <a href=\"https://www.wizarddeosolutions.com/\">연락 주세요</a>."
+ },
+ "6c5ebfa61506": {
+  "en": "AI is not bad at X++ because the language is difficult. It has seen little of it, and much of what it has seen was written for a product that no longer exists. You have what it is missing: your metadata, your version and your own recent code. Put those in front of it, and check what comes back.",
+  "t": "AI가 X++에 약한 것은 언어가 어려워서가 아닙니다. 본 것이 적고, 본 것의 대부분이 이제는 존재하지 않는 제품을 위해 쓰인 것이기 때문입니다. AI에게 빠져 있는 것은 여러분에게 있습니다. 메타데이터, 버전, 최근에 쓴 코드입니다. 그것을 AI 앞에 놓고, 돌아오는 것을 검사하세요."
+ },
+ "6f41be598c89": {
+  "en": "<strong>Add your own patterns.</strong> Each check is one <code>if</code>. Add the ones your code reviews keep repeating.",
+  "t": "<strong>나만의 패턴을 추가하세요.</strong> 검사 하나는 <code>if</code> 하나입니다. 코드 리뷰에서 자꾸 되풀이되는 것을 추가하세요."
+ },
+ "71c3e32bd189": {
+  "en": "Why AI assistants write outdated X++ for Dynamics 365 Finance & Operations, what the leftovers look like, and a PowerShell check that finds them.",
+  "t": "AI 도우미가 Dynamics 365 Finance & Operations에서 왜 낡은 X++를 쓰는지, 그 흔적은 어떤 모습인지, 그것을 찾아내는 PowerShell 검사까지 다룹니다."
+ },
+ "740b81744c55": {
+  "en": "What the leftovers look like",
+  "t": "흔적은 어떤 모습인가"
+ },
+ "76d72e36ef43": {
+  "en": "It ends with an error code when it finds something, so a build pipeline can stop on it.",
+  "t": "무언가를 찾으면 오류 코드로 끝나므로 빌드 파이프라인이 거기서 멈출 수 있습니다."
+ },
+ "78adc4ad1dce": {
+  "en": "Step 1: Tell it which X++ you mean",
+  "t": "1단계: 어떤 X++를 말하는지 알려 주기"
+ },
+ "7d7be1c8f37b": {
+  "en": "<strong>Read the compiler’s warnings.</strong> Microsoft marks old methods as obsolete, and <a href=\"https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/migration-upgrade/deprecation-deletion-apis\">may remove them after 12 months</a>. A warning today is often next year’s error.",
+  "t": "<strong>컴파일러의 경고를 읽으세요.</strong> Microsoft는 옛 메서드를 더 이상 쓰지 않는 것으로 표시하고, <a href=\"https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/migration-upgrade/deprecation-deletion-apis\">12개월 뒤에는 제거할 수 있습니다</a>. 오늘의 경고가 내년의 오류인 경우가 많습니다."
+ },
+ "8904e3c7efd7": {
+  "en": "Keep old AX exports out of the folder the assistant works in. Then point it at one class in your model that is written the way you want. A good example close by is worth more than a long explanation.",
+  "t": "AI 도우미가 작업하는 폴더에 옛 AX 내보내기를 두지 마세요. 그런 다음 내 모델에서 원하는 방식으로 쓴 클래스 하나를 가리켜 주세요. 가까이 있는 좋은 예시 하나가 긴 설명보다 낫습니다."
+ },
+ "89f886ded1b7": {
+  "en": "X++ classes are stored as XML files, so a script can read them without Visual Studio. This one looks for the tier keywords, for extension methods that neither call <code>next</code> nor carry your prefix, and for <code>infolog.add</code>, which the AX 2012 standards already advised against. Save it as <code>Find-OldXpp.ps1</code>:",
+  "t": "X++ 클래스는 XML 파일로 저장되므로 Visual Studio 없이도 스크립트로 읽을 수 있습니다. 이 스크립트는 계층 키워드, <code>next</code>를 호출하지도 않고 내 접두사도 없는 확장 메서드, 그리고 AX 2012 표준에서 이미 쓰지 말라고 한 <code>infolog.add</code>를 찾습니다. <code>Find-OldXpp.ps1</code>로 저장하세요."
+ },
+ "8dc61375d398": {
+  "en": "This article explains where that old code comes from, shows three common forms of it with the corrected version, and builds a small check that finds the leftovers.",
+  "t": "이 글에서는 그 옛 코드가 어디서 오는지 설명하고, 흔한 세 가지 형태를 바로잡은 버전과 함께 보여 주고, 그 흔적을 찾아내는 작은 검사를 만듭니다."
+ },
+ "95c14cfa0925": {
+  "en": "Step 2: Watch what it reads",
+  "t": "2단계: 무엇을 읽는지 살피기"
+ },
+ "9615c13eb814": {
+  "en": "On a test model with four mistakes in it, it prints:",
+  "t": "실수 네 개가 든 테스트 모델에서는 이렇게 출력합니다."
+ },
+ "af8f373af276": {
+  "en": "If you are upgrading AX code, the old code has to be there. Work in small groups of objects and compile after each one, which is what Fatih Demirci recommends after <a href=\"https://www.fatihdemirci.net/index.php/2026/10/30/from-xpo-to-xml-ai-assisted-x-code-upgrade-from-ax-2009-to-dynamics-365-erp\">an AI-assisted upgrade from AX 2009</a>.",
+  "t": "AX 코드를 업그레이드하는 중이라면 옛 코드가 거기 있어야 합니다. 개체를 작은 묶음으로 나눠 작업하고, 묶음마다 컴파일하세요. Fatih Demirci가 <a href=\"https://www.fatihdemirci.net/index.php/2026/10/30/from-xpo-to-xml-ai-assisted-x-code-upgrade-from-ax-2009-to-dynamics-365-erp\">AI의 도움을 받아 AX 2009에서 업그레이드한</a> 뒤 권하는 방법입니다."
+ },
+ "ba82f1807e8a": {
+  "en": "Old context makes this worse. A <a href=\"https://arxiv.org/abs/2406.09834\">study of deprecated Python code</a> gave seven models the start of a function to complete. When the surrounding code was up to date, 9% to 18% of the usable answers called an outdated function. When the surrounding code was already outdated, 70% to 90% did. That study is about Python and not X++, but the lesson carries over: what you put in front of the assistant decides which decade it writes in.",
+  "t": "오래된 맥락은 문제를 더 키웁니다. <a href=\"https://arxiv.org/abs/2406.09834\">사용이 중단된 Python 코드에 관한 연구</a>는 모델 일곱 개에 함수의 앞부분을 주고 완성하게 했습니다. 주변 코드가 최신이면 쓸 만한 답의 9%에서 18%가 낡은 함수를 호출했습니다. 주변 코드가 이미 낡았으면 70%에서 90%가 그랬습니다. 그 연구는 X++가 아니라 Python에 관한 것이지만 교훈은 같습니다. AI 도우미 앞에 무엇을 놓느냐가, 어느 시대의 코드를 쓸지 정합니다."
+ },
+ "d927cec01810": {
+  "en": "3. Names that sound right",
+  "t": "3. 그럴듯하게 들리는 이름"
+ },
+ "eb87287be9aa": {
+  "en": "Microsoft’s <a href=\"https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/extensibility/method-wrapping-coc\">Chain of Command page</a> says that a wrapper must always call <code>next</code>, except when the method is marked as replaceable.",
+  "t": "Microsoft의 <a href=\"https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/extensibility/method-wrapping-coc\">Chain of Command 페이지</a>는 메서드가 대체 가능으로 표시된 경우가 아니라면 래퍼가 반드시 <code>next</code>를 호출해야 한다고 설명합니다."
+ },
+ "f0831033cc73": {
+  "en": "<strong>Much of what exists is old.</strong> X++ has more than twenty years of Axapta and Dynamics AX behind it. Microsoft’s own <a href=\"https://learn.microsoft.com/en-us/previous-versions/dynamicsax-2012/developer/x-coding-standards\">X++ coding standards</a> page was written for AX 2012 and was last updated in 2015. The language kept its look while the rules around it changed, so old code and new code are hard to tell apart.",
+  "t": "<strong>있는 것도 대부분 오래되었습니다.</strong> X++ 뒤에는 20년이 넘는 Axapta와 Dynamics AX의 역사가 있습니다. Microsoft의 <a href=\"https://learn.microsoft.com/en-us/previous-versions/dynamicsax-2012/developer/x-coding-standards\">X++ 코딩 표준</a> 페이지도 AX 2012용으로 쓰였고 2015년에 마지막으로 업데이트되었습니다. 언어의 생김새는 그대로인데 둘러싼 규칙이 바뀌었기 때문에, 옛 코드와 새 코드를 구별하기 어렵습니다."
+ }
+}

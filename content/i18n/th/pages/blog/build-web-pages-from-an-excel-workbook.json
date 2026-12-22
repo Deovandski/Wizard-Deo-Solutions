@@ -1,0 +1,150 @@
+{
+ "1572548b027e": {
+  "en": "<strong>It looks for the heading row.</strong> People add notes above a table, so the script never assumes that the data starts on row 1.",
+  "t": "<strong>มันมองหาแถวหัวตาราง</strong> คนมักเพิ่มหมายเหตุไว้เหนือตาราง สคริปต์จึงไม่เคยถือว่าข้อมูลเริ่มที่แถว 1"
+ },
+ "2319140ad587": {
+  "en": "Save this as <code>tools/menu_page.py</code>:",
+  "t": "บันทึกเป็น <code>tools/menu_page.py</code>:"
+ },
+ "319d2ff606ac": {
+  "en": "<strong>It escapes the text.</strong> A product called “Salt &amp; pepper bagel” would otherwise put a broken character in your page.",
+  "t": "<strong>มัน escape ข้อความ</strong> มิฉะนั้นสินค้าชื่อ “Salt &amp; pepper bagel” จะทำให้มีอักขระเสียในหน้าของคุณ"
+ },
+ "37205d7d6208": {
+  "en": "<strong>Option A: Copy and paste.</strong> This works for a page that changes once a year. For anything else, it is the reason the two copies disagree.",
+  "t": "<strong>ทางเลือก A: คัดลอกแล้ววาง</strong> วิธีนี้ใช้ได้กับหน้าที่เปลี่ยนปีละครั้ง สำหรับอย่างอื่น มันคือเหตุผลที่สำเนาทั้งสองไม่ตรงกัน"
+ },
+ "3763c1dd3ab5": {
+  "en": "Step 4: Break it on purpose",
+  "t": "ขั้นตอนที่ 4: ตั้งใจทำให้มันพัง"
+ },
+ "37866c5fcefb": {
+  "en": "A spreadsheet that one careful person maintains is a good source. The weak spot is the copying, so remove that and keep the spreadsheet.",
+  "t": "สเปรดชีตที่คนรอบคอบคนหนึ่งดูแลเป็นแหล่งข้อมูลที่ดี จุดอ่อนคือการคัดลอก ดังนั้นตัดส่วนนั้นออกแล้วเก็บสเปรดชีตไว้"
+ },
+ "418c2156ed01": {
+  "en": "<strong>Option C: Read the workbook during the build.</strong> The file stays where it is and nobody learns anything new. A script turns it into a page and stops when something looks wrong.",
+  "t": "<strong>ทางเลือก C: อ่านเวิร์กบุ๊กระหว่าง build</strong> ไฟล์อยู่ที่เดิมและไม่มีใครต้องเรียนรู้อะไรใหม่ สคริปต์เปลี่ยนมันเป็นหน้าเว็บ และหยุดเมื่อมีอะไรดูผิดปกติ"
+ },
+ "41bc475068f8": {
+  "en": "Step 5: Put it in the build",
+  "t": "ขั้นตอนที่ 5: ใส่ไว้ใน build"
+ },
+ "47d287471ea2": {
+  "en": "My fantasy series uses Option C. Its story chronology is an Excel workbook with one sheet for each volume, 115 rows in total, and <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/tools/chronology.py\">a script</a> reads it on every build. When I change a date in Excel, that is the date on the website.",
+  "t": "ซีรีส์แฟนตาซีของผมใช้ทางเลือก C ลำดับเหตุการณ์ของเรื่องเป็นเวิร์กบุ๊ก Excel ที่มีหนึ่งชีตต่อหนึ่งเล่ม รวม 115 แถว และ<a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/tools/chronology.py\">สคริปต์ตัวหนึ่ง</a>อ่านมันในทุก build เมื่อผมเปลี่ยนวันที่ใน Excel นั่นก็คือวันที่บนเว็บไซต์"
+ },
+ "4e3332012577": {
+  "en": "<strong>Use the colors.</strong> openpyxl can read a cell’s fill. My chronology uses the colors in the workbook’s legend to mark special rows, so a yellow row could mean “sold out” on your page.",
+  "t": "<strong>ใช้สีให้เป็นประโยชน์</strong> openpyxl อ่านสีพื้นของเซลล์ได้ ลำดับเหตุการณ์ของผมใช้สีในคำอธิบายสัญลักษณ์ของเวิร์กบุ๊กเพื่อทำเครื่องหมายแถวพิเศษ แถวสีเหลืองจึงอาจหมายถึง “ขายหมด” บนหน้าของคุณได้"
+ },
+ "60c199078e70": {
+  "en": "Step 3: Run it",
+  "t": "ขั้นตอนที่ 3: รัน"
+ },
+ "658801cedcbd": {
+  "en": "The example is a bakery menu. The sheet has a note at the top, an empty row, and then a table with the headings Item, Size and Price.",
+  "t": "ตัวอย่างคือเมนูของร้านเบเกอรี ชีตมีหมายเหตุอยู่ด้านบน มีแถวว่างหนึ่งแถว แล้วเป็นตารางที่มีหัวคอลัมน์ Item, Size และ Price"
+ },
+ "6932b7acd31e": {
+  "en": "<strong>It isn’t live.</strong> The website changes when the build runs, not when somebody presses Save.",
+  "t": "<strong>มันไม่ใช่แบบสด</strong> เว็บไซต์เปลี่ยนเมื่อ build รัน ไม่ใช่เมื่อมีคนกดบันทึก"
+ },
+ "7242e335c760": {
+  "en": "To change a price, somebody now edits the workbook and uploads it to the repository. The rest happens on its own.",
+  "t": "ตอนนี้ถ้าจะเปลี่ยนราคา ก็แค่แก้เวิร์กบุ๊กแล้วอัปโหลดไปยัง repository ที่เหลือเกิดขึ้นเอง"
+ },
+ "7de71f0abe7c": {
+  "en": "<strong>Check the values.</strong> A price that doubled overnight is probably a typing mistake, and the script can ask before it publishes.",
+  "t": "<strong>ตรวจค่า</strong> ราคาที่เพิ่มเป็นสองเท่าในคืนเดียวน่าจะเป็นการพิมพ์ผิด และสคริปต์ถามก่อนเผยแพร่ได้"
+ },
+ "824c8a2d5772": {
+  "en": "If your business runs on workbooks that nobody dares to replace, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can connect them to the rest of your systems.",
+  "t": "ถ้าธุรกิจของคุณเดินด้วยเวิร์กบุ๊กที่ไม่มีใครกล้าเปลี่ยน <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> เชื่อมมันเข้ากับระบบอื่นๆ ของคุณได้"
+ },
+ "91424f771482": {
+  "en": "<strong>Print what changed.</strong> Compare the new rows with the last build, and list the differences in the pull request.",
+  "t": "<strong>แสดงสิ่งที่เปลี่ยน</strong> เทียบแถวใหม่กับ build ครั้งก่อน แล้วแสดงรายการความต่างใน pull request"
+ },
+ "97eec9c5f39a": {
+  "en": "Stop copying cells into a website. Let the build read the file.",
+  "t": "เลิกคัดลอกเซลล์ไปใส่เว็บไซต์ ให้ build อ่านไฟล์เอง"
+ },
+ "99254c102d0d": {
+  "en": "Somebody on your team keeps the price list in Excel. They know that file well, and it is always right. The website has the same prices, typed in by hand, and it is right on most days. When a customer points at the wrong price, nobody can say which copy was missed.",
+  "t": "ใครสักคนในทีมของคุณเก็บรายการราคาไว้ใน Excel เขารู้จักไฟล์นั้นดี และมันถูกต้องเสมอ เว็บไซต์มีราคาเดียวกันที่พิมพ์ใส่ด้วยมือ และมันถูกต้องเกือบทุกวัน เมื่อลูกค้าชี้ให้เห็นราคาที่ผิด ไม่มีใครบอกได้ว่าสำเนาไหนถูกลืม"
+ },
+ "9ce5bf19770e": {
+  "en": "Three details in it save trouble later:",
+  "t": "รายละเอียดสามข้อในสคริปต์ช่วยลดปัญหาในภายหลัง:"
+ },
+ "9e0375b86809": {
+  "en": "A script that reads a file made by people has to expect people. Rename the Price column to “Cost” and run it again:",
+  "t": "สคริปต์ที่อ่านไฟล์ที่คนทำต้องเผื่อเรื่องคนไว้ด้วย เปลี่ยนชื่อคอลัมน์ Price เป็น “Cost” แล้วรันอีกครั้ง:"
+ },
+ "9fa1ccc6e9be": {
+  "en": "Run the script before the step that publishes your site. In GitHub Actions, that is:",
+  "t": "รันสคริปต์ก่อนขั้นตอนที่เผยแพร่เว็บไซต์ของคุณ ใน GitHub Actions ทำได้แบบนี้:"
+ },
+ "acab3dc3aa3b": {
+  "en": "<strong>It can’t work out formulas.</strong> openpyxl reads the result that Excel saved with the file. If another program wrote the file and never calculated it, the cell comes back empty. In a test, the price check above caught that.",
+  "t": "<strong>มันคำนวณสูตรไม่ได้</strong> openpyxl อ่านผลลัพธ์ที่ Excel บันทึกไว้กับไฟล์ ถ้าโปรแกรมอื่นเขียนไฟล์และไม่เคยคำนวณ เซลล์จะออกมาว่างเปล่า ในการทดสอบ การตรวจราคาข้างต้นจับเรื่องนี้ได้"
+ },
+ "b6a36baf2fdf": {
+  "en": "<strong>It never writes to the workbook.</strong> The person who owns the file can trust that it stays theirs.",
+  "t": "<strong>มันไม่เคยเขียนลงเวิร์กบุ๊ก</strong> คนที่เป็นเจ้าของไฟล์มั่นใจได้ว่าไฟล์ยังเป็นของเขา"
+ },
+ "b7e485d04507": {
+  "en": "The page now has a heading for each sheet and a table under it. Add your own layout around that, or save the rows as JSON and let your website’s templates do the rest.",
+  "t": "ตอนนี้หน้าเว็บมีหัวข้อสำหรับแต่ละชีตและมีตารางอยู่ข้างใต้ ใส่เลย์เอาต์ของคุณเองครอบไว้ หรือบันทึกแถวเป็น JSON แล้วให้เทมเพลตของเว็บไซต์ทำส่วนที่เหลือ"
+ },
+ "c043186a0d5a": {
+  "en": "Build a web page straight from an Excel workbook with a short Python script, so a price changed in the file is the price on the website.",
+  "t": "สร้างหน้าเว็บจากเวิร์กบุ๊ก Excel โดยตรงด้วยสคริปต์ Python สั้นๆ ราคาที่เปลี่ยนในไฟล์จึงเป็นราคาบนเว็บไซต์"
+ },
+ "c508166eed40": {
+  "en": "In both cases the build stops, so the old page stays online. A menu that is one day old is better than a menu with a missing price.",
+  "t": "ในทั้งสองกรณี build จะหยุด หน้าเก่าจึงยังออนไลน์อยู่ เมนูที่เก่าไปหนึ่งวันดีกว่าเมนูที่ราคาหายไป"
+ },
+ "c92ec0855f6a": {
+  "en": "<a href=\"https://openpyxl.readthedocs.io/\">openpyxl</a> is a free Python library that opens <code>.xlsx</code> files. It doesn’t need Excel, so it also runs on a build server.",
+  "t": "<a href=\"https://openpyxl.readthedocs.io/\">openpyxl</a> เป็นไลบรารี Python ฟรีที่เปิดไฟล์ <code>.xlsx</code> ได้ มันไม่ต้องใช้ Excel จึงรันบนเซิร์ฟเวอร์ build ได้ด้วย"
+ },
+ "cd232392f1fa": {
+  "en": "When Excel Is the Real Source: Building Web Pages from a Workbook · Blog",
+  "t": "เมื่อ Excel คือแหล่งข้อมูลตัวจริง: สร้างหน้าเว็บจากเวิร์กบุ๊ก · บล็อก"
+ },
+ "d03c782f67c2": {
+  "en": "When Excel Is the Real Source: Building Web Pages from a Workbook",
+  "t": "เมื่อ Excel คือแหล่งข้อมูลตัวจริง: สร้างหน้าเว็บจากเวิร์กบุ๊ก"
+ },
+ "d23ed41f659c": {
+  "en": "Step 1: Install the reader",
+  "t": "ขั้นตอนที่ 1: ติดตั้งตัวอ่าน"
+ },
+ "d545392fbc9c": {
+  "en": "Step 2: Write the script",
+  "t": "ขั้นตอนที่ 2: เขียนสคริปต์"
+ },
+ "d6555914b4d1": {
+  "en": "<strong>It can’t merge two edits.</strong> Git shows that the workbook changed, but not which cells. One person should own the file.",
+  "t": "<strong>มันรวมการแก้ไขสองครั้งเข้าด้วยกันไม่ได้</strong> Git แสดงว่าเวิร์กบุ๊กเปลี่ยน แต่ไม่บอกว่าเซลล์ไหน ควรมีคนเดียวเป็นเจ้าของไฟล์"
+ },
+ "e31538cbfdb7": {
+  "en": "<strong>It publishes only the columns you name.</strong> That protects you on the page. If the repository is public, though, the whole workbook is public, with its hidden sheets and comments. Keep cost prices in another file.",
+  "t": "<strong>มันเผยแพร่เฉพาะคอลัมน์ที่คุณระบุ</strong> นั่นปกป้องคุณบนหน้าเว็บ แต่ถ้า repository เป็นสาธารณะ ทั้งเวิร์กบุ๊กก็เป็นสาธารณะ รวมถึงชีตที่ซ่อนและความคิดเห็น เก็บราคาต้นทุนไว้ในไฟล์อื่น"
+ },
+ "ed63ff9ff8fe": {
+  "en": "This article shows how to make the workbook the only copy, by letting the website’s build read it every time.",
+  "t": "บทความนี้แสดงวิธีทำให้เวิร์กบุ๊กเป็นสำเนาเดียว โดยให้ build ของเว็บไซต์อ่านมันทุกครั้ง"
+ },
+ "ed64e4fc215c": {
+  "en": "<strong>Option B: Move the data into a database.</strong> You get an editing screen, permissions and history. You also ask the person who knows the data to give up the tool they are good at, and somebody has to build the replacement. For thousands of rows or several editors, that is worth it.",
+  "t": "<strong>ทางเลือก B: ย้ายข้อมูลไปยังฐานข้อมูล</strong> คุณจะได้หน้าจอแก้ไข สิทธิ์ และประวัติ แต่คุณก็ขอให้คนที่รู้จักข้อมูลเลิกใช้เครื่องมือที่เขาถนัด และต้องมีคนสร้างสิ่งที่มาแทน สำหรับข้อมูลหลายพันแถวหรือมีผู้แก้ไขหลายคน นั่นคุ้มค่า"
+ },
+ "f8a0d3f4d8bc": {
+  "en": "Leave a price empty, and you get the row to fix:",
+  "t": "เว้นราคาให้ว่างไว้ แล้วคุณจะได้แถวที่ต้องแก้:"
+ }
+}

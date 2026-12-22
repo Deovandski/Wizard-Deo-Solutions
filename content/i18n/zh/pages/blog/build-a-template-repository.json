@@ -1,0 +1,138 @@
+{
+ "01851cf4195e": {
+  "en": "Step 2: Use placeholders that nobody could mean",
+  "t": "第 2 步：使用没有人会当真的占位符"
+ },
+ "02479250a494": {
+  "en": "<strong>Option C: A GitHub template repository.</strong> It is an ordinary repository with a <strong>Use this template</strong> button. New projects start with its files and <a href=\"https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template\">a single commit</a>, without its history. It can be built, tested and improved like any other project.",
+  "t": "<strong>方案 C：GitHub 模板仓库。</strong>它就是一个普通的仓库，多了一个 <strong>Use this template</strong> 按钮。新项目以它的文件和<a href=\"https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template\">单独一个提交</a>开始，不带它的历史。它可以像其他任何项目一样构建、测试和改进。"
+ },
+ "044744e58cd2": {
+  "en": "On GitHub, open the repository’s <strong>Settings</strong> and select <strong>Template repository</strong>. Then write down what GitHub doesn’t copy. My template’s README has a step for creating a label by hand, because labels don’t come along, and one of my rules needs it.",
+  "t": "在 GitHub 上，打开仓库的 <strong>Settings</strong>，勾选 <strong>Template repository</strong>。然后写下 GitHub 不会复制的东西。我的模板的 README 里有一步是手动创建标签，因为标签不会一起带过来，而我的一条规则需要它。"
+ },
+ "06793f3ea3ec": {
+  "en": "Step 1: Put in decisions, and leave out features",
+  "t": "第 1 步：放进决定，不放功能"
+ },
+ "0ce8a468b0fb": {
+  "en": "When Every Project Starts from Zero: Building a Template Repository · Blog",
+  "t": "当每个项目都从零开始：打造模板仓库 · 博客"
+ },
+ "0ce8f10ad8c4": {
+  "en": "<strong>Option A: Copy your last project.</strong> Everybody does this once. You get the setup, along with the old project’s name in eleven files and a feature that you didn’t want.",
+  "t": "<strong>方案 A：复制上一个项目。</strong>每个人都这样做过一次。你得到了那套设置，外加十一个文件里的旧项目名称，和一个你不想要的功能。"
+ },
+ "0d2a48d5653e": {
+  "en": "Step 3: Fill them in with one command",
+  "t": "第 3 步：用一条命令填好它们"
+ },
+ "12d4ea131454": {
+  "en": "A good test is whether you would be annoyed to find it missing in a new project. Mine has:",
+  "t": "一个好的判断标准是：如果新项目里少了它，你会不会觉得恼火。我的模板里有："
+ },
+ "137657d6927d": {
+  "en": "This article shows how to put those decisions into a template repository, how to fill in the blanks for a new project, and what to do about the projects you started last year.",
+  "t": "本文介绍如何把这些决定放进模板仓库，如何为新项目填好空白，以及去年开始的那些项目该怎么办。"
+ },
+ "33a16dac11d3": {
+  "en": "Move the parts that change often out of the template. My <a href=\"https://github.com/Deovandski/Deo-Scripts\">separate scripts</a> can be used without the rest.",
+  "t": "把经常变化的部分移出模板。我的<a href=\"https://github.com/Deovandski/Deo-Scripts\">独立脚本</a>不需要其余部分也能用。"
+ },
+ "443ea5039415": {
+  "en": "<strong>One working page.</strong> It proves that the setup builds, and it is easy to replace.",
+  "t": "<strong>一个能用的页面。</strong>它证明这套设置能够构建，而且很容易替换掉。"
+ },
+ "526a6bced6fc": {
+  "en": "<strong>It doesn’t update the projects you already have.</strong> This is the big one. A new project is a copy, and it has no link back. When I fix something in the template, each older website needs its own pull request.",
+  "t": "<strong>它不会更新你已有的项目。</strong>这是最大的问题。新项目是一份副本，与模板之间没有任何回头的联系。当我在模板里修好某个东西，每个较早的网站都需要各自的拉取请求。"
+ },
+ "56cfd1060260": {
+  "en": "<strong>Checks that run on every change,</strong> such as types, secrets in the code and photos that carry a location.",
+  "t": "<strong>每次改动都会运行的检查，</strong>比如类型、代码里的机密信息，以及带有位置信息的照片。"
+ },
+ "5aa2473b4fda": {
+  "en": "Write a line about each fix that older projects need, with a list of the projects that have it. An AI agent can then work through the list, one pull request at a time.",
+  "t": "为旧项目需要的每个修复写一行，并列出哪些项目已经有了它。之后 AI 智能体就可以照着清单逐项处理，一次一个拉取请求。"
+ },
+ "638603d9685f": {
+  "en": "Step 4: Catch the ones you forgot",
+  "t": "第 4 步：抓住你忘掉的那些"
+ },
+ "6515496c6770": {
+  "en": "Step 5: Turn it into a template",
+  "t": "第 5 步：把它变成模板"
+ },
+ "79ca38fa31d8": {
+  "en": "<strong>It spreads mistakes too.</strong> A weak setting in the template is a weak setting in everything you start from it.",
+  "t": "<strong>它也会传播错误。</strong>模板里一个薄弱的设置，会成为从它开始的所有项目里薄弱的设置。"
+ },
+ "82fb267c2495": {
+  "en": "<strong>Honest documents,</strong> with a privacy policy, a security policy and a statement about how AI was used.",
+  "t": "<strong>诚实的文档，</strong>包括隐私政策、安全政策，以及如何使用 AI 的声明。"
+ },
+ "8317eec08523": {
+  "en": "<strong>It can’t include large files stored with Git LFS.</strong> GitHub <a href=\"https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-template-repository\">says so</a>.",
+  "t": "<strong>它不能包含用 Git LFS 存储的大文件。</strong>GitHub <a href=\"https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-template-repository\">是这么说的</a>。"
+ },
+ "84ac897ecf55": {
+  "en": "A template is a list of lessons that you don’t want to learn again. Start with the three that hurt most and add the next one when it happens.",
+  "t": "模板是一份你不想重新学一遍的教训清单。从最痛的三条开始，下一条发生时再加进去。"
+ },
+ "940405f554bc": {
+  "en": "It changes only text files that Git knows about, so it never touches your pictures or your installed packages. It works in the folder you start it in, so run it from the top of the repository.",
+  "t": "它只改动 Git 知道的文本文件，所以绝不会碰你的图片或已安装的包。它在你启动它的那个文件夹里工作，所以请在仓库的最顶层运行。"
+ },
+ "9ee38dc69826": {
+  "en": "Save this as <code>tools/init.mjs</code>. It needs Node 18 or newer and Git.",
+  "t": "把它保存为 <code>tools/init.mjs</code>。它需要 Node 18 或更新版本以及 Git。"
+ },
+ "a3b4452da88d": {
+  "en": "Build the template on every change, like a real project, so you find out that it is broken before you need it.",
+  "t": "像对待真正的项目那样，每次改动都构建模板，这样在你需要它之前，你就能发现它坏了。"
+ },
+ "ad07fcb8527d": {
+  "en": "Wherever the project’s name belongs, write a word that can’t appear by accident. Mine is <code>REPO-NAME</code>. A friendly placeholder like <code>my-app</code> will still be there in two years, because it looks like a choice.",
+  "t": "凡是该写项目名称的地方，都写上一个不可能碰巧出现的词。我用的是 <code>REPO-NAME</code>。像 <code>my-app</code> 这样友好的占位符，两年后还会留在那里，因为它看起来像是有意选的。"
+ },
+ "b7db61cec2ff": {
+  "en": "If your company has many small projects and each one is set up differently, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you agree on one start and bring the others along.",
+  "t": "如果你们公司有很多小项目，而且每个的设置都不一样，<a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> 可以帮你们商定一个统一的起点，并把其他项目也带上来。"
+ },
+ "bdd1b3abad04": {
+  "en": "You start a new project and ask your AI assistant to set it up. It does a good job, and it does a different job than last time. The new project has no secrets check, because you forgot to ask. It has no rules file, because that is in the other project. A month later you have three projects, three ways of building them and three lists of things to fix.",
+  "t": "你开始一个新项目，让 AI 助手来做初始设置。它做得不错，但和上次做得不一样。新项目没有机密信息检查，因为你忘了要求。它没有规则文件，因为那在另一个项目里。一个月后，你有了三个项目、三种构建方式和三份待修清单。"
+ },
+ "d593677b3134": {
+  "en": "<strong>Rules for AI agents,</strong> such as what to run before a pull request and what to do with code from strangers.",
+  "t": "<strong>给 AI 智能体的规则，</strong>比如提交拉取请求之前要运行什么，以及如何处理陌生人的代码。"
+ },
+ "e220bbea9d93": {
+  "en": "Skip this check in the template itself, where the placeholders belong. In GitHub Actions, that is one line on the job: <code>if: github.repository != 'your-name/your-template'</code>.",
+  "t": "在模板本身里要跳过这项检查，因为占位符本来就该在那里。在 GitHub Actions 里，这只是任务上的一行：<code>if: github.repository != 'your-name/your-template'</code>。"
+ },
+ "e37cc66d5ed6": {
+  "en": "Run <code>node tools/init.mjs --check</code> in the CI of the new project. Before the names were filled in, a test gave this and ended with an error:",
+  "t": "在新项目的 CI 里运行 <code>node tools/init.mjs --check</code>。在名称填好之前，一次测试给出了下面的结果，并以错误结束："
+ },
+ "e8d21d9e55d2": {
+  "en": "A template repository gives each new project your rules, checks and setup from day one. How to build one, and the two problems it leaves you with.",
+  "t": "模板仓库能让每个新项目从第一天起就带上你的规则、检查和设置。如何做一个，以及它会留给你的两个问题。"
+ },
+ "e8ff7ff6c67f": {
+  "en": "Put the decisions you have already made in one place, and start the next project from there.",
+  "t": "把你已经做过的决定放在一个地方，下一个项目就从那里开始。"
+ },
+ "ed568b501373": {
+  "en": "<strong>Option B: A generator.</strong> A command asks questions and writes the files. It suits a team that starts projects every week, and it is a program that you now have to maintain.",
+  "t": "<strong>方案 B：生成器。</strong>一条命令提出问题，然后写出文件。它适合每周都有新项目的团队，但它也是一个从此要由你维护的程序。"
+ },
+ "f019dd5a7457": {
+  "en": "I use Option C. <a href=\"https://github.com/Deovandski/Deovandski-repo-template\">My template</a> started in November, and it carries what three earlier websites had settled on. The website that you are reading was made from it.",
+  "t": "我用的是方案 C。<a href=\"https://github.com/Deovandski/Deovandski-repo-template\">我的模板</a>始于十一月，承载着之前三个网站摸索出来的定论。你正在阅读的这个网站就是用它做出来的。"
+ },
+ "f88ef4edfb1c": {
+  "en": "When Every Project Starts from Zero: Building a Template Repository",
+  "t": "当每个项目都从零开始：打造模板仓库"
+ }
+}

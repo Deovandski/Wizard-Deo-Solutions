@@ -1,0 +1,118 @@
+{
+ "076abf8df2c4": {
+  "en": "<strong>Option A: Call the API from the page.</strong> The data is always current, and there is nothing to run. It is a good choice when the limit is generous and the service allows calls from a browser. Each visitor spends calls, though, and waits for the answer.",
+  "t": "<strong>ทางเลือก A: เรียก API จากหน้าเว็บ</strong> ข้อมูลเป็นปัจจุบันเสมอ และไม่มีอะไรต้องดูแล เป็นทางเลือกที่ดีเมื่อขีดจำกัดสูงพอและบริการอนุญาตให้เรียกจากเบราว์เซอร์ แต่ผู้เข้าชมแต่ละคนก็ใช้โควตาการเรียก และต้องรอคำตอบ"
+ },
+ "0d11add1730d": {
+  "en": "Now only the people who press the button spend calls, and when the limit is used up they keep the list they had.",
+  "t": "ตอนนี้มีแต่คนที่กดปุ่มเท่านั้นที่ใช้โควตาการเรียก และเมื่อขีดจำกัดหมดแล้ว พวกเขาก็ยังมีรายการเดิมอยู่"
+ },
+ "186fe6b39c56": {
+  "en": "Step 1: Write the script",
+  "t": "ขั้นตอนที่ 1: เขียนสคริปต์"
+ },
+ "1c40e1410008": {
+  "en": "<strong>Keep the last good copy.</strong> If the job fails, download yesterday’s file from your own website before you build.",
+  "t": "<strong>เก็บสำเนาล่าสุดที่ใช้ได้ไว้</strong> ถ้างานล้มเหลว ให้ดาวน์โหลดไฟล์ของเมื่อวานจากเว็บไซต์ของคุณเองก่อน build"
+ },
+ "2d9f84d407a8": {
+  "en": "GitHub creates that token for each run, so there is no key to store. It allows <a href=\"https://docs.github.com/en/rest/using-the-rest-api/rate-limits-for-the-rest-api\">1,000 calls an hour</a> for each repository. The time is in UTC unless you set a time zone. The example starts at 17 minutes past the hour because GitHub says that <a href=\"https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows\">scheduled runs can be delayed</a> at busy times, and the start of each hour is one of them.",
+  "t": "GitHub สร้างโทเค็นนั้นให้การรันแต่ละครั้ง จึงไม่มีคีย์ให้ต้องเก็บ มันอนุญาต <a href=\"https://docs.github.com/en/rest/using-the-rest-api/rate-limits-for-the-rest-api\">1,000 ครั้งต่อชั่วโมง</a>ต่อ repository เวลาเป็น UTC เว้นแต่คุณจะตั้งเขตเวลา ตัวอย่างเริ่มที่นาทีที่ 17 ของชั่วโมงเพราะ GitHub บอกว่า<a href=\"https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows\">การรันตามกำหนดเวลาอาจล่าช้า</a>ในช่วงที่มีคนใช้มาก และต้นชั่วโมงก็เป็นหนึ่งในช่วงนั้น"
+ },
+ "3fa9a26b25db": {
+  "en": "The sentence with the time is not decoration. If the job stops working, it is the only thing on the page that tells anyone.",
+  "t": "ประโยคที่บอกเวลาไม่ใช่ของประดับ ถ้างานหยุดทำงาน มันคือสิ่งเดียวบนหน้าเว็บที่บอกให้ใครๆ รู้"
+ },
+ "425eb42384bd": {
+  "en": "<strong>Not every service allows copies.</strong> Read the terms before you store somebody else’s data.",
+  "t": "<strong>ไม่ใช่ทุกบริการที่อนุญาตให้ทำสำเนา</strong> อ่านข้อกำหนดก่อนเก็บข้อมูลของคนอื่น"
+ },
+ "4df38eb0dca6": {
+  "en": "If your pages depend on a service that keeps saying no, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you design around it.",
+  "t": "ถ้าหน้าเว็บของคุณขึ้นอยู่กับบริการที่ปฏิเสธอยู่เรื่อย <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> ช่วยคุณออกแบบให้เลี่ยงปัญหานั้นได้"
+ },
+ "58b81cd6a906": {
+  "en": "Step 2: Run it every night",
+  "t": "ขั้นตอนที่ 2: รันทุกคืน"
+ },
+ "5a7d71ce1412": {
+  "en": "In a test, this script and this page ran against a stand-in for GitHub’s answers, including a refusal and a missing copy. This exact workflow has not been run on GitHub.",
+  "t": "ในการทดสอบ สคริปต์นี้และหน้านี้รันกับตัวแทนของคำตอบจาก GitHub รวมถึงกรณีที่ถูกปฏิเสธและกรณีที่สำเนาหายไป ส่วน workflow ตัวนี้เองยังไม่เคยรันบน GitHub"
+ },
+ "60e9eb96feb1": {
+  "en": "Your page shows the latest releases of the tools you support, straight from GitHub. It worked while you were testing. Then a customer opened it from an office where forty people share one internet connection, and the list was empty. GitHub allows <a href=\"https://docs.github.com/en/rest/using-the-rest-api/rate-limits-for-the-rest-api\">60 calls an hour</a> without a key, and the office had used them up.",
+  "t": "หน้าเว็บของคุณแสดงรุ่นล่าสุดของเครื่องมือที่คุณซัพพอร์ต ตรงจาก GitHub มันใช้ได้ตอนที่คุณทดสอบ แล้วลูกค้าก็เปิดมันจากสำนักงานที่คนสี่สิบคนใช้อินเทอร์เน็ตเส้นเดียวกัน และรายการก็ว่างเปล่า GitHub อนุญาต<a href=\"https://docs.github.com/en/rest/using-the-rest-api/rate-limits-for-the-rest-api\">60 ครั้งต่อชั่วโมง</a>เมื่อไม่มีคีย์ และสำนักงานนั้นใช้หมดไปแล้ว"
+ },
+ "653eedeebe5f": {
+  "en": "<strong>It isn’t for data that changes by the minute.</strong> Stock, prices and bookings need Option A or B.",
+  "t": "<strong>มันไม่เหมาะกับข้อมูลที่เปลี่ยนทุกนาที</strong> สินค้าคงคลัง ราคา และการจองต้องใช้ทางเลือก A หรือ B"
+ },
+ "72fc29f3680a": {
+  "en": "When Every Visitor Calls the API: Building a Nightly Copy · Blog",
+  "t": "เมื่อผู้เข้าชมทุกคนเรียก API: สร้างสำเนารายคืน · บล็อก"
+ },
+ "75e0f7194015": {
+  "en": "Save this as <code>tools/snapshot.mjs</code>. It needs Node 18 or newer and nothing else.",
+  "t": "บันทึกเป็น <code>tools/snapshot.mjs</code> ต้องใช้ Node 18 ขึ้นไป และไม่ต้องใช้อะไรอีก"
+ },
+ "7c88c3516e39": {
+  "en": "Ask yourself how old the answer may be before somebody makes a wrong decision. If one day is fine, one call a night can serve everyone.",
+  "t": "ถามตัวเองว่าคำตอบเก่าได้แค่ไหนก่อนที่จะมีคนตัดสินใจผิด ถ้าหนึ่งวันไม่เป็นไร การเรียกคืนละครั้งก็ให้บริการทุกคนได้"
+ },
+ "964e03a634ea": {
+  "en": "<strong>Option B: Put a small server in between.</strong> The server holds the key and remembers the answer for a few minutes. This is the right design when the data changes all day. It also gives you a server to pay for, update and watch.",
+  "t": "<strong>ทางเลือก B: วางเซิร์ฟเวอร์เล็กๆ คั่นกลาง</strong> เซิร์ฟเวอร์ถือคีย์และจำคำตอบไว้ไม่กี่นาที นี่คือการออกแบบที่ถูกต้องเมื่อข้อมูลเปลี่ยนทั้งวัน แต่ก็ทำให้คุณมีเซิร์ฟเวอร์ที่ต้องจ่ายเงิน อัปเดต และคอยดู"
+ },
+ "975bee6f37d4": {
+  "en": "In the workflow that publishes your website, add a schedule and one step before the build:",
+  "t": "ใน workflow ที่เผยแพร่เว็บไซต์ของคุณ ให้เพิ่มกำหนดเวลาและหนึ่งขั้นตอนก่อน build:"
+ },
+ "a6e9c52b69b5": {
+  "en": "<strong>It can stop without telling you.</strong> In a public repository, GitHub turns off scheduled runs after <a href=\"https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows\">60 days without activity</a>.",
+  "t": "<strong>มันอาจหยุดโดยไม่บอกคุณ</strong> ใน repository สาธารณะ GitHub จะปิดการรันตามกำหนดเวลาหลังจาก<a href=\"https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows\">ไม่มีความเคลื่อนไหว 60 วัน</a>"
+ },
+ "b0d31814b8f4": {
+  "en": "My personal website had this problem with three lists about my own GitHub projects. They needed about 40 calls for one of the lists alone. Now <a href=\"https://github.com/Deovandski/Deovandski/blob/main/scripts/github-tracker.mjs\">a script</a> runs before each deploy, and the deploy is set to run every night. Each list opens with that copy, and has a button that asks GitHub live.",
+  "t": "เว็บไซต์ส่วนตัวของผมมีปัญหานี้กับรายการสามรายการเกี่ยวกับโปรเจกต์ GitHub ของผมเอง แค่รายการเดียวก็ต้องเรียกประมาณ 40 ครั้ง ตอนนี้<a href=\"https://github.com/Deovandski/Deovandski/blob/main/scripts/github-tracker.mjs\">สคริปต์ตัวหนึ่ง</a>รันก่อน deploy ทุกครั้ง และ deploy ถูกตั้งให้รันทุกคืน แต่ละรายการเปิดมาพร้อมสำเนานั้น และมีปุ่มที่ถาม GitHub แบบสดๆ"
+ },
+ "c4990e4c5bab": {
+  "en": "Step 4: Keep a button for live data",
+  "t": "ขั้นตอนที่ 4: เก็บปุ่มไว้สำหรับข้อมูลสด"
+ },
+ "c6555fe19107": {
+  "en": "Step 3: Show the copy, and say how old it is",
+  "t": "ขั้นตอนที่ 3: แสดงสำเนา และบอกว่ามันเก่าแค่ไหน"
+ },
+ "cacfefdb187a": {
+  "en": "<strong>It makes the data public.</strong> The key stays private, but the file doesn’t. If the token can see private projects, choose the fields with care.",
+  "t": "<strong>มันทำให้ข้อมูลเป็นสาธารณะ</strong> คีย์ยังเป็นส่วนตัว แต่ไฟล์ไม่ใช่ ถ้าโทเค็นเห็นโปรเจกต์ส่วนตัวได้ ให้เลือกฟิลด์อย่างระมัดระวัง"
+ },
+ "cb86b6f99222": {
+  "en": "Add this before the closing <code>&lt;/script&gt;</code>:",
+  "t": "เพิ่มโค้ดนี้ก่อน <code>&lt;/script&gt;</code> ตัวปิด:"
+ },
+ "d6a3e9d5e3d5": {
+  "en": "Ask once a night, save the answer, and let every visitor read the same file.",
+  "t": "ถามคืนละครั้ง บันทึกคำตอบ แล้วให้ผู้เข้าชมทุกคนอ่านไฟล์เดียวกัน"
+ },
+ "d9043b9b40fa": {
+  "en": "<strong>Warn when the copy is old.</strong> If <code>fetched</code> is more than two days ago, show a different sentence.",
+  "t": "<strong>เตือนเมื่อสำเนาเก่า</strong> ถ้า <code>fetched</code> เกินสองวันมาแล้ว ให้แสดงประโยคอื่น"
+ },
+ "dc1a803a50f2": {
+  "en": "Two decisions are worth a second look. The script writes the file only after every answer arrived, so visitors never get half a list. And when GitHub fails, it warns and lets the build go on, because a missing list shouldn’t stop you from publishing the rest of the site.",
+  "t": "การตัดสินใจสองข้อที่ควรดูให้ดีอีกครั้ง สคริปต์เขียนไฟล์หลังจากได้คำตอบครบทุกข้อแล้วเท่านั้น ผู้เข้าชมจึงไม่มีทางได้รายการครึ่งๆ กลางๆ และเมื่อ GitHub ล้มเหลว มันจะเตือนแล้วปล่อยให้ build ไปต่อ เพราะรายการที่หายไปไม่ควรหยุดคุณจากการเผยแพร่ส่วนที่เหลือของเว็บไซต์"
+ },
+ "ec0f9232e4fa": {
+  "en": "<strong>Option C: A nightly copy.</strong> A scheduled job asks the API with a key, keeps the few fields you show, and saves them as a file. Visitors read the file, which costs them no calls at all.",
+  "t": "<strong>ทางเลือก C: สำเนารายคืน</strong> งานที่ตั้งเวลาไว้ถาม API ด้วยคีย์ เก็บฟิลด์ไม่กี่ฟิลด์ที่คุณแสดง แล้วบันทึกเป็นไฟล์ ผู้เข้าชมอ่านไฟล์นั้น ซึ่งไม่ต้องใช้โควตาการเรียกเลย"
+ },
+ "f8f5f80c8c5b": {
+  "en": "This article shows how to ask for the data once a night, keep a copy next to your page, and leave a button for people who need it live.",
+  "t": "บทความนี้แสดงวิธีขอข้อมูลคืนละครั้ง เก็บสำเนาไว้ข้างหน้าเว็บของคุณ และเหลือปุ่มไว้ให้คนที่ต้องการข้อมูลสด"
+ },
+ "fb0afe56068c": {
+  "en": "<strong>Share the code.</strong> The list of projects is written twice above. In a real project, keep it in one file that both parts read.",
+  "t": "<strong>ใช้โค้ดร่วมกัน</strong> ข้างบนนี้รายการโปรเจกต์ถูกเขียนไว้สองที่ ในโปรเจกต์จริง ให้เก็บไว้ในไฟล์เดียวที่ทั้งสองส่วนอ่าน"
+ }
+}

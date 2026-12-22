@@ -1,0 +1,218 @@
+{
+ "003dcda87fa7": {
+  "en": "0.8 MB",
+  "t": "0.8 MB"
+ },
+ "01f2bc4bf649": {
+  "en": "With NAudio",
+  "t": "Dengan NAudio"
+ },
+ "04340e783eb2": {
+  "en": "There is also a middle way. <a href=\"https://github.com/microsoft/CsWin32\">CsWin32</a> from Microsoft is a package that writes the declarations for you while the app builds. You list the names you need, and no extra library ships with your app.",
+  "t": "Ada juga jalan tengah. <a href=\"https://github.com/microsoft/CsWin32\">CsWin32</a> daripada Microsoft ialah pakej yang menulis pengisytiharan untuk anda semasa apl dibina. Anda menyenaraikan nama yang diperlukan, dan tiada pustaka tambahan dihantar bersama apl anda."
+ },
+ "0b11209991a2": {
+  "en": "The package is still there. Both classes implement the same small interface, and an environment variable switches back to the package if a module misbehaves. That makes it easy to find out whether the new code is at fault.",
+  "t": "Pakej itu masih ada. Kedua-dua kelas melaksanakan antara muka kecil yang sama, dan satu pemboleh ubah persekitaran bertukar kembali kepada pakej jika sesuatu modul meragam. Ini memudahkan anda mengetahui sama ada kod baharu yang bersalah."
+ },
+ "0bc49393e3b0": {
+  "en": "The same app talks to its LED modules over a serial port. Microsoft’s <code>System.IO.Ports</code> package does that well, but for each open port it also <a href=\"https://github.com/dotnet/runtime/blob/main/src/libraries/System.IO.Ports/src/System/IO/Ports/SerialStream.Windows.cs\">starts a task</a> that waits for events the app never uses. The app now uses its own class of about 150 lines on top of the Windows functions.",
+  "t": "Apl yang sama bercakap dengan modul LED-nya melalui port bersiri. Pakej <code>System.IO.Ports</code> daripada Microsoft melakukannya dengan baik, tetapi untuk setiap port yang terbuka ia juga <a href=\"https://github.com/dotnet/runtime/blob/main/src/libraries/System.IO.Ports/src/System/IO/Ports/SerialStream.Windows.cs\">memulakan satu tugas</a> yang menunggu peristiwa yang tidak pernah digunakan oleh apl. Kini apl itu menggunakan kelasnya sendiri, kira-kira 150 baris, di atas fungsi Windows."
+ },
+ "0f1556407d4b": {
+  "en": "<strong>It has to run on more than Windows.</strong> These calls only work there.",
+  "t": "<strong>Ia perlu berjalan pada lebih daripada Windows.</strong> Panggilan ini hanya berfungsi di sana."
+ },
+ "1199572879c1": {
+  "en": "195.5 MB",
+  "t": "195.5 MB"
+ },
+ "187a8a106458": {
+  "en": "Direct calls",
+  "t": "Panggilan terus"
+ },
+ "193963817e29": {
+  "en": "With the Windows SDK for .NET",
+  "t": "Dengan Windows SDK for .NET"
+ },
+ "1c395ebdd5d8": {
+  "en": "<strong>Nobody will maintain the direct version.</strong> If nobody on the team can read it, the package is safer.",
+  "t": "<strong>Tiada sesiapa akan menyelenggara versi terus itu.</strong> Jika tiada sesiapa dalam pasukan dapat membacanya, pakej lebih selamat."
+ },
+ "20b5378b3c73": {
+  "en": "Look for the Windows function behind the package. For the speaker volume it is <a href=\"https://learn.microsoft.com/en-us/windows/win32/coreaudio/core-audio-apis-in-windows-vista\">Core Audio</a>, and it takes three steps: get the list of devices, get the default speakers, read the volume.",
+  "t": "Cari fungsi Windows di sebalik pakej itu. Untuk kelantangan pembesar suara, ia <a href=\"https://learn.microsoft.com/en-us/windows/win32/coreaudio/core-audio-apis-in-windows-vista\">Core Audio</a>, dan ada tiga langkah: dapatkan senarai peranti, dapatkan pembesar suara lalai, baca kelantangannya."
+ },
+ "27c7af56dd40": {
+  "en": "This article shows how to get that number from Windows itself, what it saves, what it costs, and when the package is still the better choice.",
+  "t": "Artikel ini menunjukkan cara mendapatkan nombor itu daripada Windows sendiri, apa yang dijimatkan, apa kosnya, dan bila pakej itu masih pilihan yang lebih baik."
+ },
+ "2d8fe5a6b86e": {
+  "en": "<strong>Option B: Turn on the Windows SDK for .NET.</strong> Changing the target from <code>net10.0-windows</code> to <code>net10.0-windows10.0.19041.0</code> gives C# access to the modern Windows API. It is Microsoft’s own code, and it covers a lot. It also adds a large file to an app that ships with .NET included.",
+  "t": "<strong>Pilihan B: Hidupkan Windows SDK for .NET.</strong> Menukar sasaran daripada <code>net10.0-windows</code> kepada <code>net10.0-windows10.0.19041.0</code> memberi C# akses kepada API Windows moden. Ia kod Microsoft sendiri, dan liputannya luas. Ia juga menambah fail besar pada apl yang dihantar bersama .NET."
+ },
+ "2da600bf9404": {
+  "en": "Version",
+  "t": "Versi"
+ },
+ "3b8838c618bc": {
+  "en": "139.5 MB",
+  "t": "139.5 MB"
+ },
+ "4a902d22a8db": {
+  "en": "Ask your assistant directly: “Which Windows API does this package call for this one feature?” Then check its answer on Microsoft Learn.",
+  "t": "Tanya pembantu anda secara terus: “API Windows manakah yang dipanggil oleh pakej ini untuk satu ciri ini?” Kemudian semak jawapannya di Microsoft Learn."
+ },
+ "5135f097cb33": {
+  "en": "<strong>A mistake would be dangerous.</strong> Never write your own encryption or sign-in.",
+  "t": "<strong>Kesilapan akan membahayakan.</strong> Jangan sekali-kali menulis penyulitan atau log masuk anda sendiri."
+ },
+ "6099f77ad287": {
+  "en": "Step 1: Find the smallest API that answers the question",
+  "t": "Langkah 1: Cari API terkecil yang menjawab soalan"
+ },
+ "611ce6c0c700": {
+  "en": "Step 3: Read the parts that can hurt you",
+  "t": "Langkah 3: Baca bahagian yang boleh memudaratkan anda"
+ },
+ "638aa80d8a1a": {
+  "en": "Print it with one line:",
+  "t": "Paparkannya dengan satu baris:"
+ },
+ "649b241d6196": {
+  "en": "138.8 MB",
+  "t": "138.8 MB"
+ },
+ "6de4a896a176": {
+  "en": "When the package is the right choice",
+  "t": "Bila pakej ialah pilihan yang tepat"
+ },
+ "70f5046400b6": {
+  "en": "This is a shorter version of the code in the app:",
+  "t": "Ini versi yang lebih pendek daripada kod dalam apl:"
+ },
+ "7b2f0c2b3582": {
+  "en": "<strong>Option A: Add the package.</strong> This is the fastest way, and somebody else has already found the strange cases. You take on the package, the packages it needs, their licenses and their updates.",
+  "t": "<strong>Pilihan A: Tambah pakej.</strong> Inilah cara terpantas, dan orang lain sudah menemui kes yang pelik. Anda menanggung pakej itu, pakej yang diperlukannya, lesennya dan kemas kininya."
+ },
+ "7d119473507e": {
+  "en": "56.7 MB",
+  "t": "56.7 MB"
+ },
+ "7fb5fb0f2d2b": {
+  "en": "<strong>It never reaches the user.</strong> The tests in the same repository use xUnit, and there is no reason to replace it.",
+  "t": "<strong>Ia tidak pernah sampai kepada pengguna.</strong> Ujian dalam repositori yang sama menggunakan xUnit, dan tiada sebab untuk menggantikannya."
+ },
+ "883f88f4547f": {
+  "en": "A package is a good answer to a big problem. For a small one, look at what it calls before you add it. Sometimes the answer is three functions that Windows already has, and you will understand your own app better for having called them.",
+  "t": "Pakej ialah jawapan yang baik untuk masalah besar. Untuk masalah kecil, lihat apa yang dipanggilnya sebelum anda menambahnya. Kadang-kadang jawapannya ialah tiga fungsi yang sudah ada pada Windows, dan anda akan lebih memahami apl anda sendiri kerana memanggilnya."
+ },
+ "89c97f66c100": {
+  "en": "Your app needs one number, the volume of the speakers. You ask an AI assistant, and it adds a package. The code is four lines long and it works. You now ship an audio library that can record, mix and convert sound, and you will follow its updates for as long as your app exists.",
+  "t": "Apl anda memerlukan satu nombor, iaitu kelantangan pembesar suara. Anda bertanya kepada pembantu AI, dan ia menambah pakej. Kodnya sepanjang empat baris dan ia berfungsi. Kini anda menghantar bersama pustaka audio yang boleh merakam, mencampur dan menukar bunyi, dan anda akan mengikuti kemas kininya selagi apl anda wujud."
+ },
+ "8b876e9c82af": {
+  "en": "The table shows two things. The Windows SDK is a heavy way to make one call. The audio package is not heavy at all, so size is not the reason to remove it. The reason is that the app needed three calls, and a library is one more thing to trust, license and update.",
+  "t": "Jadual ini menunjukkan dua perkara. Windows SDK ialah cara yang berat untuk membuat satu panggilan. Pakej audio itu langsung tidak berat, jadi saiz bukan sebab untuk membuangnya. Sebabnya ialah apl itu memerlukan tiga panggilan, dan pustaka ialah satu lagi perkara yang perlu dipercayai, dilesenkan dan dikemas kini."
+ },
+ "8e48df2cf255": {
+  "en": "<strong>You release what you open.</strong> The <code>finally</code> block does that. This runs twice a second in the app, so a leak would add up.",
+  "t": "<strong>Anda melepaskan apa yang anda buka.</strong> Blok <code>finally</code> melakukannya. Kod ini berjalan dua kali sesaat dalam apl, jadi kebocoran akan bertimbun."
+ },
+ "8ec13e306b10": {
+  "en": "Step 5: Write the rule down",
+  "t": "Langkah 5: Tulis peraturannya"
+ },
+ "8f01415c3de2": {
+  "en": "<strong>The order of the methods matters.</strong> Windows finds a method by its position in the interface and not by its name. That is why the code declares methods that it never calls. If you leave one out, the app calls the wrong function and may crash.",
+  "t": "<strong>Susunan kaedah itu penting.</strong> Windows mencari kaedah mengikut kedudukannya dalam antara muka dan bukan mengikut namanya. Sebab itulah kod itu mengisytiharkan kaedah yang tidak pernah dipanggilnya. Jika anda meninggalkan satu, apl memanggil fungsi yang salah dan mungkin ranap."
+ },
+ "9002d4353909": {
+  "en": "Option C: Call Windows directly",
+  "t": "Pilihan C: Panggil Windows terus"
+ },
+ "92b495ed8e32": {
+  "en": "Step 2: Write the call",
+  "t": "Langkah 2: Tulis panggilan"
+ },
+ "956118e53a09": {
+  "en": "Three calls to Windows can replace a library, as long as you know what you are taking on.",
+  "t": "Tiga panggilan kepada Windows boleh menggantikan satu pustaka, asalkan anda tahu apa yang anda tanggung."
+ },
+ "a060947322ba": {
+  "en": "AI assistants tend to reach for a package or a ready-made solution first. As I wrote <a href=\"https://community.frame.work/t/led-matrix-windows-app-white-rabbit/85889/11\">in the Framework forum</a>, you have to push them to talk to Windows or to the USB device directly.",
+  "t": "Pembantu AI cenderung mencapai pakej atau penyelesaian siap sedia dahulu. Seperti yang saya tulis <a href=\"https://community.frame.work/t/led-matrix-windows-app-white-rabbit/85889/11\">dalam forum Framework</a>, anda perlu mendesaknya supaya bercakap terus dengan Windows atau dengan peranti USB."
+ },
+ "a2b145932abd": {
+  "en": "In December, a contributor named <a href=\"https://github.com/radivent\">radivent</a> added <a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager/pull/1\">battery and volume meters</a>. It is a good feature and I merged it. The volume came from NAudio, a well-known .NET audio library. Before the next release, <a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager/commit/c062ea8\">a follow-up change</a> kept the meters and replaced the library with three calls to Windows.",
+  "t": "Pada bulan Disember, seorang penyumbang bernama <a href=\"https://github.com/radivent\">radivent</a> menambah <a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager/pull/1\">meter bateri dan kelantangan</a>. Ciri itu bagus dan saya menggabungkannya. Kelantangan itu datang daripada NAudio, pustaka audio .NET yang terkenal. Sebelum keluaran seterusnya, <a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager/commit/c062ea8\">satu perubahan susulan</a> mengekalkan meter itu dan menggantikan pustaka tersebut dengan tiga panggilan kepada Windows."
+ },
+ "a4a1f0526f09": {
+  "en": "<strong>Compare notes with similar projects.</strong> In the same forum thread, Kingof_9x, who makes the White Rabbit app for the same modules, reported saving a few MB of memory by calling Windows directly instead of loading libraries for performance counters. Moving the app from Python to Rust saved far more, from 66 MB down to 4 MB, so a package is not always the biggest cost.",
+  "t": "<strong>Bertukar catatan dengan projek yang serupa.</strong> Dalam bebenang forum yang sama, Kingof_9x, yang membuat apl White Rabbit untuk modul yang sama, melaporkan penjimatan beberapa MB memori dengan memanggil Windows terus dan bukannya memuatkan pustaka untuk pembilang prestasi. Memindahkan apl itu daripada Python kepada Rust menjimatkan jauh lebih banyak, daripada 66 MB turun kepada 4 MB, jadi pakej tidak semestinya kos terbesar."
+ },
+ "a7fe9b71c19c": {
+  "en": "If you skip this step, the next feature brings the next package. Add a rule like this to the file your assistant reads:",
+  "t": "Jika anda melangkau langkah ini, ciri seterusnya membawa pakej seterusnya. Tambah peraturan seperti ini pada fail yang dibaca oleh pembantu anda:"
+ },
+ "ad1cc91862ed": {
+  "en": "Step 4: Keep a way back",
+  "t": "Langkah 4: Sediakan jalan balik"
+ },
+ "af0c75de9648": {
+  "en": "A real example",
+  "t": "Contoh sebenar"
+ },
+ "b08c04446324": {
+  "en": "Here is what each one adds to this app, published for Windows with .NET included:",
+  "t": "Inilah tambahan setiap satu pada apl ini, diterbitkan untuk Windows dengan .NET disertakan:"
+ },
+ "b224f195091c": {
+  "en": "<strong>You handle the normal failures.</strong> A laptop may have no speakers, or be switching to headphones at that moment.",
+  "t": "<strong>Anda mengendalikan kegagalan yang biasa.</strong> Komputer riba mungkin tiada pembesar suara, atau sedang bertukar kepada fon kepala pada ketika itu."
+ },
+ "b5ca46fbc51e": {
+  "en": "If you have a .NET app that has grown heavier than it should be, <a href=\"https://www.wizarddeosolutions.com/\">get in touch</a>.",
+  "t": "Jika anda ada apl .NET yang sudah menjadi lebih berat daripada sepatutnya, <a href=\"https://www.wizarddeosolutions.com/\">hubungi saya</a>."
+ },
+ "b68734c25910": {
+  "en": "Added",
+  "t": "Ditambah"
+ },
+ "b7152342a267": {
+  "en": "Size",
+  "t": "Saiz"
+ },
+ "bb269663c269": {
+  "en": "<strong>Measure before and after.</strong> The app can write a file with its processor and memory use for each minute, which shows whether a change helped.",
+  "t": "<strong>Ukur sebelum dan selepas.</strong> Apl itu boleh menulis fail dengan penggunaan pemproses dan memorinya bagi setiap minit, dan ini menunjukkan sama ada sesuatu perubahan membantu."
+ },
+ "bf948a0de69d": {
+  "en": "<strong>You use most of it.</strong> An app that records, mixes or converts sound should use an audio library.",
+  "t": "<strong>Anda menggunakan sebahagian besarnya.</strong> Apl yang merakam, mencampur atau menukar bunyi patut menggunakan pustaka audio."
+ },
+ "c9b72f15853a": {
+  "en": "<strong>Look at what runs all the time first.</strong> A library used once a month matters less than one that runs every second.",
+  "t": "<strong>Lihat dahulu apa yang berjalan sepanjang masa.</strong> Pustaka yang digunakan sebulan sekali kurang penting daripada yang berjalan setiap saat."
+ },
+ "de22b1dfe5b7": {
+  "en": "What was and wasn’t tested",
+  "t": "Apa yang diuji dan apa yang tidak"
+ },
+ "e154f9293f5d": {
+  "en": "You can check what a project really brings in with one command:",
+  "t": "Anda boleh menyemak apa yang sebenarnya dibawa masuk oleh sesuatu projek dengan satu perintah:"
+ },
+ "e56f720c9306": {
+  "en": "The sizes come from publishing the app from its repository with the .NET 10 SDK. They measure files and not memory or battery use. The shorter sample compiles without warnings, but it has not been run on Windows. The full version is the one in the app.",
+  "t": "Saiz itu datang daripada penerbitan apl daripada repositorinya dengan .NET 10 SDK. Ia mengukur fail, bukan penggunaan memori atau bateri. Contoh yang lebih pendek itu dikompil tanpa amaran, tetapi belum dijalankan pada Windows. Versi penuhnya ialah yang ada dalam apl."
+ },
+ "e821c72bec6c": {
+  "en": "I maintain an <a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager\">LED Matrix Manager</a> for the Framework Laptop 16. It sits in the Windows tray all day, so its requirements say that it should use almost no resources and have no third-party packages at run time.",
+  "t": "Saya menyelenggara <a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager\">LED Matrix Manager</a> untuk Framework Laptop 16. Ia berada dalam dulang sistem Windows sepanjang hari, jadi keperluannya menyatakan bahawa ia patut menggunakan sumber yang hampir tiada dan tidak mempunyai pakej pihak ketiga semasa berjalan."
+ },
+ "f21452bb7c44": {
+  "en": "When a NuGet Package Does Too Much: Calling Windows Directly from C# · Blog",
+  "t": "Apabila Pakej NuGet Membuat Terlalu Banyak: Memanggil Windows Terus daripada C# · Blog"
+ }
+}

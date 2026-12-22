@@ -1,0 +1,158 @@
+{
+ "07d4023d3e30": {
+  "en": "Step 3: Keep it up to date",
+  "t": "ขั้นตอนที่ 3: อัปเดตมันอยู่เสมอ"
+ },
+ "08c4581fe32c": {
+  "en": "When a Version Tag Isn't a Version: Locking Your GitHub Actions · Blog",
+  "t": "เมื่อแท็กเวอร์ชันไม่ใช่เวอร์ชัน: ล็อก GitHub Actions ของคุณ · บล็อก"
+ },
+ "0cac1e7e191e": {
+  "en": "This website uses the lockfile instead. At the time of writing, my other projects still use tags.",
+  "t": "เว็บไซต์นี้ใช้ lockfile แทน ในขณะที่เขียนบทความนี้ โปรเจกต์อื่นๆ ของผมยังใช้แท็กอยู่"
+ },
+ "298594d3d3b3": {
+  "en": "Compare that list with your privacy policy. If the policy doesn’t mention a site on the list, one of the two is wrong.",
+  "t": "เทียบรายการนั้นกับนโยบายความเป็นส่วนตัวของคุณ ถ้านโยบายไม่ได้กล่าวถึงเว็บไซต์ในรายการ อย่างใดอย่างหนึ่งในสองอย่างนี้ก็ผิด"
+ },
+ "2a376695f520": {
+  "en": "<strong>It doesn’t cover everything a build downloads.</strong> A step that fetches a program with <code>curl</code> needs its own check against a known checksum.",
+  "t": "<strong>มันไม่ครอบคลุมทุกอย่างที่ build ดาวน์โหลด</strong> ขั้นตอนที่ดึงโปรแกรมด้วย <code>curl</code> ต้องมีการตรวจเทียบกับ checksum ที่รู้จักของตัวเอง"
+ },
+ "2cafbd89e789": {
+  "en": "You need the GitHub command line tool, <code>gh</code>.",
+  "t": "คุณต้องมีเครื่องมือบรรทัดคำสั่งของ GitHub คือ <code>gh</code>"
+ },
+ "2f28f170d4e1": {
+  "en": "Your build uses an action written by someone else. The line in your workflow says <code>@v7</code>, and you reviewed that version when you added it. This morning the same line ran different code, because somebody moved the tag. Nothing in your repository changed, so there was nothing to review.",
+  "t": "build ของคุณใช้ action ที่คนอื่นเขียน บรรทัดใน workflow เขียนว่า <code>@v7</code> และคุณตรวจทานเวอร์ชันนั้นแล้วตอนเพิ่มมันเข้ามา เช้านี้บรรทัดเดิมรันโค้ดอื่น เพราะมีคนย้ายแท็ก ไม่มีอะไรใน repository ของคุณเปลี่ยน จึงไม่มีอะไรให้ตรวจทาน"
+ },
+ "2fafd4936c13": {
+  "en": "The code in your build can change without a commit. Here is how to stop that.",
+  "t": "โค้ดใน build ของคุณเปลี่ยนได้โดยไม่มี commit นี่คือวิธีหยุดเรื่องนั้น"
+ },
+ "37c98c2bf283": {
+  "en": "This was the standard advice for years, and it is still far better than a tag. It has two weak spots. Nobody can read the number, so everyone relies on the comment being right. And if that action uses other actions inside, those can still move.",
+  "t": "นี่เป็นคำแนะนำมาตรฐานมาหลายปี และยังดีกว่าแท็กมาก มันมีจุดอ่อนสองข้อ ไม่มีใครอ่านหมายเลขนั้นรู้เรื่อง ทุกคนจึงต้องเชื่อว่าคอมเมนต์ถูกต้อง และถ้า action นั้นใช้ action อื่นอยู่ข้างใน ตัวเหล่านั้นก็ยังย้ายได้"
+ },
+ "3f4b1d73c88f": {
+  "en": "If your repository can use a lockfile, choose Option C. If it can’t, choose Option B.",
+  "t": "ถ้า repository ของคุณใช้ lockfile ได้ ให้เลือกทางเลือก C ถ้าใช้ไม่ได้ ให้เลือกทางเลือก B"
+ },
+ "435888fc3775": {
+  "en": "What locking doesn’t do",
+  "t": "สิ่งที่การล็อกไม่ได้ทำ"
+ },
+ "5870c6a4795a": {
+  "en": "An open source Python script in my collection, <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Pin-GitHubActions\">Pin-GitHubActions</a>, looks up the commit behind each tag and writes Option B for you:",
+  "t": "สคริปต์ Python โอเพนซอร์สในคอลเลกชันของผม <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Pin-GitHubActions\">Pin-GitHubActions</a> ค้นหา commit ที่อยู่เบื้องหลังแต่ละแท็กและเขียนทางเลือก B ให้คุณ:"
+ },
+ "5966a01b84b0": {
+  "en": "<strong>Run the outside contact check on every pull request.</strong> With a small rule file, it fails when a new site appears.",
+  "t": "<strong>รันการตรวจการติดต่อภายนอกในทุก pull request</strong> เมื่อมีไฟล์กฎเล็กๆ มันจะล้มเหลวเมื่อมีเว็บไซต์ใหม่โผล่มา"
+ },
+ "6358a099e40d": {
+  "en": "If you want an AI agent to go through this with you, I published <a href=\"https://www.agensi.io/skills/ci-supply-chain-lockdown\">CI Supply Chain Lockdown</a>. It uses Option B, commit pinning, and also checks downloaded tools and outside contacts.",
+  "t": "ถ้าคุณอยากให้ AI เอเจนต์ไล่ทำเรื่องนี้ไปกับคุณ ผมเผยแพร่ <a href=\"https://www.agensi.io/skills/ci-supply-chain-lockdown\">CI Supply Chain Lockdown</a> ไว้ มันใช้ทางเลือก B คือการปักหมุด commit และยังตรวจเครื่องมือที่ดาวน์โหลดกับการติดต่อกับภายนอกด้วย"
+ },
+ "659b60c63723": {
+  "en": "<strong>Option B: Pin the commit.</strong> A full commit number can’t be moved:",
+  "t": "<strong>ทางเลือก B: ปักหมุด commit</strong> หมายเลข commit แบบเต็มย้ายไม่ได้:"
+ },
+ "69b732092ef1": {
+  "en": "<strong>Option C: Use a lockfile.</strong> Since October 28, 2026, GitHub has a <a href=\"https://blog.github.com/changelog/2026-10-28-github-actions-workflow-lockfiles-are-generally-available/\">lockfile for workflows</a>. It records the exact commit of every action you use, including the ones they use themselves, and GitHub checks it on every run. GitHub’s own guide calls it <a href=\"https://docs.github.com/en/actions/reference/security/secure-use\">the strongest protection available</a>, ahead of commit pinning.",
+  "t": "<strong>ทางเลือก C: ใช้ lockfile</strong> ตั้งแต่วันที่ 28 ตุลาคม 2026 GitHub มี <a href=\"https://blog.github.com/changelog/2026-10-28-github-actions-workflow-lockfiles-are-generally-available/\">lockfile สำหรับ workflow</a> มันบันทึก commit ที่แน่นอนของทุก action ที่คุณใช้ รวมถึงตัวที่ action เหล่านั้นใช้เอง และ GitHub ตรวจมันทุกครั้งที่รัน คู่มือของ GitHub เองเรียกมันว่า<a href=\"https://docs.github.com/en/actions/reference/security/secure-use\">การป้องกันที่แข็งแรงที่สุดที่มี</a> เหนือกว่าการปักหมุด commit"
+ },
+ "6bceebba9b32": {
+  "en": "Read the whole diff before you commit. You are choosing the code that will run with access to your repository.",
+  "t": "อ่าน diff ทั้งหมดก่อน commit คุณกำลังเลือกโค้ดที่จะรันโดยเข้าถึง repository ของคุณได้"
+ },
+ "776be1675f80": {
+  "en": "It opens a pull request for new releases and updates the lockfile with it. After you add or remove an action yourself, run <code>gh actions-lock</code> again.",
+  "t": "มันเปิด pull request เมื่อมีรุ่นใหม่และอัปเดต lockfile ไปพร้อมกัน หลังจากคุณเพิ่มหรือลบ action เอง ให้รัน <code>gh actions-lock</code> อีกครั้ง"
+ },
+ "7dc491debaa4": {
+  "en": "This is not a theory. In March 2025, attackers moved the version tags of a popular action, <code>tj-actions/changed-files</code>, to code that <a href=\"https://socket.dev/blog/github-actions-supply-chain-attack-puts-thousands-of-projects-at-risk\">printed secrets into the build logs</a>. More than 23,000 repositories were using it at the time.",
+  "t": "นี่ไม่ใช่แค่ทฤษฎี ในเดือนมีนาคม 2025 ผู้โจมตีย้ายแท็กเวอร์ชันของ action ยอดนิยมตัวหนึ่ง <code>tj-actions/changed-files</code> ไปยังโค้ดที่<a href=\"https://socket.dev/blog/github-actions-supply-chain-attack-puts-thousands-of-projects-at-risk\">พิมพ์ข้อมูลลับลงในล็อกของ build</a> ตอนนั้นมี repository มากกว่า 23,000 แห่งใช้มันอยู่"
+ },
+ "878ee7eeaaf5": {
+  "en": "Locked code doesn’t fix its own bugs. Turn on Dependabot for actions in <code>.github/dependabot.yml</code>:",
+  "t": "โค้ดที่ล็อกไว้ไม่แก้บั๊กของตัวเอง เปิดใช้ Dependabot สำหรับ action ใน <code>.github/dependabot.yml</code>:"
+ },
+ "8c7d9e8c6804": {
+  "en": "Step 2: Create the lockfile",
+  "t": "ขั้นตอนที่ 2: สร้าง lockfile"
+ },
+ "93409236d191": {
+  "en": "<strong>It doesn’t make the code safe.</strong> You lock whatever is there today. If it is already bad, you have locked that in.",
+  "t": "<strong>มันไม่ทำให้โค้ดปลอดภัย</strong> คุณล็อกสิ่งที่มีอยู่ในวันนี้ ถ้ามันไม่ดีอยู่แล้ว คุณก็ล็อกสิ่งไม่ดีนั้นไว้"
+ },
+ "95bd63c8cfd2": {
+  "en": "<strong>Use fewer actions.</strong> Every action you replace with two lines of shell is one you no longer have to watch.",
+  "t": "<strong>ใช้ action ให้น้อยลง</strong> ทุก action ที่คุณแทนที่ด้วยเชลล์สองบรรทัดคือตัวหนึ่งที่คุณไม่ต้องคอยดูอีกต่อไป"
+ },
+ "95c2a3bad844": {
+  "en": "This article shows how to fix the exact code your workflows run, and how to find every other outside site your project talks to.",
+  "t": "บทความนี้แสดงวิธีตรึงโค้ดที่ workflow ของคุณรันให้แน่นอน และวิธีหาเว็บไซต์ภายนอกอื่นๆ ทุกแห่งที่โปรเจกต์ของคุณคุยด้วย"
+ },
+ "a0a22a60d021": {
+  "en": "My fishing game is pinned this way, and its build runs the check. It reports:",
+  "t": "เกมตกปลาของผมปักหมุดด้วยวิธีนี้ และ build ของมันรันการตรวจ มันรายงานว่า:"
+ },
+ "a5c28048455b": {
+  "en": "These steps follow <a href=\"https://docs.github.com/en/actions/how-tos/secure-your-work/lock-workflow-dependencies\">GitHub’s guide</a>. This website is locked this way, and you can read <a href=\"https://github.com/Deovandski/Wizard-Deo-Solutions/blob/main/.github/workflows/actions.lock\">its lockfile</a>.",
+  "t": "ขั้นตอนเหล่านี้ทำตาม<a href=\"https://docs.github.com/en/actions/how-tos/secure-your-work/lock-workflow-dependencies\">คู่มือของ GitHub</a> เว็บไซต์นี้ล็อกด้วยวิธีนี้ และคุณอ่าน <a href=\"https://github.com/Deovandski/Wizard-Deo-Solutions/blob/main/.github/workflows/actions.lock\">lockfile ของมัน</a>ได้"
+ },
+ "a84529895fdb": {
+  "en": "You review the code that your team writes. The code that builds and publishes it deserves the same. Locking it takes a few minutes and turns a silent change into a pull request that someone can read.",
+  "t": "คุณตรวจทานโค้ดที่ทีมของคุณเขียน โค้ดที่ build และเผยแพร่มันก็สมควรได้รับแบบเดียวกัน การล็อกใช้เวลาไม่กี่นาที และเปลี่ยนการเปลี่ยนแปลงเงียบๆ ให้เป็น pull request ที่มีคนอ่านได้"
+ },
+ "ac22eb6b1054": {
+  "en": "This writes <code>.github/workflows/actions.lock</code>. It also changes your workflow files to name the exact release, so <code>@v7</code> can become <code>@v7.0.1</code>. An entry looks like this in GitHub’s documentation:",
+  "t": "คำสั่งนี้เขียน <code>.github/workflows/actions.lock</code> และยังเปลี่ยนไฟล์ workflow ของคุณให้ระบุรุ่นที่แน่นอน <code>@v7</code> จึงอาจกลายเป็น <code>@v7.0.1</code> ในเอกสารของ GitHub รายการหนึ่งมีหน้าตาแบบนี้:"
+ },
+ "bb800b002214": {
+  "en": "Your workflows are only half of it",
+  "t": "workflow ของคุณเป็นแค่ครึ่งเดียวของเรื่อง"
+ },
+ "bc0a0b427b7d": {
+  "en": "Another script in the same collection, <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Find-OutboundContacts\">Find-OutboundContacts</a>, reads your source files and lists those places:",
+  "t": "สคริปต์อีกตัวในคอลเลกชันเดียวกัน <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Find-OutboundContacts\">Find-OutboundContacts</a> อ่านไฟล์ซอร์สของคุณแล้วแสดงรายการจุดเหล่านั้น:"
+ },
+ "bf3a42db9a73": {
+  "en": "Lock the versions you want to keep, so update old actions first. Then, in your repository:",
+  "t": "ล็อกเวอร์ชันที่คุณต้องการเก็บไว้ ดังนั้นให้อัปเดต action เก่าๆ ก่อน จากนั้นใน repository ของคุณ:"
+ },
+ "c3a6aa345960": {
+  "en": "Step 1: Install the extension",
+  "t": "ขั้นตอนที่ 1: ติดตั้งส่วนขยาย"
+ },
+ "d4952ab723b8": {
+  "en": "<strong>Option A: Trust the tag.</strong> <code>actions/checkout@v7</code> is easy to read and gets fixes by itself. It is also a pointer that its owner, or whoever takes over the owner’s account, can move at any time.",
+  "t": "<strong>ทางเลือก A: เชื่อแท็ก</strong> <code>actions/checkout@v7</code> อ่านง่ายและได้รับการแก้ไขเอง แต่มันก็เป็นตัวชี้ที่เจ้าของ หรือใครก็ตามที่ยึดบัญชีของเจ้าของไปได้ ย้ายได้ทุกเมื่อ"
+ },
+ "ddecd6c15659": {
+  "en": "<strong>Require it.</strong> GitHub has a policy that refuses to run workflows that are not in the lockfile. Start with one repository.",
+  "t": "<strong>บังคับใช้</strong> GitHub มีนโยบายที่ไม่ยอมรัน workflow ที่ไม่ได้อยู่ใน lockfile เริ่มจาก repository เดียวก่อน"
+ },
+ "de8a3798c31a": {
+  "en": "If you can’t use a lockfile",
+  "t": "ถ้าคุณใช้ lockfile ไม่ได้"
+ },
+ "e237fb9d0b72": {
+  "en": "<strong>It doesn’t limit what an action may do.</strong> Give each workflow the smallest <code>permissions</code> it needs.",
+  "t": "<strong>มันไม่จำกัดว่า action ทำอะไรได้บ้าง</strong> ให้ <code>permissions</code> แก่แต่ละ workflow น้อยที่สุดเท่าที่จำเป็น"
+ },
+ "e8ddbf2f2555": {
+  "en": "Setting up the lockfile",
+  "t": "ตั้งค่า lockfile"
+ },
+ "f55c59ae1c7d": {
+  "en": "For a small test page, it printed this:",
+  "t": "สำหรับหน้าทดสอบเล็กๆ มันแสดงแบบนี้:"
+ },
+ "f9ac693be808": {
+  "en": "Your website may load code from outside as well. A font, a script or a counter from another company can change just like a tag can.",
+  "t": "เว็บไซต์ของคุณอาจโหลดโค้ดจากภายนอกด้วย ฟอนต์ สคริปต์ หรือตัวนับจากบริษัทอื่นก็เปลี่ยนได้เหมือนกับแท็ก"
+ }
+}

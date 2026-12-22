@@ -1,0 +1,134 @@
+{
+ "01fefce0f8ba": {
+  "en": "<strong>Option C: A script that keeps only what you list.</strong> You download the export, run a script, and commit a small file with the totals. The website reads that file and never talks to the shop.",
+  "t": "<strong>विकल्प C: ऐसी स्क्रिप्ट जो सिर्फ़ वही रखे जो आप सूची में लिखें।</strong> आप एक्सपोर्ट डाउनलोड करते हैं, स्क्रिप्ट चलाते हैं, और कुल योग वाली एक छोटी फ़ाइल कमिट करते हैं। वेबसाइट वही फ़ाइल पढ़ती है और दुकान से कभी बात नहीं करती।"
+ },
+ "131d4c44e5da": {
+  "en": "Step 3: Check the result",
+  "t": "चरण 3: नतीजा जाँचें"
+ },
+ "14fd370c9dd5": {
+  "en": "This article shows how to keep the private file on your own computer, publish only the numbers, and have the build check that nothing else got in.",
+  "t": "यह लेख दिखाता है कि निजी फ़ाइल को अपने कंप्यूटर पर कैसे रखें, सिर्फ़ आँकड़े कैसे प्रकाशित करें, और बिल्ड से कैसे जँचवाएँ कि कुछ और अंदर नहीं आया।"
+ },
+ "25c052e6a87c": {
+  "en": "Save this as <code>tools/orders.py</code>. It reads the file from your Downloads folder, so the export itself never enters the project:",
+  "t": "इसे <code>tools/orders.py</code> नाम से सहेजें। यह फ़ाइल को आपके Downloads फ़ोल्डर से पढ़ती है, इसलिए खुद एक्सपोर्ट कभी प्रोजेक्ट में नहीं आता:"
+ },
+ "2734c2f9474a": {
+  "en": "<strong>It checks names, not values.</strong> An email address inside a field called <code>month</code> would pass. Look at the file before you commit it.",
+  "t": "<strong>यह नाम जाँचती है, मान नहीं।</strong> <code>month</code> नाम के फ़ील्ड के अंदर रखा ईमेल पता पास हो जाएगा। कमिट करने से पहले फ़ाइल देख लें।"
+ },
+ "387ad17a510a": {
+  "en": "<strong>Round what you keep.</strong> A month says less than a day, and a region says less than a street.",
+  "t": "<strong>जो रखते हैं उसे मोटा कर दें।</strong> महीना दिन से कम बताता है, और इलाका गली से कम।"
+ },
+ "3b9a23d47029": {
+  "en": "Write down what each export keeps and what it never keeps, and let the build check it.",
+  "t": "लिख लें कि हर एक्सपोर्ट क्या रखता है और क्या कभी नहीं रखता, और इसे बिल्ड से जँचवाएँ।"
+ },
+ "3d0e8d847400": {
+  "en": "<strong>The numbers are only as fresh as your last run.</strong> That suits a chart of months. It doesn’t suit stock levels.",
+  "t": "<strong>आँकड़े उतने ही ताज़ा हैं जितना आपका आखिरी रन।</strong> महीनों के चार्ट के लिए यह ठीक है। स्टॉक की मात्रा के लिए नहीं।"
+ },
+ "4099c9486534": {
+  "en": "When You Want the Numbers but Not the Private Data: Building Safe Exports · Blog",
+  "t": "जब आपको आँकड़े चाहिए पर निजी डेटा नहीं: सुरक्षित एक्सपोर्ट बनाना · ब्लॉग"
+ },
+ "447d13d03d62": {
+  "en": "The date is part of the file, so the page can say how old the numbers are.",
+  "t": "तारीख फ़ाइल का हिस्सा है, इसलिए पेज बता सकता है कि आँकड़े कितने पुराने हैं।"
+ },
+ "460e9b14e8f6": {
+  "en": "Before any code, save this as <code>data/exports.json</code>:",
+  "t": "कोई भी कोड लिखने से पहले इसे <code>data/exports.json</code> नाम से सहेजें:"
+ },
+ "47e7dc122578": {
+  "en": "<strong>Name an owner and a schedule.</strong> An export that nobody runs turns into an old number that looks new.",
+  "t": "<strong>एक ज़िम्मेदार व्यक्ति और एक शेड्यूल तय करें।</strong> जिस एक्सपोर्ट को कोई नहीं चलाता, वह ऐसा पुराना आँकड़ा बन जाता है जो नया दिखता है।"
+ },
+ "4963b4448d8d": {
+  "en": "Run the same command on your own computer before you commit. The build only sees a file after it was pushed, and in a public repository that is already too late.",
+  "t": "कमिट करने से पहले वही कमांड अपने कंप्यूटर पर चलाएँ। बिल्ड फ़ाइल को पुश होने के बाद ही देखता है, और सार्वजनिक रिपॉज़िटरी में तब तक देर हो चुकी होती है।"
+ },
+ "4e520bd9432b": {
+  "en": "The safest private data is the data that never entered the project. Decide what you keep before you write the script, and let the build hold you to it.",
+  "t": "सबसे सुरक्षित निजी डेटा वह है जो प्रोजेक्ट में कभी आया ही नहीं। स्क्रिप्ट लिखने से पहले तय करें कि क्या रखेंगे, और बिल्ड को आपसे वह वादा निभवाने दें।"
+ },
+ "5c55f9651708": {
+  "en": "<strong>It isn’t legal advice.</strong> If you handle customer data, ask someone who knows the rules that apply to you.",
+  "t": "<strong>यह कानूनी सलाह नहीं है।</strong> अगर आप ग्राहकों का डेटा सँभालते हैं, तो किसी ऐसे व्यक्ति से पूछें जो आप पर लागू होने वाले नियम जानता हो।"
+ },
+ "7b9983ac9edb": {
+  "en": "<code>keeps</code> is for the check in Step 3. <code>never</code> is for people. When you ask an AI assistant to change the script, it reads this file too, and the limits are already written down.",
+  "t": "<code>keeps</code> चरण 3 की जाँच के लिए है। <code>never</code> लोगों के लिए है। जब आप AI सहायक से स्क्रिप्ट बदलने को कहते हैं, तो वह भी यह फ़ाइल पढ़ता है, और सीमाएँ पहले से लिखी हुई हैं।"
+ },
+ "7bac2e0316b9": {
+  "en": "Now suppose somebody asks an assistant to “add the customers to the monthly data”. The script changes, the page works, and the check says no:",
+  "t": "अब मान लें कि कोई सहायक से कहता है “मासिक डेटा में ग्राहक जोड़ दो”। स्क्रिप्ट बदल जाती है, पेज चलता है, और जाँच मना कर देती है:"
+ },
+ "7e9e0a411961": {
+  "en": "You want a chart of your busiest months on the website. The shop system has an Export button, and the file it gives you has every order, with the customer’s name, email and city. The chart needs two numbers for each month. The quickest way to build it is to put the whole file next to the page, and that is how private data ends up in a public repository.",
+  "t": "आप वेबसाइट पर अपने सबसे व्यस्त महीनों का चार्ट चाहते हैं। दुकान के सिस्टम में Export बटन है, और उससे मिली फ़ाइल में हर ऑर्डर है, ग्राहक के नाम, ईमेल और शहर के साथ। चार्ट को हर महीने की दो संख्याएँ चाहिए। उसे बनाने का सबसे तेज़ तरीका है पूरी फ़ाइल को पेज के बगल में रख देना, और निजी डेटा ऐसे ही सार्वजनिक रिपॉज़िटरी में पहुँचता है।"
+ },
+ "87fd092b0574": {
+  "en": "Add the usual file names to <code>.gitignore</code>, in case somebody saves the export in the wrong folder:",
+  "t": "आम फ़ाइल नाम <code>.gitignore</code> में जोड़ें, ताकि कोई एक्सपोर्ट को गलत फ़ोल्डर में सहेज दे तो भी बचाव रहे:"
+ },
+ "897f28ead893": {
+  "en": "With five sample orders, it prints <code>5 orders in 2 months</code> and writes this:",
+  "t": "पाँच नमूना ऑर्डर के साथ यह <code>5 orders in 2 months</code> छापती है और यह लिखती है:"
+ },
+ "9347eb3773c3": {
+  "en": "Step 1: Write the promise first",
+  "t": "चरण 1: पहले वादा लिखें"
+ },
+ "972eff8059ec": {
+  "en": "Step 5: Keep the export out by name",
+  "t": "चरण 5: एक्सपोर्ट को नाम से बाहर रखें"
+ },
+ "abeebd940dbb": {
+  "en": "<strong>Option A: Call the service from the page.</strong> The numbers are always fresh. The page also needs a key, and anything a page can read, a visitor can read too. The chart breaks whenever the service is down.",
+  "t": "<strong>विकल्प A: सेवा को सीधे पेज से कॉल करें।</strong> आँकड़े हमेशा ताज़ा रहते हैं। पर पेज को एक कुंजी भी चाहिए, और जो पेज पढ़ सकता है वह विज़िटर भी पढ़ सकता है। सेवा बंद होते ही चार्ट टूट जाता है।"
+ },
+ "ac075003cbc1": {
+  "en": "Step 4: Run it before each commit and in the build",
+  "t": "चरण 4: इसे हर कमिट से पहले और बिल्ड में चलाएँ"
+ },
+ "af801f15bfae": {
+  "en": "Step 2: Reduce the export",
+  "t": "चरण 2: एक्सपोर्ट को छोटा करें"
+ },
+ "b9092e13a0e8": {
+  "en": "You can still decide to allow it. You would have to add <code>customers</code> to the list, in a change that somebody reads.",
+  "t": "आप अब भी इसकी अनुमति देने का फ़ैसला कर सकते हैं। आपको सूची में <code>customers</code> जोड़ना होगा, ऐसे बदलाव में जिसे कोई पढ़ता है।"
+ },
+ "cda62e4f5df6": {
+  "en": "It builds new rows from the totals. It does not copy a row and delete columns, because then a column that the shop adds next year would be published on its own.",
+  "t": "यह कुल योगों से नई पंक्तियाँ बनाती है। यह पंक्ति कॉपी करके कॉलम नहीं मिटाती, क्योंकि तब अगले साल दुकान का सिस्टम जो कॉलम जोड़ेगा वह अपने आप प्रकाशित हो जाएगा।"
+ },
+ "de0c56839a9e": {
+  "en": "<strong>Show the list on your website.</strong> Mine has a page with a card for each export, built from the same file, so visitors can read what is kept.",
+  "t": "<strong>सूची अपनी वेबसाइट पर दिखाएँ।</strong> मेरी वेबसाइट पर एक पेज है जिसमें हर एक्सपोर्ट का एक कार्ड है, उसी फ़ाइल से बना, ताकि विज़िटर पढ़ सकें कि क्या रखा जाता है।"
+ },
+ "e2079d476db8": {
+  "en": "<strong>Option B: Commit the export and hide the private columns.</strong> The page looks right, and the names are still in the file. Deleting them later doesn’t help much, because Git keeps the old version.",
+  "t": "<strong>विकल्प B: एक्सपोर्ट कमिट करें और निजी कॉलम छिपा दें।</strong> पेज सही दिखता है, और नाम अब भी फ़ाइल में हैं। उन्हें बाद में मिटाने से खास मदद नहीं मिलती, क्योंकि Git पुराना वर्शन रखता है।"
+ },
+ "ec9531d30962": {
+  "en": "If you want numbers from your business systems on a page without the risk, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can set it up with you.",
+  "t": "अगर आप अपने कारोबारी सिस्टम के आँकड़े बिना जोखिम के किसी पेज पर चाहते हैं, तो <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> इसे आपके साथ सेट अप कर सकता है।"
+ },
+ "f36c2cddf88c": {
+  "en": "My personal website uses Option C for <a href=\"https://github.com/Deovandski/Deovandski/blob/main/DATA-PULLS.md\">nine exports</a>, including Steam, GitHub and Google. Each one is listed in a single file that says what the script keeps and what it never keeps. For Steam, it keeps the name of each game and the minutes played, and never the key.",
+  "t": "मेरी निजी वेबसाइट <a href=\"https://github.com/Deovandski/Deovandski/blob/main/DATA-PULLS.md\">नौ एक्सपोर्ट</a> के लिए विकल्प C इस्तेमाल करती है, जिनमें Steam, GitHub और Google शामिल हैं। हर एक का नाम एक ही फ़ाइल में है, जो बताती है कि स्क्रिप्ट क्या रखती है और क्या कभी नहीं रखती। Steam के लिए वह हर गेम का नाम और खेले गए मिनट रखती है, और कुंजी कभी नहीं।"
+ },
+ "f6d3cdc93892": {
+  "en": "Save this as <code>tools/check_exports.py</code>:",
+  "t": "इसे <code>tools/check_exports.py</code> नाम से सहेजें:"
+ },
+ "fa17d056426a": {
+  "en": "<strong>Small numbers can still point to a person.</strong> If a month has one order, its total is what that customer paid. Leave out groups that are too small, or join them together.",
+  "t": "<strong>छोटी संख्याएँ फिर भी किसी व्यक्ति की ओर इशारा कर सकती हैं।</strong> अगर किसी महीने में एक ही ऑर्डर है, तो उसका कुल योग वही है जो उस ग्राहक ने चुकाया। बहुत छोटे समूहों को छोड़ दें, या उन्हें आपस में मिला दें।"
+ }
+}

@@ -1,0 +1,130 @@
+{
+ "0877e8c7c422": {
+  "en": "Option C: The model runs in the browser",
+  "t": "옵션 C: 모델을 브라우저에서 실행한다"
+ },
+ "111cdabdad3e": {
+  "en": "<a href=\"https://github.com/mlc-ai/web-llm\">WebLLM</a> is an open source library that runs language models inside a web page. It uses WebGPU, which lets a page use the computer’s graphics card, and which is <a href=\"https://web.dev/blog/webgpu-supported-major-browsers\">now supported in the major browsers</a>. You publish ordinary files. Each visitor’s computer downloads the model once and does the work itself.",
+  "t": "<a href=\"https://github.com/mlc-ai/web-llm\">WebLLM</a>은 웹 페이지 안에서 언어 모델을 실행하는 오픈 소스 라이브러리입니다. 페이지가 컴퓨터의 그래픽 카드를 쓸 수 있게 해 주는 WebGPU를 이용하며, WebGPU는 <a href=\"https://web.dev/blog/webgpu-supported-major-browsers\">이제 주요 브라우저에서 지원됩니다</a>. 게시하는 것은 평범한 파일입니다. 방문자의 컴퓨터가 모델을 한 번 내려받고 일은 스스로 합니다."
+ },
+ "14659ff754e1": {
+  "en": "<strong>Prove it.</strong> Open the browser’s developer tools, choose the Network tab, and summarize a note. After the model has loaded, you should see no request that carries your text.",
+  "t": "<strong>증명하세요.</strong> 브라우저의 개발자 도구를 열고 네트워크 탭을 선택한 다음 메모를 요약해 보세요. 모델을 불러온 뒤에는 내 글을 실어 나르는 요청이 하나도 보이지 않아야 합니다."
+ },
+ "167bdde9a57f": {
+  "en": "<strong>Offer a smaller model.</strong> WebLLM includes many. Let people with weaker computers choose one.",
+  "t": "<strong>더 작은 모델도 제공하세요.</strong> WebLLM에는 많은 모델이 있습니다. 성능이 낮은 컴퓨터를 쓰는 사람이 작은 모델을 고를 수 있게 하세요."
+ },
+ "250bf1fbdad8": {
+  "en": "I should be clear about what was tested. That message comes from a real run in a browser without WebGPU. The rest of this short page was tested with a stand-in for the model, because the test machine had no graphics card. SoundAlike uses the same library, worker and model. Try the page on your own hardware before you build on it.",
+  "t": "무엇을 테스트했는지 분명히 해 두겠습니다. 위 메시지는 WebGPU가 없는 브라우저에서 실제로 실행해 얻은 것입니다. 테스트한 컴퓨터에 그래픽 카드가 없었기 때문에, 이 짧은 페이지의 나머지는 모델 대역으로 테스트했습니다. SoundAlike는 같은 라이브러리, 워커, 모델을 씁니다. 이것을 바탕으로 무언가를 만들기 전에 직접 가진 하드웨어에서 페이지를 시험해 보세요."
+ },
+ "3528378e1389": {
+  "en": "Two details are deliberate. The page checks the graphics card before it offers the button, so nobody downloads gigabytes for nothing. Nothing large is downloaded until the visitor asks for it.",
+  "t": "두 가지는 의도한 것입니다. 페이지는 버튼을 내놓기 전에 그래픽 카드를 확인하므로, 헛되이 몇 기가바이트를 내려받는 사람이 없습니다. 그리고 방문자가 요청하기 전에는 큰 파일을 전혀 내려받지 않습니다."
+ },
+ "37c83439501d": {
+  "en": "You need Node.js. In an empty folder:",
+  "t": "Node.js가 필요합니다. 빈 폴더에서 실행하세요."
+ },
+ "3baadc2862bc": {
+  "en": "For most tasks, a cloud model under a good contract is still the easier choice. When the text can’t leave, you no longer have to choose between buying a server and giving up. For short summaries and rewrites, the computer on the desk may be enough.",
+  "t": "대부분의 작업에는 좋은 계약을 맺은 클라우드 모델이 여전히 더 쉬운 선택입니다. 하지만 글이 밖으로 나갈 수 없을 때, 이제는 서버를 사는 것과 포기하는 것 중에서 고르지 않아도 됩니다. 짧은 요약과 고쳐 쓰기라면 책상 위의 컴퓨터로 충분할 수 있습니다."
+ },
+ "3d9f3cadddb4": {
+  "en": "<strong>The rest of the page counts too.</strong> Analytics, chat widgets and browser extensions may be able to read what is typed. Keep them off this page.",
+  "t": "<strong>페이지의 나머지도 중요합니다.</strong> 분석 도구, 채팅 위젯, 브라우저 확장 프로그램은 입력한 내용을 읽을 수 있을지 모릅니다. 이 페이지에는 두지 마세요."
+ },
+ "3eec8094943b": {
+  "en": "A worker runs apart from the page, so typing and scrolling stay smooth while the model thinks. Save this as <code>worker.js</code>:",
+  "t": "워커는 페이지와 따로 실행되므로, 모델이 생각하는 동안에도 입력과 스크롤이 매끄럽습니다. <code>worker.js</code>로 저장하세요."
+ },
+ "42bbfb524817": {
+  "en": "Keeping the text on the computer removes one risk. Whether it meets your contract or the law is still a question for the person who handles those.",
+  "t": "글을 컴퓨터에 두면 위험 하나가 사라집니다. 그것이 계약이나 법을 충족하는지는 여전히 그런 일을 담당하는 사람이 답할 문제입니다."
+ },
+ "46a0c2ff2581": {
+  "en": "<strong>The first use is slow.</strong> The browser has to download a few gigabytes. After that, the model is kept in the browser’s storage.",
+  "t": "<strong>처음 쓸 때는 느립니다.</strong> 브라우저가 몇 기가바이트를 내려받아야 합니다. 그 뒤로는 모델이 브라우저 저장소에 보관됩니다."
+ },
+ "5b635bdfae43": {
+  "en": "Step 5: Run it",
+  "t": "5단계: 실행하기"
+ },
+ "7910a9ed24ad": {
+  "en": "This article shows how to run the model inside the web browser, on the computer that already has the text open. I used this approach in <a href=\"https://deovandski.github.io/HusbandOutWorld-SoundAlike/tech-specs/\">SoundAlike</a>, a free page that rewrites text in the voice of characters from my light novels. It has no server that could see what a visitor types.",
+  "t": "이 글에서는 글이 이미 열려 있는 그 컴퓨터의 웹 브라우저 안에서 모델을 실행하는 방법을 소개합니다. 저는 이 방식을 <a href=\"https://deovandski.github.io/HusbandOutWorld-SoundAlike/tech-specs/\">SoundAlike</a>에 썼습니다. 글을 제 라이트 노벨 등장인물의 말투로 고쳐 쓰는 무료 페이지입니다. 방문자가 입력한 것을 볼 수 있는 서버가 아예 없습니다."
+ },
+ "81899b4f574b": {
+  "en": "Step 3: Put the model in a worker",
+  "t": "3단계: 모델을 워커에 넣기"
+ },
+ "840de5444fa4": {
+  "en": "<strong>Lock the page down.</strong> A Content Security Policy lists the addresses that a page may contact, and the browser blocks the rest.",
+  "t": "<strong>페이지를 잠그세요.</strong> Content Security Policy는 페이지가 연결해도 되는 주소를 나열하고, 나머지는 브라우저가 차단합니다."
+ },
+ "89fae675c8bb": {
+  "en": "Save this as <code>index.html</code>:",
+  "t": "<code>index.html</code>로 저장하세요."
+ },
+ "8ed7ae68792c": {
+  "en": "The model comes to the text, so the text never has to go anywhere.",
+  "t": "모델이 글이 있는 곳으로 오므로, 글은 어디로도 갈 필요가 없습니다."
+ },
+ "943a47951e15": {
+  "en": "Save this as <code>main.js</code>:",
+  "t": "<code>main.js</code>로 저장하세요."
+ },
+ "a3c7d53333ff": {
+  "en": "<strong>It needs a decent graphics card.</strong> WebLLM lists this model at about 3.9 GB of graphics memory. A larger one that SoundAlike offers needs about 6.4 GB. Many office laptops and most phones will struggle.",
+  "t": "<strong>쓸 만한 그래픽 카드가 필요합니다.</strong> WebLLM은 이 모델에 그래픽 메모리가 약 3.9 GB 필요하다고 표시합니다. SoundAlike가 제공하는 더 큰 모델에는 약 6.4 GB가 필요합니다. 많은 사무용 노트북과 대부분의 휴대폰에는 버겁습니다."
+ },
+ "a67ea264b504": {
+  "en": "If you have text that can’t be sent out and a task that AI could help with, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you decide which of these three options fits.",
+  "t": "밖으로 보낼 수 없는 글과 AI가 도울 만한 작업이 있다면, 이 세 옵션 중 무엇이 맞는지 정하도록 <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a>가 도와드릴 수 있습니다."
+ },
+ "b28cd88ff865": {
+  "en": "Step 1: Set up the project",
+  "t": "1단계: 프로젝트 설정하기"
+ },
+ "bb97522cf5e3": {
+  "en": "Open the address it prints. On a computer that can’t run the model, the page says so and stops there:",
+  "t": "출력된 주소를 여세요. 모델을 실행할 수 없는 컴퓨터에서는 페이지가 그렇게 알리고 거기서 멈춥니다."
+ },
+ "bd8d7f4a082f": {
+  "en": "<strong>Small models make mistakes.</strong> Check the answers, as in <a href=\"../check-ai-answers-before-anyone-sees-them/\">checking AI answers before anyone sees them</a>.",
+  "t": "<strong>작은 모델은 실수를 합니다.</strong> <a href=\"../check-ai-answers-before-anyone-sees-them/\">누가 보기 전에 AI 답변 검사하기</a>에서처럼 답을 검사하세요."
+ },
+ "bdad8a7dab17": {
+  "en": "Step 2: Create the page",
+  "t": "2단계: 페이지 만들기"
+ },
+ "bec36d65adcf": {
+  "en": "Step 4: Check the computer first, then load",
+  "t": "4단계: 컴퓨터부터 확인한 다음 불러오기"
+ },
+ "bef5a167ba33": {
+  "en": "<strong>Downloads are still visible.</strong> The model files come from Hugging Face and GitHub, so those companies see the computer’s internet address. They do not see the text. You can host the files yourself if that matters.",
+  "t": "<strong>다운로드는 여전히 보입니다.</strong> 모델 파일은 Hugging Face와 GitHub에서 오므로, 그 회사들은 컴퓨터의 인터넷 주소를 보게 됩니다. 글은 보지 못합니다. 그것이 문제라면 파일을 직접 호스팅할 수 있습니다."
+ },
+ "c7f524d0d355": {
+  "en": "<strong>Option A: A cloud service under contract.</strong> Business plans often come with promises about storage and training. This gives you the best models and the least work. If your contract allows it, start here.",
+  "t": "<strong>옵션 A: 계약을 맺고 쓰는 클라우드 서비스.</strong> 기업용 요금제에는 저장과 학습에 관한 약속이 따라오는 경우가 많습니다. 가장 좋은 모델을 가장 적은 수고로 쓸 수 있습니다. 계약이 허용한다면 여기서 시작하세요."
+ },
+ "d75dfc8b0980": {
+  "en": "When Customer Text Can't Leave the Building: Running an LLM in the Browser · Blog",
+  "t": "고객의 글이 건물 밖으로 나가면 안 될 때: 브라우저에서 LLM 실행하기 · 블로그"
+ },
+ "e540f465a8c3": {
+  "en": "What to know before you rely on it",
+  "t": "믿고 쓰기 전에 알아 둘 것"
+ },
+ "ea333bdb5681": {
+  "en": "Your team wants AI to summarize customer notes. The notes hold names, addresses and complaints. Your contract says that they may not be sent to another company, and every AI service you look at is another company.",
+  "t": "팀에서 AI로 고객 메모를 요약하고 싶어 합니다. 메모에는 이름, 주소, 불만이 담겨 있습니다. 계약서에는 다른 회사로 보내면 안 된다고 되어 있는데, 살펴보는 AI 서비스마다 전부 다른 회사입니다."
+ },
+ "ed6a18d3cd97": {
+  "en": "<strong>Option B: A model on your own server.</strong> The text stays in your network. You also have to buy a graphics card, run the server, keep it secure and share it between everyone who needs it.",
+  "t": "<strong>옵션 B: 내 서버에 둔 모델.</strong> 글이 내 네트워크에 머뭅니다. 대신 그래픽 카드를 사고, 서버를 운영하고, 안전하게 지키고, 필요한 모든 사람이 나눠 쓰게 해야 합니다."
+ }
+}

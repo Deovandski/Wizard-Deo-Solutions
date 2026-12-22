@@ -1,0 +1,122 @@
+{
+ "0fb047c39e61": {
+  "en": "Then check that the tests can fail. Remove the line <code>Kilograms = null;</code> and run them again. <code>Forgets_the_weight_when_the_cable_is_pulled</code> fails, which is the exact bug from the start of this article.",
+  "t": "Lalu periksa bahwa pengujiannya bisa gagal. Hapus baris <code>Kilograms = null;</code> dan jalankan lagi. <code>Forgets_the_weight_when_the_cable_is_pulled</code> gagal, dan itulah persis bug dari awal artikel ini."
+ },
+ "20af34b8ae6f": {
+  "en": "Microsoft also has a ready-made <a href=\"https://learn.microsoft.com/en-us/dotnet/core/extensions/timeprovider-testing\">FakeTimeProvider</a>. For one method, these five lines are enough.",
+  "t": "Microsoft juga punya <a href=\"https://learn.microsoft.com/en-us/dotnet/core/extensions/timeprovider-testing\">FakeTimeProvider</a> yang siap pakai. Untuk satu metode, lima baris ini sudah cukup."
+ },
+ "20e63cb52320": {
+  "en": "<strong>Option A: Test by hand.</strong> You need this at least once with every real device, because only the device knows how it behaves. You won’t repeat ten steps by hand after each change, though.",
+  "t": "<strong>Opsi A: Uji secara manual.</strong> Anda membutuhkannya setidaknya sekali dengan setiap perangkat sungguhan, karena hanya perangkatnya yang tahu bagaimana perilakunya. Namun, Anda tidak akan mengulang sepuluh langkah secara manual setelah setiap perubahan."
+ },
+ "2352ac60c3ce": {
+  "en": "Your app reads the weight from a shipping scale. It works on your desk. In the warehouse somebody pulls the cable, another program grabs the port, or the scale prints an error, and the app shows the last weight as if it were the current one. You can’t rehearse any of that, because the only scale is in the warehouse.",
+  "t": "Aplikasi Anda membaca berat dari timbangan pengiriman. Di meja Anda semuanya berfungsi. Di gudang seseorang mencabut kabelnya, program lain merebut port-nya, atau timbangannya mencetak galat, dan aplikasi menampilkan berat terakhir seolah-olah itu yang sekarang. Anda tidak bisa melatih satu pun dari itu, karena satu-satunya timbangan ada di gudang."
+ },
+ "28d7bdc18118": {
+  "en": "Step 4: Pull the plug",
+  "t": "Langkah 4: Cabut kabelnya"
+ },
+ "2dd08720a0da": {
+  "en": "<strong>Count the messages.</strong> My LED tests also check that a picture the module already shows isn’t sent again, which keeps the cable quiet.",
+  "t": "<strong>Hitung pesannya.</strong> Pengujian LED saya juga memeriksa bahwa gambar yang sudah ditampilkan modul tidak dikirim lagi, sehingga kabelnya tetap tenang."
+ },
+ "2fb84e107bca": {
+  "en": "These tests use xUnit:",
+  "t": "Pengujian ini memakai xUnit:"
+ },
+ "467410a5df6f": {
+  "en": "This article shows how to replace the device with a small stand-in, so that you can test a pulled cable in a few milliseconds.",
+  "t": "Artikel ini menunjukkan cara mengganti perangkatnya dengan pengganti kecil, supaya Anda bisa menguji kabel yang tercabut dalam beberapa milidetik."
+ },
+ "46a6270ef380": {
+  "en": "You don’t need the device to test what your code does when the device misbehaves. You need one small interface, and the patience to write down how things go wrong.",
+  "t": "Anda tidak membutuhkan perangkatnya untuk menguji apa yang dilakukan kode Anda ketika perangkatnya bertingkah. Anda membutuhkan satu antarmuka kecil, dan kesabaran untuk menuliskan bagaimana berbagai hal bisa salah."
+ },
+ "478d7035cb34": {
+  "en": "<strong>It doesn’t cover two things happening at once.</strong> If you poll from one thread and read <code>Kilograms</code> from another, that needs its own design.",
+  "t": "<strong>Cara ini tidak mencakup dua hal yang terjadi bersamaan.</strong> Kalau Anda melakukan polling dari satu thread dan membaca <code>Kilograms</code> dari thread lain, itu membutuhkan rancangannya sendiri."
+ },
+ "4a37f159c451": {
+  "en": "When You Can't Test Without the Hardware: Building a Fake Device in C# · Blog",
+  "t": "Saat Anda Tidak Bisa Menguji Tanpa Perangkat Kerasnya: Membangun Perangkat Tiruan di C# · Blog"
+ },
+ "570b02f9bcea": {
+  "en": "<strong>Record a real session.</strong> Save what the device sent for ten minutes, and play it back through the fake.",
+  "t": "<strong>Rekam sesi sungguhan.</strong> Simpan apa yang dikirim perangkatnya selama sepuluh menit, dan putar kembali lewat tiruannya."
+ },
+ "5aa4ef582ba7": {
+  "en": "The comments are part of the design. They say what a busy port and a silent scale look like, so the fake and the real one behave the same way.",
+  "t": "Komentarnya adalah bagian dari desain. Komentar itu menyebutkan seperti apa port yang sibuk dan timbangan yang diam, sehingga yang tiruan dan yang sebenarnya berperilaku sama."
+ },
+ "5adce6148ce9": {
+  "en": "Step 3: Write the fakes",
+  "t": "Langkah 3: Tulis tiruannya"
+ },
+ "6bd005a9edf3": {
+  "en": "If you have a Windows app that talks to equipment and nobody dares to change it, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help.",
+  "t": "Kalau Anda punya aplikasi Windows yang berbicara dengan peralatan dan tidak ada yang berani mengubahnya, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> dapat membantu."
+ },
+ "6bdf9ff3b537": {
+  "en": "Put as little as possible behind the interface. Save this in <code>Scale.cs</code>:",
+  "t": "Taruh sesedikit mungkin di balik antarmukanya. Simpan ini di <code>Scale.cs</code>:"
+ },
+ "83e17d10f0eb": {
+  "en": "This class needs the <code>System.IO.Ports</code> package. It compiles, but no test touches it, so keep it as thin as this. Everything that makes a decision belongs on the other side of the line.",
+  "t": "Kelas ini membutuhkan paket <code>System.IO.Ports</code>. Kelas ini bisa dikompilasi, tetapi tidak ada pengujian yang menyentuhnya, jadi jaga agar tetap setipis ini. Semua yang membuat keputusan harus berada di sisi lain garis itu."
+ },
+ "8e1760fca12f": {
+  "en": "Put a small interface between your code and the cable, and pull the plug in a test.",
+  "t": "Pasang antarmuka kecil di antara kode Anda dan kabelnya, dan cabut kabelnya di dalam pengujian."
+ },
+ "9e001a753523": {
+  "en": "<strong>Option C: A fake behind an interface.</strong> Your code talks to an interface with three methods. In the app, that is the serial port. In a test, it is a class that does what you tell it to.",
+  "t": "<strong>Opsi C: Tiruan di balik antarmuka.</strong> Kode Anda berbicara dengan antarmuka yang punya tiga metode. Di aplikasi, itu port serialnya. Di pengujian, itu kelas yang melakukan apa yang Anda perintahkan."
+ },
+ "a430ccdfa54b": {
+  "en": "With tests for a normal reading, a silent scale and a line like <code>ERR 04</code> as well, the result is:",
+  "t": "Dengan pengujian untuk pembacaan normal, timbangan yang diam, dan juga baris seperti <code>ERR 04</code>, hasilnya:"
+ },
+ "b19189481893": {
+  "en": "<strong>Start each bug with a test.</strong> When the warehouse reports something new, teach it to the fake first and watch the test fail.",
+  "t": "<strong>Mulai setiap bug dengan sebuah pengujian.</strong> Ketika gudang melaporkan sesuatu yang baru, ajarkan dulu kepada tiruannya dan lihat pengujiannya gagal."
+ },
+ "b1bb76002766": {
+  "en": "<strong>Option B: A virtual serial port.</strong> A program creates two ports that are connected to each other, and a second program plays the device. It tests everything, including the port itself. It is also one more thing to install on every computer, and pulling a cable in the middle of a message is hard to arrange.",
+  "t": "<strong>Opsi B: Port serial virtual.</strong> Sebuah program membuat dua port yang saling terhubung, dan program kedua berperan sebagai perangkatnya. Cara ini menguji semuanya, termasuk port-nya sendiri. Ini juga satu hal lagi yang harus diinstal di setiap komputer, dan mencabut kabel di tengah sebuah pesan sulit diatur."
+ },
+ "b36b0b84f321": {
+  "en": "<strong>It doesn’t test the port.</strong> The speed, the cable and the driver need Option A, on the real device. The code above has not been connected to a scale.",
+  "t": "<strong>Cara ini tidak menguji port-nya.</strong> Kecepatan, kabel, dan driver-nya membutuhkan Opsi A, pada perangkat yang sebenarnya. Kode di atas belum pernah dihubungkan ke timbangan."
+ },
+ "b876c2b77e3e": {
+  "en": "Step 5: Connect the real port",
+  "t": "Langkah 5: Hubungkan port yang sebenarnya"
+ },
+ "bb3d068d1525": {
+  "en": "Step 1: Draw the line",
+  "t": "Langkah 1: Tarik garisnya"
+ },
+ "bcac461b789e": {
+  "en": "<strong>A fake only knows what you taught it.</strong> If the real scale sends grams, every test still passes. Write down a few real answers from the device and use those in your tests.",
+  "t": "<strong>Tiruan hanya tahu apa yang Anda ajarkan.</strong> Kalau timbangan yang sebenarnya mengirim gram, setiap pengujian tetap lulus. Catat beberapa jawaban nyata dari perangkatnya dan pakai di pengujian Anda."
+ },
+ "c74ea108b5e2": {
+  "en": "I used Option C for <a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager\">LED Matrix Manager</a>, a Windows app that draws on the LED modules of a Framework laptop. The modules are real hardware on a USB serial port. <a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager/blob/main/tests/LedMatrix.Core.Tests/MatrixDeviceTests.cs\">Its tests</a> need none of it: 118 of them finish in under a second, even on a Linux machine with no such laptop near it. They cover a port that another app is using, a cable that comes out, and a module that must hear from the app before it falls asleep.",
+  "t": "Saya memakai Opsi C untuk <a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager\">LED Matrix Manager</a>, aplikasi Windows yang menggambar di modul LED laptop Framework. Modulnya adalah perangkat keras sungguhan di port serial USB. <a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager/blob/main/tests/LedMatrix.Core.Tests/MatrixDeviceTests.cs\">Pengujiannya</a> tidak membutuhkan satu pun: 118 pengujian selesai dalam waktu kurang dari satu detik, bahkan di mesin Linux tanpa laptop seperti itu di dekatnya. Pengujian itu mencakup port yang sedang dipakai aplikasi lain, kabel yang terlepas, dan modul yang harus menerima kabar dari aplikasi sebelum tertidur."
+ },
+ "cf80625363a8": {
+  "en": "Step 2: Write the part that thinks",
+  "t": "Langkah 2: Tulis bagian yang berpikir"
+ },
+ "d0189f1a79fe": {
+  "en": "It matters even more with an AI assistant. The assistant can’t hold a cable, so without a fake it can only tell you that the code looks right.",
+  "t": "Ini bahkan lebih penting dengan asisten AI. Asisten tidak bisa memegang kabel, jadi tanpa tiruan, asisten hanya bisa memberi tahu Anda bahwa kodenya terlihat benar."
+ },
+ "d667c9e6feed": {
+  "en": "The project needs <code>System.Globalization</code> among its usings. <code>TimeProvider</code> is part of .NET 8 and later. The class asks it for the time instead of reading the clock directly, and that is what lets a test skip five seconds.",
+  "t": "Proyeknya membutuhkan <code>System.Globalization</code> di antara using-nya. <code>TimeProvider</code> adalah bagian dari .NET 8 dan yang lebih baru. Kelas ini menanyakan waktu kepadanya alih-alih membaca jam secara langsung, dan itulah yang memungkinkan sebuah pengujian melompati lima detik."
+ }
+}

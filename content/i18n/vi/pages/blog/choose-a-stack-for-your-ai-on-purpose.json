@@ -1,0 +1,138 @@
+{
+ "070a88bc3327": {
+  "en": "When the AI Picks Your Stack for You: Choosing Astro and TypeScript on Purpose",
+  "t": "Khi AI chọn stack thay bạn: Chọn Astro và TypeScript một cách có chủ đích"
+ },
+ "0b58a16b453d": {
+  "en": "If an AI has already made these choices for you, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can tell you which ones are fine and which will cost you later.",
+  "t": "Nếu AI đã đưa ra những lựa chọn này thay bạn, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> có thể cho bạn biết lựa chọn nào ổn và lựa chọn nào về sau sẽ khiến bạn trả giá."
+ },
+ "1410ff785aaa": {
+  "en": "You ask an AI to build a website. It starts typing, and twenty minutes later you have one. You did not choose the language, the framework or the way it is built. The AI did, and it never mentioned that there was a choice.",
+  "t": "Bạn nhờ AI xây dựng một trang web. Nó bắt đầu gõ, và hai mươi phút sau bạn có một trang. Bạn không chọn ngôn ngữ, framework hay cách nó được build. AI đã chọn, và nó không hề nhắc rằng có một lựa chọn ở đó."
+ },
+ "18fd70a63a41": {
+  "en": "How it happens",
+  "t": "Chuyện xảy ra thế nào"
+ },
+ "1a044acbdcce": {
+  "en": "This website uses the same template. Every blog post must have a title, a description, a date and a known topic. When I left out the description and used a topic that does not exist, the check stopped with this:",
+  "t": "Trang web này dùng cùng mẫu đó. Mỗi bài blog phải có tiêu đề, mô tả, ngày và một chủ đề đã biết. Khi tôi bỏ phần mô tả và dùng một chủ đề không tồn tại, phép kiểm tra đã dừng lại với thông báo này:"
+ },
+ "3558b5238e19": {
+  "en": "<strong>Point your rules file at it.</strong> One line in <code>CLAUDE.md</code>, such as “read this before proposing a different stack”, saves you from the same argument next month.",
+  "t": "<strong>Trỏ tệp quy tắc của bạn đến nó.</strong> Một dòng trong <code>CLAUDE.md</code>, chẳng hạn “đọc tài liệu này trước khi đề xuất một stack khác”, giúp bạn tránh đúng cuộc tranh luận đó vào tháng sau."
+ },
+ "4652f7310670": {
+  "en": "<strong>Ask for the case against.</strong> Have the AI argue for the option you rejected. If the argument is good, you have learned something cheaply.",
+  "t": "<strong>Hỏi về lập luận phản đối.</strong> Hãy để AI biện hộ cho phương án bạn đã loại. Nếu lập luận tốt, bạn đã học được một điều với giá rẻ."
+ },
+ "50895db21f20": {
+  "en": "<strong>Try before you commit.</strong> For a large choice, build one real page both ways.",
+  "t": "<strong>Thử trước khi cam kết.</strong> Với một lựa chọn lớn, hãy xây dựng một trang thật theo cả hai cách."
+ },
+ "50fd97c8e2c3": {
+  "en": "Two or three are enough. Be specific about who maintains it, how large it may get, and what it may cost each month. If you start with the options, you will end up defending a favourite.",
+  "t": "Hai hoặc ba mục tiêu là đủ. Hãy cụ thể về việc ai bảo trì nó, nó có thể lớn đến đâu, và mỗi tháng nó được phép tốn bao nhiêu. Nếu bạn bắt đầu bằng các phương án, cuối cùng bạn sẽ chỉ bảo vệ phương án mình ưa thích."
+ },
+ "56a68dd6a5e3": {
+  "en": "Put it in the repository, where your AI will read it:",
+  "t": "Đặt nó trong repository, nơi AI của bạn sẽ đọc:"
+ },
+ "5c2cdb08c4b8": {
+  "en": "With those goals written down, Astro and TypeScript won, and the AI agreed. Someone with other goals could look at the same list and rightly choose plain HTML. One of my older sites is a finished single page, and it stays that way.",
+  "t": "Khi các mục tiêu đó được viết ra, Astro và TypeScript thắng, và AI đồng ý. Người có mục tiêu khác có thể nhìn vào cùng danh sách đó và chọn HTML thuần một cách đúng đắn. Một trong các trang cũ của tôi là một trang đơn đã hoàn thiện, và nó sẽ giữ nguyên như vậy."
+ },
+ "5f783e72c662": {
+  "en": "I asked why it had not used Astro or TypeScript, since my personal site already ran on Astro. That one question changed the project.",
+  "t": "Tôi hỏi vì sao nó không dùng Astro hay TypeScript, vì trang cá nhân của tôi vốn đã chạy trên Astro. Một câu hỏi đó đã thay đổi dự án."
+ },
+ "65ff71514ace": {
+  "en": "Step 3: Write the decision down",
+  "t": "Bước 3: Viết quyết định ra"
+ },
+ "6fbb7729fb0f": {
+  "en": "How one question turned a default into a decision, and how to write yours down.",
+  "t": "Một câu hỏi đã biến một mặc định thành một quyết định ra sao, và cách ghi lại quyết định của bạn."
+ },
+ "73d51968c612": {
+  "en": "Pay the most attention to the last column. A colour library is easy to replace. A database is not.",
+  "t": "Hãy chú ý nhiều nhất đến cột cuối. Thư viện màu thì dễ thay. Cơ sở dữ liệu thì không."
+ },
+ "76f104350de3": {
+  "en": "<strong>Option B: Plain JavaScript with type checks in comments.</strong> This was the AI’s first recommendation. Your editor catches more mistakes and there is still no build step. The copied header stays.",
+  "t": "<strong>Phương án B: JavaScript thuần với kiểm tra kiểu trong chú thích.</strong> Đây là khuyến nghị đầu tiên của AI. Trình soạn thảo của bạn bắt được nhiều lỗi hơn và vẫn không có bước build. Phần đầu trang bị sao chép thì vẫn còn đó."
+ },
+ "7cf04682e60a": {
+  "en": "When the AI Picks Your Stack for You: Choosing Astro and TypeScript on Purpose · Blog",
+  "t": "Khi AI chọn stack thay bạn: Chọn Astro và TypeScript một cách có chủ đích · Blog"
+ },
+ "8d280fba4135": {
+  "en": "I wanted one template for all my websites. Claude built the first version in plain HTML and JavaScript. It worked. It was also a default, copied from an earlier project of mine, and nobody had chosen it.",
+  "t": "Tôi muốn có một mẫu cho tất cả các trang web của mình. Claude làm phiên bản đầu tiên bằng HTML và JavaScript thuần. Nó chạy được. Nó cũng là một mặc định, chép từ một dự án trước đó của tôi, và chưa ai từng chọn nó."
+ },
+ "90c2e2675651": {
+  "en": "Before you add features to something an AI built, ask it this:",
+  "t": "Trước khi thêm tính năng vào một thứ do AI xây dựng, hãy hỏi nó câu này:"
+ },
+ "98578bce0050": {
+  "en": "Step 2: Write your goals before the options",
+  "t": "Bước 2: Viết mục tiêu trước các phương án"
+ },
+ "9ce459afe408": {
+  "en": "The last two sections are the ones people skip. “What we gave up” shows that the cost was understood. “When to revisit” tells the next person which change in the facts should reopen the question. Mine lists three, one of which is most of my projects turning out to need logins and live data. You can read <a href=\"https://github.com/Deovandski/Deovandski-repo-template/blob/main/docs/ARCHITECTURE.md\">the whole document</a>.",
+  "t": "Hai phần cuối là những phần mọi người hay bỏ qua. “What we gave up” cho thấy cái giá đã được hiểu rõ. “When to revisit” cho người tiếp theo biết thay đổi nào trong thực tế nên mở lại câu hỏi. Bản của tôi liệt kê ba điều, một trong số đó là khi hầu hết dự án của tôi hóa ra cần đăng nhập và dữ liệu trực tiếp. Bạn có thể đọc <a href=\"https://github.com/Deovandski/Deovandski-repo-template/blob/main/docs/ARCHITECTURE.md\">toàn bộ tài liệu</a>."
+ },
+ "bac331a1e014": {
+  "en": "The list of pros and cons did not settle it. Two goals did, and only I could supply them:",
+  "t": "Danh sách ưu và nhược điểm không giải quyết được vấn đề. Hai mục tiêu mới làm được, và chỉ tôi mới đưa ra được chúng:"
+ },
+ "bcac4d30fe3b": {
+  "en": "<strong>One template has to fit small and large sites.</strong> A site should be able to grow from one page to a hundred without moving to something else.",
+  "t": "<strong>Một mẫu phải hợp với cả trang nhỏ lẫn trang lớn.</strong> Một trang web phải có thể lớn từ một trang lên một trăm trang mà không phải chuyển sang thứ khác."
+ },
+ "bef68e3926dc": {
+  "en": "<strong>Option C: Astro and TypeScript.</strong> The header is written once. Pages are files, content is a folder of Markdown, and mistakes are caught before anything goes live. In return you get a build step, more packages to keep up to date, and more structure than a one-page site needs.",
+  "t": "<strong>Phương án C: Astro và TypeScript.</strong> Phần đầu trang được viết một lần. Trang là tệp, nội dung là một thư mục Markdown, và lỗi bị bắt trước khi bất cứ thứ gì lên mạng. Đổi lại, bạn có một bước build, nhiều gói hơn phải cập nhật, và nhiều cấu trúc hơn mức một trang web một trang cần."
+ },
+ "bfb8a7945306": {
+  "en": "An AI agent can read that and fix it without asking anyone. In plain HTML, the page would have been published with a hole in it.",
+  "t": "Một tác nhân AI có thể đọc thông báo đó và sửa mà không cần hỏi ai. Với HTML thuần, trang đã được xuất bản với một lỗ hổng bên trong."
+ },
+ "c153c230f88d": {
+  "en": "<strong>The AI does most of the typing.</strong> So the best stack is the one that catches the AI’s mistakes, even if it is less convenient for a person.",
+  "t": "<strong>AI gõ phần lớn mã.</strong> Vậy nên stack tốt nhất là stack bắt được lỗi của AI, dù nó kém tiện hơn cho con người."
+ },
+ "c3257a42fe3c": {
+  "en": "AI assistants pick a technology without telling you it was a choice. See how to compare the options, choose for the right reasons, and record the decision.",
+  "t": "Trợ lý AI chọn công nghệ mà không nói cho bạn biết rằng đó là một lựa chọn. Xem cách so sánh các phương án, chọn vì những lý do đúng đắn và ghi lại quyết định."
+ },
+ "c80a42d0862c": {
+  "en": "An AI will always give you a stack, and it will usually work. Whether it suits your business is a different question, and the AI can’t answer it until you say what you are trying to do. It took one question to turn my default into a decision.",
+  "t": "AI sẽ luôn đưa cho bạn một stack, và thường thì nó chạy được. Nó có hợp với doanh nghiệp của bạn hay không là một câu hỏi khác, và AI không thể trả lời cho đến khi bạn nói mình đang cố làm gì. Chỉ cần một câu hỏi để biến mặc định của tôi thành một quyết định."
+ },
+ "c9eaa230d1ef": {
+  "en": "Step 1: Ask what was chosen for you",
+  "t": "Bước 1: Hỏi xem những gì đã được chọn thay bạn"
+ },
+ "cb9bc18d9813": {
+  "en": "Do it for your own project",
+  "t": "Làm điều đó cho dự án của bạn"
+ },
+ "ce50947681a6": {
+  "en": "What catching mistakes looks like",
+  "t": "Việc bắt lỗi trông như thế nào"
+ },
+ "e3e675d78729": {
+  "en": "What decided it",
+  "t": "Điều gì đã quyết định"
+ },
+ "e88ed1cd9c25": {
+  "en": "<strong>Option A: Plain HTML and JavaScript.</strong> You open the file and it works. There is almost nothing to install or upgrade. The cost comes with the second page, because the header and footer are copied into each one. A typo in a setting shows up only when somebody runs that exact code.",
+  "t": "<strong>Phương án A: HTML và JavaScript thuần.</strong> Bạn mở tệp và nó chạy. Gần như không có gì phải cài đặt hay nâng cấp. Cái giá đến cùng với trang thứ hai, vì phần đầu trang và chân trang được chép vào từng trang. Một lỗi gõ trong thiết lập chỉ lộ ra khi ai đó chạy đúng đoạn mã đó."
+ },
+ "fa29d578087b": {
+  "en": "This article shows how I caught that in my own project template, how the options compared, and how to record a decision like this so you only have to argue it once.",
+  "t": "Bài viết này kể tôi đã phát hiện điều đó trong repository mẫu của chính mình ra sao, các phương án so với nhau thế nào, và cách ghi lại một quyết định như vậy để bạn chỉ phải tranh luận một lần."
+ }
+}

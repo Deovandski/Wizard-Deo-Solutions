@@ -1,0 +1,134 @@
+{
+ "0f167bd47935": {
+  "en": "Step 1: Write the worker",
+  "t": "第 1 步：编写 worker"
+ },
+ "144f938e55b5": {
+  "en": "With the worker from Step 1:",
+  "t": "使用第 1 步的 worker："
+ },
+ "16ccbfbc7b43": {
+  "en": "When Your Website Shows Yesterday's Version: Building a Deploy Rehearsal · Blog",
+  "t": "当你的网站显示的还是昨天的版本：做一次部署演练 · 博客"
+ },
+ "178579391c06": {
+  "en": "<strong>A service worker.</strong> This is the script that lets a website be installed and open without a signal. It sits between the page and the network, and it decides which copy to hand over. If it answers with its saved copy first, a visitor can keep getting an old version for as long as that copy exists.",
+  "t": "<strong>service worker。</strong>就是让网站可以安装、没有信号也能打开的那个脚本。它位于页面和网络之间，决定交出哪一份副本。如果它优先用保存的副本来回应，那么只要那份副本还在，访客就可能一直拿到旧版本。"
+ },
+ "1e018cff3c8e": {
+  "en": "<strong>Option A: No service worker.</strong> If nobody needs your site offline, this is the best answer. Old files last as long as the server allows, and no longer.",
+  "t": "<strong>方案 A：不用 service worker。</strong>如果没有人需要离线使用你的网站，这是最好的答案。旧文件只会保留到服务器允许的时间，不会更久。"
+ },
+ "23ab1af8b2dc": {
+  "en": "You fixed the price, deployed the site and checked it yourself. An hour later a customer sends a screenshot with the old price. You ask them to refresh. It works for them, and you have learned nothing about the next hundred visitors.",
+  "t": "你改好了价格，部署了网站，也亲自检查过。一小时后，有位顾客发来截图，上面还是旧价格。你请对方刷新一下。对方那里好了，而关于接下来的一百位访客，你什么都没弄明白。"
+ },
+ "28606cf54a6b": {
+  "en": "There are two places to look.",
+  "t": "有两个地方要查。"
+ },
+ "37208965d0f0": {
+  "en": "Serve files with a changing name saved copy first, because those can’t be out of date.",
+  "t": "对名称会变化的文件，优先提供保存的副本，因为它们不可能过时。"
+ },
+ "3d15628155cb": {
+  "en": "Step 3: Run it, then break it",
+  "t": "第 3 步：运行它，然后弄坏它"
+ },
+ "3ebd48b0f61a": {
+  "en": "<strong>Option C: Network first.</strong> The worker asks the network, saves the answer, and uses the saved copy only when there is no signal. Each visit costs a short question to the server.",
+  "t": "<strong>方案 C：网络优先。</strong>worker 先问网络，保存得到的回应，只有在没有信号时才使用保存的副本。每次访问的代价，是向服务器问一个简短的问题。"
+ },
+ "5f302c8ffc40": {
+  "en": "This article shows two things: a small offline worker that prefers the new version, and a script that rehearses a deploy in a real browser, so you know what a returning visitor sees.",
+  "t": "本文介绍两样东西：一个优先使用新版本的小型离线 worker，以及一个在真实浏览器里演练部署的脚本，让你知道回访的访客会看到什么。"
+ },
+ "60a9a2ddbc64": {
+  "en": "The page of the example shows <code>Build 1</code>, and its script marks the page with a <code>1</code>. The rehearsal copies the site, serves it like GitHub Pages does, visits it, changes both files and visits again. Save it as <code>tools/check-deploy.mjs</code>:",
+  "t": "示例页面显示 <code>Build 1</code>，它的脚本给页面标上 <code>1</code>。演练会复制网站，按 GitHub Pages 的方式提供它，访问它，改动两个文件，再访问一次。把它保存为 <code>tools/check-deploy.mjs</code>："
+ },
+ "6a04a12f48fe": {
+  "en": "The part that is easy to miss is <code>cache: 'no-cache'</code>. It doesn’t mean “don’t save”. It means “ask the server whether my copy is still good”. Without it, <code>fetch</code> may be answered by the browser’s own ten-minute copy, and your network first worker hands out an old file with full confidence.",
+  "t": "容易漏掉的部分是 <code>cache: 'no-cache'</code>。它的意思不是“不要保存”，而是“问问服务器，我的副本还有没有效”。没有它，回应 <code>fetch</code> 的可能是浏览器自己那份十分钟的副本，于是你那个网络优先的 worker 会信心十足地交出旧文件。"
+ },
+ "6c4f19089012": {
+  "en": "A worker that answers with its saved copy first failed the same two checks. The script ends with an error in both cases, so your CI can stop the deploy.",
+  "t": "一个优先用保存的副本来回应的 worker，在同样的两项检查上失败了。两种情况下脚本都会以错误结束，所以你的 CI 可以阻止部署。"
+ },
+ "72a1d1f0da32": {
+  "en": "Prove that returning visitors get the new version, before they tell you that they don't.",
+  "t": "在回访的访客告诉你他们看不到新版本之前，先证明他们看得到。"
+ },
+ "8109fb061bfb": {
+  "en": "An AI assistant that is asked to “make it load faster” may well suggest saved copies first. My fishing game’s <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/blob/main/CLAUDE.md\">rules file</a> has a section for this, “Fresh after every deploy”. It says that a file may be served saved copy first only if its name changes with every build, and that the rehearsal must run after anyone touches the worker.",
+  "t": "如果让 AI 助手“让它加载得更快”，它很可能会建议优先用保存的副本。我的钓鱼游戏的<a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/blob/main/CLAUDE.md\">规则文件</a>为此专门有一节，“Fresh after every deploy”（每次部署后都是新的）。它写明，只有名称随每次构建变化的文件，才可以优先提供保存的副本，而且只要有人碰过 worker，就必须运行演练。"
+ },
+ "89da31f460f0": {
+  "en": "<strong>The browser’s own copy.</strong> A server tells the browser how long it may keep each file. GitHub Pages, for example, says ten minutes. During that time, the browser may not even ask.",
+  "t": "<strong>浏览器自己的副本。</strong>服务器会告诉浏览器每个文件可以保留多久。以 GitHub Pages 为例，它说的是十分钟。在这段时间里，浏览器可能连问都不问。"
+ },
+ "a4c678c92c18": {
+  "en": "A check that has never failed proves little, so break the worker on purpose. In a test, taking out <code>{ cache: 'no-cache' }</code> gave this:",
+  "t": "从来没失败过的检查证明不了什么，所以要故意弄坏 worker。在一次测试中，去掉 <code>{ cache: 'no-cache' }</code> 后得到："
+ },
+ "a5ea0d90b31a": {
+  "en": "This is <code>site/sw.js</code> for a small example site with a page and a script:",
+  "t": "这是一个小型示例网站的 <code>site/sw.js</code>，网站有一个页面和一个脚本："
+ },
+ "aafac2b2dd59": {
+  "en": "If your visitors keep seeing old versions and nobody can say why, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can find out where they come from.",
+  "t": "如果你的访客总是看到旧版本，却没有人说得出原因，<a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> 可以查明它们从哪里来。"
+ },
+ "afaeaaf1fe2e": {
+  "en": "For a Godot game, <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Test-GodotWebDeploy\">Test-GodotWebDeploy</a> does this rehearsal for the exported game.",
+  "t": "对于 Godot 游戏，<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Test-GodotWebDeploy\">Test-GodotWebDeploy</a> 会对导出的游戏做这种演练。"
+ },
+ "b2bb07405854": {
+  "en": "<strong>A slow connection waits.</strong> This worker has no time limit. My own sites give up after four seconds and show the saved copy.",
+  "t": "<strong>连接慢就得等。</strong>这个 worker 没有时间限制。我自己的网站会在四秒后放弃，显示保存的副本。"
+ },
+ "bb3c4dcf9faa": {
+  "en": "Add the four-second limit, and then a check that a very slow server still opens the page.",
+  "t": "加上四秒的限制，然后再加一项检查，确认服务器非常慢时页面仍然能打开。"
+ },
+ "be4a4d80bcdc": {
+  "en": "<strong>It doesn’t check your host’s own cache.</strong> A content network in front of your site can hold an old copy too.",
+  "t": "<strong>它不检查托管商自己的缓存。</strong>你网站前面的内容分发网络，也可能留着旧副本。"
+ },
+ "cb26f914f9e0": {
+  "en": "<strong>It can’t help visitors who already have a bad worker.</strong> They need at least one more visit before the new worker takes over.",
+  "t": "<strong>它帮不了已经装上坏 worker 的访客。</strong>他们至少还要再访问一次，新的 worker 才会接手。"
+ },
+ "da2c7b3987cd": {
+  "en": "<strong>Option B: Saved copy first.</strong> It is fast, and it is the usual advice for files whose name changes with every build, such as <code>app.3f9a1c.js</code>. For pages and for files that keep their name, it serves yesterday’s version.",
+  "t": "<strong>方案 B：保存的副本优先。</strong>它很快，对于每次构建名称都会变的文件（比如 <code>app.3f9a1c.js</code>），这也是通常的建议。但对于页面和名称不变的文件，它提供的就是昨天的版本。"
+ },
+ "e0ab8d18a5d7": {
+  "en": "Where the old version comes from",
+  "t": "旧版本从哪里来"
+ },
+ "e4e6df2cbaff": {
+  "en": "“Try refreshing” is a support answer, and it reaches only the people who complain. A rehearsal takes seconds, and it asks the question that matters: what does someone see who was here yesterday?",
+  "t": "“刷新试试”是客服式的回答，而且只能传达给那些来抱怨的人。演练只需几秒钟，它问的才是关键问题：昨天来过的人，今天会看到什么？"
+ },
+ "e8051eaf6169": {
+  "en": "Step 4: Write the rule down",
+  "t": "第 4 步：把规则写下来"
+ },
+ "eaecf8acf569": {
+  "en": "I use Option C for pages and for every file that keeps its name.",
+  "t": "对于页面和每个名称不变的文件，我用的都是方案 C。"
+ },
+ "edf8b25933b2": {
+  "en": "<strong>It tests one browser.</strong> Playwright can also run Firefox and WebKit, and it is worth trying the ones your visitors use.",
+  "t": "<strong>它只测试一种浏览器。</strong>Playwright 也能运行 Firefox 和 WebKit，你的访客用什么，就值得试一试什么。"
+ },
+ "f6cab8a5738e": {
+  "en": "It needs <a href=\"https://playwright.dev/\">Playwright</a>: <code>npm install --save-dev playwright</code>, then <code>npx playwright install chromium</code>. For your own site, change the two <code>deploy</code> lines and what <code>visit</code> reads from the page.",
+  "t": "它需要 <a href=\"https://playwright.dev/\">Playwright</a>：先 <code>npm install --save-dev playwright</code>，再 <code>npx playwright install chromium</code>。用在你自己的网站上时，请修改那两行 <code>deploy</code>，以及 <code>visit</code> 从页面读取的内容。"
+ },
+ "f7f953101067": {
+  "en": "Step 2: Rehearse a deploy",
+  "t": "第 2 步：演练一次部署"
+ }
+}

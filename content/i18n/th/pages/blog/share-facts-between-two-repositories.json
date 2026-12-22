@@ -1,0 +1,138 @@
+{
+ "0792d9c09c53": {
+  "en": "Add <code>node tools/pull-stores.mjs --check</code> to your CI. It doesn’t use the network, so your build doesn’t depend on the other project being reachable. In a test, changing an opening time by hand gave this:",
+  "t": "เพิ่ม <code>node tools/pull-stores.mjs --check</code> ลงใน CI ของคุณ มันไม่ใช้เครือข่าย build ของคุณจึงไม่ขึ้นกับว่าอีกโปรเจกต์เข้าถึงได้หรือไม่ ในการทดสอบ การเปลี่ยนเวลาเปิดด้วยมือให้ผลแบบนี้:"
+ },
+ "0b0273a971d2": {
+  "en": "<strong>The fingerprint isn’t a lock.</strong> Anyone can calculate a new one. It catches accidents, and it won’t stop a person who wants to get around it.",
+  "t": "<strong>ลายนิ้วมือไม่ใช่กุญแจล็อก</strong> ใครๆ ก็คำนวณอันใหม่ได้ มันจับอุบัติเหตุ แต่ไม่หยุดคนที่อยากหาทางเลี่ยงมัน"
+ },
+ "119f488d14ae": {
+  "en": "Print the exceptions that your app makes, each with its reason. My game’s check lists them, so they stay visible.",
+  "t": "แสดงข้อยกเว้นที่แอปของคุณทำ พร้อมเหตุผลของแต่ละข้อ การตรวจของเกมผมแสดงรายการเหล่านี้ มันจึงมองเห็นได้อยู่เสมอ"
+ },
+ "1917f70b8d90": {
+  "en": "The app adds what only the app knows, in a file of its own called <code>data/app-stores.json</code>:",
+  "t": "แอปเพิ่มสิ่งที่แอปเท่านั้นรู้ ในไฟล์ของตัวเองชื่อ <code>data/app-stores.json</code>:"
+ },
+ "1b8fe1c94d5a": {
+  "en": "When Two Projects Need the Same Facts: Building a Copy That Can't Drift · Blog",
+  "t": "เมื่อสองโปรเจกต์ต้องใช้ข้อเท็จจริงเดียวกัน: สร้างสำเนาที่ไม่มีวันคลาดเคลื่อน · บล็อก"
+ },
+ "1f96fc6e4667": {
+  "en": "Read a branch of the owner’s repository, to try a change in both projects before it is final.",
+  "t": "อ่าน branch หนึ่งของ repository เจ้าของ เพื่อลองการเปลี่ยนแปลงในทั้งสองโปรเจกต์ก่อนจะเป็นตัวจริง"
+ },
+ "21c05f4a73f5": {
+  "en": "Step 1: Decide who owns the fact",
+  "t": "ขั้นตอนที่ 1: ตัดสินใจว่าใครเป็นเจ้าของข้อเท็จจริง"
+ },
+ "2fb8fefad1f4": {
+  "en": "<strong>It carries a fingerprint.</strong> <code>_hash</code> is calculated from the stores. If someone edits a line, it no longer matches.",
+  "t": "<strong>มันมีลายนิ้วมือติดมาด้วย</strong> <code>_hash</code> คำนวณจากข้อมูลร้าน ถ้ามีคนแก้บรรทัดใด มันก็จะไม่ตรงอีกต่อไป"
+ },
+ "313251240a76": {
+  "en": "Step 4: Tell your AI agents",
+  "t": "ขั้นตอนที่ 4: บอก AI เอเจนต์ของคุณ"
+ },
+ "39d1d4f67b3d": {
+  "en": "<strong>Option B: A shared package.</strong> You publish the facts as a package with version numbers. This is a good choice for many projects, or for facts that come with code. For one list, it is a lot of ceremony.",
+  "t": "<strong>ทางเลือก B: แพ็กเกจที่ใช้ร่วมกัน</strong> คุณเผยแพร่ข้อเท็จจริงเป็นแพ็กเกจที่มีหมายเลขเวอร์ชัน เป็นทางเลือกที่ดีสำหรับหลายโปรเจกต์ หรือสำหรับข้อเท็จจริงที่มาพร้อมโค้ด แต่สำหรับรายการเดียว มันเป็นพิธีรีตองมากเกินไป"
+ },
+ "3db2b6f0855e": {
+  "en": "The script settles the technical part. The harder part is the rule on top: “The game needs to obey the world lore always, if there is something discrepant we will need to fix on HusbandOutWorld.” When the two disagree, nobody has to discuss which one is right. The fix goes to the owner, and then the copy is made again.",
+  "t": "สคริปต์จัดการส่วนที่เป็นเทคนิค ส่วนที่ยากกว่าคือกฎที่อยู่เหนือมัน: “เกมต้องเชื่อฟังตำนานโลกเสมอ ถ้ามีอะไรไม่ตรงกัน เราต้องแก้ที่ HusbandOutWorld” เมื่อทั้งสองไม่ตรงกัน ไม่มีใครต้องถกว่าอันไหนถูก การแก้ไขไปที่เจ้าของ แล้วจึงทำสำเนาใหม่"
+ },
+ "3e42c960add8": {
+  "en": "Your website lists the opening hours of your stores. So does your ordering app. They are two projects in two repositories, and last month someone changed the hours in one of them. A customer drove to a closed store with a confirmation from your app in their hand.",
+  "t": "เว็บไซต์ของคุณแสดงเวลาเปิดของร้านต่างๆ แอปสั่งซื้อก็เช่นกัน ทั้งสองเป็นคนละโปรเจกต์ใน repository สองแห่ง และเดือนที่แล้วมีคนเปลี่ยนเวลาในแห่งเดียว ลูกค้าคนหนึ่งขับรถไปยังร้านที่ปิดอยู่ พร้อมการยืนยันจากแอปของคุณในมือ"
+ },
+ "410efe8be3b4": {
+  "en": "Two copies of a fact aren’t the problem. Two owners are. Once everybody knows where a fact is changed, the copying is a small script, and the disagreement shows up in your build and not in front of a closed store.",
+  "t": "การมีข้อเท็จจริงสองสำเนาไม่ใช่ปัญหา การมีเจ้าของสองคนต่างหากที่เป็น เมื่อทุกคนรู้ว่าต้องเปลี่ยนข้อเท็จจริงที่ไหน การคัดลอกก็เป็นแค่สคริปต์เล็กๆ และความไม่ตรงกันจะโผล่ใน build ของคุณ ไม่ใช่หน้าร้านที่ปิดอยู่"
+ },
+ "4bcd8e9bc3b5": {
+  "en": "How it works in my projects",
+  "t": "มันทำงานอย่างไรในโปรเจกต์ของผม"
+ },
+ "4d35e57145e8": {
+  "en": "If your systems disagree about the same customers, products or prices, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you decide who owns what and connect them.",
+  "t": "ถ้าระบบต่างๆ ของคุณไม่ตรงกันเรื่องลูกค้า สินค้า หรือราคาเดียวกัน <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> ช่วยคุณตัดสินใจว่าใครเป็นเจ้าของอะไรและเชื่อมระบบเข้าด้วยกันได้"
+ },
+ "5af42cff4895": {
+  "en": "Three details do most of the work:",
+  "t": "รายละเอียดสามข้อทำงานส่วนใหญ่:"
+ },
+ "602928a5ec4d": {
+  "en": "<strong>The copy says that it is a copy.</strong> The <code>_about</code> line is for the next person, or the next AI agent, who opens the file to change it.",
+  "t": "<strong>สำเนาบอกว่าตัวมันเป็นสำเนา</strong> บรรทัด <code>_about</code> มีไว้สำหรับคนต่อไป หรือ AI เอเจนต์ตัวต่อไป ที่เปิดไฟล์เพื่อจะแก้มัน"
+ },
+ "722971af09b1": {
+  "en": "The second message is the more useful one. The copy itself was perfect, and the app would still have broken.",
+  "t": "ข้อความที่สองมีประโยชน์กว่า ตัวสำเนาเองสมบูรณ์แบบ แต่แอปก็ยังจะพังอยู่ดี"
+ },
+ "727715e4b895": {
+  "en": "It refers to a store by its <code>id</code> and never repeats the city or the hours.",
+  "t": "มันอ้างถึงร้านด้วย <code>id</code> และไม่เคยเขียนเมืองหรือเวลาซ้ำ"
+ },
+ "750fd66aa322": {
+  "en": "Save this in the app as <code>tools/pull-stores.mjs</code>. It needs Node 18 or newer.",
+  "t": "บันทึกไว้ในแอปเป็น <code>tools/pull-stores.mjs</code> ต้องใช้ Node 18 ขึ้นไป"
+ },
+ "78defbdfd279": {
+  "en": "Step 2: Write the copy script",
+  "t": "ขั้นตอนที่ 2: เขียนสคริปต์คัดลอก"
+ },
+ "7de000e16cd7": {
+  "en": "<strong>Option C: A generated copy with a check.</strong> One repository owns the file. A script copies it into the other one, and a check in the build refuses copies that were edited by hand.",
+  "t": "<strong>ทางเลือก C: สำเนาที่สร้างอัตโนมัติพร้อมการตรวจ</strong> repository หนึ่งเป็นเจ้าของไฟล์ สคริปต์คัดลอกมันไปยังอีกแห่ง และการตรวจใน build ไม่ยอมรับสำเนาที่ถูกแก้ด้วยมือ"
+ },
+ "81a69074c049": {
+  "en": "<strong>Private repositories need a key.</strong> The address in the script works for public ones. For a private one, use <code>--from</code> with a copy on the same computer.",
+  "t": "<strong>repository ส่วนตัวต้องใช้คีย์</strong> ที่อยู่ในสคริปต์ใช้ได้กับแบบสาธารณะ สำหรับแบบส่วนตัว ให้ใช้ <code>--from</code> กับสำเนาบนคอมพิวเตอร์เครื่องเดียวกัน"
+ },
+ "86339db9a48b": {
+  "en": "Run the script on a schedule and let it open a pull request when something changed.",
+  "t": "ตั้งเวลารันสคริปต์ และให้มันเปิด pull request เมื่อมีอะไรเปลี่ยน"
+ },
+ "89ede0e1ee9a": {
+  "en": "Pick one owner for each fact, copy it with a script, and let the build catch the rest.",
+  "t": "เลือกเจ้าของหนึ่งเดียวให้ข้อเท็จจริงแต่ละข้อ คัดลอกด้วยสคริปต์ แล้วให้ build จับส่วนที่เหลือ"
+ },
+ "8a2f39ba24e4": {
+  "en": "Choose the project where the person who knows the answer already works. In this example, the website owns <code>data/stores.json</code>:",
+  "t": "เลือกโปรเจกต์ที่คนรู้คำตอบทำงานอยู่แล้ว ในตัวอย่างนี้ เว็บไซต์เป็นเจ้าของ <code>data/stores.json</code>:"
+ },
+ "a3aaef2489d1": {
+  "en": "<strong>Option A: Ask at run time.</strong> The app reads the hours from the website each time. They are always current, and the app stops working when the website does.",
+  "t": "<strong>ทางเลือก A: ถามตอนรัน</strong> แอปอ่านเวลาจากเว็บไซต์ทุกครั้ง เวลาจึงเป็นปัจจุบันเสมอ แต่แอปก็หยุดทำงานเมื่อเว็บไซต์หยุด"
+ },
+ "bc5c7748794a": {
+  "en": "Step 3: Check it in every build",
+  "t": "ขั้นตอนที่ 3: ตรวจมันในทุก build"
+ },
+ "bcd9e7b89446": {
+  "en": "<strong>One store per line, sorted by <code>id</code>.</strong> A reviewer sees exactly which store changed.",
+  "t": "<strong>ร้านละหนึ่งบรรทัด เรียงตาม <code>id</code></strong> ผู้ตรวจทานเห็นชัดว่าร้านไหนเปลี่ยน"
+ },
+ "c3f7f168bae0": {
+  "en": "Add two lines to your rules file: which project owns the facts, and that the copy is never edited by hand. An agent that is asked to fix the hours in the app will otherwise do exactly that.",
+  "t": "เพิ่มสองบรรทัดลงในไฟล์กฎของคุณ: โปรเจกต์ไหนเป็นเจ้าของข้อเท็จจริง และห้ามแก้สำเนาด้วยมือเด็ดขาด ไม่อย่างนั้นเอเจนต์ที่ถูกขอให้แก้เวลาในแอปก็จะทำแบบนั้นพอดี"
+ },
+ "cd3c2d5f581e": {
+  "en": "<strong>It doesn’t update by itself.</strong> The check proves that the copy is untouched, and it can’t tell that the website has moved on. Someone or something has to run the script again.",
+  "t": "<strong>มันไม่อัปเดตตัวเอง</strong> การตรวจพิสูจน์ว่าสำเนาไม่ถูกแตะต้อง แต่บอกไม่ได้ว่าเว็บไซต์เปลี่ยนไปแล้ว ต้องมีใครหรืออะไรสักอย่างรันสคริปต์อีกครั้ง"
+ },
+ "d3412e77ab40": {
+  "en": "My novel series has a public <a href=\"https://husbandoutworld.com/\">world lore</a>, and it says where every creature lives. My fishing game is in another repository, and it needs the same answers to decide where each fish bites. A game can’t read another repository while someone is playing, so <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/blob/main/tools/habitats.py\">a script</a> writes a copy into it.",
+  "t": "ซีรีส์นิยายของผมมี<a href=\"https://husbandoutworld.com/\">ตำนานโลก</a>ที่เปิดเป็นสาธารณะ และมันบอกว่าสิ่งมีชีวิตแต่ละชนิดอยู่ที่ไหน เกมตกปลาของผมอยู่ในอีก repository หนึ่ง และต้องใช้คำตอบเดียวกันเพื่อตัดสินว่าปลาแต่ละตัวจะกินเบ็ดที่ไหน เกมอ่าน repository อื่นระหว่างที่มีคนเล่นอยู่ไม่ได้ <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/blob/main/tools/habitats.py\">สคริปต์ตัวหนึ่ง</a>จึงเขียนสำเนาลงในเกม"
+ },
+ "db21708058dd": {
+  "en": "This article shows how to give each fact one owner, copy it to the other project with a script, and make the build fail when the copy is wrong.",
+  "t": "บทความนี้แสดงวิธีให้ข้อเท็จจริงแต่ละข้อมีเจ้าของเดียว คัดลอกไปยังอีกโปรเจกต์ด้วยสคริปต์ และทำให้ build ล้มเหลวเมื่อสำเนาผิด"
+ },
+ "fe075260cd53": {
+  "en": "And when the website renamed the store <code>fargo</code>, pulling the new list gave this:",
+  "t": "และเมื่อเว็บไซต์เปลี่ยนชื่อร้าน <code>fargo</code> การดึงรายการใหม่ให้ผลแบบนี้:"
+ }
+}

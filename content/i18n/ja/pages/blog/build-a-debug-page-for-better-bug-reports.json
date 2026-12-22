@@ -1,0 +1,134 @@
+{
+ "05db14d89690": {
+  "en": "Show the last few errors of the page, after checking that they contain nothing private.",
+  "t": "ページで起きた直近のエラーをいくつか表示します。個人的な情報が含まれていないことを確認してからにしてください。"
+ },
+ "069b2ab0bb59": {
+  "en": "A debug page is opened when something is already broken, so it has to survive that. Each fact is read on its own, with a limit of a second and a half. Whatever fails says “not shared” and leaves the others alone. If the browser refuses to copy, the text appears in a box.",
+  "t": "デバッグページが開かれるのは、すでに何かが壊れているときなので、その状況でも動かなければなりません。情報は 1 つずつ個別に、1.5 秒の制限付きで読み取られます。失敗したものは「not shared」と表示され、ほかには影響しません。ブラウザーがコピーを拒んだら、テキストが枠の中に表示されます。"
+ },
+ "1c322868643a": {
+  "en": "If your repository is private, think about whether the commit should be public. The build number alone is enough to find it.",
+  "t": "リポジトリが非公開なら、コミットを公開してよいか考えてください。ビルド番号だけでも、見つけるには十分です。"
+ },
+ "235976a32dd1": {
+  "en": "This is <code>site/debug.html</code>:",
+  "t": "これが <code>site/debug.html</code> です。"
+ },
+ "282a0346f920": {
+  "en": "Add the facts that caused your last three support conversations. Those are better than any list from me.",
+  "t": "直近 3 回のサポートのやり取りの原因になった情報を追加します。私が挙げるどんな一覧よりも役に立ちます。"
+ },
+ "2b3247706a8d": {
+  "en": "<strong>It isn’t anonymous.</strong> The browser, language, window size and time zone together say something about a person. That is why the page only shows them, and the visitor sends them.",
+  "t": "<strong>匿名ではありません。</strong>ブラウザー、言語、ウィンドウサイズ、タイムゾーンが合わさると、その人について何かがわかります。だからこそ、ページは表示するだけで、送るのは訪問者自身です。"
+ },
+ "2dde8c557a8b": {
+  "en": "Step 5: Put the link where people get stuck",
+  "t": "ステップ 5：人が行き詰まる場所にリンクを置く"
+ },
+ "2f10a8da7569": {
+  "en": "One page that collects the answers you would otherwise ask for in five emails.",
+  "t": "そうでなければ 5 通のメールで聞くことになる答えを、1 ページに集めます。"
+ },
+ "33f7406aa905": {
+  "en": "When \"It Doesn't Work\" Is the Whole Bug Report: Building a Debug Page",
+  "t": "「動かない」しか書かれていないバグ報告が来たとき：デバッグページを作る"
+ },
+ "3d372847ce71": {
+  "en": "Step 2: Write the page",
+  "t": "ステップ 2：ページを書く"
+ },
+ "401a3256269d": {
+  "en": "“The site doesn’t work.” You ask which browser they use. They say Google. You ask whether they see the new version. They don’t know, and there is no reason why they should. Three days and five emails later, it turns out that their browser blocks storage.",
+  "t": "「サイトが動きません。」どのブラウザーかと聞くと、Google だと言います。新しいバージョンが見えているかと聞くと、わからないと言います。わからなくて当然です。3 日と 5 通のメールの後、その人のブラウザーがストレージをブロックしていたことが判明します。"
+ },
+ "457c2d9b815e": {
+  "en": "Build a small debug page that shows the version, the browser and what is blocked, with a Copy button and nothing sent behind your visitor's back.",
+  "t": "バージョン、ブラウザー、ブロックされているものを表示する小さなデバッグページを作ります。コピーボタン付きで、訪問者に黙って何かを送ることはありません。"
+ },
+ "4b2e53987e35": {
+  "en": "<strong>Browsers don’t always tell the truth.</strong> Many of them simplify their name and version on purpose.",
+  "t": "<strong>ブラウザーがいつも本当のことを言うとは限りません。</strong>多くは、名前とバージョンをわざと簡略化しています。"
+ },
+ "5531ddc196f8": {
+  "en": "In a test, the page still worked with its build file missing, with storage blocked and with the clipboard refused. This is part of what the Copy button gave:",
+  "t": "テストでは、ビルドファイルがなくても、ストレージがブロックされていても、クリップボードが拒否されても、ページは動きました。コピーボタンで得られた内容の一部がこれです。"
+ },
+ "6076bd9a8e8a": {
+  "en": "When \"It Doesn't Work\" Is the Whole Bug Report: Building a Debug Page · Blog",
+  "t": "「動かない」しか書かれていないバグ報告が来たとき：デバッグページを作る · ブログ"
+ },
+ "672a6b8945e1": {
+  "en": "<strong>It doesn’t see the error itself.</strong> It describes the place where it happened. You still need to know what the person was doing.",
+  "t": "<strong>エラーそのものは見えません。</strong>エラーが起きた場所を説明するものです。その人が何をしていたかは、やはり知る必要があります。"
+ },
+ "6f3f70099024": {
+  "en": "This article shows how to build one page that collects those answers. Your visitor opens it, presses Copy and pastes the result into their message.",
+  "t": "この記事では、そうした答えを集めるページを 1 つ作る方法を紹介します。訪問者はそのページを開き、コピーを押して、結果をメッセージに貼り付けます。"
+ },
+ "8cc68a8642ad": {
+  "en": "Step 1: Write down what was built",
+  "t": "ステップ 1：何がビルドされたかを書き出す"
+ },
+ "8f4ecf24433d": {
+  "en": "<strong>Option B: An error tracking service.</strong> It records errors as they happen, with details that no visitor could give you. For a busy product, this is worth paying for. It also sends data about your visitors to another company, which belongs in your privacy policy.",
+  "t": "<strong>選択肢 B：エラー追跡サービス。</strong>エラーが起きた瞬間に、訪問者には伝えようのない詳細とともに記録します。利用の多い製品なら、お金を払う価値があります。ただし、訪問者のデータを別の会社に送ることにもなるので、プライバシーポリシーに書く必要があります。"
+ },
+ "92eefc8a0a24": {
+  "en": "For a program on a computer, a log file is the better form. My <a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager\">LED Matrix Manager</a> has an optional debug mode that writes one line a minute and keeps two weeks of files on the person’s own computer.",
+  "t": "コンピューター上のプログラムなら、ログファイルのほうが適した形です。私の <a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager\">LED Matrix Manager</a> には任意のデバッグモードがあり、1 分に 1 行を書き、2 週間分のファイルをその人自身のコンピューターに残します。"
+ },
+ "9637237350bd": {
+  "en": "This is <code>site/debug.js</code>:",
+  "t": "これが <code>site/debug.js</code> です。"
+ },
+ "977dee65fb8b": {
+  "en": "The <code>noindex</code> line asks search engines to leave the page out of their results.",
+  "t": "<code>noindex</code> の行は、検索エンジンに、このページを検索結果に出さないよう求めるものです。"
+ },
+ "9a2b7729f69b": {
+  "en": "<strong>It can’t open if your whole site is down.</strong> Then you have a different problem, and you already know about it.",
+  "t": "<strong>サイト全体が落ちているときは開けません。</strong>その場合は別の問題で、すでに気づいているはずです。"
+ },
+ "a17ec8a9f9c0": {
+  "en": "<strong>Option A: Ask better questions.</strong> A form with “Browser” and “Version” fields costs nothing to build. People fill it in with their best guess.",
+  "t": "<strong>選択肢 A：もっと良い質問をする。</strong>「ブラウザー」と「バージョン」の欄があるフォームなら、作るのに費用はかかりません。人はそこに、いちばんそれらしい推測を書き込みます。"
+ },
+ "abb8e38fb119": {
+  "en": "Step 3: Ask the browser",
+  "t": "ステップ 3：ブラウザーに聞く"
+ },
+ "c298998f916f": {
+  "en": "If support for your app takes more time than building it, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you see what is going on.",
+  "t": "アプリのサポートに、作るよりも時間がかかっているなら、<a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> が何が起きているのかを見えるようにするお手伝いをします。"
+ },
+ "d04b171dd3ab": {
+  "en": "Step 4: Break it before your visitors do",
+  "t": "ステップ 4：訪問者より先に壊してみる"
+ },
+ "d247363caaeb": {
+  "en": "Each line answers a question that you no longer have to ask. “Built” tells you whether they have today’s version. “Offline copy in charge” tells you whether a service worker may be giving them an old one.",
+  "t": "どの行も、もう聞かなくて済む質問に答えています。「Built」は、今日のバージョンを見ているかどうかを教えてくれます。「Offline copy in charge」は、サービスワーカーが古いバージョンを見せている可能性があるかどうかを教えてくれます。"
+ },
+ "d3b9a400a4ae": {
+  "en": "<strong>Option C: A debug page.</strong> It shows what the browser is willing to say, and the visitor decides whether to send it to you. It is a good fit for a company website, an internal tool or a small app.",
+  "t": "<strong>選択肢 C：デバッグページ。</strong>ブラウザーが教えてくれることを表示し、それを送るかどうかは訪問者が決めます。会社のウェブサイト、社内ツール、小さなアプリに向いています。"
+ },
+ "e8d154cff1cc": {
+  "en": "The first question is always which version they have. Save this as <code>tools/build-facts.mjs</code> and run it at the end of your build:",
+  "t": "最初の質問は、いつもどのバージョンを使っているかです。これを <code>tools/build-facts.mjs</code> という名前で保存し、ビルドの最後に実行します。"
+ },
+ "eb7e3bd7b552": {
+  "en": "Add it to your contact page and to your error page: “Something not working? Open this page and send us what it says.”",
+  "t": "問い合わせページとエラーページに追加してください。「うまく動きませんか？ このページを開いて、表示された内容をお送りください。」"
+ },
+ "f869efa5fa9f": {
+  "en": "A vague bug report is rarely the visitor’s fault. They told you everything they could see. A debug page lets them show you the rest, and it lets them decide to do so.",
+  "t": "あいまいなバグ報告が訪問者のせいであることは、めったにありません。見えるものはすべて伝えてくれています。デバッグページがあれば、残りも見せてもらえますし、見せるかどうかは本人が決められます。"
+ },
+ "fe85d4bc0119": {
+  "en": "Several of my websites have one, at <code>/debug/</code>. On <a href=\"https://deovandski.github.io/Wizard-Deo-Solutions/debug/\">this site</a> it looks like an old terminal, because I enjoy those. The version below is plain, and it does the same job.",
+  "t": "私のウェブサイトのいくつかには、<code>/debug/</code> にこのページがあります。<a href=\"https://deovandski.github.io/Wizard-Deo-Solutions/debug/\">このサイト</a>では古いターミナルのような見た目ですが、それは私の好みです。下のバージョンは飾り気がありませんが、同じ仕事をします。"
+ }
+}

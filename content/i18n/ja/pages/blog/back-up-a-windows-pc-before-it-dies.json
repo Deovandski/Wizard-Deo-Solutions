@@ -1,0 +1,210 @@
+{
+ "1049acf6a845": {
+  "en": "It should run as administrator for a reason. Windows can then make a snapshot of the disk, and the script copies from it. Without the snapshot, files that are open, such as your mailbox, may be skipped.",
+  "t": "管理者として実行するのには理由があります。そうすると Windows がディスクのスナップショットを作れるので、スクリプトはそこからコピーします。スナップショットがないと、メールボックスのように開いているファイルはスキップされることがあります。"
+ },
+ "14579e42e4d9": {
+  "en": "<strong>Saved browser passwords may not open on another PC.</strong> Browsers protect them with your Windows account. Use a password manager, and don’t count on the copied file.",
+  "t": "<strong>ブラウザーに保存したパスワードは、別の PC では開けないことがあります。</strong>ブラウザーは Windows アカウントを使ってパスワードを保護しています。パスワードマネージャーを使い、コピーしたファイルを当てにしないでください。"
+ },
+ "145a9fc8973e": {
+  "en": "Leave out",
+  "t": "除外する"
+ },
+ "18030811778d": {
+  "en": "<strong>Option C: Copy your files and settings, and write a list of the rest.</strong> You get normal folders that you can open anywhere. Programs are installed again from the list.",
+  "t": "<strong>選択肢 C：ファイルと設定をコピーし、残りは一覧に書き出す。</strong>どこでも開ける普通のフォルダーが手に入ります。プログラムは一覧を見ながら入れ直します。"
+ },
+ "25707c96c8d8": {
+  "en": "Back up a Windows PC to your own server with a PowerShell script, keep a list of your programs, and test that the files really come back.",
+  "t": "PowerShell スクリプトで Windows PC を自分のサーバーにバックアップし、プログラムの一覧を残し、ファイルが本当に戻ってくるかをテストします。"
+ },
+ "2a58ab6b0446": {
+  "en": "<strong>It doesn’t encrypt.</strong> The copy contains private files, and possibly keys and browser profiles. Limit who can open the share.",
+  "t": "<strong>暗号化はしません。</strong>コピーには個人的なファイルが含まれ、キーやブラウザーのプロファイルが入っていることもあります。共有フォルダーを開ける人を制限してください。"
+ },
+ "2ef662d42404": {
+  "en": "When Your PC Dies: Backing Up What Windows Forgets",
+  "t": "PC が壊れたとき：Windows が忘れるものをバックアップする"
+ },
+ "3564fc048365": {
+  "en": "A backup is a promise until you have opened a file from it. This script picks 50 random files from a folder and compares their content with the backup. Save it as <code>Test-Backup.ps1</code>:",
+  "t": "そこからファイルを開いてみるまで、バックアップはただの約束です。このスクリプトは、フォルダーからランダムに 50 個のファイルを選び、その内容をバックアップと比べます。<code>Test-Backup.ps1</code> という名前で保存してください。"
+ },
+ "3613ca56508d": {
+  "en": "When Your PC Dies: Backing Up What Windows Forgets · Blog",
+  "t": "PC が壊れたとき：Windows が忘れるものをバックアップする · ブログ"
+ },
+ "3b73c755728b": {
+  "en": "I use Option C, with <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/PowerShell/Backup-PC\">a script</a> that is free to copy.",
+  "t": "私は選択肢 C を使っています。自由にコピーできる<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/PowerShell/Backup-PC\">スクリプト</a>があります。"
+ },
+ "3d287a3cef02": {
+  "en": "<strong>Option A: Sync your folders to the cloud.</strong> It is easy, and it covers most documents. It is not a complete backup. A file that you delete or damage is soon deleted or damaged in the cloud too, and you depend on how long your provider keeps old versions.",
+  "t": "<strong>選択肢 A：フォルダーをクラウドに同期する。</strong>簡単で、ほとんどのドキュメントをカバーできます。ただし、完全なバックアップではありません。削除したり壊したりしたファイルは、まもなくクラウド側でも削除されるか壊れます。古いバージョンがどれだけ残るかも、プロバイダー次第です。"
+ },
+ "3e5d9c1dd9a5": {
+  "en": "A file that you changed after the backup is left out by <code>-Before</code>. A <code>MISSING</code> file can also be one that the backup skips on purpose, such as an installer.",
+  "t": "バックアップの後に変更したファイルは、<code>-Before</code> によって除外されます。<code>MISSING</code> と表示されるファイルには、インストーラーのようにバックアップがわざとスキップしたものも含まれます。"
+ },
+ "4198a8e292e4": {
+  "en": "Settings of your programs",
+  "t": "プログラムの設定"
+ },
+ "43b37f384790": {
+  "en": "Each run goes into a folder with the name of the PC and the date. <code>-KeepLast 8</code> deletes older backups once there are more than eight. Leave it out, and the script never deletes a backup.",
+  "t": "実行のたびに、PC 名と日付が付いたフォルダーに保存されます。<code>-KeepLast 8</code> を付けると、バックアップが 8 個を超えたときに古いものが削除されます。付けなければ、スクリプトがバックアップを削除することはありません。"
+ },
+ "48949fa356e6": {
+  "en": "<strong>Files that exist only in the cloud are skipped,</strong> so the backup doesn’t download your whole OneDrive.",
+  "t": "<strong>クラウドにしかないファイルはスキップされます。</strong>バックアップが OneDrive 全体をダウンロードしてしまわないようにするためです。"
+ },
+ "498699012313": {
+  "en": "This is the backup folder on my own server. Each computer has its own folder, and the script sits next to them, so every PC on the network can run the same copy.",
+  "t": "これは私のサーバーにあるバックアップフォルダーです。コンピューターごとに専用のフォルダーがあり、スクリプトはその横に置いてあるので、ネットワーク上のどの PC からも同じスクリプトを実行できます。"
+ },
+ "499002b61599": {
+  "en": "It writes a list of what it would copy. Read it. This is the moment to notice that your project folder is on <code>D:</code>, which you can add with <code>-AdditionalPaths 'D:\\Projects'</code>.",
+  "t": "コピーするはずのものの一覧が書き出されます。目を通してください。プロジェクトのフォルダーが <code>D:</code> にあることに気づくのは、このタイミングです。その場合は <code>-AdditionalPaths 'D:\\Projects'</code> で追加できます。"
+ },
+ "4b81666c48c8": {
+  "en": "Let the task send you a message when it fails. The script ends with a different number for a clean run, for skipped files and for a failure.",
+  "t": "失敗したときにタスクからメッセージが届くようにします。スクリプトの終了コードは、問題なく終わったとき、スキップしたファイルがあるとき、失敗したときで異なります。"
+ },
+ "5daa19c47587": {
+  "en": "Step 2: Run it",
+  "t": "ステップ 2：実行する"
+ },
+ "5defa327369f": {
+  "en": "The laptop doesn’t turn on. Your documents are in OneDrive, so you buy a new one and sign in. Then the questions start. Which programs did you have? Where was the export folder of the accounting program? Which printer settings made the labels fit? Nobody ever wrote that down, because it was all on the laptop.",
+  "t": "ノート PC の電源が入りません。ドキュメントは OneDrive にあるので、新しい PC を買ってサインインします。そこから疑問が始まります。どのプログラムを入れていたのか。会計ソフトのエクスポート先フォルダーはどこだったのか。ラベルがぴったり収まるプリンター設定はどれだったのか。誰も書き留めていませんでした。すべてそのノート PC の中にあったからです。"
+ },
+ "5f2c53c9e111": {
+  "en": "Code that is already in Git",
+  "t": "すでに Git にあるコード"
+ },
+ "6099a7e4abf1": {
+  "en": "<strong>It isn’t enough on its own.</strong> A fire or a thief takes the PC and the server together, and an attacker who controls your PC may reach the share. Keep one more copy somewhere else, and disconnect it.",
+  "t": "<strong>これだけでは足りません。</strong>火事や泥棒は PC とサーバーを一緒に奪いますし、PC を乗っ取った攻撃者は共有フォルダーに到達するかもしれません。もう 1 つのコピーを別の場所に置き、接続を外しておいてください。"
+ },
+ "70a3290f3563": {
+  "en": "Inside the backup, the <code>_System</code> folder has the part that a synced folder doesn’t give you:",
+  "t": "バックアップの中の <code>_System</code> フォルダーには、同期フォルダーでは手に入らないものが入っています。"
+ },
+ "81c175281a31": {
+  "en": "What is worth saving",
+  "t": "保存する価値があるもの"
+ },
+ "87634db79f3f": {
+  "en": "The right column matters as much as the left one. A backup that copies every cache takes hours, and a backup that takes hours gets switched off.",
+  "t": "右の列は左の列と同じくらい大切です。キャッシュまで全部コピーするバックアップは何時間もかかり、何時間もかかるバックアップはやがて止められてしまいます。"
+ },
+ "8c427ad3d1f1": {
+  "en": "If nobody in your company knows what would happen if one important PC died tonight, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you find out calmly.",
+  "t": "大事な PC が 1 台、今夜壊れたらどうなるのか。社内の誰にもわからないなら、<a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> が落ち着いて確かめるお手伝いをします。"
+ },
+ "91b877d227c2": {
+  "en": "<strong>Option B: Make an image of the whole disk.</strong> It brings back everything, exactly as it was. It is large, it is slow, and it is awkward when you only want one folder or when the new PC is a different model.",
+  "t": "<strong>選択肢 B：ディスク全体のイメージを作る。</strong>すべてが元のままの状態で戻ります。その代わり、サイズが大きく、時間がかかり、フォルダーを 1 つだけ戻したいときや新しい PC が別の機種のときには扱いにくいものです。"
+ },
+ "9377634186af": {
+  "en": "In a test, one file was deleted from the copy and another one was damaged:",
+  "t": "テストでは、コピーからファイルを 1 つ削除し、もう 1 つを壊しておきました。"
+ },
+ "9b2b3dd93304": {
+  "en": "There are also lists of your printers, network drives and environment variables.",
+  "t": "プリンター、ネットワークドライブ、環境変数の一覧もあります。"
+ },
+ "9ea57d4db76a": {
+  "en": "Add the folders of the programs that are special to your business to the test in Step 4.",
+  "t": "自分のビジネスに特有のプログラムのフォルダーを、ステップ 4 のテストに加えます。"
+ },
+ "a04e1be89cc3": {
+  "en": "The script’s page has the commands for a weekly task. Then put a date in your calendar, twice a year, to restore one folder by hand. A task that quietly stopped in March is a very common way to lose a year.",
+  "t": "週 1 回のタスクにするためのコマンドは、スクリプトのページにあります。そのうえで、年に 2 回、フォルダーを 1 つ手作業で復元する日をカレンダーに入れてください。3 月にひっそり止まっていたタスクは、1 年分のデータを失うとてもよくある原因です。"
+ },
+ "a212b2e719ef": {
+  "en": "Caches and temporary files",
+  "t": "キャッシュと一時ファイル"
+ },
+ "b22983a4b6c2": {
+  "en": "Step 4: Check that the files come back",
+  "t": "ステップ 4：ファイルが戻ってくるか確かめる"
+ },
+ "b3904cb7d890": {
+  "en": "<code>winget-packages.json</code> can install many of them again with one command: <code>winget import -i winget-packages.json</code>. It only covers the programs that <a href=\"https://learn.microsoft.com/en-us/windows/package-manager/winget/export\">winget</a> recognizes.",
+  "t": "<code>winget-packages.json</code> があれば、その多くを 1 つのコマンド <code>winget import -i winget-packages.json</code> で入れ直せます。対象になるのは、<a href=\"https://learn.microsoft.com/en-us/windows/package-manager/winget/export\">winget</a> が認識するプログラムだけです。"
+ },
+ "b52964fd5602": {
+  "en": "This check was tested with PowerShell 7 on Linux, on a small folder. It uses only standard commands, but run it once on a folder that you know before you rely on it.",
+  "t": "このチェックは、Linux 上の PowerShell 7 で、小さなフォルダーを使ってテストしました。標準のコマンドしか使っていませんが、頼りにする前に、中身をよく知っているフォルダーで一度実行してください。"
+ },
+ "b6345fe78c28": {
+  "en": "Download the script, open PowerShell as administrator, and start with a dry run. Replace the destination with a folder on your own server or on an external disk.",
+  "t": "スクリプトをダウンロードし、管理者として PowerShell を開いて、まずドライランから始めます。コピー先は、自分のサーバーか外付けディスクのフォルダーに置き換えてください。"
+ },
+ "bc525589cd2b": {
+  "en": "Documents, pictures, desktop",
+  "t": "ドキュメント、ピクチャ、デスクトップ"
+ },
+ "c6cf9c1b97ee": {
+  "en": "<strong>It doesn’t bring back Windows.</strong> You start with a fresh installation.",
+  "t": "<strong>Windows は戻りません。</strong>新規インストールから始めることになります。"
+ },
+ "ca274c03010d": {
+  "en": "The PC Backup folder on a home server in Windows Explorer: three folders, one for each computer, with their names covered, next to the Backup-PC script and its runner",
+  "t": "Windows エクスプローラーで開いた自宅サーバーの PC Backup フォルダー。コンピューターごとに 1 つずつ、名前を隠した 3 つのフォルダーがあり、その横に Backup-PC スクリプトと実行用ファイルがある"
+ },
+ "cb4774843d62": {
+  "en": "Step 5: Put it on a schedule",
+  "t": "ステップ 5：スケジュールに載せる"
+ },
+ "d8a62b25a257": {
+  "en": "<code>installed-programs.csv</code> lists every program that Windows knows about.",
+  "t": "<code>installed-programs.csv</code> には、Windows が把握しているすべてのプログラムが並んでいます。"
+ },
+ "d91ebab8da4f": {
+  "en": "Windows itself",
+  "t": "Windows 本体"
+ },
+ "da856c9c850c": {
+  "en": "Your documents are the easy part. The list of programs, the settings and the proof that it works are the rest.",
+  "t": "ドキュメントは簡単な部分です。残りは、プログラムの一覧、設定、そして実際に戻せるという証拠です。"
+ },
+ "dbcc78a57639": {
+  "en": "Step 3: Look at the list of programs",
+  "t": "ステップ 3：プログラムの一覧を見る"
+ },
+ "ebce73ff249d": {
+  "en": "Programs you can install again",
+  "t": "入れ直せるプログラム"
+ },
+ "efc007a393f6": {
+  "en": "Save",
+  "t": "保存する"
+ },
+ "f40d73595229": {
+  "en": "People plan for losing their files, and then spend a week on everything else. A list of programs takes no space and saves days. A backup that you have tested once is worth more than ten that you haven’t.",
+  "t": "人はファイルをなくすことには備えますが、その後、それ以外のすべてに 1 週間を費やします。プログラムの一覧は場所を取らず、何日もの手間を省いてくれます。一度テストしたバックアップ 1 つは、テストしていない 10 個よりも価値があります。"
+ },
+ "f87886307ea4": {
+  "en": "Write one page about how to restore, and print it. You will need it when the PC doesn’t start.",
+  "t": "復元の手順を 1 ページにまとめて、印刷しておきます。必要になるのは、PC が起動しないときです。"
+ },
+ "f8f8ccabd37a": {
+  "en": "A list of your programs",
+  "t": "プログラムの一覧"
+ },
+ "fc91eeb9b89d": {
+  "en": "Step 1: Try it without copying anything",
+  "t": "ステップ 1：何もコピーせずに試す"
+ },
+ "fca1ecacd7df": {
+  "en": "Bookmarks and profiles",
+  "t": "ブックマークとプロファイル"
+ },
+ "fe9545a33ff1": {
+  "en": "This article shows how to back up a Windows PC to a server in your own network, including the things that a synced folder leaves out, and how to check that the backup is good.",
+  "t": "この記事では、同期フォルダーが取りこぼすものも含めて、Windows PC を自分のネットワーク内のサーバーにバックアップする方法と、そのバックアップが正常かどうかを確かめる方法を紹介します。"
+ }
+}

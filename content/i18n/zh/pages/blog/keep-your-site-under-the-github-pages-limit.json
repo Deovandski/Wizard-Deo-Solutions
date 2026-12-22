@@ -1,0 +1,126 @@
+{
+ "02637b72ea49": {
+  "en": "Step 3: Add a safety net",
+  "t": "第 3 步：加一张安全网"
+ },
+ "06efd238e46d": {
+  "en": "<strong>Lower the quality of the largest copies.</strong> On my website, going from quality 80 to 72 for 724 large copies saved another 53 MB.",
+  "t": "<strong>降低最大那些副本的质量。</strong>在我的网站上，把 724 张大图副本的质量从 80 降到 72，又省下了 53 MB。"
+ },
+ "1378be3bb7dc": {
+  "en": "Astro normally leaves an original out when only its small copies are used. In a test with Astro 7.4 and three photos of 8 MB, the original stayed in the build as soon as the code read the photo’s own address, called <code>src</code>:",
+  "t": "通常，当只用到小尺寸副本时，Astro 会把原图排除在外。在一次使用 Astro 7.4 和三张 8 MB 照片的测试中，只要代码读取了照片自身的地址（名为 <code>src</code>），原图就会留在构建里："
+ },
+ "1b1733479009": {
+  "en": "<strong>It can’t see names that are put together while the page runs.</strong> If a script builds <code>\"photo-\" + number + \".jpg\"</code>, that picture looks unused. This is why the dry run comes first.",
+  "t": "<strong>它看不到在页面运行时拼接出来的名称。</strong>如果脚本会拼出 <code>\"photo-\" + number + \".jpg\"</code>，那张图片看起来就像没被使用。所以才要先试运行。"
+ },
+ "234e9a2f1312": {
+  "en": "You add photos to your website for months and everything works. Then one day the deploy fails because the site is too big. That makes no sense to you, because your pages only show small copies of those photos, and they load quickly.",
+  "t": "好几个月来，你一直往网站上加照片，一切正常。然后有一天，部署因为网站太大而失败了。你觉得没有道理，因为你的页面只显示那些照片的小尺寸副本，而且加载很快。"
+ },
+ "2e4a8e6da9cb": {
+  "en": "If you see <code>.jpg</code> files of several megabytes next to small <code>.webp</code> files with the same name, you have this problem.",
+  "t": "如果你看到好几 MB 的 <code>.jpg</code> 文件，旁边还有同名的小 <code>.webp</code> 文件，那你就遇到了这个问题。"
+ },
+ "33b8898dabd5": {
+  "en": "Option C: Leave out what no page uses",
+  "t": "方案 C：去掉没有页面使用的东西"
+ },
+ "34fb39e64f7d": {
+  "en": "<strong>It doesn’t make pages faster.</strong> Nobody was downloading those files. For speed, <a href=\"../set-a-page-weight-budget/\">set a page weight budget</a>.",
+  "t": "<strong>它不会让页面变快。</strong>本来就没有人在下载那些文件。要提升速度，请<a href=\"../set-a-page-weight-budget/\">设定页面体积预算</a>。"
+ },
+ "35f4ee7a1a4c": {
+  "en": "Step 4: Fail before GitHub does",
+  "t": "第 4 步：赶在 GitHub 之前失败"
+ },
+ "386c925f0f6c": {
+  "en": "After those originals were left out, the same website was 180 MB.",
+  "t": "去掉那些原图之后，同一个网站是 180 MB。"
+ },
+ "41c346143425": {
+  "en": "<strong>It doesn’t make your repository smaller.</strong> The originals are still in Git, and GitHub recommends keeping that under 1 GB too.",
+  "t": "<strong>它不会让你的仓库变小。</strong>原图仍然在 Git 里，而 GitHub 建议仓库也保持在 1 GB 以下。"
+ },
+ "492f9087af07": {
+  "en": "Step 2: Fix the cause",
+  "t": "第 2 步：解决根源"
+ },
+ "532b205dd32e": {
+  "en": "For the test with three photos, it printed:",
+  "t": "对于用三张照片做的测试，它打印出："
+ },
+ "567c8013e648": {
+  "en": "<strong>Option A: Shrink the photos before you add them.</strong> This helps in any case, because it also keeps your repository small. It depends on everyone remembering to do it, and you lose the originals unless you keep them somewhere else.",
+  "t": "<strong>方案 A：添加照片之前先缩小。</strong>这无论如何都有好处，因为它也能让仓库保持小巧。但它要靠每个人都记得去做，而且除非把原图存在别处，否则你会失去它们。"
+ },
+ "5eb94b914698": {
+  "en": "Add a step that stops the build at 800 MB, so you have time to act. If your site is built into another folder, change <code>dist</code>:",
+  "t": "加一个在 800 MB 时停止构建的步骤，这样你就有时间采取行动。如果你的网站构建到另一个文件夹，请修改 <code>dist</code>："
+ },
+ "6bfbb7972b59": {
+  "en": "What happened to my website",
+  "t": "我的网站发生了什么"
+ },
+ "71f295cb2a59": {
+  "en": "<strong>Look at what you copy for each language.</strong> If your site is translated, make sure that all the languages share one folder of pictures.",
+  "t": "<strong>看看你为每种语言复制了什么。</strong>如果你的网站有多种语言，请确保所有语言共用一个图片文件夹。"
+ },
+ "74a91307b74e": {
+  "en": "It only deletes from the finished build. The photos in your source folder are not touched.",
+  "t": "它只从构建好的成品里删除。源文件夹里的照片不会被动到。"
+ },
+ "950a46a44816": {
+  "en": "One line like that in a shared gallery component adds every photo on the site. If you want a large version for a photo viewer, make one with <code>getImage</code> and a width of about 1800 instead of linking to the original.",
+  "t": "共用的图库组件里只要有这样一行，网站上的每张照片都会被加进去。如果你想在照片查看器里用大图，请用 <code>getImage</code> 生成一张宽度约 1800 的，而不要链接到原图。"
+ },
+ "c1a1b8c83470": {
+  "en": "<strong>Option B: Move the pictures to another service.</strong> Storage services have room for far more than 1 GB. You also get another account, another bill, and another company that sees your visitors. For a site that really has gigabytes of pictures to show, this is the right answer.",
+  "t": "<strong>方案 B：把图片搬到另一项服务。</strong>存储服务的空间远不止 1 GB。但你也会多一个账号、多一份账单，还多了一家能看到你访客的公司。对于真的有好几 GB 图片要展示的网站，这是正确答案。"
+ },
+ "c92010c1e4f5": {
+  "en": "When Your Website Is Too Big to Deploy: Finding the Photos Nobody Sees · Blog",
+  "t": "当你的网站大到无法部署：找出没人看到的照片 · 博客"
+ },
+ "cb12c4ade767": {
+  "en": "A build folder is easy to ignore, because everything on the pages looks fine. Open yours once and sort it by size. The largest files in it may be ones that no visitor has ever seen.",
+  "t": "构建文件夹很容易被忽视，因为页面上的一切看起来都很好。打开你的看一次，按大小排序。里面最大的文件，可能是没有任何访客见过的。"
+ },
+ "cc8625653fd7": {
+  "en": "Step 1: Find out what is taking the space",
+  "t": "第 1 步：查明是什么占了空间"
+ },
+ "d39d3a305b7a": {
+  "en": "<strong>Check for missing pictures as well.</strong> <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Test-StaticSite\">Test-StaticSite</a> checks that every picture on every page exists, which is a good test to run right after you delete some.",
+  "t": "<strong>也检查有没有缺失的图片。</strong><a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Test-StaticSite\">Test-StaticSite</a> 会检查每个页面上的每张图片是否存在，很适合在你刚删除一些图片之后运行。"
+ },
+ "dbde3927ab4a": {
+  "en": "When the list looks right, run it without <code>--dry-run</code> after every build. In <code>package.json</code>:",
+  "t": "当列表看起来没问题时，在每次构建之后运行它，去掉 <code>--dry-run</code>。在 <code>package.json</code> 里："
+ },
+ "e864f18e3c8b": {
+  "en": "Build the site and list the biggest files. For Astro, look in <code>dist/_astro</code>:",
+  "t": "构建网站，列出最大的文件。对于 Astro，请查看 <code>dist/_astro</code>："
+ },
+ "f10d4b911dd9": {
+  "en": "If your website has outgrown the place it lives in, <a href=\"https://www.wizarddeosolutions.com/\">get in touch</a>.",
+  "t": "如果你的网站已经超出了它所在的地方能容纳的程度，<a href=\"https://www.wizarddeosolutions.com/\">请与我联系</a>。"
+ },
+ "f2a377f0ad62": {
+  "en": "How a 1.25 GB website became 180 MB without removing a single photo from its pages.",
+  "t": "一个 1.25 GB 的网站，如何在页面上一张照片都没少的情况下变成 180 MB。"
+ },
+ "f3090c5dce30": {
+  "en": "This article shows how to find the pictures that are in your build and on none of your pages, how to remove them, and how to get a warning before it happens again.",
+  "t": "本文介绍如何找出在构建里却不在任何页面上的图片，如何移除它们，以及如何在再次发生之前得到警告。"
+ },
+ "f93ae361228a": {
+  "en": "GitHub Pages has <a href=\"https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits\">a limit of 1 GB</a> for a published site. In November, <a href=\"https://deovandski.com/\">my personal website</a> reached 1.25 GB. It is built with Astro, which makes small copies of each photo for the pages. The full-size originals were in the build as well, some of them around 11 MB each, and no page used them.",
+  "t": "GitHub Pages 对已发布的网站有 <a href=\"https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits\">1 GB 的上限</a>。十一月，<a href=\"https://deovandski.com/\">我的个人网站</a>达到了 1.25 GB。它是用 Astro 构建的，Astro 会为页面生成每张照片的小尺寸副本。可是全尺寸的原图也在构建里，其中有些每张约 11 MB，而没有任何页面使用它们。"
+ },
+ "fa4137a89c41": {
+  "en": "You won’t catch every case by reading code. <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Remove-UnusedBuildImages\">Remove-UnusedBuildImages</a> reads all the finished pages, scripts and styles, and lists each picture that none of them mention. It is a Python script with nothing to install. Start with a dry run:",
+  "t": "光靠读代码，你抓不住每一种情况。<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Remove-UnusedBuildImages\">Remove-UnusedBuildImages</a> 会读取所有成品页面、脚本和样式，并列出它们都没有提到的每一张图片。它是一个 Python 脚本，不需要安装任何东西。先来一次试运行："
+ }
+}

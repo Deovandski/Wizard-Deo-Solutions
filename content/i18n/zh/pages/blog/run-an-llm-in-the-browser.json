@@ -1,0 +1,130 @@
+{
+ "0877e8c7c422": {
+  "en": "Option C: The model runs in the browser",
+  "t": "方案 C：模型在浏览器里运行"
+ },
+ "111cdabdad3e": {
+  "en": "<a href=\"https://github.com/mlc-ai/web-llm\">WebLLM</a> is an open source library that runs language models inside a web page. It uses WebGPU, which lets a page use the computer’s graphics card, and which is <a href=\"https://web.dev/blog/webgpu-supported-major-browsers\">now supported in the major browsers</a>. You publish ordinary files. Each visitor’s computer downloads the model once and does the work itself.",
+  "t": "<a href=\"https://github.com/mlc-ai/web-llm\">WebLLM</a> 是一个开源库，可以在网页里运行语言模型。它使用 WebGPU，让页面能够使用电脑的显卡，而且<a href=\"https://web.dev/blog/webgpu-supported-major-browsers\">主流浏览器现在都已支持</a>。你发布的是普通文件。每位访客的电脑只需下载一次模型，然后自己完成工作。"
+ },
+ "14659ff754e1": {
+  "en": "<strong>Prove it.</strong> Open the browser’s developer tools, choose the Network tab, and summarize a note. After the model has loaded, you should see no request that carries your text.",
+  "t": "<strong>证明给人看。</strong>打开浏览器的开发者工具，选择“网络”（Network）标签页，然后总结一条备注。模型加载完之后，你应该看不到任何带着你的文字的请求。"
+ },
+ "167bdde9a57f": {
+  "en": "<strong>Offer a smaller model.</strong> WebLLM includes many. Let people with weaker computers choose one.",
+  "t": "<strong>提供一个更小的模型。</strong>WebLLM 自带很多模型。让电脑性能较弱的人自己选一个。"
+ },
+ "250bf1fbdad8": {
+  "en": "I should be clear about what was tested. That message comes from a real run in a browser without WebGPU. The rest of this short page was tested with a stand-in for the model, because the test machine had no graphics card. SoundAlike uses the same library, worker and model. Try the page on your own hardware before you build on it.",
+  "t": "我应该说清楚哪些测试过。那条消息来自在没有 WebGPU 的浏览器里的一次真实运行。这个简短页面的其余部分，是用模型的替身来测试的，因为测试机没有显卡。SoundAlike 使用的是同样的库、worker 和模型。在以它为基础继续开发之前，请先在你自己的硬件上试试这个页面。"
+ },
+ "3528378e1389": {
+  "en": "Two details are deliberate. The page checks the graphics card before it offers the button, so nobody downloads gigabytes for nothing. Nothing large is downloaded until the visitor asks for it.",
+  "t": "有两个细节是有意为之。页面在提供按钮之前会先检查显卡，这样就没有人会白白下载好几 GB。在访客提出要求之前，不会下载任何大文件。"
+ },
+ "37c83439501d": {
+  "en": "You need Node.js. In an empty folder:",
+  "t": "你需要 Node.js。在一个空文件夹里："
+ },
+ "3baadc2862bc": {
+  "en": "For most tasks, a cloud model under a good contract is still the easier choice. When the text can’t leave, you no longer have to choose between buying a server and giving up. For short summaries and rewrites, the computer on the desk may be enough.",
+  "t": "对于大多数任务，签有良好合同的云端模型仍然是更省事的选择。但当文字不能离开时，你不必再在买服务器和放弃之间二选一。对于简短的总结和改写，桌上的那台电脑也许就够了。"
+ },
+ "3d9f3cadddb4": {
+  "en": "<strong>The rest of the page counts too.</strong> Analytics, chat widgets and browser extensions may be able to read what is typed. Keep them off this page.",
+  "t": "<strong>页面的其余部分也要算进去。</strong>统计分析、聊天小部件和浏览器扩展，可能读得到输入的内容。别让它们出现在这个页面上。"
+ },
+ "3eec8094943b": {
+  "en": "A worker runs apart from the page, so typing and scrolling stay smooth while the model thinks. Save this as <code>worker.js</code>:",
+  "t": "worker 独立于页面运行，所以模型思考时，打字和滚动依然流畅。把它保存为 <code>worker.js</code>："
+ },
+ "42bbfb524817": {
+  "en": "Keeping the text on the computer removes one risk. Whether it meets your contract or the law is still a question for the person who handles those.",
+  "t": "把文字留在电脑上，消除了一种风险。它是否符合你们的合同或法律，仍然是要问负责这些事务的人的问题。"
+ },
+ "46a0c2ff2581": {
+  "en": "<strong>The first use is slow.</strong> The browser has to download a few gigabytes. After that, the model is kept in the browser’s storage.",
+  "t": "<strong>第一次使用很慢。</strong>浏览器要下载好几 GB。之后，模型会保存在浏览器的存储里。"
+ },
+ "5b635bdfae43": {
+  "en": "Step 5: Run it",
+  "t": "第 5 步：运行它"
+ },
+ "7910a9ed24ad": {
+  "en": "This article shows how to run the model inside the web browser, on the computer that already has the text open. I used this approach in <a href=\"https://deovandski.github.io/HusbandOutWorld-SoundAlike/tech-specs/\">SoundAlike</a>, a free page that rewrites text in the voice of characters from my light novels. It has no server that could see what a visitor types.",
+  "t": "本文介绍如何在网页浏览器里运行模型，就在已经打开那段文字的电脑上。我在 <a href=\"https://deovandski.github.io/HusbandOutWorld-SoundAlike/tech-specs/\">SoundAlike</a> 里用了这个办法，那是一个免费页面，用我轻小说角色的口吻改写文字。它没有服务器，自然也就看不到访客输入了什么。"
+ },
+ "81899b4f574b": {
+  "en": "Step 3: Put the model in a worker",
+  "t": "第 3 步：把模型放进 worker"
+ },
+ "840de5444fa4": {
+  "en": "<strong>Lock the page down.</strong> A Content Security Policy lists the addresses that a page may contact, and the browser blocks the rest.",
+  "t": "<strong>把页面锁紧。</strong>内容安全策略会列出页面可以联系的地址，其余的由浏览器拦截。"
+ },
+ "89fae675c8bb": {
+  "en": "Save this as <code>index.html</code>:",
+  "t": "把它保存为 <code>index.html</code>："
+ },
+ "8ed7ae68792c": {
+  "en": "The model comes to the text, so the text never has to go anywhere.",
+  "t": "让模型来到文字身边，文字就哪里都不必去。"
+ },
+ "943a47951e15": {
+  "en": "Save this as <code>main.js</code>:",
+  "t": "把它保存为 <code>main.js</code>："
+ },
+ "a3c7d53333ff": {
+  "en": "<strong>It needs a decent graphics card.</strong> WebLLM lists this model at about 3.9 GB of graphics memory. A larger one that SoundAlike offers needs about 6.4 GB. Many office laptops and most phones will struggle.",
+  "t": "<strong>它需要一块像样的显卡。</strong>WebLLM 标注这个模型大约需要 3.9 GB 显存。SoundAlike 提供的一个更大的模型大约需要 6.4 GB。很多办公笔记本和大多数手机都会很吃力。"
+ },
+ "a67ea264b504": {
+  "en": "If you have text that can’t be sent out and a task that AI could help with, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you decide which of these three options fits.",
+  "t": "如果你有不能外发的文字，又有一项 AI 能帮上忙的任务，<a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> 可以帮你判断这三种方案中哪一种合适。"
+ },
+ "b28cd88ff865": {
+  "en": "Step 1: Set up the project",
+  "t": "第 1 步：设置项目"
+ },
+ "bb97522cf5e3": {
+  "en": "Open the address it prints. On a computer that can’t run the model, the page says so and stops there:",
+  "t": "打开它打印出来的地址。在无法运行模型的电脑上，页面会说明这一点，并就此停下："
+ },
+ "bd8d7f4a082f": {
+  "en": "<strong>Small models make mistakes.</strong> Check the answers, as in <a href=\"../check-ai-answers-before-anyone-sees-them/\">checking AI answers before anyone sees them</a>.",
+  "t": "<strong>小模型会犯错。</strong>请检查回答，做法见<a href=\"../check-ai-answers-before-anyone-sees-them/\">在任何人看到之前检查 AI 的回答</a>。"
+ },
+ "bdad8a7dab17": {
+  "en": "Step 2: Create the page",
+  "t": "第 2 步：创建页面"
+ },
+ "bec36d65adcf": {
+  "en": "Step 4: Check the computer first, then load",
+  "t": "第 4 步：先检查电脑，再加载"
+ },
+ "bef5a167ba33": {
+  "en": "<strong>Downloads are still visible.</strong> The model files come from Hugging Face and GitHub, so those companies see the computer’s internet address. They do not see the text. You can host the files yourself if that matters.",
+  "t": "<strong>下载仍然是可见的。</strong>模型文件来自 Hugging Face 和 GitHub，所以这些公司会看到电脑的 IP 地址。它们看不到文字。如果这一点很要紧，你可以自己托管这些文件。"
+ },
+ "c7f524d0d355": {
+  "en": "<strong>Option A: A cloud service under contract.</strong> Business plans often come with promises about storage and training. This gives you the best models and the least work. If your contract allows it, start here.",
+  "t": "<strong>方案 A：签有合同的云服务。</strong>商业方案往往附带关于存储和训练的承诺。这能给你最好的模型和最少的工作量。如果你们的合同允许，就从这里开始。"
+ },
+ "d75dfc8b0980": {
+  "en": "When Customer Text Can't Leave the Building: Running an LLM in the Browser · Blog",
+  "t": "当客户的文字不能离开公司：在浏览器里运行 LLM · 博客"
+ },
+ "e540f465a8c3": {
+  "en": "What to know before you rely on it",
+  "t": "依赖它之前要知道的事"
+ },
+ "ea333bdb5681": {
+  "en": "Your team wants AI to summarize customer notes. The notes hold names, addresses and complaints. Your contract says that they may not be sent to another company, and every AI service you look at is another company.",
+  "t": "你的团队想用 AI 来总结客户备注。备注里有姓名、地址和投诉。你们的合同规定，这些内容不得发送给其他公司，而你看过的每一项 AI 服务都是其他公司。"
+ },
+ "ed6a18d3cd97": {
+  "en": "<strong>Option B: A model on your own server.</strong> The text stays in your network. You also have to buy a graphics card, run the server, keep it secure and share it between everyone who needs it.",
+  "t": "<strong>方案 B：在自己的服务器上运行模型。</strong>文字留在你的网络里。但你还得买显卡、运行服务器、保证它的安全，并在所有需要它的人之间共享。"
+ }
+}

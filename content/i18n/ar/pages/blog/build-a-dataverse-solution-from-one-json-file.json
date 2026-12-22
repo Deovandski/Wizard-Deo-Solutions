@@ -1,0 +1,142 @@
+{
+ "0ed0e718128e": {
+  "en": "If you would like help designing or cleaning up a Dataverse solution, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help.",
+  "t": "إذا أردت مساعدة في تصميم حل Dataverse أو تنظيفه، فيمكن لـ <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> أن تساعدك."
+ },
+ "1e4301a62743": {
+  "en": "What Microsoft gives you",
+  "t": "ما الذي تقدمه لك Microsoft"
+ },
+ "2148fdb74cba": {
+  "en": "<strong>Change it and build again.</strong> Component IDs come from the names, so a new build is made to update the same tables instead of adding copies. Raise the version number each time.",
+  "t": "<strong>غيّره وابنِ من جديد.</strong> تأتي معرّفات المكونات من الأسماء، لذا صُمّم البناء الجديد ليحدّث الجداول نفسها بدلًا من إضافة نسخ. ارفع رقم الإصدار في كل مرة."
+ },
+ "2771f73744d4": {
+  "en": "The dry run prints what would be created and writes nothing:",
+  "t": "يطبع التشغيل التجريبي ما كان سيُنشأ ولا يكتب شيئًا:"
+ },
+ "277bd9949d09": {
+  "en": "Describe your tables, views and roles once, and let a script write the solution for you.",
+  "t": "صِف جداولك وطرق عرضك وأدوارك مرة واحدة، ودع سكربتًا يكتب الحل عنك."
+ },
+ "2e2861930e0b": {
+  "en": "This article shows how to describe a small Dataverse solution in one JSON file, check it before anything is created, and turn it into a zip file you can import.",
+  "t": "يوضح هذا المقال كيف تصف حل Dataverse صغيرًا في ملف JSON واحد، وتفحصه قبل إنشاء أي شيء، وتحوّله إلى ملف مضغوط يمكنك استيراده."
+ },
+ "3676ddaf2132": {
+  "en": "Run the same command without <code>--dry-run</code>:",
+  "t": "شغّل الأمر نفسه من دون <code>--dry-run</code>:"
+ },
+ "3a1c7048d4a1": {
+  "en": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/New-DataverseSolution\">New-DataverseSolution</a> is an open source Python script from my collection. It reads a JSON file and writes an unmanaged solution zip. It needs Python 3.9 or later and nothing else.",
+  "t": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/New-DataverseSolution\">New-DataverseSolution</a> سكربت Python مفتوح المصدر من مجموعتي. يقرأ ملف JSON ويكتب ملفًا مضغوطًا لحل غير مُدار. يحتاج إلى Python 3.9 أو أحدث ولا شيء غير ذلك."
+ },
+ "46150161b1c9": {
+  "en": "Step 4: Import it into a development environment",
+  "t": "الخطوة 4: استورده إلى بيئة تطوير"
+ },
+ "50218637ebfb": {
+  "en": "In the maker portal, go to <strong>Solutions</strong> and select <strong>Import solution</strong>.",
+  "t": "في مدخل الإنشاء، انتقل إلى <strong>الحلول (Solutions)</strong> وحدد <strong>استيراد حل (Import solution)</strong>."
+ },
+ "5f598423d96b": {
+  "en": "Microsoft also documents creating tables from code with the <a href=\"https://learn.microsoft.com/en-us/powerapps/developer/data-platform/webapi/create-update-entity-definitions-using-web-api\">Dataverse Web API</a>. It is the supported way to do this in code, and a good fit when you already have an app registration and are comfortable writing the calls.",
+  "t": "توثّق Microsoft أيضًا إنشاء الجداول من الشيفرة باستخدام <a href=\"https://learn.microsoft.com/en-us/powerapps/developer/data-platform/webapi/create-update-entity-definitions-using-web-api\">Dataverse Web API</a>. وهي الطريقة المدعومة لفعل ذلك بالشيفرة، ومناسبة جدًا عندما يكون لديك تسجيل تطبيق وتكون مرتاحًا لكتابة الاستدعاءات."
+ },
+ "699b4d0e29d3": {
+  "en": "Open the table, the view and the role, and check each one. The output in this article comes from the script, so this is where you confirm the result in Dataverse.",
+  "t": "افتح الجدول وطريقة العرض والدور، وافحص كلًا منها. المخرجات في هذا المقال تأتي من السكربت، لذا هنا تؤكد النتيجة في Dataverse."
+ },
+ "6d628b056f52": {
+  "en": "Describe a small Dataverse solution in one JSON file, check it before anything is created, and turn it into a zip file you can import into a development environment.",
+  "t": "صِف حل Dataverse صغيرًا في ملف JSON واحد، وافحصه قبل إنشاء أي شيء، وحوّله إلى ملف مضغوط يمكنك استيراده إلى بيئة تطوير."
+ },
+ "704c0d416de2": {
+  "en": "Save this as <code>solution.json</code>. It holds one choice, one table with three extra columns, one view and one security role.",
+  "t": "احفظ هذا باسم <code>solution.json</code>. يحتوي على قائمة خيارات واحدة، وجدول واحد بثلاثة أعمدة إضافية، وطريقة عرض واحدة، ودور أمان واحد."
+ },
+ "718f66ca982c": {
+  "en": "When Clicking Through the Maker Portal Isn't Enough: Building a Dataverse Solution from One JSON File",
+  "t": "عندما لا يكفي النقر عبر مدخل الإنشاء: بناء حل Dataverse من ملف JSON واحد"
+ },
+ "71ca8a2c149e": {
+  "en": "Step 3: Build the zip",
+  "t": "الخطوة 3: ابنِ الملف المضغوط"
+ },
+ "7eb4b670a671": {
+  "en": "Once it looks right, export the solution from the development environment. That export is what belongs in source control, and what you promote to test and production.",
+  "t": "بعد أن يبدو صحيحًا، صدّر الحل من بيئة التطوير. ذلك التصدير هو ما ينتمي إلى نظام التحكم بالمصدر، وهو ما ترقّيه إلى بيئتي الاختبار والإنتاج."
+ },
+ "8eb5f21e8a64": {
+  "en": "Step 1: Describe the solution",
+  "t": "الخطوة 1: صِف الحل"
+ },
+ "921635685b34": {
+  "en": "Step 2: Check it before you build it",
+  "t": "الخطوة 2: افحصه قبل أن تبنيه"
+ },
+ "9a0b6bde045a": {
+  "en": "<strong>Know the limits.</strong> Many-to-many relationships, alternate keys, charts, dashboards and business rules are not covered. Removing a column from the JSON does not delete it from Dataverse.",
+  "t": "<strong>اعرف الحدود.</strong> علاقات متعدد إلى متعدد، والمفاتيح البديلة، والمخططات، ولوحات المعلومات، وقواعد العمل غير مشمولة. وإزالة عمود من ملف JSON لا تحذفه من Dataverse."
+ },
+ "a3d6fb2b9b6b": {
+  "en": "For this example, the 45 lines of JSON become <code>ContosoProjects_1_0_0_0_unmanaged.zip</code>, with about 1,200 lines of XML inside that you did not have to write.",
+  "t": "في هذا المثال، تتحول أسطر JSON الـ 45 إلى <code>ContosoProjects_1_0_0_0_unmanaged.zip</code>، وبداخله نحو 1,200 سطر من XML لم تضطر إلى كتابتها."
+ },
+ "a87bc98aa5f6": {
+  "en": "<strong>Option A: The maker portal.</strong> This is the right choice for a table or two. You see what you are building and Dataverse checks each step. The cost shows up later, because there is no file to review and nothing to run again.",
+  "t": "<strong>الخيار أ: مدخل الإنشاء.</strong> هذا هو الاختيار الصحيح لجدول أو جدولين. ترى ما تبنيه، ويفحص Dataverse كل خطوة. لكن الثمن يظهر لاحقًا، إذ لا يوجد ملف لمراجعته ولا شيء يمكن تشغيله من جديد."
+ },
+ "abb5e5f0f621": {
+  "en": "The maker portal is still the best place for small changes, and the Web API is the supported route for code. A JSON file fits in between. It gives you something to review, repeat and hand to a colleague while the design is still cheap to change.",
+  "t": "يبقى مدخل الإنشاء أفضل مكان للتغييرات الصغيرة، وتبقى Web API الطريق المدعوم للشيفرة. وملف JSON يقع بينهما. فهو يمنحك شيئًا تراجعه وتكرره وتسلّمه لزميل بينما لا يزال تغيير التصميم رخيصًا."
+ },
+ "b4c8e1858ecc": {
+  "en": "Select <strong>Publish all customizations</strong>.",
+  "t": "حدد <strong>نشر كل التخصيصات (Publish all customizations)</strong>."
+ },
+ "b574fb14646d": {
+  "en": "<strong>Option B: Export and unpack.</strong> The Power Platform CLI can export a solution from Dataverse and unpack it into files with <code>pac solution export</code> and <code>pac solution unpack</code>. This is how you should keep a solution in source control. It starts from a solution that already exists, though, so the first build is still by hand.",
+  "t": "<strong>الخيار ب: صدّر وفكّ الحزمة.</strong> تستطيع Power Platform CLI تصدير حل من Dataverse وفكّه إلى ملفات باستخدام <code>pac solution export</code> و<code>pac solution unpack</code>. وهكذا ينبغي أن تحتفظ بالحل في نظام التحكم بالمصدر. لكن هذه الطريقة تنطلق من حل موجود أصلًا، فيبقى البناء الأول يدويًا."
+ },
+ "b9d02e7cdfca": {
+  "en": "When Clicking Through the Maker Portal Isn't Enough: Building a Dataverse Solution from One JSON File · Blog",
+  "t": "عندما لا يكفي النقر عبر مدخل الإنشاء: بناء حل Dataverse من ملف JSON واحد · المدونة"
+ },
+ "be953825f8b2": {
+  "en": "Pick the zip file and finish the import.",
+  "t": "اختر الملف المضغوط وأكمل الاستيراد."
+ },
+ "d1d4ec9a42e7": {
+  "en": "Mistakes stop here instead of halfway through an import. If you forget the prefix on a column, you get this:",
+  "t": "تتوقف الأخطاء هنا بدلًا من منتصف عملية الاستيراد. إذا نسيت البادئة في أحد الأعمدة، فستحصل على هذا:"
+ },
+ "d2b40259bf7e": {
+  "en": "None of these gives you a short file that a colleague can read in two minutes and say “that column should be required” before anything exists. For prototypes, demos and first versions, that review is where most of the time is saved.",
+  "t": "لا يمنحك أي منها ملفًا قصيرًا يستطيع زميلك قراءته في دقيقتين والقول «ينبغي أن يكون هذا العمود إلزاميًا» قبل أن يوجد أي شيء. وفي النماذج الأولية والعروض التوضيحية والإصدارات الأولى، تلك المراجعة هي حيث يتوفّر معظم الوقت."
+ },
+ "e222b65dc036": {
+  "en": "<strong>Read this before you use it.</strong> The script writes the solution’s <code>customizations.xml</code> file for you. Microsoft <a href=\"https://learn.microsoft.com/en-us/power-platform/alm/when-edit-customization-file\">does not support</a> defining tables, columns, choices or security roles by editing that file. Treat the zip as a fast way to get a first version into a development environment. Check it there, then export the solution from Dataverse and move that export forward. Never import the generated zip into production.",
+  "t": "<strong>اقرأ هذا قبل استخدامه.</strong> يكتب السكربت ملف <code>customizations.xml</code> الخاص بالحل عنك. و<a href=\"https://learn.microsoft.com/en-us/power-platform/alm/when-edit-customization-file\">لا تدعم</a> Microsoft تعريف الجداول أو الأعمدة أو الخيارات أو أدوار الأمان بتعديل ذلك الملف. تعامل مع الملف المضغوط كطريقة سريعة لإدخال إصدار أول إلى بيئة تطوير. افحصه هناك، ثم صدّر الحل من Dataverse وانقل ذلك التصدير إلى المراحل التالية. ولا تستورد الملف المضغوط المولَّد إلى بيئة الإنتاج أبدًا."
+ },
+ "e39e87fc80e6": {
+  "en": "Option C: One JSON file and a script",
+  "t": "الخيار ج: ملف JSON واحد وسكربت"
+ },
+ "e55fe06587ff": {
+  "en": "You need a new set of Dataverse tables. You open the maker portal, add a table, add its columns one at a time, build a choice, then a view, then a security role. A week later someone asks for the same thing in another environment with a different publisher prefix, and you start clicking again.",
+  "t": "تحتاج إلى مجموعة جديدة من جداول Dataverse. تفتح مدخل الإنشاء (maker portal)، وتضيف جدولًا، وتضيف أعمدته واحدًا تلو الآخر، ثم تبني قائمة خيارات، ثم طريقة عرض، ثم دور أمان. وبعد أسبوع يطلب أحدهم الشيء نفسه في بيئة أخرى ببادئة ناشر مختلفة، فتبدأ النقر من جديد."
+ },
+ "e5b037156219": {
+  "en": "Step 5: Export it and move the export forward",
+  "t": "الخطوة 5: صدّره وانقل التصدير إلى المراحل التالية"
+ },
+ "e80bd5e9829d": {
+  "en": "<strong>Add more to the file.</strong> The script also handles forms, environment variables, a model-driven app, plug-in assemblies, custom APIs and cloud flows.",
+  "t": "<strong>أضف المزيد إلى الملف.</strong> يتعامل السكربت أيضًا مع النماذج، ومتغيرات البيئة، وتطبيق مستند إلى نموذج، وتجميعات المكونات الإضافية، وواجهات API المخصصة، والتدفقات السحابية."
+ },
+ "fd620f007182": {
+  "en": "Where they fall short",
+  "t": "أين تقصّر هذه الطرق"
+ }
+}

@@ -1,0 +1,210 @@
+{
+ "1049acf6a845": {
+  "en": "It should run as administrator for a reason. Windows can then make a snapshot of the disk, and the script copies from it. Without the snapshot, files that are open, such as your mailbox, may be skipped.",
+  "t": "Việc nên chạy với quyền quản trị viên là có lý do. Khi đó Windows có thể tạo một ảnh chụp nhanh của ổ đĩa, và script sao chép từ đó. Không có ảnh chụp nhanh, những tệp đang mở, chẳng hạn hộp thư của bạn, có thể bị bỏ qua."
+ },
+ "14579e42e4d9": {
+  "en": "<strong>Saved browser passwords may not open on another PC.</strong> Browsers protect them with your Windows account. Use a password manager, and don’t count on the copied file.",
+  "t": "<strong>Mật khẩu lưu trong trình duyệt có thể không mở được trên máy khác.</strong> Trình duyệt bảo vệ chúng bằng tài khoản Windows của bạn. Hãy dùng trình quản lý mật khẩu, và đừng trông chờ vào tệp đã sao chép."
+ },
+ "145a9fc8973e": {
+  "en": "Leave out",
+  "t": "Bỏ qua"
+ },
+ "18030811778d": {
+  "en": "<strong>Option C: Copy your files and settings, and write a list of the rest.</strong> You get normal folders that you can open anywhere. Programs are installed again from the list.",
+  "t": "<strong>Phương án C: Sao chép tệp và thiết lập, rồi ghi lại danh sách phần còn lại.</strong> Bạn có những thư mục bình thường, mở ở đâu cũng được. Chương trình thì cài lại theo danh sách."
+ },
+ "25707c96c8d8": {
+  "en": "Back up a Windows PC to your own server with a PowerShell script, keep a list of your programs, and test that the files really come back.",
+  "t": "Sao lưu máy tính Windows lên máy chủ của chính bạn bằng một script PowerShell, giữ danh sách chương trình đã cài và kiểm tra xem tệp có thật sự khôi phục được không."
+ },
+ "2a58ab6b0446": {
+  "en": "<strong>It doesn’t encrypt.</strong> The copy contains private files, and possibly keys and browser profiles. Limit who can open the share.",
+  "t": "<strong>Nó không mã hóa.</strong> Bản sao chứa các tệp riêng tư, và có thể cả khóa cùng hồ sơ trình duyệt. Hãy giới hạn những ai được mở thư mục chia sẻ."
+ },
+ "2ef662d42404": {
+  "en": "When Your PC Dies: Backing Up What Windows Forgets",
+  "t": "Khi máy tính của bạn hỏng: Sao lưu những gì Windows bỏ quên"
+ },
+ "3564fc048365": {
+  "en": "A backup is a promise until you have opened a file from it. This script picks 50 random files from a folder and compares their content with the backup. Save it as <code>Test-Backup.ps1</code>:",
+  "t": "Bản sao lưu chỉ là lời hứa cho đến khi bạn mở được một tệp từ nó. Script này chọn ngẫu nhiên 50 tệp trong một thư mục và so sánh nội dung của chúng với bản sao lưu. Lưu nó với tên <code>Test-Backup.ps1</code>:"
+ },
+ "3613ca56508d": {
+  "en": "When Your PC Dies: Backing Up What Windows Forgets · Blog",
+  "t": "Khi máy tính của bạn hỏng: Sao lưu những gì Windows bỏ quên · Blog"
+ },
+ "3b73c755728b": {
+  "en": "I use Option C, with <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/PowerShell/Backup-PC\">a script</a> that is free to copy.",
+  "t": "Tôi dùng Phương án C, với <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/PowerShell/Backup-PC\">một script</a> mà bạn có thể sao chép miễn phí."
+ },
+ "3d287a3cef02": {
+  "en": "<strong>Option A: Sync your folders to the cloud.</strong> It is easy, and it covers most documents. It is not a complete backup. A file that you delete or damage is soon deleted or damaged in the cloud too, and you depend on how long your provider keeps old versions.",
+  "t": "<strong>Phương án A: Đồng bộ các thư mục lên đám mây.</strong> Cách này dễ và bao quát hầu hết tài liệu. Nhưng nó không phải là bản sao lưu đầy đủ. Một tệp bạn xóa hoặc làm hỏng sẽ sớm bị xóa hoặc hỏng trên đám mây luôn, và bạn phụ thuộc vào việc nhà cung cấp giữ các phiên bản cũ trong bao lâu."
+ },
+ "3e5d9c1dd9a5": {
+  "en": "A file that you changed after the backup is left out by <code>-Before</code>. A <code>MISSING</code> file can also be one that the backup skips on purpose, such as an installer.",
+  "t": "Tệp mà bạn thay đổi sau khi sao lưu sẽ được <code>-Before</code> loại ra. Một tệp <code>MISSING</code> cũng có thể là tệp mà bản sao lưu cố ý bỏ qua, chẳng hạn một trình cài đặt."
+ },
+ "4198a8e292e4": {
+  "en": "Settings of your programs",
+  "t": "Thiết lập của các chương trình"
+ },
+ "43b37f384790": {
+  "en": "Each run goes into a folder with the name of the PC and the date. <code>-KeepLast 8</code> deletes older backups once there are more than eight. Leave it out, and the script never deletes a backup.",
+  "t": "Mỗi lần chạy được lưu vào một thư mục mang tên máy tính và ngày tháng. <code>-KeepLast 8</code> xóa các bản sao lưu cũ hơn khi có nhiều hơn tám bản. Nếu bỏ tham số này, script không bao giờ xóa bản sao lưu nào."
+ },
+ "48949fa356e6": {
+  "en": "<strong>Files that exist only in the cloud are skipped,</strong> so the backup doesn’t download your whole OneDrive.",
+  "t": "<strong>Những tệp chỉ tồn tại trên đám mây sẽ bị bỏ qua,</strong> để việc sao lưu không tải về toàn bộ OneDrive của bạn."
+ },
+ "498699012313": {
+  "en": "This is the backup folder on my own server. Each computer has its own folder, and the script sits next to them, so every PC on the network can run the same copy.",
+  "t": "Đây là thư mục sao lưu trên máy chủ của tôi. Mỗi máy tính có thư mục riêng, và script nằm ngay bên cạnh, nên mọi máy trong mạng đều chạy được cùng một bản."
+ },
+ "499002b61599": {
+  "en": "It writes a list of what it would copy. Read it. This is the moment to notice that your project folder is on <code>D:</code>, which you can add with <code>-AdditionalPaths 'D:\\Projects'</code>.",
+  "t": "Nó ghi ra danh sách những gì sẽ được sao chép. Hãy đọc danh sách đó. Đây là lúc để nhận ra rằng thư mục dự án của bạn nằm ở <code>D:</code>, và bạn có thể thêm nó bằng <code>-AdditionalPaths 'D:\\Projects'</code>."
+ },
+ "4b81666c48c8": {
+  "en": "Let the task send you a message when it fails. The script ends with a different number for a clean run, for skipped files and for a failure.",
+  "t": "Cho tác vụ gửi tin nhắn cho bạn khi nó thất bại. Script kết thúc với một con số khác nhau cho lần chạy suôn sẻ, cho trường hợp có tệp bị bỏ qua và cho trường hợp thất bại."
+ },
+ "5daa19c47587": {
+  "en": "Step 2: Run it",
+  "t": "Bước 2: Chạy thật"
+ },
+ "5defa327369f": {
+  "en": "The laptop doesn’t turn on. Your documents are in OneDrive, so you buy a new one and sign in. Then the questions start. Which programs did you have? Where was the export folder of the accounting program? Which printer settings made the labels fit? Nobody ever wrote that down, because it was all on the laptop.",
+  "t": "Chiếc laptop không bật lên được. Tài liệu của bạn nằm trên OneDrive, nên bạn mua máy mới và đăng nhập. Rồi các câu hỏi bắt đầu. Bạn đã cài những chương trình nào? Thư mục xuất dữ liệu của phần mềm kế toán nằm ở đâu? Thiết lập máy in nào giúp nhãn in ra vừa khổ? Chưa ai từng ghi lại những điều đó, vì tất cả đều nằm trên chiếc laptop."
+ },
+ "5f2c53c9e111": {
+  "en": "Code that is already in Git",
+  "t": "Mã nguồn đã có trong Git"
+ },
+ "6099a7e4abf1": {
+  "en": "<strong>It isn’t enough on its own.</strong> A fire or a thief takes the PC and the server together, and an attacker who controls your PC may reach the share. Keep one more copy somewhere else, and disconnect it.",
+  "t": "<strong>Chỉ riêng nó thì chưa đủ.</strong> Hỏa hoạn hay kẻ trộm sẽ lấy đi cả máy tính lẫn máy chủ, và kẻ tấn công kiểm soát máy tính của bạn có thể với tới thư mục chia sẻ. Hãy giữ thêm một bản sao ở nơi khác và ngắt kết nối nó."
+ },
+ "70a3290f3563": {
+  "en": "Inside the backup, the <code>_System</code> folder has the part that a synced folder doesn’t give you:",
+  "t": "Bên trong bản sao lưu, thư mục <code>_System</code> chứa phần mà thư mục đồng bộ không cho bạn:"
+ },
+ "81c175281a31": {
+  "en": "What is worth saving",
+  "t": "Những gì đáng lưu"
+ },
+ "87634db79f3f": {
+  "en": "The right column matters as much as the left one. A backup that copies every cache takes hours, and a backup that takes hours gets switched off.",
+  "t": "Cột bên phải quan trọng không kém cột bên trái. Một bản sao lưu chép cả mọi bộ nhớ đệm sẽ mất hàng giờ, mà sao lưu mất hàng giờ thì sớm muộn cũng bị tắt đi."
+ },
+ "8c427ad3d1f1": {
+  "en": "If nobody in your company knows what would happen if one important PC died tonight, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you find out calmly.",
+  "t": "Nếu không ai trong công ty bạn biết chuyện gì sẽ xảy ra nếu một máy tính quan trọng hỏng ngay tối nay, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> có thể giúp bạn tìm ra câu trả lời một cách bình tĩnh."
+ },
+ "91b877d227c2": {
+  "en": "<strong>Option B: Make an image of the whole disk.</strong> It brings back everything, exactly as it was. It is large, it is slow, and it is awkward when you only want one folder or when the new PC is a different model.",
+  "t": "<strong>Phương án B: Tạo ảnh của toàn bộ ổ đĩa.</strong> Cách này khôi phục lại mọi thứ, đúng y như cũ. Nó tốn dung lượng, chậm, và bất tiện khi bạn chỉ cần một thư mục hoặc khi máy mới là một mẫu khác."
+ },
+ "9377634186af": {
+  "en": "In a test, one file was deleted from the copy and another one was damaged:",
+  "t": "Trong một lần thử, một tệp đã bị xóa khỏi bản sao và một tệp khác bị làm hỏng:"
+ },
+ "9b2b3dd93304": {
+  "en": "There are also lists of your printers, network drives and environment variables.",
+  "t": "Ngoài ra còn có danh sách máy in, ổ đĩa mạng và biến môi trường của bạn."
+ },
+ "9ea57d4db76a": {
+  "en": "Add the folders of the programs that are special to your business to the test in Step 4.",
+  "t": "Thêm thư mục của những chương trình đặc thù với doanh nghiệp của bạn vào phép kiểm tra ở Bước 4."
+ },
+ "a04e1be89cc3": {
+  "en": "The script’s page has the commands for a weekly task. Then put a date in your calendar, twice a year, to restore one folder by hand. A task that quietly stopped in March is a very common way to lose a year.",
+  "t": "Trang của script có các lệnh để tạo tác vụ hằng tuần. Sau đó, hãy đặt lịch trong sổ của bạn, mỗi năm hai lần, để tự tay khôi phục một thư mục. Một tác vụ lặng lẽ ngừng chạy từ tháng Ba là cách rất phổ biến để mất cả một năm dữ liệu."
+ },
+ "a212b2e719ef": {
+  "en": "Caches and temporary files",
+  "t": "Bộ nhớ đệm và tệp tạm"
+ },
+ "b22983a4b6c2": {
+  "en": "Step 4: Check that the files come back",
+  "t": "Bước 4: Kiểm tra xem tệp có khôi phục được không"
+ },
+ "b3904cb7d890": {
+  "en": "<code>winget-packages.json</code> can install many of them again with one command: <code>winget import -i winget-packages.json</code>. It only covers the programs that <a href=\"https://learn.microsoft.com/en-us/windows/package-manager/winget/export\">winget</a> recognizes.",
+  "t": "<code>winget-packages.json</code> có thể cài lại nhiều chương trình trong số đó bằng một lệnh: <code>winget import -i winget-packages.json</code>. Nó chỉ bao gồm những chương trình mà <a href=\"https://learn.microsoft.com/en-us/windows/package-manager/winget/export\">winget</a> nhận ra."
+ },
+ "b52964fd5602": {
+  "en": "This check was tested with PowerShell 7 on Linux, on a small folder. It uses only standard commands, but run it once on a folder that you know before you rely on it.",
+  "t": "Phép kiểm tra này đã được thử với PowerShell 7 trên Linux, với một thư mục nhỏ. Nó chỉ dùng các lệnh tiêu chuẩn, nhưng hãy chạy một lần trên thư mục mà bạn biết rõ trước khi tin cậy nó."
+ },
+ "b6345fe78c28": {
+  "en": "Download the script, open PowerShell as administrator, and start with a dry run. Replace the destination with a folder on your own server or on an external disk.",
+  "t": "Tải script về, mở PowerShell với quyền quản trị viên và bắt đầu bằng một lần chạy thử. Thay đích đến bằng một thư mục trên máy chủ của bạn hoặc trên ổ đĩa ngoài."
+ },
+ "bc525589cd2b": {
+  "en": "Documents, pictures, desktop",
+  "t": "Tài liệu, hình ảnh, màn hình nền"
+ },
+ "c6cf9c1b97ee": {
+  "en": "<strong>It doesn’t bring back Windows.</strong> You start with a fresh installation.",
+  "t": "<strong>Nó không khôi phục Windows.</strong> Bạn bắt đầu với một bản cài mới."
+ },
+ "ca274c03010d": {
+  "en": "The PC Backup folder on a home server in Windows Explorer: three folders, one for each computer, with their names covered, next to the Backup-PC script and its runner",
+  "t": "Thư mục PC Backup trên một máy chủ gia đình trong Windows Explorer: ba thư mục, mỗi máy tính một thư mục, tên đã được che, nằm cạnh script Backup-PC và tệp chạy của nó"
+ },
+ "cb4774843d62": {
+  "en": "Step 5: Put it on a schedule",
+  "t": "Bước 5: Đặt lịch chạy"
+ },
+ "d8a62b25a257": {
+  "en": "<code>installed-programs.csv</code> lists every program that Windows knows about.",
+  "t": "<code>installed-programs.csv</code> liệt kê mọi chương trình mà Windows biết."
+ },
+ "d91ebab8da4f": {
+  "en": "Windows itself",
+  "t": "Bản thân Windows"
+ },
+ "da856c9c850c": {
+  "en": "Your documents are the easy part. The list of programs, the settings and the proof that it works are the rest.",
+  "t": "Tài liệu là phần dễ. Phần còn lại là danh sách chương trình, các thiết lập và bằng chứng rằng bản sao lưu dùng được."
+ },
+ "dbcc78a57639": {
+  "en": "Step 3: Look at the list of programs",
+  "t": "Bước 3: Xem danh sách chương trình"
+ },
+ "ebce73ff249d": {
+  "en": "Programs you can install again",
+  "t": "Những chương trình bạn có thể cài lại"
+ },
+ "efc007a393f6": {
+  "en": "Save",
+  "t": "Lưu"
+ },
+ "f40d73595229": {
+  "en": "People plan for losing their files, and then spend a week on everything else. A list of programs takes no space and saves days. A backup that you have tested once is worth more than ten that you haven’t.",
+  "t": "Người ta lên kế hoạch cho việc mất tệp, rồi lại tốn cả tuần cho mọi thứ khác. Một danh sách chương trình chẳng chiếm chỗ mà tiết kiệm được nhiều ngày. Một bản sao lưu bạn đã kiểm tra một lần đáng giá hơn mười bản chưa kiểm tra."
+ },
+ "f87886307ea4": {
+  "en": "Write one page about how to restore, and print it. You will need it when the PC doesn’t start.",
+  "t": "Viết một trang về cách khôi phục rồi in ra. Bạn sẽ cần nó khi máy tính không khởi động được."
+ },
+ "f8f8ccabd37a": {
+  "en": "A list of your programs",
+  "t": "Danh sách chương trình của bạn"
+ },
+ "fc91eeb9b89d": {
+  "en": "Step 1: Try it without copying anything",
+  "t": "Bước 1: Chạy thử mà không sao chép gì"
+ },
+ "fca1ecacd7df": {
+  "en": "Bookmarks and profiles",
+  "t": "Dấu trang và hồ sơ trình duyệt"
+ },
+ "fe9545a33ff1": {
+  "en": "This article shows how to back up a Windows PC to a server in your own network, including the things that a synced folder leaves out, and how to check that the backup is good.",
+  "t": "Bài viết này hướng dẫn cách sao lưu một máy tính Windows lên máy chủ trong mạng của bạn, kể cả những thứ mà thư mục đồng bộ bỏ sót, và cách kiểm tra xem bản sao lưu có tốt không."
+ }
+}

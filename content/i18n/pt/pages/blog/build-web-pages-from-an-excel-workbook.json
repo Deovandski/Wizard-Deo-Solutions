@@ -1,0 +1,150 @@
+{
+ "1572548b027e": {
+  "en": "<strong>It looks for the heading row.</strong> People add notes above a table, so the script never assumes that the data starts on row 1.",
+  "t": "<strong>Ele procura a linha de cabeçalho.</strong> As pessoas colocam notas acima de uma tabela, então o script nunca presume que os dados começam na linha 1."
+ },
+ "2319140ad587": {
+  "en": "Save this as <code>tools/menu_page.py</code>:",
+  "t": "Salve isto como <code>tools/menu_page.py</code>:"
+ },
+ "319d2ff606ac": {
+  "en": "<strong>It escapes the text.</strong> A product called “Salt &amp; pepper bagel” would otherwise put a broken character in your page.",
+  "t": "<strong>Ele escapa o texto.</strong> Sem isso, um produto chamado “Salt &amp; pepper bagel” colocaria um caractere quebrado na sua página."
+ },
+ "37205d7d6208": {
+  "en": "<strong>Option A: Copy and paste.</strong> This works for a page that changes once a year. For anything else, it is the reason the two copies disagree.",
+  "t": "<strong>Opção A: Copiar e colar.</strong> Funciona para uma página que muda uma vez por ano. Para qualquer outra coisa, é o motivo de as duas cópias discordarem."
+ },
+ "3763c1dd3ab5": {
+  "en": "Step 4: Break it on purpose",
+  "t": "Passo 4: Quebre de propósito"
+ },
+ "37866c5fcefb": {
+  "en": "A spreadsheet that one careful person maintains is a good source. The weak spot is the copying, so remove that and keep the spreadsheet.",
+  "t": "Uma planilha mantida por uma pessoa cuidadosa é uma boa fonte. O ponto fraco é a cópia, então elimine isso e fique com a planilha."
+ },
+ "418c2156ed01": {
+  "en": "<strong>Option C: Read the workbook during the build.</strong> The file stays where it is and nobody learns anything new. A script turns it into a page and stops when something looks wrong.",
+  "t": "<strong>Opção C: Ler a pasta de trabalho durante o build.</strong> O arquivo fica onde está e ninguém aprende nada novo. Um script o transforma em uma página e para quando algo parece errado."
+ },
+ "41bc475068f8": {
+  "en": "Step 5: Put it in the build",
+  "t": "Passo 5: Coloque no build"
+ },
+ "47d287471ea2": {
+  "en": "My fantasy series uses Option C. Its story chronology is an Excel workbook with one sheet for each volume, 115 rows in total, and <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/tools/chronology.py\">a script</a> reads it on every build. When I change a date in Excel, that is the date on the website.",
+  "t": "A minha série de fantasia usa a Opção C. A cronologia da história é uma pasta de trabalho do Excel com uma planilha para cada volume, 115 linhas no total, e <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/tools/chronology.py\">um script</a> a lê em cada build. Quando mudo uma data no Excel, essa é a data no site."
+ },
+ "4e3332012577": {
+  "en": "<strong>Use the colors.</strong> openpyxl can read a cell’s fill. My chronology uses the colors in the workbook’s legend to mark special rows, so a yellow row could mean “sold out” on your page.",
+  "t": "<strong>Use as cores.</strong> O openpyxl consegue ler o preenchimento de uma célula. A minha cronologia usa as cores da legenda da pasta de trabalho para marcar linhas especiais, então uma linha amarela poderia significar “esgotado” na sua página."
+ },
+ "60c199078e70": {
+  "en": "Step 3: Run it",
+  "t": "Passo 3: Execute"
+ },
+ "658801cedcbd": {
+  "en": "The example is a bakery menu. The sheet has a note at the top, an empty row, and then a table with the headings Item, Size and Price.",
+  "t": "O exemplo é o cardápio de uma padaria. A planilha tem uma nota no topo, uma linha vazia e depois uma tabela com os cabeçalhos Item, Size e Price."
+ },
+ "6932b7acd31e": {
+  "en": "<strong>It isn’t live.</strong> The website changes when the build runs, not when somebody presses Save.",
+  "t": "<strong>Não é ao vivo.</strong> O site muda quando o build roda, não quando alguém aperta Salvar."
+ },
+ "7242e335c760": {
+  "en": "To change a price, somebody now edits the workbook and uploads it to the repository. The rest happens on its own.",
+  "t": "Para mudar um preço, agora alguém edita a pasta de trabalho e a envia para o repositório. O resto acontece sozinho."
+ },
+ "7de71f0abe7c": {
+  "en": "<strong>Check the values.</strong> A price that doubled overnight is probably a typing mistake, and the script can ask before it publishes.",
+  "t": "<strong>Verifique os valores.</strong> Um preço que dobrou da noite para o dia provavelmente é um erro de digitação, e o script pode perguntar antes de publicar."
+ },
+ "824c8a2d5772": {
+  "en": "If your business runs on workbooks that nobody dares to replace, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can connect them to the rest of your systems.",
+  "t": "Se o seu negócio funciona com pastas de trabalho que ninguém ousa substituir, a <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> pode conectá-las ao resto dos seus sistemas."
+ },
+ "91424f771482": {
+  "en": "<strong>Print what changed.</strong> Compare the new rows with the last build, and list the differences in the pull request.",
+  "t": "<strong>Mostre o que mudou.</strong> Compare as linhas novas com as do último build e liste as diferenças no pull request."
+ },
+ "97eec9c5f39a": {
+  "en": "Stop copying cells into a website. Let the build read the file.",
+  "t": "Pare de copiar células para um site. Deixe o build ler o arquivo."
+ },
+ "99254c102d0d": {
+  "en": "Somebody on your team keeps the price list in Excel. They know that file well, and it is always right. The website has the same prices, typed in by hand, and it is right on most days. When a customer points at the wrong price, nobody can say which copy was missed.",
+  "t": "Alguém da sua equipe mantém a lista de preços no Excel. A pessoa conhece bem esse arquivo, e ele está sempre certo. O site tem os mesmos preços, digitados à mão, e está certo na maioria dos dias. Quando um cliente aponta para o preço errado, ninguém sabe dizer qual cópia foi esquecida."
+ },
+ "9ce5bf19770e": {
+  "en": "Three details in it save trouble later:",
+  "t": "Três detalhes dele evitam problemas depois:"
+ },
+ "9e0375b86809": {
+  "en": "A script that reads a file made by people has to expect people. Rename the Price column to “Cost” and run it again:",
+  "t": "Um script que lê um arquivo feito por pessoas precisa contar com pessoas. Renomeie a coluna Price para “Cost” e execute de novo:"
+ },
+ "9fa1ccc6e9be": {
+  "en": "Run the script before the step that publishes your site. In GitHub Actions, that is:",
+  "t": "Execute o script antes da etapa que publica o seu site. No GitHub Actions, isso é:"
+ },
+ "acab3dc3aa3b": {
+  "en": "<strong>It can’t work out formulas.</strong> openpyxl reads the result that Excel saved with the file. If another program wrote the file and never calculated it, the cell comes back empty. In a test, the price check above caught that.",
+  "t": "<strong>Ele não consegue calcular fórmulas.</strong> O openpyxl lê o resultado que o Excel salvou com o arquivo. Se outro programa escreveu o arquivo e nunca fez o cálculo, a célula volta vazia. Em um teste, a verificação de preço acima pegou isso."
+ },
+ "b6a36baf2fdf": {
+  "en": "<strong>It never writes to the workbook.</strong> The person who owns the file can trust that it stays theirs.",
+  "t": "<strong>Ele nunca escreve na pasta de trabalho.</strong> A pessoa dona do arquivo pode confiar que ele continua sendo dela."
+ },
+ "b7e485d04507": {
+  "en": "The page now has a heading for each sheet and a table under it. Add your own layout around that, or save the rows as JSON and let your website’s templates do the rest.",
+  "t": "Agora a página tem um título para cada planilha e uma tabela embaixo dele. Coloque o seu próprio layout em volta disso, ou salve as linhas como JSON e deixe os modelos do seu site fazerem o resto."
+ },
+ "c043186a0d5a": {
+  "en": "Build a web page straight from an Excel workbook with a short Python script, so a price changed in the file is the price on the website.",
+  "t": "Crie uma página web direto de uma pasta de trabalho do Excel com um script curto em Python, para que o preço alterado no arquivo seja o preço no site."
+ },
+ "c508166eed40": {
+  "en": "In both cases the build stops, so the old page stays online. A menu that is one day old is better than a menu with a missing price.",
+  "t": "Nos dois casos o build para, então a página antiga continua no ar. Um cardápio com um dia de atraso é melhor do que um cardápio com um preço faltando."
+ },
+ "c92ec0855f6a": {
+  "en": "<a href=\"https://openpyxl.readthedocs.io/\">openpyxl</a> is a free Python library that opens <code>.xlsx</code> files. It doesn’t need Excel, so it also runs on a build server.",
+  "t": "O <a href=\"https://openpyxl.readthedocs.io/\">openpyxl</a> é uma biblioteca gratuita de Python que abre arquivos <code>.xlsx</code>. Ele não precisa do Excel, então também roda em um servidor de build."
+ },
+ "cd232392f1fa": {
+  "en": "When Excel Is the Real Source: Building Web Pages from a Workbook · Blog",
+  "t": "Quando o Excel é a fonte de verdade: criando páginas web a partir de uma pasta de trabalho · Blog"
+ },
+ "d03c782f67c2": {
+  "en": "When Excel Is the Real Source: Building Web Pages from a Workbook",
+  "t": "Quando o Excel é a fonte de verdade: criando páginas web a partir de uma pasta de trabalho"
+ },
+ "d23ed41f659c": {
+  "en": "Step 1: Install the reader",
+  "t": "Passo 1: Instale o leitor"
+ },
+ "d545392fbc9c": {
+  "en": "Step 2: Write the script",
+  "t": "Passo 2: Escreva o script"
+ },
+ "d6555914b4d1": {
+  "en": "<strong>It can’t merge two edits.</strong> Git shows that the workbook changed, but not which cells. One person should own the file.",
+  "t": "<strong>Ele não consegue mesclar duas edições.</strong> O Git mostra que a pasta de trabalho mudou, mas não quais células. Uma só pessoa deve ser dona do arquivo."
+ },
+ "e31538cbfdb7": {
+  "en": "<strong>It publishes only the columns you name.</strong> That protects you on the page. If the repository is public, though, the whole workbook is public, with its hidden sheets and comments. Keep cost prices in another file.",
+  "t": "<strong>Ele publica só as colunas que você nomeia.</strong> Isso protege você na página. Mas, se o repositório é público, a pasta de trabalho inteira é pública, com as planilhas ocultas e os comentários. Mantenha os preços de custo em outro arquivo."
+ },
+ "ed63ff9ff8fe": {
+  "en": "This article shows how to make the workbook the only copy, by letting the website’s build read it every time.",
+  "t": "Este artigo mostra como fazer da pasta de trabalho a única cópia, deixando o build do site lê-la todas as vezes."
+ },
+ "ed64e4fc215c": {
+  "en": "<strong>Option B: Move the data into a database.</strong> You get an editing screen, permissions and history. You also ask the person who knows the data to give up the tool they are good at, and somebody has to build the replacement. For thousands of rows or several editors, that is worth it.",
+  "t": "<strong>Opção B: Levar os dados para um banco de dados.</strong> Você ganha uma tela de edição, permissões e histórico. Também pede à pessoa que conhece os dados que abra mão da ferramenta em que ela é boa, e alguém precisa construir a substituta. Para milhares de linhas ou vários editores, vale a pena."
+ },
+ "f8a0d3f4d8bc": {
+  "en": "Leave a price empty, and you get the row to fix:",
+  "t": "Deixe um preço vazio, e você recebe a linha a corrigir:"
+ }
+}

@@ -1,0 +1,162 @@
+{
+ "07fa6aac1f55": {
+  "en": "Step 3: Look for leftovers",
+  "t": "الخطوة 3: ابحث عن البقايا"
+ },
+ "0978d09bf6c0": {
+  "en": "1. Code that chooses a tier",
+  "t": "1. شيفرة تختار الطبقة"
+ },
+ "12c7b1983ebf": {
+  "en": "Why X++ is harder for AI than Astro or PHP, and how to give it the context it is missing.",
+  "t": "لماذا X++ أصعب على الذكاء الاصطناعي من Astro أو PHP، وكيف تمنحه السياق الذي ينقصه."
+ },
+ "16c26a6f4190": {
+  "en": "In my experience, AI has a much easier time with Astro, and even with PHP, than with X++. The reason is mostly a lack of context, and it has two parts.",
+  "t": "في تجربتي، يجد الذكاء الاصطناعي سهولة أكبر بكثير مع Astro، وحتى مع PHP، مقارنة بـ X++. والسبب في معظمه نقص السياق، وله جزآن."
+ },
+ "16d266eccc1b": {
+  "en": "<strong>Search forms and tables too.</strong> They keep their methods in the same kind of XML, under other element names.",
+  "t": "<strong>ابحث في النماذج (forms) والجداول أيضًا.</strong> فهي تحتفظ بدوالها في النوع نفسه من XML، بأسماء عناصر أخرى."
+ },
+ "19b0d826ab3a": {
+  "en": "AX 2012 ran code on a client or on a server, and a method could say which. That choice is gone, and for years the compiler ignored the keywords. As <a href=\"https://www.paragchapre.com/xpp-client-server-keywords-removal/\">Parag Chapre explains</a>, they became warnings in version 10.0.48 and are errors in 10.0.50.",
+  "t": "كان AX 2012 يشغّل الشيفرة على عميل أو على خادم، وكانت الدالة تستطيع تحديد أيهما. اختفى ذلك الاختيار، وظل المترجم لسنوات يتجاهل الكلمات المفتاحية. وكما <a href=\"https://www.paragchapre.com/xpp-client-server-keywords-removal/\">يشرح Parag Chapre</a>، صارت تحذيرات في الإصدار 10.0.48 وهي أخطاء في 10.0.50."
+ },
+ "1d8a81911e06": {
+  "en": "Name the version, and say that AX code is not a reference. I cover this in <a href=\"../write-ai-rules-for-an-xpp-project/\">writing a rules file for an X++ project</a>, with rules you can copy.",
+  "t": "اذكر الإصدار، وقل إن شيفرة AX ليست مرجعًا. أتناول هذا في <a href=\"../write-ai-rules-for-an-xpp-project/\">كتابة ملف قواعد لمشروع X++</a>، مع قواعد يمكنك نسخها."
+ },
+ "21f1ca4e7ac6": {
+  "en": "<strong>Option B: Give it your metadata.</strong> A community tool such as <a href=\"https://github.com/dynamics365ninja/d365fo-mcp-server\">d365fo-mcp-server</a> lets the assistant search real tables, fields and methods. This is the best answer to the third problem. It does less for the first two.",
+  "t": "<strong>الخيار ب: أعطه بياناتك الوصفية.</strong> أداة من المجتمع مثل <a href=\"https://github.com/dynamics365ninja/d365fo-mcp-server\">d365fo-mcp-server</a> تتيح للمساعد البحث في جداول وحقول ودوال حقيقية. وهذا أفضل جواب للمشكلة الثالثة. لكنه يفيد أقل في الأوليين."
+ },
+ "271e3fdb5c1b": {
+  "en": "<strong>There is little X++ to learn from.</strong> On December 22, 2026, GitHub listed about 6.6 million public PHP repositories and 354,000 for Astro. X++ is not on <a href=\"https://github.com/github-linguist/linguist/blob/main/lib/linguist/languages.yml\">GitHub’s list of languages</a>, so there is no count for it. The topic <code>d365fo</code> had 95 repositories. A <a href=\"https://arxiv.org/abs/2410.03981\">survey of 111 papers</a> on AI and less common languages describes the same gap: models score higher on languages like Python and Java than on languages with less public code.",
+  "t": "<strong>لا يوجد إلا القليل من X++ للتعلم منه.</strong> في 22 ديسمبر 2026، أدرج GitHub نحو 6.6 ملايين مستودع PHP عام و354,000 لـ Astro. أما X++ فليست في <a href=\"https://github.com/github-linguist/linguist/blob/main/lib/linguist/languages.yml\">قائمة اللغات لدى GitHub</a>، فلا يوجد عدد لها. وكان في الموضوع <code>d365fo</code> 95 مستودعًا. وتصف <a href=\"https://arxiv.org/abs/2410.03981\">دراسة مسحية لـ 111 ورقة بحثية</a> عن الذكاء الاصطناعي واللغات الأقل شيوعًا الفجوة نفسها: تحقق النماذج نتائج أعلى في لغات مثل Python وJava منها في لغات لها شيفرة عامة أقل."
+ },
+ "2911be5cd1d0": {
+  "en": "Step 4: Build the whole model",
+  "t": "الخطوة 4: ابنِ النموذج كله"
+ },
+ "2fb54ddfd9c7": {
+  "en": "Run it on your model’s folder:",
+  "t": "شغّله على مجلد نموذجك:"
+ },
+ "301255a3152b": {
+  "en": "You ask an AI assistant for a small X++ method. It answers with confidence, and the code looks familiar. It looks familiar because you wrote code like that ten years ago, in AX 2012. Some of it no longer compiles, and some of it compiles and should not be there.",
+  "t": "تطلب من مساعد ذكي دالة X++ صغيرة. فيجيب بثقة، وتبدو الشيفرة مألوفة. إنها تبدو مألوفة لأنك كتبت شيفرة مثلها قبل عشر سنوات، في AX 2012. بعضها لم يعد يُترجم، وبعضها يُترجم وما كان ينبغي أن يكون هناك."
+ },
+ "3bf6c62ff7b2": {
+  "en": "When a model has never seen your metadata, it guesses. An <a href=\"https://axm365.com/claude-code-wont-take-your-job-an-fo-developer-using-claude-code-might/\">article on AXM365</a> shows two good examples: a <code>CreditLimit</code> field that is really called <code>CreditMax</code>, and a <code>findByAccount</code> method that does not exist.",
+  "t": "عندما لا يكون النموذج قد رأى بياناتك الوصفية قط، فإنه يخمّن. ويعرض <a href=\"https://axm365.com/claude-code-wont-take-your-job-an-fo-developer-using-claude-code-might/\">مقال على AXM365</a> مثالين جيدين: حقل <code>CreditLimit</code> اسمه الحقيقي <code>CreditMax</code>، ودالة <code>findByAccount</code> لا وجود لها."
+ },
+ "421d9d8f6b25": {
+  "en": "The script reads text and does not understand X++. The compiler does. Build the full model, run the best practice check, and give the errors back to the assistant with the real names in them.",
+  "t": "يقرأ السكربت النص ولا يفهم X++. أما المترجم فيفهمها. ابنِ النموذج الكامل، وشغّل فحص أفضل الممارسات، وأعد الأخطاء إلى المساعد وفيها الأسماء الحقيقية."
+ },
+ "44b6cb8dd089": {
+  "en": "Why X++ is harder than Astro or PHP",
+  "t": "لماذا X++ أصعب من Astro أو PHP"
+ },
+ "4621f1d18378": {
+  "en": "In AX 2012 you opened Microsoft’s method and edited it. Assistants still suggest that, as the author of <a href=\"https://github.com/nazmolla/XppAiCopilotCompanion\">a Copilot add-on for X++</a> reports. The other version of this mistake looks modern, but it leaves out the call to <code>next</code>, so the standard logic never runs.",
+  "t": "في AX 2012 كنت تفتح دالة Microsoft وتعدّلها. وما زال المساعدون يقترحون ذلك، كما يذكر مؤلف <a href=\"https://github.com/nazmolla/XppAiCopilotCompanion\">إضافة Copilot لـ X++</a>. والشكل الآخر من هذا الخطأ يبدو حديثًا، لكنه يُسقط استدعاء <code>next</code>، فلا يعمل المنطق القياسي أبدًا."
+ },
+ "49a42c8e6edb": {
+  "en": "<strong>Option A: Ask for “modern X++” in the prompt.</strong> It costs nothing and it helps a little. The model still has to know which of its examples are modern.",
+  "t": "<strong>الخيار أ: اطلب «X++ حديثًا» في الـ prompt.</strong> لا يكلف شيئًا ويفيد قليلًا. لكن على النموذج أن يعرف مع ذلك أي أمثلته حديث."
+ },
+ "52737ddfa5fb": {
+  "en": "Option C: Better context, then a check",
+  "t": "الخيار ج: سياق أفضل، ثم فحص"
+ },
+ "5b6a5d4dbade": {
+  "en": "These examples come from published articles and documentation, not from a customer’s project. None of the X++ below has been compiled.",
+  "t": "تأتي هذه الأمثلة من مقالات ووثائق منشورة، لا من مشروع عميل. ولم تُترجم أي من شيفرات X++ أدناه."
+ },
+ "5ed70bcb654e": {
+  "en": "The script was tested on sample files with PowerShell 7 and not on a full model. It only looks at classes, and it will flag a method that is marked as replaceable, where leaving out <code>next</code> is allowed. It cannot find code that is valid and still wrong for your business.",
+  "t": "اختُبر السكربت على ملفات نموذجية باستخدام PowerShell 7 لا على نموذج كامل. وهو ينظر إلى الأصناف فقط، وسيشير إلى دالة معلَّمة بأنها قابلة للاستبدال، حيث يُسمح بإسقاط <code>next</code>. ولا يستطيع العثور على شيفرة صالحة لكنها خاطئة لعملك."
+ },
+ "6248f02e4ca1": {
+  "en": "2. Changing the standard method",
+  "t": "2. تغيير الدالة القياسية"
+ },
+ "66468535dc3b": {
+  "en": "When AI Writes AX 2012 Code: Getting Modern X++ for Finance & Operations · Blog",
+  "t": "عندما يكتب الذكاء الاصطناعي شيفرة AX 2012: الحصول على X++ حديث لـ Finance & Operations · المدونة"
+ },
+ "6709c9a68c9d": {
+  "en": "If you want a second pair of eyes on AI-written X++, <a href=\"https://www.wizarddeosolutions.com/\">get in touch</a>.",
+  "t": "إذا أردت عينين إضافيتين على X++ مكتوبة بالذكاء الاصطناعي، <a href=\"https://www.wizarddeosolutions.com/\">فتواصل معي</a>."
+ },
+ "6c5ebfa61506": {
+  "en": "AI is not bad at X++ because the language is difficult. It has seen little of it, and much of what it has seen was written for a product that no longer exists. You have what it is missing: your metadata, your version and your own recent code. Put those in front of it, and check what comes back.",
+  "t": "ليس الذكاء الاصطناعي سيئًا في X++ لأن اللغة صعبة. بل لأنه لم يرَ منها إلا القليل، وكثير مما رآه كُتب لمنتج لم يعد موجودًا. ولديك ما ينقصه: بياناتك الوصفية، وإصدارك، وشيفرتك الحديثة. ضعها أمامه، وافحص ما يعود إليك."
+ },
+ "6f41be598c89": {
+  "en": "<strong>Add your own patterns.</strong> Each check is one <code>if</code>. Add the ones your code reviews keep repeating.",
+  "t": "<strong>أضف أنماطك الخاصة.</strong> كل فحص هو <code>if</code> واحدة. أضف ما تستمر مراجعات الشيفرة لديك في تكراره."
+ },
+ "71c3e32bd189": {
+  "en": "Why AI assistants write outdated X++ for Dynamics 365 Finance & Operations, what the leftovers look like, and a PowerShell check that finds them.",
+  "t": "لماذا يكتب المساعدون الأذكياء X++ قديمًا لـ Dynamics 365 Finance & Operations، وكيف تبدو البقايا، وفحص PowerShell يعثر عليها."
+ },
+ "740b81744c55": {
+  "en": "What the leftovers look like",
+  "t": "كيف تبدو البقايا"
+ },
+ "76d72e36ef43": {
+  "en": "It ends with an error code when it finds something, so a build pipeline can stop on it.",
+  "t": "ينتهي السكربت برمز خطأ عندما يجد شيئًا، فيستطيع خط البناء (pipeline) التوقف عنده."
+ },
+ "78adc4ad1dce": {
+  "en": "Step 1: Tell it which X++ you mean",
+  "t": "الخطوة 1: أخبره أي X++ تقصد"
+ },
+ "7d7be1c8f37b": {
+  "en": "<strong>Read the compiler’s warnings.</strong> Microsoft marks old methods as obsolete, and <a href=\"https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/migration-upgrade/deprecation-deletion-apis\">may remove them after 12 months</a>. A warning today is often next year’s error.",
+  "t": "<strong>اقرأ تحذيرات المترجم.</strong> تضع Microsoft على الدوال القديمة علامة مهملة (obsolete)، و<a href=\"https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/migration-upgrade/deprecation-deletion-apis\">قد تزيلها بعد 12 شهرًا</a>. وتحذير اليوم كثيرًا ما يكون خطأ العام المقبل."
+ },
+ "8904e3c7efd7": {
+  "en": "Keep old AX exports out of the folder the assistant works in. Then point it at one class in your model that is written the way you want. A good example close by is worth more than a long explanation.",
+  "t": "أبقِ تصديرات AX القديمة خارج المجلد الذي يعمل فيه المساعد. ثم وجّهه إلى صنف واحد في نموذجك (model) مكتوب بالطريقة التي تريدها. فمثال جيد قريب أثمن من شرح طويل."
+ },
+ "89f886ded1b7": {
+  "en": "X++ classes are stored as XML files, so a script can read them without Visual Studio. This one looks for the tier keywords, for extension methods that neither call <code>next</code> nor carry your prefix, and for <code>infolog.add</code>, which the AX 2012 standards already advised against. Save it as <code>Find-OldXpp.ps1</code>:",
+  "t": "تُخزَّن أصناف X++ كملفات XML، فيستطيع سكربت قراءتها من دون Visual Studio. يبحث هذا السكربت عن الكلمات المفتاحية الخاصة بالطبقات، وعن دوال الامتداد التي لا تستدعي <code>next</code> ولا تحمل بادئتك، وعن <code>infolog.add</code>، الذي كانت معايير AX 2012 نفسها تنصح بتجنبه. احفظه باسم <code>Find-OldXpp.ps1</code>:"
+ },
+ "8dc61375d398": {
+  "en": "This article explains where that old code comes from, shows three common forms of it with the corrected version, and builds a small check that finds the leftovers.",
+  "t": "يشرح هذا المقال من أين تأتي تلك الشيفرة القديمة، ويعرض ثلاثة أشكال شائعة منها مع النسخة المصححة، ويبني فحصًا صغيرًا يعثر على البقايا."
+ },
+ "95c14cfa0925": {
+  "en": "Step 2: Watch what it reads",
+  "t": "الخطوة 2: انتبه إلى ما يقرؤه"
+ },
+ "9615c13eb814": {
+  "en": "On a test model with four mistakes in it, it prints:",
+  "t": "على نموذج اختبار فيه أربعة أخطاء، يطبع:"
+ },
+ "af8f373af276": {
+  "en": "If you are upgrading AX code, the old code has to be there. Work in small groups of objects and compile after each one, which is what Fatih Demirci recommends after <a href=\"https://www.fatihdemirci.net/index.php/2026/10/30/from-xpo-to-xml-ai-assisted-x-code-upgrade-from-ax-2009-to-dynamics-365-erp\">an AI-assisted upgrade from AX 2009</a>.",
+  "t": "إذا كنت ترقّي شيفرة AX، فلا بد أن تكون الشيفرة القديمة موجودة هناك. اعمل على مجموعات صغيرة من الكائنات وترجمها بعد كل مجموعة، وهذا ما يوصي به Fatih Demirci بعد <a href=\"https://www.fatihdemirci.net/index.php/2026/10/30/from-xpo-to-xml-ai-assisted-x-code-upgrade-from-ax-2009-to-dynamics-365-erp\">ترقية من AX 2009 بمساعدة الذكاء الاصطناعي</a>."
+ },
+ "ba82f1807e8a": {
+  "en": "Old context makes this worse. A <a href=\"https://arxiv.org/abs/2406.09834\">study of deprecated Python code</a> gave seven models the start of a function to complete. When the surrounding code was up to date, 9% to 18% of the usable answers called an outdated function. When the surrounding code was already outdated, 70% to 90% did. That study is about Python and not X++, but the lesson carries over: what you put in front of the assistant decides which decade it writes in.",
+  "t": "يزيد السياق القديم الأمر سوءًا. أعطت <a href=\"https://arxiv.org/abs/2406.09834\">دراسة عن شيفرة Python المهملة</a> سبعة نماذج بداية دالة لإكمالها. عندما كانت الشيفرة المحيطة حديثة، استدعت 9% إلى 18% من الإجابات الصالحة للاستخدام دالة قديمة. وعندما كانت الشيفرة المحيطة قديمة أصلًا، فعلت ذلك 70% إلى 90% منها. تلك الدراسة عن Python لا عن X++، لكن الدرس ينطبق: ما تضعه أمام المساعد يحدد العقد الذي يكتب بأسلوبه."
+ },
+ "d927cec01810": {
+  "en": "3. Names that sound right",
+  "t": "3. أسماء تبدو صحيحة"
+ },
+ "eb87287be9aa": {
+  "en": "Microsoft’s <a href=\"https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/extensibility/method-wrapping-coc\">Chain of Command page</a> says that a wrapper must always call <code>next</code>, except when the method is marked as replaceable.",
+  "t": "تقول <a href=\"https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/extensibility/method-wrapping-coc\">صفحة Chain of Command</a> من Microsoft إن الدالة المغلِّفة يجب أن تستدعي <code>next</code> دائمًا، إلا عندما تكون الدالة معلَّمة بأنها قابلة للاستبدال."
+ },
+ "f0831033cc73": {
+  "en": "<strong>Much of what exists is old.</strong> X++ has more than twenty years of Axapta and Dynamics AX behind it. Microsoft’s own <a href=\"https://learn.microsoft.com/en-us/previous-versions/dynamicsax-2012/developer/x-coding-standards\">X++ coding standards</a> page was written for AX 2012 and was last updated in 2015. The language kept its look while the rules around it changed, so old code and new code are hard to tell apart.",
+  "t": "<strong>كثير مما هو موجود قديم.</strong> خلف X++ أكثر من عشرين عامًا من Axapta وDynamics AX. وصفحة <a href=\"https://learn.microsoft.com/en-us/previous-versions/dynamicsax-2012/developer/x-coding-standards\">معايير كتابة شيفرة X++</a> من Microsoft نفسها كُتبت لـ AX 2012 وحُدّثت آخر مرة في 2015. احتفظت اللغة بشكلها بينما تغيرت القواعد من حولها، فصار من الصعب التمييز بين الشيفرة القديمة والجديدة."
+ }
+}

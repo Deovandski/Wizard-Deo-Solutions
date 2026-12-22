@@ -1,0 +1,134 @@
+{
+ "0f167bd47935": {
+  "en": "Step 1: Write the worker",
+  "t": "Paso 1: escribe el worker"
+ },
+ "144f938e55b5": {
+  "en": "With the worker from Step 1:",
+  "t": "Con el worker del paso 1:"
+ },
+ "16ccbfbc7b43": {
+  "en": "When Your Website Shows Yesterday's Version: Building a Deploy Rehearsal · Blog",
+  "t": "Cuando tu sitio web muestra la versión de ayer: crear un ensayo de despliegue · Blog"
+ },
+ "178579391c06": {
+  "en": "<strong>A service worker.</strong> This is the script that lets a website be installed and open without a signal. It sits between the page and the network, and it decides which copy to hand over. If it answers with its saved copy first, a visitor can keep getting an old version for as long as that copy exists.",
+  "t": "<strong>Un service worker.</strong> Es el script que permite instalar un sitio web y abrirlo sin cobertura. Se sitúa entre la página y la red, y decide qué copia entregar. Si responde primero con su copia guardada, un visitante puede seguir recibiendo una versión antigua mientras exista esa copia."
+ },
+ "1e018cff3c8e": {
+  "en": "<strong>Option A: No service worker.</strong> If nobody needs your site offline, this is the best answer. Old files last as long as the server allows, and no longer.",
+  "t": "<strong>Opción A: sin service worker.</strong> Si nadie necesita tu sitio sin conexión, es la mejor respuesta. Los archivos antiguos duran lo que permita el servidor, y no más."
+ },
+ "23ab1af8b2dc": {
+  "en": "You fixed the price, deployed the site and checked it yourself. An hour later a customer sends a screenshot with the old price. You ask them to refresh. It works for them, and you have learned nothing about the next hundred visitors.",
+  "t": "Corregiste el precio, desplegaste el sitio y lo comprobaste tú. Una hora después un cliente te envía una captura de pantalla con el precio antiguo. Le pides que recargue. A esa persona le funciona, y tú no has aprendido nada sobre los próximos cien visitantes."
+ },
+ "28606cf54a6b": {
+  "en": "There are two places to look.",
+  "t": "Hay dos sitios donde mirar."
+ },
+ "37208965d0f0": {
+  "en": "Serve files with a changing name saved copy first, because those can’t be out of date.",
+  "t": "Sirve los archivos con nombre cambiante primero desde la copia guardada, porque esos no pueden estar desactualizados."
+ },
+ "3d15628155cb": {
+  "en": "Step 3: Run it, then break it",
+  "t": "Paso 3: ejecútalo y después rómpelo"
+ },
+ "3ebd48b0f61a": {
+  "en": "<strong>Option C: Network first.</strong> The worker asks the network, saves the answer, and uses the saved copy only when there is no signal. Each visit costs a short question to the server.",
+  "t": "<strong>Opción C: primero la red.</strong> El worker pregunta a la red, guarda la respuesta y usa la copia guardada solo cuando no hay cobertura. Cada visita cuesta una breve pregunta al servidor."
+ },
+ "5f302c8ffc40": {
+  "en": "This article shows two things: a small offline worker that prefers the new version, and a script that rehearses a deploy in a real browser, so you know what a returning visitor sees.",
+  "t": "Este artículo muestra dos cosas: un pequeño service worker que prefiere la versión nueva, y un script que ensaya un despliegue en un navegador real, para que sepas lo que ve un visitante que vuelve."
+ },
+ "60a9a2ddbc64": {
+  "en": "The page of the example shows <code>Build 1</code>, and its script marks the page with a <code>1</code>. The rehearsal copies the site, serves it like GitHub Pages does, visits it, changes both files and visits again. Save it as <code>tools/check-deploy.mjs</code>:",
+  "t": "La página del ejemplo muestra <code>Build 1</code>, y su script marca la página con un <code>1</code>. El ensayo copia el sitio, lo sirve como lo hace GitHub Pages, lo visita, cambia los dos archivos y lo visita otra vez. Guárdalo como <code>tools/check-deploy.mjs</code>:"
+ },
+ "6a04a12f48fe": {
+  "en": "The part that is easy to miss is <code>cache: 'no-cache'</code>. It doesn’t mean “don’t save”. It means “ask the server whether my copy is still good”. Without it, <code>fetch</code> may be answered by the browser’s own ten-minute copy, and your network first worker hands out an old file with full confidence.",
+  "t": "Lo que se pasa por alto con facilidad es <code>cache: 'no-cache'</code>. No significa «no guardes». Significa «pregunta al servidor si mi copia sigue siendo buena». Sin eso, a <code>fetch</code> puede responderle la copia de diez minutos del propio navegador, y tu worker de primero la red entrega un archivo antiguo con total confianza."
+ },
+ "6c4f19089012": {
+  "en": "A worker that answers with its saved copy first failed the same two checks. The script ends with an error in both cases, so your CI can stop the deploy.",
+  "t": "Un worker que responde primero con su copia guardada falló las mismas dos comprobaciones. En ambos casos el script termina con un error, así que tu CI puede detener el despliegue."
+ },
+ "72a1d1f0da32": {
+  "en": "Prove that returning visitors get the new version, before they tell you that they don't.",
+  "t": "Demuestra que los visitantes que vuelven reciben la versión nueva, antes de que te digan que no."
+ },
+ "8109fb061bfb": {
+  "en": "An AI assistant that is asked to “make it load faster” may well suggest saved copies first. My fishing game’s <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/blob/main/CLAUDE.md\">rules file</a> has a section for this, “Fresh after every deploy”. It says that a file may be served saved copy first only if its name changes with every build, and that the rehearsal must run after anyone touches the worker.",
+  "t": "Un asistente de IA al que le pides que «haga que cargue más rápido» bien puede sugerir que se sirvan primero las copias guardadas. El <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/blob/main/CLAUDE.md\">archivo de reglas</a> de mi juego de pesca tiene una sección para esto, «Fresh after every deploy». Dice que un archivo solo puede servirse primero desde la copia guardada si su nombre cambia con cada build, y que el ensayo debe ejecutarse después de que alguien toque el worker."
+ },
+ "89da31f460f0": {
+  "en": "<strong>The browser’s own copy.</strong> A server tells the browser how long it may keep each file. GitHub Pages, for example, says ten minutes. During that time, the browser may not even ask.",
+  "t": "<strong>La copia propia del navegador.</strong> Un servidor le dice al navegador cuánto tiempo puede guardar cada archivo. GitHub Pages, por ejemplo, dice diez minutos. Durante ese tiempo, puede que el navegador ni siquiera pregunte."
+ },
+ "a4c678c92c18": {
+  "en": "A check that has never failed proves little, so break the worker on purpose. In a test, taking out <code>{ cache: 'no-cache' }</code> gave this:",
+  "t": "Una comprobación que nunca ha fallado demuestra poco, así que rompe el worker a propósito. En una prueba, quitar <code>{ cache: 'no-cache' }</code> dio esto:"
+ },
+ "a5ea0d90b31a": {
+  "en": "This is <code>site/sw.js</code> for a small example site with a page and a script:",
+  "t": "Este es <code>site/sw.js</code> para un pequeño sitio de ejemplo con una página y un script:"
+ },
+ "aafac2b2dd59": {
+  "en": "If your visitors keep seeing old versions and nobody can say why, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can find out where they come from.",
+  "t": "Si tus visitantes siguen viendo versiones antiguas y nadie sabe decir por qué, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> puede averiguar de dónde vienen."
+ },
+ "afaeaaf1fe2e": {
+  "en": "For a Godot game, <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Test-GodotWebDeploy\">Test-GodotWebDeploy</a> does this rehearsal for the exported game.",
+  "t": "Para un juego de Godot, <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Test-GodotWebDeploy\">Test-GodotWebDeploy</a> hace este ensayo con el juego exportado."
+ },
+ "b2bb07405854": {
+  "en": "<strong>A slow connection waits.</strong> This worker has no time limit. My own sites give up after four seconds and show the saved copy.",
+  "t": "<strong>Una conexión lenta espera.</strong> Este worker no tiene límite de tiempo. Mis propios sitios se rinden a los cuatro segundos y muestran la copia guardada."
+ },
+ "bb3c4dcf9faa": {
+  "en": "Add the four-second limit, and then a check that a very slow server still opens the page.",
+  "t": "Añade el límite de cuatro segundos, y después una comprobación de que un servidor muy lento sigue abriendo la página."
+ },
+ "be4a4d80bcdc": {
+  "en": "<strong>It doesn’t check your host’s own cache.</strong> A content network in front of your site can hold an old copy too.",
+  "t": "<strong>No comprueba la caché propia de tu alojamiento.</strong> Una red de distribución de contenido delante de tu sitio también puede guardar una copia antigua."
+ },
+ "cb26f914f9e0": {
+  "en": "<strong>It can’t help visitors who already have a bad worker.</strong> They need at least one more visit before the new worker takes over.",
+  "t": "<strong>No puede ayudar a los visitantes que ya tienen un worker malo.</strong> Necesitan al menos una visita más antes de que el worker nuevo tome el relevo."
+ },
+ "da2c7b3987cd": {
+  "en": "<strong>Option B: Saved copy first.</strong> It is fast, and it is the usual advice for files whose name changes with every build, such as <code>app.3f9a1c.js</code>. For pages and for files that keep their name, it serves yesterday’s version.",
+  "t": "<strong>Opción B: primero la copia guardada.</strong> Es rápido, y es el consejo habitual para los archivos cuyo nombre cambia con cada build, como <code>app.3f9a1c.js</code>. Con las páginas y los archivos que conservan su nombre, sirve la versión de ayer."
+ },
+ "e0ab8d18a5d7": {
+  "en": "Where the old version comes from",
+  "t": "De dónde viene la versión antigua"
+ },
+ "e4e6df2cbaff": {
+  "en": "“Try refreshing” is a support answer, and it reaches only the people who complain. A rehearsal takes seconds, and it asks the question that matters: what does someone see who was here yesterday?",
+  "t": "«Prueba a recargar» es una respuesta de soporte, y solo llega a quienes se quejan. Un ensayo tarda segundos y hace la pregunta que importa: ¿qué ve alguien que estuvo aquí ayer?"
+ },
+ "e8051eaf6169": {
+  "en": "Step 4: Write the rule down",
+  "t": "Paso 4: pon la regla por escrito"
+ },
+ "eaecf8acf569": {
+  "en": "I use Option C for pages and for every file that keeps its name.",
+  "t": "Yo uso la opción C para las páginas y para todos los archivos que conservan su nombre."
+ },
+ "edf8b25933b2": {
+  "en": "<strong>It tests one browser.</strong> Playwright can also run Firefox and WebKit, and it is worth trying the ones your visitors use.",
+  "t": "<strong>Prueba un solo navegador.</strong> Playwright también puede ejecutar Firefox y WebKit, y merece la pena probar los que usan tus visitantes."
+ },
+ "f6cab8a5738e": {
+  "en": "It needs <a href=\"https://playwright.dev/\">Playwright</a>: <code>npm install --save-dev playwright</code>, then <code>npx playwright install chromium</code>. For your own site, change the two <code>deploy</code> lines and what <code>visit</code> reads from the page.",
+  "t": "Necesita <a href=\"https://playwright.dev/\">Playwright</a>: <code>npm install --save-dev playwright</code> y después <code>npx playwright install chromium</code>. Para tu propio sitio, cambia las dos líneas de <code>deploy</code> y lo que <code>visit</code> lee de la página."
+ },
+ "f7f953101067": {
+  "en": "Step 2: Rehearse a deploy",
+  "t": "Paso 2: ensaya un despliegue"
+ }
+}

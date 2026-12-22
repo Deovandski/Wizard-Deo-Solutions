@@ -1,0 +1,130 @@
+{
+ "0877e8c7c422": {
+  "en": "Option C: The model runs in the browser",
+  "t": "الخيار ج: يعمل النموذج في المتصفح"
+ },
+ "111cdabdad3e": {
+  "en": "<a href=\"https://github.com/mlc-ai/web-llm\">WebLLM</a> is an open source library that runs language models inside a web page. It uses WebGPU, which lets a page use the computer’s graphics card, and which is <a href=\"https://web.dev/blog/webgpu-supported-major-browsers\">now supported in the major browsers</a>. You publish ordinary files. Each visitor’s computer downloads the model once and does the work itself.",
+  "t": "<a href=\"https://github.com/mlc-ai/web-llm\">WebLLM</a> مكتبة مفتوحة المصدر تشغّل نماذج اللغة داخل صفحة ويب. وتستخدم WebGPU، الذي يتيح للصفحة استخدام بطاقة رسومات الحاسوب، والذي أصبح <a href=\"https://web.dev/blog/webgpu-supported-major-browsers\">مدعومًا الآن في المتصفحات الرئيسية</a>. تنشر أنت ملفات عادية. وينزّل حاسوب كل زائر النموذج مرة واحدة وينجز العمل بنفسه."
+ },
+ "14659ff754e1": {
+  "en": "<strong>Prove it.</strong> Open the browser’s developer tools, choose the Network tab, and summarize a note. After the model has loaded, you should see no request that carries your text.",
+  "t": "<strong>أثبت ذلك.</strong> افتح أدوات المطوّر في المتصفح، واختر علامة التبويب Network، ولخّص ملاحظة. وبعد تحميل النموذج، ينبغي ألا ترى أي طلب يحمل نصك."
+ },
+ "167bdde9a57f": {
+  "en": "<strong>Offer a smaller model.</strong> WebLLM includes many. Let people with weaker computers choose one.",
+  "t": "<strong>قدّم نموذجًا أصغر.</strong> يتضمن WebLLM نماذج كثيرة. دع أصحاب الحواسيب الأضعف يختارون واحدًا منها."
+ },
+ "250bf1fbdad8": {
+  "en": "I should be clear about what was tested. That message comes from a real run in a browser without WebGPU. The rest of this short page was tested with a stand-in for the model, because the test machine had no graphics card. SoundAlike uses the same library, worker and model. Try the page on your own hardware before you build on it.",
+  "t": "يجب أن أكون واضحًا بشأن ما اختُبر. تأتي تلك الرسالة من تشغيل حقيقي في متصفح بلا WebGPU. أما بقية هذه الصفحة القصيرة فاختُبرت ببديل عن النموذج، لأن جهاز الاختبار لم تكن فيه بطاقة رسومات. ويستخدم SoundAlike المكتبة والـ worker والنموذج نفسها. جرّب الصفحة على عتادك قبل أن تبني عليها."
+ },
+ "3528378e1389": {
+  "en": "Two details are deliberate. The page checks the graphics card before it offers the button, so nobody downloads gigabytes for nothing. Nothing large is downloaded until the visitor asks for it.",
+  "t": "هناك تفصيلان مقصودان. تفحص الصفحة بطاقة الرسومات قبل أن تعرض الزر، فلا ينزّل أحد غيغابايتات بلا فائدة. ولا يُنزَّل أي شيء كبير حتى يطلبه الزائر."
+ },
+ "37c83439501d": {
+  "en": "You need Node.js. In an empty folder:",
+  "t": "تحتاج إلى Node.js. في مجلد فارغ:"
+ },
+ "3baadc2862bc": {
+  "en": "For most tasks, a cloud model under a good contract is still the easier choice. When the text can’t leave, you no longer have to choose between buying a server and giving up. For short summaries and rewrites, the computer on the desk may be enough.",
+  "t": "في معظم المهام، يبقى النموذج السحابي بعقد جيد هو الاختيار الأسهل. لكن عندما لا يجوز أن يغادر النص، لم تعد مضطرًا إلى الاختيار بين شراء خادم والاستسلام. وللملخصات وإعادات الصياغة القصيرة، قد يكفي الحاسوب الموجود على المكتب."
+ },
+ "3d9f3cadddb4": {
+  "en": "<strong>The rest of the page counts too.</strong> Analytics, chat widgets and browser extensions may be able to read what is typed. Keep them off this page.",
+  "t": "<strong>بقية الصفحة لها حسابها أيضًا.</strong> قد تستطيع أدوات التحليلات ونوافذ الدردشة وإضافات المتصفح قراءة ما يُكتب. أبقِها خارج هذه الصفحة."
+ },
+ "3eec8094943b": {
+  "en": "A worker runs apart from the page, so typing and scrolling stay smooth while the model thinks. Save this as <code>worker.js</code>:",
+  "t": "يعمل الـ worker منفصلًا عن الصفحة، فتبقى الكتابة والتمرير سلسين بينما يفكر النموذج. احفظ هذا باسم <code>worker.js</code>:"
+ },
+ "42bbfb524817": {
+  "en": "Keeping the text on the computer removes one risk. Whether it meets your contract or the law is still a question for the person who handles those.",
+  "t": "إبقاء النص على الحاسوب يزيل خطرًا واحدًا. أما هل يفي ذلك بعقدك أو بالقانون فيبقى سؤالًا للشخص المسؤول عن هذه الأمور."
+ },
+ "46a0c2ff2581": {
+  "en": "<strong>The first use is slow.</strong> The browser has to download a few gigabytes. After that, the model is kept in the browser’s storage.",
+  "t": "<strong>الاستخدام الأول بطيء.</strong> على المتصفح أن ينزّل بضعة غيغابايتات. وبعد ذلك، يُحفظ النموذج في تخزين المتصفح."
+ },
+ "5b635bdfae43": {
+  "en": "Step 5: Run it",
+  "t": "الخطوة 5: شغّله"
+ },
+ "7910a9ed24ad": {
+  "en": "This article shows how to run the model inside the web browser, on the computer that already has the text open. I used this approach in <a href=\"https://deovandski.github.io/HusbandOutWorld-SoundAlike/tech-specs/\">SoundAlike</a>, a free page that rewrites text in the voice of characters from my light novels. It has no server that could see what a visitor types.",
+  "t": "يوضح هذا المقال كيف تشغّل النموذج داخل متصفح الويب، على الحاسوب المفتوح عليه النص أصلًا. استخدمت هذا الأسلوب في <a href=\"https://deovandski.github.io/HusbandOutWorld-SoundAlike/tech-specs/\">SoundAlike</a>، وهي صفحة مجانية تعيد كتابة النص بأصوات شخصيات من رواياتي الخفيفة. وليس لها خادم يستطيع رؤية ما يكتبه الزائر."
+ },
+ "81899b4f574b": {
+  "en": "Step 3: Put the model in a worker",
+  "t": "الخطوة 3: ضع النموذج في worker"
+ },
+ "840de5444fa4": {
+  "en": "<strong>Lock the page down.</strong> A Content Security Policy lists the addresses that a page may contact, and the browser blocks the rest.",
+  "t": "<strong>أحكِم إغلاق الصفحة.</strong> تسرد سياسة أمان المحتوى (Content Security Policy) العناوين التي يجوز للصفحة الاتصال بها، ويحظر المتصفح البقية."
+ },
+ "89fae675c8bb": {
+  "en": "Save this as <code>index.html</code>:",
+  "t": "احفظ هذا باسم <code>index.html</code>:"
+ },
+ "8ed7ae68792c": {
+  "en": "The model comes to the text, so the text never has to go anywhere.",
+  "t": "يأتي النموذج إلى النص، فلا يضطر النص إلى الذهاب إلى أي مكان."
+ },
+ "943a47951e15": {
+  "en": "Save this as <code>main.js</code>:",
+  "t": "احفظ هذا باسم <code>main.js</code>:"
+ },
+ "a3c7d53333ff": {
+  "en": "<strong>It needs a decent graphics card.</strong> WebLLM lists this model at about 3.9 GB of graphics memory. A larger one that SoundAlike offers needs about 6.4 GB. Many office laptops and most phones will struggle.",
+  "t": "<strong>يحتاج إلى بطاقة رسومات معقولة.</strong> يذكر WebLLM أن هذا النموذج يحتاج إلى نحو 3.9 غيغابايت من ذاكرة الرسومات. ويحتاج نموذج أكبر يقدمه SoundAlike إلى نحو 6.4 غيغابايت. وستعاني كثير من حواسيب المكاتب المحمولة ومعظم الهواتف."
+ },
+ "a67ea264b504": {
+  "en": "If you have text that can’t be sent out and a task that AI could help with, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you decide which of these three options fits.",
+  "t": "إذا كان لديك نص لا يجوز إرساله إلى الخارج ومهمة يستطيع الذكاء الاصطناعي المساعدة فيها، فيمكن لـ <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> مساعدتك على تقرير أي هذه الخيارات الثلاثة يناسبك."
+ },
+ "b28cd88ff865": {
+  "en": "Step 1: Set up the project",
+  "t": "الخطوة 1: أعِدّ المشروع"
+ },
+ "bb97522cf5e3": {
+  "en": "Open the address it prints. On a computer that can’t run the model, the page says so and stops there:",
+  "t": "افتح العنوان الذي يطبعه. وعلى حاسوب لا يستطيع تشغيل النموذج، تقول الصفحة ذلك وتتوقف هناك:"
+ },
+ "bd8d7f4a082f": {
+  "en": "<strong>Small models make mistakes.</strong> Check the answers, as in <a href=\"../check-ai-answers-before-anyone-sees-them/\">checking AI answers before anyone sees them</a>.",
+  "t": "<strong>النماذج الصغيرة ترتكب أخطاء.</strong> افحص الإجابات، كما في <a href=\"../check-ai-answers-before-anyone-sees-them/\">فحص إجابات الذكاء الاصطناعي قبل أن يراها أحد</a>."
+ },
+ "bdad8a7dab17": {
+  "en": "Step 2: Create the page",
+  "t": "الخطوة 2: أنشئ الصفحة"
+ },
+ "bec36d65adcf": {
+  "en": "Step 4: Check the computer first, then load",
+  "t": "الخطوة 4: افحص الحاسوب أولًا، ثم حمّل"
+ },
+ "bef5a167ba33": {
+  "en": "<strong>Downloads are still visible.</strong> The model files come from Hugging Face and GitHub, so those companies see the computer’s internet address. They do not see the text. You can host the files yourself if that matters.",
+  "t": "<strong>التنزيلات تبقى مرئية.</strong> تأتي ملفات النموذج من Hugging Face وGitHub، فترى هاتان الشركتان عنوان الإنترنت الخاص بالحاسوب. لكنهما لا تريان النص. ويمكنك استضافة الملفات بنفسك إذا كان ذلك مهمًا."
+ },
+ "c7f524d0d355": {
+  "en": "<strong>Option A: A cloud service under contract.</strong> Business plans often come with promises about storage and training. This gives you the best models and the least work. If your contract allows it, start here.",
+  "t": "<strong>الخيار أ: خدمة سحابية بموجب عقد.</strong> كثيرًا ما تأتي باقات الأعمال مع وعود بشأن التخزين والتدريب. يمنحك هذا أفضل النماذج وأقل قدر من العمل. وإذا كان عقدك يسمح بذلك، فابدأ من هنا."
+ },
+ "d75dfc8b0980": {
+  "en": "When Customer Text Can't Leave the Building: Running an LLM in the Browser · Blog",
+  "t": "عندما لا يُسمح لنص العميل بمغادرة المبنى: تشغيل LLM في المتصفح · المدونة"
+ },
+ "e540f465a8c3": {
+  "en": "What to know before you rely on it",
+  "t": "ما ينبغي معرفته قبل الاعتماد عليه"
+ },
+ "ea333bdb5681": {
+  "en": "Your team wants AI to summarize customer notes. The notes hold names, addresses and complaints. Your contract says that they may not be sent to another company, and every AI service you look at is another company.",
+  "t": "يريد فريقك أن يلخّص الذكاء الاصطناعي ملاحظات العملاء. وفي الملاحظات أسماء وعناوين وشكاوى. وينص عقدك على أنه لا يجوز إرسالها إلى شركة أخرى، وكل خدمة ذكاء اصطناعي تنظر إليها هي شركة أخرى."
+ },
+ "ed6a18d3cd97": {
+  "en": "<strong>Option B: A model on your own server.</strong> The text stays in your network. You also have to buy a graphics card, run the server, keep it secure and share it between everyone who needs it.",
+  "t": "<strong>الخيار ب: نموذج على خادمك الخاص.</strong> يبقى النص في شبكتك. لكن عليك أيضًا شراء بطاقة رسومات، وتشغيل الخادم، والحفاظ على أمانه، وتقاسمه بين كل من يحتاج إليه."
+ }
+}

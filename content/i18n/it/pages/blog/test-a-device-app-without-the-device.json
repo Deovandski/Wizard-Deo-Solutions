@@ -1,0 +1,122 @@
+{
+ "0fb047c39e61": {
+  "en": "Then check that the tests can fail. Remove the line <code>Kilograms = null;</code> and run them again. <code>Forgets_the_weight_when_the_cable_is_pulled</code> fails, which is the exact bug from the start of this article.",
+  "t": "Poi controlla che i test possano fallire. Togli la riga <code>Kilograms = null;</code> ed eseguili di nuovo. <code>Forgets_the_weight_when_the_cable_is_pulled</code> fallisce, ed è proprio il bug dell’inizio di questo articolo."
+ },
+ "20af34b8ae6f": {
+  "en": "Microsoft also has a ready-made <a href=\"https://learn.microsoft.com/en-us/dotnet/core/extensions/timeprovider-testing\">FakeTimeProvider</a>. For one method, these five lines are enough.",
+  "t": "Microsoft ha anche un <a href=\"https://learn.microsoft.com/en-us/dotnet/core/extensions/timeprovider-testing\">FakeTimeProvider</a> già pronto. Per un solo metodo, bastano queste cinque righe."
+ },
+ "20e63cb52320": {
+  "en": "<strong>Option A: Test by hand.</strong> You need this at least once with every real device, because only the device knows how it behaves. You won’t repeat ten steps by hand after each change, though.",
+  "t": "<strong>Opzione A: testa a mano.</strong> Ti serve almeno una volta con ogni dispositivo reale, perché solo il dispositivo sa come si comporta. Però non ripeterai dieci passaggi a mano dopo ogni modifica."
+ },
+ "2352ac60c3ce": {
+  "en": "Your app reads the weight from a shipping scale. It works on your desk. In the warehouse somebody pulls the cable, another program grabs the port, or the scale prints an error, and the app shows the last weight as if it were the current one. You can’t rehearse any of that, because the only scale is in the warehouse.",
+  "t": "La tua app legge il peso da una bilancia per le spedizioni. Sulla tua scrivania funziona. In magazzino qualcuno stacca il cavo, un altro programma si prende la porta, o la bilancia stampa un errore, e l’app mostra l’ultimo peso come se fosse quello attuale. Non puoi provare nulla di tutto questo, perché l’unica bilancia è in magazzino."
+ },
+ "28d7bdc18118": {
+  "en": "Step 4: Pull the plug",
+  "t": "Passo 4: stacca la spina"
+ },
+ "2dd08720a0da": {
+  "en": "<strong>Count the messages.</strong> My LED tests also check that a picture the module already shows isn’t sent again, which keeps the cable quiet.",
+  "t": "<strong>Conta i messaggi.</strong> I miei test sui LED controllano anche che un’immagine già mostrata dal modulo non venga inviata di nuovo, e questo mantiene tranquillo il cavo."
+ },
+ "2fb84e107bca": {
+  "en": "These tests use xUnit:",
+  "t": "Questi test usano xUnit:"
+ },
+ "467410a5df6f": {
+  "en": "This article shows how to replace the device with a small stand-in, so that you can test a pulled cable in a few milliseconds.",
+  "t": "Questo articolo mostra come sostituire il dispositivo con una piccola controfigura, così puoi testare un cavo staccato in pochi millisecondi."
+ },
+ "46a6270ef380": {
+  "en": "You don’t need the device to test what your code does when the device misbehaves. You need one small interface, and the patience to write down how things go wrong.",
+  "t": "Non ti serve il dispositivo per testare che cosa fa il tuo codice quando il dispositivo si comporta male. Ti servono una piccola interfaccia e la pazienza di scrivere come vanno storte le cose."
+ },
+ "478d7035cb34": {
+  "en": "<strong>It doesn’t cover two things happening at once.</strong> If you poll from one thread and read <code>Kilograms</code> from another, that needs its own design.",
+  "t": "<strong>Non copre due cose che succedono insieme.</strong> Se interroghi il dispositivo da un thread e leggi <code>Kilograms</code> da un altro, serve una progettazione apposita."
+ },
+ "4a37f159c451": {
+  "en": "When You Can't Test Without the Hardware: Building a Fake Device in C# · Blog",
+  "t": "Quando non puoi testare senza l’hardware: costruire un dispositivo finto in C# · Blog"
+ },
+ "570b02f9bcea": {
+  "en": "<strong>Record a real session.</strong> Save what the device sent for ten minutes, and play it back through the fake.",
+  "t": "<strong>Registra una sessione vera.</strong> Salva ciò che il dispositivo ha inviato per dieci minuti, e riproducilo attraverso il finto."
+ },
+ "5aa4ef582ba7": {
+  "en": "The comments are part of the design. They say what a busy port and a silent scale look like, so the fake and the real one behave the same way.",
+  "t": "I commenti fanno parte del progetto. Dicono che aspetto hanno una porta occupata e una bilancia muta, così il finto e quello vero si comportano allo stesso modo."
+ },
+ "5adce6148ce9": {
+  "en": "Step 3: Write the fakes",
+  "t": "Passo 3: scrivi i finti"
+ },
+ "6bd005a9edf3": {
+  "en": "If you have a Windows app that talks to equipment and nobody dares to change it, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help.",
+  "t": "Se hai un’app per Windows che parla con delle apparecchiature e nessuno osa cambiarla, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> può aiutarti."
+ },
+ "6bdf9ff3b537": {
+  "en": "Put as little as possible behind the interface. Save this in <code>Scale.cs</code>:",
+  "t": "Metti il meno possibile dietro l’interfaccia. Salva questo in <code>Scale.cs</code>:"
+ },
+ "83e17d10f0eb": {
+  "en": "This class needs the <code>System.IO.Ports</code> package. It compiles, but no test touches it, so keep it as thin as this. Everything that makes a decision belongs on the other side of the line.",
+  "t": "Questa classe ha bisogno del pacchetto <code>System.IO.Ports</code>. Si compila, ma nessun test la tocca, quindi tienila sottile così. Tutto ciò che prende una decisione va dall’altra parte del confine."
+ },
+ "8e1760fca12f": {
+  "en": "Put a small interface between your code and the cable, and pull the plug in a test.",
+  "t": "Metti una piccola interfaccia tra il tuo codice e il cavo, e stacca la spina in un test."
+ },
+ "9e001a753523": {
+  "en": "<strong>Option C: A fake behind an interface.</strong> Your code talks to an interface with three methods. In the app, that is the serial port. In a test, it is a class that does what you tell it to.",
+  "t": "<strong>Opzione C: un finto dietro un’interfaccia.</strong> Il tuo codice parla con un’interfaccia di tre metodi. Nell’app, quella è la porta seriale. In un test, è una classe che fa ciò che le dici."
+ },
+ "a430ccdfa54b": {
+  "en": "With tests for a normal reading, a silent scale and a line like <code>ERR 04</code> as well, the result is:",
+  "t": "Con test anche per una lettura normale, una bilancia muta e una riga come <code>ERR 04</code>, il risultato è:"
+ },
+ "b19189481893": {
+  "en": "<strong>Start each bug with a test.</strong> When the warehouse reports something new, teach it to the fake first and watch the test fail.",
+  "t": "<strong>Comincia ogni bug con un test.</strong> Quando il magazzino segnala qualcosa di nuovo, insegnalo prima al finto e guarda il test fallire."
+ },
+ "b1bb76002766": {
+  "en": "<strong>Option B: A virtual serial port.</strong> A program creates two ports that are connected to each other, and a second program plays the device. It tests everything, including the port itself. It is also one more thing to install on every computer, and pulling a cable in the middle of a message is hard to arrange.",
+  "t": "<strong>Opzione B: una porta seriale virtuale.</strong> Un programma crea due porte collegate tra loro, e un secondo programma fa la parte del dispositivo. Testa tutto, compresa la porta stessa. È anche una cosa in più da installare su ogni computer, e staccare un cavo a metà di un messaggio è difficile da organizzare."
+ },
+ "b36b0b84f321": {
+  "en": "<strong>It doesn’t test the port.</strong> The speed, the cable and the driver need Option A, on the real device. The code above has not been connected to a scale.",
+  "t": "<strong>Non testa la porta.</strong> La velocità, il cavo e il driver hanno bisogno dell’Opzione A, sul dispositivo reale. Il codice qui sopra non è stato collegato a una bilancia."
+ },
+ "b876c2b77e3e": {
+  "en": "Step 5: Connect the real port",
+  "t": "Passo 5: collega la porta vera"
+ },
+ "bb3d068d1525": {
+  "en": "Step 1: Draw the line",
+  "t": "Passo 1: traccia il confine"
+ },
+ "bcac461b789e": {
+  "en": "<strong>A fake only knows what you taught it.</strong> If the real scale sends grams, every test still passes. Write down a few real answers from the device and use those in your tests.",
+  "t": "<strong>Un finto sa solo ciò che gli hai insegnato.</strong> Se la bilancia vera invia grammi, tutti i test passano lo stesso. Annota alcune risposte vere del dispositivo e usale nei tuoi test."
+ },
+ "c74ea108b5e2": {
+  "en": "I used Option C for <a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager\">LED Matrix Manager</a>, a Windows app that draws on the LED modules of a Framework laptop. The modules are real hardware on a USB serial port. <a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager/blob/main/tests/LedMatrix.Core.Tests/MatrixDeviceTests.cs\">Its tests</a> need none of it: 118 of them finish in under a second, even on a Linux machine with no such laptop near it. They cover a port that another app is using, a cable that comes out, and a module that must hear from the app before it falls asleep.",
+  "t": "Ho usato l’Opzione C per <a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager\">LED Matrix Manager</a>, un’app per Windows che disegna sui moduli LED di un portatile Framework. I moduli sono vero hardware su una porta seriale USB. <a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager/blob/main/tests/LedMatrix.Core.Tests/MatrixDeviceTests.cs\">I suoi test</a> non ne hanno bisogno: 118 finiscono in meno di un secondo, anche su una macchina Linux senza alcun portatile del genere nei paraggi. Coprono una porta usata da un’altra app, un cavo che si stacca e un modulo che deve ricevere notizie dall’app prima di addormentarsi."
+ },
+ "cf80625363a8": {
+  "en": "Step 2: Write the part that thinks",
+  "t": "Passo 2: scrivi la parte che pensa"
+ },
+ "d0189f1a79fe": {
+  "en": "It matters even more with an AI assistant. The assistant can’t hold a cable, so without a fake it can only tell you that the code looks right.",
+  "t": "Con un assistente IA conta ancora di più. L’assistente non può tenere in mano un cavo, quindi senza un finto può solo dirti che il codice sembra giusto."
+ },
+ "d667c9e6feed": {
+  "en": "The project needs <code>System.Globalization</code> among its usings. <code>TimeProvider</code> is part of .NET 8 and later. The class asks it for the time instead of reading the clock directly, and that is what lets a test skip five seconds.",
+  "t": "Il progetto ha bisogno di <code>System.Globalization</code> tra i suoi using. <code>TimeProvider</code> fa parte di .NET 8 e versioni successive. La classe chiede l’ora a lui invece di leggere direttamente l’orologio, ed è questo che permette a un test di saltare cinque secondi."
+ }
+}

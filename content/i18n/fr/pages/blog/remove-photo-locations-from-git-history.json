@@ -1,0 +1,166 @@
+{
+ "013f02e336b2": {
+  "en": "A picture can also give away a place without any coordinates. A street sign or a view from a window may be enough.",
+  "t": "Une image peut aussi trahir un lieu sans aucune coordonnée. Une plaque de rue ou une vue depuis une fenêtre peut suffire."
+ },
+ "08b7f8aa4627": {
+  "en": "You need <a href=\"https://exiftool.org\">ExifTool</a>, which is free and runs on Windows, macOS and Linux.",
+  "t": "Il vous faut <a href=\"https://exiftool.org\">ExifTool</a>, gratuit et disponible pour Windows, macOS et Linux."
+ },
+ "09bf75b3758c": {
+  "en": "Step 3: Check and commit",
+  "t": "Étape 3 : vérifier et commiter"
+ },
+ "0c5aace9635f": {
+  "en": "Step 2: Remove the locations",
+  "t": "Étape 2 : retirer les positions"
+ },
+ "0e664047a986": {
+  "en": "If you would like an AI agent to find the photos and write the clean-up plan for you to approve, I published a skill for it: <a href=\"https://www.agensi.io/skills/photo-privacy-cleanup\">Photo Privacy Cleanup</a>.",
+  "t": "Si vous souhaitez qu’un agent IA trouve les photos et rédige le plan de nettoyage pour que vous l’approuviez, j’ai publié un skill pour cela : <a href=\"https://www.agensi.io/skills/photo-privacy-cleanup\">Photo Privacy Cleanup</a>."
+ },
+ "1cf9af9948ca": {
+  "en": "Step 4: Decide whether it is worth it",
+  "t": "Étape 4 : décider si cela en vaut la peine"
+ },
+ "1e3e3bdc48de": {
+  "en": "Part 2: Clear the history",
+  "t": "Partie 2 : effacer l’historique"
+ },
+ "2023eb20d695": {
+  "en": "You publish a few photos on your website. One is of your garden. Hidden in the file are the coordinates of your home, because your phone saves the location with every picture. You notice, remove the location, and publish again. The old file is still in your Git history, where anyone who can copy the repository can read it.",
+  "t": "Vous publiez quelques photos sur votre site. L’une montre votre jardin. Le fichier cache les coordonnées de votre domicile, parce que votre téléphone enregistre la position avec chaque image. Vous le remarquez, vous retirez la position et vous publiez à nouveau. L’ancien fichier est toujours dans votre historique Git, où quiconque peut copier le dépôt peut le lire."
+ },
+ "20b669d0fed5": {
+  "en": "Step 6: Rewrite and compare",
+  "t": "Étape 6 : réécrire et comparer"
+ },
+ "24ea38cde97a": {
+  "en": "Then have everyone delete their copy and clone the repository again. One push from an old copy brings the photos back.",
+  "t": "Demandez ensuite à tout le monde de supprimer sa copie et de cloner à nouveau le dépôt. Un seul push depuis une ancienne copie ramène les photos."
+ },
+ "3bf321441f66": {
+  "en": "<strong>Resize at the same time.</strong> Old full-size originals are often what makes a repository heavy.",
+  "t": "<strong>Redimensionnez en même temps.</strong> Ce sont souvent d’anciens originaux en taille réelle qui alourdissent un dépôt."
+ },
+ "3ca590f987b2": {
+  "en": "Part 3: Stop it from happening again",
+  "t": "Partie 3 : empêcher que cela ne se reproduise"
+ },
+ "3e7c1a95be0a": {
+  "en": "This article shows how to find photos with a location, remove it without touching the picture, clear the old copies, and stop it from happening again. I had to do this for my own website.",
+  "t": "Cet article montre comment trouver les photos qui contiennent une position, la retirer sans toucher à l’image, effacer les anciennes copies et empêcher que cela ne se reproduise. J’ai dû le faire pour mon propre site."
+ },
+ "4b90ca466dbf": {
+  "en": "On Windows, use double quotes in the Command Prompt instead of single quotes.",
+  "t": "Sous Windows, utilisez des guillemets doubles dans l’invite de commandes au lieu de guillemets simples."
+ },
+ "4f9e0f602735": {
+  "en": "Copies that someone has already downloaded, forks, search engine caches and web archives are out of reach. Treat the location as known if the photo was public for long.",
+  "t": "Les copies que quelqu’un a déjà téléchargées, les forks, les caches des moteurs de recherche et les archives du web sont hors de portée. Considérez la position comme connue si la photo est restée longtemps publique."
+ },
+ "50d0e410b6ca": {
+  "en": "<strong>Option B: Export the photos again without the extra data.</strong> Most photo editors can do this. It usually compresses the picture a second time and may drop the date as well. The old copies stay in Git.",
+  "t": "<strong>Option B : exporter à nouveau les photos sans les données supplémentaires.</strong> La plupart des logiciels de retouche savent le faire. Cela compresse en général l’image une seconde fois et peut aussi faire disparaître la date. Les anciennes copies restent dans Git."
+ },
+ "5422bc73cdb4": {
+  "en": "Fixing the current file feels like the end of the job, and with Git it is only the first half. Clean the files today, because that takes five minutes. Then decide with a clear head whether the history is worth rewriting.",
+  "t": "Corriger le fichier actuel donne l’impression d’avoir fini le travail, et avec Git, ce n’est que la première moitié. Nettoyez les fichiers aujourd’hui, parce que cela prend cinq minutes. Décidez ensuite, à tête reposée, si l’historique mérite d’être réécrit."
+ },
+ "5ec977c4e4af": {
+  "en": "Continue only if you see <code>Current files unchanged</code>. Until this point nothing has left your computer, and you can delete the folder and start over.",
+  "t": "Ne continuez que si vous voyez <code>Current files unchanged</code>. Jusqu’à ce point, rien n’a quitté votre ordinateur, et vous pouvez supprimer le dossier et recommencer."
+ },
+ "67d71cf8ab1e": {
+  "en": "When Deleting the Photo Isn't Enough: Removing GPS Locations from Git History · Blog",
+  "t": "Quand supprimer la photo ne suffit pas : retirer les positions GPS de l’historique Git · Blog"
+ },
+ "6823214ee692": {
+  "en": "In a test folder with two pictures, one of them had a location:",
+  "t": "Dans un dossier de test avec deux images, l’une d’elles avait une position :"
+ },
+ "6aeb083c09c7": {
+  "en": "Steps 1 to 6 were tested on a small sample repository for this article. Try them on a copy of yours before you do it for real.",
+  "t": "Les étapes 1 à 6 ont été testées sur un petit dépôt d’exemple pour cet article. Essayez-les sur une copie du vôtre avant de le faire pour de vrai."
+ },
+ "6f6c752aad51": {
+  "en": "Step 5: List the old copies",
+  "t": "Étape 5 : lister les anciennes copies"
+ },
+ "72d4479cfb1b": {
+  "en": "Be aware of what this includes. <code>drop.txt</code> holds every old version of every JPEG, with or without a location, and every JPEG you have deleted. If you want any of them, save them first. If an old branch or tag still uses a photo with a location, that photo is kept, so clean or delete those branches before you start.",
+  "t": "Soyez conscient de ce que cela inclut. <code>drop.txt</code> contient toutes les anciennes versions de tous les JPEG, avec ou sans position, et tous les JPEG que vous avez supprimés. Si vous en voulez certains, enregistrez-les d’abord. Si une ancienne branche ou un ancien tag utilise encore une photo avec une position, cette photo est conservée, nettoyez ou supprimez donc ces branches avant de commencer."
+ },
+ "81970e96f6cf": {
+  "en": "Part 1: Clean the files",
+  "t": "Partie 1 : nettoyer les fichiers"
+ },
+ "84cf269a9aed": {
+  "en": "Run the command from Step 1 again. When it lists no photos, commit and push the clean files.",
+  "t": "Relancez la commande de l’étape 1. Quand elle ne liste plus aucune photo, commitez et poussez les fichiers propres."
+ },
+ "8628400ca745": {
+  "en": "Add a check that fails when a photo has a location. In GitHub Actions:",
+  "t": "Ajoutez un contrôle qui échoue quand une photo a une position. Dans GitHub Actions :"
+ },
+ "8f6d93bc937d": {
+  "en": "This step rewrites your repository for everyone. Commit numbers change, open pull requests break, and every copy on every computer has to be replaced. GitHub recommends it <a href=\"https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository\">only for data that can’t be revoked or replaced</a>, such as personal information. A home address fits that. A photo of a public monument probably doesn’t.",
+  "t": "Cette étape réécrit votre dépôt pour tout le monde. Les numéros de commit changent, les pull requests ouvertes cassent, et chaque copie sur chaque ordinateur doit être remplacée. GitHub ne la recommande <a href=\"https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository\">que pour des données qui ne peuvent être ni révoquées ni remplacées</a>, comme des informations personnelles. L’adresse d’un domicile en fait partie. La photo d’un monument public, sans doute pas."
+ },
+ "a36f1db85eba": {
+  "en": "If you go ahead, make a backup first, merge or close open pull requests, and ask everyone to stop pushing.",
+  "t": "Si vous vous lancez, faites d’abord une sauvegarde, fusionnez ou fermez les pull requests ouvertes, et demandez à tout le monde d’arrêter de pousser."
+ },
+ "a499a7f9c546": {
+  "en": "The picture itself is not compressed again. In the test, every pixel was the same before and after, and the date was still there.",
+  "t": "L’image elle-même n’est pas recompressée. Lors du test, chaque pixel était identique avant et après, et la date était toujours là."
+ },
+ "a4d711e91266": {
+  "en": "What this can’t fix",
+  "t": "Ce que cela ne peut pas réparer"
+ },
+ "a72848e0b99e": {
+  "en": "A check in GitHub runs after the push, when the photo is already in the history. Run the same command on your computer before you commit, and use this one as a safety net.",
+  "t": "Un contrôle dans GitHub s’exécute après le push, quand la photo est déjà dans l’historique. Lancez la même commande sur votre ordinateur avant de commiter, et utilisez celui-ci comme filet de sécurité."
+ },
+ "ade300bf819e": {
+  "en": "<strong>Clean on arrival.</strong> My website removes locations from new photos before every build, so nobody has to remember.",
+  "t": "<strong>Nettoyez à l’arrivée.</strong> Mon site retire les positions des nouvelles photos avant chaque build, personne n’a donc à y penser."
+ },
+ "b1737940b0e0": {
+  "en": "Your repository remembers where every picture was taken, even after you fix it.",
+  "t": "Votre dépôt se souvient de l’endroit où chaque image a été prise, même après la correction."
+ },
+ "bdf6611d1481": {
+  "en": "Step 1: Find the photos",
+  "t": "Étape 1 : trouver les photos"
+ },
+ "bf3faf8d332e": {
+  "en": "You need <code>git-filter-repo</code> version 2.47 or later (<code>pip install git-filter-repo</code>). Work in a fresh mirror and not in your normal folder:",
+  "t": "Il vous faut <code>git-filter-repo</code> en version 2.47 ou plus récente (<code>pip install git-filter-repo</code>). Travaillez dans un miroir tout neuf et non dans votre dossier habituel :"
+ },
+ "c05319ac9e7b": {
+  "en": "<strong>Look at other formats.</strong> ExifTool can read HEIC, PNG and video files too. Test on a copy first.",
+  "t": "<strong>Regardez les autres formats.</strong> ExifTool sait aussi lire les fichiers HEIC, PNG et vidéo. Testez d’abord sur une copie."
+ },
+ "cc7f8cff529a": {
+  "en": "GitHub refuses to update the parts that belong to old pull requests, and that is expected. The old commits can still be reached there, so <a href=\"https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository#fully-removing-the-data-from-github\">ask GitHub Support to remove them</a>. The page lists what they need from you.",
+  "t": "GitHub refuse de mettre à jour les parties qui appartiennent aux anciennes pull requests, et c’est normal. Les anciens commits restent accessibles par là, <a href=\"https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository#fully-removing-the-data-from-github\">demandez donc au support GitHub de les supprimer</a>. La page liste ce dont ils ont besoin de votre part."
+ },
+ "e00f72d2a3e4": {
+  "en": "Step 7: Push, and finish the job on GitHub",
+  "t": "Étape 7 : pousser, et terminer le travail sur GitHub"
+ },
+ "eac907905d9e": {
+  "en": "This changes the files in place. Keep a copy of any photo whose location you want for your own albums.",
+  "t": "Cela modifie les fichiers sur place. Gardez une copie de toute photo dont vous voulez conserver la position pour vos propres albums."
+ },
+ "f4e5ff041c12": {
+  "en": "<strong>Option C: Clean the files, then the history.</strong> This takes three commands for the files and a careful half hour for the history.",
+  "t": "<strong>Option C : nettoyer les fichiers, puis l’historique.</strong> Il faut trois commandes pour les fichiers et une demi-heure d’attention pour l’historique."
+ },
+ "fb723842769f": {
+  "en": "<strong>Option A: Turn off location in the camera app.</strong> Do this if you like. It helps with future photos and does nothing for the ones you already published.",
+  "t": "<strong>Option A : désactiver la position dans l’application appareil photo.</strong> Faites-le si vous voulez. Cela aide pour les futures photos et ne fait rien pour celles que vous avez déjà publiées."
+ }
+}

@@ -1,0 +1,150 @@
+{
+ "080465462e33": {
+  "en": "<strong>A hidden entry.</strong> My first version had a second, hidden entry so that the app could start quietly with Windows. The Store calls that a “headless app” and turned it down. A startup task attached to the one visible entry did the job.",
+  "t": "<strong>隐藏的条目。</strong>我的第一个版本有第二个隐藏条目，让应用可以随 Windows 安静地启动。Store 把这叫做“无界面应用”（headless app），并驳回了它。改为把启动任务附加到唯一可见的条目上，问题就解决了。"
+ },
+ "104cfade2e4a": {
+  "en": "Step 5: Try it before you upload",
+  "t": "第 5 步：上传之前先试用"
+ },
+ "24fbb1129ef9": {
+  "en": "You need the .NET SDK and the Windows SDK, which you can add in the Visual Studio Installer. The commands below come from <a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager/blob/main/tools/Build-StorePackage.ps1\">the script that builds my app’s Store package</a>. I shortened them for this article, and the short version has not been run on its own, so keep the full script at hand.",
+  "t": "你需要 .NET SDK 和 Windows SDK，可以在 Visual Studio Installer 里添加。下面的命令来自<a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager/blob/main/tools/Build-StorePackage.ps1\">构建我的应用 Store 包的脚本</a>。我为本文把它们缩短了，而这个短版本没有单独运行过，所以请把完整脚本放在手边。"
+ },
+ "258a15182308": {
+  "en": "When Windows Warns People About Your App: Publishing a .NET App to the Microsoft Store · Blog",
+  "t": "当 Windows 警告别人小心你的应用：把 .NET 应用发布到 Microsoft Store · 博客"
+ },
+ "341bde6918e8": {
+  "en": "Let the Store sign it, install it and update it, without putting your identity in Git.",
+  "t": "让 Store 来签名、安装和更新它，而不必把你的身份信息放进 Git。"
+ },
+ "39c16c4d1a6a": {
+  "en": "Step 6: Submit",
+  "t": "第 6 步：提交"
+ },
+ "40133cecd6f6": {
+  "en": "<strong>Option A: Share the installer as it is.</strong> This costs nothing and works everywhere. Every new user meets the warning, and some companies block unsigned apps completely.",
+  "t": "<strong>方案 A：直接分享安装程序。</strong>这不花钱，到处都能用。但每个新用户都会碰到那个警告，而且有些公司会完全禁止未签名的应用。"
+ },
+ "42afa318f73a": {
+  "en": "Step 4: Build it",
+  "t": "第 4 步：构建"
+ },
+ "44b6bb1bc34c": {
+  "en": "Store the real values in <code>packaging\\store-identity.json</code>:",
+  "t": "把真实的值存放在 <code>packaging\\store-identity.json</code> 里："
+ },
+ "4c2a770b7d04": {
+  "en": "Building the package",
+  "t": "构建包"
+ },
+ "4c71e17ed033": {
+  "en": "You can offer both. My app has an installer on GitHub and a Store version, built from the same code.",
+  "t": "你可以两者都提供。我的应用在 GitHub 上有安装程序，也有 Store 版本，都由同一份代码构建。"
+ },
+ "4e1eed302030": {
+  "en": "<strong>The version isn’t higher.</strong> Every upload needs a higher version than the last one. The fourth number stays 0.",
+  "t": "<strong>版本没有提高。</strong>每次上传的版本都必须高于上一次。第四个数字保持为 0。"
+ },
+ "51293cdbfe42": {
+  "en": "<strong>Let your app notice where it came from.</strong> Mine shows a link to the Windows startup settings in the Store version and a checkbox in the other one.",
+  "t": "<strong>让应用知道自己来自哪里。</strong>我的应用在 Store 版本里显示指向 Windows 启动设置的链接，在另一个版本里显示一个复选框。"
+ },
+ "5c69676581e3": {
+  "en": "Most of the work is done once. After the first submission, a new version is one higher number, one script and one upload. In return, people can install your app without being told to be afraid of it.",
+  "t": "大部分工作只需做一次。首次提交之后，一个新版本就是一个更高的数字、一个脚本和一次上传。回报是，人们安装你的应用时，不会再被警告要小心它。"
+ },
+ "6b0269c650c4": {
+  "en": "Then add these lines to <code>.gitignore</code>:",
+  "t": "然后把这几行加到 <code>.gitignore</code>："
+ },
+ "6c975d3848f9": {
+  "en": "Upload the <code>.msix</code> file in Partner Center, add screenshots and a description, and answer the questions about age rating and privacy. Certification can take up to three business days.",
+  "t": "在 Partner Center 上传 <code>.msix</code> 文件，添加截图和描述，并回答关于年龄分级和隐私的问题。认证最多可能需要三个工作日。"
+ },
+ "864f82d214cd": {
+  "en": "Turn on Developer Mode in the Windows settings. Then install the unpacked version:",
+  "t": "在 Windows 设置中打开开发者模式。然后安装未打包的版本："
+ },
+ "8dcd78190e48": {
+  "en": "The full script also uses <code>makepri</code>, so that Windows can choose between several sizes of each logo.",
+  "t": "完整的脚本还会使用 <code>makepri</code>，这样 Windows 就能在每个徽标的多个尺寸中选择。"
+ },
+ "8e8a0c9700d4": {
+  "en": "<strong><code>runFullTrust</code> needs a reason.</strong> A normal desktop app needs this permission, and Partner Center asks why. Explain in a sentence or two what your app does that requires it.",
+  "t": "<strong><code>runFullTrust</code> 需要理由。</strong>普通的桌面应用需要这项权限，Partner Center 会问为什么。用一两句话说明你的应用做了什么、因而需要它。"
+ },
+ "9b33d6fc4f36": {
+  "en": "This article shows how to put a .NET desktop app in the Microsoft Store, where that warning goes away. The example is my own <a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager\">LED Matrix Manager</a>, a free app for the Framework Laptop 16 that has been in the Store since November 2026.",
+  "t": "本文介绍如何把 .NET 桌面应用放进 Microsoft Store，在那里这个警告就会消失。例子是我自己的 <a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager\">LED Matrix Manager</a>，一款用于 Framework Laptop 16 的免费应用，从 2026 年 11 月起就在 Store 里了。"
+ },
+ "9dcecd6d2498": {
+  "en": "Step 1: Reserve the name",
+  "t": "第 1 步：预留名称"
+ },
+ "a974705ccb1b": {
+  "en": "<strong>Build the package in GitHub Actions.</strong> Keep the four identity values in the repository’s settings.",
+  "t": "<strong>在 GitHub Actions 里构建包。</strong>把那四个身份值保存在仓库的设置里。"
+ },
+ "ac4132218e97": {
+  "en": "These values are not secret, because Windows shows them for every installed app. Anyone who copies your open source project should still fill in their own.",
+  "t": "这些值并不是机密，因为 Windows 会为每个已安装的应用显示它们。不过，复制你开源项目的人仍然应该填上他们自己的。"
+ },
+ "b886b25a0991": {
+  "en": "<strong>Point your GitHub page at the Store.</strong> It is the easiest route for most people.",
+  "t": "<strong>让你的 GitHub 页面指向 Store。</strong>对大多数人来说，这是最简单的途径。"
+ },
+ "bb35e3440e08": {
+  "en": "Put your three logos in <code>packaging\\Assets</code>: 50, 150 and 44 pixels square, with the names used above.",
+  "t": "把你的三个徽标放进 <code>packaging\\Assets</code>：边长分别为 50、150 和 44 像素的正方形，使用上面的名称。"
+ },
+ "bff162c98c1c": {
+  "en": "Step 3: Keep your identity out of Git",
+  "t": "第 3 步：别让身份信息进入 Git"
+ },
+ "c648060315c7": {
+  "en": "I packaged this process as a free skill for AI coding agents, with the scripts and the manifest template: <a href=\"https://www.agensi.io/skills/msix-store-packaging\">MSIX Store Packaging</a>.",
+  "t": "我把这个流程打包成了一个给 AI 编程智能体用的免费技能，附带脚本和清单文件模板：<a href=\"https://www.agensi.io/skills/msix-store-packaging\">MSIX Store Packaging</a>。"
+ },
+ "cd2ceea85b97": {
+  "en": "<strong>Option C: Publish through the Microsoft Store.</strong> You upload a package, and <a href=\"https://learn.microsoft.com/en-us/windows/apps/publish/faq/get-started-with-the-microsoft-store\">the Store signs it with a Microsoft certificate</a>. It also handles installs and updates. Registration is free for <a href=\"https://blogs.windows.com/windowsdeveloper/2025/09/10/free-developer-registration-for-individual-developers-on-microsoft-store/\">individuals</a> and, since 2026, for <a href=\"https://blogs.windows.com/windowsdeveloper/2026/05/07/publish-to-microsoft-store-as-a-company-now-with-free-registration-and-faster-onboarding/\">companies</a>. The cost is a review for every version and a few rules to follow.",
+  "t": "<strong>方案 C：通过 Microsoft Store 发布。</strong>你上传一个包，<a href=\"https://learn.microsoft.com/en-us/windows/apps/publish/faq/get-started-with-the-microsoft-store\">Store 会用 Microsoft 的证书为它签名</a>。它还负责安装和更新。<a href=\"https://blogs.windows.com/windowsdeveloper/2025/09/10/free-developer-registration-for-individual-developers-on-microsoft-store/\">个人</a>注册免费，从 2026 年起<a href=\"https://blogs.windows.com/windowsdeveloper/2026/05/07/publish-to-microsoft-store-as-a-company-now-with-free-registration-and-faster-onboarding/\">公司</a>也免费。代价是每个版本都要经过审核，还有几条规则要遵守。"
+ },
+ "ce8a142c9dde": {
+  "en": "In the Developer PowerShell for Visual Studio, from your project folder:",
+  "t": "在 Developer PowerShell for Visual Studio 中，从你的项目文件夹运行："
+ },
+ "d72ffbb01fc8": {
+  "en": "In Partner Center, create your app and reserve its name. Then open <strong>Product identity</strong> and note three values: the package name, the publisher and the publisher display name.",
+  "t": "在 Partner Center 中创建你的应用并预留名称。然后打开 <strong>Product identity</strong>，记下三个值：包名称、发布者和发布者显示名称。"
+ },
+ "d7736a3c8441": {
+  "en": "You finish a small Windows app and send a friend the installer. Windows shows a blue warning, says the publisher is unknown, and hides the button to continue. Your friend asks if you have been hacked.",
+  "t": "你做好了一个小小的 Windows 应用，把安装程序发给朋友。Windows 弹出蓝色警告，说发布者未知，还把继续的按钮藏了起来。朋友问你是不是被黑了。"
+ },
+ "df65971f3858": {
+  "en": "<strong>Option B: Buy a certificate and sign it yourself.</strong> Your name appears instead of “unknown publisher”. Certificates cost money every year, and a new one may still show warnings until enough people have installed your app.",
+  "t": "<strong>方案 B：买一张证书，自己签名。</strong>显示的将是你的名字，而不是“未知发布者”。证书每年都要花钱，而且新证书在足够多的人安装你的应用之前，可能仍会出现警告。"
+ },
+ "e3a2f50d62d1": {
+  "en": "Start it from the Start menu, use it for a while, and remove it in <strong>Settings</strong>, under <strong>Apps</strong>.",
+  "t": "从开始菜单启动它，用一会儿，然后在<strong>设置</strong>的<strong>应用</strong>里把它移除。"
+ },
+ "e53406fce2b6": {
+  "en": "<strong>The name doesn’t match.</strong> <code>DisplayName</code> has to be exactly the name you reserved.",
+  "t": "<strong>名称不一致。</strong><code>DisplayName</code> 必须与你预留的名称完全相同。"
+ },
+ "ec6246640e78": {
+  "en": "Step 2: Write a manifest with blanks",
+  "t": "第 2 步：编写留空的清单文件"
+ },
+ "f6d93e8e27b8": {
+  "en": "Save this as <code>packaging\\AppxManifest.template.xml</code> and change <code>MyApp.exe</code> and the description:",
+  "t": "把它保存为 <code>packaging\\AppxManifest.template.xml</code>，并修改 <code>MyApp.exe</code> 和描述："
+ },
+ "f85b36d156f0": {
+  "en": "Rejections you can avoid",
+  "t": "可以避免的驳回"
+ }
+}

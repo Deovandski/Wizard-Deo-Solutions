@@ -1,0 +1,134 @@
+{
+ "0f167bd47935": {
+  "en": "Step 1: Write the worker",
+  "t": "1단계: 워커 작성하기"
+ },
+ "144f938e55b5": {
+  "en": "With the worker from Step 1:",
+  "t": "1단계의 워커를 쓰면 이렇습니다."
+ },
+ "16ccbfbc7b43": {
+  "en": "When Your Website Shows Yesterday's Version: Building a Deploy Rehearsal · Blog",
+  "t": "웹사이트가 어제 버전을 보여 줄 때: 배포 리허설 만들기 · 블로그"
+ },
+ "178579391c06": {
+  "en": "<strong>A service worker.</strong> This is the script that lets a website be installed and open without a signal. It sits between the page and the network, and it decides which copy to hand over. If it answers with its saved copy first, a visitor can keep getting an old version for as long as that copy exists.",
+  "t": "<strong>서비스 워커.</strong> 웹사이트를 설치하고 신호 없이도 열 수 있게 해 주는 스크립트입니다. 페이지와 네트워크 사이에 앉아서 어느 사본을 건넬지 정합니다. 저장한 사본부터 내주는 방식이라면, 그 사본이 있는 한 방문자는 계속 옛 버전을 받을 수 있습니다."
+ },
+ "1e018cff3c8e": {
+  "en": "<strong>Option A: No service worker.</strong> If nobody needs your site offline, this is the best answer. Old files last as long as the server allows, and no longer.",
+  "t": "<strong>옵션 A: 서비스 워커를 쓰지 않는다.</strong> 오프라인에서 사이트가 필요한 사람이 없다면 이것이 가장 좋은 답입니다. 옛 파일은 서버가 허용하는 동안만 남고, 그 이상은 아닙니다."
+ },
+ "23ab1af8b2dc": {
+  "en": "You fixed the price, deployed the site and checked it yourself. An hour later a customer sends a screenshot with the old price. You ask them to refresh. It works for them, and you have learned nothing about the next hundred visitors.",
+  "t": "가격을 고치고, 사이트를 배포하고, 직접 확인했습니다. 한 시간 뒤 고객이 옛 가격이 보이는 스크린샷을 보냅니다. 새로 고침해 보라고 합니다. 그 고객에게는 통했지만, 다음 방문자 백 명에 대해서는 아무것도 알아내지 못했습니다."
+ },
+ "28606cf54a6b": {
+  "en": "There are two places to look.",
+  "t": "살펴볼 곳은 두 군데입니다."
+ },
+ "37208965d0f0": {
+  "en": "Serve files with a changing name saved copy first, because those can’t be out of date.",
+  "t": "이름이 바뀌는 파일은 저장한 사본을 먼저 내주세요. 그런 파일은 낡을 수가 없으니까요."
+ },
+ "3d15628155cb": {
+  "en": "Step 3: Run it, then break it",
+  "t": "3단계: 실행한 다음 깨뜨려 보기"
+ },
+ "3ebd48b0f61a": {
+  "en": "<strong>Option C: Network first.</strong> The worker asks the network, saves the answer, and uses the saved copy only when there is no signal. Each visit costs a short question to the server.",
+  "t": "<strong>옵션 C: 네트워크 먼저.</strong> 워커가 네트워크에 묻고, 답을 저장하고, 신호가 없을 때만 저장한 사본을 씁니다. 방문할 때마다 서버에 짧은 질문을 하나 하는 비용이 듭니다."
+ },
+ "5f302c8ffc40": {
+  "en": "This article shows two things: a small offline worker that prefers the new version, and a script that rehearses a deploy in a real browser, so you know what a returning visitor sees.",
+  "t": "이 글에서는 두 가지를 소개합니다. 새 버전을 우선하는 작은 오프라인 워커와, 진짜 브라우저에서 배포를 리허설해 다시 찾은 방문자가 무엇을 보는지 알려 주는 스크립트입니다."
+ },
+ "60a9a2ddbc64": {
+  "en": "The page of the example shows <code>Build 1</code>, and its script marks the page with a <code>1</code>. The rehearsal copies the site, serves it like GitHub Pages does, visits it, changes both files and visits again. Save it as <code>tools/check-deploy.mjs</code>:",
+  "t": "예시 페이지에는 <code>Build 1</code>이 보이고, 스크립트는 페이지에 <code>1</code>을 표시합니다. 리허설은 사이트를 복사하고, GitHub Pages처럼 제공하고, 방문하고, 두 파일을 모두 바꾼 다음 다시 방문합니다. <code>tools/check-deploy.mjs</code>로 저장하세요."
+ },
+ "6a04a12f48fe": {
+  "en": "The part that is easy to miss is <code>cache: 'no-cache'</code>. It doesn’t mean “don’t save”. It means “ask the server whether my copy is still good”. Without it, <code>fetch</code> may be answered by the browser’s own ten-minute copy, and your network first worker hands out an old file with full confidence.",
+  "t": "놓치기 쉬운 부분은 <code>cache: 'no-cache'</code>입니다. “저장하지 마”라는 뜻이 아닙니다. “내 사본이 아직 괜찮은지 서버에 물어봐”라는 뜻입니다. 이것이 없으면 브라우저가 10분짜리 자기 사본으로 <code>fetch</code>에 답할 수 있고, 네트워크를 우선하는 워커가 자신만만하게 옛 파일을 내줍니다."
+ },
+ "6c4f19089012": {
+  "en": "A worker that answers with its saved copy first failed the same two checks. The script ends with an error in both cases, so your CI can stop the deploy.",
+  "t": "저장한 사본부터 내주는 워커도 같은 두 검사에서 실패했습니다. 두 경우 모두 스크립트가 오류로 끝나므로 CI가 배포를 멈출 수 있습니다."
+ },
+ "72a1d1f0da32": {
+  "en": "Prove that returning visitors get the new version, before they tell you that they don't.",
+  "t": "다시 찾은 방문자가 새 버전을 받는다는 것을, 못 받았다는 말을 듣기 전에 증명하세요."
+ },
+ "8109fb061bfb": {
+  "en": "An AI assistant that is asked to “make it load faster” may well suggest saved copies first. My fishing game’s <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/blob/main/CLAUDE.md\">rules file</a> has a section for this, “Fresh after every deploy”. It says that a file may be served saved copy first only if its name changes with every build, and that the rehearsal must run after anyone touches the worker.",
+  "t": "“더 빨리 열리게 해 줘”라는 부탁을 받은 AI 도우미는 저장한 사본을 먼저 쓰자고 제안하기 쉽습니다. 제 낚시 게임의 <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/blob/main/CLAUDE.md\">규칙 파일</a>에는 이를 위한 “배포할 때마다 새것으로”라는 항목이 있습니다. 빌드할 때마다 이름이 바뀌는 파일만 저장한 사본을 먼저 내줄 수 있고, 누가 워커를 건드리든 그 뒤에는 반드시 리허설을 돌려야 한다고 적혀 있습니다."
+ },
+ "89da31f460f0": {
+  "en": "<strong>The browser’s own copy.</strong> A server tells the browser how long it may keep each file. GitHub Pages, for example, says ten minutes. During that time, the browser may not even ask.",
+  "t": "<strong>브라우저가 가진 사본.</strong> 서버는 각 파일을 얼마나 오래 보관해도 되는지 브라우저에 알려 줍니다. 예를 들어 GitHub Pages는 10분이라고 합니다. 그동안 브라우저는 아예 묻지 않을 수도 있습니다."
+ },
+ "a4c678c92c18": {
+  "en": "A check that has never failed proves little, so break the worker on purpose. In a test, taking out <code>{ cache: 'no-cache' }</code> gave this:",
+  "t": "한 번도 실패한 적이 없는 검사는 증명하는 것이 별로 없으니, 일부러 워커를 깨뜨려 보세요. 테스트에서 <code>{ cache: 'no-cache' }</code>를 빼자 이렇게 나왔습니다."
+ },
+ "a5ea0d90b31a": {
+  "en": "This is <code>site/sw.js</code> for a small example site with a page and a script:",
+  "t": "페이지 하나와 스크립트 하나가 있는 작은 예시 사이트의 <code>site/sw.js</code>입니다."
+ },
+ "aafac2b2dd59": {
+  "en": "If your visitors keep seeing old versions and nobody can say why, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can find out where they come from.",
+  "t": "방문자들이 계속 옛 버전을 보는데 아무도 이유를 모른다면, 어디서 오는지 <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a>가 찾아 드릴 수 있습니다."
+ },
+ "afaeaaf1fe2e": {
+  "en": "For a Godot game, <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Test-GodotWebDeploy\">Test-GodotWebDeploy</a> does this rehearsal for the exported game.",
+  "t": "Godot 게임이라면 <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Test-GodotWebDeploy\">Test-GodotWebDeploy</a>가 내보낸 게임으로 이 리허설을 해 줍니다."
+ },
+ "b2bb07405854": {
+  "en": "<strong>A slow connection waits.</strong> This worker has no time limit. My own sites give up after four seconds and show the saved copy.",
+  "t": "<strong>연결이 느리면 기다립니다.</strong> 이 워커에는 시간 제한이 없습니다. 제 사이트들은 4초가 지나면 포기하고 저장한 사본을 보여 줍니다."
+ },
+ "bb3c4dcf9faa": {
+  "en": "Add the four-second limit, and then a check that a very slow server still opens the page.",
+  "t": "4초 제한을 추가하고, 그다음에는 아주 느린 서버에서도 페이지가 열리는지 확인하는 검사를 추가하세요."
+ },
+ "be4a4d80bcdc": {
+  "en": "<strong>It doesn’t check your host’s own cache.</strong> A content network in front of your site can hold an old copy too.",
+  "t": "<strong>호스팅 서비스 자체의 캐시는 확인하지 않습니다.</strong> 사이트 앞에 있는 콘텐츠 네트워크에도 옛 사본이 있을 수 있습니다."
+ },
+ "cb26f914f9e0": {
+  "en": "<strong>It can’t help visitors who already have a bad worker.</strong> They need at least one more visit before the new worker takes over.",
+  "t": "<strong>이미 나쁜 워커가 있는 방문자는 도울 수 없습니다.</strong> 새 워커가 넘겨받으려면 적어도 한 번은 더 방문해야 합니다."
+ },
+ "da2c7b3987cd": {
+  "en": "<strong>Option B: Saved copy first.</strong> It is fast, and it is the usual advice for files whose name changes with every build, such as <code>app.3f9a1c.js</code>. For pages and for files that keep their name, it serves yesterday’s version.",
+  "t": "<strong>옵션 B: 저장한 사본 먼저.</strong> 빠르고, <code>app.3f9a1c.js</code>처럼 빌드할 때마다 이름이 바뀌는 파일에는 흔히 권장되는 방법입니다. 하지만 페이지와 이름이 그대로인 파일에서는 어제 버전을 내줍니다."
+ },
+ "e0ab8d18a5d7": {
+  "en": "Where the old version comes from",
+  "t": "옛 버전은 어디서 오는가"
+ },
+ "e4e6df2cbaff": {
+  "en": "“Try refreshing” is a support answer, and it reaches only the people who complain. A rehearsal takes seconds, and it asks the question that matters: what does someone see who was here yesterday?",
+  "t": "“새로 고침해 보세요”는 고객 지원용 답변이고, 불평하는 사람에게만 닿습니다. 리허설은 몇 초면 끝나고, 정말 중요한 질문을 던집니다. 어제 왔던 사람은 지금 무엇을 보는가?"
+ },
+ "e8051eaf6169": {
+  "en": "Step 4: Write the rule down",
+  "t": "4단계: 규칙 적어 두기"
+ },
+ "eaecf8acf569": {
+  "en": "I use Option C for pages and for every file that keeps its name.",
+  "t": "저는 페이지와 이름이 그대로인 모든 파일에 옵션 C를 씁니다."
+ },
+ "edf8b25933b2": {
+  "en": "<strong>It tests one browser.</strong> Playwright can also run Firefox and WebKit, and it is worth trying the ones your visitors use.",
+  "t": "<strong>브라우저 하나만 테스트합니다.</strong> Playwright는 Firefox와 WebKit도 실행할 수 있으니, 방문자들이 쓰는 브라우저로 시험해 볼 만합니다."
+ },
+ "f6cab8a5738e": {
+  "en": "It needs <a href=\"https://playwright.dev/\">Playwright</a>: <code>npm install --save-dev playwright</code>, then <code>npx playwright install chromium</code>. For your own site, change the two <code>deploy</code> lines and what <code>visit</code> reads from the page.",
+  "t": "<a href=\"https://playwright.dev/\">Playwright</a>가 필요합니다. <code>npm install --save-dev playwright</code>를 실행한 다음 <code>npx playwright install chromium</code>을 실행하세요. 내 사이트에 쓰려면 <code>deploy</code>가 있는 두 줄과, <code>visit</code>가 페이지에서 읽는 내용을 바꾸면 됩니다."
+ },
+ "f7f953101067": {
+  "en": "Step 2: Rehearse a deploy",
+  "t": "2단계: 배포 리허설하기"
+ }
+}

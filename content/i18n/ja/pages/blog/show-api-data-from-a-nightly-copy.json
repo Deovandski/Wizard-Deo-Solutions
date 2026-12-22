@@ -1,0 +1,118 @@
+{
+ "076abf8df2c4": {
+  "en": "<strong>Option A: Call the API from the page.</strong> The data is always current, and there is nothing to run. It is a good choice when the limit is generous and the service allows calls from a browser. Each visitor spends calls, though, and waits for the answer.",
+  "t": "<strong>選択肢 A：ページから API を呼び出す。</strong>データはいつも最新で、動かしておくものは何もありません。上限に余裕があり、サービスがブラウザーからの呼び出しを許しているなら、良い選択です。ただし、訪問者それぞれが呼び出しを消費し、答えを待つことになります。"
+ },
+ "0d11add1730d": {
+  "en": "Now only the people who press the button spend calls, and when the limit is used up they keep the list they had.",
+  "t": "これで、呼び出しを消費するのはボタンを押した人だけになり、上限を使い切っても、表示されていた一覧はそのまま残ります。"
+ },
+ "186fe6b39c56": {
+  "en": "Step 1: Write the script",
+  "t": "ステップ 1：スクリプトを書く"
+ },
+ "1c40e1410008": {
+  "en": "<strong>Keep the last good copy.</strong> If the job fails, download yesterday’s file from your own website before you build.",
+  "t": "<strong>最後の正常なコピーを残す。</strong>ジョブが失敗したら、ビルドの前に、自分のウェブサイトから昨日のファイルをダウンロードします。"
+ },
+ "2d9f84d407a8": {
+  "en": "GitHub creates that token for each run, so there is no key to store. It allows <a href=\"https://docs.github.com/en/rest/using-the-rest-api/rate-limits-for-the-rest-api\">1,000 calls an hour</a> for each repository. The time is in UTC unless you set a time zone. The example starts at 17 minutes past the hour because GitHub says that <a href=\"https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows\">scheduled runs can be delayed</a> at busy times, and the start of each hour is one of them.",
+  "t": "そのトークンは GitHub が実行ごとに作るので、保管するキーはありません。リポジトリごとに <a href=\"https://docs.github.com/en/rest/using-the-rest-api/rate-limits-for-the-rest-api\">1 時間 1,000 回の呼び出し</a>が許されます。タイムゾーンを設定しなければ、時刻は UTC です。この例が毎時 17 分に始まるのは、混み合う時間には<a href=\"https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows\">スケジュール実行が遅れることがある</a>と GitHub が述べていて、毎時の始まりがその 1 つだからです。"
+ },
+ "3fa9a26b25db": {
+  "en": "The sentence with the time is not decoration. If the job stops working, it is the only thing on the page that tells anyone.",
+  "t": "時刻の入った文は飾りではありません。ジョブが動かなくなったとき、それを誰かに伝えるのは、ページの中でこの文だけです。"
+ },
+ "425eb42384bd": {
+  "en": "<strong>Not every service allows copies.</strong> Read the terms before you store somebody else’s data.",
+  "t": "<strong>すべてのサービスがコピーを許しているわけではありません。</strong>他人のデータを保存する前に、規約を読んでください。"
+ },
+ "4df38eb0dca6": {
+  "en": "If your pages depend on a service that keeps saying no, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you design around it.",
+  "t": "ページが、断り続けるサービスに依存しているなら、それを回避する設計のお手伝いを <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> がします。"
+ },
+ "58b81cd6a906": {
+  "en": "Step 2: Run it every night",
+  "t": "ステップ 2：毎晩実行する"
+ },
+ "5a7d71ce1412": {
+  "en": "In a test, this script and this page ran against a stand-in for GitHub’s answers, including a refusal and a missing copy. This exact workflow has not been run on GitHub.",
+  "t": "テストでは、このスクリプトとこのページを、拒否やコピーの欠落も含めて、GitHub の答えの代役に対して動かしました。このワークフローそのものを GitHub で実行したことはありません。"
+ },
+ "60e9eb96feb1": {
+  "en": "Your page shows the latest releases of the tools you support, straight from GitHub. It worked while you were testing. Then a customer opened it from an office where forty people share one internet connection, and the list was empty. GitHub allows <a href=\"https://docs.github.com/en/rest/using-the-rest-api/rate-limits-for-the-rest-api\">60 calls an hour</a> without a key, and the office had used them up.",
+  "t": "ページには、サポートしているツールの最新リリースが、GitHub から直接表示されます。テスト中は動いていました。ところが、40 人が 1 つのインターネット接続を共有するオフィスからお客さんが開くと、一覧は空でした。GitHub がキーなしで許すのは <a href=\"https://docs.github.com/en/rest/using-the-rest-api/rate-limits-for-the-rest-api\">1 時間に 60 回の呼び出し</a>で、そのオフィスは使い切っていたのです。"
+ },
+ "653eedeebe5f": {
+  "en": "<strong>It isn’t for data that changes by the minute.</strong> Stock, prices and bookings need Option A or B.",
+  "t": "<strong>分単位で変わるデータ向けではありません。</strong>在庫、価格、予約には、選択肢 A か B が必要です。"
+ },
+ "72fc29f3680a": {
+  "en": "When Every Visitor Calls the API: Building a Nightly Copy · Blog",
+  "t": "訪問者全員が API を呼び出すとき：夜間コピーを作る · ブログ"
+ },
+ "75e0f7194015": {
+  "en": "Save this as <code>tools/snapshot.mjs</code>. It needs Node 18 or newer and nothing else.",
+  "t": "これを <code>tools/snapshot.mjs</code> という名前で保存します。必要なのは Node 18 以降だけです。"
+ },
+ "7c88c3516e39": {
+  "en": "Ask yourself how old the answer may be before somebody makes a wrong decision. If one day is fine, one call a night can serve everyone.",
+  "t": "誰かが間違った判断をするまでに、答えはどれだけ古くてもよいのかを考えてみてください。1 日で構わないなら、一晩に 1 回の呼び出しで全員に応えられます。"
+ },
+ "964e03a634ea": {
+  "en": "<strong>Option B: Put a small server in between.</strong> The server holds the key and remembers the answer for a few minutes. This is the right design when the data changes all day. It also gives you a server to pay for, update and watch.",
+  "t": "<strong>選択肢 B：間に小さなサーバーを置く。</strong>サーバーがキーを持ち、答えを数分間覚えておきます。データが一日中変わるなら、これが正しい設計です。その代わり、費用を払い、更新し、見張るサーバーが 1 つ増えます。"
+ },
+ "975bee6f37d4": {
+  "en": "In the workflow that publishes your website, add a schedule and one step before the build:",
+  "t": "ウェブサイトを公開するワークフローに、スケジュールと、ビルド前のステップを 1 つ加えます。"
+ },
+ "a6e9c52b69b5": {
+  "en": "<strong>It can stop without telling you.</strong> In a public repository, GitHub turns off scheduled runs after <a href=\"https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows\">60 days without activity</a>.",
+  "t": "<strong>何も言わずに止まることがあります。</strong>公開リポジトリでは、<a href=\"https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows\">60 日間活動がない</a>と、GitHub がスケジュール実行をオフにします。"
+ },
+ "b0d31814b8f4": {
+  "en": "My personal website had this problem with three lists about my own GitHub projects. They needed about 40 calls for one of the lists alone. Now <a href=\"https://github.com/Deovandski/Deovandski/blob/main/scripts/github-tracker.mjs\">a script</a> runs before each deploy, and the deploy is set to run every night. Each list opens with that copy, and has a button that asks GitHub live.",
+  "t": "私の個人サイトでは、自分の GitHub プロジェクトについての 3 つの一覧でこの問題が起きました。そのうち 1 つだけでも約 40 回の呼び出しが必要でした。今は、デプロイのたびにその前に<a href=\"https://github.com/Deovandski/Deovandski/blob/main/scripts/github-tracker.mjs\">スクリプト</a>が動き、デプロイは毎晩動くように設定してあります。どの一覧もそのコピーで開き、GitHub に最新のデータを問い合わせるボタンが付いています。"
+ },
+ "c4990e4c5bab": {
+  "en": "Step 4: Keep a button for live data",
+  "t": "ステップ 4：最新データ用のボタンを残す"
+ },
+ "c6555fe19107": {
+  "en": "Step 3: Show the copy, and say how old it is",
+  "t": "ステップ 3：コピーを表示し、いつのものかを伝える"
+ },
+ "cacfefdb187a": {
+  "en": "<strong>It makes the data public.</strong> The key stays private, but the file doesn’t. If the token can see private projects, choose the fields with care.",
+  "t": "<strong>データは公開されます。</strong>キーは非公開のままですが、ファイルは違います。トークンが非公開プロジェクトを見られるなら、フィールドは慎重に選んでください。"
+ },
+ "cb86b6f99222": {
+  "en": "Add this before the closing <code>&lt;/script&gt;</code>:",
+  "t": "閉じる <code>&lt;/script&gt;</code> の前に、これを加えます。"
+ },
+ "d6a3e9d5e3d5": {
+  "en": "Ask once a night, save the answer, and let every visitor read the same file.",
+  "t": "一晩に一度問い合わせ、答えを保存し、訪問者全員に同じファイルを読んでもらいましょう。"
+ },
+ "d9043b9b40fa": {
+  "en": "<strong>Warn when the copy is old.</strong> If <code>fetched</code> is more than two days ago, show a different sentence.",
+  "t": "<strong>コピーが古いときに警告する。</strong><code>fetched</code> が 2 日以上前なら、別の文を表示します。"
+ },
+ "dc1a803a50f2": {
+  "en": "Two decisions are worth a second look. The script writes the file only after every answer arrived, so visitors never get half a list. And when GitHub fails, it warns and lets the build go on, because a missing list shouldn’t stop you from publishing the rest of the site.",
+  "t": "詳しく見る価値のある判断が 2 つあります。スクリプトは、すべての答えが届いてから初めてファイルを書くので、訪問者が半分だけの一覧を受け取ることはありません。そして GitHub が失敗したときは、警告を出してビルドを続けます。一覧が 1 つないからといって、サイトの残りを公開できなくなるべきではないからです。"
+ },
+ "ec0f9232e4fa": {
+  "en": "<strong>Option C: A nightly copy.</strong> A scheduled job asks the API with a key, keeps the few fields you show, and saves them as a file. Visitors read the file, which costs them no calls at all.",
+  "t": "<strong>選択肢 C：夜間コピー。</strong>スケジュールされたジョブがキーを使って API に問い合わせ、表示する少数のフィールドだけを残し、ファイルとして保存します。訪問者はそのファイルを読むので、呼び出しを一切消費しません。"
+ },
+ "f8f5f80c8c5b": {
+  "en": "This article shows how to ask for the data once a night, keep a copy next to your page, and leave a button for people who need it live.",
+  "t": "この記事では、一晩に一度データを問い合わせ、ページの横にコピーを置き、最新のデータが必要な人のためにボタンを残す方法を紹介します。"
+ },
+ "fb0afe56068c": {
+  "en": "<strong>Share the code.</strong> The list of projects is written twice above. In a real project, keep it in one file that both parts read.",
+  "t": "<strong>コードを共有する。</strong>上の例では、プロジェクトの一覧が 2 回書かれています。実際のプロジェクトでは、両方が読む 1 つのファイルに置いてください。"
+ }
+}

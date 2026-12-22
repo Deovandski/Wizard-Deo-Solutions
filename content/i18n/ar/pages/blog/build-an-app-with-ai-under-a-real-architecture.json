@@ -1,0 +1,162 @@
+{
+ "0048faff2509": {
+  "en": "Even with all of this, <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/636\">a full review</a> on December 12 led to changes in 41 files, and all the tests had passed before it. Claude did the reading, and I decided what to fix. These questions work on any app:",
+  "t": "حتى مع كل هذا، أدت <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/636\">مراجعة كاملة</a> في 12 ديسمبر إلى تغييرات في 41 ملفًا، وكانت كل الاختبارات قد نجحت قبلها. تولى Claude القراءة، وقررت أنا ما يُصلح. وتصلح هذه الأسئلة لأي تطبيق:"
+ },
+ "01c685277170": {
+  "en": "Step 5: Lock what is finished",
+  "t": "الخطوة 5: أقفِل ما اكتمل"
+ },
+ "04f2d186bc21": {
+  "en": "The AI has read about games. I have played them for thousands of hours, and that is where the specs come from. When I <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/45\">asked for fishing rods</a>, I set out why they exist: not every rod can land every fish, better rods lower the difficulty, and gear takes up space in the backpack. The project also <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/blob/main/docs/white-paper/12-inspired-by.md\">credits its sources</a>, such as DREDGE and Stardew Valley, with what was taken from each.",
+  "t": "قرأ الذكاء الاصطناعي عن الألعاب. أما أنا فقد لعبتها آلاف الساعات، ومن هناك تأتي المواصفات. عندما <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/45\">طلبت صنارات الصيد</a>، أوضحت سبب وجودها: لا تستطيع كل صنارة اصطياد كل سمكة، والصنارات الأفضل تخفض الصعوبة، والعتاد يشغل مساحة في حقيبة الظهر. كما أن المشروع <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/blob/main/docs/white-paper/12-inspired-by.md\">ينسب الفضل إلى مصادره</a>، مثل DREDGE وStardew Valley، مع ذكر ما أُخذ من كل منها."
+ },
+ "1050dcd80805": {
+  "en": "This article shows how I direct AI on Sinoi the Fisherman, an open source fishing game. Claude writes the code, and the project <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/blob/main/AI-DISCLOSURE.md\">says so openly</a>. I am the architect. Each step below links to the public record and gives you something to use on your own app.",
+  "t": "يوضح هذا المقال كيف أوجّه الذكاء الاصطناعي في Sinoi the Fisherman، وهي لعبة صيد مفتوحة المصدر. يكتب Claude الشيفرة، والمشروع <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/blob/main/AI-DISCLOSURE.md\">يقول ذلك علنًا</a>. وأنا المهندس المعماري. وكل خطوة أدناه ترتبط بالسجل العلني وتعطيك شيئًا تستخدمه في تطبيقك."
+ },
+ "13df28043eeb": {
+  "en": "Step 6: Ask the hard questions",
+  "t": "الخطوة 6: اطرح الأسئلة الصعبة"
+ },
+ "1fb6cd34550e": {
+  "en": "The fix for the first one is worth copying. The game uses Godot’s own language, so here is the same idea in Python:",
+  "t": "إصلاح المشكلة الأولى يستحق النسخ. تستخدم اللعبة لغة Godot الخاصة، لذا إليك الفكرة نفسها بلغة Python:"
+ },
+ "2196f3757fec": {
+  "en": "Start yours with a few lines like these:",
+  "t": "ابدأ قواعدك بأسطر قليلة كهذه:"
+ },
+ "25260ebac2aa": {
+  "en": "The “why” matters most. It stops the AI from proposing the same thing next month.",
+  "t": "خانة «لماذا» هي الأهم. فهي تمنع الذكاء الاصطناعي من اقتراح الشيء نفسه الشهر المقبل."
+ },
+ "2b2f5de2966a": {
+  "en": "AI wrote the code for my game. Here is the human work around it, with links so you can check.",
+  "t": "كتب الذكاء الاصطناعي شيفرة لعبتي. وإليك العمل البشري المحيط بها، مع روابط تتيح لك التحقق."
+ },
+ "36b56e2addde": {
+  "en": "<strong>What are the tests hiding?</strong> A test could log an error and still pass.",
+  "t": "<strong>ما الذي تخفيه الاختبارات؟</strong> كان يمكن لاختبار أن يسجّل خطأ وينجح مع ذلك."
+ },
+ "47438489db6a": {
+  "en": "<strong>What does it accept without checking?</strong> An imported file was read before anyone looked at its size.",
+  "t": "<strong>ما الذي يقبله دون فحص؟</strong> كان الملف المستورد يُقرأ قبل أن ينظر أحد إلى حجمه."
+ },
+ "5cd6c25708bc": {
+  "en": "<strong>Option A: Prompt and accept.</strong> You ask, it builds, you click around and ask for the next thing. This is fine for a prototype. Every decision you did not make was made for you, and nobody wrote it down.",
+  "t": "<strong>الخيار أ: اطلب واقبل.</strong> تطلب، فيبني، وتنقر هنا وهناك ثم تطلب الشيء التالي. هذا مقبول لنموذج أولي. لكن كل قرار لم تتخذه اتُّخذ نيابة عنك، ولم يدوّنه أحد."
+ },
+ "5e113c596b0b": {
+  "en": "Tests can tell you that a mini-game works. They can’t tell you that it is boring. On December 3 I played the new ones and sent back <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/177\">one round of changes</a>, then <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/180\">another twelve</a> that evening. Five were removed after playtests. One of them was “<a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/383\">more frustrating than fun</a>”.",
+  "t": "تستطيع الاختبارات إخبارك بأن لعبة مصغّرة تعمل. لكنها لا تستطيع إخبارك بأنها مملة. في 3 ديسمبر لعبت الألعاب الجديدة وأرسلت <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/177\">جولة من التغييرات</a>، ثم <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/180\">اثني عشر تغييرًا آخر</a> في ذلك المساء. وأُزيلت خمس منها بعد تجارب اللعب. وكانت إحداها «<a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/383\">محبطة أكثر مما هي ممتعة</a>»."
+ },
+ "5f9d113a85b8": {
+  "en": "The usual ways to build with AI",
+  "t": "الطرق المعتادة للبناء بالذكاء الاصطناعي"
+ },
+ "60d9c62624b3": {
+  "en": "<strong>Option B: Read every line yourself.</strong> This is the careful answer, and for payments or personal data you should do it. For a whole app it is slow, and it still won’t tell you that a feature should not exist.",
+  "t": "<strong>الخيار ب: اقرأ كل سطر بنفسك.</strong> هذا هو الجواب الحذر، وينبغي أن تفعله مع المدفوعات أو البيانات الشخصية. أما لتطبيق كامل فهو بطيء، ولن يخبرك مع ذلك بأن ميزة ما ما كان ينبغي أن توجد."
+ },
+ "62597d8bb270": {
+  "en": "<strong>What happens if it stops halfway?</strong> The game could lose a player’s progress if the phone closed it during a save.",
+  "t": "<strong>ماذا يحدث إذا توقف في منتصف الطريق؟</strong> كانت اللعبة قد تفقد تقدم اللاعب إذا أغلقها الهاتف أثناء الحفظ."
+ },
+ "78cf61cbae37": {
+  "en": "It writes to a temporary file, keeps the last good copy, and only then swaps them. When you load the file, fall back to the <code>.bak</code> copy if the main one is missing or damaged.",
+  "t": "يكتب السكربت إلى ملف مؤقت، ويحتفظ بآخر نسخة سليمة، وبعدها فقط يبدّلهما. وعند تحميل الملف، ارجع إلى نسخة <code>.bak</code> إذا كان الملف الرئيسي مفقودًا أو تالفًا."
+ },
+ "8857116f0d04": {
+  "en": "The AI starts every task by reading <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/blob/main/CLAUDE.md\">the project’s rules</a>. They hold decisions that a prompt never covers. Anything shown in two places comes from one source. Every change to the save file raises its version and updates its document. A new game replays the same weather and prices on the same days, which I chose for the idea of “redoing the past”.",
+  "t": "يبدأ الذكاء الاصطناعي كل مهمة بقراءة <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/blob/main/CLAUDE.md\">قواعد المشروع</a>. وهي تحمل قرارات لا يغطيها أي طلب أبدًا. كل ما يُعرض في مكانين يأتي من مصدر واحد. وكل تغيير في ملف الحفظ يرفع رقم إصداره ويحدّث وثيقته. واللعبة الجديدة تعيد الطقس والأسعار نفسها في الأيام نفسها، وهو ما اخترته من أجل فكرة «إعادة عيش الماضي»."
+ },
+ "8eb76b307a5d": {
+  "en": "Step 3: Record every decision, including the no",
+  "t": "الخطوة 3: سجّل كل قرار، بما في ذلك الرفض"
+ },
+ "8eca70e191b4": {
+  "en": "Option C: Direct it like an architect",
+  "t": "الخيار ج: وجّهه كمهندس معماري"
+ },
+ "94f309bd766e": {
+  "en": "A table is enough to start:",
+  "t": "يكفي جدول للبداية:"
+ },
+ "9ea03585cecb": {
+  "en": "Step 2: Write what you know into the spec",
+  "t": "الخطوة 2: اكتب ما تعرفه في المواصفات"
+ },
+ "aa33268583b9": {
+  "en": "Someone shows you an app and says AI wrote it. You expect a nice demo that falls apart in a month, and you are often right. The code came quickly, but nobody decided how the parts fit together, what to leave out, or what happens when something fails.",
+  "t": "يريك أحدهم تطبيقًا ويقول إن الذكاء الاصطناعي كتبه. فتتوقع عرضًا توضيحيًا لطيفًا ينهار خلال شهر، وكثيرًا ما تكون على حق. جاءت الشيفرة بسرعة، لكن أحدًا لم يقرر كيف تتلاءم الأجزاء معًا، أو ما الذي يُستبعد، أو ماذا يحدث عندما يفشل شيء ما."
+ },
+ "ad1b712d8da4": {
+  "en": "<strong>What does the build install?</strong> Packages were not checked against a known fingerprint.",
+  "t": "<strong>ما الذي يثبّته البناء؟</strong> لم تكن الحزم تُفحص مقابل بصمة معروفة."
+ },
+ "ad523ecdd472": {
+  "en": "<strong>Add a test for each fix.</strong> The next change from the AI can bring the bug back.",
+  "t": "<strong>أضف اختبارًا لكل إصلاح.</strong> قد يعيد التغيير التالي من الذكاء الاصطناعي الخطأ نفسه."
+ },
+ "b3828a4a3a7f": {
+  "en": "When Vibe Coding Isn't Enough: Building an App with AI Under a Real Architecture · Blog",
+  "t": "عندما لا يكفي الـ vibe coding: بناء تطبيق بالذكاء الاصطناعي وفق بنية حقيقية · المدونة"
+ },
+ "bca64d09b040": {
+  "en": "<strong>Turn rules into checks.</strong> A rule in a document can be missed. A failed build can’t.",
+  "t": "<strong>حوّل القواعد إلى فحوص.</strong> القاعدة في مستند قد تفوت. أما البناء الفاشل فلا."
+ },
+ "bf940d5809fa": {
+  "en": "In a business app, this is the part only you can write: the exception your best customer gets, or the report nobody reads.",
+  "t": "في تطبيق أعمال، هذا هو الجزء الذي لا يستطيع كتابته سواك: الاستثناء الذي يحصل عليه أفضل عملائك، أو التقرير الذي لا يقرؤه أحد."
+ },
+ "c42a731a16cc": {
+  "en": "Step 1: Set the rules before the code",
+  "t": "الخطوة 1: ضع القواعد قبل الشيفرة"
+ },
+ "cb52334b4116": {
+  "en": "Step 4: Use it yourself, then cut",
+  "t": "الخطوة 4: استخدمه بنفسك، ثم احذف"
+ },
+ "cf4fda82970d": {
+  "en": "AI is the tool, not the creator. It wrote the code for this game, and it also proposed features I didn’t want and wrote bugs its own tests missed. What makes the difference is a person who knows the subject, makes the decisions, writes them down and uses the result.",
+  "t": "الذكاء الاصطناعي هو الأداة لا المبدع. كتب شيفرة هذه اللعبة، واقترح أيضًا ميزات لم أكن أريدها وكتب أخطاء فاتت اختباراته هو. وما يصنع الفرق هو إنسان يعرف الموضوع، ويتخذ القرارات، ويدوّنها، ويستخدم النتيجة."
+ },
+ "d23b0f68052b": {
+  "en": "Playing on a real phone also found what a fast computer hides. One mini-game ran at <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/584\">14 frames per second</a>. It was drawing hundreds of separate shapes in every frame, and now it draws them in about ten batches.",
+  "t": "كشف اللعب على هاتف حقيقي أيضًا ما يخفيه الحاسوب السريع. كانت إحدى الألعاب المصغّرة تعمل بسرعة <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/584\">14 إطارًا في الثانية</a>. إذ كانت ترسم مئات الأشكال المنفصلة في كل إطار، والآن ترسمها في نحو عشر دفعات."
+ },
+ "d254500220e8": {
+  "en": "When Vibe Coding Isn't Enough: Building an App with AI Under a Real Architecture",
+  "t": "عندما لا يكفي الـ vibe coding: بناء تطبيق بالذكاء الاصطناعي وفق بنية حقيقية"
+ },
+ "dee87a5cf19c": {
+  "en": "An AI that is fixing one thing can quietly change another. When a mini-game is ready, I mark it green, and the project stores a fingerprint of its code. The build fails if that code changes. <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/409\">The rule I gave</a> was “when a game is green, ask me before making changes on that minigame code.”",
+  "t": "الذكاء الاصطناعي الذي يصلح شيئًا قد يغيّر شيئًا آخر بصمت. عندما تصبح لعبة مصغّرة جاهزة، أضع عليها علامة خضراء، ويخزّن المشروع بصمة لشيفرتها. ويفشل البناء إذا تغيرت تلك الشيفرة. وكانت <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/409\">القاعدة التي وضعتها</a>: «عندما تكون اللعبة خضراء، اسألني قبل إجراء تغييرات على شيفرة تلك اللعبة المصغّرة.»"
+ },
+ "e0480c742e68": {
+  "en": "For example, Claude researched what keeps players coming back and proposed mastery stars, grades for each fight and daily leaderboards. <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/732\">I turned them down</a>. My note on the stars says “it is too cliche in games nowadays, and feels forced”.",
+  "t": "على سبيل المثال، بحث Claude فيما يجعل اللاعبين يعودون، واقترح نجوم إتقان وتقديرات لكل مواجهة ولوحات صدارة يومية. <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/732\">رفضتُها</a>. وتقول ملاحظتي عن النجوم: «صارت مبتذلة جدًا في ألعاب هذه الأيام، وتبدو مفتعلة»."
+ },
+ "e0a72285f863": {
+  "en": "If you have an AI-built app that works but worries you, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can review it and give it the architecture it is missing.",
+  "t": "إذا كان لديك تطبيق مبني بالذكاء الاصطناعي يعمل لكنه يقلقك، فيمكن لـ <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> مراجعته ومنحه البنية التي تنقصه."
+ },
+ "e1d11a962ecb": {
+  "en": "AI wrote the code for an open source game. See the architecture, specs, decisions and playtests a person put around it, with links to the public record and steps you can copy.",
+  "t": "كتب الذكاء الاصطناعي شيفرة لعبة مفتوحة المصدر. اطّلع على البنية والمواصفات والقرارات وتجارب اللعب التي أحاطها بها إنسان، مع روابط إلى السجل العلني وخطوات يمكنك نسخها."
+ },
+ "e2dd72aaecea": {
+  "en": "<strong>What grows forever?</strong> With 10,000 catches, the save file reached 2.3 MB and each save took about 70 milliseconds.",
+  "t": "<strong>ما الذي يكبر إلى الأبد؟</strong> مع 10,000 سمكة مصطادة، وصل حجم ملف الحفظ إلى 2.3 ميغابايت واستغرق كل حفظ نحو 70 ميلي ثانية."
+ },
+ "faf682e1759c": {
+  "en": "The game keeps <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/tree/main/docs/white-paper/ideas\">a log of ideas</a> with who raised each one, what happened to it and why. On December 21, 2026 it held 1,806 entries. Of those, 872 are credited to me first and 918 to Claude, so the AI does bring ideas. My job is to choose. Of Claude’s ideas, 75 are marked as cut.",
+  "t": "تحتفظ اللعبة بـ <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/tree/main/docs/white-paper/ideas\">سجل للأفكار</a> يذكر من طرح كل فكرة وما حدث لها ولماذا. في 21 ديسمبر 2026 كان يضم 1,806 إدخالات. منها 872 منسوبة إليّ أولًا و918 إلى Claude، فالذكاء الاصطناعي يأتي بأفكار فعلًا. ومهمتي أن أختار. ومن أفكار Claude، هناك 75 فكرة عليها علامة الاستبعاد."
+ },
+ "fb38b8f2df00": {
+  "en": "<strong>Be open about the AI.</strong> A short page on who did what answers the question before anyone asks it.",
+  "t": "<strong>كن صريحًا بشأن الذكاء الاصطناعي.</strong> صفحة قصيرة عمّن فعل ماذا تجيب عن السؤال قبل أن يطرحه أحد."
+ }
+}

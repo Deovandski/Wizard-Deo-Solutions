@@ -1,0 +1,134 @@
+{
+ "01fefce0f8ba": {
+  "en": "<strong>Option C: A script that keeps only what you list.</strong> You download the export, run a script, and commit a small file with the totals. The website reads that file and never talks to the shop.",
+  "t": "<strong>ทางเลือก C: สคริปต์ที่เก็บเฉพาะสิ่งที่คุณระบุ</strong> คุณดาวน์โหลดไฟล์ส่งออก รันสคริปต์ แล้ว commit ไฟล์เล็กๆ ที่มียอดรวม เว็บไซต์อ่านไฟล์นั้นและไม่เคยคุยกับระบบร้านค้าเลย"
+ },
+ "131d4c44e5da": {
+  "en": "Step 3: Check the result",
+  "t": "ขั้นตอนที่ 3: ตรวจผลลัพธ์"
+ },
+ "14fd370c9dd5": {
+  "en": "This article shows how to keep the private file on your own computer, publish only the numbers, and have the build check that nothing else got in.",
+  "t": "บทความนี้แสดงวิธีเก็บไฟล์ส่วนตัวไว้ในคอมพิวเตอร์ของคุณเอง เผยแพร่แค่ตัวเลข และให้ build ตรวจว่าไม่มีอย่างอื่นหลุดเข้าไป"
+ },
+ "25c052e6a87c": {
+  "en": "Save this as <code>tools/orders.py</code>. It reads the file from your Downloads folder, so the export itself never enters the project:",
+  "t": "บันทึกเป็น <code>tools/orders.py</code> มันอ่านไฟล์จากโฟลเดอร์ดาวน์โหลดของคุณ ตัวไฟล์ส่งออกเองจึงไม่เคยเข้ามาในโปรเจกต์:"
+ },
+ "2734c2f9474a": {
+  "en": "<strong>It checks names, not values.</strong> An email address inside a field called <code>month</code> would pass. Look at the file before you commit it.",
+  "t": "<strong>มันตรวจชื่อ ไม่ใช่ค่า</strong> ที่อยู่อีเมลในฟิลด์ชื่อ <code>month</code> จะผ่านไปได้ ดูไฟล์ก่อน commit"
+ },
+ "387ad17a510a": {
+  "en": "<strong>Round what you keep.</strong> A month says less than a day, and a region says less than a street.",
+  "t": "<strong>ปัดสิ่งที่คุณเก็บให้หยาบลง</strong> เดือนบอกอะไรน้อยกว่าวัน และภูมิภาคบอกอะไรน้อยกว่าถนน"
+ },
+ "3b9a23d47029": {
+  "en": "Write down what each export keeps and what it never keeps, and let the build check it.",
+  "t": "จดว่าการส่งออกแต่ละแบบเก็บอะไรและไม่เก็บอะไรเด็ดขาด แล้วให้ build ตรวจมัน"
+ },
+ "3d0e8d847400": {
+  "en": "<strong>The numbers are only as fresh as your last run.</strong> That suits a chart of months. It doesn’t suit stock levels.",
+  "t": "<strong>ตัวเลขสดใหม่เท่ากับการรันครั้งล่าสุดของคุณเท่านั้น</strong> แบบนี้เหมาะกับแผนภูมิรายเดือน ไม่เหมาะกับจำนวนสินค้าคงคลัง"
+ },
+ "4099c9486534": {
+  "en": "When You Want the Numbers but Not the Private Data: Building Safe Exports · Blog",
+  "t": "เมื่อคุณอยากได้ตัวเลขแต่ไม่อยากได้ข้อมูลส่วนตัว: สร้างการส่งออกที่ปลอดภัย · บล็อก"
+ },
+ "447d13d03d62": {
+  "en": "The date is part of the file, so the page can say how old the numbers are.",
+  "t": "วันที่เป็นส่วนหนึ่งของไฟล์ หน้าเว็บจึงบอกได้ว่าตัวเลขเก่าแค่ไหน"
+ },
+ "460e9b14e8f6": {
+  "en": "Before any code, save this as <code>data/exports.json</code>:",
+  "t": "ก่อนเขียนโค้ดใดๆ บันทึกเป็น <code>data/exports.json</code>:"
+ },
+ "47e7dc122578": {
+  "en": "<strong>Name an owner and a schedule.</strong> An export that nobody runs turns into an old number that looks new.",
+  "t": "<strong>ระบุเจ้าของและกำหนดเวลา</strong> การส่งออกที่ไม่มีใครรันจะกลายเป็นตัวเลขเก่าที่ดูเหมือนใหม่"
+ },
+ "4963b4448d8d": {
+  "en": "Run the same command on your own computer before you commit. The build only sees a file after it was pushed, and in a public repository that is already too late.",
+  "t": "รันคำสั่งเดียวกันบนคอมพิวเตอร์ของคุณเองก่อน commit เพราะ build เห็นไฟล์ก็ต่อเมื่อมันถูก push ไปแล้ว และใน repository สาธารณะนั่นก็สายเกินไปแล้ว"
+ },
+ "4e520bd9432b": {
+  "en": "The safest private data is the data that never entered the project. Decide what you keep before you write the script, and let the build hold you to it.",
+  "t": "ข้อมูลส่วนตัวที่ปลอดภัยที่สุดคือข้อมูลที่ไม่เคยเข้ามาในโปรเจกต์ ตัดสินใจว่าจะเก็บอะไรก่อนเขียนสคริปต์ แล้วให้ build คอยบังคับให้คุณทำตามนั้น"
+ },
+ "5c55f9651708": {
+  "en": "<strong>It isn’t legal advice.</strong> If you handle customer data, ask someone who knows the rules that apply to you.",
+  "t": "<strong>มันไม่ใช่คำแนะนำทางกฎหมาย</strong> ถ้าคุณจัดการข้อมูลลูกค้า ให้ถามคนที่รู้กฎที่ใช้กับคุณ"
+ },
+ "7b9983ac9edb": {
+  "en": "<code>keeps</code> is for the check in Step 3. <code>never</code> is for people. When you ask an AI assistant to change the script, it reads this file too, and the limits are already written down.",
+  "t": "<code>keeps</code> มีไว้สำหรับการตรวจในขั้นตอนที่ 3 ส่วน <code>never</code> มีไว้สำหรับคน เมื่อคุณขอให้ผู้ช่วย AI เปลี่ยนสคริปต์ มันก็อ่านไฟล์นี้ด้วย และขีดจำกัดก็เขียนไว้แล้ว"
+ },
+ "7bac2e0316b9": {
+  "en": "Now suppose somebody asks an assistant to “add the customers to the monthly data”. The script changes, the page works, and the check says no:",
+  "t": "ทีนี้สมมติว่ามีคนขอให้ผู้ช่วย “เพิ่มลูกค้าลงในข้อมูลรายเดือน” สคริปต์เปลี่ยน หน้าเว็บใช้ได้ และการตรวจบอกว่าไม่:"
+ },
+ "7e9e0a411961": {
+  "en": "You want a chart of your busiest months on the website. The shop system has an Export button, and the file it gives you has every order, with the customer’s name, email and city. The chart needs two numbers for each month. The quickest way to build it is to put the whole file next to the page, and that is how private data ends up in a public repository.",
+  "t": "คุณอยากได้แผนภูมิของเดือนที่ขายดีที่สุดบนเว็บไซต์ ระบบร้านค้ามีปุ่มส่งออก และไฟล์ที่ได้มีทุกคำสั่งซื้อพร้อมชื่อ อีเมล และเมืองของลูกค้า แผนภูมิต้องการแค่สองตัวเลขต่อเดือน วิธีที่เร็วที่สุดคือวางทั้งไฟล์ไว้ข้างหน้าเว็บ และนั่นคือวิธีที่ข้อมูลส่วนตัวไปอยู่ใน repository สาธารณะ"
+ },
+ "87fd092b0574": {
+  "en": "Add the usual file names to <code>.gitignore</code>, in case somebody saves the export in the wrong folder:",
+  "t": "เพิ่มชื่อไฟล์ที่ใช้กันตามปกติลงใน <code>.gitignore</code> เผื่อมีคนบันทึกไฟล์ส่งออกผิดโฟลเดอร์:"
+ },
+ "897f28ead893": {
+  "en": "With five sample orders, it prints <code>5 orders in 2 months</code> and writes this:",
+  "t": "กับคำสั่งซื้อตัวอย่างห้ารายการ มันแสดง <code>5 orders in 2 months</code> และเขียนแบบนี้:"
+ },
+ "9347eb3773c3": {
+  "en": "Step 1: Write the promise first",
+  "t": "ขั้นตอนที่ 1: เขียนคำสัญญาก่อน"
+ },
+ "972eff8059ec": {
+  "en": "Step 5: Keep the export out by name",
+  "t": "ขั้นตอนที่ 5: กันไฟล์ส่งออกไว้ข้างนอกด้วยชื่อ"
+ },
+ "abeebd940dbb": {
+  "en": "<strong>Option A: Call the service from the page.</strong> The numbers are always fresh. The page also needs a key, and anything a page can read, a visitor can read too. The chart breaks whenever the service is down.",
+  "t": "<strong>ทางเลือก A: เรียกบริการจากหน้าเว็บ</strong> ตัวเลขสดใหม่เสมอ แต่หน้าเว็บก็ต้องมีคีย์ และอะไรที่หน้าเว็บอ่านได้ ผู้เข้าชมก็อ่านได้ด้วย แผนภูมิจะพังทุกครั้งที่บริการล่ม"
+ },
+ "ac075003cbc1": {
+  "en": "Step 4: Run it before each commit and in the build",
+  "t": "ขั้นตอนที่ 4: รันก่อนทุก commit และใน build"
+ },
+ "af801f15bfae": {
+  "en": "Step 2: Reduce the export",
+  "t": "ขั้นตอนที่ 2: ย่อไฟล์ส่งออก"
+ },
+ "b9092e13a0e8": {
+  "en": "You can still decide to allow it. You would have to add <code>customers</code> to the list, in a change that somebody reads.",
+  "t": "คุณยังตัดสินใจอนุญาตได้ แต่คุณต้องเพิ่ม <code>customers</code> ลงในรายการ ในการเปลี่ยนแปลงที่มีคนอ่าน"
+ },
+ "cda62e4f5df6": {
+  "en": "It builds new rows from the totals. It does not copy a row and delete columns, because then a column that the shop adds next year would be published on its own.",
+  "t": "มันสร้างแถวใหม่จากยอดรวม ไม่ได้คัดลอกแถวแล้วลบคอลัมน์ เพราะถ้าทำแบบนั้น คอลัมน์ที่ระบบร้านค้าเพิ่มในปีหน้าจะถูกเผยแพร่ไปเอง"
+ },
+ "de0c56839a9e": {
+  "en": "<strong>Show the list on your website.</strong> Mine has a page with a card for each export, built from the same file, so visitors can read what is kept.",
+  "t": "<strong>แสดงรายการบนเว็บไซต์ของคุณ</strong> ของผมมีหน้าที่มีการ์ดสำหรับการส่งออกแต่ละแบบ สร้างจากไฟล์เดียวกัน ผู้เข้าชมจึงอ่านได้ว่าเก็บอะไรไว้"
+ },
+ "e2079d476db8": {
+  "en": "<strong>Option B: Commit the export and hide the private columns.</strong> The page looks right, and the names are still in the file. Deleting them later doesn’t help much, because Git keeps the old version.",
+  "t": "<strong>ทางเลือก B: commit ไฟล์ส่งออกแล้วซ่อนคอลัมน์ส่วนตัว</strong> หน้าเว็บดูถูกต้อง แต่ชื่อยังอยู่ในไฟล์ การลบทีหลังไม่ช่วยเท่าไร เพราะ Git เก็บเวอร์ชันเก่าไว้"
+ },
+ "ec9531d30962": {
+  "en": "If you want numbers from your business systems on a page without the risk, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can set it up with you.",
+  "t": "ถ้าคุณอยากได้ตัวเลขจากระบบธุรกิจของคุณบนหน้าเว็บโดยไม่มีความเสี่ยง <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> ตั้งค่าไปกับคุณได้"
+ },
+ "f36c2cddf88c": {
+  "en": "My personal website uses Option C for <a href=\"https://github.com/Deovandski/Deovandski/blob/main/DATA-PULLS.md\">nine exports</a>, including Steam, GitHub and Google. Each one is listed in a single file that says what the script keeps and what it never keeps. For Steam, it keeps the name of each game and the minutes played, and never the key.",
+  "t": "เว็บไซต์ส่วนตัวของผมใช้ทางเลือก C กับ<a href=\"https://github.com/Deovandski/Deovandski/blob/main/DATA-PULLS.md\">การส่งออกเก้าแบบ</a> รวมถึง Steam, GitHub และ Google แต่ละแบบมีรายการอยู่ในไฟล์เดียวที่บอกว่าสคริปต์เก็บอะไรและไม่เก็บอะไรเด็ดขาด สำหรับ Steam มันเก็บชื่อของแต่ละเกมและจำนวนนาทีที่เล่น และไม่เก็บคีย์เลย"
+ },
+ "f6d3cdc93892": {
+  "en": "Save this as <code>tools/check_exports.py</code>:",
+  "t": "บันทึกเป็น <code>tools/check_exports.py</code>:"
+ },
+ "fa17d056426a": {
+  "en": "<strong>Small numbers can still point to a person.</strong> If a month has one order, its total is what that customer paid. Leave out groups that are too small, or join them together.",
+  "t": "<strong>ตัวเลขเล็กๆ ยังชี้ไปที่คนคนหนึ่งได้</strong> ถ้าเดือนหนึ่งมีคำสั่งซื้อเดียว ยอดรวมของเดือนนั้นก็คือเงินที่ลูกค้าคนนั้นจ่าย ตัดกลุ่มที่เล็กเกินไปออก หรือรวมเข้าด้วยกัน"
+ }
+}

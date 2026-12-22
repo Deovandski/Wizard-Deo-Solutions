@@ -1,0 +1,162 @@
+{
+ "0048faff2509": {
+  "en": "Even with all of this, <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/636\">a full review</a> on December 12 led to changes in 41 files, and all the tests had passed before it. Claude did the reading, and I decided what to fix. These questions work on any app:",
+  "t": "Anche con tutto questo, <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/636\">una revisione completa</a> il 12 dicembre ha portato a modifiche in 41 file, e prima tutti i test erano passati. Claude ha fatto la lettura, e io ho deciso che cosa correggere. Queste domande funzionano con qualsiasi app:"
+ },
+ "01c685277170": {
+  "en": "Step 5: Lock what is finished",
+  "t": "Passo 5: blocca ciò che è finito"
+ },
+ "04f2d186bc21": {
+  "en": "The AI has read about games. I have played them for thousands of hours, and that is where the specs come from. When I <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/45\">asked for fishing rods</a>, I set out why they exist: not every rod can land every fish, better rods lower the difficulty, and gear takes up space in the backpack. The project also <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/blob/main/docs/white-paper/12-inspired-by.md\">credits its sources</a>, such as DREDGE and Stardew Valley, with what was taken from each.",
+  "t": "L’IA ha letto dei videogiochi. Io ci ho giocato per migliaia di ore, ed è da lì che vengono le specifiche. Quando <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/45\">ho chiesto le canne da pesca</a>, ho spiegato perché esistono: non tutte le canne possono tirare su ogni pesce, le canne migliori abbassano la difficoltà e l’attrezzatura occupa spazio nello zaino. Il progetto inoltre <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/blob/main/docs/white-paper/12-inspired-by.md\">cita le sue fonti</a>, come DREDGE e Stardew Valley, con ciò che è stato preso da ciascuna."
+ },
+ "1050dcd80805": {
+  "en": "This article shows how I direct AI on Sinoi the Fisherman, an open source fishing game. Claude writes the code, and the project <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/blob/main/AI-DISCLOSURE.md\">says so openly</a>. I am the architect. Each step below links to the public record and gives you something to use on your own app.",
+  "t": "Questo articolo mostra come dirigo l’IA su Sinoi the Fisherman, un gioco di pesca open source. Claude scrive il codice, e il progetto <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/blob/main/AI-DISCLOSURE.md\">lo dice apertamente</a>. Io sono l’architetto. Ogni passo qui sotto rimanda alla documentazione pubblica e ti dà qualcosa da usare nella tua app."
+ },
+ "13df28043eeb": {
+  "en": "Step 6: Ask the hard questions",
+  "t": "Passo 6: fai le domande difficili"
+ },
+ "1fb6cd34550e": {
+  "en": "The fix for the first one is worth copying. The game uses Godot’s own language, so here is the same idea in Python:",
+  "t": "La correzione della prima vale la pena di essere copiata. Il gioco usa il linguaggio di Godot, quindi ecco la stessa idea in Python:"
+ },
+ "2196f3757fec": {
+  "en": "Start yours with a few lines like these:",
+  "t": "Comincia le tue con poche righe come queste:"
+ },
+ "25260ebac2aa": {
+  "en": "The “why” matters most. It stops the AI from proposing the same thing next month.",
+  "t": "Il “perché” è ciò che conta di più. Impedisce all’IA di riproporre la stessa cosa il mese prossimo."
+ },
+ "2b2f5de2966a": {
+  "en": "AI wrote the code for my game. Here is the human work around it, with links so you can check.",
+  "t": "L’IA ha scritto il codice del mio gioco. Ecco il lavoro umano che ci sta intorno, con i link per controllare."
+ },
+ "36b56e2addde": {
+  "en": "<strong>What are the tests hiding?</strong> A test could log an error and still pass.",
+  "t": "<strong>Che cosa nascondono i test?</strong> Un test poteva registrare un errore e passare lo stesso."
+ },
+ "47438489db6a": {
+  "en": "<strong>What does it accept without checking?</strong> An imported file was read before anyone looked at its size.",
+  "t": "<strong>Che cosa accetta senza controllare?</strong> Un file importato veniva letto prima che qualcuno ne guardasse la dimensione."
+ },
+ "5cd6c25708bc": {
+  "en": "<strong>Option A: Prompt and accept.</strong> You ask, it builds, you click around and ask for the next thing. This is fine for a prototype. Every decision you did not make was made for you, and nobody wrote it down.",
+  "t": "<strong>Opzione A: chiedi e accetta.</strong> Tu chiedi, lei costruisce, tu clicchi un po’ in giro e chiedi la cosa successiva. Per un prototipo va bene. Ogni decisione che non hai preso è stata presa al posto tuo, e nessuno l’ha scritta."
+ },
+ "5e113c596b0b": {
+  "en": "Tests can tell you that a mini-game works. They can’t tell you that it is boring. On December 3 I played the new ones and sent back <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/177\">one round of changes</a>, then <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/180\">another twelve</a> that evening. Five were removed after playtests. One of them was “<a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/383\">more frustrating than fun</a>”.",
+  "t": "I test possono dirti che un minigioco funziona. Non possono dirti che è noioso. Il 3 dicembre ho giocato a quelli nuovi e ho rimandato indietro <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/177\">un giro di modifiche</a>, poi quella sera <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/180\">altre dodici</a>. Cinque sono stati eliminati dopo le prove di gioco. Uno era “<a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/383\">più frustrante che divertente</a>”."
+ },
+ "5f9d113a85b8": {
+  "en": "The usual ways to build with AI",
+  "t": "I modi abituali di costruire con l’IA"
+ },
+ "60d9c62624b3": {
+  "en": "<strong>Option B: Read every line yourself.</strong> This is the careful answer, and for payments or personal data you should do it. For a whole app it is slow, and it still won’t tell you that a feature should not exist.",
+  "t": "<strong>Opzione B: leggi tu ogni riga.</strong> È la risposta prudente, e per i pagamenti o i dati personali dovresti farlo. Per un’app intera è lento, e comunque non ti dirà che una funzione non dovrebbe esistere."
+ },
+ "62597d8bb270": {
+  "en": "<strong>What happens if it stops halfway?</strong> The game could lose a player’s progress if the phone closed it during a save.",
+  "t": "<strong>Che cosa succede se si ferma a metà?</strong> Il gioco poteva perdere i progressi di un giocatore se il telefono lo chiudeva durante un salvataggio."
+ },
+ "78cf61cbae37": {
+  "en": "It writes to a temporary file, keeps the last good copy, and only then swaps them. When you load the file, fall back to the <code>.bak</code> copy if the main one is missing or damaged.",
+  "t": "Scrive in un file temporaneo, conserva l’ultima copia buona e solo dopo li scambia. Quando carichi il file, ripiega sulla copia <code>.bak</code> se quella principale manca o è danneggiata."
+ },
+ "8857116f0d04": {
+  "en": "The AI starts every task by reading <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/blob/main/CLAUDE.md\">the project’s rules</a>. They hold decisions that a prompt never covers. Anything shown in two places comes from one source. Every change to the save file raises its version and updates its document. A new game replays the same weather and prices on the same days, which I chose for the idea of “redoing the past”.",
+  "t": "L’IA inizia ogni attività leggendo <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/blob/main/CLAUDE.md\">le regole del progetto</a>. Contengono decisioni che un prompt non copre mai. Tutto ciò che si vede in due posti viene da un’unica fonte. Ogni modifica al file di salvataggio ne aumenta la versione e ne aggiorna il documento. Una nuova partita ripete lo stesso meteo e gli stessi prezzi negli stessi giorni, una scelta che ho fatto per l’idea di “rifare il passato”."
+ },
+ "8eb76b307a5d": {
+  "en": "Step 3: Record every decision, including the no",
+  "t": "Passo 3: registra ogni decisione, compresi i no"
+ },
+ "8eca70e191b4": {
+  "en": "Option C: Direct it like an architect",
+  "t": "Opzione C: dirigila come un architetto"
+ },
+ "94f309bd766e": {
+  "en": "A table is enough to start:",
+  "t": "Per cominciare basta una tabella:"
+ },
+ "9ea03585cecb": {
+  "en": "Step 2: Write what you know into the spec",
+  "t": "Passo 2: scrivi nelle specifiche ciò che sai"
+ },
+ "aa33268583b9": {
+  "en": "Someone shows you an app and says AI wrote it. You expect a nice demo that falls apart in a month, and you are often right. The code came quickly, but nobody decided how the parts fit together, what to leave out, or what happens when something fails.",
+  "t": "Qualcuno ti mostra un’app e dice che l’ha scritta l’IA. Ti aspetti una bella demo che cade a pezzi in un mese, e spesso hai ragione. Il codice è arrivato in fretta, ma nessuno ha deciso come si incastrano le parti, che cosa lasciare fuori o che cosa succede quando qualcosa fallisce."
+ },
+ "ad1b712d8da4": {
+  "en": "<strong>What does the build install?</strong> Packages were not checked against a known fingerprint.",
+  "t": "<strong>Che cosa installa la build?</strong> I pacchetti non venivano confrontati con un’impronta nota."
+ },
+ "ad523ecdd472": {
+  "en": "<strong>Add a test for each fix.</strong> The next change from the AI can bring the bug back.",
+  "t": "<strong>Aggiungi un test per ogni correzione.</strong> La prossima modifica dell’IA può riportare il bug."
+ },
+ "b3828a4a3a7f": {
+  "en": "When Vibe Coding Isn't Enough: Building an App with AI Under a Real Architecture · Blog",
+  "t": "Quando il vibe coding non basta: costruire un’app con l’IA su una vera architettura · Blog"
+ },
+ "bca64d09b040": {
+  "en": "<strong>Turn rules into checks.</strong> A rule in a document can be missed. A failed build can’t.",
+  "t": "<strong>Trasforma le regole in controlli.</strong> Una regola in un documento può sfuggire. Una build fallita no."
+ },
+ "bf940d5809fa": {
+  "en": "In a business app, this is the part only you can write: the exception your best customer gets, or the report nobody reads.",
+  "t": "In un’app aziendale, questa è la parte che puoi scrivere solo tu: l’eccezione riservata al tuo miglior cliente, o il report che nessuno legge."
+ },
+ "c42a731a16cc": {
+  "en": "Step 1: Set the rules before the code",
+  "t": "Passo 1: stabilisci le regole prima del codice"
+ },
+ "cb52334b4116": {
+  "en": "Step 4: Use it yourself, then cut",
+  "t": "Passo 4: usala tu, poi taglia"
+ },
+ "cf4fda82970d": {
+  "en": "AI is the tool, not the creator. It wrote the code for this game, and it also proposed features I didn’t want and wrote bugs its own tests missed. What makes the difference is a person who knows the subject, makes the decisions, writes them down and uses the result.",
+  "t": "L’IA è lo strumento, non il creatore. Ha scritto il codice di questo gioco, e ha anche proposto funzioni che non volevo e scritto bug sfuggiti ai suoi stessi test. A fare la differenza è una persona che conosce la materia, prende le decisioni, le scrive e usa il risultato."
+ },
+ "d23b0f68052b": {
+  "en": "Playing on a real phone also found what a fast computer hides. One mini-game ran at <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/584\">14 frames per second</a>. It was drawing hundreds of separate shapes in every frame, and now it draws them in about ten batches.",
+  "t": "Giocare su un telefono vero ha anche fatto emergere ciò che un computer veloce nasconde. Un minigioco andava a <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/584\">14 fotogrammi al secondo</a>. Disegnava centinaia di forme separate in ogni fotogramma, e ora le disegna in una decina di gruppi."
+ },
+ "d254500220e8": {
+  "en": "When Vibe Coding Isn't Enough: Building an App with AI Under a Real Architecture",
+  "t": "Quando il vibe coding non basta: costruire un’app con l’IA su una vera architettura"
+ },
+ "dee87a5cf19c": {
+  "en": "An AI that is fixing one thing can quietly change another. When a mini-game is ready, I mark it green, and the project stores a fingerprint of its code. The build fails if that code changes. <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/409\">The rule I gave</a> was “when a game is green, ask me before making changes on that minigame code.”",
+  "t": "Un’IA che corregge una cosa può cambiarne un’altra senza dirlo. Quando un minigioco è pronto, lo segno come verde, e il progetto salva un’impronta del suo codice. La build fallisce se quel codice cambia. <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/409\">La regola che ho dato</a> era “quando un gioco è verde, chiedimelo prima di modificare il codice di quel minigioco.”"
+ },
+ "e0480c742e68": {
+  "en": "For example, Claude researched what keeps players coming back and proposed mastery stars, grades for each fight and daily leaderboards. <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/732\">I turned them down</a>. My note on the stars says “it is too cliche in games nowadays, and feels forced”.",
+  "t": "Per esempio, Claude ha fatto ricerche su che cosa spinge i giocatori a tornare e ha proposto stelle di maestria, voti per ogni combattimento e classifiche giornaliere. <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/732\">Le ho rifiutate</a>. La mia nota sulle stelle dice “oggi nei giochi è troppo un cliché, e sembra forzato”."
+ },
+ "e0a72285f863": {
+  "en": "If you have an AI-built app that works but worries you, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can review it and give it the architecture it is missing.",
+  "t": "Se hai un’app costruita con l’IA che funziona ma ti preoccupa, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> può esaminarla e darle l’architettura che le manca."
+ },
+ "e1d11a962ecb": {
+  "en": "AI wrote the code for an open source game. See the architecture, specs, decisions and playtests a person put around it, with links to the public record and steps you can copy.",
+  "t": "L’IA ha scritto il codice di un gioco open source. Scopri l’architettura, le specifiche, le decisioni e le prove di gioco che una persona ci ha messo intorno, con i link alla documentazione pubblica e passaggi che puoi copiare."
+ },
+ "e2dd72aaecea": {
+  "en": "<strong>What grows forever?</strong> With 10,000 catches, the save file reached 2.3 MB and each save took about 70 milliseconds.",
+  "t": "<strong>Che cosa cresce all’infinito?</strong> Con 10.000 catture, il file di salvataggio arrivava a 2,3 MB e ogni salvataggio richiedeva circa 70 millisecondi."
+ },
+ "faf682e1759c": {
+  "en": "The game keeps <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/tree/main/docs/white-paper/ideas\">a log of ideas</a> with who raised each one, what happened to it and why. On December 21, 2026 it held 1,806 entries. Of those, 872 are credited to me first and 918 to Claude, so the AI does bring ideas. My job is to choose. Of Claude’s ideas, 75 are marked as cut.",
+  "t": "Il gioco tiene <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/tree/main/docs/white-paper/ideas\">un registro delle idee</a> con chi ha proposto ognuna, che fine ha fatto e perché. Il 21 dicembre 2026 conteneva 1.806 voci. Di queste, 872 sono attribuite prima di tutto a me e 918 a Claude, quindi l’IA porta davvero delle idee. Il mio lavoro è scegliere. Delle idee di Claude, 75 sono segnate come scartate."
+ },
+ "fb38b8f2df00": {
+  "en": "<strong>Be open about the AI.</strong> A short page on who did what answers the question before anyone asks it.",
+  "t": "<strong>Sii trasparente sull’IA.</strong> Una breve pagina su chi ha fatto che cosa risponde alla domanda prima che qualcuno la faccia."
+ }
+}

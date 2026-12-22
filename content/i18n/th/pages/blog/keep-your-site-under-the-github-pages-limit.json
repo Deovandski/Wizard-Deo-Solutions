@@ -1,0 +1,126 @@
+{
+ "02637b72ea49": {
+  "en": "Step 3: Add a safety net",
+  "t": "ขั้นตอนที่ 3: เพิ่มตาข่ายนิรภัย"
+ },
+ "06efd238e46d": {
+  "en": "<strong>Lower the quality of the largest copies.</strong> On my website, going from quality 80 to 72 for 724 large copies saved another 53 MB.",
+  "t": "<strong>ลดคุณภาพของสำเนาที่ใหญ่ที่สุด</strong> บนเว็บไซต์ของผม การลดคุณภาพจาก 80 เป็น 72 สำหรับสำเนาขนาดใหญ่ 724 รูปประหยัดได้อีก 53 MB"
+ },
+ "1378be3bb7dc": {
+  "en": "Astro normally leaves an original out when only its small copies are used. In a test with Astro 7.4 and three photos of 8 MB, the original stayed in the build as soon as the code read the photo’s own address, called <code>src</code>:",
+  "t": "ปกติ Astro จะตัดต้นฉบับออกเมื่อใช้แค่สำเนาเล็กๆ ของมัน ในการทดสอบด้วย Astro 7.4 กับรูปขนาด 8 MB สามรูป ต้นฉบับยังอยู่ใน build ทันทีที่โค้ดอ่านที่อยู่ของตัวรูปเอง ซึ่งเรียกว่า <code>src</code>:"
+ },
+ "1b1733479009": {
+  "en": "<strong>It can’t see names that are put together while the page runs.</strong> If a script builds <code>\"photo-\" + number + \".jpg\"</code>, that picture looks unused. This is why the dry run comes first.",
+  "t": "<strong>มันมองไม่เห็นชื่อที่ประกอบขึ้นตอนที่หน้าเว็บทำงาน</strong> ถ้าสคริปต์สร้าง <code>\"photo-\" + number + \".jpg\"</code> รูปนั้นจะดูเหมือนไม่ถูกใช้ นี่คือเหตุผลที่ต้องรันแบบทดลองก่อน"
+ },
+ "234e9a2f1312": {
+  "en": "You add photos to your website for months and everything works. Then one day the deploy fails because the site is too big. That makes no sense to you, because your pages only show small copies of those photos, and they load quickly.",
+  "t": "คุณเพิ่มรูปลงในเว็บไซต์มาหลายเดือนและทุกอย่างก็ใช้ได้ แล้ววันหนึ่ง deploy ก็ล้มเหลวเพราะเว็บไซต์ใหญ่เกินไป คุณไม่เข้าใจเลย เพราะหน้าเว็บแสดงแค่สำเนาเล็กๆ ของรูปเหล่านั้น และมันก็โหลดเร็ว"
+ },
+ "2e4a8e6da9cb": {
+  "en": "If you see <code>.jpg</code> files of several megabytes next to small <code>.webp</code> files with the same name, you have this problem.",
+  "t": "ถ้าคุณเห็นไฟล์ <code>.jpg</code> ขนาดหลายเมกะไบต์อยู่ข้างไฟล์ <code>.webp</code> เล็กๆ ที่ชื่อเดียวกัน แปลว่าคุณมีปัญหานี้"
+ },
+ "33b8898dabd5": {
+  "en": "Option C: Leave out what no page uses",
+  "t": "ทางเลือก C: ตัดสิ่งที่ไม่มีหน้าไหนใช้"
+ },
+ "34fb39e64f7d": {
+  "en": "<strong>It doesn’t make pages faster.</strong> Nobody was downloading those files. For speed, <a href=\"../set-a-page-weight-budget/\">set a page weight budget</a>.",
+  "t": "<strong>มันไม่ทำให้หน้าเว็บเร็วขึ้น</strong> ไม่มีใครดาวน์โหลดไฟล์เหล่านั้นอยู่แล้ว ถ้าต้องการความเร็ว ให้<a href=\"../set-a-page-weight-budget/\">ตั้งงบน้ำหนักของหน้าเว็บ</a>"
+ },
+ "35f4ee7a1a4c": {
+  "en": "Step 4: Fail before GitHub does",
+  "t": "ขั้นตอนที่ 4: ล้มเหลวก่อนที่ GitHub จะล้มเหลว"
+ },
+ "386c925f0f6c": {
+  "en": "After those originals were left out, the same website was 180 MB.",
+  "t": "หลังจากตัดต้นฉบับเหล่านั้นออก เว็บไซต์เดียวกันมีขนาด 180 MB"
+ },
+ "41c346143425": {
+  "en": "<strong>It doesn’t make your repository smaller.</strong> The originals are still in Git, and GitHub recommends keeping that under 1 GB too.",
+  "t": "<strong>มันไม่ทำให้ repository ของคุณเล็กลง</strong> ต้นฉบับยังอยู่ใน Git และ GitHub แนะนำให้เก็บส่วนนั้นไว้ต่ำกว่า 1 GB ด้วย"
+ },
+ "492f9087af07": {
+  "en": "Step 2: Fix the cause",
+  "t": "ขั้นตอนที่ 2: แก้ที่ต้นเหตุ"
+ },
+ "532b205dd32e": {
+  "en": "For the test with three photos, it printed:",
+  "t": "สำหรับการทดสอบกับรูปสามรูป มันแสดง:"
+ },
+ "567c8013e648": {
+  "en": "<strong>Option A: Shrink the photos before you add them.</strong> This helps in any case, because it also keeps your repository small. It depends on everyone remembering to do it, and you lose the originals unless you keep them somewhere else.",
+  "t": "<strong>ทางเลือก A: ย่อรูปก่อนเพิ่ม</strong> วิธีนี้ช่วยได้ไม่ว่ากรณีไหน เพราะทำให้ repository ของคุณเล็กอยู่เสมอด้วย แต่มันขึ้นกับการที่ทุกคนจำได้ว่าต้องทำ และคุณจะเสียต้นฉบับไปถ้าไม่ได้เก็บไว้ที่อื่น"
+ },
+ "5eb94b914698": {
+  "en": "Add a step that stops the build at 800 MB, so you have time to act. If your site is built into another folder, change <code>dist</code>:",
+  "t": "เพิ่มขั้นตอนที่หยุด build เมื่อถึง 800 MB คุณจะได้มีเวลาจัดการ ถ้าเว็บไซต์ของคุณ build ลงโฟลเดอร์อื่น ให้เปลี่ยน <code>dist</code>:"
+ },
+ "6bfbb7972b59": {
+  "en": "What happened to my website",
+  "t": "เกิดอะไรขึ้นกับเว็บไซต์ของผม"
+ },
+ "71f295cb2a59": {
+  "en": "<strong>Look at what you copy for each language.</strong> If your site is translated, make sure that all the languages share one folder of pictures.",
+  "t": "<strong>ดูว่าคุณคัดลอกอะไรสำหรับแต่ละภาษา</strong> ถ้าเว็บไซต์ของคุณมีคำแปล ให้แน่ใจว่าทุกภาษาใช้โฟลเดอร์รูปภาพเดียวกัน"
+ },
+ "74a91307b74e": {
+  "en": "It only deletes from the finished build. The photos in your source folder are not touched.",
+  "t": "มันลบเฉพาะจาก build ที่เสร็จแล้วเท่านั้น รูปในโฟลเดอร์ซอร์สของคุณไม่ถูกแตะ"
+ },
+ "950a46a44816": {
+  "en": "One line like that in a shared gallery component adds every photo on the site. If you want a large version for a photo viewer, make one with <code>getImage</code> and a width of about 1800 instead of linking to the original.",
+  "t": "แค่บรรทัดแบบนั้นบรรทัดเดียวในคอมโพเนนต์แกลเลอรีที่ใช้ร่วมกันก็เพิ่มทุกรูปบนเว็บไซต์เข้ามา ถ้าคุณอยากได้เวอร์ชันใหญ่สำหรับตัวดูรูป ให้สร้างด้วย <code>getImage</code> ที่ความกว้างประมาณ 1800 แทนการลิงก์ไปยังต้นฉบับ"
+ },
+ "c1a1b8c83470": {
+  "en": "<strong>Option B: Move the pictures to another service.</strong> Storage services have room for far more than 1 GB. You also get another account, another bill, and another company that sees your visitors. For a site that really has gigabytes of pictures to show, this is the right answer.",
+  "t": "<strong>ทางเลือก B: ย้ายรูปไปยังบริการอื่น</strong> บริการจัดเก็บมีที่ให้มากกว่า 1 GB เยอะ แต่คุณก็จะมีบัญชีเพิ่ม บิลเพิ่ม และอีกบริษัทหนึ่งที่เห็นผู้เข้าชมของคุณ สำหรับเว็บไซต์ที่มีรูปต้องแสดงเป็นกิกะไบต์จริงๆ นี่คือคำตอบที่ถูกต้อง"
+ },
+ "c92010c1e4f5": {
+  "en": "When Your Website Is Too Big to Deploy: Finding the Photos Nobody Sees · Blog",
+  "t": "เมื่อเว็บไซต์ของคุณใหญ่เกินกว่าจะ deploy: หารูปที่ไม่มีใครเห็น · บล็อก"
+ },
+ "cb12c4ade767": {
+  "en": "A build folder is easy to ignore, because everything on the pages looks fine. Open yours once and sort it by size. The largest files in it may be ones that no visitor has ever seen.",
+  "t": "โฟลเดอร์ build มองข้ามได้ง่าย เพราะทุกอย่างบนหน้าเว็บดูปกติดี เปิดของคุณดูสักครั้งแล้วเรียงตามขนาด ไฟล์ที่ใหญ่ที่สุดในนั้นอาจเป็นไฟล์ที่ไม่มีผู้เข้าชมคนไหนเคยเห็น"
+ },
+ "cc8625653fd7": {
+  "en": "Step 1: Find out what is taking the space",
+  "t": "ขั้นตอนที่ 1: หาว่าอะไรกินพื้นที่"
+ },
+ "d39d3a305b7a": {
+  "en": "<strong>Check for missing pictures as well.</strong> <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Test-StaticSite\">Test-StaticSite</a> checks that every picture on every page exists, which is a good test to run right after you delete some.",
+  "t": "<strong>ตรวจหารูปที่หายไปด้วย</strong> <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Test-StaticSite\">Test-StaticSite</a> ตรวจว่าทุกรูปในทุกหน้ามีอยู่จริง ซึ่งเป็นการทดสอบที่ดีที่จะรันทันทีหลังคุณลบรูปบางส่วน"
+ },
+ "dbde3927ab4a": {
+  "en": "When the list looks right, run it without <code>--dry-run</code> after every build. In <code>package.json</code>:",
+  "t": "เมื่อรายการดูถูกต้องแล้ว ให้รันโดยไม่มี <code>--dry-run</code> หลังทุก build ใน <code>package.json</code>:"
+ },
+ "e864f18e3c8b": {
+  "en": "Build the site and list the biggest files. For Astro, look in <code>dist/_astro</code>:",
+  "t": "build เว็บไซต์แล้วแสดงรายการไฟล์ที่ใหญ่ที่สุด สำหรับ Astro ให้ดูใน <code>dist/_astro</code>:"
+ },
+ "f10d4b911dd9": {
+  "en": "If your website has outgrown the place it lives in, <a href=\"https://www.wizarddeosolutions.com/\">get in touch</a>.",
+  "t": "ถ้าเว็บไซต์ของคุณโตเกินที่ที่มันอยู่แล้ว <a href=\"https://www.wizarddeosolutions.com/\">ติดต่อมาได้เลย</a>"
+ },
+ "f2a377f0ad62": {
+  "en": "How a 1.25 GB website became 180 MB without removing a single photo from its pages.",
+  "t": "เว็บไซต์ขนาด 1.25 GB กลายเป็น 180 MB ได้อย่างไรโดยไม่ลบรูปออกจากหน้าเว็บแม้แต่รูปเดียว"
+ },
+ "f3090c5dce30": {
+  "en": "This article shows how to find the pictures that are in your build and on none of your pages, how to remove them, and how to get a warning before it happens again.",
+  "t": "บทความนี้แสดงวิธีหารูปที่อยู่ใน build แต่ไม่อยู่ในหน้าใดเลย วิธีลบมัน และวิธีให้มีคำเตือนก่อนที่เรื่องนี้จะเกิดขึ้นอีก"
+ },
+ "f93ae361228a": {
+  "en": "GitHub Pages has <a href=\"https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits\">a limit of 1 GB</a> for a published site. In November, <a href=\"https://deovandski.com/\">my personal website</a> reached 1.25 GB. It is built with Astro, which makes small copies of each photo for the pages. The full-size originals were in the build as well, some of them around 11 MB each, and no page used them.",
+  "t": "GitHub Pages มี<a href=\"https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits\">ขีดจำกัด 1 GB</a> สำหรับเว็บไซต์ที่เผยแพร่ ในเดือนพฤศจิกายน <a href=\"https://deovandski.com/\">เว็บไซต์ส่วนตัวของผม</a>มีขนาดถึง 1.25 GB มันสร้างด้วย Astro ซึ่งทำสำเนาเล็กๆ ของแต่ละรูปสำหรับหน้าเว็บ แต่ต้นฉบับขนาดเต็มก็อยู่ใน build ด้วย บางรูปใหญ่ราว 11 MB และไม่มีหน้าไหนใช้มัน"
+ },
+ "fa4137a89c41": {
+  "en": "You won’t catch every case by reading code. <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Remove-UnusedBuildImages\">Remove-UnusedBuildImages</a> reads all the finished pages, scripts and styles, and lists each picture that none of them mention. It is a Python script with nothing to install. Start with a dry run:",
+  "t": "คุณจะจับทุกกรณีด้วยการอ่านโค้ดไม่ได้ <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Remove-UnusedBuildImages\">Remove-UnusedBuildImages</a> อ่านหน้าเว็บ สคริปต์ และสไตล์ที่เสร็จแล้วทั้งหมด แล้วแสดงรายการรูปที่ไม่มีที่ไหนกล่าวถึง เป็นสคริปต์ Python ที่ไม่ต้องติดตั้งอะไร เริ่มด้วยการรันแบบทดลอง:"
+ }
+}

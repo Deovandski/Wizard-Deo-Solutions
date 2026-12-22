@@ -1,0 +1,150 @@
+{
+ "06d078016c50": {
+  "en": "<strong>Option A: Rely on normal search work.</strong> A sitemap, clear titles and real text in the HTML help people and assistants alike. Do this first. If your pages are empty without JavaScript, nothing below will make up for it.",
+  "t": "<strong>方案 A：依靠常规的搜索优化。</strong>站点地图、清晰的标题和 HTML 里真实的文字，对人和助手都有帮助。先做这个。如果没有 JavaScript 你的页面就是空的，下面的任何办法都弥补不了。"
+ },
+ "08ffb269541c": {
+  "en": "Add <code>--dry-run</code> to see the result without writing any files.",
+  "t": "加上 <code>--dry-run</code>，就可以只看结果而不写入任何文件。"
+ },
+ "0970ce70fd67": {
+  "en": "Add these lines to the <code>&lt;head&gt;</code> of the page, with the right address for each one:",
+  "t": "把这几行加到页面的 <code>&lt;head&gt;</code> 里，每个页面用各自正确的地址："
+ },
+ "0e29575b6343": {
+  "en": "You ask an AI assistant about your own business. It says it cannot open your website, or it describes services you stopped offering two years ago. Your customers are asking the same question and getting the same answer.",
+  "t": "你向 AI 助手询问你自己的公司。它说打不开你的网站，或者描述的是你两年前就停掉的服务。你的客户也在问同样的问题，得到同样的回答。"
+ },
+ "12999c4f43ab": {
+  "en": "Ahrefs <a href=\"https://ahrefs.com/blog/llmstxt-study/\">looked at 137,000 sites</a> and found that 97% of llms.txt files received no requests in May 2026. Its authors call the file “largely decoration” if your goal is to show up in ChatGPT.",
+  "t": "Ahrefs <a href=\"https://ahrefs.com/blog/llmstxt-study/\">调查了 137,000 个网站</a>，发现 97% 的 llms.txt 文件在 2026 年 5 月没有收到任何请求。作者们说，如果你的目标是出现在 ChatGPT 里，这个文件“基本上只是装饰”。"
+ },
+ "20a5aa7e0d42": {
+  "en": "Step 4: Link each page to its copy",
+  "t": "第 4 步：把每个页面链接到它的副本"
+ },
+ "230aaeca9b3e": {
+  "en": "<strong>The page is too long.</strong> Tools cut off long pages, and the part you care about may be at the bottom.",
+  "t": "<strong>页面太长。</strong>工具会截断很长的页面，而你在意的部分可能就在底部。"
+ },
+ "403ee94f9d77": {
+  "en": "Why an assistant can’t read a page",
+  "t": "助手为什么读不了页面"
+ },
+ "4179e1371247": {
+  "en": "Each page also has its own Markdown copy next to it. Open one and read it. If something important is missing there, a simple AI reader is probably missing it on the page as well.",
+  "t": "每个页面旁边也有自己的 Markdown 副本。打开一个读一读。如果那里缺了重要的东西，一个简单的 AI 阅读器在页面上多半也看不到它。"
+ },
+ "48e3d485493b": {
+  "en": "Be realistic about llms.txt",
+  "t": "对 llms.txt 要现实一点"
+ },
+ "498f34582329": {
+  "en": "What stops ChatGPT and Claude from reading a page, and how to give them a clean copy.",
+  "t": "是什么阻碍了 ChatGPT 和 Claude 读取页面，以及如何给它们一份干净的副本。"
+ },
+ "5bd62e2f04a8": {
+  "en": "This happened with my own site, where an AI reader could not open the pages at all. This article explains the usual causes, then shows how to publish a clean text copy of every page.",
+  "t": "我自己的网站就遇到过这种情况，AI 阅读器根本打不开那些页面。本文先解释常见的原因，再介绍如何为每个页面发布一份干净的文本副本。"
+ },
+ "5ee9c6e101b0": {
+  "en": "Give two different assistants the address of one page and ask them to summarize it. Then ask about a detail near the bottom. If one of them fails, give it the Markdown address and compare.",
+  "t": "把一个页面的地址交给两个不同的助手，让它们总结。然后问一个靠近页面底部的细节。如果其中一个答不上来，就给它 Markdown 地址，再作比较。"
+ },
+ "62d18cc13478": {
+  "en": "Step 2: Run the script on the built site",
+  "t": "第 2 步：在构建好的网站上运行脚本"
+ },
+ "65f8b4b90a8e": {
+  "en": "<strong>Check your logs.</strong> They will show whether anything reads these files, so you can decide if they are worth keeping.",
+  "t": "<strong>查看你的日志。</strong>它们会显示有没有谁在读这些文件，这样你就能决定它们值不值得保留。"
+ },
+ "6a204fb555f0": {
+  "en": "Step 5: Tell the search engines",
+  "t": "第 5 步：告诉搜索引擎"
+ },
+ "6d32d67a90a8": {
+  "en": "<strong>Run it on every publish.</strong> Put the command after your build step so the copies are never out of date.",
+  "t": "<strong>每次发布时都运行它。</strong>把命令放在构建步骤之后，副本就永远不会过时。"
+ },
+ "868bffa28177": {
+  "en": "Point it at the folder you publish, and give it your address:",
+  "t": "让它指向你要发布的文件夹，并告诉它你的地址："
+ },
+ "99470b1d9818": {
+  "en": "<strong>Leave pages out on purpose.</strong> Add <code>data-llms-skip</code> to any part of a page you do not want copied. Pages marked <code>noindex</code> are skipped already.",
+  "t": "<strong>有意地排除一些页面。</strong>在页面上任何不想被复制的部分加上 <code>data-llms-skip</code>。标记为 <code>noindex</code> 的页面本来就会被跳过。"
+ },
+ "9cd6b4fd3dcd": {
+  "en": "This is the <code>llms.txt</code> file from that run:",
+  "t": "这是那次运行得到的 <code>llms.txt</code> 文件："
+ },
+ "a33f0e583bcc": {
+  "en": "When AI Assistants Can't Read Your Website: Building Markdown Copies and llms.txt · Blog",
+  "t": "当 AI 助手读不了你的网站：生成 Markdown 副本和 llms.txt · 博客"
+ },
+ "aa4d6df782bd": {
+  "en": "Step 1: Put the content in one place",
+  "t": "第 1 步：把内容放在一个地方"
+ },
+ "b2cb52dd7a36": {
+  "en": "Step 6: Test it",
+  "t": "第 6 步：测试"
+ },
+ "b6bc8f83674e": {
+  "en": "Step 3: Check what it made",
+  "t": "第 3 步：检查它生成了什么"
+ },
+ "bd1d0b1a5450": {
+  "en": "Submit your sitemap in Google Search Console and in Bing Webmaster Tools. For assistants that depend on a search index, this step matters more than any of the files above.",
+  "t": "在 Google Search Console 和 Bing Webmaster Tools 里提交你的站点地图。对于依赖搜索索引的助手来说，这一步比上面的任何文件都重要。"
+ },
+ "be54d753fcae": {
+  "en": "I packaged the full checklist as a free skill: <a href=\"https://www.agensi.io/skills/ai-readable-website\">AI-Readable Website on Agensi</a>.",
+  "t": "我把完整的检查清单打包成了一个免费技能：<a href=\"https://www.agensi.io/skills/ai-readable-website\">Agensi 上的 AI-Readable Website</a>。"
+ },
+ "d0335e8ca9f9": {
+  "en": "<strong>The content is hidden.</strong> Text inside closed tabs and menus can be dropped.",
+  "t": "<strong>内容被隐藏了。</strong>收起的标签页和菜单里的文字可能会被丢掉。"
+ },
+ "d1e2bccfdb11": {
+  "en": "The script reads what is inside the <code>&lt;main&gt;</code> element and leaves out scripts, forms, buttons and hidden parts. A page can be this simple:",
+  "t": "脚本读取 <code>&lt;main&gt;</code> 元素里面的内容，并略去脚本、表单、按钮和隐藏的部分。一个页面可以简单成这样："
+ },
+ "d84132e35e56": {
+  "en": "<strong>Option B: Write an llms.txt file by hand.</strong> <a href=\"https://llmstxt.org/\">llms.txt</a> is a proposal from September 2024 for a short Markdown file that tells AI tools what your site holds. Writing one is quick. Keeping it right is harder, because nobody remembers it when a page changes.",
+  "t": "<strong>方案 B：手写 llms.txt 文件。</strong><a href=\"https://llmstxt.org/\">llms.txt</a> 是 2024 年 9 月提出的一项提案：用一个简短的 Markdown 文件，告诉 AI 工具你的网站里有什么。写一个很快，让它一直正确则更难，因为页面改动时没有人记得它。"
+ },
+ "d8e8dadbf9da": {
+  "en": "Option C: Generate everything from the finished site",
+  "t": "方案 C：从做好的网站生成一切"
+ },
+ "db2a7dfa8869": {
+  "en": "Most of what helps an AI assistant read your site is what always helped: real text, clear headings, your own domain and a sitemap. Markdown copies are a small step on top, and they give you an honest view of what a machine sees when it visits.",
+  "t": "能帮助 AI 助手读懂你网站的，大多是一直以来都有用的那些：真实的文字、清晰的标题、自己的域名和站点地图。Markdown 副本是在此之上的一小步，它让你如实看到机器来访时看见了什么。"
+ },
+ "e1167dfd1607": {
+  "en": "<strong>The content needs JavaScript.</strong> Many tools read only the HTML your server sends. If a script fills in the page, they see an empty one.",
+  "t": "<strong>内容需要 JavaScript。</strong>很多工具只读取服务器发送的 HTML。如果页面是由脚本填充的，它们看到的就是空页面。"
+ },
+ "e355adc0fd94": {
+  "en": "For a test site with two pages, it printed:",
+  "t": "对于一个有两个页面的测试网站，它打印出："
+ },
+ "e85fb2edaa42": {
+  "en": "So I would not build one in the hope of more traffic. I generate mine in case the format becomes a standard. It costs nothing once the script runs, and it gives me one clean address to hand to an assistant today. The Markdown copies are the useful part.",
+  "t": "所以我不会为了指望更多流量而做一个。我之所以生成它，是以防这种格式成为标准。脚本跑起来之后，它不花任何成本，而且今天就能给我一个干净的地址，可以交给助手。真正有用的是 Markdown 副本。"
+ },
+ "eff274eff805": {
+  "en": "<strong>The page isn’t in a search index.</strong> Some assistants only know the pages a search engine has found.",
+  "t": "<strong>页面不在搜索索引里。</strong>有些助手只知道搜索引擎找到过的页面。"
+ },
+ "fb07d69f9149": {
+  "en": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/New-LlmsTxt\">New-LlmsTxt</a> is an open source Python script from my collection. It reads the HTML your site already produces, so the copies always match the pages.",
+  "t": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/New-LlmsTxt\">New-LlmsTxt</a> 是我收藏集里的一个开源 Python 脚本。它读取你的网站已经产出的 HTML，所以副本总是与页面一致。"
+ },
+ "fd5616e28fad": {
+  "en": "<strong>The address is blocked.</strong> Some tools and company networks refuse shared addresses such as <code>github.io</code>. Your own domain avoids this.",
+  "t": "<strong>地址被屏蔽了。</strong>有些工具和公司网络会拒绝像 <code>github.io</code> 这样的共享地址。用你自己的域名就能避免。"
+ }
+}

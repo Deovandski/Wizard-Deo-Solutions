@@ -1,0 +1,118 @@
+{
+ "076abf8df2c4": {
+  "en": "<strong>Option A: Call the API from the page.</strong> The data is always current, and there is nothing to run. It is a good choice when the limit is generous and the service allows calls from a browser. Each visitor spends calls, though, and waits for the answer.",
+  "t": "<strong>方案 A：从页面调用 API。</strong>数据总是最新的，也没有什么要运维的。当限额宽裕、服务又允许从浏览器调用时，这是个好选择。不过，每位访客都会消耗调用次数，还得等待回应。"
+ },
+ "0d11add1730d": {
+  "en": "Now only the people who press the button spend calls, and when the limit is used up they keep the list they had.",
+  "t": "现在，只有按下按钮的人才会消耗调用次数，而当限额用完时，他们原有的列表仍会保留。"
+ },
+ "186fe6b39c56": {
+  "en": "Step 1: Write the script",
+  "t": "第 1 步：编写脚本"
+ },
+ "1c40e1410008": {
+  "en": "<strong>Keep the last good copy.</strong> If the job fails, download yesterday’s file from your own website before you build.",
+  "t": "<strong>保留最后一份完好的副本。</strong>如果任务失败，就在构建之前从你自己的网站下载昨天的文件。"
+ },
+ "2d9f84d407a8": {
+  "en": "GitHub creates that token for each run, so there is no key to store. It allows <a href=\"https://docs.github.com/en/rest/using-the-rest-api/rate-limits-for-the-rest-api\">1,000 calls an hour</a> for each repository. The time is in UTC unless you set a time zone. The example starts at 17 minutes past the hour because GitHub says that <a href=\"https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows\">scheduled runs can be delayed</a> at busy times, and the start of each hour is one of them.",
+  "t": "GitHub 会为每次运行创建那个令牌，所以没有密钥要保存。它允许每个仓库<a href=\"https://docs.github.com/en/rest/using-the-rest-api/rate-limits-for-the-rest-api\">每小时 1,000 次调用</a>。除非你设置了时区，否则时间都是 UTC。例子里的开始时间是整点过 17 分，因为 GitHub 说<a href=\"https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows\">定时运行可能会延迟</a>，尤其是在繁忙时段，而每个整点就是其中之一。"
+ },
+ "3fa9a26b25db": {
+  "en": "The sentence with the time is not decoration. If the job stops working, it is the only thing on the page that tells anyone.",
+  "t": "带时间的那句话不是装饰。如果任务停止运行，它就是页面上唯一能让人察觉的东西。"
+ },
+ "425eb42384bd": {
+  "en": "<strong>Not every service allows copies.</strong> Read the terms before you store somebody else’s data.",
+  "t": "<strong>并非每项服务都允许保存副本。</strong>在存储别人的数据之前，请先阅读条款。"
+ },
+ "4df38eb0dca6": {
+  "en": "If your pages depend on a service that keeps saying no, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you design around it.",
+  "t": "如果你的页面依赖一个总是说“不”的服务，<a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> 可以帮你设计绕开它的办法。"
+ },
+ "58b81cd6a906": {
+  "en": "Step 2: Run it every night",
+  "t": "第 2 步：每晚运行它"
+ },
+ "5a7d71ce1412": {
+  "en": "In a test, this script and this page ran against a stand-in for GitHub’s answers, including a refusal and a missing copy. This exact workflow has not been run on GitHub.",
+  "t": "在一次测试中，这个脚本和这个页面用 GitHub 回应的替身运行过，包括被拒绝和副本缺失的情况。这个工作流本身没有在 GitHub 上运行过。"
+ },
+ "60e9eb96feb1": {
+  "en": "Your page shows the latest releases of the tools you support, straight from GitHub. It worked while you were testing. Then a customer opened it from an office where forty people share one internet connection, and the list was empty. GitHub allows <a href=\"https://docs.github.com/en/rest/using-the-rest-api/rate-limits-for-the-rest-api\">60 calls an hour</a> without a key, and the office had used them up.",
+  "t": "你的页面显示你所支持的工具的最新版本，直接来自 GitHub。你测试时一切正常。后来，一位客户在一间四十人共用一条网络连接的办公室里打开它，列表是空的。没有密钥时，GitHub 允许<a href=\"https://docs.github.com/en/rest/using-the-rest-api/rate-limits-for-the-rest-api\">每小时 60 次调用</a>，而那间办公室已经把它们用完了。"
+ },
+ "653eedeebe5f": {
+  "en": "<strong>It isn’t for data that changes by the minute.</strong> Stock, prices and bookings need Option A or B.",
+  "t": "<strong>它不适合每分钟都在变的数据。</strong>库存、价格和预约需要方案 A 或 B。"
+ },
+ "72fc29f3680a": {
+  "en": "When Every Visitor Calls the API: Building a Nightly Copy · Blog",
+  "t": "当每位访客都在调用 API：做一份每晚更新的副本 · 博客"
+ },
+ "75e0f7194015": {
+  "en": "Save this as <code>tools/snapshot.mjs</code>. It needs Node 18 or newer and nothing else.",
+  "t": "把它保存为 <code>tools/snapshot.mjs</code>。它需要 Node 18 或更新版本，此外什么都不需要。"
+ },
+ "7c88c3516e39": {
+  "en": "Ask yourself how old the answer may be before somebody makes a wrong decision. If one day is fine, one call a night can serve everyone.",
+  "t": "问问自己，答案旧到什么程度，才会有人因此作出错误的决定。如果一天没问题，那么每晚一次调用就能服务所有人。"
+ },
+ "964e03a634ea": {
+  "en": "<strong>Option B: Put a small server in between.</strong> The server holds the key and remembers the answer for a few minutes. This is the right design when the data changes all day. It also gives you a server to pay for, update and watch.",
+  "t": "<strong>方案 B：在中间放一台小服务器。</strong>服务器持有密钥，并把答案记住几分钟。当数据整天都在变化时，这是正确的设计。但你也多了一台需要付费、更新和照看的服务器。"
+ },
+ "975bee6f37d4": {
+  "en": "In the workflow that publishes your website, add a schedule and one step before the build:",
+  "t": "在发布你网站的工作流里，加上一个定时计划，并在构建之前加一个步骤："
+ },
+ "a6e9c52b69b5": {
+  "en": "<strong>It can stop without telling you.</strong> In a public repository, GitHub turns off scheduled runs after <a href=\"https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows\">60 days without activity</a>.",
+  "t": "<strong>它可能悄悄停掉，不会告诉你。</strong>在公开仓库里，如果 <a href=\"https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows\">60 天没有活动</a>，GitHub 就会关闭定时运行。"
+ },
+ "b0d31814b8f4": {
+  "en": "My personal website had this problem with three lists about my own GitHub projects. They needed about 40 calls for one of the lists alone. Now <a href=\"https://github.com/Deovandski/Deovandski/blob/main/scripts/github-tracker.mjs\">a script</a> runs before each deploy, and the deploy is set to run every night. Each list opens with that copy, and has a button that asks GitHub live.",
+  "t": "我的个人网站在三份关于我自己 GitHub 项目的列表上遇到过这个问题。光是其中一份就需要大约 40 次调用。现在，每次部署之前都会运行<a href=\"https://github.com/Deovandski/Deovandski/blob/main/scripts/github-tracker.mjs\">一个脚本</a>，而部署被设定为每晚运行。每份列表打开时显示那份副本，并有一个按钮可以向 GitHub 实时询问。"
+ },
+ "c4990e4c5bab": {
+  "en": "Step 4: Keep a button for live data",
+  "t": "第 4 步：保留一个获取实时数据的按钮"
+ },
+ "c6555fe19107": {
+  "en": "Step 3: Show the copy, and say how old it is",
+  "t": "第 3 步：显示副本，并说明它有多旧"
+ },
+ "cacfefdb187a": {
+  "en": "<strong>It makes the data public.</strong> The key stays private, but the file doesn’t. If the token can see private projects, choose the fields with care.",
+  "t": "<strong>它会让数据公开。</strong>密钥保持私密，文件却不是。如果令牌能看到私有项目，请谨慎选择字段。"
+ },
+ "cb86b6f99222": {
+  "en": "Add this before the closing <code>&lt;/script&gt;</code>:",
+  "t": "在结尾的 <code>&lt;/script&gt;</code> 之前加上："
+ },
+ "d6a3e9d5e3d5": {
+  "en": "Ask once a night, save the answer, and let every visitor read the same file.",
+  "t": "每晚问一次，保存答案，让每位访客都读同一个文件。"
+ },
+ "d9043b9b40fa": {
+  "en": "<strong>Warn when the copy is old.</strong> If <code>fetched</code> is more than two days ago, show a different sentence.",
+  "t": "<strong>副本太旧时发出提醒。</strong>如果 <code>fetched</code> 是两天多以前，就显示另一句话。"
+ },
+ "dc1a803a50f2": {
+  "en": "Two decisions are worth a second look. The script writes the file only after every answer arrived, so visitors never get half a list. And when GitHub fails, it warns and lets the build go on, because a missing list shouldn’t stop you from publishing the rest of the site.",
+  "t": "有两个设计决定值得再看一眼。脚本只有在所有答案都到齐之后才写文件，所以访客绝不会拿到半份列表。而当 GitHub 出故障时，它会发出警告，并让构建继续，因为缺一份列表不应该妨碍你发布网站的其余部分。"
+ },
+ "ec0f9232e4fa": {
+  "en": "<strong>Option C: A nightly copy.</strong> A scheduled job asks the API with a key, keeps the few fields you show, and saves them as a file. Visitors read the file, which costs them no calls at all.",
+  "t": "<strong>方案 C：每晚更新的副本。</strong>一个定时任务用密钥向 API 询问，保留你要展示的那几个字段，并存成文件。访客读取这个文件，完全不消耗他们的调用次数。"
+ },
+ "f8f5f80c8c5b": {
+  "en": "This article shows how to ask for the data once a night, keep a copy next to your page, and leave a button for people who need it live.",
+  "t": "本文介绍如何每晚获取一次数据，在页面旁边保留一份副本，并给需要实时数据的人留一个按钮。"
+ },
+ "fb0afe56068c": {
+  "en": "<strong>Share the code.</strong> The list of projects is written twice above. In a real project, keep it in one file that both parts read.",
+  "t": "<strong>共用代码。</strong>上面的项目列表写了两遍。在真实项目里，请把它放在一个文件里，让两部分都去读。"
+ }
+}

@@ -1,0 +1,134 @@
+{
+ "01fefce0f8ba": {
+  "en": "<strong>Option C: A script that keeps only what you list.</strong> You download the export, run a script, and commit a small file with the totals. The website reads that file and never talks to the shop.",
+  "t": "<strong>옵션 C: 나열한 것만 남기는 스크립트.</strong> 내보내기를 내려받고, 스크립트를 실행하고, 합계만 든 작은 파일을 커밋합니다. 웹사이트는 그 파일을 읽을 뿐 쇼핑몰과는 전혀 통신하지 않습니다."
+ },
+ "131d4c44e5da": {
+  "en": "Step 3: Check the result",
+  "t": "3단계: 결과 검사하기"
+ },
+ "14fd370c9dd5": {
+  "en": "This article shows how to keep the private file on your own computer, publish only the numbers, and have the build check that nothing else got in.",
+  "t": "이 글에서는 개인 파일은 내 컴퓨터에 두고, 숫자만 게시하고, 다른 것이 섞여 들어가지 않았는지 빌드가 확인하게 하는 방법을 소개합니다."
+ },
+ "25c052e6a87c": {
+  "en": "Save this as <code>tools/orders.py</code>. It reads the file from your Downloads folder, so the export itself never enters the project:",
+  "t": "<code>tools/orders.py</code>로 저장하세요. 다운로드 폴더에서 파일을 읽으므로 내보내기 자체는 프로젝트에 들어오지 않습니다."
+ },
+ "2734c2f9474a": {
+  "en": "<strong>It checks names, not values.</strong> An email address inside a field called <code>month</code> would pass. Look at the file before you commit it.",
+  "t": "<strong>값이 아니라 이름을 검사합니다.</strong> <code>month</code>라는 필드에 든 이메일 주소는 통과합니다. 커밋하기 전에 파일을 살펴보세요."
+ },
+ "387ad17a510a": {
+  "en": "<strong>Round what you keep.</strong> A month says less than a day, and a region says less than a street.",
+  "t": "<strong>남기는 값은 뭉뚱그리세요.</strong> 월은 날짜보다, 지역은 거리 이름보다 적은 것을 말해 줍니다."
+ },
+ "3b9a23d47029": {
+  "en": "Write down what each export keeps and what it never keeps, and let the build check it.",
+  "t": "내보내기마다 무엇을 남기고 무엇을 절대 남기지 않는지 적어 두고, 빌드가 확인하게 하세요."
+ },
+ "3d0e8d847400": {
+  "en": "<strong>The numbers are only as fresh as your last run.</strong> That suits a chart of months. It doesn’t suit stock levels.",
+  "t": "<strong>숫자는 마지막으로 실행한 때만큼만 최신입니다.</strong> 월별 차트에는 알맞습니다. 재고 수량에는 알맞지 않습니다."
+ },
+ "4099c9486534": {
+  "en": "When You Want the Numbers but Not the Private Data: Building Safe Exports · Blog",
+  "t": "숫자는 필요하지만 개인 데이터는 빼야 할 때: 안전한 내보내기 만들기 · 블로그"
+ },
+ "447d13d03d62": {
+  "en": "The date is part of the file, so the page can say how old the numbers are.",
+  "t": "날짜가 파일에 들어 있어서, 페이지가 숫자가 언제 것인지 보여 줄 수 있습니다."
+ },
+ "460e9b14e8f6": {
+  "en": "Before any code, save this as <code>data/exports.json</code>:",
+  "t": "코드보다 먼저 <code>data/exports.json</code>으로 저장하세요."
+ },
+ "47e7dc122578": {
+  "en": "<strong>Name an owner and a schedule.</strong> An export that nobody runs turns into an old number that looks new.",
+  "t": "<strong>담당자와 일정을 정하세요.</strong> 아무도 실행하지 않는 내보내기는 새것처럼 보이는 낡은 숫자가 됩니다."
+ },
+ "4963b4448d8d": {
+  "en": "Run the same command on your own computer before you commit. The build only sees a file after it was pushed, and in a public repository that is already too late.",
+  "t": "커밋하기 전에 내 컴퓨터에서 같은 명령을 실행하세요. 빌드는 푸시된 다음에야 파일을 보는데, 공개 저장소라면 그때는 이미 늦습니다."
+ },
+ "4e520bd9432b": {
+  "en": "The safest private data is the data that never entered the project. Decide what you keep before you write the script, and let the build hold you to it.",
+  "t": "가장 안전한 개인 데이터는 프로젝트에 들어온 적이 없는 데이터입니다. 스크립트를 쓰기 전에 무엇을 남길지 정하고, 빌드가 그 약속을 지키게 하세요."
+ },
+ "5c55f9651708": {
+  "en": "<strong>It isn’t legal advice.</strong> If you handle customer data, ask someone who knows the rules that apply to you.",
+  "t": "<strong>법률 자문이 아닙니다.</strong> 고객 데이터를 다룬다면 적용되는 규칙을 아는 사람에게 물어보세요."
+ },
+ "7b9983ac9edb": {
+  "en": "<code>keeps</code> is for the check in Step 3. <code>never</code> is for people. When you ask an AI assistant to change the script, it reads this file too, and the limits are already written down.",
+  "t": "<code>keeps</code>는 3단계의 검사를 위한 것입니다. <code>never</code>는 사람을 위한 것입니다. AI 도우미에게 스크립트를 바꿔 달라고 하면 이 파일도 읽으므로, 한계가 이미 적혀 있는 셈입니다."
+ },
+ "7bac2e0316b9": {
+  "en": "Now suppose somebody asks an assistant to “add the customers to the monthly data”. The script changes, the page works, and the check says no:",
+  "t": "이제 누군가 AI 도우미에게 “월별 데이터에 고객도 추가해 줘”라고 했다고 해 봅시다. 스크립트가 바뀌고, 페이지도 작동하는데, 검사는 안 된다고 합니다."
+ },
+ "7e9e0a411961": {
+  "en": "You want a chart of your busiest months on the website. The shop system has an Export button, and the file it gives you has every order, with the customer’s name, email and city. The chart needs two numbers for each month. The quickest way to build it is to put the whole file next to the page, and that is how private data ends up in a public repository.",
+  "t": "가장 바쁜 달을 보여 주는 차트를 웹사이트에 넣고 싶습니다. 쇼핑몰 시스템에는 내보내기 버튼이 있고, 받은 파일에는 고객의 이름, 이메일, 도시까지 모든 주문이 들어 있습니다. 차트에 필요한 것은 달마다 숫자 두 개입니다. 가장 빨리 만드는 길은 파일을 통째로 페이지 옆에 두는 것이고, 바로 그렇게 해서 개인 데이터가 공개 저장소에 들어갑니다."
+ },
+ "87fd092b0574": {
+  "en": "Add the usual file names to <code>.gitignore</code>, in case somebody saves the export in the wrong folder:",
+  "t": "누군가 내보내기를 엉뚱한 폴더에 저장할 때를 대비해, 흔히 쓰이는 파일 이름을 <code>.gitignore</code>에 추가하세요."
+ },
+ "897f28ead893": {
+  "en": "With five sample orders, it prints <code>5 orders in 2 months</code> and writes this:",
+  "t": "예시 주문 다섯 건으로 실행하면 <code>5 orders in 2 months</code>라고 출력하고 이렇게 씁니다."
+ },
+ "9347eb3773c3": {
+  "en": "Step 1: Write the promise first",
+  "t": "1단계: 약속부터 쓰기"
+ },
+ "972eff8059ec": {
+  "en": "Step 5: Keep the export out by name",
+  "t": "5단계: 이름으로 내보내기 막기"
+ },
+ "abeebd940dbb": {
+  "en": "<strong>Option A: Call the service from the page.</strong> The numbers are always fresh. The page also needs a key, and anything a page can read, a visitor can read too. The chart breaks whenever the service is down.",
+  "t": "<strong>옵션 A: 페이지에서 서비스를 호출한다.</strong> 숫자가 늘 최신입니다. 하지만 페이지에 키가 필요하고, 페이지가 읽을 수 있는 것은 방문자도 읽을 수 있습니다. 서비스가 내려가면 차트도 깨집니다."
+ },
+ "ac075003cbc1": {
+  "en": "Step 4: Run it before each commit and in the build",
+  "t": "4단계: 커밋하기 전마다, 그리고 빌드에서 실행하기"
+ },
+ "af801f15bfae": {
+  "en": "Step 2: Reduce the export",
+  "t": "2단계: 내보내기 줄이기"
+ },
+ "b9092e13a0e8": {
+  "en": "You can still decide to allow it. You would have to add <code>customers</code> to the list, in a change that somebody reads.",
+  "t": "그래도 허용하기로 정할 수는 있습니다. 그러려면 누군가 읽는 변경에서 목록에 <code>customers</code>를 추가해야 합니다."
+ },
+ "cda62e4f5df6": {
+  "en": "It builds new rows from the totals. It does not copy a row and delete columns, because then a column that the shop adds next year would be published on its own.",
+  "t": "합계로 새 행을 만듭니다. 행을 복사하고 열을 지우는 방식이 아닙니다. 그렇게 하면 쇼핑몰이 내년에 추가하는 열이 저절로 게시될 테니까요."
+ },
+ "de0c56839a9e": {
+  "en": "<strong>Show the list on your website.</strong> Mine has a page with a card for each export, built from the same file, so visitors can read what is kept.",
+  "t": "<strong>목록을 웹사이트에 보여 주세요.</strong> 제 사이트에는 같은 파일로 만든, 내보내기마다 카드가 하나씩 있는 페이지가 있어서 무엇이 남는지 방문자가 읽을 수 있습니다."
+ },
+ "e2079d476db8": {
+  "en": "<strong>Option B: Commit the export and hide the private columns.</strong> The page looks right, and the names are still in the file. Deleting them later doesn’t help much, because Git keeps the old version.",
+  "t": "<strong>옵션 B: 내보내기를 커밋하고 개인 정보 열을 숨긴다.</strong> 페이지는 제대로 보이지만 이름은 여전히 파일에 있습니다. 나중에 지워도 큰 도움이 되지 않습니다. Git이 옛 버전을 보관하니까요."
+ },
+ "ec9531d30962": {
+  "en": "If you want numbers from your business systems on a page without the risk, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can set it up with you.",
+  "t": "업무 시스템의 숫자를 위험 없이 페이지에 보여 주고 싶다면, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a>가 함께 설정해 드릴 수 있습니다."
+ },
+ "f36c2cddf88c": {
+  "en": "My personal website uses Option C for <a href=\"https://github.com/Deovandski/Deovandski/blob/main/DATA-PULLS.md\">nine exports</a>, including Steam, GitHub and Google. Each one is listed in a single file that says what the script keeps and what it never keeps. For Steam, it keeps the name of each game and the minutes played, and never the key.",
+  "t": "제 개인 웹사이트는 Steam, GitHub, Google을 포함해 <a href=\"https://github.com/Deovandski/Deovandski/blob/main/DATA-PULLS.md\">내보내기 아홉 개</a>에 옵션 C를 씁니다. 스크립트가 무엇을 남기고 무엇을 절대 남기지 않는지 적은 파일 하나에 모두 나열되어 있습니다. Steam이라면 게임 이름과 플레이한 시간(분)은 남기고, 키는 절대 남기지 않습니다."
+ },
+ "f6d3cdc93892": {
+  "en": "Save this as <code>tools/check_exports.py</code>:",
+  "t": "<code>tools/check_exports.py</code>로 저장하세요."
+ },
+ "fa17d056426a": {
+  "en": "<strong>Small numbers can still point to a person.</strong> If a month has one order, its total is what that customer paid. Leave out groups that are too small, or join them together.",
+  "t": "<strong>작은 숫자는 여전히 한 사람을 가리킬 수 있습니다.</strong> 어떤 달에 주문이 하나뿐이라면 그 합계가 곧 그 고객이 낸 금액입니다. 너무 작은 그룹은 빼거나 합치세요."
+ }
+}

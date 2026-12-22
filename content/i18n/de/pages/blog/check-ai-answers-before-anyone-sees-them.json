@@ -1,0 +1,178 @@
+{
+ "0438b4d06c09": {
+  "en": "Many bad answers can be caught without any AI. You know what went in, so you can test what must still be true of what comes out. Ask for three answers, check each one, and show the first that passes.",
+  "t": "Viele schlechte Antworten lassen sich ganz ohne KI abfangen. Du weißt, was hineinging, also kannst du testen, was an dem, was herauskommt, immer noch stimmen muss. Bitte um drei Antworten, prüf jede, und zeig die erste, die besteht."
+ },
+ "125523c3e34e": {
+  "en": "This test replays the saved answers through your checks:",
+  "t": "Dieser Test spielt die gespeicherten Antworten noch einmal durch deine Prüfungen:"
+ },
+ "2da3db23ecb2": {
+  "en": "<strong>For customers:</strong> send the original text, or pass it to a person.",
+  "t": "<strong>Für Kunden:</strong> Schick den Originaltext, oder gib ihn an einen Menschen weiter."
+ },
+ "2e36b2be4771": {
+  "en": "The answer is empty or runs on for a page.",
+  "t": "Die Antwort ist leer oder zieht sich über eine Seite."
+ },
+ "2f55a4451e34": {
+  "en": "The order number or an amount is missing.",
+  "t": "Die Bestellnummer oder ein Betrag fehlt."
+ },
+ "325745f9b91e": {
+  "en": "<code>pick</code> returns <code>None</code> when every try fails. Choose what that means before it happens:",
+  "t": "<code>pick</code> gibt <code>None</code> zurück, wenn jeder Versuch scheitert. Leg fest, was das bedeutet, bevor es passiert:"
+ },
+ "329b2e412a59": {
+  "en": "The model refuses, or talks about being an AI.",
+  "t": "Das Modell weigert sich oder redet davon, eine KI zu sein."
+ },
+ "3304e8fb417a": {
+  "en": "Step 5: Keep every failure as a test",
+  "t": "Schritt 5: Jeden Fehlschlag als Test behalten"
+ },
+ "34b5278acca3": {
+  "en": "Step 1: List what must never go wrong",
+  "t": "Schritt 1: Auflisten, was nie schiefgehen darf"
+ },
+ "3ffd36d26bdd": {
+  "en": "<strong>Rerun it when you change models.</strong> Collect a few hundred answers from the new model and compare how many pass.",
+  "t": "<strong>Führ es noch einmal aus, wenn du das Modell wechselst.</strong> Sammle ein paar Hundert Antworten des neuen Modells, und vergleiche, wie viele bestehen."
+ },
+ "417d59589b7f": {
+  "en": "<strong>It is written for English.</strong> Other languages need their own lists.",
+  "t": "<strong>Es ist für Englisch geschrieben.</strong> Andere Sprachen brauchen eigene Listen."
+ },
+ "462149dafc5c": {
+  "en": "<strong>It checks facts you can name.</strong> It will not notice that the tone is rude or that the advice is wrong.",
+  "t": "<strong>Es prüft Fakten, die du benennen kannst.</strong> Dass der Ton unhöflich oder der Rat falsch ist, merkt es nicht."
+ },
+ "4ef2e49b9398": {
+  "en": "Step 2: Turn the list into code",
+  "t": "Schritt 2: Die Liste in Code verwandeln"
+ },
+ "4ef772f89196": {
+  "en": "<strong>Count the reasons.</strong> If “lost a number” is your most common failure, tell the model in the prompt to repeat every number exactly.",
+  "t": "<strong>Zähl die Gründe.</strong> Wenn „eine Zahl verloren“ dein häufigster Fehler ist, sag dem Modell im Prompt, dass es jede Zahl genau wiederholen soll."
+ },
+ "56a55b61ec77": {
+  "en": "Your support team uses a small AI model to rewrite order updates in a friendlier tone. It works well for weeks. Then a customer whose order is stuck in the warehouse gets a cheerful message saying it has shipped.",
+  "t": "Dein Supportteam nutzt ein kleines KI-Modell, um Bestellupdates freundlicher umzuformulieren. Wochenlang klappt das gut. Dann bekommt ein Kunde, dessen Bestellung im Lager feststeckt, eine fröhliche Nachricht, dass sie verschickt wurde."
+ },
+ "6195c25412b8": {
+  "en": "When a Small Model Goes Off Script: Checking AI Answers Before Anyone Sees Them · Blog",
+  "t": "Wenn ein kleines Modell vom Skript abweicht: KI-Antworten prüfen, bevor sie jemand sieht · Blog"
+ },
+ "623b52ded537": {
+  "en": "<strong>Word lists have gaps.</strong> The “yes or no” check looks for words like “not” and “never”. A sentence such as “we are still waiting to ship” can slip past it or set it off for no reason.",
+  "t": "<strong>Wortlisten haben Lücken.</strong> Die Ja-oder-Nein-Prüfung sucht nach Wörtern wie „not“ und „never“. Ein Satz wie „we are still waiting to ship“ kann an ihr vorbeirutschen oder sie grundlos auslösen."
+ },
+ "659d3fa72fe2": {
+  "en": "The usual fixes",
+  "t": "Die üblichen Lösungen"
+ },
+ "6b63718f028c": {
+  "en": "Run it with <code>pytest</code>. It never calls the model, so it finishes in a moment and costs nothing. SoundAlike went through 18 rounds of fixes in four days this way, and its tests now replay more than 12,000 saved tries.",
+  "t": "Führ ihn mit <code>pytest</code> aus. Er ruft das Modell nie auf, ist also in einem Augenblick fertig und kostet nichts. SoundAlike durchlief so in vier Tagen 18 Korrekturrunden, und seine Tests spielen jetzt mehr als 12.000 gespeicherte Versuche ab."
+ },
+ "700c8e44915a": {
+  "en": "What this can’t do",
+  "t": "Was das nicht kann"
+ },
+ "7092e813f13d": {
+  "en": "Set a limit on time and on the number of tries as well. Before I added one, a single text once kept a model busy for 38 minutes.",
+  "t": "Setz auch der Zeit und der Zahl der Versuche eine Grenze. Bevor ich eine eingebaut hatte, beschäftigte ein einziger Text ein Modell einmal 38 Minuten lang."
+ },
+ "789c216688b7": {
+  "en": "<strong>Option A: Improve the prompt.</strong> Do this first, because it is free. A better prompt makes bad answers less common. It can’t rule them out, and you won’t know which answer is the bad one.",
+  "t": "<strong>Option A: Den Prompt verbessern.</strong> Mach das zuerst, denn es kostet nichts. Ein besserer Prompt macht schlechte Antworten seltener. Ausschließen kann er sie nicht, und du weißt nicht, welche Antwort die schlechte ist."
+ },
+ "7e8b1debbd71": {
+  "en": "For health, legal or money matters, have a person approve the answer, whatever the checks say.",
+  "t": "Bei Gesundheit, Recht oder Geld lass einen Menschen die Antwort freigeben, egal was die Prüfungen sagen."
+ },
+ "81108f2c9572": {
+  "en": "<strong>Compare meanings.</strong> A small embedding model gives each text a set of numbers, and texts with similar meanings land close together. SoundAlike uses one to reject answers that drift too far from what you wrote.",
+  "t": "<strong>Vergleiche Bedeutungen.</strong> Ein kleines Embedding-Modell gibt jedem Text eine Reihe von Zahlen, und Texte mit ähnlicher Bedeutung landen nahe beieinander. SoundAlike nutzt eines, um Antworten abzulehnen, die sich zu weit von dem entfernen, was du geschrieben hast."
+ },
+ "8b9dac94b4a7": {
+  "en": "Option D: Check with code, and try again",
+  "t": "Option D: Mit Code prüfen und noch einmal versuchen"
+ },
+ "91506124469a": {
+  "en": "If you already have an AI feature and are not sure what it says when nobody is looking, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you find out.",
+  "t": "Wenn du schon eine KI-Funktion hast und nicht sicher bist, was sie sagt, wenn niemand hinsieht, kann <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> dir helfen, es herauszufinden."
+ },
+ "96ea9bf58ed5": {
+  "en": "Save this as <code>checks.py</code>. It needs Python 3 and nothing else.",
+  "t": "Speichere das als <code>checks.py</code>. Es braucht Python 3 und sonst nichts."
+ },
+ "9d74acb6e6f4": {
+  "en": "Each check returns a reason in plain words. You will want those reasons in your logs, because they tell you what to fix in the prompt.",
+  "t": "Jede Prüfung gibt einen Grund in verständlichen Worten zurück. Du wirst diese Gründe in deinen Logs haben wollen, denn sie sagen dir, was am Prompt zu verbessern ist."
+ },
+ "ad9473a15bed": {
+  "en": "Small AI models drop facts and turn answers around. See how to check every answer with plain Python, retry, and save each failure as a test.",
+  "t": "Kleine KI-Modelle lassen Fakten fallen und drehen Antworten um. Sieh dir an, wie du jede Antwort mit einfachem Python prüfst, es noch einmal versuchst und jeden Fehlschlag als Test speicherst."
+ },
+ "ae40870a0b36": {
+  "en": "This article shows how to put a layer of plain code between the model and the reader. The idea comes from <a href=\"https://deovandski.github.io/HusbandOutWorld-SoundAlike/tech-specs/\">SoundAlike</a>, a page I built that rewrites your text in the voice of a character from my light novels. It runs a small model on the visitor’s own computer, so I had to assume that some of its answers would be bad.",
+  "t": "Dieser Artikel zeigt, wie du eine Schicht einfachen Code zwischen das Modell und die Leser legst. Die Idee kommt von <a href=\"https://deovandski.github.io/HusbandOutWorld-SoundAlike/tech-specs/\">SoundAlike</a>, einer Seite, die ich gebaut habe und die deinen Text in der Stimme einer Figur aus meinen Light Novels umschreibt. Darauf läuft ein kleines Modell auf dem Computer der Besucher, ich musste also davon ausgehen, dass manche Antworten schlecht sein würden."
+ },
+ "ae6d847079c3": {
+  "en": "A number appears that was not in the original.",
+  "t": "Eine Zahl taucht auf, die nicht im Original stand."
+ },
+ "ba1910b3683f": {
+  "en": "When a Small Model Goes Off Script: Checking AI Answers Before Anyone Sees Them",
+  "t": "Wenn ein kleines Modell vom Skript abweicht: KI-Antworten prüfen, bevor sie jemand sieht"
+ },
+ "be0d94b19d09": {
+  "en": "<strong>Option B: Use a larger model.</strong> This also helps, and it costs more. Sometimes you can’t, because the text has to stay on your own hardware. Larger models make fewer mistakes, but they still make them.",
+  "t": "<strong>Option B: Ein größeres Modell nehmen.</strong> Das hilft auch, und es kostet mehr. Manchmal geht es nicht, weil der Text auf deiner eigenen Hardware bleiben muss. Größere Modelle machen weniger Fehler, aber sie machen immer noch welche."
+ },
+ "bf6eae110f9e": {
+  "en": "“Has not shipped” becomes “has shipped”.",
+  "t": "Aus „wurde nicht verschickt“ wird „wurde verschickt“."
+ },
+ "c6c54ea4f83f": {
+  "en": "<strong>For a draft that a colleague will read:</strong> show the best try with a clear warning. SoundAlike does this, because a weak joke does no harm.",
+  "t": "<strong>Für einen Entwurf, den jemand aus dem Team liest:</strong> Zeig den besten Versuch mit einer deutlichen Warnung. SoundAlike macht das so, denn ein schwacher Witz schadet niemandem."
+ },
+ "c77236d63aae": {
+  "en": "When a bad answer gets through, save it with its source and mark it as bad. Save good answers too, so that a stricter check does not start rejecting them.",
+  "t": "Wenn eine schlechte Antwort durchrutscht, speichere sie mit ihrer Quelle, und markiere sie als schlecht. Speichere auch gute Antworten, damit eine strengere Prüfung nicht anfängt, sie abzulehnen."
+ },
+ "ca7a0356b148": {
+  "en": "These three answers were written by hand to show the kinds of failure. The output is:",
+  "t": "Diese drei Antworten wurden von Hand geschrieben, um die Arten von Fehlern zu zeigen. Die Ausgabe ist:"
+ },
+ "cad91673bdff": {
+  "en": "The first answer reads well and contains both numbers. A person skimming a queue of messages would probably approve it. The check caught one missing “not”.",
+  "t": "Die erste Antwort liest sich gut und enthält beide Zahlen. Wer eine Warteschlange von Nachrichten überfliegt, würde sie wahrscheinlich freigeben. Die Prüfung hat ein einziges fehlendes „not“ abgefangen."
+ },
+ "ceec55d242a4": {
+  "en": "<strong>Option C: Ask a second model to judge the first.</strong> This is useful for questions of tone. It doubles the cost, and you now have two models that can be wrong.",
+  "t": "<strong>Option C: Ein zweites Modell das erste beurteilen lassen.</strong> Bei Fragen des Tons ist das nützlich. Es verdoppelt die Kosten, und du hast jetzt zwei Modelle, die falschliegen können."
+ },
+ "d0665590399b": {
+  "en": "Step 3: Try it on real answers",
+  "t": "Schritt 3: An echten Antworten ausprobieren"
+ },
+ "d1d79d12d50b": {
+  "en": "Step 4: Decide what happens when nothing passes",
+  "t": "Schritt 4: Entscheiden, was passiert, wenn nichts besteht"
+ },
+ "eab40721ccba": {
+  "en": "You can’t make a language model promise anything. You can decide what reaches your customers, and most of that decision fits in forty lines of ordinary code. Begin with the mistake that would embarrass you most.",
+  "t": "Du kannst ein Sprachmodell nicht dazu bringen, etwas zu versprechen. Du kannst entscheiden, was deine Kunden erreicht, und der größte Teil dieser Entscheidung passt in vierzig Zeilen gewöhnlichen Code. Fang mit dem Fehler an, der dir am peinlichsten wäre."
+ },
+ "fb9af3dd9230": {
+  "en": "Write down the mistakes that would hurt. For a rewritten order update:",
+  "t": "Schreib die Fehler auf, die wehtun würden. Bei einem umformulierten Bestellupdate:"
+ },
+ "fce0492d30c4": {
+  "en": "Ask for three tries, throw out the bad ones with plain code, and keep every failure as a test.",
+  "t": "Bitte um drei Versuche, wirf die schlechten mit einfachem Code weg, und behalte jeden Fehlschlag als Test."
+ }
+}

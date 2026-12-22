@@ -1,0 +1,142 @@
+{
+ "09f48d308d03": {
+  "en": "Git reports a conflict when two branches change the same lines or lines right next to each other. So the goal is simple: keep unrelated changes on lines that are far apart, and stop rewriting files that did not change.",
+  "t": "当两个分支改动了相同的行，或者紧挨着的行，Git 就会报告冲突。所以目标很简单：让互不相关的改动落在相距很远的行上，并且不再重写没有变化的文件。"
+ },
+ "0a8b03dbef11": {
+  "en": "New entries at the end",
+  "t": "新条目放在末尾"
+ },
+ "0b692f4abbc8": {
+  "en": "Run your generator, record the checksums, run it again and compare. Use your own script and folder names here:",
+  "t": "运行生成器，记录校验和，再运行一次并比较。这里请换成你自己的脚本和文件夹名称："
+ },
+ "0d901261123f": {
+  "en": "Two new entries that land right next to each other will still conflict. It happens far less often.",
+  "t": "两个新条目如果正好紧挨在一起，仍然会冲突，但这种情况少见得多。"
+ },
+ "107b18d878e5": {
+  "en": "The change itself touches a lot of files, so do it when few pull requests are open. Mine regenerated 22 files in one go. There can be a price in size too. My fonts also got a fixed set of characters, so that a new translation would not change them, and the download grew from 1.4 MB to 4.4 MB. I accepted that.",
+  "t": "这项改动本身会涉及很多文件，所以要趁未合并的拉取请求不多时来做。我的那次一口气重新生成了 22 个文件。体积上也可能有代价。我的字体还固定了字符集，这样新的翻译就不会改动它们，而下载大小从 1.4 MB 增加到了 4.4 MB。我接受了这一点。"
+ },
+ "18b0403b9975": {
+  "en": "If the check fails, look for dates, random values and lists in no fixed order. For my font files, built with the fontTools library, two lines took care of the date:",
+  "t": "如果检查不通过，就找一找日期、随机值和没有固定顺序的列表。我的字体文件是用 fontTools 库构建的，两行代码就解决了日期问题："
+ },
+ "1a28467992f9": {
+  "en": "Step 4: Stop editing the version number by hand",
+  "t": "第 4 步：不再手动修改版本号"
+ },
+ "260838e8fdad": {
+  "en": "When Every Merge Breaks the Next Pull Request: Building a Merge-Friendly Repo · Blog",
+  "t": "当每次合并都会弄坏下一个拉取请求：打造便于合并的仓库 · 博客"
+ },
+ "39f7b080f885": {
+  "en": "Conflict",
+  "t": "冲突"
+ },
+ "4944f129384e": {
+  "en": "Option C: Fix the files",
+  "t": "方案 C：从文件下手"
+ },
+ "498d7090435d": {
+  "en": "Result of the second merge",
+  "t": "第二次合并的结果"
+ },
+ "4c1655ae4c2b": {
+  "en": "Step 2: Make generators give the same output twice",
+  "t": "第 2 步：让生成器两次给出相同的输出"
+ },
+ "5053b134db29": {
+  "en": "You have three AI agents working on the same project, each with its own pull request. You merge the first one. The other two now have conflicts. You fix the second, merge it, and the third is broken again. The agents write code faster than you can untangle it.",
+  "t": "你有三个 AI 智能体在做同一个项目，每个都有自己的拉取请求。你合并了第一个，另外两个就出现了冲突。你修好第二个并合并，第三个又坏了。智能体写代码的速度，比你理清它们的速度还快。"
+ },
+ "596c7cb3435d": {
+  "en": "<strong>Look before you start.</strong> Have the agent list the files that open pull requests already touch, and pick work that stays clear of them.",
+  "t": "<strong>开始之前先看一眼。</strong>让智能体列出未合并的拉取请求已经涉及的文件，并挑选不与它们相碰的工作。"
+ },
+ "59bd1ff6f977": {
+  "en": "What it costs",
+  "t": "代价是什么"
+ },
+ "60ac5ad148d7": {
+  "en": "<strong>Option B: Merge one at a time, or use a merge queue.</strong> A queue tests each change on top of the ones before it, which keeps the main branch healthy. It does not resolve a conflict for you. The pull request that conflicts comes out of the queue and waits.",
+  "t": "<strong>方案 B：一次只合并一个，或者使用合并队列。</strong>队列会在前面的改动之上测试每一处改动，让主分支保持健康。但它不会替你解决冲突。有冲突的拉取请求会退出队列，在一旁等着。"
+ },
+ "6481e1587c02": {
+  "en": "When two branches both add to the end of a list, they always collide. When the entries are sorted, each addition lands in its own place. In Python:",
+  "t": "当两个分支都往列表末尾添加内容时，它们必然相撞。如果条目是排好序的，每次添加都会落在各自的位置上。用 Python 写就是："
+ },
+ "77fdf554987f": {
+  "en": "I packaged these rules as a skill for AI coding agents: <a href=\"https://www.agensi.io/skills/merge-friendly-repo-rules\">Merge-Friendly Repo Rules on Agensi</a>.",
+  "t": "我把这些规则打包成了一个给 AI 编程智能体用的技能：<a href=\"https://www.agensi.io/skills/merge-friendly-repo-rules\">Agensi 上的 Merge-Friendly Repo Rules</a>。"
+ },
+ "78cd7b6f817f": {
+  "en": "<strong>Check it in your build.</strong> Run the generator in your pipeline and fail if the files change.",
+  "t": "<strong>在构建中检查它。</strong>在流水线里运行生成器，如果文件有变化就判定失败。"
+ },
+ "86075198fac7": {
+  "en": "Clean merge",
+  "t": "顺利合并"
+ },
+ "8aefab655797": {
+  "en": "<strong>Measure it.</strong> Count conflicted pull requests for two weeks before and after, so you know whether it helped.",
+  "t": "<strong>衡量效果。</strong>分别统计前后两周有冲突的拉取请求数量，这样你就知道它有没有帮助。"
+ },
+ "8d8a0d984802": {
+  "en": "Working with several agents at once exposes habits that a small team never notices. Most of the conflicts I saw came from how files were written and had nothing to do with the work itself. Sort the files, remove the dates, split the logs, and the agents mostly stay out of each other’s way.",
+  "t": "同时与多个智能体合作，会暴露出小团队从未注意到的习惯。我见到的大多数冲突都源于文件的写法，与工作本身毫无关系。给文件排序，去掉日期，拆分日志，智能体们基本上就不会互相妨碍了。"
+ },
+ "8da3dd4dba8d": {
+  "en": "An agent will happily add a timestamp back next week. Put the rules in the instruction file it reads at the start, such as <code>CLAUDE.md</code>:",
+  "t": "下周，某个智能体会高高兴兴地把时间戳加回来。把规则写进它一开始就会读的说明文件里，比如 <code>CLAUDE.md</code>："
+ },
+ "930789faa592": {
+  "en": "A shared changelog or decision log is a magnet for conflicts, because everyone adds to the same spot. Use a folder with one small file per entry, named by date and issue number, such as <code>2026-12-07-407-fewer-conflicts.md</code>. Two agents adding two entries now create two different files.",
+  "t": "共用的更新日志或决策日志特别招冲突，因为每个人都往同一个地方加内容。改用一个文件夹，每条记录一个小文件，以日期和 Issue 编号命名，比如 <code>2026-12-07-407-fewer-conflicts.md</code>。这样两个智能体添加两条记录，就会创建两个不同的文件。"
+ },
+ "935e46dd9028": {
+  "en": "Entries sorted by key",
+  "t": "条目按键排序"
+ },
+ "9aa2189f43da": {
+  "en": "Step 1: Sort what your scripts generate",
+  "t": "第 1 步：给脚本生成的内容排序"
+ },
+ "b6fcd0391e0c": {
+  "en": "<strong>Option A: Update branches more often.</strong> Each agent pulls in the latest changes before it continues. This works with two pull requests. With ten, every merge means nine more updates.",
+  "t": "<strong>方案 A：更频繁地更新分支。</strong>每个智能体在继续之前先拉取最新的改动。两个拉取请求时这行得通。有十个时，每次合并就意味着再更新九次。"
+ },
+ "be8d633f4eb8": {
+  "en": "How the file is written",
+  "t": "文件的写法"
+ },
+ "c76acfd7103d": {
+  "en": "This article shows how to change the files in a repository so that two pull requests can touch the same project without stepping on each other. It comes from one of my own projects, an open source game that has had as many as 67 merges in one day.",
+  "t": "本文介绍如何调整仓库里的文件，让两个拉取请求可以改动同一个项目而互不干扰。这些经验来自我自己的一个项目，一款开源游戏，它一天之内最多有过 67 次合并。"
+ },
+ "c8f97cfc6f26": {
+  "en": "Both options treat the conflict as a timing problem. In my project, most of the conflicts were not disagreements about code. They were in generated translation files, plus six font files that got a new “modified” date every time a script ran, even when nothing in them had changed.",
+  "t": "这两种方案都把冲突当作时机问题。在我的项目里，大多数冲突并不是代码上的分歧，而是出在生成的翻译文件里，另外还有六个字体文件，每次脚本运行都会得到新的“修改”日期，哪怕里面什么都没变。"
+ },
+ "cfbd320390b9": {
+  "en": "Step 5: Write the rules where your agents read them",
+  "t": "第 5 步：把规则写在智能体会读的地方"
+ },
+ "db8f8d53b029": {
+  "en": "In a test, two branches each added one entry to the same file:",
+  "t": "在一次测试中，两个分支各往同一个文件里加了一个条目："
+ },
+ "dbffcdd8e9b7": {
+  "en": "Step 3: Give each log entry its own file",
+  "t": "第 3 步：让每条日志有自己的文件"
+ },
+ "dc31fa029299": {
+  "en": "Change how your files are written, and AI agents can work side by side.",
+  "t": "改变文件的写法，AI 智能体就能并肩工作。"
+ },
+ "e5bdbccf39db": {
+  "en": "If every pull request raises the version, every pull request changes the same line. My project keeps only the major and minor number in the file, and counts merges in Git for the last part. The <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Get-BuildVersion\">Get-BuildVersion</a> script does this. Your build needs the full history for the count to be right:",
+  "t": "如果每个拉取请求都要提高版本号，那每个拉取请求都会改动同一行。我的项目在文件里只保留主版本号和次版本号，最后一部分则通过统计 Git 里的合并次数得出。<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Get-BuildVersion\">Get-BuildVersion</a> 脚本做的就是这件事。要让统计正确，你的构建需要完整的历史："
+ }
+}

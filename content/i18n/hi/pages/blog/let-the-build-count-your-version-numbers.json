@@ -1,0 +1,166 @@
+{
+ "0068a5142986": {
+  "en": "First commit, with <code>VERSION</code> at 1.4",
+  "t": "पहला कमिट, <code>VERSION</code> में 1.4"
+ },
+ "0c1e67a77c90": {
+  "en": "The game uses a longer version of the script, <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Get-BuildVersion\">Get-BuildVersion</a>. It can read the version from a Godot, .NET or Python project file. It also makes the single growing number that Android needs, so version 1.5.1 becomes 1050001.",
+  "t": "गेम स्क्रिप्ट का एक लंबा रूप इस्तेमाल करता है, <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Get-BuildVersion\">Get-BuildVersion</a>। वह वर्शन को Godot, .NET या Python की प्रोजेक्ट फ़ाइल से पढ़ सकता है। वह बढ़ने वाला वह अकेला नंबर भी बनाता है जो Android को चाहिए, इसलिए वर्शन 1.5.1 से 1050001 बनता है।"
+ },
+ "0c5b1a0e9d4e": {
+  "en": "Save this as <code>tools/version.sh</code>:",
+  "t": "इसे <code>tools/version.sh</code> नाम से सहेजें:"
+ },
+ "1e3cd02808d6": {
+  "en": "Step 5: Never commit the full number",
+  "t": "चरण 5: पूरा नंबर कभी कमिट न करें"
+ },
+ "2972cb57ad0a": {
+  "en": "Pull request 2 merged (two commits)",
+  "t": "पुल रिक्वेस्ट 2 मर्ज हुई (दो कमिट)"
+ },
+ "394dd58ab0b9": {
+  "en": "This article shows how to stop writing the last number at all, and let the build work it out.",
+  "t": "यह लेख दिखाता है कि आखिरी नंबर लिखना पूरी तरह कैसे बंद करें, और उसे बिल्ड पर कैसे छोड़ें।"
+ },
+ "40b6272a14cd": {
+  "en": "<strong>Option B: The build’s run number.</strong> GitHub gives each run of a workflow a number that grows by one, called <a href=\"https://docs.github.com/en/actions/reference/workflows-and-actions/variables\"><code>GITHUB_RUN_NUMBER</code></a>. It takes one line to use. Failed runs count too, so there are gaps, and you can’t work out the version on your own computer.",
+  "t": "<strong>विकल्प B: बिल्ड का रन नंबर।</strong> GitHub वर्कफ़्लो के हर रन को एक नंबर देता है जो एक-एक करके बढ़ता है, जिसे <a href=\"https://docs.github.com/en/actions/reference/workflows-and-actions/variables\"><code>GITHUB_RUN_NUMBER</code></a> कहते हैं। इसे इस्तेमाल करने में एक पंक्ति लगती है। नाकाम रन भी गिने जाते हैं, इसलिए बीच में नंबर छूटते हैं, और आप अपने कंप्यूटर पर वर्शन नहीं निकाल सकते।"
+ },
+ "53caad9da4c8": {
+  "en": "<strong>It can change if history changes.</strong> Rewriting the main branch changes the count. Never do that after you publish a version.",
+  "t": "<strong>इतिहास बदले तो यह भी बदल सकता है।</strong> मुख्य ब्रांच को दोबारा लिखने से गिनती बदल जाती है। कोई वर्शन प्रकाशित करने के बाद ऐसा कभी न करें।"
+ },
+ "57d5f4a65e20": {
+  "en": "Your main branch already has a number that goes up by one with each merged pull request, which is the count of its commits. You only have to decide where to start counting.",
+  "t": "आपकी मुख्य ब्रांच के पास पहले से एक नंबर है जो हर मर्ज हुई पुल रिक्वेस्ट के साथ एक बढ़ता है: उसके कमिट की गिनती। आपको बस यह तय करना है कि गिनना कहाँ से शुरू करें।"
+ },
+ "679a8272b2ff": {
+  "en": "Option C: Count the merges",
+  "t": "विकल्प C: मर्ज गिनें"
+ },
+ "692a7b062168": {
+  "en": "Later steps can read <code>$VERSION</code>. For a .NET project, that is <code>dotnet publish -p:Version=$VERSION</code>. If you forget <code>fetch-depth</code>, the script stops and says so, because a wrong version is worse than a failed build.",
+  "t": "बाद के चरण <code>$VERSION</code> पढ़ सकते हैं। .NET प्रोजेक्ट के लिए वह <code>dotnet publish -p:Version=$VERSION</code> है। अगर आप <code>fetch-depth</code> भूल जाएँ, तो स्क्रिप्ट रुककर यह बता देती है, क्योंकि गलत वर्शन नाकाम बिल्ड से बुरा है।"
+ },
+ "6e216c8005a9": {
+  "en": "Pull request 1 merged (two commits)",
+  "t": "पुल रिक्वेस्ट 1 मर्ज हुई (दो कमिट)"
+ },
+ "70f59d2deb14": {
+  "en": "<strong>Mark test builds.</strong> Add <code>-pr</code> to the end when the build runs for a pull request, so nobody mistakes it for a release.",
+  "t": "<strong>टेस्ट बिल्ड पर निशान लगाएँ।</strong> जब बिल्ड पुल रिक्वेस्ट के लिए चले, तो अंत में <code>-pr</code> जोड़ें, ताकि कोई उसे रिलीज़ न समझ ले।"
+ },
+ "73916fe2da9b": {
+  "en": "No pull request touched the third number, so none of them can conflict over it.",
+  "t": "किसी पुल रिक्वेस्ट ने तीसरे नंबर को नहीं छुआ, इसलिए उनमें से कोई उस पर टकरा नहीं सकती।"
+ },
+ "74e9d38b49d0": {
+  "en": "My fishing game has used this since the start of December. On December 21 it was at version 0.4.248, and nobody had typed the 248.",
+  "t": "मेरा मछली पकड़ने वाला गेम दिसंबर की शुरुआत से इसका इस्तेमाल कर रहा है। 21 दिसंबर को वह वर्शन 0.4.248 पर था, और 248 किसी ने टाइप नहीं किया था।"
+ },
+ "7661e6591fd9": {
+  "en": "What happened",
+  "t": "क्या हुआ"
+ },
+ "7938636247ec": {
+  "en": "<strong>Tag what you release.</strong> The build can add a Git tag with the version when it publishes.",
+  "t": "<strong>जो रिलीज़ करें उस पर टैग लगाएँ।</strong> प्रकाशित करते समय बिल्ड वर्शन वाला Git टैग जोड़ सकता है।"
+ },
+ "7cd3d28b8b5c": {
+  "en": "Pull request 4 merged",
+  "t": "पुल रिक्वेस्ट 4 मर्ज हुई"
+ },
+ "823b22c87615": {
+  "en": "The rule is short. A person writes the first two numbers, such as <code>1.4</code>. The third number is how many merges came after that line last changed.",
+  "t": "नियम छोटा है। पहले दो नंबर एक इंसान लिखता है, जैसे <code>1.4</code>। तीसरा नंबर यह है कि उस पंक्ति के आखिरी बार बदलने के बाद कितने मर्ज आए।"
+ },
+ "98c8b009a62b": {
+  "en": "Step 3: Watch it count",
+  "t": "चरण 3: इसे गिनते हुए देखें"
+ },
+ "9ae7bea7337c": {
+  "en": "When Every Pull Request Wants the Next Version Number: Letting the Build Count · Blog",
+  "t": "जब हर पुल रिक्वेस्ट को अगला वर्शन नंबर चाहिए: गिनती बिल्ड पर छोड़ना · ब्लॉग"
+ },
+ "a294415312ac": {
+  "en": "How it works in a real project",
+  "t": "असली प्रोजेक्ट में यह कैसे चलता है"
+ },
+ "a6ba1e8bf592": {
+  "en": "Step 2: Let Git count the rest",
+  "t": "चरण 2: बाकी Git को गिनने दें"
+ },
+ "a7c219577ae9": {
+  "en": "In a test repository with four merged pull requests, it printed this after each step:",
+  "t": "चार मर्ज हुई पुल रिक्वेस्ट वाली एक टेस्ट रिपॉज़िटरी में इसने हर कदम के बाद यह छापा:"
+ },
+ "a88eaf0ca134": {
+  "en": "<strong>Show the version in the app.</strong> When someone reports a problem, the number leads you to the exact merge.",
+  "t": "<strong>वर्शन ऐप में दिखाएँ।</strong> जब कोई समस्या बताए, तो नंबर आपको ठीक उसी मर्ज तक ले जाता है।"
+ },
+ "b1ec854b65b5": {
+  "en": "Pull request 3 merged, and it sets <code>VERSION</code> to 1.5",
+  "t": "पुल रिक्वेस्ट 3 मर्ज हुई, और उसने <code>VERSION</code> को 1.5 किया"
+ },
+ "bbd80cf7e2de": {
+  "en": "Build",
+  "t": "बिल्ड"
+ },
+ "bcc5a71727ca": {
+  "en": "Step 4: Use it in the build",
+  "t": "चरण 4: इसे बिल्ड में इस्तेमाल करें"
+ },
+ "ca3f5084ba03": {
+  "en": "The build writes the full version into the app, and that change stays in the build. If someone commits <code>1.4.3</code> to the file, the script stops with this message:",
+  "t": "बिल्ड पूरा वर्शन ऐप में लिखता है, और वह बदलाव बिल्ड में ही रहता है। अगर कोई फ़ाइल में <code>1.4.3</code> कमिट कर दे, तो स्क्रिप्ट इस संदेश के साथ रुक जाती है:"
+ },
+ "d19fbd09d565": {
+  "en": "Change it when a release means something to your users. That is a decision, so a person makes it, in a pull request like any other.",
+  "t": "इसे तब बदलें जब कोई रिलीज़ आपके यूज़र के लिए कुछ मायने रखे। यह एक फ़ैसला है, इसलिए इसे इंसान लेता है, किसी भी दूसरी जैसी पुल रिक्वेस्ट में।"
+ },
+ "d35f857c3742": {
+  "en": "GitHub downloads only the latest commit by default, and then there is nothing to count. Ask for the full history:",
+  "t": "GitHub डिफ़ॉल्ट रूप से सिर्फ़ सबसे नया कमिट डाउनलोड करता है, और तब गिनने को कुछ नहीं होता। पूरा इतिहास माँगें:"
+ },
+ "e3f6f42d5afe": {
+  "en": "Most version numbers are typed by a person who is only adding one to the last. Git already knows that number. Keep the part that is a decision, and let the build do the arithmetic.",
+  "t": "ज़्यादातर वर्शन नंबर ऐसा इंसान टाइप करता है जो बस पिछले में एक जोड़ रहा होता है। वह नंबर Git पहले से जानता है। जो हिस्सा फ़ैसला है उसे अपने पास रखें, और हिसाब बिल्ड को करने दें।"
+ },
+ "e494f175fadf": {
+  "en": "<strong>It needs a clean main branch.</strong> Merge with merge commits or squash merges. If you push ten small commits straight to main, they count as ten.",
+  "t": "<strong>इसे साफ़ मुख्य ब्रांच चाहिए।</strong> मर्ज कमिट या स्क्वॉश मर्ज से मर्ज करें। अगर आप दस छोटे कमिट सीधे main पर पुश करते हैं, तो वे दस गिने जाते हैं।"
+ },
+ "e9f114211554": {
+  "en": "Step 1: Write the first two numbers",
+  "t": "चरण 1: पहले दो नंबर लिखें"
+ },
+ "eb70d2bebb29": {
+  "en": "<strong>It says nothing about what changed.</strong> Version 1.4.7 may be a spelling fix or a new screen. If other developers rely on your version numbers to know what is safe to update, use Option A.",
+  "t": "<strong>यह नहीं बताता कि क्या बदला।</strong> वर्शन 1.4.7 वर्तनी का सुधार भी हो सकता है और नई स्क्रीन भी। अगर दूसरे डेवलपर यह जानने के लिए आपके वर्शन नंबरों पर निर्भर हैं कि क्या अपडेट करना सुरक्षित है, तो विकल्प A इस्तेमाल करें।"
+ },
+ "eb7baf442ab2": {
+  "en": "Write the first two numbers by hand and let Git work out the third.",
+  "t": "पहले दो नंबर हाथ से लिखें और तीसरा Git को निकालने दें।"
+ },
+ "ec5bfd02f13b": {
+  "en": "<strong>Option A: A release tool.</strong> Tools such as <a href=\"https://github.com/semantic-release/semantic-release\">semantic-release</a> read your commit messages and decide whether the next version is a fix, a feature or a breaking change. They also write release notes. This is a good choice for a library that other people depend on. In return, everyone has to write commit messages in a fixed format, and that includes your AI agents.",
+  "t": "<strong>विकल्प A: रिलीज़ टूल।</strong> <a href=\"https://github.com/semantic-release/semantic-release\">semantic-release</a> जैसे टूल आपके कमिट संदेश पढ़ते हैं और तय करते हैं कि अगला वर्शन सुधार है, फ़ीचर है या तोड़ने वाला बदलाव। वे रिलीज़ नोट भी लिखते हैं। जिस लाइब्रेरी पर दूसरे लोग निर्भर हैं, उसके लिए यह अच्छा चुनाव है। बदले में सबको कमिट संदेश एक तय फ़ॉर्मैट में लिखने पड़ते हैं, और इसमें आपके AI एजेंट भी शामिल हैं।"
+ },
+ "eccef3307ce4": {
+  "en": "Version numbers are one of several lines that agents fight over. I wrote about the others in <a href=\"../build-a-merge-friendly-repo-for-ai-agents/\">building a merge-friendly repo for AI agents</a>. If you want help setting this up for your team, <a href=\"https://www.wizarddeosolutions.com/\">get in touch</a>.",
+  "t": "वर्शन नंबर उन कई पंक्तियों में से एक हैं जिन पर एजेंट आपस में लड़ते हैं। बाकी के बारे में मैंने <a href=\"../build-a-merge-friendly-repo-for-ai-agents/\">AI एजेंटों के लिए मर्ज के अनुकूल रिपॉज़िटरी बनाने</a> पर लिखे लेख में बताया है। अगर अपनी टीम के लिए इसे सेट अप करने में मदद चाहिए, तो <a href=\"https://www.wizarddeosolutions.com/\">संपर्क करें</a>।"
+ },
+ "ee0973a82744": {
+  "en": "Two pull requests are open. Both change the version from 1.4.2 to 1.4.3, because both are the next release. You merge the first one, and the second one now has a conflict on a line that has nothing to do with its work. With AI agents opening several pull requests a day, this stops being a small annoyance.",
+  "t": "दो पुल रिक्वेस्ट खुली हैं। दोनों वर्शन को 1.4.2 से 1.4.3 करती हैं, क्योंकि दोनों ही अगली रिलीज़ हैं। आप पहली को मर्ज करते हैं, और दूसरी में अब ऐसी पंक्ति पर कॉन्फ़्लिक्ट है जिसका उसके काम से कोई लेना-देना नहीं। जब AI एजेंट दिन में कई पुल रिक्वेस्ट खोलते हैं, तो यह छोटी झुँझलाहट नहीं रह जाती।"
+ },
+ "ee6885dff891": {
+  "en": "Create a file called <code>VERSION</code> in your repository with one line in it:",
+  "t": "अपनी रिपॉज़िटरी में <code>VERSION</code> नाम की फ़ाइल बनाएँ जिसमें एक ही पंक्ति हो:"
+ },
+ "fb0a975b97ad": {
+  "en": "The important part is <code>--first-parent</code>. It tells Git to follow the main branch only, so a pull request counts as one, however many commits it has inside.",
+  "t": "अहम हिस्सा <code>--first-parent</code> है। यह Git से सिर्फ़ मुख्य ब्रांच पर चलने को कहता है, इसलिए एक पुल रिक्वेस्ट एक ही गिनी जाती है, उसके अंदर चाहे जितने कमिट हों।"
+ }
+}

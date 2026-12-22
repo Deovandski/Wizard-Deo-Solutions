@@ -1,0 +1,134 @@
+{
+ "0f167bd47935": {
+  "en": "Step 1: Write the worker",
+  "t": "Bước 1: Viết worker"
+ },
+ "144f938e55b5": {
+  "en": "With the worker from Step 1:",
+  "t": "Với worker ở Bước 1:"
+ },
+ "16ccbfbc7b43": {
+  "en": "When Your Website Shows Yesterday's Version: Building a Deploy Rehearsal · Blog",
+  "t": "Khi trang web của bạn hiển thị phiên bản hôm qua: Xây dựng buổi diễn tập triển khai · Blog"
+ },
+ "178579391c06": {
+  "en": "<strong>A service worker.</strong> This is the script that lets a website be installed and open without a signal. It sits between the page and the network, and it decides which copy to hand over. If it answers with its saved copy first, a visitor can keep getting an old version for as long as that copy exists.",
+  "t": "<strong>Một service worker.</strong> Đây là script cho phép một trang web được cài đặt và mở ra khi không có sóng. Nó nằm giữa trang và mạng, và quyết định đưa ra bản sao nào. Nếu nó trả lời bằng bản đã lưu trước, một khách truy cập có thể cứ nhận phiên bản cũ chừng nào bản sao đó còn tồn tại."
+ },
+ "1e018cff3c8e": {
+  "en": "<strong>Option A: No service worker.</strong> If nobody needs your site offline, this is the best answer. Old files last as long as the server allows, and no longer.",
+  "t": "<strong>Phương án A: Không có service worker.</strong> Nếu không ai cần trang của bạn khi ngoại tuyến, đây là câu trả lời tốt nhất. Tệp cũ tồn tại đúng thời gian máy chủ cho phép, không hơn."
+ },
+ "23ab1af8b2dc": {
+  "en": "You fixed the price, deployed the site and checked it yourself. An hour later a customer sends a screenshot with the old price. You ask them to refresh. It works for them, and you have learned nothing about the next hundred visitors.",
+  "t": "Bạn đã sửa giá, triển khai trang và tự kiểm tra. Một giờ sau, một khách hàng gửi ảnh chụp màn hình có giá cũ. Bạn bảo họ tải lại trang. Với họ thì được, còn bạn chẳng biết thêm gì về một trăm khách tiếp theo."
+ },
+ "28606cf54a6b": {
+  "en": "There are two places to look.",
+  "t": "Có hai nơi cần tìm."
+ },
+ "37208965d0f0": {
+  "en": "Serve files with a changing name saved copy first, because those can’t be out of date.",
+  "t": "Phục vụ các tệp có tên thay đổi theo kiểu ưu tiên bản đã lưu, vì chúng không thể lỗi thời."
+ },
+ "3d15628155cb": {
+  "en": "Step 3: Run it, then break it",
+  "t": "Bước 3: Chạy nó, rồi phá nó"
+ },
+ "3ebd48b0f61a": {
+  "en": "<strong>Option C: Network first.</strong> The worker asks the network, saves the answer, and uses the saved copy only when there is no signal. Each visit costs a short question to the server.",
+  "t": "<strong>Phương án C: Ưu tiên mạng.</strong> Worker hỏi mạng, lưu câu trả lời, và chỉ dùng bản đã lưu khi không có sóng. Mỗi lượt truy cập tốn một câu hỏi ngắn gửi đến máy chủ."
+ },
+ "5f302c8ffc40": {
+  "en": "This article shows two things: a small offline worker that prefers the new version, and a script that rehearses a deploy in a real browser, so you know what a returning visitor sees.",
+  "t": "Bài viết này giới thiệu hai thứ: một worker ngoại tuyến nhỏ ưu tiên phiên bản mới, và một script diễn tập việc triển khai trong trình duyệt thật, để bạn biết khách quay lại thấy gì."
+ },
+ "60a9a2ddbc64": {
+  "en": "The page of the example shows <code>Build 1</code>, and its script marks the page with a <code>1</code>. The rehearsal copies the site, serves it like GitHub Pages does, visits it, changes both files and visits again. Save it as <code>tools/check-deploy.mjs</code>:",
+  "t": "Trang trong ví dụ hiển thị <code>Build 1</code>, và script của nó đánh dấu trang bằng số <code>1</code>. Buổi diễn tập sao chép trang, phục vụ nó giống như GitHub Pages, ghé thăm nó, thay đổi cả hai tệp rồi ghé thăm lần nữa. Lưu nó với tên <code>tools/check-deploy.mjs</code>:"
+ },
+ "6a04a12f48fe": {
+  "en": "The part that is easy to miss is <code>cache: 'no-cache'</code>. It doesn’t mean “don’t save”. It means “ask the server whether my copy is still good”. Without it, <code>fetch</code> may be answered by the browser’s own ten-minute copy, and your network first worker hands out an old file with full confidence.",
+  "t": "Phần dễ bỏ sót là <code>cache: 'no-cache'</code>. Nó không có nghĩa là “đừng lưu”. Nó có nghĩa là “hãy hỏi máy chủ xem bản sao của tôi còn dùng được không”. Nếu không có nó, <code>fetch</code> có thể được trả lời bằng bản sao mười phút của chính trình duyệt, và worker ưu tiên mạng của bạn sẽ đưa ra một tệp cũ với đầy vẻ tự tin."
+ },
+ "6c4f19089012": {
+  "en": "A worker that answers with its saved copy first failed the same two checks. The script ends with an error in both cases, so your CI can stop the deploy.",
+  "t": "Một worker trả lời bằng bản đã lưu trước cũng thất bại ở đúng hai phép kiểm tra đó. Trong cả hai trường hợp, script kết thúc với lỗi, nên CI của bạn có thể dừng việc triển khai."
+ },
+ "72a1d1f0da32": {
+  "en": "Prove that returning visitors get the new version, before they tell you that they don't.",
+  "t": "Chứng minh rằng khách quay lại nhận được phiên bản mới, trước khi họ báo với bạn là không phải vậy."
+ },
+ "8109fb061bfb": {
+  "en": "An AI assistant that is asked to “make it load faster” may well suggest saved copies first. My fishing game’s <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/blob/main/CLAUDE.md\">rules file</a> has a section for this, “Fresh after every deploy”. It says that a file may be served saved copy first only if its name changes with every build, and that the rehearsal must run after anyone touches the worker.",
+  "t": "Một trợ lý AI được nhờ “làm cho nó tải nhanh hơn” rất có thể sẽ gợi ý ưu tiên bản đã lưu. <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/blob/main/CLAUDE.md\">Tệp quy tắc</a> của trò chơi câu cá của tôi có một mục cho việc này, “Mới sau mỗi lần triển khai”. Nó nói rằng một tệp chỉ được phục vụ theo kiểu ưu tiên bản đã lưu nếu tên của nó thay đổi ở mỗi lần build, và rằng phải chạy buổi diễn tập sau khi có ai đụng đến worker."
+ },
+ "89da31f460f0": {
+  "en": "<strong>The browser’s own copy.</strong> A server tells the browser how long it may keep each file. GitHub Pages, for example, says ten minutes. During that time, the browser may not even ask.",
+  "t": "<strong>Bản sao của chính trình duyệt.</strong> Máy chủ cho trình duyệt biết nó được giữ mỗi tệp trong bao lâu. Chẳng hạn, GitHub Pages nói mười phút. Trong thời gian đó, trình duyệt có thể thậm chí không hỏi lại."
+ },
+ "a4c678c92c18": {
+  "en": "A check that has never failed proves little, so break the worker on purpose. In a test, taking out <code>{ cache: 'no-cache' }</code> gave this:",
+  "t": "Một phép kiểm tra chưa từng thất bại chẳng chứng minh được bao nhiêu, nên hãy cố tình phá worker. Trong một lần thử, việc bỏ <code>{ cache: 'no-cache' }</code> đã cho ra kết quả này:"
+ },
+ "a5ea0d90b31a": {
+  "en": "This is <code>site/sw.js</code> for a small example site with a page and a script:",
+  "t": "Đây là <code>site/sw.js</code> cho một trang ví dụ nhỏ có một trang và một script:"
+ },
+ "aafac2b2dd59": {
+  "en": "If your visitors keep seeing old versions and nobody can say why, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can find out where they come from.",
+  "t": "Nếu khách truy cập của bạn cứ thấy phiên bản cũ và không ai nói được vì sao, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> có thể tìm ra chúng đến từ đâu."
+ },
+ "afaeaaf1fe2e": {
+  "en": "For a Godot game, <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Test-GodotWebDeploy\">Test-GodotWebDeploy</a> does this rehearsal for the exported game.",
+  "t": "Với một trò chơi Godot, <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Test-GodotWebDeploy\">Test-GodotWebDeploy</a> thực hiện buổi diễn tập này cho trò chơi đã xuất."
+ },
+ "b2bb07405854": {
+  "en": "<strong>A slow connection waits.</strong> This worker has no time limit. My own sites give up after four seconds and show the saved copy.",
+  "t": "<strong>Kết nối chậm thì phải chờ.</strong> Worker này không có giới hạn thời gian. Các trang của tôi bỏ cuộc sau bốn giây và hiển thị bản đã lưu."
+ },
+ "bb3c4dcf9faa": {
+  "en": "Add the four-second limit, and then a check that a very slow server still opens the page.",
+  "t": "Thêm giới hạn bốn giây, rồi thêm một phép kiểm tra rằng một máy chủ rất chậm vẫn mở được trang."
+ },
+ "be4a4d80bcdc": {
+  "en": "<strong>It doesn’t check your host’s own cache.</strong> A content network in front of your site can hold an old copy too.",
+  "t": "<strong>Nó không kiểm tra bộ nhớ đệm của nhà cung cấp hosting.</strong> Một mạng phân phối nội dung đứng trước trang của bạn cũng có thể giữ bản cũ."
+ },
+ "cb26f914f9e0": {
+  "en": "<strong>It can’t help visitors who already have a bad worker.</strong> They need at least one more visit before the new worker takes over.",
+  "t": "<strong>Nó không giúp được những khách đã có sẵn một worker xấu.</strong> Họ cần ít nhất một lượt truy cập nữa trước khi worker mới tiếp quản."
+ },
+ "da2c7b3987cd": {
+  "en": "<strong>Option B: Saved copy first.</strong> It is fast, and it is the usual advice for files whose name changes with every build, such as <code>app.3f9a1c.js</code>. For pages and for files that keep their name, it serves yesterday’s version.",
+  "t": "<strong>Phương án B: Ưu tiên bản đã lưu.</strong> Cách này nhanh, và là lời khuyên thường gặp cho các tệp có tên thay đổi ở mỗi lần build, chẳng hạn <code>app.3f9a1c.js</code>. Với các trang và các tệp giữ nguyên tên, nó phục vụ phiên bản hôm qua."
+ },
+ "e0ab8d18a5d7": {
+  "en": "Where the old version comes from",
+  "t": "Phiên bản cũ đến từ đâu"
+ },
+ "e4e6df2cbaff": {
+  "en": "“Try refreshing” is a support answer, and it reaches only the people who complain. A rehearsal takes seconds, and it asks the question that matters: what does someone see who was here yesterday?",
+  "t": "“Thử tải lại trang xem” là một câu trả lời hỗ trợ, và nó chỉ đến được với những người phàn nàn. Một buổi diễn tập mất vài giây, và đặt đúng câu hỏi quan trọng: người đã ở đây hôm qua sẽ thấy gì?"
+ },
+ "e8051eaf6169": {
+  "en": "Step 4: Write the rule down",
+  "t": "Bước 4: Viết quy tắc ra"
+ },
+ "eaecf8acf569": {
+  "en": "I use Option C for pages and for every file that keeps its name.",
+  "t": "Tôi dùng Phương án C cho các trang và cho mọi tệp giữ nguyên tên."
+ },
+ "edf8b25933b2": {
+  "en": "<strong>It tests one browser.</strong> Playwright can also run Firefox and WebKit, and it is worth trying the ones your visitors use.",
+  "t": "<strong>Nó chỉ kiểm tra một trình duyệt.</strong> Playwright cũng chạy được Firefox và WebKit, và rất đáng thử những trình duyệt mà khách của bạn dùng."
+ },
+ "f6cab8a5738e": {
+  "en": "It needs <a href=\"https://playwright.dev/\">Playwright</a>: <code>npm install --save-dev playwright</code>, then <code>npx playwright install chromium</code>. For your own site, change the two <code>deploy</code> lines and what <code>visit</code> reads from the page.",
+  "t": "Nó cần <a href=\"https://playwright.dev/\">Playwright</a>: <code>npm install --save-dev playwright</code>, rồi <code>npx playwright install chromium</code>. Với trang của bạn, hãy thay hai dòng <code>deploy</code> và những gì <code>visit</code> đọc từ trang."
+ },
+ "f7f953101067": {
+  "en": "Step 2: Rehearse a deploy",
+  "t": "Bước 2: Diễn tập một lần triển khai"
+ }
+}

@@ -1,0 +1,162 @@
+{
+ "0048faff2509": {
+  "en": "Even with all of this, <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/636\">a full review</a> on December 12 led to changes in 41 files, and all the tests had passed before it. Claude did the reading, and I decided what to fix. These questions work on any app:",
+  "t": "Bahkan dengan semua ini, <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/636\">tinjauan penuh</a> pada 12 Desember menghasilkan perubahan di 41 file, padahal semua pengujian sudah lulus sebelumnya. Claude yang membaca, dan saya yang memutuskan apa yang diperbaiki. Pertanyaan-pertanyaan ini cocok untuk aplikasi apa pun:"
+ },
+ "01c685277170": {
+  "en": "Step 5: Lock what is finished",
+  "t": "Langkah 5: Kunci apa yang sudah selesai"
+ },
+ "04f2d186bc21": {
+  "en": "The AI has read about games. I have played them for thousands of hours, and that is where the specs come from. When I <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/45\">asked for fishing rods</a>, I set out why they exist: not every rod can land every fish, better rods lower the difficulty, and gear takes up space in the backpack. The project also <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/blob/main/docs/white-paper/12-inspired-by.md\">credits its sources</a>, such as DREDGE and Stardew Valley, with what was taken from each.",
+  "t": "AI sudah membaca tentang gim. Saya sudah memainkannya ribuan jam, dan dari situlah spesifikasinya berasal. Ketika saya <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/45\">meminta joran</a>, saya menjelaskan alasan keberadaannya: tidak semua joran bisa mendaratkan semua ikan, joran yang lebih baik menurunkan tingkat kesulitan, dan perlengkapan memakan tempat di ransel. Proyek ini juga <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/blob/main/docs/white-paper/12-inspired-by.md\">mencantumkan sumbernya</a>, seperti DREDGE dan Stardew Valley, dengan apa yang diambil dari masing-masing."
+ },
+ "1050dcd80805": {
+  "en": "This article shows how I direct AI on Sinoi the Fisherman, an open source fishing game. Claude writes the code, and the project <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/blob/main/AI-DISCLOSURE.md\">says so openly</a>. I am the architect. Each step below links to the public record and gives you something to use on your own app.",
+  "t": "Artikel ini menunjukkan bagaimana saya mengarahkan AI di Sinoi the Fisherman, sebuah gim memancing sumber terbuka. Claude menulis kodenya, dan proyeknya <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/blob/main/AI-DISCLOSURE.md\">menyatakannya secara terbuka</a>. Saya arsiteknya. Setiap langkah di bawah menautkan ke catatan publik dan memberi Anda sesuatu untuk dipakai di aplikasi Anda sendiri."
+ },
+ "13df28043eeb": {
+  "en": "Step 6: Ask the hard questions",
+  "t": "Langkah 6: Ajukan pertanyaan yang sulit"
+ },
+ "1fb6cd34550e": {
+  "en": "The fix for the first one is worth copying. The game uses Godot’s own language, so here is the same idea in Python:",
+  "t": "Perbaikan untuk yang pertama layak ditiru. Gim ini memakai bahasa Godot sendiri, jadi inilah gagasan yang sama dalam Python:"
+ },
+ "2196f3757fec": {
+  "en": "Start yours with a few lines like these:",
+  "t": "Mulailah aturan Anda dengan beberapa baris seperti ini:"
+ },
+ "25260ebac2aa": {
+  "en": "The “why” matters most. It stops the AI from proposing the same thing next month.",
+  "t": "“Alasannya” yang paling penting. Itulah yang mencegah AI mengusulkan hal yang sama bulan depan."
+ },
+ "2b2f5de2966a": {
+  "en": "AI wrote the code for my game. Here is the human work around it, with links so you can check.",
+  "t": "AI menulis kode untuk gim saya. Inilah pekerjaan manusia di sekelilingnya, dengan tautan supaya Anda bisa memeriksanya."
+ },
+ "36b56e2addde": {
+  "en": "<strong>What are the tests hiding?</strong> A test could log an error and still pass.",
+  "t": "<strong>Apa yang disembunyikan pengujian?</strong> Sebuah pengujian bisa mencatat galat dan tetap lulus."
+ },
+ "47438489db6a": {
+  "en": "<strong>What does it accept without checking?</strong> An imported file was read before anyone looked at its size.",
+  "t": "<strong>Apa yang diterimanya tanpa diperiksa?</strong> File yang diimpor dibaca sebelum ada yang melihat ukurannya."
+ },
+ "5cd6c25708bc": {
+  "en": "<strong>Option A: Prompt and accept.</strong> You ask, it builds, you click around and ask for the next thing. This is fine for a prototype. Every decision you did not make was made for you, and nobody wrote it down.",
+  "t": "<strong>Opsi A: Prompt dan terima.</strong> Anda meminta, AI membangun, Anda mengeklik ke sana kemari dan meminta hal berikutnya. Ini tidak masalah untuk prototipe. Setiap keputusan yang tidak Anda buat telah dibuatkan untuk Anda, dan tidak ada yang mencatatnya."
+ },
+ "5e113c596b0b": {
+  "en": "Tests can tell you that a mini-game works. They can’t tell you that it is boring. On December 3 I played the new ones and sent back <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/177\">one round of changes</a>, then <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/180\">another twelve</a> that evening. Five were removed after playtests. One of them was “<a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/383\">more frustrating than fun</a>”.",
+  "t": "Pengujian bisa memberi tahu Anda bahwa sebuah gim mini berfungsi. Pengujian tidak bisa memberi tahu Anda bahwa gim itu membosankan. Pada 3 Desember saya memainkan gim-gim mini yang baru dan mengirim kembali <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/177\">satu putaran perubahan</a>, lalu <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/180\">dua belas lagi</a> malam itu. Lima dihapus setelah uji main. Salah satunya “<a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/383\">lebih membuat frustrasi daripada menyenangkan</a>”."
+ },
+ "5f9d113a85b8": {
+  "en": "The usual ways to build with AI",
+  "t": "Cara yang lazim untuk membangun dengan AI"
+ },
+ "60d9c62624b3": {
+  "en": "<strong>Option B: Read every line yourself.</strong> This is the careful answer, and for payments or personal data you should do it. For a whole app it is slow, and it still won’t tell you that a feature should not exist.",
+  "t": "<strong>Opsi B: Baca sendiri setiap barisnya.</strong> Ini jawaban yang hati-hati, dan untuk pembayaran atau data pribadi Anda harus melakukannya. Untuk aplikasi utuh, ini lambat, dan tetap tidak akan memberi tahu Anda bahwa sebuah fitur seharusnya tidak ada."
+ },
+ "62597d8bb270": {
+  "en": "<strong>What happens if it stops halfway?</strong> The game could lose a player’s progress if the phone closed it during a save.",
+  "t": "<strong>Apa yang terjadi kalau prosesnya berhenti di tengah jalan?</strong> Gim bisa kehilangan kemajuan pemain kalau ponsel menutupnya saat sedang menyimpan."
+ },
+ "78cf61cbae37": {
+  "en": "It writes to a temporary file, keeps the last good copy, and only then swaps them. When you load the file, fall back to the <code>.bak</code> copy if the main one is missing or damaged.",
+  "t": "Kode ini menulis ke file sementara, menyimpan salinan bagus yang terakhir, dan baru kemudian menukarnya. Saat memuat filenya, kembalilah ke salinan <code>.bak</code> kalau yang utama hilang atau rusak."
+ },
+ "8857116f0d04": {
+  "en": "The AI starts every task by reading <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/blob/main/CLAUDE.md\">the project’s rules</a>. They hold decisions that a prompt never covers. Anything shown in two places comes from one source. Every change to the save file raises its version and updates its document. A new game replays the same weather and prices on the same days, which I chose for the idea of “redoing the past”.",
+  "t": "AI memulai setiap tugas dengan membaca <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/blob/main/CLAUDE.md\">aturan proyek</a>. Isinya keputusan yang tidak pernah tercakup oleh prompt. Apa pun yang ditampilkan di dua tempat berasal dari satu sumber. Setiap perubahan pada file simpanan menaikkan versinya dan memperbarui dokumennya. Permainan baru mengulang cuaca dan harga yang sama pada hari yang sama, yang saya pilih demi gagasan “mengulang masa lalu”."
+ },
+ "8eb76b307a5d": {
+  "en": "Step 3: Record every decision, including the no",
+  "t": "Langkah 3: Catat setiap keputusan, termasuk yang “tidak”"
+ },
+ "8eca70e191b4": {
+  "en": "Option C: Direct it like an architect",
+  "t": "Opsi C: Arahkan seperti seorang arsitek"
+ },
+ "94f309bd766e": {
+  "en": "A table is enough to start:",
+  "t": "Sebuah tabel sudah cukup untuk memulai:"
+ },
+ "9ea03585cecb": {
+  "en": "Step 2: Write what you know into the spec",
+  "t": "Langkah 2: Tulis apa yang Anda ketahui ke dalam spesifikasi"
+ },
+ "aa33268583b9": {
+  "en": "Someone shows you an app and says AI wrote it. You expect a nice demo that falls apart in a month, and you are often right. The code came quickly, but nobody decided how the parts fit together, what to leave out, or what happens when something fails.",
+  "t": "Seseorang menunjukkan sebuah aplikasi kepada Anda dan berkata AI yang menulisnya. Anda menduga itu demo yang bagus yang akan berantakan dalam sebulan, dan Anda sering kali benar. Kodenya jadi dengan cepat, tetapi tidak ada yang memutuskan bagaimana bagian-bagiannya saling cocok, apa yang harus ditinggalkan, atau apa yang terjadi saat sesuatu gagal."
+ },
+ "ad1b712d8da4": {
+  "en": "<strong>What does the build install?</strong> Packages were not checked against a known fingerprint.",
+  "t": "<strong>Apa yang diinstal build?</strong> Paket tidak dicocokkan dengan sidik jari yang sudah diketahui."
+ },
+ "ad523ecdd472": {
+  "en": "<strong>Add a test for each fix.</strong> The next change from the AI can bring the bug back.",
+  "t": "<strong>Tambahkan pengujian untuk setiap perbaikan.</strong> Perubahan berikutnya dari AI bisa memunculkan bug itu kembali."
+ },
+ "b3828a4a3a7f": {
+  "en": "When Vibe Coding Isn't Enough: Building an App with AI Under a Real Architecture · Blog",
+  "t": "Saat Vibe Coding Tidak Cukup: Membangun Aplikasi dengan AI di Bawah Arsitektur Sungguhan · Blog"
+ },
+ "bca64d09b040": {
+  "en": "<strong>Turn rules into checks.</strong> A rule in a document can be missed. A failed build can’t.",
+  "t": "<strong>Ubah aturan menjadi pemeriksaan.</strong> Aturan di dalam dokumen bisa terlewat. Build yang gagal tidak bisa."
+ },
+ "bf940d5809fa": {
+  "en": "In a business app, this is the part only you can write: the exception your best customer gets, or the report nobody reads.",
+  "t": "Dalam aplikasi bisnis, inilah bagian yang hanya bisa Anda tulis: pengecualian yang didapat pelanggan terbaik Anda, atau laporan yang tidak dibaca siapa pun."
+ },
+ "c42a731a16cc": {
+  "en": "Step 1: Set the rules before the code",
+  "t": "Langkah 1: Tetapkan aturan sebelum kode"
+ },
+ "cb52334b4116": {
+  "en": "Step 4: Use it yourself, then cut",
+  "t": "Langkah 4: Pakai sendiri, lalu pangkas"
+ },
+ "cf4fda82970d": {
+  "en": "AI is the tool, not the creator. It wrote the code for this game, and it also proposed features I didn’t want and wrote bugs its own tests missed. What makes the difference is a person who knows the subject, makes the decisions, writes them down and uses the result.",
+  "t": "AI adalah alatnya, bukan penciptanya. AI menulis kode untuk gim ini, dan juga mengusulkan fitur yang tidak saya inginkan serta menulis bug yang terlewat oleh pengujiannya sendiri. Yang membuat perbedaan adalah orang yang memahami bidangnya, membuat keputusan, menuliskannya, dan memakai hasilnya."
+ },
+ "d23b0f68052b": {
+  "en": "Playing on a real phone also found what a fast computer hides. One mini-game ran at <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/584\">14 frames per second</a>. It was drawing hundreds of separate shapes in every frame, and now it draws them in about ten batches.",
+  "t": "Bermain di ponsel sungguhan juga menemukan apa yang disembunyikan komputer cepat. Satu gim mini berjalan pada <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/584\">14 frame per detik</a>. Gim itu menggambar ratusan bentuk terpisah di setiap frame, dan sekarang menggambarnya dalam sekitar sepuluh kelompok."
+ },
+ "d254500220e8": {
+  "en": "When Vibe Coding Isn't Enough: Building an App with AI Under a Real Architecture",
+  "t": "Saat Vibe Coding Tidak Cukup: Membangun Aplikasi dengan AI di Bawah Arsitektur Sungguhan"
+ },
+ "dee87a5cf19c": {
+  "en": "An AI that is fixing one thing can quietly change another. When a mini-game is ready, I mark it green, and the project stores a fingerprint of its code. The build fails if that code changes. <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/409\">The rule I gave</a> was “when a game is green, ask me before making changes on that minigame code.”",
+  "t": "AI yang sedang memperbaiki satu hal bisa diam-diam mengubah hal lain. Ketika sebuah gim mini sudah siap, saya menandainya hijau, dan proyek menyimpan sidik jari kodenya. Build gagal kalau kode itu berubah. <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/409\">Aturan yang saya berikan</a> adalah “ketika sebuah gim sudah hijau, tanya saya dulu sebelum membuat perubahan pada kode gim mini itu.”"
+ },
+ "e0480c742e68": {
+  "en": "For example, Claude researched what keeps players coming back and proposed mastery stars, grades for each fight and daily leaderboards. <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/732\">I turned them down</a>. My note on the stars says “it is too cliche in games nowadays, and feels forced”.",
+  "t": "Misalnya, Claude meneliti apa yang membuat pemain terus kembali dan mengusulkan bintang penguasaan, nilai untuk setiap pertarungan, dan papan peringkat harian. <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/732\">Saya menolaknya</a>. Catatan saya tentang bintang itu berbunyi “terlalu klise di gim zaman sekarang, dan terasa dipaksakan”."
+ },
+ "e0a72285f863": {
+  "en": "If you have an AI-built app that works but worries you, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can review it and give it the architecture it is missing.",
+  "t": "Kalau Anda punya aplikasi buatan AI yang berfungsi tetapi membuat Anda khawatir, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> dapat meninjaunya dan memberinya arsitektur yang belum dimilikinya."
+ },
+ "e1d11a962ecb": {
+  "en": "AI wrote the code for an open source game. See the architecture, specs, decisions and playtests a person put around it, with links to the public record and steps you can copy.",
+  "t": "AI menulis kode untuk sebuah gim sumber terbuka. Lihat arsitektur, spesifikasi, keputusan, dan uji main yang dibangun manusia di sekelilingnya, dengan tautan ke catatan publik dan langkah yang bisa Anda tiru."
+ },
+ "e2dd72aaecea": {
+  "en": "<strong>What grows forever?</strong> With 10,000 catches, the save file reached 2.3 MB and each save took about 70 milliseconds.",
+  "t": "<strong>Apa yang tumbuh selamanya?</strong> Dengan 10.000 tangkapan, file simpanan mencapai 2,3 MB dan setiap penyimpanan memakan sekitar 70 milidetik."
+ },
+ "faf682e1759c": {
+  "en": "The game keeps <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/tree/main/docs/white-paper/ideas\">a log of ideas</a> with who raised each one, what happened to it and why. On December 21, 2026 it held 1,806 entries. Of those, 872 are credited to me first and 918 to Claude, so the AI does bring ideas. My job is to choose. Of Claude’s ideas, 75 are marked as cut.",
+  "t": "Gim ini menyimpan <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/tree/main/docs/white-paper/ideas\">log ide</a> yang mencatat siapa yang mengajukan masing-masing, apa yang terjadi dengannya, dan alasannya. Pada 21 Desember 2026, isinya 1.806 entri. Dari jumlah itu, 872 dikreditkan pertama-tama kepada saya dan 918 kepada Claude, jadi AI memang membawa ide. Tugas saya adalah memilih. Dari ide-ide Claude, 75 ditandai sebagai dipangkas."
+ },
+ "fb38b8f2df00": {
+  "en": "<strong>Be open about the AI.</strong> A short page on who did what answers the question before anyone asks it.",
+  "t": "<strong>Bersikaplah terbuka tentang AI-nya.</strong> Halaman singkat tentang siapa mengerjakan apa menjawab pertanyaannya sebelum ada yang bertanya."
+ }
+}

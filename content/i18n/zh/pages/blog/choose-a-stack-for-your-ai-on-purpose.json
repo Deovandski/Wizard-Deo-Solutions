@@ -1,0 +1,138 @@
+{
+ "070a88bc3327": {
+  "en": "When the AI Picks Your Stack for You: Choosing Astro and TypeScript on Purpose",
+  "t": "当 AI 替你选了技术栈：有意识地选择 Astro 和 TypeScript"
+ },
+ "0b58a16b453d": {
+  "en": "If an AI has already made these choices for you, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can tell you which ones are fine and which will cost you later.",
+  "t": "如果 AI 已经替你做了这些选择，<a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> 可以告诉你哪些没问题，哪些以后会让你付出代价。"
+ },
+ "1410ff785aaa": {
+  "en": "You ask an AI to build a website. It starts typing, and twenty minutes later you have one. You did not choose the language, the framework or the way it is built. The AI did, and it never mentioned that there was a choice.",
+  "t": "你让 AI 做一个网站。它开始敲代码，二十分钟后你就有了网站。你没有选择语言、框架或构建方式。是 AI 选的，而且它从没提过这里有得选。"
+ },
+ "18fd70a63a41": {
+  "en": "How it happens",
+  "t": "事情是怎么发生的"
+ },
+ "1a044acbdcce": {
+  "en": "This website uses the same template. Every blog post must have a title, a description, a date and a known topic. When I left out the description and used a topic that does not exist, the check stopped with this:",
+  "t": "这个网站用的就是同一个模板。每篇博客文章都必须有标题、描述、日期和一个已知的主题。当我漏掉描述，又用了一个不存在的主题时，检查就停了下来，并显示："
+ },
+ "3558b5238e19": {
+  "en": "<strong>Point your rules file at it.</strong> One line in <code>CLAUDE.md</code>, such as “read this before proposing a different stack”, saves you from the same argument next month.",
+  "t": "<strong>让规则文件指向它。</strong>在 <code>CLAUDE.md</code> 里加一行，比如“提议其他技术栈之前先读这个”，就能让你下个月不必再争论同一件事。"
+ },
+ "4652f7310670": {
+  "en": "<strong>Ask for the case against.</strong> Have the AI argue for the option you rejected. If the argument is good, you have learned something cheaply.",
+  "t": "<strong>要求它提出反对意见。</strong>让 AI 为你否决的方案辩护。如果论据有道理，你就以很低的代价学到了东西。"
+ },
+ "50895db21f20": {
+  "en": "<strong>Try before you commit.</strong> For a large choice, build one real page both ways.",
+  "t": "<strong>先试，再定。</strong>如果是重大的选择，用两种方式各做一个真实的页面。"
+ },
+ "50fd97c8e2c3": {
+  "en": "Two or three are enough. Be specific about who maintains it, how large it may get, and what it may cost each month. If you start with the options, you will end up defending a favourite.",
+  "t": "两三个就够了。要具体写明由谁维护、可能会发展到多大，以及每个月能花多少钱。如果从方案开始，你最后只会为自己偏爱的那个辩护。"
+ },
+ "56a68dd6a5e3": {
+  "en": "Put it in the repository, where your AI will read it:",
+  "t": "把它放进仓库里，让你的 AI 能读到："
+ },
+ "5c2cdb08c4b8": {
+  "en": "With those goals written down, Astro and TypeScript won, and the AI agreed. Someone with other goals could look at the same list and rightly choose plain HTML. One of my older sites is a finished single page, and it stays that way.",
+  "t": "把这两个目标写下来之后，Astro 和 TypeScript 胜出，AI 也表示同意。目标不同的人看着同一份清单，完全有理由选择纯 HTML。我有一个较早的网站就是已经完工的单页，它会一直保持那样。"
+ },
+ "5f783e72c662": {
+  "en": "I asked why it had not used Astro or TypeScript, since my personal site already ran on Astro. That one question changed the project.",
+  "t": "我问它为什么没用 Astro 或 TypeScript，毕竟我的个人网站已经在用 Astro 了。这一个问题改变了整个项目。"
+ },
+ "65ff71514ace": {
+  "en": "Step 3: Write the decision down",
+  "t": "第 3 步：把决定写下来"
+ },
+ "6fbb7729fb0f": {
+  "en": "How one question turned a default into a decision, and how to write yours down.",
+  "t": "一个问题如何把默认值变成了决定，以及如何写下你自己的决定。"
+ },
+ "73d51968c612": {
+  "en": "Pay the most attention to the last column. A colour library is easy to replace. A database is not.",
+  "t": "最后一列最值得留意。颜色库很容易换掉，数据库可不行。"
+ },
+ "76f104350de3": {
+  "en": "<strong>Option B: Plain JavaScript with type checks in comments.</strong> This was the AI’s first recommendation. Your editor catches more mistakes and there is still no build step. The copied header stays.",
+  "t": "<strong>方案 B：纯 JavaScript，在注释里做类型检查。</strong>这是 AI 最初的推荐。编辑器能抓住更多错误，而且仍然没有构建步骤。但复制来复制去的页眉还在。"
+ },
+ "7cf04682e60a": {
+  "en": "When the AI Picks Your Stack for You: Choosing Astro and TypeScript on Purpose · Blog",
+  "t": "当 AI 替你选了技术栈：有意识地选择 Astro 和 TypeScript · 博客"
+ },
+ "8d280fba4135": {
+  "en": "I wanted one template for all my websites. Claude built the first version in plain HTML and JavaScript. It worked. It was also a default, copied from an earlier project of mine, and nobody had chosen it.",
+  "t": "我想要一个适用于我所有网站的模板。Claude 用纯 HTML 和 JavaScript 做了第一个版本。它能用。但它也只是一个默认值，照搬自我之前的一个项目，没有人选择过它。"
+ },
+ "90c2e2675651": {
+  "en": "Before you add features to something an AI built, ask it this:",
+  "t": "在给 AI 做的东西添加功能之前，先这样问它："
+ },
+ "98578bce0050": {
+  "en": "Step 2: Write your goals before the options",
+  "t": "第 2 步：先写目标，再列方案"
+ },
+ "9ce459afe408": {
+  "en": "The last two sections are the ones people skip. “What we gave up” shows that the cost was understood. “When to revisit” tells the next person which change in the facts should reopen the question. Mine lists three, one of which is most of my projects turning out to need logins and live data. You can read <a href=\"https://github.com/Deovandski/Deovandski-repo-template/blob/main/docs/ARCHITECTURE.md\">the whole document</a>.",
+  "t": "人们跳过的是最后两节。“我们放弃了什么”表明代价是清楚的。“何时重新考虑”告诉下一个人，哪些事实变了就应该重新讨论这个问题。我的列了三条，其中一条是：我的大多数项目都变得需要登录和实时数据。你可以阅读<a href=\"https://github.com/Deovandski/Deovandski-repo-template/blob/main/docs/ARCHITECTURE.md\">整份文档</a>。"
+ },
+ "bac331a1e014": {
+  "en": "The list of pros and cons did not settle it. Two goals did, and only I could supply them:",
+  "t": "优缺点清单并没有定下结论。定下结论的是两个目标，而只有我能给出它们："
+ },
+ "bcac4d30fe3b": {
+  "en": "<strong>One template has to fit small and large sites.</strong> A site should be able to grow from one page to a hundred without moving to something else.",
+  "t": "<strong>一个模板要同时适合小网站和大网站。</strong>网站应该能从一个页面长到一百个页面，而不必搬到别的东西上。"
+ },
+ "bef68e3926dc": {
+  "en": "<strong>Option C: Astro and TypeScript.</strong> The header is written once. Pages are files, content is a folder of Markdown, and mistakes are caught before anything goes live. In return you get a build step, more packages to keep up to date, and more structure than a one-page site needs.",
+  "t": "<strong>方案 C：Astro 和 TypeScript。</strong>页眉只写一次。页面是文件，内容是一个 Markdown 文件夹，错误在上线之前就会被抓住。代价是多了一个构建步骤，有更多的包要保持更新，结构也比单页网站所需的更多。"
+ },
+ "bfb8a7945306": {
+  "en": "An AI agent can read that and fix it without asking anyone. In plain HTML, the page would have been published with a hole in it.",
+  "t": "AI 智能体读到这些，不用问任何人就能修好。如果是纯 HTML，这个页面就会带着一个窟窿发布出去。"
+ },
+ "c153c230f88d": {
+  "en": "<strong>The AI does most of the typing.</strong> So the best stack is the one that catches the AI’s mistakes, even if it is less convenient for a person.",
+  "t": "<strong>大部分代码由 AI 来敲。</strong>所以最好的技术栈是能抓住 AI 错误的那一个，哪怕对人来说没那么方便。"
+ },
+ "c3257a42fe3c": {
+  "en": "AI assistants pick a technology without telling you it was a choice. See how to compare the options, choose for the right reasons, and record the decision.",
+  "t": "AI 助手会替你选定技术，却不告诉你那是一个选择。看看如何比较各种方案，出于正确的理由作出选择，并记录这个决定。"
+ },
+ "c80a42d0862c": {
+  "en": "An AI will always give you a stack, and it will usually work. Whether it suits your business is a different question, and the AI can’t answer it until you say what you are trying to do. It took one question to turn my default into a decision.",
+  "t": "AI 总会给你一套技术栈，而且通常能用。它是否适合你的业务，则是另一个问题；在你说出自己想做什么之前，AI 回答不了。我只用一个问题，就把默认值变成了决定。"
+ },
+ "c9eaa230d1ef": {
+  "en": "Step 1: Ask what was chosen for you",
+  "t": "第 1 步：问清楚有哪些是替你选的"
+ },
+ "cb9bc18d9813": {
+  "en": "Do it for your own project",
+  "t": "为你自己的项目这样做"
+ },
+ "ce50947681a6": {
+  "en": "What catching mistakes looks like",
+  "t": "“抓住错误”是什么样子"
+ },
+ "e3e675d78729": {
+  "en": "What decided it",
+  "t": "是什么决定了结果"
+ },
+ "e88ed1cd9c25": {
+  "en": "<strong>Option A: Plain HTML and JavaScript.</strong> You open the file and it works. There is almost nothing to install or upgrade. The cost comes with the second page, because the header and footer are copied into each one. A typo in a setting shows up only when somebody runs that exact code.",
+  "t": "<strong>方案 A：纯 HTML 和 JavaScript。</strong>打开文件就能用。几乎没有什么要安装或升级的。代价从第二个页面开始出现，因为页眉和页脚要复制到每个页面里。设置里的拼写错误，只有在有人运行到那段代码时才会暴露。"
+ },
+ "fa29d578087b": {
+  "en": "This article shows how I caught that in my own project template, how the options compared, and how to record a decision like this so you only have to argue it once.",
+  "t": "本文介绍我如何在自己的项目模板里发现了这一点，各个方案比较下来如何，以及如何记录这样的决定，好让你只需争论一次。"
+ }
+}

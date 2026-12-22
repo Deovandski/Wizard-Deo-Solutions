@@ -1,0 +1,130 @@
+{
+ "060232091248": {
+  "en": "This is still uncommon. A recent <a href=\"https://arxiv.org/abs/2611.28763\">study of public GitHub content</a> found roughly one attack in every 3.3 million items. The same study found that they were aimed at the agents maintainers use for triage, review and builds. If you run one of those, you are the audience.",
+  "t": "아직은 드문 일입니다. 최근의 <a href=\"https://arxiv.org/abs/2611.28763\">공개 GitHub 콘텐츠 연구</a>에서는 항목 330만 개마다 대략 한 건의 공격이 발견되었습니다. 같은 연구에 따르면 그 공격들은 관리자가 분류, 검토, 빌드에 쓰는 에이전트를 노렸습니다. 그런 에이전트를 운영하고 있다면 바로 여러분이 그 대상입니다."
+ },
+ "0974eea3b448": {
+  "en": "The fourth line is the one people forget. Without it, “please also update the deploy script” in a comment looks like any other request.",
+  "t": "네 번째 줄이 사람들이 잊는 줄입니다. 그 줄이 없으면 댓글에 적힌 “배포 스크립트도 업데이트해 주세요”가 다른 요청과 똑같아 보입니다."
+ },
+ "1302ed9c9495": {
+  "en": "This compares the author with the owner of the repository. If an organization owns yours, replace <code>${{ github.repository_owner }}</code> with your own account name.",
+  "t": "작성자를 저장소의 소유자와 비교합니다. 저장소의 소유자가 조직이라면 <code>${{ github.repository_owner }}</code>를 내 계정 이름으로 바꾸세요."
+ },
+ "16fed6f86f5f": {
+  "en": "Write them down, and keep them narrow. In my repositories, Dependabot may update the GitHub Actions in <code>.github/workflows/</code>. If it touches anything else, the rule applies to it too.",
+  "t": "예외를 적어 두고, 범위를 좁게 유지하세요. 제 저장소에서는 Dependabot이 <code>.github/workflows/</code>에 있는 GitHub Actions를 업데이트해도 됩니다. 그 밖의 것을 건드리면 Dependabot에도 규칙이 적용됩니다."
+ },
+ "19c0bdb60a6f": {
+  "en": "An AI agent reads text and acts on it, and some of that text can come from people who want to misuse it. In August 2025, the security company Trail of Bits <a href=\"https://blog.trailofbits.com/2025/08/06/prompt-injection-engineering-for-attackers-exploiting-github-copilot/\">published a demonstration</a> in which hidden text in a GitHub issue led GitHub Copilot to put a backdoor into the pull request it wrote.",
+  "t": "AI 에이전트는 글을 읽고 그에 따라 행동하는데, 그 글 중 일부는 에이전트를 악용하려는 사람이 쓴 것일 수 있습니다. 2025년 8월, 보안 회사 Trail of Bits는 GitHub 이슈에 숨긴 글 때문에 GitHub Copilot이 자기가 쓴 풀 리퀘스트에 백도어를 넣게 되는 <a href=\"https://blog.trailofbits.com/2025/08/06/prompt-injection-engineering-for-attackers-exploiting-github-copilot/\">시연을 공개했습니다</a>."
+ },
+ "276869c5651f": {
+  "en": "The rule below is the short version of the one at the top of my own repositories. It adds to the other two options and replaces neither.",
+  "t": "아래 규칙은 제 저장소들의 맨 위에 있는 규칙을 짧게 줄인 것입니다. 다른 두 옵션에 더하는 것이지, 어느 쪽도 대신하지 않습니다."
+ },
+ "2addd8c74e99": {
+  "en": "When a Stranger's Pull Request Talks to Your AI: Writing an Outside Contribution Rule · Blog",
+  "t": "낯선 사람의 풀 리퀘스트가 내 AI에게 말을 걸 때: 외부 기여 규칙 쓰기 · 블로그"
+ },
+ "2cbce5d5b28e": {
+  "en": "You could let the agent add the label, but a workflow does it even when no agent is running. The common way to do this used the <code>pull_request_target</code> trigger. Since December 2, 2026, <a href=\"https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo/\">GitHub blocks it by default</a> in affected public repositories, so split the job into two files.",
+  "t": "에이전트가 라벨을 추가하게 할 수도 있지만, 워크플로는 실행 중인 에이전트가 없을 때도 해 줍니다. 흔한 방법은 <code>pull_request_target</code> 트리거를 쓰는 것이었습니다. 2026년 12월 2일부터는 해당되는 공개 저장소에서 <a href=\"https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo/\">GitHub가 이것을 기본으로 차단하므로</a>, 작업을 파일 두 개로 나누세요."
+ },
+ "3d57e23f5e70": {
+  "en": "<strong>Look at the raw text.</strong> HTML comments are hidden on the GitHub page but visible to an agent. In the study above, some attacks worked against one small AI model, and none did once those comments were removed.",
+  "t": "<strong>원본 텍스트를 보세요.</strong> HTML 주석은 GitHub 페이지에서는 숨겨지지만 에이전트에게는 보입니다. 위의 연구에서 일부 공격은 작은 AI 모델 하나에 통했고, 그 주석을 제거하자 하나도 통하지 않았습니다."
+ },
+ "40925d20f0f2": {
+  "en": "Step 3: Add the label automatically",
+  "t": "3단계: 라벨을 자동으로 추가하기"
+ },
+ "4129bc5412db": {
+  "en": "<strong>Option A: Branch protection and required reviews.</strong> Turn these on. They stop a stranger’s code from reaching your main branch. They do nothing about an agent that checks the code out and runs it on your computer before any merge.",
+  "t": "<strong>옵션 A: 브랜치 보호와 필수 검토.</strong> 켜 두세요. 낯선 사람의 코드가 메인 브랜치에 들어오는 것을 막아 줍니다. 하지만 병합하기 전에 에이전트가 코드를 체크아웃해 내 컴퓨터에서 실행하는 일은 전혀 막지 못합니다."
+ },
+ "4d2639a38785": {
+  "en": "For a pull request from someone else, the log reads like this:",
+  "t": "다른 사람이 연 풀 리퀘스트라면 로그가 이렇게 나옵니다."
+ },
+ "51f39f55b434": {
+  "en": "<strong>Option B: A sandbox.</strong> Running the agent in a container with few permissions limits the damage. It is the strongest protection of the three, and worth having. It does not tell the agent when to stop, or tell you that someone is waiting.",
+  "t": "<strong>옵션 B: 샌드박스.</strong> 권한이 거의 없는 컨테이너에서 에이전트를 실행하면 피해가 제한됩니다. 셋 중 가장 강력한 보호 수단이고, 갖춰 둘 가치가 있습니다. 하지만 에이전트에게 언제 멈춰야 하는지 알려 주지도, 누군가 기다리고 있다고 나에게 알려 주지도 않습니다."
+ },
+ "5aef74dad8d8": {
+  "en": "This article shows how to write a rule that stops your agent at that point, and how to add a label so you know someone is waiting for you.",
+  "t": "이 글에서는 바로 그 지점에서 에이전트를 멈추는 규칙을 쓰는 방법과, 누군가 기다리고 있다는 것을 알 수 있도록 라벨을 추가하는 방법을 소개합니다."
+ },
+ "5bf190e1cf6d": {
+  "en": "A short rule and a label that keep unknown code and hidden instructions away from your agent.",
+  "t": "모르는 코드와 숨은 지시가 에이전트에게 닿지 않게 하는 짧은 규칙과 라벨입니다."
+ },
+ "64a7201bfbb5": {
+  "en": "Option C: A written rule and a label",
+  "t": "옵션 C: 글로 쓴 규칙과 라벨"
+ },
+ "680a30a47c36": {
+  "en": "The protections you may already have",
+  "t": "이미 있을 수 있는 보호 수단"
+ },
+ "68c392d12e10": {
+  "en": "Step 4: Decide on your exceptions",
+  "t": "4단계: 예외 정하기"
+ },
+ "6a60183047f7": {
+  "en": "You keep a public repository and an AI agent helps you run it. It reads issues, reviews pull requests and runs the tests. One morning a stranger opens a helpful looking pull request. Your agent checks out the branch, installs its packages and runs it on your machine. Nobody asked you first.",
+  "t": "공개 저장소를 운영하고 있고, AI 에이전트가 그 일을 돕습니다. 이슈를 읽고, 풀 리퀘스트를 검토하고, 테스트를 실행합니다. 어느 날 아침 낯선 사람이 도움이 될 것 같은 풀 리퀘스트를 엽니다. 에이전트는 브랜치를 체크아웃하고, 패키지를 설치하고, 내 컴퓨터에서 실행합니다. 나에게 먼저 물어본 사람은 없었습니다."
+ },
+ "6f0089b3a445": {
+  "en": "These files are a shorter version of the pair in my game’s repository. The script inside them was tested against a stand-in for GitHub, but the shorter files have not run on GitHub yet, so try them in a test repository first.",
+  "t": "이 파일들은 제 게임 저장소에 있는 한 쌍을 짧게 줄인 버전입니다. 안에 든 스크립트는 GitHub 대역으로 테스트했지만, 줄인 파일들은 아직 GitHub에서 실행해 보지 않았으니 테스트 저장소에서 먼저 시험해 보세요."
+ },
+ "76ff2a4c8e80": {
+  "en": "Why this matters",
+  "t": "왜 중요한가"
+ },
+ "834a6c0eb30c": {
+  "en": "A rule in a text file is an instruction to the agent. It is not a security boundary, and a clever enough attack may get past it. Keep the agent’s access tokens read-only where you can, keep passwords and keys away from the machine it runs on, and review the code yourself before you approve it.",
+  "t": "텍스트 파일에 적은 규칙은 에이전트에게 주는 지시입니다. 보안 경계가 아니므로, 충분히 교묘한 공격은 빠져나갈 수 있습니다. 가능하면 에이전트의 액세스 토큰은 읽기 전용으로 두고, 에이전트가 실행되는 컴퓨터에는 비밀번호와 키를 두지 말고, 승인하기 전에 코드를 직접 검토하세요."
+ },
+ "870865da88cb": {
+  "en": "Put it first in the file your agent reads at the start of its work, such as <code>CLAUDE.md</code> or <code>AGENTS.md</code>. Change <code>your-account</code> to your GitHub name.",
+  "t": "<code>CLAUDE.md</code>나 <code>AGENTS.md</code>처럼 에이전트가 작업을 시작할 때 읽는 파일의 맨 앞에 넣으세요. <code>your-account</code>는 내 GitHub 이름으로 바꾸세요."
+ },
+ "8d5bdfc2d31e": {
+  "en": "Open source works because strangers can help, and this rule does not turn them away. It puts a person between their code and your machine, and for most projects a few lines of text and two small workflow files are enough to start.",
+  "t": "오픈 소스가 돌아가는 것은 낯선 사람도 도울 수 있기 때문이고, 이 규칙은 그들을 돌려보내지 않습니다. 그들의 코드와 내 컴퓨터 사이에 사람을 한 명 둘 뿐입니다. 대부분의 프로젝트에서는 글 몇 줄과 작은 워크플로 파일 두 개면 시작하기에 충분합니다."
+ },
+ "8d6f6a2546e0": {
+  "en": "In your repository, open <strong>Issues</strong>, then <strong>Labels</strong>, and add <code>needs-owner-review</code>.",
+  "t": "저장소에서 <strong>Issues</strong>를 열고 <strong>Labels</strong>로 가서 <code>needs-owner-review</code>를 추가하세요."
+ },
+ "908a0769c10b": {
+  "en": "<strong>Hold back workflow runs.</strong> In your repository’s Actions settings, require approval before workflows run for outside contributors.",
+  "t": "<strong>워크플로 실행을 보류하세요.</strong> 저장소의 Actions 설정에서, 외부 기여자의 워크플로는 승인을 받아야 실행되도록 하세요."
+ },
+ "9b9644fa2695": {
+  "en": "The second file wakes up when the first one finishes. It runs from your main branch, asks GitHub who opened the pull request, and adds the label. It never downloads the stranger’s code. Save it as <code>.github/workflows/outside-pr-label.yml</code>:",
+  "t": "두 번째 파일은 첫 번째가 끝나면 깨어납니다. 메인 브랜치에서 실행되어 누가 풀 리퀘스트를 열었는지 GitHub에 물어보고 라벨을 추가합니다. 낯선 사람의 코드는 절대 내려받지 않습니다. <code>.github/workflows/outside-pr-label.yml</code>로 저장하세요."
+ },
+ "bca816c47383": {
+  "en": "Step 1: Write the rule",
+  "t": "1단계: 규칙 쓰기"
+ },
+ "c5861210c3a3": {
+  "en": "<strong>Label issues too.</strong> The same check works on the <code>issues</code> trigger.",
+  "t": "<strong>이슈에도 라벨을 붙이세요.</strong> 같은 검사가 <code>issues</code> 트리거에서도 작동합니다."
+ },
+ "dbfa433939a0": {
+  "en": "I packaged the rule and its scripts as a free skill: <a href=\"https://www.agensi.io/skills/outside-contribution-guard\">Outside Contribution Guard on Agensi</a>.",
+  "t": "규칙과 스크립트를 무료 스킬로 묶었습니다: <a href=\"https://www.agensi.io/skills/outside-contribution-guard\">Agensi의 Outside Contribution Guard</a>."
+ },
+ "e8b76cc8ff7b": {
+  "en": "Step 2: Create the label",
+  "t": "2단계: 라벨 만들기"
+ },
+ "f41cd0dddada": {
+  "en": "The first file runs on the pull request, has no permissions, and does nothing except finish. Save it as <code>.github/workflows/outside-pr.yml</code>:",
+  "t": "첫 번째 파일은 풀 리퀘스트에서 실행되고, 권한이 없으며, 끝나는 것 말고는 아무 일도 하지 않습니다. <code>.github/workflows/outside-pr.yml</code>로 저장하세요."
+ }
+}

@@ -1,0 +1,146 @@
+{
+ "095acd7ea3d2": {
+  "en": "Then fix the value and run it again:",
+  "t": "Rồi sửa giá trị đó và chạy lại:"
+ },
+ "1124f9fd08e0": {
+  "en": "Option C: Let the build check it",
+  "t": "Phương án C: Để build kiểm tra"
+ },
+ "14d7539a664e": {
+  "en": "Step 5: Break it on purpose",
+  "t": "Bước 5: Cố tình phá nó"
+ },
+ "1d85ae8997af": {
+  "en": "The exception matters. Without one, somebody will switch the whole check off the first time a real exception comes up.",
+  "t": "Phần ngoại lệ rất quan trọng. Nếu không có, sẽ có người tắt hẳn phép kiểm tra ngay lần đầu gặp một ngoại lệ thật sự."
+ },
+ "1ef8b454ca6f": {
+  "en": "<strong>Warn first.</strong> For an old project with hundreds of problems, print a warning at first, fix them in batches, and only then make it fail.",
+  "t": "<strong>Cảnh báo trước.</strong> Với một dự án cũ có hàng trăm vấn đề, lúc đầu hãy in cảnh báo, sửa theo từng đợt, rồi sau đó mới cho nó báo thất bại."
+ },
+ "20f0b8334ded": {
+  "en": "You wrote the rules down. Your AI assistant reads them at the start of every task. Three weeks later you open your own website and find four different text sizes for the same kind of paragraph, because one rule out of two hundred was missed on a busy day.",
+  "t": "Bạn đã viết các quy tắc ra. Trợ lý AI của bạn đọc chúng khi bắt đầu mỗi việc. Ba tuần sau, bạn mở trang web của chính mình và thấy bốn cỡ chữ khác nhau cho cùng một kiểu đoạn văn, vì một quy tắc trong hai trăm quy tắc đã bị bỏ sót vào một ngày bận rộn."
+ },
+ "297ca3e16d52": {
+  "en": "In <code>package.json</code>, a script named <code>prebuild</code> runs by itself every time you run <code>npm run build</code>:",
+  "t": "Trong <code>package.json</code>, một script tên là <code>prebuild</code> sẽ tự chạy mỗi khi bạn chạy <code>npm run build</code>:"
+ },
+ "311bea620e1e": {
+  "en": "I still write rules down, because the reason behind a rule can’t be put in a script. For the few that keep getting broken, a small check does what a stronger sentence can’t. Every time you correct your AI for the same thing twice, ask whether the build could have done it.",
+  "t": "Tôi vẫn viết quy tắc ra, vì lý do đằng sau một quy tắc không thể đưa vào script. Với số ít quy tắc cứ bị phá vỡ mãi, một phép kiểm tra nhỏ làm được điều mà một câu văn mạnh hơn không làm được. Mỗi lần bạn nhắc AI cùng một lỗi đến lần thứ hai, hãy tự hỏi liệu build có thể làm việc đó không."
+ },
+ "3f5e1976959a": {
+  "en": "A build check is a small script that looks for the broken rule and stops with an error. It never gets tired, and it reads every file every time. It also tells the AI exactly what to fix, so the AI usually repairs its own mistake before you see it.",
+  "t": "Kiểm tra lúc build là một script nhỏ đi tìm quy tắc bị phá vỡ và dừng lại với một lỗi. Nó không bao giờ mệt, và lần nào cũng đọc mọi tệp. Nó cũng cho AI biết chính xác cần sửa gì, nên AI thường tự sửa lỗi của mình trước khi bạn nhìn thấy."
+ },
+ "4be24916edfb": {
+  "en": "When Your AI Ignores the Rules: Backing CLAUDE.md with Build Checks · Blog",
+  "t": "Khi AI của bạn phớt lờ quy tắc: Củng cố CLAUDE.md bằng kiểm tra lúc build · Blog"
+ },
+ "4f4c88458f94": {
+  "en": "This is a simpler version of the script on my site, which only looks at certain kinds of text. Save it as <code>scripts/check-text-sizes.mjs</code>. It needs Node.js 20 or later and nothing else.",
+  "t": "Đây là phiên bản đơn giản hơn của script trên trang của tôi, vốn chỉ xem một số loại văn bản nhất định. Lưu nó với tên <code>scripts/check-text-sizes.mjs</code>. Nó cần Node.js 20 trở lên và không cần gì khác."
+ },
+ "596089e0bab2": {
+  "en": "A rule in a document is a request. A failed build is a rule.",
+  "t": "Quy tắc trong tài liệu là một lời đề nghị. Một lần build thất bại mới là quy tắc."
+ },
+ "5ab74f20df8b": {
+  "en": "Step 4: Run it before every build",
+  "t": "Bước 4: Chạy trước mỗi lần build"
+ },
+ "64e2b9281b9f": {
+  "en": "<strong>Option B: Review every change by hand.</strong> You should review what matters. A person reading their tenth change of the day will not notice that a font size is 19 pixels instead of 17, and that is a poor use of the person anyway.",
+  "t": "<strong>Phương án B: Tự tay duyệt mọi thay đổi.</strong> Bạn nên duyệt những gì quan trọng. Một người đang đọc thay đổi thứ mười trong ngày sẽ không để ý cỡ chữ là 19 pixel thay vì 17, và dùng người vào việc đó cũng thật phí."
+ },
+ "6c33d8c42a53": {
+  "en": "<strong>Remove checks too.</strong> If a check only ever finds false alarms, delete it. People and agents both learn to ignore noise.",
+  "t": "<strong>Cũng nên gỡ bớt phép kiểm tra.</strong> Nếu một phép kiểm tra chỉ toàn báo động giả, hãy xóa nó. Con người lẫn tác nhân đều học cách phớt lờ tiếng ồn."
+ },
+ "799038130d35": {
+  "en": "Not every rule can be checked. “Write clearly” can’t. These can:",
+  "t": "Không phải quy tắc nào cũng kiểm tra được. “Viết cho rõ ràng” thì không. Những thứ này thì được:"
+ },
+ "838bb9030431": {
+  "en": "Step 3: Write the check",
+  "t": "Bước 3: Viết phép kiểm tra"
+ },
+ "8623a6eee559": {
+  "en": "When Your AI Ignores the Rules: Backing CLAUDE.md with Build Checks",
+  "t": "Khi AI của bạn phớt lờ quy tắc: Củng cố CLAUDE.md bằng kiểm tra lúc build"
+ },
+ "875f3843f75d": {
+  "en": "This article shows how to turn a written rule into a check that stops the build. The examples come from <a href=\"https://github.com/Deovandski/Deovandski\">deovandski.com</a>, my personal website, where Claude does most of the coding.",
+  "t": "Bài viết này hướng dẫn cách biến một quy tắc viết ra thành một phép kiểm tra có thể dừng build. Các ví dụ lấy từ <a href=\"https://github.com/Deovandski/Deovandski\">deovandski.com</a>, trang web cá nhân của tôi, nơi Claude viết phần lớn mã."
+ },
+ "88788bec06d6": {
+  "en": "Two places that must agree, such as a link that must have a link back.",
+  "t": "Hai nơi phải khớp nhau, chẳng hạn một liên kết phải có liên kết ngược lại."
+ },
+ "957069fa7a4c": {
+  "en": "AI coding agents miss written rules. See how to pick the rules worth enforcing, turn one into a small script, and stop the build when it is broken.",
+  "t": "Tác nhân lập trình AI hay bỏ sót các quy tắc viết ra. Xem cách chọn những quy tắc đáng bắt buộc, biến một quy tắc thành một script nhỏ và dừng build khi quy tắc bị phá vỡ."
+ },
+ "9fe001181cab": {
+  "en": "Start with a rule that has already been broken once. On my site, the opening text of one page came out bigger than the same text on the others. I asked for a rule to stop that from happening again. The rule and its check went in together.",
+  "t": "Hãy bắt đầu với một quy tắc đã từng bị phá vỡ một lần. Trên trang của tôi, đoạn mở đầu của một trang hiện ra to hơn cùng loại đoạn đó ở các trang khác. Tôi đã yêu cầu một quy tắc để chuyện đó không xảy ra nữa. Quy tắc và phép kiểm tra của nó được đưa vào cùng lúc."
+ },
+ "a6ba53243b28": {
+  "en": "If you have a project whose rules exist only in your head, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you write them down and enforce the ones that matter.",
+  "t": "Nếu bạn có một dự án mà quy tắc chỉ tồn tại trong đầu bạn, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> có thể giúp bạn viết chúng ra và bắt buộc những quy tắc quan trọng."
+ },
+ "b02130239963": {
+  "en": "Something that must exist, such as a description on every page.",
+  "t": "Thứ gì đó phải tồn tại, chẳng hạn phần mô tả trên mọi trang."
+ },
+ "b4261de9630c": {
+  "en": "Keep the written rule short, and name the script that checks it:",
+  "t": "Giữ quy tắc viết ra thật ngắn, và nêu tên script kiểm tra nó:"
+ },
+ "ba20c9cf0168": {
+  "en": "Three things make a check useful: it names the file and line, it says what to do instead, and it points to the written rule. An AI agent that reads this message has everything it needs to fix the problem.",
+  "t": "Ba điều khiến một phép kiểm tra hữu ích: nó nêu tên tệp và số dòng, nó nói phải làm gì thay thế, và nó chỉ đến quy tắc đã viết. Một tác nhân AI đọc thông báo này có đủ mọi thứ cần thiết để sửa vấn đề."
+ },
+ "bf850787ee66": {
+  "en": "If your site is built by GitHub Actions, it now runs there too, because the workflow uses the same command.",
+  "t": "Nếu trang của bạn được GitHub Actions build, giờ nó cũng chạy ở đó, vì workflow dùng cùng một lệnh."
+ },
+ "c54db224544e": {
+  "en": "Step 1: Pick the right rules",
+  "t": "Bước 1: Chọn đúng quy tắc"
+ },
+ "cdf924eac2a6": {
+  "en": "<strong>Run it sooner.</strong> Many coding agents can run a script right after they edit a file, so the mistake is caught within seconds.",
+  "t": "<strong>Chạy sớm hơn.</strong> Nhiều tác nhân lập trình có thể chạy một script ngay sau khi sửa tệp, nên lỗi bị bắt chỉ trong vài giây."
+ },
+ "d65003b08890": {
+  "en": "<strong>Option A: Write the rule more firmly.</strong> Capital letters and “never” help a little. They also make the file longer, and a longer file gives every other rule less attention.",
+  "t": "<strong>Phương án A: Viết quy tắc mạnh tay hơn.</strong> Chữ in hoa và chữ “không bao giờ” có giúp chút ít. Chúng cũng làm tệp dài ra, mà tệp càng dài thì mỗi quy tắc khác càng ít được chú ý."
+ },
+ "d9704ccd12fd": {
+  "en": "A second example",
+  "t": "Ví dụ thứ hai"
+ },
+ "e8cb5aace488": {
+  "en": "Step 2: Write the rule in one place",
+  "t": "Bước 2: Viết quy tắc ở một nơi"
+ },
+ "f15cb90ef793": {
+  "en": "A value that must come from a fixed list, such as a text size or a colour.",
+  "t": "Một giá trị phải lấy từ danh sách cố định, chẳng hạn cỡ chữ hoặc màu sắc."
+ },
+ "f71f30a9e7a1": {
+  "en": "Something that must never appear, such as a password or a direct download link.",
+  "t": "Thứ gì đó không bao giờ được xuất hiện, chẳng hạn mật khẩu hoặc liên kết tải trực tiếp."
+ },
+ "f8992282b9fc": {
+  "en": "A check that has never failed may not work at all. Add a bad value, run the build, and read the message:",
+  "t": "Một phép kiểm tra chưa từng thất bại có thể chẳng hoạt động gì cả. Hãy thêm một giá trị sai, chạy build và đọc thông báo:"
+ },
+ "ff1c540d77dd": {
+  "en": "My site has many tabs that link to each other, and I wanted every link to go both ways. As a written rule, that is easy to forget, because the missing half is on a page you are not looking at. The build now reads the list of links and stops when one has no link back. When the AI adds one side, the build asks for the other.",
+  "t": "Trang của tôi có nhiều tab liên kết với nhau, và tôi muốn mọi liên kết đều có hai chiều. Nếu chỉ là quy tắc viết ra thì rất dễ quên, vì nửa còn thiếu nằm ở một trang mà bạn không đang nhìn. Giờ build đọc danh sách liên kết và dừng lại khi một liên kết không có chiều ngược lại. Khi AI thêm một phía, build sẽ đòi phía kia."
+ }
+}

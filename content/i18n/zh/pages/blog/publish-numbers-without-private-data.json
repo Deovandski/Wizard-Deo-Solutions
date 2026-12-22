@@ -1,0 +1,134 @@
+{
+ "01fefce0f8ba": {
+  "en": "<strong>Option C: A script that keeps only what you list.</strong> You download the export, run a script, and commit a small file with the totals. The website reads that file and never talks to the shop.",
+  "t": "<strong>方案 C：一个只保留你所列内容的脚本。</strong>你下载导出文件，运行脚本，提交一个只有合计的小文件。网站读取那个文件，从不与商店通信。"
+ },
+ "131d4c44e5da": {
+  "en": "Step 3: Check the result",
+  "t": "第 3 步：检查结果"
+ },
+ "14fd370c9dd5": {
+  "en": "This article shows how to keep the private file on your own computer, publish only the numbers, and have the build check that nothing else got in.",
+  "t": "本文介绍如何把私人文件留在自己的电脑上，只公开数字，并让构建检查没有别的东西混进来。"
+ },
+ "25c052e6a87c": {
+  "en": "Save this as <code>tools/orders.py</code>. It reads the file from your Downloads folder, so the export itself never enters the project:",
+  "t": "把它保存为 <code>tools/orders.py</code>。它从你的“下载”文件夹读取文件，所以导出文件本身从不进入项目："
+ },
+ "2734c2f9474a": {
+  "en": "<strong>It checks names, not values.</strong> An email address inside a field called <code>month</code> would pass. Look at the file before you commit it.",
+  "t": "<strong>它检查的是名称，而不是值。</strong>放在名为 <code>month</code> 的字段里的电子邮件地址会通过检查。提交之前请看一眼文件。"
+ },
+ "387ad17a510a": {
+  "en": "<strong>Round what you keep.</strong> A month says less than a day, and a region says less than a street.",
+  "t": "<strong>对保留的内容取粗一点。</strong>月份比日期透露得少，地区比街道透露得少。"
+ },
+ "3b9a23d47029": {
+  "en": "Write down what each export keeps and what it never keeps, and let the build check it.",
+  "t": "写下每个导出保留什么、绝不保留什么，并让构建来检查。"
+ },
+ "3d0e8d847400": {
+  "en": "<strong>The numbers are only as fresh as your last run.</strong> That suits a chart of months. It doesn’t suit stock levels.",
+  "t": "<strong>数字的新鲜程度取决于你上次运行的时间。</strong>这适合按月份的图表，不适合库存量。"
+ },
+ "4099c9486534": {
+  "en": "When You Want the Numbers but Not the Private Data: Building Safe Exports · Blog",
+  "t": "当你想要数字，却不想要私人数据：打造安全的导出 · 博客"
+ },
+ "447d13d03d62": {
+  "en": "The date is part of the file, so the page can say how old the numbers are.",
+  "t": "日期是文件的一部分，所以页面可以说明这些数字有多旧。"
+ },
+ "460e9b14e8f6": {
+  "en": "Before any code, save this as <code>data/exports.json</code>:",
+  "t": "在写任何代码之前，把它保存为 <code>data/exports.json</code>："
+ },
+ "47e7dc122578": {
+  "en": "<strong>Name an owner and a schedule.</strong> An export that nobody runs turns into an old number that looks new.",
+  "t": "<strong>指定负责人和时间表。</strong>没有人去运行的导出，会变成看起来很新的旧数字。"
+ },
+ "4963b4448d8d": {
+  "en": "Run the same command on your own computer before you commit. The build only sees a file after it was pushed, and in a public repository that is already too late.",
+  "t": "提交之前，先在自己的电脑上运行同一条命令。构建要等文件推送之后才看得到它，而在公开仓库里，那时已经太迟了。"
+ },
+ "4e520bd9432b": {
+  "en": "The safest private data is the data that never entered the project. Decide what you keep before you write the script, and let the build hold you to it.",
+  "t": "最安全的私人数据，是从未进入项目的数据。在写脚本之前先决定保留什么，并让构建督促你遵守。"
+ },
+ "5c55f9651708": {
+  "en": "<strong>It isn’t legal advice.</strong> If you handle customer data, ask someone who knows the rules that apply to you.",
+  "t": "<strong>它不是法律意见。</strong>如果你处理客户数据，请咨询了解适用规则的人。"
+ },
+ "7b9983ac9edb": {
+  "en": "<code>keeps</code> is for the check in Step 3. <code>never</code> is for people. When you ask an AI assistant to change the script, it reads this file too, and the limits are already written down.",
+  "t": "<code>keeps</code> 是给第 3 步的检查用的。<code>never</code> 是给人看的。当你让 AI 助手修改脚本时，它也会读这个文件，而界限已经写在那里了。"
+ },
+ "7bac2e0316b9": {
+  "en": "Now suppose somebody asks an assistant to “add the customers to the monthly data”. The script changes, the page works, and the check says no:",
+  "t": "现在假设有人让助手“把顾客加进月度数据”。脚本改了，页面能用，而检查说不行："
+ },
+ "7e9e0a411961": {
+  "en": "You want a chart of your busiest months on the website. The shop system has an Export button, and the file it gives you has every order, with the customer’s name, email and city. The chart needs two numbers for each month. The quickest way to build it is to put the whole file next to the page, and that is how private data ends up in a public repository.",
+  "t": "你想在网站上放一张图表，展示最忙的几个月。商店系统有个“导出”按钮，它给你的文件里有每一笔订单，带着顾客的姓名、电子邮件和城市。图表每个月只需要两个数字。最快的做法是把整个文件放在页面旁边，而私人数据就是这样跑进公开仓库的。"
+ },
+ "87fd092b0574": {
+  "en": "Add the usual file names to <code>.gitignore</code>, in case somebody saves the export in the wrong folder:",
+  "t": "把常见的文件名加到 <code>.gitignore</code> 里，以防有人把导出文件存错了文件夹："
+ },
+ "897f28ead893": {
+  "en": "With five sample orders, it prints <code>5 orders in 2 months</code> and writes this:",
+  "t": "用五笔示例订单，它打印出 <code>5 orders in 2 months</code>，并写出："
+ },
+ "9347eb3773c3": {
+  "en": "Step 1: Write the promise first",
+  "t": "第 1 步：先写下承诺"
+ },
+ "972eff8059ec": {
+  "en": "Step 5: Keep the export out by name",
+  "t": "第 5 步：按名称把导出文件挡在外面"
+ },
+ "abeebd940dbb": {
+  "en": "<strong>Option A: Call the service from the page.</strong> The numbers are always fresh. The page also needs a key, and anything a page can read, a visitor can read too. The chart breaks whenever the service is down.",
+  "t": "<strong>方案 A：从页面调用服务。</strong>数字总是最新的。但页面也需要密钥，而页面能读到的，访客也能读到。服务一出故障，图表就坏了。"
+ },
+ "ac075003cbc1": {
+  "en": "Step 4: Run it before each commit and in the build",
+  "t": "第 4 步：在每次提交之前和构建中运行它"
+ },
+ "af801f15bfae": {
+  "en": "Step 2: Reduce the export",
+  "t": "第 2 步：精简导出文件"
+ },
+ "b9092e13a0e8": {
+  "en": "You can still decide to allow it. You would have to add <code>customers</code> to the list, in a change that somebody reads.",
+  "t": "你仍然可以决定允许它。那样你就得把 <code>customers</code> 加进清单，而这处改动会有人读到。"
+ },
+ "cda62e4f5df6": {
+  "en": "It builds new rows from the totals. It does not copy a row and delete columns, because then a column that the shop adds next year would be published on its own.",
+  "t": "它用合计来生成新的行，而不是复制一行再删掉几列，因为那样的话，商店明年新增的一列就会自动被公开。"
+ },
+ "de0c56839a9e": {
+  "en": "<strong>Show the list on your website.</strong> Mine has a page with a card for each export, built from the same file, so visitors can read what is kept.",
+  "t": "<strong>在你的网站上展示这份清单。</strong>我的网站有一个页面，每个导出一张卡片，由同一个文件生成，访客可以读到保留了什么。"
+ },
+ "e2079d476db8": {
+  "en": "<strong>Option B: Commit the export and hide the private columns.</strong> The page looks right, and the names are still in the file. Deleting them later doesn’t help much, because Git keeps the old version.",
+  "t": "<strong>方案 B：提交导出文件，隐藏私人的列。</strong>页面看起来没问题，名字却仍在文件里。之后再删也帮不了多少，因为 Git 会保留旧版本。"
+ },
+ "ec9531d30962": {
+  "en": "If you want numbers from your business systems on a page without the risk, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can set it up with you.",
+  "t": "如果你想把业务系统里的数字放到页面上，又不想冒风险，<a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> 可以和你一起搭建。"
+ },
+ "f36c2cddf88c": {
+  "en": "My personal website uses Option C for <a href=\"https://github.com/Deovandski/Deovandski/blob/main/DATA-PULLS.md\">nine exports</a>, including Steam, GitHub and Google. Each one is listed in a single file that says what the script keeps and what it never keeps. For Steam, it keeps the name of each game and the minutes played, and never the key.",
+  "t": "我的个人网站对<a href=\"https://github.com/Deovandski/Deovandski/blob/main/DATA-PULLS.md\">九个导出</a>使用方案 C，包括 Steam、GitHub 和 Google。每一个都列在同一个文件里，写明脚本保留什么、绝不保留什么。以 Steam 为例，它保留每款游戏的名称和游玩的分钟数，绝不保留密钥。"
+ },
+ "f6d3cdc93892": {
+  "en": "Save this as <code>tools/check_exports.py</code>:",
+  "t": "把它保存为 <code>tools/check_exports.py</code>："
+ },
+ "fa17d056426a": {
+  "en": "<strong>Small numbers can still point to a person.</strong> If a month has one order, its total is what that customer paid. Leave out groups that are too small, or join them together.",
+  "t": "<strong>小数字仍然可能指向某个人。</strong>如果某个月只有一笔订单，它的合计就是那位顾客付的钱。太小的分组请略去，或者合并起来。"
+ }
+}

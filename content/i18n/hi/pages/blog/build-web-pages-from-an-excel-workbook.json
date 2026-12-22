@@ -1,0 +1,150 @@
+{
+ "1572548b027e": {
+  "en": "<strong>It looks for the heading row.</strong> People add notes above a table, so the script never assumes that the data starts on row 1.",
+  "t": "<strong>यह शीर्षक वाली पंक्ति ढूँढती है।</strong> लोग टेबल के ऊपर नोट जोड़ देते हैं, इसलिए स्क्रिप्ट कभी नहीं मानती कि डेटा पंक्ति 1 से शुरू होता है।"
+ },
+ "2319140ad587": {
+  "en": "Save this as <code>tools/menu_page.py</code>:",
+  "t": "इसे <code>tools/menu_page.py</code> नाम से सहेजें:"
+ },
+ "319d2ff606ac": {
+  "en": "<strong>It escapes the text.</strong> A product called “Salt &amp; pepper bagel” would otherwise put a broken character in your page.",
+  "t": "<strong>यह टेक्स्ट को एस्केप करती है।</strong> वरना “Salt &amp; pepper bagel” नाम का प्रोडक्ट आपके पेज में टूटा हुआ वर्ण डाल देता।"
+ },
+ "37205d7d6208": {
+  "en": "<strong>Option A: Copy and paste.</strong> This works for a page that changes once a year. For anything else, it is the reason the two copies disagree.",
+  "t": "<strong>विकल्प A: कॉपी और पेस्ट।</strong> जो पेज साल में एक बार बदलता है उसके लिए यह चलता है। बाकी सबके लिए, दोनों कॉपियों के मेल न खाने की वजह यही है।"
+ },
+ "3763c1dd3ab5": {
+  "en": "Step 4: Break it on purpose",
+  "t": "चरण 4: इसे जान-बूझकर तोड़ें"
+ },
+ "37866c5fcefb": {
+  "en": "A spreadsheet that one careful person maintains is a good source. The weak spot is the copying, so remove that and keep the spreadsheet.",
+  "t": "जिस स्प्रेडशीट को एक सावधान व्यक्ति सँभालता है वह अच्छा स्रोत है। कमज़ोर कड़ी कॉपी करना है, इसलिए उसे हटाएँ और स्प्रेडशीट रखें।"
+ },
+ "418c2156ed01": {
+  "en": "<strong>Option C: Read the workbook during the build.</strong> The file stays where it is and nobody learns anything new. A script turns it into a page and stops when something looks wrong.",
+  "t": "<strong>विकल्प C: बिल्ड के दौरान वर्कबुक पढ़ें।</strong> फ़ाइल जहाँ है वहीं रहती है और किसी को कुछ नया नहीं सीखना पड़ता। स्क्रिप्ट उसे पेज में बदलती है और कुछ गलत दिखने पर रुक जाती है।"
+ },
+ "41bc475068f8": {
+  "en": "Step 5: Put it in the build",
+  "t": "चरण 5: इसे बिल्ड में डालें"
+ },
+ "47d287471ea2": {
+  "en": "My fantasy series uses Option C. Its story chronology is an Excel workbook with one sheet for each volume, 115 rows in total, and <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/tools/chronology.py\">a script</a> reads it on every build. When I change a date in Excel, that is the date on the website.",
+  "t": "मेरी फ़ैंटेसी सीरीज़ विकल्प C इस्तेमाल करती है। उसकी कहानी का कालक्रम एक Excel वर्कबुक है, जिसमें हर खंड की एक शीट है, कुल 115 पंक्तियाँ, और <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/tools/chronology.py\">एक स्क्रिप्ट</a> उसे हर बिल्ड पर पढ़ती है। जब मैं Excel में कोई तारीख बदलता हूँ, तो वेबसाइट पर वही तारीख होती है।"
+ },
+ "4e3332012577": {
+  "en": "<strong>Use the colors.</strong> openpyxl can read a cell’s fill. My chronology uses the colors in the workbook’s legend to mark special rows, so a yellow row could mean “sold out” on your page.",
+  "t": "<strong>रंगों का इस्तेमाल करें।</strong> openpyxl सेल का भराव रंग पढ़ सकता है। मेरा कालक्रम खास पंक्तियों को चिह्नित करने के लिए वर्कबुक के लेजेंड के रंग इस्तेमाल करता है, तो आपके पेज पर पीली पंक्ति का मतलब “बिक गया” हो सकता है।"
+ },
+ "60c199078e70": {
+  "en": "Step 3: Run it",
+  "t": "चरण 3: इसे चलाएँ"
+ },
+ "658801cedcbd": {
+  "en": "The example is a bakery menu. The sheet has a note at the top, an empty row, and then a table with the headings Item, Size and Price.",
+  "t": "उदाहरण एक बेकरी का मेनू है। शीट में सबसे ऊपर एक नोट है, फिर एक खाली पंक्ति, और फिर Item, Size और Price शीर्षकों वाली टेबल।"
+ },
+ "6932b7acd31e": {
+  "en": "<strong>It isn’t live.</strong> The website changes when the build runs, not when somebody presses Save.",
+  "t": "<strong>यह लाइव नहीं है।</strong> वेबसाइट तब बदलती है जब बिल्ड चलता है, तब नहीं जब कोई सेव दबाता है।"
+ },
+ "7242e335c760": {
+  "en": "To change a price, somebody now edits the workbook and uploads it to the repository. The rest happens on its own.",
+  "t": "अब दाम बदलने के लिए कोई वर्कबुक को संपादित करके रिपॉज़िटरी में अपलोड कर देता है। बाकी अपने आप होता है।"
+ },
+ "7de71f0abe7c": {
+  "en": "<strong>Check the values.</strong> A price that doubled overnight is probably a typing mistake, and the script can ask before it publishes.",
+  "t": "<strong>मान जाँचें।</strong> जो दाम रातों-रात दुगना हो गया वह शायद टाइपिंग की गलती है, और स्क्रिप्ट प्रकाशित करने से पहले पूछ सकती है।"
+ },
+ "824c8a2d5772": {
+  "en": "If your business runs on workbooks that nobody dares to replace, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can connect them to the rest of your systems.",
+  "t": "अगर आपका कारोबार ऐसी वर्कबुक पर चलता है जिन्हें बदलने की हिम्मत कोई नहीं करता, तो <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> उन्हें आपके बाकी सिस्टम से जोड़ सकता है।"
+ },
+ "91424f771482": {
+  "en": "<strong>Print what changed.</strong> Compare the new rows with the last build, and list the differences in the pull request.",
+  "t": "<strong>जो बदला उसे दिखाएँ।</strong> नई पंक्तियों की तुलना पिछले बिल्ड से करें, और फ़र्क की सूची पुल रिक्वेस्ट में दें।"
+ },
+ "97eec9c5f39a": {
+  "en": "Stop copying cells into a website. Let the build read the file.",
+  "t": "सेल को वेबसाइट में कॉपी करना बंद करें। फ़ाइल पढ़ने का काम बिल्ड को करने दें।"
+ },
+ "99254c102d0d": {
+  "en": "Somebody on your team keeps the price list in Excel. They know that file well, and it is always right. The website has the same prices, typed in by hand, and it is right on most days. When a customer points at the wrong price, nobody can say which copy was missed.",
+  "t": "आपकी टीम में कोई Excel में दाम की सूची रखता है। वह उस फ़ाइल को अच्छी तरह जानता है, और वह हमेशा सही होती है। वेबसाइट पर वही दाम हैं, हाथ से टाइप किए हुए, और वह ज़्यादातर दिन सही होती है। जब कोई ग्राहक गलत दाम की ओर इशारा करता है, तो कोई नहीं बता सकता कि कौन-सी कॉपी छूट गई।"
+ },
+ "9ce5bf19770e": {
+  "en": "Three details in it save trouble later:",
+  "t": "इसकी तीन बारीकियाँ बाद की परेशानी बचाती हैं:"
+ },
+ "9e0375b86809": {
+  "en": "A script that reads a file made by people has to expect people. Rename the Price column to “Cost” and run it again:",
+  "t": "लोगों की बनाई फ़ाइल पढ़ने वाली स्क्रिप्ट को लोगों के हिसाब से तैयार रहना पड़ता है। Price कॉलम का नाम बदलकर “Cost” करें और इसे फिर चलाएँ:"
+ },
+ "9fa1ccc6e9be": {
+  "en": "Run the script before the step that publishes your site. In GitHub Actions, that is:",
+  "t": "स्क्रिप्ट को उस चरण से पहले चलाएँ जो आपकी साइट प्रकाशित करता है। GitHub Actions में यह ऐसा होगा:"
+ },
+ "acab3dc3aa3b": {
+  "en": "<strong>It can’t work out formulas.</strong> openpyxl reads the result that Excel saved with the file. If another program wrote the file and never calculated it, the cell comes back empty. In a test, the price check above caught that.",
+  "t": "<strong>यह फ़ॉर्मूला हल नहीं कर सकती।</strong> openpyxl वही नतीजा पढ़ता है जो Excel ने फ़ाइल के साथ सहेजा। अगर फ़ाइल किसी दूसरे प्रोग्राम ने लिखी और कभी गणना नहीं की, तो सेल खाली आता है। एक टेस्ट में ऊपर वाली दाम की जाँच ने इसे पकड़ लिया।"
+ },
+ "b6a36baf2fdf": {
+  "en": "<strong>It never writes to the workbook.</strong> The person who owns the file can trust that it stays theirs.",
+  "t": "<strong>यह वर्कबुक में कभी कुछ नहीं लिखती।</strong> फ़ाइल का मालिक भरोसा रख सकता है कि वह उसी की रहेगी।"
+ },
+ "b7e485d04507": {
+  "en": "The page now has a heading for each sheet and a table under it. Add your own layout around that, or save the rows as JSON and let your website’s templates do the rest.",
+  "t": "अब पेज में हर शीट का एक शीर्षक और उसके नीचे एक टेबल है। इसके चारों ओर अपना लेआउट जोड़ें, या पंक्तियों को JSON के रूप में सहेजें और बाकी काम अपनी वेबसाइट के टेम्पलेट को करने दें।"
+ },
+ "c043186a0d5a": {
+  "en": "Build a web page straight from an Excel workbook with a short Python script, so a price changed in the file is the price on the website.",
+  "t": "एक छोटी Python स्क्रिप्ट से सीधे Excel वर्कबुक से वेब पेज बनाएँ, ताकि फ़ाइल में बदला गया दाम ही वेबसाइट का दाम हो।"
+ },
+ "c508166eed40": {
+  "en": "In both cases the build stops, so the old page stays online. A menu that is one day old is better than a menu with a missing price.",
+  "t": "दोनों मामलों में बिल्ड रुक जाता है, इसलिए पुराना पेज ऑनलाइन रहता है। एक दिन पुराना मेनू उस मेनू से बेहतर है जिसमें कोई दाम गायब हो।"
+ },
+ "c92ec0855f6a": {
+  "en": "<a href=\"https://openpyxl.readthedocs.io/\">openpyxl</a> is a free Python library that opens <code>.xlsx</code> files. It doesn’t need Excel, so it also runs on a build server.",
+  "t": "<a href=\"https://openpyxl.readthedocs.io/\">openpyxl</a> एक मुफ़्त Python लाइब्रेरी है जो <code>.xlsx</code> फ़ाइलें खोलती है। इसे Excel की ज़रूरत नहीं, इसलिए यह बिल्ड सर्वर पर भी चलती है।"
+ },
+ "cd232392f1fa": {
+  "en": "When Excel Is the Real Source: Building Web Pages from a Workbook · Blog",
+  "t": "जब असली स्रोत Excel हो: वर्कबुक से वेब पेज बनाना · ब्लॉग"
+ },
+ "d03c782f67c2": {
+  "en": "When Excel Is the Real Source: Building Web Pages from a Workbook",
+  "t": "जब असली स्रोत Excel हो: वर्कबुक से वेब पेज बनाना"
+ },
+ "d23ed41f659c": {
+  "en": "Step 1: Install the reader",
+  "t": "चरण 1: रीडर इंस्टॉल करें"
+ },
+ "d545392fbc9c": {
+  "en": "Step 2: Write the script",
+  "t": "चरण 2: स्क्रिप्ट लिखें"
+ },
+ "d6555914b4d1": {
+  "en": "<strong>It can’t merge two edits.</strong> Git shows that the workbook changed, but not which cells. One person should own the file.",
+  "t": "<strong>यह दो संपादनों को मर्ज नहीं कर सकती।</strong> Git दिखाता है कि वर्कबुक बदली, पर यह नहीं कि कौन-से सेल। फ़ाइल की ज़िम्मेदारी एक ही व्यक्ति की होनी चाहिए।"
+ },
+ "e31538cbfdb7": {
+  "en": "<strong>It publishes only the columns you name.</strong> That protects you on the page. If the repository is public, though, the whole workbook is public, with its hidden sheets and comments. Keep cost prices in another file.",
+  "t": "<strong>यह सिर्फ़ वही कॉलम प्रकाशित करती है जिनके नाम आप देते हैं।</strong> पेज पर यह आपको बचाता है। पर अगर रिपॉज़िटरी सार्वजनिक है, तो पूरी वर्कबुक सार्वजनिक है, अपनी छिपी शीट और टिप्पणियों समेत। लागत के दाम किसी दूसरी फ़ाइल में रखें।"
+ },
+ "ed63ff9ff8fe": {
+  "en": "This article shows how to make the workbook the only copy, by letting the website’s build read it every time.",
+  "t": "यह लेख दिखाता है कि वर्कबुक को ही इकलौती कॉपी कैसे बनाएँ, इस तरह कि वेबसाइट का बिल्ड उसे हर बार पढ़े।"
+ },
+ "ed64e4fc215c": {
+  "en": "<strong>Option B: Move the data into a database.</strong> You get an editing screen, permissions and history. You also ask the person who knows the data to give up the tool they are good at, and somebody has to build the replacement. For thousands of rows or several editors, that is worth it.",
+  "t": "<strong>विकल्प B: डेटा को डेटाबेस में ले जाएँ।</strong> आपको संपादन की स्क्रीन, अनुमतियाँ और इतिहास मिलते हैं। आप उस व्यक्ति से, जो डेटा जानता है, वह औज़ार छोड़ने को भी कहते हैं जिसमें वह माहिर है, और किसी को उसका विकल्प बनाना पड़ता है। हज़ारों पंक्तियों या कई संपादकों के लिए यह फ़ायदे का सौदा है।"
+ },
+ "f8a0d3f4d8bc": {
+  "en": "Leave a price empty, and you get the row to fix:",
+  "t": "कोई दाम खाली छोड़ें, और आपको वह पंक्ति मिलती है जिसे ठीक करना है:"
+ }
+}

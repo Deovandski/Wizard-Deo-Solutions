@@ -1,0 +1,134 @@
+{
+ "05db14d89690": {
+  "en": "Show the last few errors of the page, after checking that they contain nothing private.",
+  "t": "แสดงข้อผิดพลาดล่าสุดไม่กี่รายการของหน้า หลังตรวจแล้วว่าไม่มีข้อมูลส่วนตัว"
+ },
+ "069b2ab0bb59": {
+  "en": "A debug page is opened when something is already broken, so it has to survive that. Each fact is read on its own, with a limit of a second and a half. Whatever fails says “not shared” and leaves the others alone. If the browser refuses to copy, the text appears in a box.",
+  "t": "หน้าดีบักถูกเปิดตอนที่มีบางอย่างพังอยู่แล้ว มันจึงต้องรอดจากสถานการณ์นั้นให้ได้ ข้อเท็จจริงแต่ละข้อถูกอ่านแยกกัน โดยจำกัดเวลาหนึ่งวินาทีครึ่ง ข้อไหนล้มเหลวจะขึ้นว่า “not shared” และไม่กระทบข้ออื่น ถ้าเบราว์เซอร์ไม่ยอมให้คัดลอก ข้อความจะปรากฏในกล่องแทน"
+ },
+ "1c322868643a": {
+  "en": "If your repository is private, think about whether the commit should be public. The build number alone is enough to find it.",
+  "t": "ถ้า repository ของคุณเป็นแบบส่วนตัว ให้คิดก่อนว่า commit ควรเปิดเผยหรือไม่ แค่หมายเลข build ก็เพียงพอที่จะหามันเจอ"
+ },
+ "235976a32dd1": {
+  "en": "This is <code>site/debug.html</code>:",
+  "t": "นี่คือ <code>site/debug.html</code>:"
+ },
+ "282a0346f920": {
+  "en": "Add the facts that caused your last three support conversations. Those are better than any list from me.",
+  "t": "เพิ่มข้อเท็จจริงที่เป็นต้นเหตุของการคุยกับฝ่ายซัพพอร์ตสามครั้งล่าสุดของคุณ สิ่งเหล่านั้นดีกว่ารายการใดๆ จากผม"
+ },
+ "2b3247706a8d": {
+  "en": "<strong>It isn’t anonymous.</strong> The browser, language, window size and time zone together say something about a person. That is why the page only shows them, and the visitor sends them.",
+  "t": "<strong>มันไม่ได้ปกปิดตัวตน</strong> เบราว์เซอร์ ภาษา ขนาดหน้าต่าง และเขตเวลารวมกันแล้วบอกอะไรบางอย่างเกี่ยวกับคนคนหนึ่งได้ นั่นคือเหตุผลที่หน้านี้แค่แสดงข้อมูล และผู้เข้าชมเป็นคนส่งเอง"
+ },
+ "2dde8c557a8b": {
+  "en": "Step 5: Put the link where people get stuck",
+  "t": "ขั้นตอนที่ 5: วางลิงก์ไว้ตรงที่คนติดปัญหา"
+ },
+ "2f10a8da7569": {
+  "en": "One page that collects the answers you would otherwise ask for in five emails.",
+  "t": "หน้าเดียวที่รวบรวมคำตอบซึ่งปกติคุณต้องถามผ่านอีเมลห้าฉบับ"
+ },
+ "33f7406aa905": {
+  "en": "When \"It Doesn't Work\" Is the Whole Bug Report: Building a Debug Page",
+  "t": "เมื่อรายงานบั๊กมีแค่ “มันใช้ไม่ได้”: สร้างหน้าดีบัก"
+ },
+ "3d372847ce71": {
+  "en": "Step 2: Write the page",
+  "t": "ขั้นตอนที่ 2: เขียนหน้าเว็บ"
+ },
+ "401a3256269d": {
+  "en": "“The site doesn’t work.” You ask which browser they use. They say Google. You ask whether they see the new version. They don’t know, and there is no reason why they should. Three days and five emails later, it turns out that their browser blocks storage.",
+  "t": "“เว็บไซต์ใช้ไม่ได้” คุณถามว่าเขาใช้เบราว์เซอร์อะไร เขาตอบว่า Google คุณถามว่าเห็นเวอร์ชันใหม่ไหม เขาไม่รู้ และก็ไม่มีเหตุผลที่เขาจะต้องรู้ สามวันกับอีเมลห้าฉบับผ่านไป จึงได้รู้ว่าเบราว์เซอร์ของเขาบล็อกพื้นที่จัดเก็บ"
+ },
+ "457c2d9b815e": {
+  "en": "Build a small debug page that shows the version, the browser and what is blocked, with a Copy button and nothing sent behind your visitor's back.",
+  "t": "สร้างหน้าดีบักเล็กๆ ที่แสดงเวอร์ชัน เบราว์เซอร์ และสิ่งที่ถูกบล็อก พร้อมปุ่มคัดลอก โดยไม่ส่งอะไรลับหลังผู้เข้าชม"
+ },
+ "4b2e53987e35": {
+  "en": "<strong>Browsers don’t always tell the truth.</strong> Many of them simplify their name and version on purpose.",
+  "t": "<strong>เบราว์เซอร์ไม่ได้บอกความจริงเสมอไป</strong> หลายตัวตั้งใจทำให้ชื่อและเวอร์ชันของตัวเองเรียบง่ายลง"
+ },
+ "5531ddc196f8": {
+  "en": "In a test, the page still worked with its build file missing, with storage blocked and with the clipboard refused. This is part of what the Copy button gave:",
+  "t": "ในการทดสอบ หน้านี้ยังใช้งานได้แม้ไฟล์ build หายไป พื้นที่จัดเก็บถูกบล็อก และคลิปบอร์ดถูกปฏิเสธ นี่คือส่วนหนึ่งของสิ่งที่ได้จากปุ่มคัดลอก:"
+ },
+ "6076bd9a8e8a": {
+  "en": "When \"It Doesn't Work\" Is the Whole Bug Report: Building a Debug Page · Blog",
+  "t": "เมื่อรายงานบั๊กมีแค่ “มันใช้ไม่ได้”: สร้างหน้าดีบัก · บล็อก"
+ },
+ "672a6b8945e1": {
+  "en": "<strong>It doesn’t see the error itself.</strong> It describes the place where it happened. You still need to know what the person was doing.",
+  "t": "<strong>มันไม่เห็นตัวข้อผิดพลาดเอง</strong> มันบรรยายที่ที่ข้อผิดพลาดเกิดขึ้น คุณยังต้องรู้ว่าคนคนนั้นกำลังทำอะไรอยู่"
+ },
+ "6f3f70099024": {
+  "en": "This article shows how to build one page that collects those answers. Your visitor opens it, presses Copy and pastes the result into their message.",
+  "t": "บทความนี้แสดงวิธีสร้างหน้าเดียวที่รวบรวมคำตอบเหล่านั้น ผู้เข้าชมเปิดหน้านี้ กดคัดลอก แล้ววางผลลัพธ์ลงในข้อความของเขา"
+ },
+ "8cc68a8642ad": {
+  "en": "Step 1: Write down what was built",
+  "t": "ขั้นตอนที่ 1: จดว่า build อะไรออกมา"
+ },
+ "8f4ecf24433d": {
+  "en": "<strong>Option B: An error tracking service.</strong> It records errors as they happen, with details that no visitor could give you. For a busy product, this is worth paying for. It also sends data about your visitors to another company, which belongs in your privacy policy.",
+  "t": "<strong>ทางเลือก B: บริการติดตามข้อผิดพลาด</strong> มันบันทึกข้อผิดพลาดตอนที่เกิดขึ้น พร้อมรายละเอียดที่ผู้เข้าชมคนไหนก็ให้คุณไม่ได้ สำหรับผลิตภัณฑ์ที่มีคนใช้มาก นี่คุ้มค่าที่จะจ่าย แต่มันก็ส่งข้อมูลเกี่ยวกับผู้เข้าชมของคุณไปให้บริษัทอื่นด้วย ซึ่งต้องระบุไว้ในนโยบายความเป็นส่วนตัว"
+ },
+ "92eefc8a0a24": {
+  "en": "For a program on a computer, a log file is the better form. My <a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager\">LED Matrix Manager</a> has an optional debug mode that writes one line a minute and keeps two weeks of files on the person’s own computer.",
+  "t": "สำหรับโปรแกรมบนคอมพิวเตอร์ ไฟล์ล็อกเป็นรูปแบบที่ดีกว่า <a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager\">LED Matrix Manager</a> ของผมมีโหมดดีบักให้เลือกเปิด ซึ่งเขียนนาทีละหนึ่งบรรทัด และเก็บไฟล์ไว้สองสัปดาห์บนคอมพิวเตอร์ของผู้ใช้เอง"
+ },
+ "9637237350bd": {
+  "en": "This is <code>site/debug.js</code>:",
+  "t": "นี่คือ <code>site/debug.js</code>:"
+ },
+ "977dee65fb8b": {
+  "en": "The <code>noindex</code> line asks search engines to leave the page out of their results.",
+  "t": "บรรทัด <code>noindex</code> ขอให้เครื่องมือค้นหาไม่แสดงหน้านี้ในผลลัพธ์"
+ },
+ "9a2b7729f69b": {
+  "en": "<strong>It can’t open if your whole site is down.</strong> Then you have a different problem, and you already know about it.",
+  "t": "<strong>มันเปิดไม่ได้ถ้าเว็บไซต์ของคุณล่มทั้งหมด</strong> แบบนั้นคุณมีปัญหาอีกเรื่อง และคุณก็รู้อยู่แล้ว"
+ },
+ "a17ec8a9f9c0": {
+  "en": "<strong>Option A: Ask better questions.</strong> A form with “Browser” and “Version” fields costs nothing to build. People fill it in with their best guess.",
+  "t": "<strong>ทางเลือก A: ถามคำถามให้ดีขึ้น</strong> แบบฟอร์มที่มีช่อง “เบราว์เซอร์” และ “เวอร์ชัน” ไม่มีต้นทุนในการสร้าง แต่ผู้คนจะกรอกตามที่เดาได้ดีที่สุด"
+ },
+ "abb8e38fb119": {
+  "en": "Step 3: Ask the browser",
+  "t": "ขั้นตอนที่ 3: ถามเบราว์เซอร์"
+ },
+ "c298998f916f": {
+  "en": "If support for your app takes more time than building it, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you see what is going on.",
+  "t": "ถ้าการซัพพอร์ตแอปของคุณใช้เวลามากกว่าการสร้างมัน <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> ช่วยให้คุณเห็นว่าเกิดอะไรขึ้นได้"
+ },
+ "d04b171dd3ab": {
+  "en": "Step 4: Break it before your visitors do",
+  "t": "ขั้นตอนที่ 4: ทำให้มันพังก่อนที่ผู้เข้าชมจะทำ"
+ },
+ "d247363caaeb": {
+  "en": "Each line answers a question that you no longer have to ask. “Built” tells you whether they have today’s version. “Offline copy in charge” tells you whether a service worker may be giving them an old one.",
+  "t": "แต่ละบรรทัดตอบคำถามที่คุณไม่ต้องถามอีกต่อไป “Built” บอกว่าเขาใช้เวอร์ชันของวันนี้หรือไม่ “Offline copy in charge” บอกว่า service worker อาจกำลังส่งเวอร์ชันเก่าให้เขาหรือไม่"
+ },
+ "d3b9a400a4ae": {
+  "en": "<strong>Option C: A debug page.</strong> It shows what the browser is willing to say, and the visitor decides whether to send it to you. It is a good fit for a company website, an internal tool or a small app.",
+  "t": "<strong>ทางเลือก C: หน้าดีบัก</strong> มันแสดงสิ่งที่เบราว์เซอร์ยอมบอก และผู้เข้าชมเป็นคนตัดสินใจว่าจะส่งให้คุณหรือไม่ เหมาะกับเว็บไซต์บริษัท เครื่องมือภายใน หรือแอปเล็กๆ"
+ },
+ "e8d154cff1cc": {
+  "en": "The first question is always which version they have. Save this as <code>tools/build-facts.mjs</code> and run it at the end of your build:",
+  "t": "คำถามแรกเสมอคือเขาใช้เวอร์ชันไหน บันทึกเป็น <code>tools/build-facts.mjs</code> แล้วรันตอนท้ายของ build:"
+ },
+ "eb7e3bd7b552": {
+  "en": "Add it to your contact page and to your error page: “Something not working? Open this page and send us what it says.”",
+  "t": "เพิ่มมันลงในหน้าติดต่อและหน้าข้อผิดพลาดของคุณ: “มีอะไรใช้ไม่ได้ใช่ไหม? เปิดหน้านี้แล้วส่งข้อความที่เห็นมาให้เรา”"
+ },
+ "f869efa5fa9f": {
+  "en": "A vague bug report is rarely the visitor’s fault. They told you everything they could see. A debug page lets them show you the rest, and it lets them decide to do so.",
+  "t": "รายงานบั๊กที่คลุมเครือแทบไม่เคยเป็นความผิดของผู้เข้าชม เขาบอกทุกอย่างที่เขาเห็นแล้ว หน้าดีบักช่วยให้เขาแสดงส่วนที่เหลือให้คุณดู และให้เขาเป็นคนตัดสินใจว่าจะทำหรือไม่"
+ },
+ "fe85d4bc0119": {
+  "en": "Several of my websites have one, at <code>/debug/</code>. On <a href=\"https://deovandski.github.io/Wizard-Deo-Solutions/debug/\">this site</a> it looks like an old terminal, because I enjoy those. The version below is plain, and it does the same job.",
+  "t": "เว็บไซต์หลายแห่งของผมมีหน้านี้ อยู่ที่ <code>/debug/</code> บน<a href=\"https://deovandski.github.io/Wizard-Deo-Solutions/debug/\">เว็บไซต์นี้</a>มันดูเหมือนเทอร์มินัลเก่า เพราะผมชอบแบบนั้น เวอร์ชันข้างล่างนี้เรียบๆ แต่ทำงานได้เหมือนกัน"
+ }
+}

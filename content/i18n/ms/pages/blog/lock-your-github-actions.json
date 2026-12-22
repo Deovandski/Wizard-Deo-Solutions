@@ -1,0 +1,158 @@
+{
+ "07d4023d3e30": {
+  "en": "Step 3: Keep it up to date",
+  "t": "Langkah 3: Pastikan ia terkini"
+ },
+ "08c4581fe32c": {
+  "en": "When a Version Tag Isn't a Version: Locking Your GitHub Actions · Blog",
+  "t": "Apabila Tag Versi Bukan Versi: Mengunci GitHub Actions Anda · Blog"
+ },
+ "0cac1e7e191e": {
+  "en": "This website uses the lockfile instead. At the time of writing, my other projects still use tags.",
+  "t": "Laman web ini pula menggunakan lockfile. Pada masa artikel ini ditulis, projek saya yang lain masih menggunakan tag."
+ },
+ "298594d3d3b3": {
+  "en": "Compare that list with your privacy policy. If the policy doesn’t mention a site on the list, one of the two is wrong.",
+  "t": "Bandingkan senarai itu dengan dasar privasi anda. Jika dasar itu tidak menyebut sesuatu laman dalam senarai, salah satu daripada kedua-duanya salah."
+ },
+ "2a376695f520": {
+  "en": "<strong>It doesn’t cover everything a build downloads.</strong> A step that fetches a program with <code>curl</code> needs its own check against a known checksum.",
+  "t": "<strong>Ia tidak meliputi semua yang dimuat turun oleh binaan.</strong> Langkah yang mengambil program dengan <code>curl</code> memerlukan semakannya sendiri terhadap checksum yang diketahui."
+ },
+ "2cafbd89e789": {
+  "en": "You need the GitHub command line tool, <code>gh</code>.",
+  "t": "Anda memerlukan alat baris perintah GitHub, <code>gh</code>."
+ },
+ "2f28f170d4e1": {
+  "en": "Your build uses an action written by someone else. The line in your workflow says <code>@v7</code>, and you reviewed that version when you added it. This morning the same line ran different code, because somebody moved the tag. Nothing in your repository changed, so there was nothing to review.",
+  "t": "Binaan anda menggunakan action yang ditulis oleh orang lain. Baris dalam aliran kerja anda menyatakan <code>@v7</code>, dan anda menyemak versi itu ketika menambahnya. Pagi ini baris yang sama menjalankan kod yang berbeza, kerana seseorang mengalihkan tag itu. Tiada apa-apa dalam repositori anda berubah, jadi tiada apa-apa untuk disemak."
+ },
+ "2fafd4936c13": {
+  "en": "The code in your build can change without a commit. Here is how to stop that.",
+  "t": "Kod dalam binaan anda boleh berubah tanpa commit. Inilah cara menghentikannya."
+ },
+ "37c98c2bf283": {
+  "en": "This was the standard advice for years, and it is still far better than a tag. It has two weak spots. Nobody can read the number, so everyone relies on the comment being right. And if that action uses other actions inside, those can still move.",
+  "t": "Inilah nasihat standard selama bertahun-tahun, dan ia masih jauh lebih baik daripada tag. Ia ada dua titik lemah. Tiada sesiapa dapat membaca nombor itu, jadi semua orang bergantung pada ulasan yang betul. Dan jika action itu menggunakan action lain di dalamnya, yang itu masih boleh dialihkan."
+ },
+ "3f4b1d73c88f": {
+  "en": "If your repository can use a lockfile, choose Option C. If it can’t, choose Option B.",
+  "t": "Jika repositori anda boleh menggunakan lockfile, pilih Pilihan C. Jika tidak, pilih Pilihan B."
+ },
+ "435888fc3775": {
+  "en": "What locking doesn’t do",
+  "t": "Apa yang tidak dilakukan oleh penguncian"
+ },
+ "5870c6a4795a": {
+  "en": "An open source Python script in my collection, <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Pin-GitHubActions\">Pin-GitHubActions</a>, looks up the commit behind each tag and writes Option B for you:",
+  "t": "Skrip Python sumber terbuka dalam koleksi saya, <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Pin-GitHubActions\">Pin-GitHubActions</a>, mencari commit di sebalik setiap tag dan menulis Pilihan B untuk anda:"
+ },
+ "5966a01b84b0": {
+  "en": "<strong>Run the outside contact check on every pull request.</strong> With a small rule file, it fails when a new site appears.",
+  "t": "<strong>Jalankan semakan hubungan luar pada setiap pull request.</strong> Dengan fail peraturan yang kecil, ia gagal apabila laman baharu muncul."
+ },
+ "6358a099e40d": {
+  "en": "If you want an AI agent to go through this with you, I published <a href=\"https://www.agensi.io/skills/ci-supply-chain-lockdown\">CI Supply Chain Lockdown</a>. It uses Option B, commit pinning, and also checks downloaded tools and outside contacts.",
+  "t": "Jika anda mahu ejen AI menelitinya bersama anda, saya telah menerbitkan <a href=\"https://www.agensi.io/skills/ci-supply-chain-lockdown\">CI Supply Chain Lockdown</a>. Ia menggunakan Pilihan B, penyematan commit, dan juga menyemak alat yang dimuat turun serta hubungan ke luar."
+ },
+ "659b60c63723": {
+  "en": "<strong>Option B: Pin the commit.</strong> A full commit number can’t be moved:",
+  "t": "<strong>Pilihan B: Sematkan commit.</strong> Nombor commit yang penuh tidak boleh dialihkan:"
+ },
+ "69b732092ef1": {
+  "en": "<strong>Option C: Use a lockfile.</strong> Since October 28, 2026, GitHub has a <a href=\"https://blog.github.com/changelog/2026-10-28-github-actions-workflow-lockfiles-are-generally-available/\">lockfile for workflows</a>. It records the exact commit of every action you use, including the ones they use themselves, and GitHub checks it on every run. GitHub’s own guide calls it <a href=\"https://docs.github.com/en/actions/reference/security/secure-use\">the strongest protection available</a>, ahead of commit pinning.",
+  "t": "<strong>Pilihan C: Gunakan lockfile.</strong> Sejak 28 Oktober 2026, GitHub mempunyai <a href=\"https://blog.github.com/changelog/2026-10-28-github-actions-workflow-lockfiles-are-generally-available/\">lockfile untuk aliran kerja</a>. Ia merekodkan commit yang tepat bagi setiap action yang anda gunakan, termasuk yang digunakan oleh action itu sendiri, dan GitHub menyemaknya pada setiap larian. Panduan GitHub sendiri memanggilnya <a href=\"https://docs.github.com/en/actions/reference/security/secure-use\">perlindungan terkuat yang ada</a>, mendahului penyematan commit."
+ },
+ "6bceebba9b32": {
+  "en": "Read the whole diff before you commit. You are choosing the code that will run with access to your repository.",
+  "t": "Baca keseluruhan diff sebelum anda membuat commit. Anda sedang memilih kod yang akan berjalan dengan akses kepada repositori anda."
+ },
+ "776be1675f80": {
+  "en": "It opens a pull request for new releases and updates the lockfile with it. After you add or remove an action yourself, run <code>gh actions-lock</code> again.",
+  "t": "Ia membuka pull request untuk keluaran baharu dan mengemas kini lockfile bersamanya. Selepas anda sendiri menambah atau membuang action, jalankan <code>gh actions-lock</code> sekali lagi."
+ },
+ "7dc491debaa4": {
+  "en": "This is not a theory. In March 2025, attackers moved the version tags of a popular action, <code>tj-actions/changed-files</code>, to code that <a href=\"https://socket.dev/blog/github-actions-supply-chain-attack-puts-thousands-of-projects-at-risk\">printed secrets into the build logs</a>. More than 23,000 repositories were using it at the time.",
+  "t": "Ini bukan teori. Pada Mac 2025, penyerang mengalihkan tag versi bagi action yang popular, <code>tj-actions/changed-files</code>, ke kod yang <a href=\"https://socket.dev/blog/github-actions-supply-chain-attack-puts-thousands-of-projects-at-risk\">mencetak rahsia ke dalam log binaan</a>. Lebih daripada 23,000 repositori menggunakannya pada masa itu."
+ },
+ "878ee7eeaaf5": {
+  "en": "Locked code doesn’t fix its own bugs. Turn on Dependabot for actions in <code>.github/dependabot.yml</code>:",
+  "t": "Kod yang dikunci tidak membaiki pepijatnya sendiri. Hidupkan Dependabot untuk action dalam <code>.github/dependabot.yml</code>:"
+ },
+ "8c7d9e8c6804": {
+  "en": "Step 2: Create the lockfile",
+  "t": "Langkah 2: Cipta lockfile"
+ },
+ "93409236d191": {
+  "en": "<strong>It doesn’t make the code safe.</strong> You lock whatever is there today. If it is already bad, you have locked that in.",
+  "t": "<strong>Ia tidak menjadikan kod itu selamat.</strong> Anda mengunci apa sahaja yang ada hari ini. Jika ia sudah buruk, anda telah menguncinya begitu."
+ },
+ "95bd63c8cfd2": {
+  "en": "<strong>Use fewer actions.</strong> Every action you replace with two lines of shell is one you no longer have to watch.",
+  "t": "<strong>Gunakan lebih sedikit action.</strong> Setiap action yang anda gantikan dengan dua baris shell ialah satu action yang tidak perlu lagi anda awasi."
+ },
+ "95c2a3bad844": {
+  "en": "This article shows how to fix the exact code your workflows run, and how to find every other outside site your project talks to.",
+  "t": "Artikel ini menunjukkan cara menetapkan kod tepat yang dijalankan oleh aliran kerja anda, dan cara mencari setiap laman luar lain yang dihubungi oleh projek anda."
+ },
+ "a0a22a60d021": {
+  "en": "My fishing game is pinned this way, and its build runs the check. It reports:",
+  "t": "Permainan memancing saya disematkan dengan cara ini, dan binaannya menjalankan semakan itu. Ia melaporkan:"
+ },
+ "a5c28048455b": {
+  "en": "These steps follow <a href=\"https://docs.github.com/en/actions/how-tos/secure-your-work/lock-workflow-dependencies\">GitHub’s guide</a>. This website is locked this way, and you can read <a href=\"https://github.com/Deovandski/Wizard-Deo-Solutions/blob/main/.github/workflows/actions.lock\">its lockfile</a>.",
+  "t": "Langkah ini mengikut <a href=\"https://docs.github.com/en/actions/how-tos/secure-your-work/lock-workflow-dependencies\">panduan GitHub</a>. Laman web ini dikunci dengan cara ini, dan anda boleh membaca <a href=\"https://github.com/Deovandski/Wizard-Deo-Solutions/blob/main/.github/workflows/actions.lock\">lockfilenya</a>."
+ },
+ "a84529895fdb": {
+  "en": "You review the code that your team writes. The code that builds and publishes it deserves the same. Locking it takes a few minutes and turns a silent change into a pull request that someone can read.",
+  "t": "Anda menyemak kod yang ditulis oleh pasukan anda. Kod yang membina dan menerbitkannya patut mendapat layanan yang sama. Menguncinya mengambil masa beberapa minit dan menukar perubahan senyap menjadi pull request yang boleh dibaca oleh seseorang."
+ },
+ "ac22eb6b1054": {
+  "en": "This writes <code>.github/workflows/actions.lock</code>. It also changes your workflow files to name the exact release, so <code>@v7</code> can become <code>@v7.0.1</code>. An entry looks like this in GitHub’s documentation:",
+  "t": "Ini menulis <code>.github/workflows/actions.lock</code>. Ia juga mengubah fail aliran kerja anda supaya menamakan keluaran yang tepat, jadi <code>@v7</code> boleh menjadi <code>@v7.0.1</code>. Satu entri kelihatan seperti ini dalam dokumentasi GitHub:"
+ },
+ "bb800b002214": {
+  "en": "Your workflows are only half of it",
+  "t": "Aliran kerja anda hanya separuh daripadanya"
+ },
+ "bc0a0b427b7d": {
+  "en": "Another script in the same collection, <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Find-OutboundContacts\">Find-OutboundContacts</a>, reads your source files and lists those places:",
+  "t": "Satu lagi skrip dalam koleksi yang sama, <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Find-OutboundContacts\">Find-OutboundContacts</a>, membaca fail sumber anda dan menyenaraikan tempat-tempat itu:"
+ },
+ "bf3a42db9a73": {
+  "en": "Lock the versions you want to keep, so update old actions first. Then, in your repository:",
+  "t": "Kunci versi yang ingin anda simpan, jadi kemas kini action lama dahulu. Kemudian, dalam repositori anda:"
+ },
+ "c3a6aa345960": {
+  "en": "Step 1: Install the extension",
+  "t": "Langkah 1: Pasang sambungan"
+ },
+ "d4952ab723b8": {
+  "en": "<strong>Option A: Trust the tag.</strong> <code>actions/checkout@v7</code> is easy to read and gets fixes by itself. It is also a pointer that its owner, or whoever takes over the owner’s account, can move at any time.",
+  "t": "<strong>Pilihan A: Percayakan tag.</strong> <code>actions/checkout@v7</code> mudah dibaca dan mendapat pembaikan dengan sendirinya. Ia juga penunjuk yang boleh dialihkan pada bila-bila masa oleh pemiliknya, atau oleh sesiapa yang mengambil alih akaun pemilik itu."
+ },
+ "ddecd6c15659": {
+  "en": "<strong>Require it.</strong> GitHub has a policy that refuses to run workflows that are not in the lockfile. Start with one repository.",
+  "t": "<strong>Wajibkannya.</strong> GitHub ada dasar yang enggan menjalankan aliran kerja yang tiada dalam lockfile. Mulakan dengan satu repositori."
+ },
+ "de8a3798c31a": {
+  "en": "If you can’t use a lockfile",
+  "t": "Jika anda tidak boleh menggunakan lockfile"
+ },
+ "e237fb9d0b72": {
+  "en": "<strong>It doesn’t limit what an action may do.</strong> Give each workflow the smallest <code>permissions</code> it needs.",
+  "t": "<strong>Ia tidak mengehadkan apa yang boleh dibuat oleh action.</strong> Beri setiap aliran kerja <code>permissions</code> terkecil yang diperlukannya."
+ },
+ "e8ddbf2f2555": {
+  "en": "Setting up the lockfile",
+  "t": "Menyediakan lockfile"
+ },
+ "f55c59ae1c7d": {
+  "en": "For a small test page, it printed this:",
+  "t": "Untuk satu halaman ujian yang kecil, ia memaparkan ini:"
+ },
+ "f9ac693be808": {
+  "en": "Your website may load code from outside as well. A font, a script or a counter from another company can change just like a tag can.",
+  "t": "Laman web anda mungkin turut memuatkan kod dari luar. Fon, skrip atau pembilang daripada syarikat lain boleh berubah sama seperti tag."
+ }
+}

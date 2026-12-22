@@ -1,0 +1,210 @@
+{
+ "1049acf6a845": {
+  "en": "It should run as administrator for a reason. Windows can then make a snapshot of the disk, and the script copies from it. Without the snapshot, files that are open, such as your mailbox, may be skipped.",
+  "t": "Ada alasannya skrip ini harus dijalankan sebagai administrator. Dengan begitu, Windows bisa membuat snapshot disk, dan skrip menyalin dari sana. Tanpa snapshot, file yang sedang terbuka, seperti kotak surat Anda, mungkin terlewati."
+ },
+ "14579e42e4d9": {
+  "en": "<strong>Saved browser passwords may not open on another PC.</strong> Browsers protect them with your Windows account. Use a password manager, and don’t count on the copied file.",
+  "t": "<strong>Kata sandi yang tersimpan di browser mungkin tidak bisa dibuka di PC lain.</strong> Browser melindunginya dengan akun Windows Anda. Pakailah pengelola kata sandi, dan jangan mengandalkan file yang disalin."
+ },
+ "145a9fc8973e": {
+  "en": "Leave out",
+  "t": "Tinggalkan"
+ },
+ "18030811778d": {
+  "en": "<strong>Option C: Copy your files and settings, and write a list of the rest.</strong> You get normal folders that you can open anywhere. Programs are installed again from the list.",
+  "t": "<strong>Opsi C: Salin file dan pengaturan Anda, lalu tulis daftar untuk sisanya.</strong> Anda mendapat folder biasa yang bisa dibuka di mana saja. Program diinstal ulang berdasarkan daftar itu."
+ },
+ "25707c96c8d8": {
+  "en": "Back up a Windows PC to your own server with a PowerShell script, keep a list of your programs, and test that the files really come back.",
+  "t": "Cadangkan PC Windows ke server Anda sendiri dengan skrip PowerShell, simpan daftar program Anda, dan uji apakah file-filenya benar-benar bisa kembali."
+ },
+ "2a58ab6b0446": {
+  "en": "<strong>It doesn’t encrypt.</strong> The copy contains private files, and possibly keys and browser profiles. Limit who can open the share.",
+  "t": "<strong>Skrip ini tidak mengenkripsi.</strong> Salinannya berisi file pribadi, dan mungkin juga kunci serta profil browser. Batasi siapa yang bisa membuka folder bersama itu."
+ },
+ "2ef662d42404": {
+  "en": "When Your PC Dies: Backing Up What Windows Forgets",
+  "t": "Saat PC Anda Mati: Mencadangkan yang Dilupakan Windows"
+ },
+ "3564fc048365": {
+  "en": "A backup is a promise until you have opened a file from it. This script picks 50 random files from a folder and compares their content with the backup. Save it as <code>Test-Backup.ps1</code>:",
+  "t": "Cadangan hanyalah janji sampai Anda membuka satu file darinya. Skrip ini memilih 50 file acak dari sebuah folder dan membandingkan isinya dengan cadangan. Simpan sebagai <code>Test-Backup.ps1</code>:"
+ },
+ "3613ca56508d": {
+  "en": "When Your PC Dies: Backing Up What Windows Forgets · Blog",
+  "t": "Saat PC Anda Mati: Mencadangkan yang Dilupakan Windows · Blog"
+ },
+ "3b73c755728b": {
+  "en": "I use Option C, with <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/PowerShell/Backup-PC\">a script</a> that is free to copy.",
+  "t": "Saya memakai Opsi C, dengan <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/PowerShell/Backup-PC\">sebuah skrip</a> yang bebas disalin."
+ },
+ "3d287a3cef02": {
+  "en": "<strong>Option A: Sync your folders to the cloud.</strong> It is easy, and it covers most documents. It is not a complete backup. A file that you delete or damage is soon deleted or damaged in the cloud too, and you depend on how long your provider keeps old versions.",
+  "t": "<strong>Opsi A: Sinkronkan folder Anda ke cloud.</strong> Ini mudah, dan mencakup sebagian besar dokumen. Namun, ini bukan cadangan yang lengkap. File yang Anda hapus atau rusak akan segera terhapus atau rusak di cloud juga, dan Anda bergantung pada berapa lama penyedia Anda menyimpan versi lama."
+ },
+ "3e5d9c1dd9a5": {
+  "en": "A file that you changed after the backup is left out by <code>-Before</code>. A <code>MISSING</code> file can also be one that the backup skips on purpose, such as an installer.",
+  "t": "File yang Anda ubah setelah pencadangan dikecualikan oleh <code>-Before</code>. File <code>MISSING</code> juga bisa berarti file yang sengaja dilewati oleh cadangan, misalnya penginstal."
+ },
+ "4198a8e292e4": {
+  "en": "Settings of your programs",
+  "t": "Pengaturan program Anda"
+ },
+ "43b37f384790": {
+  "en": "Each run goes into a folder with the name of the PC and the date. <code>-KeepLast 8</code> deletes older backups once there are more than eight. Leave it out, and the script never deletes a backup.",
+  "t": "Setiap kali dijalankan, hasilnya masuk ke folder dengan nama PC dan tanggalnya. <code>-KeepLast 8</code> menghapus cadangan lama begitu jumlahnya lebih dari delapan. Tanpa opsi itu, skrip tidak pernah menghapus cadangan."
+ },
+ "48949fa356e6": {
+  "en": "<strong>Files that exist only in the cloud are skipped,</strong> so the backup doesn’t download your whole OneDrive.",
+  "t": "<strong>File yang hanya ada di cloud dilewati,</strong> supaya pencadangan tidak mengunduh seluruh isi OneDrive Anda."
+ },
+ "498699012313": {
+  "en": "This is the backup folder on my own server. Each computer has its own folder, and the script sits next to them, so every PC on the network can run the same copy.",
+  "t": "Ini folder cadangan di server saya sendiri. Setiap komputer punya foldernya sendiri, dan skripnya berada di sebelahnya, sehingga setiap PC di jaringan bisa menjalankan salinan yang sama."
+ },
+ "499002b61599": {
+  "en": "It writes a list of what it would copy. Read it. This is the moment to notice that your project folder is on <code>D:</code>, which you can add with <code>-AdditionalPaths 'D:\\Projects'</code>.",
+  "t": "Skrip menulis daftar apa saja yang akan disalin. Bacalah. Inilah saatnya menyadari bahwa folder proyek Anda ada di <code>D:</code>, yang bisa Anda tambahkan dengan <code>-AdditionalPaths 'D:\\Projects'</code>."
+ },
+ "4b81666c48c8": {
+  "en": "Let the task send you a message when it fails. The script ends with a different number for a clean run, for skipped files and for a failure.",
+  "t": "Buat tugas itu mengirimi Anda pesan ketika gagal. Skrip berakhir dengan angka yang berbeda untuk hasil bersih, untuk file yang terlewati, dan untuk kegagalan."
+ },
+ "5daa19c47587": {
+  "en": "Step 2: Run it",
+  "t": "Langkah 2: Jalankan"
+ },
+ "5defa327369f": {
+  "en": "The laptop doesn’t turn on. Your documents are in OneDrive, so you buy a new one and sign in. Then the questions start. Which programs did you have? Where was the export folder of the accounting program? Which printer settings made the labels fit? Nobody ever wrote that down, because it was all on the laptop.",
+  "t": "Laptop tidak mau menyala. Dokumen Anda ada di OneDrive, jadi Anda membeli laptop baru dan masuk ke akun Anda. Lalu pertanyaan mulai bermunculan. Program apa saja yang dulu Anda punya? Di mana folder ekspor program akuntansi? Pengaturan printer mana yang membuat labelnya pas? Tidak ada yang pernah mencatatnya, karena semuanya ada di laptop itu."
+ },
+ "5f2c53c9e111": {
+  "en": "Code that is already in Git",
+  "t": "Kode yang sudah ada di Git"
+ },
+ "6099a7e4abf1": {
+  "en": "<strong>It isn’t enough on its own.</strong> A fire or a thief takes the PC and the server together, and an attacker who controls your PC may reach the share. Keep one more copy somewhere else, and disconnect it.",
+  "t": "<strong>Cara ini tidak cukup kalau sendirian.</strong> Kebakaran atau pencuri bisa mengambil PC sekaligus servernya, dan penyerang yang menguasai PC Anda mungkin bisa menjangkau folder bersamanya. Simpan satu salinan lagi di tempat lain, dan putuskan sambungannya."
+ },
+ "70a3290f3563": {
+  "en": "Inside the backup, the <code>_System</code> folder has the part that a synced folder doesn’t give you:",
+  "t": "Di dalam cadangan, folder <code>_System</code> berisi bagian yang tidak diberikan oleh folder tersinkron:"
+ },
+ "81c175281a31": {
+  "en": "What is worth saving",
+  "t": "Apa yang layak disimpan"
+ },
+ "87634db79f3f": {
+  "en": "The right column matters as much as the left one. A backup that copies every cache takes hours, and a backup that takes hours gets switched off.",
+  "t": "Kolom kanan sama pentingnya dengan kolom kiri. Cadangan yang menyalin setiap cache memakan waktu berjam-jam, dan cadangan yang memakan waktu berjam-jam akhirnya dimatikan."
+ },
+ "8c427ad3d1f1": {
+  "en": "If nobody in your company knows what would happen if one important PC died tonight, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you find out calmly.",
+  "t": "Kalau tidak ada orang di perusahaan Anda yang tahu apa yang akan terjadi jika satu PC penting mati malam ini, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> dapat membantu Anda mencari tahu dengan tenang."
+ },
+ "91b877d227c2": {
+  "en": "<strong>Option B: Make an image of the whole disk.</strong> It brings back everything, exactly as it was. It is large, it is slow, and it is awkward when you only want one folder or when the new PC is a different model.",
+  "t": "<strong>Opsi B: Buat image dari seluruh disk.</strong> Cara ini mengembalikan semuanya, persis seperti semula. Ukurannya besar, prosesnya lambat, dan merepotkan kalau Anda hanya butuh satu folder atau kalau PC barunya berbeda model."
+ },
+ "9377634186af": {
+  "en": "In a test, one file was deleted from the copy and another one was damaged:",
+  "t": "Dalam sebuah pengujian, satu file dihapus dari salinan dan satu file lain dirusak:"
+ },
+ "9b2b3dd93304": {
+  "en": "There are also lists of your printers, network drives and environment variables.",
+  "t": "Ada juga daftar printer, drive jaringan, dan variabel lingkungan Anda."
+ },
+ "9ea57d4db76a": {
+  "en": "Add the folders of the programs that are special to your business to the test in Step 4.",
+  "t": "Tambahkan folder dari program-program khusus bisnis Anda ke pengujian di Langkah 4."
+ },
+ "a04e1be89cc3": {
+  "en": "The script’s page has the commands for a weekly task. Then put a date in your calendar, twice a year, to restore one folder by hand. A task that quietly stopped in March is a very common way to lose a year.",
+  "t": "Halaman skrip ini memuat perintah untuk tugas mingguan. Lalu catat satu tanggal di kalender Anda, dua kali setahun, untuk memulihkan satu folder secara manual. Tugas yang diam-diam berhenti di bulan Maret adalah cara yang sangat umum untuk kehilangan data setahun."
+ },
+ "a212b2e719ef": {
+  "en": "Caches and temporary files",
+  "t": "Cache dan file sementara"
+ },
+ "b22983a4b6c2": {
+  "en": "Step 4: Check that the files come back",
+  "t": "Langkah 4: Periksa apakah file-filenya bisa kembali"
+ },
+ "b3904cb7d890": {
+  "en": "<code>winget-packages.json</code> can install many of them again with one command: <code>winget import -i winget-packages.json</code>. It only covers the programs that <a href=\"https://learn.microsoft.com/en-us/windows/package-manager/winget/export\">winget</a> recognizes.",
+  "t": "<code>winget-packages.json</code> bisa menginstal ulang banyak di antaranya dengan satu perintah: <code>winget import -i winget-packages.json</code>. File ini hanya mencakup program yang dikenali <a href=\"https://learn.microsoft.com/en-us/windows/package-manager/winget/export\">winget</a>."
+ },
+ "b52964fd5602": {
+  "en": "This check was tested with PowerShell 7 on Linux, on a small folder. It uses only standard commands, but run it once on a folder that you know before you rely on it.",
+  "t": "Pemeriksaan ini diuji dengan PowerShell 7 di Linux, pada folder kecil. Skripnya hanya memakai perintah standar, tetapi jalankan sekali pada folder yang Anda kenal sebelum mengandalkannya."
+ },
+ "b6345fe78c28": {
+  "en": "Download the script, open PowerShell as administrator, and start with a dry run. Replace the destination with a folder on your own server or on an external disk.",
+  "t": "Unduh skripnya, buka PowerShell sebagai administrator, dan mulai dengan uji coba tanpa perubahan (dry run). Ganti tujuannya dengan folder di server Anda sendiri atau di disk eksternal."
+ },
+ "bc525589cd2b": {
+  "en": "Documents, pictures, desktop",
+  "t": "Dokumen, gambar, desktop"
+ },
+ "c6cf9c1b97ee": {
+  "en": "<strong>It doesn’t bring back Windows.</strong> You start with a fresh installation.",
+  "t": "<strong>Cara ini tidak mengembalikan Windows.</strong> Anda mulai dengan instalasi baru."
+ },
+ "ca274c03010d": {
+  "en": "The PC Backup folder on a home server in Windows Explorer: three folders, one for each computer, with their names covered, next to the Backup-PC script and its runner",
+  "t": "Folder PC Backup di server rumah dalam Windows Explorer: tiga folder, satu untuk setiap komputer, dengan nama yang ditutupi, di sebelah skrip Backup-PC dan file penjalannya"
+ },
+ "cb4774843d62": {
+  "en": "Step 5: Put it on a schedule",
+  "t": "Langkah 5: Jadwalkan"
+ },
+ "d8a62b25a257": {
+  "en": "<code>installed-programs.csv</code> lists every program that Windows knows about.",
+  "t": "<code>installed-programs.csv</code> mendaftar setiap program yang diketahui Windows."
+ },
+ "d91ebab8da4f": {
+  "en": "Windows itself",
+  "t": "Windows itu sendiri"
+ },
+ "da856c9c850c": {
+  "en": "Your documents are the easy part. The list of programs, the settings and the proof that it works are the rest.",
+  "t": "Dokumen Anda adalah bagian yang mudah. Sisanya adalah daftar program, pengaturan, dan bukti bahwa semuanya berfungsi."
+ },
+ "dbcc78a57639": {
+  "en": "Step 3: Look at the list of programs",
+  "t": "Langkah 3: Lihat daftar programnya"
+ },
+ "ebce73ff249d": {
+  "en": "Programs you can install again",
+  "t": "Program yang bisa Anda instal ulang"
+ },
+ "efc007a393f6": {
+  "en": "Save",
+  "t": "Simpan"
+ },
+ "f40d73595229": {
+  "en": "People plan for losing their files, and then spend a week on everything else. A list of programs takes no space and saves days. A backup that you have tested once is worth more than ten that you haven’t.",
+  "t": "Orang bersiap untuk kehilangan file, lalu menghabiskan seminggu untuk semua hal lainnya. Daftar program tidak memakan tempat dan menghemat berhari-hari. Satu cadangan yang pernah Anda uji lebih berharga daripada sepuluh yang belum."
+ },
+ "f87886307ea4": {
+  "en": "Write one page about how to restore, and print it. You will need it when the PC doesn’t start.",
+  "t": "Tulis satu halaman tentang cara memulihkan, lalu cetak. Anda akan membutuhkannya saat PC tidak mau menyala."
+ },
+ "f8f8ccabd37a": {
+  "en": "A list of your programs",
+  "t": "Daftar program Anda"
+ },
+ "fc91eeb9b89d": {
+  "en": "Step 1: Try it without copying anything",
+  "t": "Langkah 1: Coba tanpa menyalin apa pun"
+ },
+ "fca1ecacd7df": {
+  "en": "Bookmarks and profiles",
+  "t": "Bookmark dan profil"
+ },
+ "fe9545a33ff1": {
+  "en": "This article shows how to back up a Windows PC to a server in your own network, including the things that a synced folder leaves out, and how to check that the backup is good.",
+  "t": "Artikel ini menunjukkan cara mencadangkan PC Windows ke server di jaringan Anda sendiri, termasuk hal-hal yang tidak ikut dalam folder tersinkron, dan cara memeriksa apakah cadangannya bagus."
+ }
+}

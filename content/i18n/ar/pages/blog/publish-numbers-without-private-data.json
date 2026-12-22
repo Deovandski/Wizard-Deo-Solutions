@@ -1,0 +1,134 @@
+{
+ "01fefce0f8ba": {
+  "en": "<strong>Option C: A script that keeps only what you list.</strong> You download the export, run a script, and commit a small file with the totals. The website reads that file and never talks to the shop.",
+  "t": "<strong>الخيار ج: سكربت لا يُبقي إلا ما تسرده.</strong> تنزّل التصدير، وتشغّل سكربتًا، وتضع في المستودع ملفًا صغيرًا بالمجاميع. ويقرأ الموقع ذلك الملف ولا يتخاطب مع المتجر أبدًا."
+ },
+ "131d4c44e5da": {
+  "en": "Step 3: Check the result",
+  "t": "الخطوة 3: افحص النتيجة"
+ },
+ "14fd370c9dd5": {
+  "en": "This article shows how to keep the private file on your own computer, publish only the numbers, and have the build check that nothing else got in.",
+  "t": "يوضح هذا المقال كيف تُبقي الملف الخاص على حاسوبك، وتنشر الأرقام فقط، وتجعل البناء يتحقق من أن شيئًا آخر لم يدخل."
+ },
+ "25c052e6a87c": {
+  "en": "Save this as <code>tools/orders.py</code>. It reads the file from your Downloads folder, so the export itself never enters the project:",
+  "t": "احفظ هذا باسم <code>tools/orders.py</code>. يقرأ الملف من مجلد التنزيلات لديك، فلا يدخل التصدير نفسه إلى المشروع أبدًا:"
+ },
+ "2734c2f9474a": {
+  "en": "<strong>It checks names, not values.</strong> An email address inside a field called <code>month</code> would pass. Look at the file before you commit it.",
+  "t": "<strong>يفحص الأسماء لا القيم.</strong> عنوان بريد إلكتروني داخل حقل اسمه <code>month</code> سيمر. انظر إلى الملف قبل وضعه في المستودع."
+ },
+ "387ad17a510a": {
+  "en": "<strong>Round what you keep.</strong> A month says less than a day, and a region says less than a street.",
+  "t": "<strong>قرّب ما تُبقيه.</strong> الشهر يقول أقل من اليوم، والمنطقة تقول أقل من الشارع."
+ },
+ "3b9a23d47029": {
+  "en": "Write down what each export keeps and what it never keeps, and let the build check it.",
+  "t": "دوّن ما يُبقيه كل تصدير وما لا يُبقيه أبدًا، ودع البناء يتحقق منه."
+ },
+ "3d0e8d847400": {
+  "en": "<strong>The numbers are only as fresh as your last run.</strong> That suits a chart of months. It doesn’t suit stock levels.",
+  "t": "<strong>الأرقام حديثة بقدر حداثة آخر تشغيل فقط.</strong> يناسب هذا مخططًا للأشهر. ولا يناسب مستويات المخزون."
+ },
+ "4099c9486534": {
+  "en": "When You Want the Numbers but Not the Private Data: Building Safe Exports · Blog",
+  "t": "عندما تريد الأرقام لا البيانات الخاصة: بناء عمليات تصدير آمنة · المدونة"
+ },
+ "447d13d03d62": {
+  "en": "The date is part of the file, so the page can say how old the numbers are.",
+  "t": "التاريخ جزء من الملف، فتستطيع الصفحة أن تذكر عمر الأرقام."
+ },
+ "460e9b14e8f6": {
+  "en": "Before any code, save this as <code>data/exports.json</code>:",
+  "t": "قبل أي شيفرة، احفظ هذا باسم <code>data/exports.json</code>:"
+ },
+ "47e7dc122578": {
+  "en": "<strong>Name an owner and a schedule.</strong> An export that nobody runs turns into an old number that looks new.",
+  "t": "<strong>حدّد مسؤولًا وجدولًا زمنيًا.</strong> التصدير الذي لا يشغّله أحد يتحول إلى رقم قديم يبدو جديدًا."
+ },
+ "4963b4448d8d": {
+  "en": "Run the same command on your own computer before you commit. The build only sees a file after it was pushed, and in a public repository that is already too late.",
+  "t": "شغّل الأمر نفسه على حاسوبك قبل الـ commit. فالبناء لا يرى الملف إلا بعد دفعه، وفي مستودع عام يكون الأوان قد فات."
+ },
+ "4e520bd9432b": {
+  "en": "The safest private data is the data that never entered the project. Decide what you keep before you write the script, and let the build hold you to it.",
+  "t": "أكثر البيانات الخاصة أمانًا هي التي لم تدخل المشروع قط. قرّر ما تُبقيه قبل أن تكتب السكربت، ودع البناء يلزمك به."
+ },
+ "5c55f9651708": {
+  "en": "<strong>It isn’t legal advice.</strong> If you handle customer data, ask someone who knows the rules that apply to you.",
+  "t": "<strong>ليس استشارة قانونية.</strong> إذا كنت تتعامل مع بيانات العملاء، فاسأل من يعرف القواعد التي تنطبق عليك."
+ },
+ "7b9983ac9edb": {
+  "en": "<code>keeps</code> is for the check in Step 3. <code>never</code> is for people. When you ask an AI assistant to change the script, it reads this file too, and the limits are already written down.",
+  "t": "<code>keeps</code> مخصص للفحص في الخطوة 3. أما <code>never</code> فللبشر. وعندما تطلب من مساعد ذكي تغيير السكربت، يقرأ هذا الملف أيضًا، والحدود مدوّنة فيه بالفعل."
+ },
+ "7bac2e0316b9": {
+  "en": "Now suppose somebody asks an assistant to “add the customers to the monthly data”. The script changes, the page works, and the check says no:",
+  "t": "لنفترض الآن أن أحدهم طلب من مساعد «إضافة العملاء إلى البيانات الشهرية». يتغير السكربت، وتعمل الصفحة، ويقول الفحص لا:"
+ },
+ "7e9e0a411961": {
+  "en": "You want a chart of your busiest months on the website. The shop system has an Export button, and the file it gives you has every order, with the customer’s name, email and city. The chart needs two numbers for each month. The quickest way to build it is to put the whole file next to the page, and that is how private data ends up in a public repository.",
+  "t": "تريد على الموقع مخططًا لأكثر أشهرك ازدحامًا. لدى نظام المتجر زر Export، والملف الذي يعطيك إياه فيه كل طلب، مع اسم العميل وبريده الإلكتروني ومدينته. يحتاج المخطط إلى رقمين لكل شهر. وأسرع طريقة لبنائه هي وضع الملف كله بجوار الصفحة، وهكذا ينتهي الأمر ببيانات خاصة في مستودع عام."
+ },
+ "87fd092b0574": {
+  "en": "Add the usual file names to <code>.gitignore</code>, in case somebody saves the export in the wrong folder:",
+  "t": "أضف أسماء الملفات المعتادة إلى <code>.gitignore</code>، تحسبًا لأن يحفظ أحدهم التصدير في المجلد الخطأ:"
+ },
+ "897f28ead893": {
+  "en": "With five sample orders, it prints <code>5 orders in 2 months</code> and writes this:",
+  "t": "مع خمسة طلبات نموذجية، يطبع <code>5 orders in 2 months</code> ويكتب هذا:"
+ },
+ "9347eb3773c3": {
+  "en": "Step 1: Write the promise first",
+  "t": "الخطوة 1: اكتب الوعد أولًا"
+ },
+ "972eff8059ec": {
+  "en": "Step 5: Keep the export out by name",
+  "t": "الخطوة 5: أبقِ التصدير خارجًا بالاسم"
+ },
+ "abeebd940dbb": {
+  "en": "<strong>Option A: Call the service from the page.</strong> The numbers are always fresh. The page also needs a key, and anything a page can read, a visitor can read too. The chart breaks whenever the service is down.",
+  "t": "<strong>الخيار أ: استدعِ الخدمة من الصفحة.</strong> الأرقام حديثة دائمًا. لكن الصفحة تحتاج أيضًا إلى مفتاح، وكل ما تستطيع الصفحة قراءته يستطيع الزائر قراءته أيضًا. ويتعطل المخطط كلما توقفت الخدمة."
+ },
+ "ac075003cbc1": {
+  "en": "Step 4: Run it before each commit and in the build",
+  "t": "الخطوة 4: شغّله قبل كل commit وفي البناء"
+ },
+ "af801f15bfae": {
+  "en": "Step 2: Reduce the export",
+  "t": "الخطوة 2: قلّص التصدير"
+ },
+ "b9092e13a0e8": {
+  "en": "You can still decide to allow it. You would have to add <code>customers</code> to the list, in a change that somebody reads.",
+  "t": "ما زال بإمكانك أن تقرر السماح بذلك. لكن سيكون عليك إضافة <code>customers</code> إلى القائمة، في تغيير يقرؤه أحدهم."
+ },
+ "cda62e4f5df6": {
+  "en": "It builds new rows from the totals. It does not copy a row and delete columns, because then a column that the shop adds next year would be published on its own.",
+  "t": "يبني السكربت صفوفًا جديدة من المجاميع. ولا ينسخ صفًا ثم يحذف أعمدة، لأن أي عمود يضيفه المتجر العام المقبل كان سيُنشر حينها من تلقاء نفسه."
+ },
+ "de0c56839a9e": {
+  "en": "<strong>Show the list on your website.</strong> Mine has a page with a card for each export, built from the same file, so visitors can read what is kept.",
+  "t": "<strong>اعرض القائمة على موقعك.</strong> في موقعي صفحة فيها بطاقة لكل تصدير، مبنية من الملف نفسه، فيستطيع الزوار قراءة ما يتم الاحتفاظ به."
+ },
+ "e2079d476db8": {
+  "en": "<strong>Option B: Commit the export and hide the private columns.</strong> The page looks right, and the names are still in the file. Deleting them later doesn’t help much, because Git keeps the old version.",
+  "t": "<strong>الخيار ب: ضع ملف التصدير في المستودع وأخفِ الأعمدة الخاصة.</strong> تبدو الصفحة صحيحة، والأسماء ما زالت في الملف. ولا يفيد حذفها لاحقًا كثيرًا، لأن Git يحتفظ بالإصدار القديم."
+ },
+ "ec9531d30962": {
+  "en": "If you want numbers from your business systems on a page without the risk, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can set it up with you.",
+  "t": "إذا أردت عرض أرقام من أنظمة عملك على صفحة دون المخاطرة، فيمكن لـ <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> إعداد ذلك معك."
+ },
+ "f36c2cddf88c": {
+  "en": "My personal website uses Option C for <a href=\"https://github.com/Deovandski/Deovandski/blob/main/DATA-PULLS.md\">nine exports</a>, including Steam, GitHub and Google. Each one is listed in a single file that says what the script keeps and what it never keeps. For Steam, it keeps the name of each game and the minutes played, and never the key.",
+  "t": "يستخدم موقعي الشخصي الخيار ج مع <a href=\"https://github.com/Deovandski/Deovandski/blob/main/DATA-PULLS.md\">تسعة تصديرات</a>، منها Steam وGitHub وGoogle. وكل واحد مسرود في ملف واحد يذكر ما يُبقيه السكربت وما لا يُبقيه أبدًا. في حالة Steam، يُبقي اسم كل لعبة ودقائق اللعب، ولا يُبقي المفتاح أبدًا."
+ },
+ "f6d3cdc93892": {
+  "en": "Save this as <code>tools/check_exports.py</code>:",
+  "t": "احفظ هذا باسم <code>tools/check_exports.py</code>:"
+ },
+ "fa17d056426a": {
+  "en": "<strong>Small numbers can still point to a person.</strong> If a month has one order, its total is what that customer paid. Leave out groups that are too small, or join them together.",
+  "t": "<strong>قد تشير الأرقام الصغيرة إلى شخص.</strong> إذا كان في شهر ما طلب واحد، فمجموعه هو ما دفعه ذلك العميل. استبعد المجموعات الصغيرة جدًا، أو ادمجها معًا."
+ }
+}

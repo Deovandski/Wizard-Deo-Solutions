@@ -1,0 +1,138 @@
+{
+ "0792d9c09c53": {
+  "en": "Add <code>node tools/pull-stores.mjs --check</code> to your CI. It doesn’t use the network, so your build doesn’t depend on the other project being reachable. In a test, changing an opening time by hand gave this:",
+  "t": "CI에 <code>node tools/pull-stores.mjs --check</code>를 추가하세요. 네트워크를 쓰지 않으므로, 빌드가 다른 프로젝트에 접속할 수 있는지에 좌우되지 않습니다. 테스트에서 개점 시간을 손으로 바꿨더니 이렇게 나왔습니다."
+ },
+ "0b0273a971d2": {
+  "en": "<strong>The fingerprint isn’t a lock.</strong> Anyone can calculate a new one. It catches accidents, and it won’t stop a person who wants to get around it.",
+  "t": "<strong>지문은 자물쇠가 아닙니다.</strong> 누구나 새로 계산할 수 있습니다. 실수는 잡아내지만, 일부러 피해 가려는 사람을 막지는 못합니다."
+ },
+ "119f488d14ae": {
+  "en": "Print the exceptions that your app makes, each with its reason. My game’s check lists them, so they stay visible.",
+  "t": "앱이 두는 예외를 이유와 함께 출력하세요. 제 게임의 검사는 예외를 나열하므로 늘 눈에 보입니다."
+ },
+ "1917f70b8d90": {
+  "en": "The app adds what only the app knows, in a file of its own called <code>data/app-stores.json</code>:",
+  "t": "앱만 아는 것은 앱이 <code>data/app-stores.json</code>이라는 자기 파일에 추가합니다."
+ },
+ "1b8fe1c94d5a": {
+  "en": "When Two Projects Need the Same Facts: Building a Copy That Can't Drift · Blog",
+  "t": "두 프로젝트에 같은 사실이 필요할 때: 어긋날 수 없는 사본 만들기 · 블로그"
+ },
+ "1f96fc6e4667": {
+  "en": "Read a branch of the owner’s repository, to try a change in both projects before it is final.",
+  "t": "주인 저장소의 브랜치를 읽게 하면, 변경을 확정하기 전에 두 프로젝트에서 모두 시험해 볼 수 있습니다."
+ },
+ "21c05f4a73f5": {
+  "en": "Step 1: Decide who owns the fact",
+  "t": "1단계: 누가 사실의 주인인지 정하기"
+ },
+ "2fb8fefad1f4": {
+  "en": "<strong>It carries a fingerprint.</strong> <code>_hash</code> is calculated from the stores. If someone edits a line, it no longer matches.",
+  "t": "<strong>지문이 있습니다.</strong> <code>_hash</code>는 매장 데이터로 계산합니다. 누군가 한 줄을 고치면 더 이상 맞지 않습니다."
+ },
+ "313251240a76": {
+  "en": "Step 4: Tell your AI agents",
+  "t": "4단계: AI 에이전트에게 알려 주기"
+ },
+ "39d1d4f67b3d": {
+  "en": "<strong>Option B: A shared package.</strong> You publish the facts as a package with version numbers. This is a good choice for many projects, or for facts that come with code. For one list, it is a lot of ceremony.",
+  "t": "<strong>옵션 B: 공유 패키지.</strong> 사실을 버전 번호가 있는 패키지로 배포합니다. 프로젝트가 많거나 코드가 함께 가는 사실이라면 좋은 선택입니다. 목록 하나를 위해서라면 절차가 너무 거창합니다."
+ },
+ "3db2b6f0855e": {
+  "en": "The script settles the technical part. The harder part is the rule on top: “The game needs to obey the world lore always, if there is something discrepant we will need to fix on HusbandOutWorld.” When the two disagree, nobody has to discuss which one is right. The fix goes to the owner, and then the copy is made again.",
+  "t": "기술적인 부분은 스크립트가 해결합니다. 더 어려운 부분은 그 위에 있는 규칙입니다. “게임은 언제나 세계관 설정을 따라야 하고, 어긋나는 것이 있으면 HusbandOutWorld에서 고쳐야 한다.” 둘이 다를 때 어느 쪽이 맞는지 아무도 논의할 필요가 없습니다. 주인 쪽을 고친 다음 사본을 다시 만들면 됩니다."
+ },
+ "3e42c960add8": {
+  "en": "Your website lists the opening hours of your stores. So does your ordering app. They are two projects in two repositories, and last month someone changed the hours in one of them. A customer drove to a closed store with a confirmation from your app in their hand.",
+  "t": "웹사이트에 매장 영업시간이 나와 있습니다. 주문 앱에도 있습니다. 둘은 서로 다른 저장소에 있는 두 프로젝트이고, 지난달 누군가 한쪽의 시간만 바꿨습니다. 한 고객이 앱에서 받은 확인서를 손에 들고 문 닫은 매장까지 차를 몰고 갔습니다."
+ },
+ "410efe8be3b4": {
+  "en": "Two copies of a fact aren’t the problem. Two owners are. Once everybody knows where a fact is changed, the copying is a small script, and the disagreement shows up in your build and not in front of a closed store.",
+  "t": "사실의 사본이 둘인 것은 문제가 아닙니다. 주인이 둘인 것이 문제입니다. 사실을 어디서 바꾸는지 모두가 알고 나면 복사는 작은 스크립트 하나이고, 어긋남은 문 닫은 매장 앞이 아니라 빌드에서 드러납니다."
+ },
+ "4bcd8e9bc3b5": {
+  "en": "How it works in my projects",
+  "t": "제 프로젝트에서 작동하는 방식"
+ },
+ "4d35e57145e8": {
+  "en": "If your systems disagree about the same customers, products or prices, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you decide who owns what and connect them.",
+  "t": "같은 고객, 상품, 가격을 두고 시스템마다 다른 말을 한다면, 무엇의 주인이 누구인지 정하고 연결하도록 <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a>가 도와드릴 수 있습니다."
+ },
+ "5af42cff4895": {
+  "en": "Three details do most of the work:",
+  "t": "세 가지 세부 사항이 일의 대부분을 해냅니다."
+ },
+ "602928a5ec4d": {
+  "en": "<strong>The copy says that it is a copy.</strong> The <code>_about</code> line is for the next person, or the next AI agent, who opens the file to change it.",
+  "t": "<strong>사본이 사본이라고 말합니다.</strong> <code>_about</code> 줄은 파일을 바꾸려고 여는 다음 사람, 또는 다음 AI 에이전트를 위한 것입니다."
+ },
+ "722971af09b1": {
+  "en": "The second message is the more useful one. The copy itself was perfect, and the app would still have broken.",
+  "t": "더 쓸모 있는 것은 두 번째 메시지입니다. 사본 자체는 완벽했지만, 그래도 앱은 고장 났을 것입니다."
+ },
+ "727715e4b895": {
+  "en": "It refers to a store by its <code>id</code> and never repeats the city or the hours.",
+  "t": "매장은 <code>id</code>로 가리키고, 도시나 시간은 절대 되풀이하지 않습니다."
+ },
+ "750fd66aa322": {
+  "en": "Save this in the app as <code>tools/pull-stores.mjs</code>. It needs Node 18 or newer.",
+  "t": "앱에 <code>tools/pull-stores.mjs</code>로 저장하세요. Node 18 이상이 필요합니다."
+ },
+ "78defbdfd279": {
+  "en": "Step 2: Write the copy script",
+  "t": "2단계: 복사 스크립트 작성하기"
+ },
+ "7de000e16cd7": {
+  "en": "<strong>Option C: A generated copy with a check.</strong> One repository owns the file. A script copies it into the other one, and a check in the build refuses copies that were edited by hand.",
+  "t": "<strong>옵션 C: 검사가 딸린 생성 사본.</strong> 저장소 하나가 파일의 주인이 됩니다. 스크립트가 다른 저장소로 복사하고, 빌드의 검사가 손으로 고친 사본을 거부합니다."
+ },
+ "81a69074c049": {
+  "en": "<strong>Private repositories need a key.</strong> The address in the script works for public ones. For a private one, use <code>--from</code> with a copy on the same computer.",
+  "t": "<strong>비공개 저장소에는 키가 필요합니다.</strong> 스크립트에 있는 주소는 공개 저장소에서만 통합니다. 비공개라면 같은 컴퓨터에 있는 사본과 함께 <code>--from</code>을 쓰세요."
+ },
+ "86339db9a48b": {
+  "en": "Run the script on a schedule and let it open a pull request when something changed.",
+  "t": "스크립트를 예약해서 실행하고, 바뀐 것이 있으면 풀 리퀘스트를 열게 하세요."
+ },
+ "89ede0e1ee9a": {
+  "en": "Pick one owner for each fact, copy it with a script, and let the build catch the rest.",
+  "t": "사실마다 주인을 하나 정하고, 스크립트로 복사하고, 나머지는 빌드가 잡아내게 하세요."
+ },
+ "8a2f39ba24e4": {
+  "en": "Choose the project where the person who knows the answer already works. In this example, the website owns <code>data/stores.json</code>:",
+  "t": "답을 아는 사람이 이미 일하고 있는 프로젝트를 고르세요. 이 예시에서는 웹사이트가 <code>data/stores.json</code>의 주인입니다."
+ },
+ "a3aaef2489d1": {
+  "en": "<strong>Option A: Ask at run time.</strong> The app reads the hours from the website each time. They are always current, and the app stops working when the website does.",
+  "t": "<strong>옵션 A: 실행할 때 물어본다.</strong> 앱이 매번 웹사이트에서 시간을 읽습니다. 늘 최신이지만, 웹사이트가 멈추면 앱도 멈춥니다."
+ },
+ "bc5c7748794a": {
+  "en": "Step 3: Check it in every build",
+  "t": "3단계: 빌드할 때마다 검사하기"
+ },
+ "bcd9e7b89446": {
+  "en": "<strong>One store per line, sorted by <code>id</code>.</strong> A reviewer sees exactly which store changed.",
+  "t": "<strong>한 줄에 매장 하나, <code>id</code> 순으로 정렬.</strong> 검토하는 사람은 어느 매장이 바뀌었는지 정확히 볼 수 있습니다."
+ },
+ "c3f7f168bae0": {
+  "en": "Add two lines to your rules file: which project owns the facts, and that the copy is never edited by hand. An agent that is asked to fix the hours in the app will otherwise do exactly that.",
+  "t": "규칙 파일에 두 줄을 추가하세요. 어느 프로젝트가 사실의 주인인지, 그리고 사본은 절대 손으로 고치지 않는다는 것입니다. 그러지 않으면 앱의 영업시간을 고쳐 달라는 부탁을 받은 에이전트가 바로 그렇게 할 것입니다."
+ },
+ "cd3c2d5f581e": {
+  "en": "<strong>It doesn’t update by itself.</strong> The check proves that the copy is untouched, and it can’t tell that the website has moved on. Someone or something has to run the script again.",
+  "t": "<strong>저절로 업데이트되지는 않습니다.</strong> 검사는 사본에 손대지 않았다는 것을 증명할 뿐, 웹사이트가 그사이 바뀌었다는 것은 알지 못합니다. 누군가 또는 무언가가 스크립트를 다시 실행해야 합니다."
+ },
+ "d3412e77ab40": {
+  "en": "My novel series has a public <a href=\"https://husbandoutworld.com/\">world lore</a>, and it says where every creature lives. My fishing game is in another repository, and it needs the same answers to decide where each fish bites. A game can’t read another repository while someone is playing, so <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/blob/main/tools/habitats.py\">a script</a> writes a copy into it.",
+  "t": "제 소설 시리즈에는 공개된 <a href=\"https://husbandoutworld.com/\">세계관 설정집</a>이 있고, 거기에는 모든 생물이 어디에 사는지 적혀 있습니다. 제 낚시 게임은 다른 저장소에 있고, 어느 물고기가 어디서 무는지 정하려면 같은 답이 필요합니다. 누군가 플레이하는 동안 게임이 다른 저장소를 읽을 수는 없으므로, <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/blob/main/tools/habitats.py\">스크립트</a>가 게임 안에 사본을 써 넣습니다."
+ },
+ "db21708058dd": {
+  "en": "This article shows how to give each fact one owner, copy it to the other project with a script, and make the build fail when the copy is wrong.",
+  "t": "이 글에서는 사실마다 주인을 하나 정하고, 스크립트로 다른 프로젝트에 복사하고, 사본이 틀리면 빌드가 실패하게 하는 방법을 소개합니다."
+ },
+ "fe075260cd53": {
+  "en": "And when the website renamed the store <code>fargo</code>, pulling the new list gave this:",
+  "t": "웹사이트에서 <code>fargo</code> 매장의 이름을 바꾼 뒤 새 목록을 가져왔더니 이렇게 나왔습니다."
+ }
+}

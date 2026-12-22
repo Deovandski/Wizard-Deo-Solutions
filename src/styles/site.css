@@ -124,6 +124,9 @@ html[lang="hi"] { --sans: system-ui, "Nirmala UI", "Kohinoor Devanagari", "Noto 
 html[lang^="zh"] body, html[lang="ja"] body, html[lang="ko"] body, html[lang="th"] body, html[lang="hi"] body { line-height: 1.75; }
 /* Sansita has no letters for these languages, so their headings use the text font */
 html:is([lang^="zh"], [lang="ja"], [lang="ko"], [lang="ar"], [lang="th"], [lang="hi"], [lang="vi"]) { --display: var(--sans); }
+/* Lines break between words, not inside them: Korean everywhere, Japanese where the browser can tell (Chrome, Edge). */
+html:lang(ko) { word-break: keep-all; }
+html:lang(ja) main { word-break: auto-phrase; }
 /* right to left (Arabic): flexbox and grid mirror by themselves; fix anything placed with left/right here */
 /* html[dir="rtl"] .example { margin-left: 0; margin-right: 1rem; } */
 

@@ -90,7 +90,7 @@ const SLOP = [
         <a class:list={['slopfix__piece', { 'slopfix__piece--img': c.image }]} href={c.href}>
           {c.image && <Image src={c.image} alt="" widths={[220, 440]} sizes="220px" quality={78} loading="lazy" />}
           <b translate={c.quote ? 'no' : undefined} dir={c.quote ? 'auto' : undefined}>{c.title}</b>
-          {c.big && <strong translate="no" dir="ltr">{c.big}{c.unit && <small>{c.unit}</small>}</strong>}
+          {c.big && <strong dir="ltr"><span translate="no">{c.big}</span>{c.unit && <small>{c.unit}</small>}</strong>}
           {c.lines && <span class="slopfix__lines">{c.lines.map((l) => <span>{l}</span>)}</span>}
           {c.note && <span translate={c.quote ? 'no' : undefined}>{c.note}</span>}
         </a>

@@ -1,0 +1,238 @@
+---
+/**
+ * BugStorm: an arcade minigame. A wizard stands on a server in the middle, and bugs come in from every side, a bit like
+ * Asteroids. Hold and drag to cast, press the wizard for a big blast, and pick a spell after each wave. Five waves, the
+ * last one against a boss that keeps coming back. A run takes two to three minutes.
+ * New here (no game in Deovandski's other repos works like it).
+ *
+ *   <BugStorm store="My-Site" back={{ href: '/', label: 'Back' }} next={{ href: '/#contact', label: 'Contact us' }}>
+ *     <h1 slot="title">Bug storm</h1>
+ *     <img slot="wizard" src="wizard-cat.webp" alt="" />
+ *   </BugStorm>
+ *
+ * Props:
+ *   store       a localStorage key holding a JSON object. The best score is kept in it as `bugStormBest`, and
+ *               `gameSound: "off"` when the sound is off. Leave it out and nothing is saved.
+ *   back, next  links shown at the end: { href, label }. `next` shows after a win.
+ *   class       extra class.
+ * Slots: title (the page's or section's heading), wizard (the Wizard Deo Solutions cat, 813 x 957 or a smaller copy: the
+ * game draws his eyes over the picture so that they follow the aim, and another picture needs other numbers in game.ts).
+ *
+ * Give it a height (it fills its parent, at least 320px). The game's code (bug-storm/) loads the first time it's on
+ * screen, nothing runs while it isn't, and a game that leaves the screen pauses.
+ * Mouse, touch and keyboard: with the game focused, left and right aim, space casts, Enter is the big blast, P pauses,
+ * and 1 to 3 pick a spell. Losing a wave starts that wave again, a little easier each time. Reduced motion: no shaking,
+ * flashes or light pulses, fewer sparks, and nothing moves before Play is pressed.
+ * All its words are in the markup, so they get translated.
+ * Theming (all with fallbacks): --bugstorm-accent (#35d3ea), --bugstorm-on-accent (#04173b), --bugstorm-card (#0b1f4e),
+ * --bugstorm-font (headings), --bugstorm-scale (1), --bugstorm-gutter (16px, the room at both sides).
+ */
+interface Link { href: string; label: string }
+interface Props { store?: string; back?: Link; next?: Link; class?: string }
+const { store, back, next, class: className } = Astro.props;
+
+// The spells: their names, what each level does, and an icon (trusted SVG). How they work: bug-storm/game.ts.
+const SPELLS = [
+  { key: 'guard', name: 'Guardrails', levels: ['Shields circle you and block bugs', 'One more shield', 'One more shield'], icon: '<circle cx="24" cy="24" r="6" fill="currentColor"/><path stroke-width="5" d="M9 14a18 18 0 0 1 13-8M41 16a18 18 0 0 1 0 16M22 42A18 18 0 0 1 9 34"/>' },
+  { key: 'async', name: 'Async', levels: ['Cast two bolts at once', 'Cast three bolts at once'], icon: '<path d="M6 34 24 16M16 38l18-18M28 42l14-14"/><path fill="currentColor" d="m20 12 9-1-1 9zM30 16l9-1-1 9zM38 24l7-1-1 7z"/>' },
+  { key: 'review', name: 'Code review', levels: ['Bolts go through a bug to the next', 'Bolts go through everything'], icon: '<path d="M4 24h26"/><circle cx="20" cy="24" r="10"/><path fill="currentColor" d="m31 16 13 8-13 8z"/>' },
+  { key: 'tests', name: 'Unit tests', levels: ['A crystal that casts by itself', 'A second crystal', 'A third crystal'], icon: '<path fill="#4b46d6" d="m24 5 10 14-10 24-10-24z"/><path d="M14 19h20M24 5l-4 14 4 24 4-24z"/>' },
+  { key: 'trace', name: 'Trace logging', levels: ['Bugs near you slow down and can’t hide', 'They slow down even more'], icon: '<circle cx="24" cy="24" r="19" stroke-dasharray="7 6"/><path d="M15 18h18M15 24h12M15 30h15"/>' },
+  { key: 'chain', name: 'Automation', levels: ['Lightning jumps to a bug nearby', 'Lightning jumps twice as far'], icon: '<path fill="currentColor" d="M27 4 11 27h11l-3 17 18-25H25z"/>' },
+  { key: 'power', name: 'Refactor', levels: ['Bigger bolts, double the punch', 'Even bigger, triple the punch'], icon: '<circle cx="29" cy="19" r="12" fill="currentColor"/><path d="M6 42 18 30M5 30l8-8M18 43l8-8"/>' },
+  { key: 'hotfix', name: 'Hotfix', levels: ['Get two hearts back'], icon: '<path fill="#ff4257" stroke="#fff" d="M24 42C5 28 5 9 16 9q6 0 8 7 2-7 8-7c11 0 11 19-8 33z"/>' },
+];
+---
+<div class:list={['bugstorm', className]} data-store={store} data-screen="start">
+  <canvas class="bugstorm__sky" aria-hidden="true"></canvas>
+  <div class="bugstorm__cat" data-no-zoom><slot name="wizard" /></div>
+  <canvas class="bugstorm__field" tabindex="-1" role="application" aria-label="Game field. Left and right arrows aim, space casts, Enter is the big blast, P pauses."></canvas>
+
+  <div class="bugstorm__hud">
+    <div class="bugstorm__pips" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+    <p class="bugstorm__score" translate="no" data-llms-skip><span data-n="mult"></span> <b data-n="score">0</b></p>
+    <button type="button" class="bugstorm__icon" data-do="sound" aria-label="Sound" aria-pressed="true" hidden>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor" /><path class="bugstorm__on" d="M16 8.5q3 3.5 0 7M18.5 6q5 6 0 12" /><path class="bugstorm__off" d="m16 9 6 6m0-6-6 6" /></svg>
+    </button>
+    <button type="button" class="bugstorm__icon" data-do="pause" aria-label="Pause"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M16 5v14" stroke-width="4" /></svg></button>
+  </div>
+
+  <div class="bugstorm__boss" hidden><b>The Regression</b><i><span></span><span></span><span></span></i></div>
+  <div class="bugstorm__banner"><div aria-hidden="true"></div><p aria-live="polite"></p></div>
+  <p class="bugstorm__hint" aria-live="polite"></p>
+  <div class="bugstorm__own" aria-hidden="true">
+    {SPELLS.filter((s) => s.key !== 'hotfix').map((s) => <span data-own={s.key} hidden><svg viewBox="0 0 48 48" set:html={s.icon} /><b translate="no"></b></span>)}
+  </div>
+
+  <div class="bugstorm__screen" data-for="start">
+    <slot name="title" />
+    <div class="bugstorm__low">
+      <p>Protect the server!</p>
+      <button type="button" class="bugstorm__go bugstorm__go--play" data-do="play" hidden>Play</button>
+      <noscript><p>This game needs JavaScript.</p></noscript>
+    </div>
+  </div>
+
+  <div class="bugstorm__screen" data-for="pick" tabindex="-1" hidden>
+    {['Bugs fixed!', 'Null and void!', 'Race won!', 'Nothing leaks!'].map((line, i) => <p class="bugstorm__big" data-clear={i} hidden>{line}</p>)}
+    <div class="bugstorm__low">
+      <p>Pick a spell</p>
+      <div class="bugstorm__cards">
+        {SPELLS.map((s) => (
+          <button type="button" data-spell={s.key} hidden>
+            <svg viewBox="0 0 48 48" aria-hidden="true" set:html={s.icon} />
+            <b>{s.name} <em hidden>Level <span translate="no"></span></em></b>
+            {s.levels.map((text, i) => <span class="bugstorm__does" data-level={i + 1} hidden>{text}</span>)}
+          </button>
+        ))}
+      </div>
+    </div>
+  </div>
+
+  <div class="bugstorm__screen" data-for="paused" tabindex="-1" hidden>
+    <p class="bugstorm__big">Paused</p>
+    <div class="bugstorm__low">
+      <button type="button" class="bugstorm__go" data-do="resume">Keep playing</button>
+      <button type="button" class="bugstorm__link" data-do="play">Start over</button>
+    </div>
+  </div>
+
+  <div class="bugstorm__screen bugstorm__screen--end" data-for="end" tabindex="-1" hidden>
+    <p class="bugstorm__big" data-end="won">The server is safe!</p>
+    <p class="bugstorm__big" data-end="lost">Server down!</p>
+    <div class="bugstorm__low">
+      <dl class="bugstorm__stats">
+        <div><dt><span data-best="old">Score</span><span data-best="new">New best score</span></dt><dd data-n="total" translate="no">0</dd></div>
+        <div><dt>Bugs fixed</dt><dd data-n="fixed" translate="no">0</dd></div>
+        <div><dt>Longest streak</dt><dd data-n="streak" translate="no">0</dd></div>
+      </dl>
+      <div class="bugstorm__row">
+        <button type="button" class="bugstorm__go" data-do="play" data-end="won">Play again</button>
+        <button type="button" class="bugstorm__go" data-do="retry" data-end="lost">Try wave <span data-n="wave" translate="no">1</span> again</button>
+        {next && <a class="bugstorm__go bugstorm__go--next" href={next.href} data-end="won">Got real bugs? {next.label}</a>}
+        {back && <a class="bugstorm__link" href={back.href}>{back.label}</a>}
+      </div>
+    </div>
+  </div>
+
+  <!-- What the game writes on its banner and on the field, read by the script. -->
+  <div hidden data-words>
+    <span data-w="wave0">Typos</span>
+    <span data-w="wave1">Null beetles</span>
+    <span data-w="wave2">Race wasps</span>
+    <span data-w="wave3">Memory leaks and Heisenbugs</span>
+    <span data-w="wave4">The Regression</span>
+    <span data-w="again">It’s back!</span>
+    <span data-w="hold">Hold and drag to cast</span>
+    <span data-w="mouse">Hold the mouse to cast</span>
+    <span data-w="tap">Tap the cat!</span>
+    <span data-w="click">Click the cat!</span>
+    <span data-w="blocked">Blocked!</span>
+    <span data-w="heart">+1 heart</span>
+    <span data-w="fast">Fast casting!</span>
+  </div>
+</div>
+
+<style>
+  .bugstorm {
+    --_a: var(--bugstorm-accent, #35d3ea); --_on: var(--bugstorm-on-accent, #04173b); --_card: var(--bugstorm-card, #0b1f4e); --_s: var(--bugstorm-scale, 1); --_g: var(--bugstorm-gutter, 16px); --_f: var(--bugstorm-font, inherit);
+    position: relative; box-sizing: border-box; height: 100%; min-height: 320px; overflow: hidden; container-type: size; color: #fff; line-height: 1.4; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none;
+  }
+  .bugstorm *, .bugstorm :global(svg) { box-sizing: border-box; min-width: 0; }
+  .bugstorm [hidden] { display: none !important; }
+  .bugstorm p, .bugstorm dl, .bugstorm dd, .bugstorm__screen > :global(:is(h1, h2)) { margin: 0; }
+  .bugstorm button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; touch-action: manipulation; }
+  .bugstorm :is(button, a):focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+  .bugstorm__sky, .bugstorm__field { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+  /* The board fades out at the top and the bottom, into whatever is around the game. */
+  .bugstorm__sky { mask-image: linear-gradient(transparent, #000 56px, #000 calc(100% - 56px), transparent); }
+  .bugstorm__field { touch-action: none; cursor: crosshair; outline: 0; -webkit-tap-highlight-color: transparent; }
+  .bugstorm__field:focus-visible { outline: 3px solid #ffffff66; outline-offset: -3px; }
+  .bugstorm:not([data-screen="play"]) .bugstorm__field { pointer-events: none; }
+  /* The picture is only seen until the game draws it. */
+  .bugstorm__cat { position: absolute; inset: 0; display: grid; place-items: center; }
+  .bugstorm__cat :global(img) { display: block; width: auto; height: min(30cqh, 220px); }
+  .bugstorm.is-live .bugstorm__cat { visibility: hidden; }
+
+  .bugstorm__hud { position: absolute; inset: 0 0 auto; z-index: 2; display: grid; grid-template-columns: auto 1fr 44px 44px; align-items: center; gap: 6px; padding: 0 var(--_g); pointer-events: none; }
+  .bugstorm__icon { pointer-events: auto; width: 44px; height: 44px; border-radius: 50% !important; display: grid; place-items: center; }
+  .bugstorm__icon[data-do="sound"] { grid-column: 3; } .bugstorm__icon[data-do="pause"] { grid-column: 4; }
+  .bugstorm__icon:hover { background: #ffffff1f; }
+  .bugstorm svg { width: 26px; height: 26px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+  .bugstorm svg[viewBox="0 0 48 48"] { stroke-width: 3; }
+  .bugstorm__off, [aria-pressed="false"] .bugstorm__on { display: none; } [aria-pressed="false"] .bugstorm__off { display: inline; }
+  .bugstorm__pips { display: flex; gap: 6px; }
+  .bugstorm__pips i { width: 24px; height: 9px; border-radius: 9px; background: #ffffff2e; overflow: hidden; }
+  .bugstorm__pips i::after { content: ""; display: block; height: 100%; width: var(--p, 0%); background: var(--_a); }
+  .bugstorm__pips i:last-child::after { background: #ff4257; }
+  .bugstorm__score { text-align: end; font: 700 calc(26px * var(--_s))/1 var(--_f); white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .bugstorm__score span { color: var(--_a); }
+  .bugstorm[data-screen="start"] :is(.bugstorm__pips, .bugstorm__score, [data-do="pause"], .bugstorm__own) { visibility: hidden; }
+  .bugstorm:is([data-screen="pick"], [data-screen="end"], [data-screen="paused"]) :is([data-do="pause"], .bugstorm__hint, .bugstorm__banner, .bugstorm__own) { visibility: hidden; }
+
+  .bugstorm__boss { position: absolute; top: 46px; left: 50%; transform: translateX(-50%); width: min(420px, 100cqw - 32px); text-align: center; font: 700 calc(16px * var(--_s))/1.3 var(--_f); pointer-events: none; }
+  .bugstorm__boss i { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; margin-top: 4px; }
+  .bugstorm__boss span { height: 12px; border-radius: 4px; background: #ffffff2e; overflow: hidden; }
+  .bugstorm__boss span::after { content: ""; display: block; height: 100%; width: var(--p, 100%); background: #ff4257; }
+  .bugstorm__banner { position: absolute; top: 44px; left: 0; right: 0; padding: 0 var(--_g); display: grid; justify-items: center; text-align: center; pointer-events: none; opacity: 0; transition: opacity .25s; }
+  .bugstorm__banner.is-on { opacity: 1; }
+  .bugstorm__banner p { font: 700 calc(clamp(28px, 6cqmin, 50px) * var(--_s))/1.05 var(--_f); text-shadow: 0 3px 0 #030a1c, 0 0 18px #030a1c; }
+  .bugstorm__banner div { display: flex; gap: 10px; }
+  .bugstorm__banner :global(canvas) { width: clamp(60px, 13cqmin, 96px); height: clamp(60px, 13cqmin, 96px); }
+  .bugstorm__hint { position: absolute; left: 50%; bottom: 11%; transform: translateX(-50%); max-width: calc(100cqw - 32px); width: max-content; padding: 9px 20px; border-radius: 99px; background: #fff; color: var(--_card); text-align: center; font: 700 calc(20px * var(--_s))/1.2 var(--_f); pointer-events: none; opacity: 0; transition: opacity .25s; }
+  .bugstorm__hint.is-on { opacity: 1; }
+  .bugstorm__own { position: absolute; inset-inline-start: var(--_g); bottom: 12px; display: flex; gap: 6px; pointer-events: none; color: var(--_a); }
+  .bugstorm__own span { position: relative; width: 38px; height: 38px; border-radius: 10px; background: color-mix(in srgb, var(--_card) 80%, transparent); display: grid; place-items: center; }
+  .bugstorm__own b { position: absolute; right: -3px; bottom: -5px; font: 700 14px/18px var(--_f); min-width: 18px; border-radius: 9px; background: #fff; color: var(--_card); text-align: center; }
+  .bugstorm__own b:empty { display: none; }
+
+  /* Every screen leaves the cat in the middle: words at the top, things to press at the bottom. */
+  .bugstorm__screen { position: absolute; inset: 0; padding: 44px var(--_g) clamp(12px, 3cqh, 36px); display: flex; flex-direction: column; justify-content: space-between; align-items: center; gap: 8px; text-align: center; pointer-events: none; outline: 0; }
+  .bugstorm__screen :is(button, a) { pointer-events: auto; }
+  .bugstorm__screen > :global(:is(h1, h2)) { font: 700 calc(clamp(52px, 13cqmin, 112px) * var(--_s))/.95 var(--_f); color: #fff; letter-spacing: normal; text-shadow: 0 5px 0 #123a80; text-wrap: balance; }
+  .bugstorm__big { font: 700 calc(clamp(34px, 8cqmin, 64px) * var(--_s))/1 var(--_f); text-shadow: 0 4px 0 #123a80; text-wrap: balance; }
+  .bugstorm__screen--end { background: radial-gradient(circle at 50% 45%, #030a1c00 25%, #030a1ccc 80%); }
+  .bugstorm__low { display: grid; justify-items: center; gap: 10px; width: 100%; }
+  .bugstorm__low p { font: 700 calc(clamp(20px, 3.4cqmin, 27px) * var(--_s))/1.2 var(--_f); text-shadow: 0 0 12px #030a1c, 0 2px 0 #030a1c; }
+  .bugstorm .bugstorm__go { display: inline-block; min-height: 52px; padding: 14px 32px; border-radius: 99px; background: var(--_a); color: var(--_on); font: 700 calc(21px * var(--_s))/1.15 var(--_f); text-decoration: none; text-align: center; box-shadow: 0 5px 0 color-mix(in srgb, var(--_a) 60%, #0a3a78); }
+  .bugstorm .bugstorm__go:hover { filter: brightness(1.12); }
+  .bugstorm .bugstorm__go:active { transform: translateY(4px); box-shadow: none; }
+  .bugstorm .bugstorm__go--play { font-size: calc(30px * var(--_s)); padding: 15px 64px; }
+  .bugstorm .bugstorm__go--next { background: #fff; box-shadow: 0 5px 0 #9db4d3; }
+  .bugstorm .bugstorm__link { min-height: 44px; padding: 10px 16px; font-size: calc(16px * var(--_s)); text-decoration: underline; text-underline-offset: 4px; }
+  .bugstorm__row { display: flex; flex-wrap: wrap; gap: 8px 14px; justify-content: center; align-items: center; }
+  .bugstorm__cards { display: grid; grid-template-columns: repeat(3, minmax(0, 260px)); gap: 14px; justify-content: center; width: 100%; }
+  .bugstorm .bugstorm__cards button { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 2px 14px; align-items: center; padding: 12px 16px 14px; border: 3px solid color-mix(in srgb, var(--_a) 55%, var(--_card)); border-radius: 18px; background: var(--_card); text-align: start; transition: transform .12s, border-color .12s; }
+  .bugstorm .bugstorm__cards button:is(:hover, :focus-visible) { border-color: var(--_a); background: color-mix(in srgb, var(--_a) 14%, var(--_card)); transform: translateY(-4px); }
+  .bugstorm .bugstorm__cards svg { grid-row: 1 / 3; width: 50px; height: 50px; color: var(--_a); }
+  .bugstorm__cards b { align-self: end; font: 700 calc(21px * var(--_s))/1.1 var(--_f); }
+  .bugstorm__cards em { font-style: normal; font-size: .72em; color: var(--_a); }
+  .bugstorm__does { align-self: start; font-size: calc(15px * var(--_s)); line-height: 1.25; color: #dbe7f7; }
+  .bugstorm__stats { display: flex; justify-content: center; gap: clamp(18px, 5cqw, 54px); }
+  .bugstorm__stats div { display: flex; flex-direction: column-reverse; justify-content: start; }
+  .bugstorm__stats dd { font: 700 calc(clamp(28px, 6cqmin, 44px) * var(--_s))/1 var(--_f); }
+  .bugstorm__stats dt { font-size: calc(15px * var(--_s)); color: #dbe7f7; }
+
+  @container (max-width: 700px) {
+    .bugstorm__pips { gap: 5px; } .bugstorm__pips i { width: 20px; }
+    .bugstorm__cards { grid-template-columns: minmax(0, 1fr); gap: 7px; }
+    .bugstorm .bugstorm__cards button { padding: 7px 14px; } .bugstorm .bugstorm__cards svg { width: 42px; height: 42px; }
+    .bugstorm__low { gap: 8px; }
+    .bugstorm .bugstorm__link { min-height: 40px; padding: 6px 16px; }
+  }
+  @container (max-height: 560px) and (min-width: 700px) {
+    .bugstorm .bugstorm__cards svg { width: 36px; height: 36px; } .bugstorm .bugstorm__cards button { padding: 8px 12px; }
+    .bugstorm__screen { padding-top: 40px; }
+  }
+  @media (prefers-reduced-motion: reduce) { .bugstorm * { transition: none !important; } }
+</style>
+
+<script>
+  // The game waits until it's on screen: only then is its code fetched.
+  const seen = new IntersectionObserver((entries) => entries.forEach(async (e) => {
+    if (!e.isIntersecting) return;
+    seen.unobserve(e.target);
+    (await import('./bug-storm/game.ts')).startGame(e.target as HTMLElement);
+  }));
+  document.querySelectorAll('.bugstorm').forEach((el) => seen.observe(el));
+</script>

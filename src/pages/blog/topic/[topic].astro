@@ -1,0 +1,28 @@
+---
+// One page per topic that has a published post: /blog/topic/fo/.
+import { getCollection } from 'astro:content';
+import PostList from '../../../components/PostList.astro';
+import TopicLinks from '../../../components/TopicLinks.astro';
+import Base from '../../../layouts/Base.astro';
+import { TOPICS, TOPIC_IDS, published } from '../../../lib/blog';
+import { url } from '../../../lib/site';
+import '../../../styles/blog.css';
+
+export async function getStaticPaths() {
+  const all = published(await getCollection('blog'));
+  return TOPIC_IDS
+    .map((topic) => ({ params: { topic }, props: { topic, posts: all.filter((p) => p.data.topics.includes(topic)) } }))
+    .filter(({ props }) => props.posts.length > 0);
+}
+const { topic, posts } = Astro.props;
+const { label, about } = TOPICS[topic];
+---
+<Base title={label} section="Blog" description={about}>
+  <section class="page blog">
+    <p class="crumbs"><a href={url('blog/')}>Blog</a></p>
+    <h1>{label}</h1>
+    <p class="lede">{about}</p>
+    <TopicLinks current={topic} />
+    <PostList posts={posts} />
+  </section>
+</Base>

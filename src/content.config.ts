@@ -3,13 +3,21 @@
 import { defineCollection } from 'astro:content';
 import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
+import { TOPIC_IDS } from './lib/blog';
 
-const notes = defineCollection({
-  loader: glob({ pattern: '**/*.md', base: './src/content/notes' }),
+// One folder per post: src/content/blog/<address>/index.md, with the post's pictures next to it.
+const blog = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/blog' }),
   schema: z.object({
     title: z.string(),
+    /** One line under the title. */
+    subtitle: z.string().optional(),
+    /** For the list of posts, search engines and link previews. */
     description: z.string(),
     date: z.coerce.date(),
+    author: z.string().default('Deovandski Skibinski Junior'),
+    /** One or more keys of TOPICS in src/lib/blog.ts. */
+    topics: z.array(z.enum(TOPIC_IDS)).min(1),
     draft: z.boolean().default(false),
   }),
 });
@@ -26,4 +34,4 @@ const linkedinPosts = defineCollection({
   schema: z.strictObject({ link: z.url({ protocol: /^https$/, hostname: /(^|\.)linkedin\.com$/ }).optional(), ...words }),
 });
 
-export const collections = { notes, recommendations, linkedinPosts };
+export const collections = { blog, recommendations, linkedinPosts };

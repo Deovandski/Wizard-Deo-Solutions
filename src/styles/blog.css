@@ -29,11 +29,9 @@
 /* On Arabic pages, a list item still in English has its bullet on the left: leave room for it on both sides. */
 html[dir="rtl"] .post ul { padding-inline: 28px; }
 
-/* Code: Shiki writes both themes' colours into the page (astro.config.mjs); dark mode switches to the second. Code
+/* Code: Shiki writes both themes' colours into the page (astro.config.mjs); the site is always black, so it uses the second. Code
    always runs left to right, also on the Arabic pages. */
 .post pre { direction: ltr; text-align: start; overflow-x: auto; margin: 24px 0; padding: 18px 20px; border: 1px solid var(--rule); border-radius: 10px; font-size: calc(14px * var(--scale)); line-height: 1.55; tab-size: 4; }
 .post pre code { padding: 0; border-radius: 0; background: none; font-size: inherit; overflow-wrap: normal; font-family: ui-monospace, "Cascadia Mono", Consolas, Menlo, monospace; }
-@media (prefers-color-scheme: dark) {
-  .post .astro-code, .post .astro-code span { color: var(--shiki-dark) !important; background-color: var(--shiki-dark-bg) !important; }
-}
+.post .astro-code, .post .astro-code span { color: var(--shiki-dark) !important; background-color: var(--shiki-dark-bg) !important; }
 @media (max-width: 520px) { .post pre { padding: 14px; font-size: calc(13px * var(--scale)); } }

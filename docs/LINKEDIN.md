@@ -24,6 +24,13 @@ Fix the slop minigame. Nothing shows until Deo picks it. A section with nothing 
 **The next export:** do the same again. What's on the site is already ticked. Untick one to take it down. Something that
 is on the site but not in the new export stays. If LinkedIn has a newer version of something on the site, the list says so.
 
+**One that arrives between exports:** put it in a small CSV outside the repository and start at step 2 with that file. When
+a later export has it too, the import sees it's the same one, so it doesn't show twice.
+```csv
+First Name,Last Name,Company,Job Title,Text,Creation Date,Status
+Sample,Person,Example Company,Sample Role,"The words, exactly as on LinkedIn.",12/21/26,VISIBLE
+```
+
 ## Privacy
 This repository is public.
 - **The export never goes in git.** It holds private messages and contacts. `.gitignore` covers it, and CI fails if one

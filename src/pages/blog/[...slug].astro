@@ -2,7 +2,7 @@
 import { getCollection, render } from 'astro:content';
 import TopicLinks from '../../components/TopicLinks.astro';
 import Base from '../../layouts/Base.astro';
-import { day, published } from '../../lib/blog';
+import { published } from '../../lib/blog';
 import { url } from '../../lib/site';
 import '../../styles/blog.css';
 
@@ -19,7 +19,7 @@ const { Content } = await render(post);
     <p class="crumbs"><a href={url('blog/')}>Blog</a></p>
     <h1>{title}</h1>
     {subtitle && <p class="post-subtitle">{subtitle}</p>}
-    <p class="post-meta"><span>By <span translate="no">{author}</span></span><time datetime={day(post)} translate="no">{day(post)}</time></p>
+    <p class="post-meta"><span>By <span translate="no">{author}</span></span></p>
     <TopicLinks only={topics} />
     <Content />
   </article>

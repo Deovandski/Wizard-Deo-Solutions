@@ -1,6 +1,6 @@
 ---
 // The list of blog posts, newest first, on /blog/ and on each topic's page.
-import { TOPICS, day, type Post } from '../lib/blog';
+import { TOPICS, type Post } from '../lib/blog';
 import { url } from '../lib/site';
 
 interface Props { posts: Post[] }
@@ -12,7 +12,6 @@ const { posts } = Astro.props;
       <h2><a href={url(`blog/${p.id}/`)}>{p.data.title}</a></h2>
       <p>{p.data.description}</p>
       <p class="post-meta">
-        <time datetime={day(p)} translate="no">{day(p)}</time>
         {p.data.topics.map((t) => <span>{TOPICS[t].label}</span>)}
       </p>
     </li>

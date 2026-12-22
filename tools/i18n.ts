@@ -152,12 +152,12 @@ function* segments(document: Doc): Generator<Segment> {
 const textWords = (s: string): number => s.replace(/<[^>]+>/g, ' ').split(/\s+/).filter(Boolean).length;
 const isShared = (el: El): boolean => !!el.closest?.(SHARED_SELECTOR);
 
-/** Pages Astro built: every index.html under dist/ (other .html files, like 404.html, stay English). */
+/** Pages Astro built: every index.html under dist/ and the 404 page (src/pages/404.astro says how it's used). */
 function builtPages(): string[] {
   if (!fs.existsSync(DIST)) die('No dist/ yet: run `npx astro build` first (or `npm run build`).');
   return (fs.readdirSync(DIST, { recursive: true }) as string[])
     .map((f) => f.split(path.sep).join('/'))
-    .filter((f) => f.endsWith('index.html') && !languages().includes(f.split('/')[0]))
+    .filter((f) => (f.endsWith('index.html') || f === '404.html') && !languages().includes(f.split('/')[0]))
     .sort();
 }
 const readPage = (page: string): string => fs.readFileSync(path.join(DIST, page), 'utf8');

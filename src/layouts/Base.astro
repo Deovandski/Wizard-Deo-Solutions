@@ -36,7 +36,8 @@ const markdownTwin = Astro.url.pathname.endsWith('/') && !/\/404\/?$/.test(Astro
   {noindex && <meta name="robots" content="noindex, nofollow">}
   <meta property="og:title" content={fullTitle}>
   <meta property="og:description" content={description}>
-  <link rel="icon" href={url('icon.svg')} type="image/svg+xml">
+  <link rel="icon" href={url('favicon.ico')} type="image/png" sizes="32x32">
+  <link rel="icon" href={url('icons/icon-192.png')} type="image/png" sizes="192x192">
   <!-- Installable app (PWA): the manifest (src/pages/manifest.webmanifest.ts), icons (public/icons/) and the worker
        that keeps pages readable offline (public/sw.js). The worker's scope is the base path, so it covers every language. -->
   <meta name="theme-color" content={THEME_COLOR}>
@@ -101,7 +102,7 @@ const markdownTwin = Astro.url.pathname.endsWith('/') && !/\/404\/?$/.test(Astro
 
     <footer>
       <p>Made by <a href="https://github.com/Deovandski">Deovandski</a>. © 2026 Deovandski Skibinski Junior. Code under the <a href={`${REPO_URL}/blob/main/LICENSE`}>MIT license</a>.</p>
-      <p>Built with AI assistance from the author's originals: <a href={`${REPO_URL}/blob/main/AI-DISCLOSURE.md`}>AI disclosure</a>. <a href={url('#privacy')}>Privacy</a>.</p>
+      <p>Built with AI assistance from the author's originals: <a href={`${REPO_URL}/blob/main/AI-DISCLOSURE.md`}>AI disclosure</a>. <a href={url('privacy/')}>Privacy</a>.</p>
       <p translate="no"><a href={url('llms.txt')}>llms.txt</a> · <a href={url('llms-full.txt')}>llms-full.txt</a></p>
     </footer>
   </div>

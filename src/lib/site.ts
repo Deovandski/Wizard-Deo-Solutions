@@ -8,9 +8,9 @@ export const site = config;
 /** The site's name: header, home page, browser tab and installed app. */
 export const SITE_NAME = 'Wizard Deo Solutions';
 /** One or two sentences: the home page's description for search engines and link previews, and the app's. */
-export const SITE_DESCRIPTION = 'One or two sentences about the project, for search engines and link previews.';
+export const SITE_DESCRIPTION = 'Wizard Deo Solutions offers expert software development services including D365 F&O, C#, React.js, PHP, and solution architecture with a focus on long-term partnership and practical AI use.';
 /** Browser bar and app colour: the icon's background. CSS can't import this, so --night in site.css repeats it. */
-export const THEME_COLOR = '#07090a';
+export const THEME_COLOR = '#000000';
 /** localStorage key for Settings. Base.astro puts it on <html data-store>, where its inline script and
  *  src/scripts/settings.ts both read it. */
 export const STORAGE_KEY = 'Wizard-Deo-Solutions-site';
@@ -26,11 +26,23 @@ export function url(path = ''): string {
 /** The repository on GitHub, for "source" and "issues" links. */
 export const REPO_URL = 'https://github.com/Deovandski/Wizard-Deo-Solutions';
 
+/** How to reach the company. The home page and the Privacy page read these. */
+export const COMPANY = {
+  legalName: 'Wizard Deo Solutions, LLC',
+  address: ['Wizard Deo Solutions PMB: 17646240', '3523 45th St. S', 'Suite 100', 'Fargo, ND 58104'],
+  email: 'Deovandski@wizarddeosolutions.com',
+  linkedin: 'https://www.linkedin.com/in/deovandski',
+  blog: 'https://deovandski.com/',
+  /** The contact form stays on Squarespace: this opens it on the current site. When wizarddeosolutions.com moves to
+   *  this site, the form needs an address of its own on Squarespace, and this line has to change with it. */
+  contactForm: 'https://www.wizarddeosolutions.com/#block-8510f64e2f90849cf2ba',
+};
+
 /** The header menu (NavMenu in Base.astro): a row of links on wide screens, a drop-down on phones. Add a page by adding
  *  a file under src/pages/ and, if it belongs in the menu, a line here. An empty list shows no menu at all. */
 export const NAV: { href: string; label: string }[] = [
   { href: url('blog/'), label: 'Blog' },
-  { href: url('#privacy'), label: 'Privacy' },
+  { href: url('privacy/'), label: 'Privacy' },
   { href: REPO_URL, label: 'GitHub' },
 ];
 

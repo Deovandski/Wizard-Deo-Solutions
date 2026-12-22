@@ -1,6 +1,6 @@
-# Wizard-Deo-Solutions
+# Wizard Deo Solutions
 
-<!-- One paragraph: what this repository is, and anything that must never change (originals, legacy code, store identities). -->
+The website of Wizard Deo Solutions, LLC, Deovandski's software company. It replaces the Squarespace site at https://www.wizarddeosolutions.com/. Two things stay on Squarespace: the contact form and invoicing. The home page keeps the words and the look of the Squarespace page; change its text only when Deovandski asks. The company's address, email and links, the contact form's included, live in `COMPANY` in `src/lib/site.ts`.
 
 The website is **Astro + TypeScript**, built for small and big repos alike; the reasons are in [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md). English is written in `src/`; translations are added after the build.
 
@@ -87,8 +87,8 @@ Run it after `npm run build` and before opening a PR. The same rules as the Deov
   Copy an image with `document.createElement('img')`, setting `loading` before `src`; `cloneNode` downloads at once.
 - **Data:** more than a few KB of JSON doesn't go in an HTML attribute (it's copied into every language). Serve it from
   `src/pages/*.json.ts` and fetch it when needed.
-- **Fonts:** a web font's faces each get a `unicode-range`, so a page only downloads the scripts it uses. The template
-  uses system fonts and downloads none.
+- **Fonts:** a web font's faces each get a `unicode-range`, so a page only downloads the scripts it uses. This site
+  serves its own copies of Sansita and Nunito Sans (`src/assets/fonts/`, the Squarespace site's typefaces).
 - **Shared pieces:** the loading screen, the offline worker, the photo viewer, the terminal screen and NavMenu are in
   several of Deo's repos. A performance fix in one goes to the others too (say which in the PR).
 - **Raise a budget only on purpose,** in the same PR, saying why. A page over budget is a finding in review.
@@ -112,7 +112,7 @@ Run it after `npm run build` and before opening a PR. The same rules as the Deov
 | Add a style | `src/styles/site.css`. Font sizes are `calc(Npx * var(--scale))`, except header chrome (nav, gear), which stays fixed. |
 | Add a file served as-is (images, fonts, PDFs) | `public/`. Link it with `url('images/x.webp')`. |
 | Change what AI tools and search engines read | Nothing to do for a new page: `tools/llms.ts` runs after the translations in `npm run build` and writes `llms.txt`, `llms-full.txt`, an `index.md` copy of every page (its `<main>` only), `sitemap.xml`, and `robots.txt` when `base` is `""`. Mark decorations whose text means nothing read aloud (a clock's digits, glyph copies) with `data-llms-skip`; `hidden` and `aria-hidden="true"` are left out already. Pages in a folder (a collection) get their own section in `llms.txt`. |
-| Change the installed app (PWA) | Name, colours and long-press `shortcuts`: `src/pages/manifest.webmanifest.ts` (built, so every address keeps the base path). Icons: `public/icons/` (192px, 512px, a maskable 512px with extra margin for Android's circle crop, and a 180px Apple touch icon); the template's are placeholders made from `public/icon.svg`. Offline: `public/sw.js` saves pages as they are visited, plus CSS, scripts and fonts, never images. **Freshness rule:** pages, and any file whose name stays the same from build to build (everything in `public/`, the manifest), are network first, fetched with `cache: 'no-cache'` (a cheap "not modified" when nothing changed), with the saved copy only offline or after 4 seconds; only Astro's hashed `_astro/` files are saved first. That way the first visit after a deploy always shows the new version. Bump `VERSION` whenever the worker's rules change, so old copies are thrown away. Base.astro links the manifest and registers the worker. |
+| Change the installed app (PWA) | Name, colours and long-press `shortcuts`: `src/pages/manifest.webmanifest.ts` (built, so every address keeps the base path). Icons: `public/icons/` (192px, 512px, a maskable 512px with extra margin for Android's circle crop, and a 180px Apple touch icon); made from the company logo. Offline: `public/sw.js` saves pages as they are visited, plus CSS, scripts and fonts, never images. **Freshness rule:** pages, and any file whose name stays the same from build to build (everything in `public/`, the manifest), are network first, fetched with `cache: 'no-cache'` (a cheap "not modified" when nothing changed), with the saved copy only offline or after 4 seconds; only Astro's hashed `_astro/` files are saved first. That way the first visit after a deploy always shows the new version. Bump `VERSION` whenever the worker's rules change, so old copies are thrown away. Base.astro links the manifest and registers the worker. |
 | Verify the site in Google Search Console | Put Google's `google….html` file in `public/` exactly as it came (same name, same one line) and **never remove it**: Search Console re-checks it, and removing it un-verifies the site. A custom domain can use a DNS record instead (no file). Then Deo presses Verify and submits `sitemap.xml`. Steps: [docs/GOOGLE-SEARCH-CONSOLE.md](docs/GOOGLE-SEARCH-CONSOLE.md). |
 | Keep a page out of search engines | `<Base noindex …>`. It's also left out of `sitemap.xml`, `llms.txt` and the Markdown copies. |
 | Show a build fact on the debug page | Add it to `tools/stats.ts` (it ends up in `stats.json`), then a line in `src/pages/debug.astro` and a `set()` in `src/scripts/debug.ts`. |

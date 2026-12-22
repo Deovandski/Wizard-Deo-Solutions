@@ -1,0 +1,184 @@
+---
+/**
+ * FastTab: a collapsible section in the style of Dynamics 365 Finance & Operations FastTabs.
+ * A full-width header with the title in bold on the left, short "summary fields" on the right
+ * (shown while it's collapsed, like F&O), and a chevron that flips when it opens. A thin divider
+ * separates each FastTab from the next.
+ *
+ * Built on <details>/<summary>, so it opens with a click, a tap, Enter or Space, screen readers hear
+ * "collapsed/expanded", and it works with no JavaScript. Hidden content is display:none, so anything
+ * inside that pauses when hidden (canvases, games) pauses while the FastTab is closed.
+ *
+ * From Deovandski/Deovandski. New here: `icon="plus"` (a plus that turns into a minus), the title and body theming
+ * variables, and the title slot can hold a heading (<h3>).
+ *
+ * Reusable on purpose: no imports, no site CSS needed, safe to use many times on a page.
+ *
+ *   <FastTab title="Paper plane" summary="Aviation tab" id="paper-plane">
+ *     <PaperPlane />
+ *   </FastTab>
+ *
+ *   <!-- Optional: "Expand all / Collapse all" buttons for every FastTab inside the same parent -->
+ *   <button type="button" data-fasttabs="open">Expand all</button>
+ *   <button type="button" data-fasttabs="close">Collapse all</button>
+ *
+ * Props:
+ *   title    the header text (required). For a header with a link in it, also pass the same words in a
+ *            `title` slot with the link: <Fragment slot="title">Paper plane (<a href="/#aviation">Aviation</a>)</Fragment>.
+ *            Clicking the link follows it; clicking anywhere else on the header opens or closes the FastTab.
+ *   summary  text on the right of the header while collapsed. Scripts can change it later through
+ *            the element with [data-fasttab-summary].
+ *   open     start expanded. Default false (collapsed, as F&O does for the less-used FastTabs).
+ *   id       anchor: /page/#id opens this FastTab and scrolls to it.
+ *   icon     "chevron" (default, as F&O) or "plus": + while closed, − while open, for an FAQ-style list.
+ *   keepSummary  keep the summary visible while open too (F&O hides it). Default false.
+ *   Any other attribute (data-*, aria-*) goes on the <details> element.
+ *
+ * Theming (CSS custom properties, all with fallbacks): --fasttab-accent (chevron and focus ring),
+ * --fasttab-line (divider), --fasttab-muted (summary text), --fasttab-hover (header hover background), --fasttab-title-font,
+ * --fasttab-title-size, --fasttab-title-color, --fasttab-icon (icon colour), --fasttab-pad (space at both ends).
+ * Reduced motion: no chevron animation.
+ */
+import type { HTMLAttributes } from 'astro/types';
+
+interface Props extends Omit<HTMLAttributes<'details'>, 'title'> {
+  title: string;
+  summary?: string;
+  open?: boolean;
+  id?: string;
+  icon?: 'chevron' | 'plus';
+  keepSummary?: boolean;
+  class?: string;
+}
+const { title, summary = '', open = false, id, icon = 'chevron', keepSummary = false, class: className, ...rest } = Astro.props;
+---
+
+<details class:list={['fasttab', className, { 'fasttab--keep-summary': keepSummary }]} open={open} id={id} {...rest}>
+  <summary class="fasttab__header">
+    <span class="fasttab__title"><slot name="title">{title}</slot></span>
+    <span class="fasttab__summary" data-fasttab-summary>{summary}</span>
+    {icon === 'plus' ? (
+      <svg class="fasttab__plus" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+        <path d="M0 12h24" stroke="currentColor" stroke-width="3"></path>
+        <path class="fasttab__plus-bar" d="M12 0v24" stroke="currentColor" stroke-width="3"></path>
+      </svg>
+    ) : (
+      <svg class="fasttab__chevron" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true">
+        <path d="M3 6l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
+      </svg>
+    )}
+  </summary>
+  <div class="fasttab__body">
+    <slot />
+  </div>
+</details>
+
+<style>
+  .fasttab {
+    border-bottom: 1px solid var(--fasttab-line, rgba(127, 127, 127, 0.35));
+  }
+  .fasttab__header {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 0.85rem var(--fasttab-pad, 0.5rem);
+    cursor: pointer;
+    list-style: none;
+    user-select: none;
+  }
+  .fasttab__header::-webkit-details-marker {
+    display: none;
+  }
+  .fasttab__header:hover {
+    background: var(--fasttab-hover, rgba(127, 127, 127, 0.08));
+  }
+  .fasttab__header:focus-visible {
+    outline: 2px solid var(--fasttab-accent, #39c5bb);
+    outline-offset: -2px;
+  }
+  .fasttab__title {
+    font-weight: 700;
+    font-size: var(--fasttab-title-size, 1.1rem);
+    font-family: var(--fasttab-title-font, inherit);
+    color: var(--fasttab-title-color, inherit);
+    line-height: 1.15;
+  }
+  .fasttab__title :global(:is(h2, h3, h4)) {
+    font: inherit;
+    margin: 0;
+  }
+  .fasttab__title :global(a) {
+    color: var(--fasttab-accent, #39c5bb);
+  }
+  /* The summary only gets the room the title leaves (a zero basis), so a short title like "🧰 Field kit" never
+     wraps on a phone just to make space for a long summary (#369). */
+  .fasttab__summary {
+    flex: 1 1 0;
+    text-align: end;
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    font-size: 0.9rem;
+    color: var(--fasttab-muted, #9aa3b5);
+  }
+  .fasttab[open]:not(.fasttab--keep-summary) .fasttab__summary {
+    visibility: hidden; /* F&O shows summary fields only while collapsed */
+  }
+  .fasttab__chevron {
+    flex: none;
+    color: var(--fasttab-accent, #39c5bb);
+    transition: transform 0.2s ease;
+  }
+  .fasttab[open] .fasttab__chevron {
+    transform: rotate(180deg);
+  }
+  .fasttab__plus {
+    flex: none;
+    color: var(--fasttab-icon, currentColor);
+  }
+  .fasttab[open] .fasttab__plus-bar {
+    display: none;
+  }
+  .fasttab__body {
+    padding: 0.25rem var(--fasttab-pad, 0.5rem) 1.25rem;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .fasttab__chevron {
+      transition: none;
+    }
+  }
+</style>
+
+<script>
+  // "Expand all / Collapse all": a button with data-fasttabs="open" or "close" toggles every FastTab
+  // inside the button's parent element's nearest container that holds FastTabs.
+  document.querySelectorAll<HTMLButtonElement>('[data-fasttabs]').forEach((btn) => {
+    if (btn.dataset.fasttabsReady) return;
+    btn.dataset.fasttabsReady = '1';
+    btn.addEventListener('click', () => {
+      let scope: HTMLElement | null = btn.parentElement;
+      while (scope && !scope.querySelector('.fasttab')) scope = scope.parentElement;
+      const open = btn.dataset.fasttabs === 'open';
+      scope?.querySelectorAll<HTMLDetailsElement>('details.fasttab').forEach((d) => (d.open = open));
+    });
+  });
+
+  // /page/#id opens that FastTab and scrolls to it.
+  function openFromHash() {
+    const id = decodeURIComponent(location.hash.slice(1));
+    if (!id) return;
+    const el = document.getElementById(id);
+    if (el instanceof HTMLDetailsElement && el.classList.contains('fasttab')) {
+      el.open = true;
+      el.scrollIntoView({ block: 'start' });
+    }
+  }
+  // Once per page, even if the script runs again (a page that adds FastTabs later runs it again).
+  const w = window as unknown as { fastTabHash?: boolean };
+  if (!w.fastTabHash) {
+    w.fastTabHash = true;
+    openFromHash();
+    window.addEventListener('hashchange', openFromHash);
+  }
+</script>

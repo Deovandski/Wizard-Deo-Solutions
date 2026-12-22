@@ -3,18 +3,18 @@
 This repository was built with an AI assistant, **Claude** (by Anthropic), working from Deovandski's originals and direction. This page says plainly which parts are human work, which parts the AI wrote, and how the two fit together. Keep it up to date as the project grows.
 
 ## The short version
-- **The ideas and the originals are human-made.** _(Say what they are: the story, the art, the 2017 code, the design files…)_ They are Deovandski Skibinski Junior's _(and name any artists)_.
-- **No AI-generated images.** _(Keep this line only if it stays true.)_
-- **Some things are AI-written, and they're labeled.** The website's code and its own text (menus, buttons, help), the build and translation tools, and the docs. _(List anything else.)_
+- **The business and its words are human-made.** The services, the rates, the philosophy and the text of the home page are Deovandski Skibinski Junior's. They were copied word for word from the company's Squarespace site.
+- **The logo and photos come from the same site.** Deovandski supplied them. The AI only resized and converted them.
+- **Some things are AI-written, and they're labeled.** The website's code and its own text (menus, buttons, picture descriptions, the Privacy page), the build and translation tools, and the docs.
 - **The translations are AI-written, and every translated page says so.** The website is offered in Chinese, Japanese, Portuguese, Spanish, Arabic, Korean, Malay, Thai, German, Vietnamese, Italian, French, Hindi and Indonesian. Claude translated the English ahead of time (not machine translation on the fly), following the author's rules: names are written by sound, never translated. Each translated page carries a banner saying it was AI-translated from the original, with a link to the English. English is the source; if a translation and the English disagree, the English wins.
 - **A human decides.** Deovandski directs the work, sets the rules and chooses what gets committed.
 
 ## Attribution statement
 Modeled on the questions in IBM's [AI Attribution Toolkit](https://www.research.ibm.com/blog/AI-attribution-toolkit) (what AI was used, what it contributed, how much humans shaped it, and who is accountable):
 
-> **AI system:** Claude, a large language model by Anthropic, used as an assistant with access to the repository files (_month year_).
-> **Human contribution:** _(the originals, the concept, the rules, review and approval of every commit)_.
-> **AI contribution:** _(e.g. designing and coding the website and its tools; translating the website; writing the docs)_.
+> **AI system:** Claude, a large language model by Anthropic, used as an assistant with access to the repository files (December 2026).
+> **Human contribution:** the business, its text, logo and photos, the design of the original site, the rules, and review of the pull requests.
+> **AI contribution:** rebuilding the Squarespace page in code; coding the website and its tools; translating the interface text; writing the docs.
 > **Human modification:** Deovandski reviews and requests changes.
 > **Accountability:** Deovandski Skibinski Junior.
 
@@ -22,11 +22,11 @@ Modeled on the questions in IBM's [AI Attribution Toolkit](https://www.research.
 
 | Path | Where it comes from | What the AI did |
 |---|---|---|
-| [src/](src) | _(the author's content and design choices)_ | Designed and coded the layout, components, pages, the Settings menu (Language, Text size) and the styles. The site's own interface text is AI-written. |
+| [src/](src) | The text, colours, typefaces and layout of the Squarespace site. | Rebuilt that page in code, and coded the layout, components, pages, the Settings menu (Language, Text size) and the styles. The site's own interface text is AI-written. |
 | [src/content/blog/](src/content/blog) | Posts and screenshots supplied by Deovandski (the first one as a Word document). | Converted to Markdown, with the descriptions and picture alt texts written by the AI. Corrections to a post are listed in the pull request that makes them. |
 | [tools/](tools) | `i18n.ts` is a TypeScript port of [HusbandOutWorld's](https://github.com/Deovandski/HusbandOutWorld) `tools/i18n.py`. | Written by the AI. |
-| [assets/](assets) | The README banner, supplied by Deovandski. | Converted from PNG to JPEG by the AI (same size, metadata removed); the picture is unchanged. |
-| [public/icons/](public/icons) | Placeholders rendered from `public/icon.svg`. | Converted to app icons by the AI. Replace them with the project's own. |
+| [src/assets/home/](src/assets/home) | The logo and photos on the Squarespace site, supplied by Deovandski. | Logo made smaller and converted from PNG to JPEG. The photos are unchanged. |
+| [public/icons/](public/icons) | The company logo. | Cropped to a square and converted to app icons. |
 | [content/i18n](content/i18n) | The website's English. | **Translated by the AI**, segment by segment. Name spellings in each `glossary.json` follow the author's rule (by sound, never translated) and match HusbandOutWorld's. |
 | [.github/](.github) | The workflows of Deovandski's other repositories. | Written by the AI. |
 | [README.md](README.md), [CLAUDE.md](CLAUDE.md), [docs/](docs), [PRIVACY.md](PRIVACY.md), [SECURITY.md](SECURITY.md), this page | Patterns from Deovandski's other repositories. | Written by the AI, from [Deovandski-repo-template](https://github.com/Deovandski/Deovandski-repo-template). |

@@ -36,6 +36,8 @@ export const COMPANY = {
   email: 'Deovandski@wizarddeosolutions.com',
   linkedin: 'https://www.linkedin.com/in/deovandski',
   blog: 'https://deovandski.com/',
+  /** The F&O posts Deovandski wrote while he worked at Stoneridge Software. They are Stoneridge's: link, don't copy. */
+  stoneridgeBlogs: 'https://stoneridgesoftware.com/author/deovandskis/',
   /** The contact form stays on Squarespace: this opens it on the current site. When wizarddeosolutions.com moves to
    *  this site, the form needs an address of its own on Squarespace, and this line has to change with it. */
   contactForm: 'https://www.wizarddeosolutions.com/#block-8510f64e2f90849cf2ba',

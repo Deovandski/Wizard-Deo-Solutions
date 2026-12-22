@@ -10,7 +10,7 @@ import CircuitMap from '../components/reusable/CircuitMap.astro';
 import CircuitSky from '../components/reusable/CircuitSky.astro';
 import FastTab from '../components/reusable/FastTab.astro';
 import HourCost from '../components/reusable/HourCost.astro';
-import { HEADLINE, PHILOSOPHY, RATE, RATE_STEP } from '../lib/home';
+import { HEADLINE, FOUNDER_STORY, PHILOSOPHY, RATE, RATE_STEP } from '../lib/home';
 import { published } from '../lib/blog';
 import { COMPANY, SITE_DESCRIPTION, SITE_NAME, url } from '../lib/site';
 import cat from '../assets/home/wizard-cat.webp';
@@ -76,6 +76,7 @@ const nodes = [
       <div class="photos">
         {portraits.map((p) => <Image src={p.src} alt={p.alt} widths={[280, 560, 800]} sizes="(max-width: 760px) 44vw, 340px" quality={82} />)}
       </div>
+      {FOUNDER_STORY.map((html) => <p set:html={html} />)}
       <div class="links">
         <a class="btn" href={COMPANY.linkedin} translate="no">LinkedIn</a>
         <a class="btn" href={COMPANY.blog}>Blog</a>
@@ -143,7 +144,7 @@ const nodes = [
   .name { font: 700 calc(clamp(20px, 4.4cqi, 32px) * var(--scale))/1.12 var(--display); color: var(--ink-soft); }
   .photos { display: grid; grid-template-columns: repeat(2, minmax(0, 340px)); gap: 14px; margin: 16px 0; }
   .photos img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: 14px; }
-  .links { display: flex; flex-wrap: wrap; gap: 12px; }
+  .links { display: grid; grid-template-columns: repeat(2, minmax(0, 340px)); gap: 14px; margin-top: 18px; } /* the photos' two columns, so each button sits centered under one */
   .btn { padding: 15px 26px; }
   .btn:hover { background: #fff; }
   .posts-short { list-style: none; margin: 0 0 20px; padding: 0; display: grid; gap: 18px; }

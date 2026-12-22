@@ -1,5 +1,5 @@
-// The words of the home page (src/pages/index.astro). They are Deovandski's, from the Squarespace site: change them only
-// when he asks.
+// The words of the home page (src/pages/index.astro). They are Deovandski's, from the Squarespace site (FOUNDER_STORY says
+// where it comes from): change them only when he asks.
 
 export const HEADLINE = 'Vibeslop fixer! From F&O to PHP and React.js, Deo is here to make it happen!🧙';
 
@@ -39,4 +39,11 @@ export const PHILOSOPHY: { title: string; paragraphs: string[] }[] = [
       'Our goal is simple: deliver the strongest solution using your business needs, technical realities, and the best tools available.',
     ],
   },
+];
+
+/** CEO & Founder: Deo's short story, paragraphs as HTML. Every fact comes from deovandski.com (Family, Miku, Dev, Author
+ *  and Multilingual tabs, Deovandski/Deovandski); Claude put it together and Deo reviews it (asked for 2026-12-22). */
+export const FOUNDER_STORY: string[] = [
+  'I was born in a gold mine in the Brazilian Amazon, in a family that came from nothing. My parents fought tooth and nail to give me a chance they never had, and I took full advantage of it: I came to the United States for college, and Fargo, North Dakota, has been my hometown since 2013.',
+  'Today I’m a Senior Software Engineer and Dynamics 365 F&amp;O Architect, fully bilingual in English and Portuguese, and I run Wizard Deo Solutions. I’m also the author of the <span translate="no">#HusbandOutWorld</span> light novels, a game maker, mentor, world traveler and cat dad.',
 ];

@@ -10,8 +10,9 @@ import CircuitMap from '../components/reusable/CircuitMap.astro';
 import CircuitSky from '../components/reusable/CircuitSky.astro';
 import FastTab from '../components/reusable/FastTab.astro';
 import HourCost from '../components/reusable/HourCost.astro';
+import LinkCards from '../components/reusable/LinkCards.astro';
 import { HEADLINE, FOUNDER_STORY, PHILOSOPHY, RATE, RATE_STEP } from '../lib/home';
-import { published } from '../lib/blog';
+import { postCount, published, TOPICS, TOPIC_IDS } from '../lib/blog';
 import { COMPANY, SITE_DESCRIPTION, SITE_NAME, url } from '../lib/site';
 import cat from '../assets/home/wizard-cat.webp';
 import atDesk from '../assets/home/deovandski-at-his-desk.jpg';
@@ -23,20 +24,24 @@ const portraits = [
   { src: atDesk, alt: 'Deovandski smiling at his desk, with the Wizard Deo Solutions cat on both monitors' },
   { src: stoneHands, alt: 'Deovandski with his palms together on a foggy bridge, in front of giant stone hands' },
 ];
-const posts = published(await getCollection('blog')).slice(0, 3);
+const posts = published(await getCollection('blog'));
+/** The blog's topics as cards, instead of the newest posts (Deovandski, 2026-12-22). A topic without a post has no page yet. */
+const topics = TOPIC_IDS
+  .map((id) => ({ href: url(`blog/topic/${id}/`), title: TOPICS[id].label, text: TOPICS[id].about, count: postCount(posts, id) }))
+  .filter((t) => t.count > 0);
 const hasLinkedIn = (await getCollection('recommendations')).length + (await getCollection('linkedinPosts')).length > 0;
 
 /** The minigames a visitor can pick from. Deovandski, 2026-12-22: "Make both available". */
 const games = [
-  { href: url('bugs-vs-wizard/'), src: bugsVsWizard, name: 'Bugs vs. Wizard', line: 'Guard five servers, lane by lane.' },
-  { href: url('bug-storm/'), src: bugStorm, name: 'Bug storm', line: 'Bugs from every side. Hold, aim and cast!' },
+  { href: url('bugs-vs-wizard/'), image: bugsVsWizard, title: 'Bugs vs. Wizard', text: 'Guard five servers, lane by lane.' },
+  { href: url('bug-storm/'), image: bugStorm, title: 'Bug storm', text: 'Bugs from every side. Hold, aim and cast!' },
 ];
 
 const nodes = [
   { href: '#philosophy', label: 'Our philosophy', hint: `How we work, at $${RATE}/hour` },
   ...(hasLinkedIn ? [{ href: '#linkedin', label: 'Recommendations', hint: 'From LinkedIn' }] : []),
   { href: '#ceo', label: 'CEO & Founder', hint: 'Meet Deo' },
-  { href: '#blog', label: 'Blog', hint: 'The newest posts' },
+  { href: '#blog', label: 'Blog', hint: 'Pick a topic' },
   { href: '#games', label: 'Minigames', hint: 'Pick one and play', play: true },
   { href: '#contact', label: 'Let’s Talk', hint: 'We’ll get back ASAP!' },
 ];
@@ -85,23 +90,12 @@ const nodes = [
 
     <section id="blog">
       <h2>Blog</h2>
-      {/* Posts are English in every language for now, so their titles don't count as text waiting for a translation. */}
-      <ul class="posts-short" lang="en" dir="ltr" translate="no">
-        {posts.map((p) => <li><h3><a href={url(`blog/${p.id}/`)}>{p.data.title}</a></h3><p>{p.data.description}</p></li>)}
-      </ul>
-      <a class="btn" href={url('blog/')}>All posts</a>
+      <LinkCards items={topics} />
     </section>
 
     <section id="games">
       <h2>Minigames</h2>
-      <ul class="games">
-        {games.map((g) => (
-          <li><a href={g.href}>
-            <Image src={g.src} alt="" widths={[360, 720, 1000]} sizes="(max-width: 760px) 88vw, 380px" quality={80} />
-            <b>{g.name}</b><span>{g.line}</span>
-          </a></li>
-        ))}
-      </ul>
+      <LinkCards items={games} />
     </section>
 
     <section id="contact">
@@ -124,6 +118,7 @@ const nodes = [
     display: grid;
     --cmap-font: var(--display); --cmap-scale: var(--scale); --cmap-bleed: max(4vw, 22px); /* .wrap's side margin in site.css: change both */
     --accent: var(--band); --share-accent: #fff; --rule: #ffffff66; --ink-soft: #dbe7f7;
+    --lcards-accent: var(--band); --lcards-font: var(--display); --lcards-scale: var(--scale);
     --hour-cost-accent: var(--band); --hour-cost-font: var(--display);
   }
   h1 { margin: 0 auto; max-width: 12.6em; color: #fff; font-size: min(calc(clamp(20px, max(min(2.5vw, 4vh), min(5.2vw, 3vh)), 36px) * var(--scale)), 40px); text-wrap: balance; }
@@ -147,20 +142,6 @@ const nodes = [
   .links { display: grid; grid-template-columns: repeat(2, minmax(0, 340px)); gap: 14px; margin-top: 18px; } /* the photos' two columns, so each button sits centered under one */
   .btn { padding: 15px 26px; }
   .btn:hover { background: #fff; }
-  .posts-short { list-style: none; margin: 0 0 20px; padding: 0; display: grid; gap: 18px; }
-  .posts-short h3 { margin: 0 0 6px; font-size: calc(clamp(19px, 4cqi, 26px) * var(--scale)); }
-  .games { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 16px; }
-  .games a { display: grid; height: 100%; align-content: start; gap: 2px; padding-bottom: 14px; border-radius: 16px; overflow: hidden; background: #0a1f4d; box-shadow: 0 0 0 3px var(--band); color: #fff; text-decoration: none; }
-  .games a:hover { background: var(--band); color: #04202c; }
-  .games img { display: block; width: 100%; height: auto; margin-bottom: 10px; }
-  .games :is(b, span) { padding: 0 16px; }
-  .games b { font: 700 calc(clamp(20px, 4.6cqi, 28px) * var(--scale))/1.15 var(--display); }
-  @container (max-width: 540px) { /* phones: picture beside the words, so both games show at once */
-    .games a { grid-template: "p b" auto "p s" 1fr / 42% minmax(0, 1fr); padding: 0; }
-    .games img { grid-area: p; height: 100%; min-height: 116px; margin: 0; object-fit: cover; object-position: 60% 50%; }
-    .games b { grid-area: b; padding: 14px 14px 2px; }
-    .games span { grid-area: s; padding: 0 14px 12px; }
-  }
   #address { margin: 32px 0 6px; font-size: calc(20px * var(--scale)); }
   address { font-style: normal; }
   address span { display: block; }

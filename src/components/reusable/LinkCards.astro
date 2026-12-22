@@ -1,0 +1,68 @@
+---
+/**
+ * LinkCards: a grid of cards where the whole card is one link: a title, a line about it, and optionally a picture on top
+ * or a number next to the title. New here (ProjectCards in Deovandski/Deovandski has buttons inside the card instead).
+ *
+ *   <LinkCards items={[{ href: '/blog/topic/ai/', title: 'AI', text: 'Posts about AI.', count: 17 }]} />
+ *   <LinkCards items={[{ href: '/bug-storm/', title: 'Bug storm', text: 'Hold, aim and cast!', image: shot }]} />
+ *
+ * Props:
+ *   items  [{ href, title, text, image?, count? }]: image is an imported picture (decorative, because the title says what
+ *          it is); count is how many things are behind the link.
+ *   class  extra class.
+ *
+ * Columns by width, no script. Cards with a picture are wide, and on a narrow container the picture moves beside the
+ * words; cards without one go two by two there. Cards in a row are equally tall. Works several times on a page, and
+ * mirrors by itself right to left. Put it in a container (`container-type: inline-size`) for the narrow layout.
+ * Theming (all with fallbacks): --lcards-accent (#35d3ea), --lcards-on-accent (#04202c), --lcards-bg (#0a1f4d),
+ * --lcards-text (#fff), --lcards-font (titles), --lcards-scale (1).
+ */
+import type { ImageMetadata } from 'astro';
+import { Image } from 'astro:assets';
+
+interface Item { href: string; title: string; text: string; image?: ImageMetadata; count?: number }
+interface Props { items: Item[]; class?: string }
+const { items, class: className } = Astro.props;
+---
+<ul class:list={['lcards', { 'lcards--pics': items.some((i) => i.image) }, className]}>
+  {items.map((i) => (
+    <li><a href={i.href}>
+      {i.image && <Image src={i.image} alt="" widths={[360, 720, 1000]} sizes="(max-width: 760px) 88vw, 380px" quality={80} />}
+      <b>{i.title}</b>{i.count !== undefined && <i translate="no">{i.count}</i>}<span>{i.text}</span>
+    </a></li>
+  ))}
+</ul>
+
+<style>
+  .lcards {
+    --_a: var(--lcards-accent, #35d3ea); --_on: var(--lcards-on-accent, #04202c); --_s: var(--lcards-scale, 1);
+    list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr)); gap: 16px;
+  }
+  .lcards--pics { grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); }
+  a {
+    box-sizing: border-box; display: grid; grid-template: "b i" auto "s s" 1fr / minmax(0, 1fr) auto; gap: 8px 10px; height: 100%; padding: 18px 18px 20px;
+    border-radius: 16px; overflow: hidden; background: var(--lcards-bg, #0a1f4d); box-shadow: 0 0 0 3px var(--_a); color: var(--lcards-text, #fff); text-decoration: none;
+  }
+  a:hover { background: var(--_a); color: var(--_on); }
+  a:focus-visible { outline: 3px solid var(--lcards-text, #fff); outline-offset: 5px; }
+  b { grid-area: b; font: 700 calc(clamp(20px, 4.6cqi, 28px) * var(--_s))/1.15 var(--lcards-font, inherit); overflow-wrap: break-word; }
+  i { grid-area: i; align-self: start; min-width: 1.2em; padding: 3px 9px; border-radius: 999px; background: var(--_a); color: var(--_on); font-style: normal; font-weight: 700; font-size: calc(15px * var(--_s)); line-height: 1.4; text-align: center; }
+  a:hover i { background: var(--_on); color: var(--_a); }
+  span { grid-area: s; }
+  .lcards--pics a { grid-template: "p p" auto "b i" auto "s s" 1fr / minmax(0, 1fr) auto; gap: 2px 10px; padding: 0 0 14px; }
+  .lcards--pics :is(b, span) { padding: 0 16px; }
+  .lcards--pics i { margin-inline-end: 16px; }
+  .lcards img { grid-area: p; display: block; width: 100%; height: auto; margin-bottom: 10px; }
+  @container (max-width: 540px) {
+    /* Two by two; one by one once large text wouldn't leave room for a word. */
+    .lcards:not(.lcards--pics) { grid-template-columns: repeat(auto-fit, minmax(min(100%, max(40%, 125px * var(--_s))), 1fr)); gap: 14px; }
+    .lcards:not(.lcards--pics) a { gap: 6px; padding: 12px 12px 14px; }
+    .lcards:not(.lcards--pics) b { font-size: calc(18px * var(--_s)); }
+    .lcards:not(.lcards--pics) i { padding: 2px 7px; font-size: calc(13px * var(--_s)); }
+    .lcards:not(.lcards--pics) span { font-size: calc(15px * var(--_s)); line-height: 1.35; }
+    .lcards--pics a { grid-template: "p b i" auto "p s s" 1fr / 42% minmax(0, 1fr) auto; gap: 0; padding: 0; } /* the picture beside the words, so more cards show at once */
+    .lcards--pics img { height: 100%; min-height: 116px; margin: 0; object-fit: cover; object-position: 60% 50%; }
+    .lcards--pics b { padding: 14px 14px 2px; }
+    .lcards--pics span { padding: 0 14px 12px; }
+  }
+</style>

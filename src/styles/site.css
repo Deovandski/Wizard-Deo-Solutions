@@ -129,6 +129,8 @@ html:lang(ko) { word-break: keep-all; }
 html:lang(ja) main { word-break: auto-phrase; }
 /* right to left (Arabic): flexbox and grid mirror by themselves; fix anything placed with left/right here */
 /* html[dir="rtl"] .example { margin-left: 0; margin-right: 1rem; } */
+/* A name or number inside a sentence keeps its own order, so the # stays in front of #HusbandOutWorld */
+html[dir="rtl"] p > span[translate="no"] { direction: ltr; unicode-bidi: isolate; }
 
 /* ---------- Small screens ---------- */
 /* Phones: a little less space between logo, menu and gear. */

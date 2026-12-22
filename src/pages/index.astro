@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import LinkedInSections from '../components/LinkedInSections.astro';
 import { REPO_URL, SITE_DESCRIPTION, SITE_NAME, url } from '../lib/site';
 ---
 <Base title={SITE_NAME} description={SITE_DESCRIPTION}>
@@ -20,6 +21,8 @@ import { REPO_URL, SITE_DESCRIPTION, SITE_NAME, url } from '../lib/site';
     <p class="lede">Replace this with the project's own content. Every heading, paragraph, list item, button and alt text becomes a translation segment; mark anything that must stay as it is with <code>translate="no"</code>.</p>
     <p><button class="btn small" id="demo" type="button">Press me</button> <span id="demo-out" aria-live="polite"></span></p>
   </section>
+
+  <LinkedInSections />
 
   <section id="privacy">
     <h2>Privacy</h2>

@@ -12,6 +12,7 @@ Copy one into another repo as is.
 | [NavMenu.astro](NavMenu.astro) | The site's main menu: a row of pill links while they fit; when they don't, one button with the current page's name and ▾ that drops down every link (44px rows). It measures itself (a `ResizeObserver`, no fixed breakpoint), so it never wraps onto a second row. A `<details>`, so it works without JavaScript (640px and narrower get the drop-down); closes on Esc, a press outside, following a link, or when the row takes over again. From Deovandski/Deovandski (Deovandski#402); measuring follows HusbandOutWorld#166 (#25). | The header, every page (in `Base.astro`, from `NAV`; #23) |
 | [PixelLoader.astro](PixelLoader.astro) | A full-screen "one moment" cover while a page loads: a pixel-art sprite (drawn from shapes on a 32 × 32 grid at build time, no image file) under a speech bubble. Lifts once the page's scripts and fonts are ready. From Deovandski/Deovandski (Deovandski#337), unchanged. | Every page (first in `Base.astro`): Peeta, "Please wait a sec" (#21) |
 | [TerminalScreen.astro](TerminalScreen.astro) | An old-school computer terminal (green on black, amber headings, scan lines, blinking cursor) that types its text out one character at a time, fast. Click or any key shows it all; reduced motion shows it all at once. New here (nothing like it in the other repos). | Stats for nerds (`/debug/`, #19) |
+| [QuoteCards.astro](QuoteCards.astro) | Cards of someone's own words: a quote with who said it, or a post with its date and a link to the original. Columns by width, no script. New here (nothing like it in the other repos). | Recommendations and LinkedIn posts (`LinkedInSections.astro`) |
 
 ## NavMenu
 
@@ -175,3 +176,22 @@ Line classes: `.term-h` (amber heading), `.term-row` with `.term-k` and `.term-v
 `.term-hi`, `.term-amber`, `.term-warn`, `.term-gap` (empty line), `.term-bar` and `.term-pre` (keep spaces). It is
 always left to right and `translate="no"`. Theme with `--term-bg`, `--term-ink`, `--term-dim`, `--term-amber`,
 `--term-warn`, `--term-font`, `--term-size`, `--term-size-phone`, `--term-key` and `--term-key-phone`.
+
+## QuoteCards
+
+```astro
+---
+import QuoteCards from './reusable/QuoteCards.astro';
+---
+<QuoteCards items={[{ text: ['First line', '', 'Second paragraph'], by: 'Ada', detail: 'Engineer, Acme', date: '2025-03-14' }]} />
+```
+
+| Prop | Default | |
+|---|---|---|
+| `items` | (required) | `{ text, by?, detail?, date?, href?, lang? }`. `text` is a list of lines, with `''` between paragraphs. `lang` is the language it's written in (`en` when left out). |
+| `max` | none | Cuts a longer text at a word and adds "…". Only for items with an `href`, so the rest is always one press away. |
+| `linkLabel` | `"Read more"` | The text of the link to `href`. |
+| `class` | none | Extra class. |
+
+The words, names and dates are `translate="no"`: they stay as their author wrote them. Theme with `--quote-bg`,
+`--quote-border`, `--quote-text`, `--quote-muted`, `--quote-accent` and `--quote-min` (the narrowest card, `19rem`).

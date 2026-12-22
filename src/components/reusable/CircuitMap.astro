@@ -24,7 +24,7 @@
  * chip. A section taller than the board scrolls inside its own box.
  * Without JavaScript the chips are links and the sections follow one after the other, which is also what search engines
  * and tools/llms.ts read: nothing is `hidden` in the HTML.
- * Phones and upright tablets: chips in pairs over and under the picture; an open section takes the lower part and the board shrinks on top.
+ * Phones and upright tablets: the map is only as tall as it needs to be (put it in a grid or flex box to stretch it). Chips in pairs over and under the picture; an open section takes the lower part and the board shrinks on top.
  * Right to left: the board mirrors by itself. Reduced motion: no pulses, no sliding.
  * The traces are measured and drawn when a size changes (a ResizeObserver), never in a loop.
  * Theming (all with fallbacks): --cmap-accent (#35d3ea), --cmap-on-accent (#04202c), --cmap-trace (#2f7fae), --cmap-chip
@@ -119,19 +119,26 @@ const { nodes, label = 'Sections', back = 'Back', class: className } = Astro.pro
   @keyframes cmap-in-rtl { from { opacity: 0; transform: translateX(-60px); } }
 
   @media (max-width: 700px), (max-width: 1000px) and (orientation: portrait) {
-    .cmap__board { grid-template: "a b" auto "m m" minmax(200px, 1fr) "c d" auto "e f" auto / 1fr 1fr; gap: 14px; padding-bottom: 6px; }
+    /* Only as tall as the chips and the picture need, so it fits a short screen. In a taller one the spare room is shared out evenly. */
+    .cmap { --_d: max(130px, min(58cqi, 27vh)); --_d: max(130px, min(58cqi, 27dvh)); }
+    .cmap--live { height: auto; min-height: 100%; display: grid; }
+    .cmap__board, .cmap--live .cmap__board { height: auto; min-height: 0; align-content: space-evenly; grid-template: "a b" auto "m m" auto "c d" auto "e f" auto / 1fr 1fr; gap: 14px; }
     .cmap__node { place-self: stretch; align-content: center; width: auto; padding: 11px 13px; }
-    .cmap__disc { --_hang: 42px; width: min(58cqw, 100cqh - 2 * var(--_hang)); margin-bottom: var(--_hang); }
-    .cmap__title { top: 73%; padding: 9px 16px 11px; border-radius: 16px; }
+    .cmap__core { container-type: normal; grid-template-columns: minmax(0, 1fr); }
+    .cmap__disc { display: grid; grid-template-columns: minmax(0, 1fr); justify-items: center; width: 100%; aspect-ratio: auto; }
+    .cmap__pic { width: var(--_d); height: var(--_d); }
+    .cmap__title { position: relative; top: 0; left: 0; transform: none; max-width: 100%; margin-top: calc(var(--_d) * -.27); padding: 9px 16px 11px; border-radius: 16px; }
     .cmap__node b { font-size: min(calc(clamp(16.5px, 4.9cqi, 28px) * var(--_s)), 5.7cqi); }
     .cmap__node span { font-size: calc(13.5px * var(--_s)); }
     .cmap__node:nth-child(n) { margin-block: 0; }
     .cmap__body { padding: 4px 18px 18px; }
     .cmap__back { margin: 12px 0 0; margin-inline-start: 14px; }
     .cmap--live .cmap__panel { width: 100%; top: 212px; }
-    .cmap--open .cmap__board { height: 200px; margin: 0; gap: 8px; padding: 0; grid-template: "a . b" auto "c m d" 1fr "e . f" auto / auto minmax(0, 1fr) auto; }
-    .cmap--open .cmap__core { grid-area: 1 / 2 / 4 / 3; }
-    .cmap--open .cmap__disc { width: min(100cqw, 100cqh); max-width: 104px; margin: 0; }
+    .cmap--open .cmap__board { height: 200px; align-self: start; align-content: normal; margin: 0; gap: 8px; padding: 0; grid-template: "a . b" auto "c m d" 1fr "e . f" auto / auto minmax(0, 1fr) auto; }
+    .cmap--open .cmap__core { grid-area: 1 / 2 / 4 / 3; container-type: size; }
+    .cmap--open .cmap__disc { display: block; width: min(100cqw, 100cqh); max-width: 104px; aspect-ratio: 1; }
+    .cmap--open .cmap__pic { width: 100%; height: 100%; }
+    .cmap--open .cmap__title { position: absolute; margin: 0; }
     .cmap--open .cmap__node { place-self: center; padding: 8px 10px; min-height: 44px; align-content: center; max-width: 9.5em; }
     .cmap--open .cmap__node b { font-size: min(calc(14px * var(--_s)), 4.3cqi); }
   }
@@ -146,7 +153,7 @@ const { nodes, label = 'Sections', back = 'Back', class: className } = Astro.pro
   const SVG = 'http://www.w3.org/2000/svg';
   document.querySelectorAll<HTMLElement>('.cmap').forEach((root) => {
     const board = root.querySelector<HTMLElement>('.cmap__board')!;
-    const core = root.querySelector<HTMLElement>('.cmap__disc')!;
+    const core = root.querySelector<HTMLElement>('.cmap__pic')!;
     const svg = root.querySelector<SVGSVGElement>('.cmap__traces')!;
     const body = root.querySelector<HTMLElement>('.cmap__body')!;
     const nodes = [...root.querySelectorAll<HTMLAnchorElement>('.cmap__node')];

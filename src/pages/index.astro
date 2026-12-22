@@ -33,7 +33,7 @@ const nodes = [
   { href: '#contact', label: 'Let’s Talk', hint: 'We’ll get back ASAP!' },
 ];
 ---
-<Base title={`${SITE_NAME} | Transform Your Business Today`} description={SITE_DESCRIPTION} bodyClass="page-full">
+<Base title={`${SITE_NAME} | Transform Your Business Today`} description={SITE_DESCRIPTION} bodyClass="page-full page-fit">
   <CircuitSky />
   <div class="home">
   <CircuitMap nodes={nodes}>
@@ -99,6 +99,7 @@ const nodes = [
 <style>
   /* The map's colours are the logo's: the hat's blue, its band, the night around the cat. */
   .home {
+    display: grid;
     --cmap-font: var(--display); --cmap-scale: var(--scale);
     --accent: var(--band); --share-accent: #fff; --rule: #ffffff66; --ink-soft: #dbe7f7;
     --hour-cost-accent: var(--band); --hour-cost-font: var(--display);

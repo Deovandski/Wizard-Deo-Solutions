@@ -100,6 +100,10 @@ In the test, the whole history came back. Try it with your most important projec
 
 It is tempting to keep one copy and update it every night. If someone deletes a branch by mistake, that copy faithfully deletes it too. Both scripts make a new folder for each day, so yesterday's version is still there. Delete old folders by hand, or keep one for each month.
 
+These are the dated folders of the first script on my own server:
+
+![The Github Backups folder on a home server in Windows Explorer: four full backups from November and December 2026, each in a folder named after its date, next to the script and its runner](./dated-backups.png)
+
 ## What this does not do
 
 - **Issues, pull requests and settings aren't in Git.** The discussions about why something was built stay on GitHub. [GitHub's page about backups](https://docs.github.com/en/repositories/archiving-a-github-repository/backing-up-a-repository) lists other ways to get some of it.

@@ -51,6 +51,10 @@ It writes a list of what it would copy. Read it. This is the moment to notice th
 
 Each run goes into a folder with the name of the PC and the date. `-KeepLast 8` deletes older backups once there are more than eight. Leave it out, and the script never deletes a backup.
 
+This is the backup folder on my own server. Each computer has its own folder, and the script sits next to them, so every PC on the network can run the same copy.
+
+![The PC Backup folder on a home server in Windows Explorer: three folders, one for each computer, with their names covered, next to the Backup-PC script and its runner](./backup-folder.png)
+
 It should run as administrator for a reason. Windows can then make a snapshot of the disk, and the script copies from it. Without the snapshot, files that are open, such as your mailbox, may be skipped.
 
 ### Step 3: Look at the list of programs

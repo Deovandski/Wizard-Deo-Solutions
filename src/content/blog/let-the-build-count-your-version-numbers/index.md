@@ -63,7 +63,7 @@ The important part is `--first-parent`. It tells Git to follow the main branch o
 
 In a test repository with four merged pull requests, it printed this after each step:
 
-| What happened | Version |
+| What happened | Build |
 |---|---|
 | First commit, with `VERSION` at 1.4 | 1.4.0 |
 | Pull request 1 merged (two commits) | 1.4.1 |

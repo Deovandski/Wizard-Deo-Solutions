@@ -18,9 +18,6 @@ export const TOPIC_IDS = Object.keys(TOPICS) as [Topic, ...Topic[]];
 
 export type Post = CollectionEntry<'blog'>;
 
-/** Leaves out drafts and puts the newest first: published(await getCollection('blog')). */
+/** Leaves out drafts and puts the newest first (a post's date is only for this order; no page shows it): published(await getCollection('blog')). */
 export const published = (posts: Post[]): Post[] =>
   posts.filter((p) => !p.data.draft).sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
-
-/** The post's date as YYYY-MM-DD. */
-export const day = (post: Post): string => post.data.date.toISOString().slice(0, 10);

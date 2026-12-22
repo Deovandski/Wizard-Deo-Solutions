@@ -76,7 +76,8 @@ const nodes = [
 
     <section id="blog">
       <h2>Blog</h2>
-      <ul class="posts-short">
+      {/* Posts are English in every language for now, so their titles don't count as text waiting for a translation. */}
+      <ul class="posts-short" lang="en" dir="ltr" translate="no">
         {posts.map((p) => <li><h3><a href={url(`blog/${p.id}/`)}>{p.data.title}</a></h3><p>{p.data.description}</p></li>)}
       </ul>
       <a class="btn" href={url('blog/')}>All posts</a>

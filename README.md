@@ -13,7 +13,7 @@ It is being moved here from Squarespace. The **contact form** and **invoicing** 
 - **Fix the slop** (`src/pages/fix-the-slop.astro`) is a minigame: an AI broke the page, and you fix it.
 - The company's address, email and links are in `COMPANY` in `src/lib/site.ts`.
 - Blog posts are Markdown files in `src/content/blog/`.
-- The site is set up for 15 languages. The menu, settings and footer are translated. The home page text shows in English until its translations are written ([CLAUDE.md](CLAUDE.md), "Translations").
+- The site is set up for 15 languages. Everything is translated except the blog posts, which are in English, and the recommendations, which stay as their authors wrote them ([CLAUDE.md](CLAUDE.md), "Translations").
 - Every build also writes `llms.txt`, a Markdown copy of each page and `sitemap.xml`.
 - A shared link shows `public/link-preview.jpg`. To change it, edit `tools/link-preview.html` and save it as its first lines say.
 

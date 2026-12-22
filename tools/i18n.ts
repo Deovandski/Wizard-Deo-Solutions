@@ -12,7 +12,7 @@
 // - English that doesn't change keeps its hash, so it is never translated twice. Only new or edited segments
 //   show up in `todo`.
 // - Anything with translate="no" (or inside it) is left alone: Vraki-typeface text, sample output, code, names.
-//   <textarea>, <pre>, <code>, <script>, <style> and <svg> are never translated.
+//   <textarea>, <pre>, <code>, <script>, <style> and <svg> are never translated (an <svg>'s own aria-label is).
 //
 // Store layout (content/i18n/<lang>/)
 //   meta.json         the language's name, <html lang>, direction and the banner
@@ -135,7 +135,12 @@ function* segments(document: Doc): Generator<Segment> {
     }
   }
   function* walk(el: El): Generator<Segment> {
-    if (skipped(el)) return;
+    if (skipped(el)) {
+      // A drawing's own label is read aloud (<svg role="img" aria-label="…">), so it's translated; what's inside isn't.
+      const label = el.tagName.toUpperCase() === 'SVG' && el.getAttribute('translate') !== 'no' && el.getAttribute('aria-label');
+      if (label && LETTER.test(label)) yield { el, attr: 'aria-label', en: label };
+      return;
+    }
     for (const a of ATTRS) {
       const v = el.getAttribute(a);
       if (v && LETTER.test(v)) yield { el, attr: a, en: v };

@@ -6,7 +6,7 @@
  *
  * Props: rate (per hour, required), step (hours, default 0.5), max (default 40), start (default 8), currency (default
  * "USD"), label (default "How many hours?"), class.
- * The amount is written the way the page's language writes money. Nothing is saved or sent. Without JavaScript the
+ * The amount is written the way the page's language writes money, left to right (Arabic would turn "US$" into "$US"). Nothing is saved or sent. Without JavaScript the
  * slider stays hidden. Works several times on a page.
  * Theming: --hour-cost-bg (#030a1c), --hour-cost-accent (#35d3ea), --hour-cost-font (inherit).
  */
@@ -18,7 +18,7 @@ const { rate, step = 0.5, max = 40, start = 8, currency = 'USD', label = 'How ma
     <span class="hour-cost__top"><span>{label}</span> <b data-hours translate="no">{start}</b></span>
     <input type="range" min={step} max={max} step={step} value={start} />
   </label>
-  <output translate="no"></output>
+  <output translate="no"><bdi dir="ltr"></bdi></output>
 </div>
 
 <style>
@@ -30,7 +30,7 @@ const { rate, step = 0.5, max = 40, start = 8, currency = 'USD', label = 'How ma
 
 <script>
   document.querySelectorAll<HTMLElement>('.hour-cost').forEach((root) => {
-    const input = root.querySelector('input')!, hours = root.querySelector('[data-hours]')!, output = root.querySelector('output')!;
+    const input = root.querySelector('input')!, hours = root.querySelector('[data-hours]')!, output = root.querySelector('output bdi')!;
     const lang = document.documentElement.lang || 'en', count = new Intl.NumberFormat(lang);
     const show = () => {
       const total = input.valueAsNumber * Number(root.dataset.rate);

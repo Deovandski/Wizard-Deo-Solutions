@@ -3,6 +3,7 @@
 // The contact form and invoicing stay on Squarespace; COMPANY.contactForm in src/lib/site.ts is the link to the form.
 import { Image } from 'astro:assets';
 import Base from '../layouts/Base.astro';
+import LinkedInSections from '../components/LinkedInSections.astro';
 import FastTab from '../components/reusable/FastTab.astro';
 import { COMPANY, SITE_DESCRIPTION, SITE_NAME } from '../lib/site';
 import logo from '../assets/home/wizard-deo-solutions-logo.jpg';
@@ -60,6 +61,8 @@ const portraits = [
       </div>
     </section>
 
+    <LinkedInSections />
+
     <section class="talk" id="contact">
       <h2 class="big">Let's Talk 🧙</h2>
       <p>We’ll get back ASAP!</p>
@@ -114,6 +117,9 @@ const portraits = [
   .points p:last-child { margin-bottom: 18px; }
   .split--services { grid-template-columns: 1.3fr 1fr; align-items: center; margin-top: 160px; }
 
+  /* LinkedInSections: its own component, so its sections take this page's spacing and heading size from here. */
+  .home :global(.linkedin) { padding: 0; margin-top: 110px; }
+  .home :global(.linkedin h2) { font-size: var(--h-big); margin-bottom: 12px; }
   .talk { margin-top: 72px; }
   .talk h2 { margin-bottom: 12px; }
   .talk .btn { margin-top: 12px; }
@@ -136,6 +142,7 @@ const portraits = [
     .intro__logo { width: min(270px, 70vw); order: -1; }
     .split { margin-top: 70px; gap: 40px; }
     .split--services { margin-top: 110px; gap: 18px; }
+    .home :global(.linkedin h2) { font-size: var(--h-mid); } /* "Recommendations" is one long word */
     .talk { margin-top: 48px; }
     .ceo { grid-template-columns: minmax(0, 1fr); grid-template-areas: "text" "photos" "links"; margin-top: 90px; gap: 44px; }
     .ceo__photos { justify-content: stretch; grid-template-columns: 1fr 1fr; gap: 12px; }

@@ -5,6 +5,15 @@ _site/
 node_modules/
 work*.json
 
+# LinkedIn export (docs/LINKEDIN.md): it holds private messages and contacts, so it never goes in git
+.linkedin/
+*LinkedInDataExport*
+Recommendations_*.csv
+Shares*.csv
+messages.csv
+Connections.csv
+!tools/linkedin/sample/*.csv
+
 # OS and editors
 .DS_Store
 Thumbs.db

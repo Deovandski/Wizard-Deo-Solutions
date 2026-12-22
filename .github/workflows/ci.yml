@@ -31,6 +31,8 @@ jobs:
           restore-keys: astro-${{ runner.os }}-
       - name: Type check (TypeScript, .astro files, content schemas)
         run: npm run check
+      - name: LinkedIn import tests
+        run: npm test
       - name: Build the site in every language
         run: npm run build
       # What each page costs a visitor (perf-budget.json; CLAUDE.md › Performance). It only reports: over budget warns.
@@ -131,5 +133,11 @@ jobs:
           if [ -n "$bad" ]; then
             echo "::error::These files must not be committed:"
             echo "$bad"
+            exit 1
+          fi
+          raw=$(git ls-files | grep -v '^tools/linkedin/sample/' | grep -Ei '^\.linkedin/|linkedindataexport|(^|/)(recommendations_|shares|messages|connections)[^/]*\.csv$' || true)
+          if [ -n "$raw" ]; then
+            echo "::error::A LinkedIn export holds private data and must not be committed (docs/LINKEDIN.md):"
+            echo "$raw"
             exit 1
           fi

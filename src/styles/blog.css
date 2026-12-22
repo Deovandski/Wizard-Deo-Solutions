@@ -25,6 +25,9 @@
 .post-subtitle { font-size: calc(20px * var(--scale)); line-height: 1.4; font-style: italic; margin: 0 0 14px; }
 .prose .post-subtitle { color: var(--ink-soft); }
 .post h2 { font-size: calc(26px * var(--scale)); line-height: 1.25; margin: 44px 0 12px; }
+.post h3 { margin: 32px 0 10px; }
+.post table { border-collapse: collapse; margin: 24px 0; font-size: calc(16px * var(--scale)); line-height: 1.45; }
+.post th, .post td { padding: 10px 14px; border: 1px solid var(--rule); text-align: start; vertical-align: top; overflow-wrap: anywhere; }
 .post img { display: block; max-width: 100%; height: auto; margin: 24px 0; border: 1px solid var(--rule); border-radius: 8px; }
 /* On Arabic pages, a list item still in English has its bullet on the left: leave room for it on both sides. */
 html[dir="rtl"] .post ul { padding-inline: 28px; }

@@ -144,8 +144,6 @@ const SPELLS = [
   .bugstorm button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; touch-action: manipulation; }
   .bugstorm :is(button, a):focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
   .bugstorm__sky, .bugstorm__field { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
-  /* The board fades out at the top and the bottom, into whatever is around the game. */
-  .bugstorm__sky { mask-image: linear-gradient(transparent, #000 56px, #000 calc(100% - 56px), transparent); }
   .bugstorm__field { touch-action: none; cursor: crosshair; outline: 0; -webkit-tap-highlight-color: transparent; }
   .bugstorm__field:focus-visible { outline: 3px solid #ffffff66; outline-offset: -3px; }
   .bugstorm:not([data-screen="play"]) .bugstorm__field { pointer-events: none; }

@@ -30,6 +30,7 @@ Modeled on the questions in IBM's [AI Attribution Toolkit](https://www.research.
 | [tools/](tools) | `i18n.ts` is a TypeScript port of [HusbandOutWorld's](https://github.com/Deovandski/HusbandOutWorld) `tools/i18n.py`. | Written by the AI. |
 | [src/assets/home/](src/assets/home) | The logo and photos on the Squarespace site, supplied by Deovandski. | Logo made smaller and converted from PNG to JPEG. The cat on the home page and in the minigame is cut out of the logo, not redrawn. The photos are unchanged. |
 | [public/icons/](public/icons) | The company logo. | Cropped to a square and converted to app icons. |
+| [public/link-preview.jpg](public/link-preview.jpg) | The cat from the company logo, the site's typefaces, and words from the site's description. | Laid out by the AI in HTML and CSS (`tools/link-preview.html`). |
 | [content/i18n](content/i18n) | The website's English. | **Translated by the AI**, segment by segment. Name spellings in each `glossary.json` follow the author's rule (by sound, never translated) and match HusbandOutWorld's. |
 | [.github/](.github) | The workflows of Deovandski's other repositories. | Written by the AI. |
 | [README.md](README.md), [CLAUDE.md](CLAUDE.md), [docs/](docs), [PRIVACY.md](PRIVACY.md), [SECURITY.md](SECURITY.md), this page | Patterns from Deovandski's other repositories. | Written by the AI, from [Deovandski-repo-template](https://github.com/Deovandski/Deovandski-repo-template). |

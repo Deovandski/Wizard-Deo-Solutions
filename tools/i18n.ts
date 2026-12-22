@@ -130,7 +130,7 @@ function hasDirectText(el: El): boolean {
 function* segments(document: Doc): Generator<Segment> {
   for (const m of document.querySelectorAll('head meta')) {
     const c = m.getAttribute('content');
-    if (c && (m.getAttribute('name') === 'description' || ['og:title', 'og:description'].includes(m.getAttribute('property') ?? ''))) {
+    if (c && (m.getAttribute('name') === 'description' || ['og:title', 'og:description', 'og:image:alt'].includes(m.getAttribute('property') ?? ''))) {
       yield { el: m, attr: 'content', en: c };
     }
   }
@@ -152,12 +152,12 @@ function* segments(document: Doc): Generator<Segment> {
 const textWords = (s: string): number => s.replace(/<[^>]+>/g, ' ').split(/\s+/).filter(Boolean).length;
 const isShared = (el: El): boolean => !!el.closest?.(SHARED_SELECTOR);
 
-/** Pages Astro built: every index.html under dist/ (other .html files, like 404.html, stay English). */
+/** Pages Astro built: every index.html under dist/ and the 404 page (src/pages/404.astro says how it's used). */
 function builtPages(): string[] {
   if (!fs.existsSync(DIST)) die('No dist/ yet: run `npx astro build` first (or `npm run build`).');
   return (fs.readdirSync(DIST, { recursive: true }) as string[])
     .map((f) => f.split(path.sep).join('/'))
-    .filter((f) => f.endsWith('index.html') && !languages().includes(f.split('/')[0]))
+    .filter((f) => (f.endsWith('index.html') || f === '404.html') && !languages().includes(f.split('/')[0]))
     .sort();
 }
 const readPage = (page: string): string => fs.readFileSync(path.join(DIST, page), 'utf8');
@@ -230,6 +230,7 @@ function translatePage(src: string, page: string, lang: Language): { document: D
   root.setAttribute('dir', meta.dir || 'ltr');
   root.setAttribute('data-lang', code);
   document.querySelector('link[rel="canonical"]')?.setAttribute('href', pageUrl(page, code));
+  document.querySelector('meta[property="og:url"]')?.setAttribute('content', pageUrl(page, code)); // link previews
   const top = document.querySelector('header');
   if (top && meta.banner) {
     top.insertAdjacentHTML('afterend',

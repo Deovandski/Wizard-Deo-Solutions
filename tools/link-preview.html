@@ -1,0 +1,31 @@
+<!doctype html>
+<!-- The picture shown when a link to the site is shared: public/link-preview.jpg, 1200 x 630 (LINK_PREVIEW in src/lib/site.ts).
+     To change it, edit this page, then save it as a picture with Chrome, from the repo folder after npm ci:
+       chrome --headless --hide-scrollbars --allow-file-access-from-files --window-size=1200,630 --screenshot=link-preview.png tools/link-preview.html
+       node -e "import('sharp').then(s=>s.default('link-preview.png').resize(1200,630).jpeg({quality:84,mozjpeg:true}).toFile('public/link-preview.jpg'))"
+     then delete link-preview.png. Keep it under 300 KB (WhatsApp skips bigger ones). Shared links keep the old picture for
+     a while: LinkedIn's Post Inspector (linkedin.com/post-inspector) fetches the new one. -->
+<html lang="en">
+  <meta charset="utf-8">
+  <title>Link preview</title>
+  <style>
+    @font-face { font-family: 'Sansita'; font-weight: 700; src: url('../src/assets/fonts/sansita-latin-700-normal.woff2') format('woff2'); }
+    @font-face { font-family: 'Nunito Sans'; font-weight: 400; src: url('../src/assets/fonts/nunito-sans-latin-400-normal.woff2') format('woff2'); }
+    * { box-sizing: border-box; margin: 0; }
+    body {
+      width: 1200px; height: 630px; overflow: hidden; display: flex; align-items: center; gap: 64px; padding: 0 72px;
+      background: radial-gradient(circle at 26% 50%, #0d3f86, #061a40 48%, #000 100%); color: #fff;
+    }
+    .cat { position: relative; flex: none; width: 470px; height: 470px; border-radius: 50%; border: 5px solid #35d3ea; overflow: hidden; background: #0a2a5e; }
+    .cat img { position: absolute; left: 14px; top: 26px; width: 440px; }
+    h1 { font: 700 104px/1 'Sansita', sans-serif; letter-spacing: -.01em; }
+    p { margin-top: 30px; font: 400 34px/1.35 'Nunito Sans', sans-serif; color: #cfe3f5; }
+  </style>
+  <body>
+    <div class="cat"><img src="../src/assets/home/wizard-cat.webp" alt=""></div>
+    <div>
+      <h1>Wizard Deo Solutions</h1>
+      <p>D365 F&amp;O, C#, React.js, PHP, and solution architecture</p>
+    </div>
+  </body>
+</html>

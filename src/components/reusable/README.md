@@ -12,6 +12,7 @@ Copy one into another repo as is.
 | [SharePage.astro](SharePage.astro) | A "Share this page" button: the device's share sheet with the page's title and address, or, where there is none, it copies the address and says so. `when="installed"` shows it only inside the installed app (no address bar there). Saves and sends nothing. From Deovandski/Deovandski (Deovandski#452), unchanged. | Settings › App, under Install app, in the installed app only (#27) |
 | [NavMenu.astro](NavMenu.astro) | The site's main menu: a row of pill links while they fit; when they don't, one button with the current page's name and ▾ that drops down every link (44px rows). It measures itself (a `ResizeObserver`, no fixed breakpoint), so it never wraps onto a second row. A `<details>`, so it works without JavaScript (640px and narrower get the drop-down); closes on Esc, a press outside, following a link, or when the row takes over again. From Deovandski/Deovandski (Deovandski#402); measuring follows HusbandOutWorld#166 (#25). | The header, every page (in `Base.astro`, from `NAV`; #23) |
 | [PixelLoader.astro](PixelLoader.astro) | A full-screen "one moment" cover while a page loads: a pixel-art sprite (drawn from shapes on a 32 × 32 grid at build time, no image file) under a speech bubble. Lifts once the page's scripts and fonts are ready. From Deovandski/Deovandski (Deovandski#337), unchanged. | Every page (first in `Base.astro`): Peeta, "Please wait a sec" (#21) |
+| [ShrugDeo.astro](ShrugDeo.astro) | Pixel Deo in his yellow robes, shrugging: shoulders and open palms up, brows raised. Drawn at build time into one inline SVG from his sprite (`pixel-deo/`), with no image file and no script. Shrugs again every few seconds; holds still with reduced motion. From Deovandski/Deovandski (Deovandski#618). | 404 page (#42) |
 | [TerminalScreen.astro](TerminalScreen.astro) | An old-school computer terminal (green on black, amber headings, scan lines, blinking cursor) that types its text out one character at a time, fast. Click or any key shows it all; reduced motion shows it all at once. New here (nothing like it in the other repos). | Stats for nerds (`/debug/`, #19) |
 | [QuoteCards.astro](QuoteCards.astro) | Cards of someone's own words: a quote with who said it, or a post with its date and a link to the original. Columns by width, no script. New here (nothing like it in the other repos). | Recommendations and LinkedIn posts (`LinkedInSections.astro`) |
 | [CircuitMap.astro](CircuitMap.astro) | A page's parts as chips on a circuit board around a round picture, wired to it with light pulses. A chip opens its part beside the board, so the page never gets long; the open part is in the address, and Back and Esc close it. Without JavaScript the parts follow one after the other. New here (the wiring idea is HeroCarousel's, Deovandski/Deovandski). | The home page |
@@ -77,6 +78,23 @@ character on a 32 × 32 grid with the shapes above (the black outline is added f
 author's art or say-so. New words are English; run the translation loop afterwards so every language gets them.
 The template ships with Peeta saying "Please wait a sec", as on deovandski.com.
 
+## ShrugDeo
+
+```astro
+---
+import ShrugDeo from './reusable/ShrugDeo.astro';
+---
+<ShrugDeo label="Pixel Deo in his yellow robes and crown hat, shrugging" />
+```
+
+| Prop | Default | |
+|---|---|---|
+| `label` | none | What it shows, for screen readers. Without one it's decorative and hidden from them. |
+| `colors` | the yellow robes | Any of the sprite's colours: `hat`, `hatTrim`, `skin`, `beard`, `robe`, `pattern`, `hem`, `boots`. |
+| `class` | none | Extra class. |
+
+Theming: `--shrug-width` (default `15rem`). The sprite and its poses are in `pixel-deo/`; the originals are Deovandski/Deovandski's.
+
 ## PhotoViewer
 
 ```astro
@@ -95,6 +113,10 @@ What opens in it, with no extra markup:
 - **any `<img>` with alt text**; ‹ › step through the other visible pictures on the page, or in the nearest `[data-zoom-group]`;
 - **links straight to an image file** (they open in the viewer instead of leaving the page);
 - **gallery buttons**: `<button data-gallery="name" data-full="big.webp" data-alt="…" data-date="YYYY-MM-DD">`; ‹ › step through the same gallery.
+
+**Pictures added after the page loads** (a tab's content, a gallery, search results) need nothing extra: the viewer
+watches for new pictures and links and gives them the same tab stop, "Enlarge" name and zoom cursor. Give a picture its
+`alt`, and its `width` when it's small, before adding it to the page; a change to those afterwards isn't noticed.
 
 It skips decorative pictures (`alt=""`), pictures inside links or buttons, the header and nav, maps,
 pictures under 64px, and anything in `[data-no-zoom]`. `data-zoom` forces a picture on.

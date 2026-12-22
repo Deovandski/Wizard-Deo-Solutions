@@ -171,6 +171,13 @@ html:is([lang^="zh"], [lang="ja"], [lang="ko"], [lang="ar"], [lang="th"], [lang=
 .cards a span { color: var(--ink-soft); font-size: calc(15px * var(--scale)); }
 .cards time { color: var(--ink-soft); font-size: calc(14px * var(--scale)); white-space: nowrap; }
 
+/* ---------- Page not found (src/pages/404.astro) ---------- */
+.lost { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 24px 56px; min-height: 55vh; --shrug-width: clamp(9rem, 42vw, 16rem); }
+.lost > div { flex: 0 1 26rem; }
+.lost .lost-code { margin: 0; font-weight: 800; font-size: calc(clamp(56px, 12vw, 96px) * var(--scale)); line-height: 1; color: var(--share-accent); }
+.lost h1 { margin: 4px 0 10px; }
+@media (max-width: 640px) { .lost { text-align: center; } }
+
 /* ---------- Stats for nerds (/debug/, src/pages/debug.astro) ----------
    The whole page turns black; the header and footer switch to the dark colours so they stay readable. */
 .page-terminal { --paper: #000; --paper-2: #0b0f0b; --rule: #1d2a1d; --ink: #d8e6d8; --ink-soft: #8fa58f; color-scheme: dark; background: #000; color: var(--ink); }

@@ -14,8 +14,8 @@ jobs:
     name: Site checks and builds
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
-      - uses: actions/setup-node@v7
+      - uses: actions/checkout@v7.0.1
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version: "22"
           cache: npm
@@ -24,7 +24,7 @@ jobs:
       # every run re-encodes every picture (on the Deovandski site: about 5.5 minutes down to 36 seconds). Restored after
       # npm ci. A new cache is saved per commit, and the prefix brings back the latest, so only new pictures get encoded.
       - name: Restore resized pictures from the last build
-        uses: actions/cache@v6
+        uses: actions/cache@v6.1.0
         with:
           path: node_modules/.astro
           key: astro-${{ runner.os }}-${{ github.sha }}
@@ -43,8 +43,8 @@ jobs:
     name: Translations (reports only, never blocks)
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
-      - uses: actions/setup-node@v7
+      - uses: actions/checkout@v7.0.1
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version: "22"
           cache: npm
@@ -59,7 +59,7 @@ jobs:
     if: github.repository != 'Deovandski/Deovandski-repo-template'
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7.0.1
       - name: Look for REPO-NAME left over from the template
         shell: bash
         run: |
@@ -77,8 +77,8 @@ jobs:
     name: Godot (checked download, only when there's a Godot project)
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
-      - uses: actions/setup-node@v7
+      - uses: actions/checkout@v7.0.1
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version: "22"
       - name: Is there a Godot project?
@@ -109,7 +109,7 @@ jobs:
       - name: Cache Godot (a new checksum file is a new cache)
         if: steps.project.outputs.found == 'true'
         id: godot-cache
-        uses: actions/cache@v6
+        uses: actions/cache@v6.1.0
         with:
           path: ~/godot
           key: godot-${{ runner.os }}-${{ hashFiles('tools/godot.sha512') }}-v1
@@ -122,11 +122,38 @@ jobs:
           PROJECT_DIR: ${{ steps.project.outputs.dir }}
         run: ~/godot/godot --headless --path "$PROJECT_DIR" --import
 
+  # Phones save where a photo was taken inside the picture, and git keeps it even after the file is fixed (#48).
+  photos:
+    name: No photo carries a location
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - uses: actions/setup-node@v7.2.0
+        with:
+          node-version: "22"
+      - name: Look for GPS locations in every picture
+        run: |
+          node tools/strip-gps.ts --check || {
+            echo "::error::A picture carries a location (listed above). Run 'npm run photos:strip-gps' and commit. The branch still holds the old copy: see 'Photos carry no location' in CLAUDE.md before merging."
+            exit 1
+          }
+
+  # .github/workflows/actions.lock holds the exact commit of every action (CLAUDE.md > Building and deploying). This job
+  # finds a workflow that no longer matches it before the merge, the Website one included, which only runs on main.
+  actions-lock:
+    name: Every action is locked
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+      - uses: github/gh-actions-lock@verify/v0.5.1
+
   secrets:
     name: No secrets or signing keys
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7.0.1
       - shell: bash
         run: |
           bad=$(git ls-files | grep -Ei '(^|/)\.env(\.|$)|\.(pfx|cer|pem|key|p12)$' || true)

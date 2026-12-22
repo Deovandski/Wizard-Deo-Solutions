@@ -1,0 +1,18 @@
+---
+import { getCollection } from 'astro:content';
+import PostList from '../../components/PostList.astro';
+import TopicLinks from '../../components/TopicLinks.astro';
+import Base from '../../layouts/Base.astro';
+import { published } from '../../lib/blog';
+import { SITE_NAME } from '../../lib/site';
+import '../../styles/blog.css';
+
+const posts = published(await getCollection('blog'));
+---
+<Base title="Blog" section={SITE_NAME} description="Every post, newest first.">
+  <section class="page blog">
+    <h1>Blog</h1>
+    <TopicLinks />
+    <PostList posts={posts} />
+  </section>
+</Base>

@@ -1,0 +1,21 @@
+---
+// A row of blog topics. On the blog's lists it shows every topic: the ones with posts are links with a count, the rest
+// say "Soon". On a post, pass `only` to show just that post's topics.
+import { getCollection } from 'astro:content';
+import { TOPICS, TOPIC_IDS, published, type Topic } from '../lib/blog';
+import { url } from '../lib/site';
+
+interface Props { current?: Topic; only?: Topic[] }
+const { current, only } = Astro.props;
+const posts = published(await getCollection('blog'));
+const topics = (only ?? TOPIC_IDS).map((id) => ({ id, label: TOPICS[id].label, count: posts.filter((p) => p.data.topics.includes(id)).length }));
+---
+<ul class="topics">
+  {topics.map(({ id, label, count }) => (
+    <li>
+      {count > 0
+        ? <a href={url(`blog/topic/${id}/`)} aria-current={id === current ? 'page' : undefined}><span>{label}</span>{!only && <span class="topic-n" translate="no">{count}</span>}</a>
+        : <span class="topic-soon"><span>{label}</span><span class="topic-n">Soon</span></span>}
+    </li>
+  ))}
+</ul>

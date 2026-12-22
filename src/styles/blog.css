@@ -1,0 +1,39 @@
+/* The blog (src/pages/blog/). Its own file, so the other pages don't download it. Colours and --scale come from site.css. */
+
+/* ---------- Lists: /blog/ and /blog/topic/<topic>/ ---------- */
+.posts { list-style: none; margin: 0; padding: 0; max-width: 44rem; }
+.posts li { border-top: 1px solid var(--rule); padding: 22px 0; }
+.posts h2 { font-size: calc(23px * var(--scale)); line-height: 1.3; margin: 0 0 8px; text-wrap: balance; }
+.posts h2 a { text-decoration: none; }
+.posts h2 a:hover { text-decoration: underline; }
+.posts p { margin: 0 0 8px; color: var(--ink-soft); }
+
+.post-meta { display: flex; flex-wrap: wrap; gap: 2px 16px; font-size: calc(14px * var(--scale)); }
+.prose .post-meta { color: var(--ink-soft); }
+
+/* Topics: a row of pills like the header menu's. */
+.topics { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 28px; padding: 0; font-size: calc(15px * var(--scale)); }
+.topics a, .topic-soon { display: inline-flex; align-items: center; gap: 8px; min-height: 36px; padding: 4px 14px; border: 1px solid var(--rule); border-radius: 999px; text-decoration: none; }
+.topics a:hover { background: color-mix(in srgb, var(--accent) 16%, transparent); }
+.topics a[aria-current] { background: var(--accent); border-color: var(--accent); color: var(--night); }
+.topics a[aria-current] .topic-n { color: inherit; }
+.topic-soon { border-style: dashed; color: var(--ink-soft); }
+.topic-n { font-size: .86em; color: var(--ink-soft); }
+
+/* ---------- A post ---------- */
+.post h1 { font-size: calc(clamp(28px, 4.4vw, 38px) * var(--scale)); line-height: 1.18; text-wrap: balance; }
+.post-subtitle { font-size: calc(20px * var(--scale)); line-height: 1.4; font-style: italic; margin: 0 0 14px; }
+.prose .post-subtitle { color: var(--ink-soft); }
+.post h2 { font-size: calc(26px * var(--scale)); line-height: 1.25; margin: 44px 0 12px; }
+.post img { display: block; max-width: 100%; height: auto; margin: 24px 0; border: 1px solid var(--rule); border-radius: 8px; }
+/* On Arabic pages, a list item still in English has its bullet on the left: leave room for it on both sides. */
+html[dir="rtl"] .post ul { padding-inline: 28px; }
+
+/* Code: Shiki writes both themes' colours into the page (astro.config.mjs); dark mode switches to the second. Code
+   always runs left to right, also on the Arabic pages. */
+.post pre { direction: ltr; text-align: start; overflow-x: auto; margin: 24px 0; padding: 18px 20px; border: 1px solid var(--rule); border-radius: 10px; font-size: calc(14px * var(--scale)); line-height: 1.55; tab-size: 4; }
+.post pre code { padding: 0; border-radius: 0; background: none; font-size: inherit; overflow-wrap: normal; font-family: ui-monospace, "Cascadia Mono", Consolas, Menlo, monospace; }
+@media (prefers-color-scheme: dark) {
+  .post .astro-code, .post .astro-code span { color: var(--shiki-dark) !important; background-color: var(--shiki-dark-bg) !important; }
+}
+@media (max-width: 520px) { .post pre { padding: 14px; font-size: calc(13px * var(--scale)); } }

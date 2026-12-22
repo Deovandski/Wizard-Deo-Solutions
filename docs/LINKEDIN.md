@@ -45,6 +45,8 @@ This repository is public.
 - They aren't translated, because they are someone's own words. For one that isn't in English, add `"lang": "pt"` (or
   its language) to its file, so screen readers read it right. Later imports keep it.
 - Pictures from posts aren't imported.
+- Under a recommendation there is only the person's name and position (Deo, 2026-12-22): no date, and never how they know
+  Deo, such as "client". The date is kept in the file for the order.
 - The newest comes first.
 
 ## The two archives

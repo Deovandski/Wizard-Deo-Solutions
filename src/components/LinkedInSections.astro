@@ -4,6 +4,7 @@
 import { getCollection } from 'astro:content';
 import QuoteCards from './reusable/QuoteCards.astro';
 
+// Under a recommendation: the person's name and position, nothing else (Deo, 2026-12-22). The date only sets the order.
 const newest = (a: { data: { date?: string } }, b: { data: { date?: string } }) => (b.data.date ?? '').localeCompare(a.data.date ?? '');
 const recommendations = (await getCollection('recommendations')).sort(newest);
 const posts = (await getCollection('linkedinPosts')).sort(newest);
@@ -12,7 +13,7 @@ const posts = (await getCollection('linkedinPosts')).sort(newest);
   <section id="recommendations" class="linkedin">
     <h2>Recommendations</h2>
     <p class="lede">Written on LinkedIn by people Deovandski has worked with.</p>
-    <QuoteCards items={recommendations.map(({ data: r }) => ({ ...r, by: r.name, detail: [r.jobTitle, r.company].filter(Boolean).join(', ') }))} />
+    <QuoteCards items={recommendations.map(({ data: r }) => ({ text: r.text, lang: r.lang, by: r.name, detail: [r.jobTitle, r.company].filter(Boolean).join(', ') }))} />
   </section>
 )}
 {posts.length > 0 && (

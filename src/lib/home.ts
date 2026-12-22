@@ -1,5 +1,5 @@
-// The words of the home page (src/pages/index.astro). They are Deovandski's, from the Squarespace site (FOUNDER_STORY says
-// where it comes from): change them only when he asks.
+// The words of the home page (src/pages/index.astro). They are Deovandski's, from the Squarespace site (FOUNDER_STORY and
+// CERTIFICATIONS say where they come from): change them only when he asks.
 
 export const HEADLINE = 'Vibeslop fixer! From F&O to PHP and React.js, Deo is here to make it happen!🧙';
 
@@ -46,4 +46,27 @@ export const PHILOSOPHY: { title: string; paragraphs: string[] }[] = [
 export const FOUNDER_STORY: string[] = [
   'I was born in a gold mine in the Brazilian Amazon, in a family that came from nothing. My parents fought tooth and nail to give me a chance they never had, and I took full advantage of it: I came to the United States for college, and Fargo, North Dakota, has been my hometown since 2013.',
   'Today I’m a Senior Software Engineer and Dynamics 365 F&amp;O Architect, fully bilingual in English and Portuguese, and I run Wizard Deo Solutions. I’m also the author of the <span translate="no">#HusbandOutWorld</span> light novels, a game maker, mentor, world traveler and cat dad.',
+];
+
+/** CEO & Founder: the certifications Deovandski picked (2026-12-22), in his order. Names, dates (YYYY-MM) and Microsoft's
+ *  links to check them come from his LinkedIn export (Certifications.csv). */
+export const CERTIFICATIONS: { name: string; issuer: string; date: string; href: string }[] = [
+  {
+    name: 'Power Platform Solution Architect Expert',
+    issuer: 'Microsoft Certified',
+    date: '2025-10',
+    href: 'https://learn.microsoft.com/api/credentials/share/en-us/Deovandski/6ED94FBC1A1AA493?sharingId=EDF36AA6C908CCD5',
+  },
+  {
+    name: 'Dynamics 365: Finance and Operations Apps Solution Architect Expert',
+    issuer: 'Microsoft Certified',
+    date: '2024-08',
+    href: 'https://learn.microsoft.com/api/credentials/share/en-us/Deovandski/7BD9D07CFCDB1782?sharingId=EDF36AA6C908CCD5',
+  },
+  {
+    name: 'Azure Developer Associate',
+    issuer: 'Microsoft Certified',
+    date: '2026-05',
+    href: 'https://learn.microsoft.com/api/credentials/share/en-us/Deovandski/B072CFACF03D9AFC?sharingId=EDF36AA6C908CCD5',
+  },
 ];

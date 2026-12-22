@@ -46,6 +46,14 @@ Every picture opens bigger when pressed, in the one photo viewer (`src/component
 - **Galleries:** give each thumbnail button `data-gallery`, `data-full` and `data-alt` (and `data-date`), and ‹ › step through that gallery.
 - **Opt out** with `data-no-zoom` on a picture or its container (game sprites, decorations). Pictures in links, buttons, the header and maps are already skipped.
 
+## Photos carry no location
+No picture in the repo or on the site says where it was taken (Deo's rule, Deovandski/Deovandski#373). Phones save GPS in every photo, and **git keeps the old copy even after the file is fixed**, so do this *before* committing a picture:
+- **`npm run photos:strip-gps`** (`tools/strip-gps.ts`) takes the location out of every picture git has or would add: JPEG, PNG, WebP, HEIC, AVIF, TIFF, DNG, GIF, JPEG XL, PSD and SVG, in EXIF and XMP. It doesn't re-encode the picture, and the date taken stays. It's the one edit to an author's original that's allowed. Add file or folder names after `--` to do only those.
+- **What it can't strip safely** it lists by name (compressed details, the video inside a motion photo). Save that picture again without its location, or leave it out.
+- **CI fails** while a picture carries a location ("No photo carries a location"), and so does the Website workflow, so it's never deployed.
+- **If one was already committed,** tell Deo before merging. Stripping it in a new commit leaves the old copy in the branch's history: put the clean picture on a fresh branch, and delete the old branch. GitHub keeps a pull request's old commits even then; only GitHub Support can remove them.
+- **Not covered:** videos, and places written as words (a caption, a file name) or visible in the picture. Look for those yourself.
+
 ## One source
 Anything shown or used in more than one place (a widget, game, gallery, text, name, colour or setting) has one source that every place reads. Never paste a second copy.
 - **The site's own facts** (name, description, theme colour, the Settings storage key) live in `src/lib/site.ts` (`SITE_NAME`, `SITE_DESCRIPTION`, `LINK_PREVIEW`, `THEME_COLOR`, `STORAGE_KEY`). Pages, `Base.astro` and the app manifest import them.

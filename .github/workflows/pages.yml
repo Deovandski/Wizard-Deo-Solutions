@@ -30,6 +30,10 @@ jobs:
           node-version: "22"
           cache: npm
 
+      # CI checks this before a merge; here it also stops a photo pushed straight to main from going live (#48).
+      - name: No photo carries a location
+        run: node tools/strip-gps.ts --check
+
       - run: npm ci
 
       # Astro keeps every resized picture in node_modules/.astro/assets/; npm ci wipes node_modules, so without this

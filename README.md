@@ -27,6 +27,7 @@ It is being moved here from Squarespace. The **contact form** and **invoicing** 
 | `npm run preview` | Serves `_site/` at the base path, the way GitHub Pages does |
 | `npm run i18n -- status` | How much of each language is translated (`todo`, `apply`, `prune`, `rehash` too) |
 | `npm run perf` | What each page costs a visitor, against `perf-budget.json` |
+| `npm run photos:strip-gps` | Takes the location out of every picture; run it before committing a photo (`-- --check` only looks) |
 
 ## Disclosure
 

@@ -122,6 +122,22 @@ jobs:
           PROJECT_DIR: ${{ steps.project.outputs.dir }}
         run: ~/godot/godot --headless --path "$PROJECT_DIR" --import
 
+  # Phones save where a photo was taken inside the picture, and git keeps it even after the file is fixed (#48).
+  photos:
+    name: No photo carries a location
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: "22"
+      - name: Look for GPS locations in every picture
+        run: |
+          node tools/strip-gps.ts --check || {
+            echo "::error::A picture carries a location (listed above). Run 'npm run photos:strip-gps' and commit. The branch still holds the old copy: see 'Photos carry no location' in CLAUDE.md before merging."
+            exit 1
+          }
+
   secrets:
     name: No secrets or signing keys
     runs-on: ubuntu-latest

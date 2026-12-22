@@ -20,12 +20,19 @@
     "photos:strip-gps": "node tools/strip-gps.ts"
   },
   "dependencies": {
-    "astro": "^7.4.12"
+    "astro": "^7.5.3"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
     "@types/node": "^22.20.5",
     "linkedom": "^0.18.15",
     "typescript": "^6.0.3"
+  },
+  "overrides": {
+    "svgo": {
+      "css-select": "^7.0.0",
+      "css-what": "^8.1.0"
+    },
+    "css-what": "^8.1.0"
   }
 }

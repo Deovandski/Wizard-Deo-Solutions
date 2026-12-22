@@ -130,7 +130,7 @@ function hasDirectText(el: El): boolean {
 function* segments(document: Doc): Generator<Segment> {
   for (const m of document.querySelectorAll('head meta')) {
     const c = m.getAttribute('content');
-    if (c && (m.getAttribute('name') === 'description' || ['og:title', 'og:description'].includes(m.getAttribute('property') ?? ''))) {
+    if (c && (m.getAttribute('name') === 'description' || ['og:title', 'og:description', 'og:image:alt'].includes(m.getAttribute('property') ?? ''))) {
       yield { el: m, attr: 'content', en: c };
     }
   }
@@ -230,6 +230,7 @@ function translatePage(src: string, page: string, lang: Language): { document: D
   root.setAttribute('dir', meta.dir || 'ltr');
   root.setAttribute('data-lang', code);
   document.querySelector('link[rel="canonical"]')?.setAttribute('href', pageUrl(page, code));
+  document.querySelector('meta[property="og:url"]')?.setAttribute('content', pageUrl(page, code)); // link previews
   const top = document.querySelector('header');
   if (top && meta.banner) {
     top.insertAdjacentHTML('afterend',

@@ -15,6 +15,7 @@ It is being moved here from Squarespace. The **contact form** and **invoicing** 
 - Blog posts are Markdown files in `src/content/blog/`.
 - The site is set up for 15 languages. The menu, settings and footer are translated. The home page text shows in English until its translations are written ([CLAUDE.md](CLAUDE.md), "Translations").
 - Every build also writes `llms.txt`, a Markdown copy of each page and `sitemap.xml`.
+- A shared link shows `public/link-preview.jpg`. To change it, edit `tools/link-preview.html` and save it as its first lines say.
 
 ## Commands
 

@@ -8,7 +8,7 @@ import PhotoViewer from '../components/reusable/PhotoViewer.astro';
 import NavMenu from '../components/reusable/NavMenu.astro';
 import PixelLoader from '../components/reusable/PixelLoader.astro';
 import { LOADER } from '../lib/loader';
-import { BASE, NAV, REPO_URL, SITE_NAME, STORAGE_KEY, THEME_COLOR, isCurrent, url } from '../lib/site';
+import { BASE, LINK_PREVIEW, NAV, REPO_URL, SITE_NAME, STORAGE_KEY, THEME_COLOR, isCurrent, url } from '../lib/site';
 
 interface Props {
   title: string;
@@ -19,8 +19,10 @@ interface Props {
   noindex?: boolean;
   /** A class on <body>, for a page that looks different (the black /debug/ page uses "page-terminal"). */
   bodyClass?: string;
+  /** The picture a shared link shows, 1200 x 630, from public/. The site's own (LINK_PREVIEW) by default. */
+  image?: { src: string; alt: string };
 }
-const { title, description, section, noindex = false, bodyClass } = Astro.props;
+const { title, description, section, noindex = false, bodyClass, image = LINK_PREVIEW } = Astro.props;
 const fullTitle = section ? `${title} · ${section}` : title;
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
 // Every page at <path>/ has a Markdown copy at <path>/index.md, written by tools/llms.ts (the 404 page doesn't).
@@ -36,6 +38,15 @@ const markdownTwin = Astro.url.pathname.endsWith('/') && !/\/404\/?$/.test(Astro
   {noindex && <meta name="robots" content="noindex, nofollow">}
   <meta property="og:title" content={fullTitle}>
   <meta property="og:description" content={description}>
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content={SITE_NAME}>
+  <meta property="og:url" content={canonical}>
+  <!-- Link previews need a full address, base path included. -->
+  <meta property="og:image" content={new URL(url(image.src), Astro.site).href}>
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content={image.alt}>
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href={url('favicon.ico')} type="image/png" sizes="32x32">
   <link rel="icon" href={url('icons/icon-192.png')} type="image/png" sizes="192x192">
   <!-- Installable app (PWA): the manifest (src/pages/manifest.webmanifest.ts), icons (public/icons/) and the worker

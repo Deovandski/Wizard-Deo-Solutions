@@ -1,0 +1,25 @@
+// The blog's topics, and the one place its posts are read and sorted. Used by src/content.config.ts, src/pages/blog/
+// and src/components/PostList.astro.
+import type { CollectionEntry } from 'astro:content';
+
+/** Every topic a post can have, in the order the blog lists them. The key goes in a post's `topics`, and is its address:
+ *  /blog/topic/<key>/. To add a topic, add a line. A topic's page is built once it has a published post. */
+export const TOPICS = {
+  'ai': { label: 'AI', about: 'Posts about AI.' },
+  'vibe-coding': { label: 'Vibe coding', about: 'Posts about vibe coding.' },
+  'rules': { label: 'Rules', about: 'Posts about rules for AI coding agents.' },
+  'agensi': { label: 'Agensi.IO', about: 'Posts about Agensi.IO.' },
+  'fo': { label: 'F&O', about: 'Posts about Dynamics 365 Finance & Operations.' },
+} as const;
+
+export type Topic = keyof typeof TOPICS;
+export const TOPIC_IDS = Object.keys(TOPICS) as [Topic, ...Topic[]];
+
+export type Post = CollectionEntry<'blog'>;
+
+/** Leaves out drafts and puts the newest first: published(await getCollection('blog')). */
+export const published = (posts: Post[]): Post[] =>
+  posts.filter((p) => !p.data.draft).sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
+
+/** The post's date as YYYY-MM-DD. */
+export const day = (post: Post): string => post.data.date.toISOString().slice(0, 10);

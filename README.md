@@ -47,7 +47,7 @@ The starting point for Deovandski's repositories, small or big. It carries the p
 ## Layout
 
 ```
-src/pages/             one file per page (index.astro → /, notes/ → /notes/)
+src/pages/             one file per page (index.astro → /, blog/ → /blog/)
 src/layouts/Base.astro head, header with the gear, footer, Settings dialog, #ui-strings
 src/components/        Gear, SettingsDialog, and anything shared
 src/content/           content collections (Markdown + schema in src/content.config.ts)

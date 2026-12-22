@@ -23,6 +23,7 @@ Modeled on the questions in IBM's [AI Attribution Toolkit](https://www.research.
 | Path | Where it comes from | What the AI did |
 |---|---|---|
 | [src/](src) | _(the author's content and design choices)_ | Designed and coded the layout, components, pages, the Settings menu (Language, Text size) and the styles. The site's own interface text is AI-written. |
+| [src/content/blog/](src/content/blog) | Posts and screenshots supplied by Deovandski (the first one as a Word document). | Converted to Markdown, with the descriptions and picture alt texts written by the AI. Corrections to a post are listed in the pull request that makes them. |
 | [tools/](tools) | `i18n.ts` is a TypeScript port of [HusbandOutWorld's](https://github.com/Deovandski/HusbandOutWorld) `tools/i18n.py`. | Written by the AI. |
 | [assets/](assets) | The README banner, supplied by Deovandski. | Converted from PNG to JPEG by the AI (same size, metadata removed); the picture is unchanged. |
 | [public/icons/](public/icons) | Placeholders rendered from `public/icon.svg`. | Converted to app icons by the AI. Replace them with the project's own. |

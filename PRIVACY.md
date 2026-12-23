@@ -8,7 +8,7 @@ The Settings menu (the gear, top right) saves your Language and Text size choice
 
 **Minigames.** Bugs vs. Wizard and Bug storm remember in the same place if you muted the sound (`gameSound`). Bug storm also saves your best score (`bugStormBest`). These never leave your device either. If you played Fix the slop, the minigame they replaced, your best time (`slopBest`) stays there until you clear the site's data.
 
-**Contact form and invoices.** These are on [Squarespace](https://www.squarespace.com/privacy), a separate service with its own privacy policy. This website only links to the form.
+**Contact form and invoices.** These are on [Squarespace](https://www.squarespace.com/privacy), a separate service with its own privacy policy. This website only links to the form and to the login there.
 
 **Offline copies.** So the site (and the app, if you install it) opens without a connection, a service worker saves copies of the home page and of every page you open, with their styles, scripts and fonts, in your browser's Cache Storage. Images and anything from other websites are never saved. The copies stay on your device and are never sent anywhere; clearing the site's data removes them.
 

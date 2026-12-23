@@ -29,6 +29,9 @@ export function url(path = ''): string {
 /** The repository on GitHub, for "source" and "issues" links. */
 export const REPO_URL = 'https://github.com/Deovandski/Wizard-Deo-Solutions';
 
+/** The back office on Squarespace: the contact form, invoices and client accounts. If it ever moves, change it here. */
+const BACK_OFFICE = 'https://billing.wizarddeosolutions.com';
+
 /** How to reach the company. The home page and the Privacy page read these. */
 export const COMPANY = {
   legalName: 'Wizard Deo Solutions, LLC',
@@ -38,9 +41,10 @@ export const COMPANY = {
   stoneridgeBlogs: 'https://stoneridgesoftware.com/author/deovandskis/',
   linkedin: 'https://www.linkedin.com/in/deovandski',
   blog: 'https://deovandski.com/',
-  /** The contact form stays on Squarespace, at that site's built-in address, so it keeps working after
-   *  wizarddeosolutions.com moves to this site. The part after # is the form's place on that page. */
-  contactForm: 'https://mandolin-piano-p4fd.squarespace.com/#block-8510f64e2f90849cf2ba',
+  /** The contact form stays on Squarespace. The part after # is the form's place on that page. */
+  contactForm: `${BACK_OFFICE}/#block-8510f64e2f90849cf2ba`,
+  /** Where clients sign in. It's /account/login because /login alone is a missing page on Squarespace. */
+  login: `${BACK_OFFICE}/account/login`,
 };
 
 /** The header menu (NavMenu in Base.astro): a row of links on wide screens, a drop-down on phones. Add a page by adding
@@ -50,6 +54,7 @@ export const NAV: { href: string; label: string }[] = [
   { href: url('tech-specs/'), label: 'Tech Specs' },
   { href: url('privacy/'), label: 'Privacy' },
   { href: REPO_URL, label: 'GitHub' },
+  { href: COMPANY.login, label: 'Login' },
 ];
 
 /** Is this menu link the page you're on? A link to a page matches that page and the pages under it (Notes is current

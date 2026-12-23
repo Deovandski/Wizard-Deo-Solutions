@@ -17,6 +17,7 @@ Copy one into another repo as is.
 | [QuoteCards.astro](QuoteCards.astro) | Cards of someone's own words: a quote with who said it, or a post with its date and a link to the original. Columns by width, no script. New here (nothing like it in the other repos). | Recommendations and LinkedIn posts (`LinkedInSections.astro`) |
 | [BugStorm.astro](BugStorm.astro), with its code in [bug-storm/](bug-storm) | An arcade minigame: a wizard cat on a server in the middle casts at bugs from every side, a bit like Asteroids. Five waves, a spell to pick after each one, and a boss that keeps coming back; mouse, touch or keyboard. Its code loads when it's on screen. New here. | Bug storm |
 | [BugsVsWizard.astro](BugsVsWizard.astro) | A lane defense minigame: bugs march on five servers, the wizard cat throws spells, and the bugs you squash earn guardrails to put on the lanes. Five short waves; mouse, touch or keyboard. The game's code, in `bugs-vs-wizard/`, downloads only once it is on screen. New here. | Bugs vs. Wizard |
+| [FlowChart.astro](FlowChart.astro) | A flowchart in plain HTML and CSS: steps in order (boxes, pills, six-sided choices, drum-shaped stores, dashed warnings) joined by arrows, with branches side by side. Runs down, or across on a wide box. No chart library, so its text is translated, read aloud and flipped for right-to-left like any other page text. From Deovandski/Deovandski (Deovandski#401), unchanged. | Tech Specs (`/tech-specs/`) |
 | [CircuitMap.astro](CircuitMap.astro) | A page's parts as chips on a circuit board around a round picture, wired to it with light pulses. A chip opens its part on a card, so the page never gets long: the traces fold into one line with every chip on it, and the card slides in (from the side, or from the bottom on phones). The open part is in the address, and ×, Esc and the browser's Back close it. Without JavaScript the parts follow one after the other. New here (the wiring idea is HeroCarousel's, Deovandski/Deovandski). | The home page |
 | [CircuitSky.astro](CircuitSky.astro) | A still night sky with stars and circuit traces behind the whole page, after the logo's background. Drawn once per size. New here. | The home page, the minigames |
 | [LinkCards.astro](LinkCards.astro) | A grid of cards where the whole card is one link: a title and a line, with an optional picture or number. Columns by width, no script. New here. | The home page: the blog's topics and the minigames |
@@ -226,6 +227,6 @@ import QuoteCards from './reusable/QuoteCards.astro';
 The words, names and dates are `translate="no"`: they stay as their author wrote them. Theme with `--quote-bg`,
 `--quote-border`, `--quote-text`, `--quote-muted`, `--quote-accent` and `--quote-min` (the narrowest card, `19rem`).
 
-## BugStorm, BugsVsWizard, CircuitMap, CircuitSky, HourCost, LinkCards and SlopFixer
+## BugStorm, BugsVsWizard, CircuitMap, CircuitSky, FlowChart, HourCost, LinkCards and SlopFixer
 
 The comment at the top of each file has a usage example, every prop and slot, and its theming variables.

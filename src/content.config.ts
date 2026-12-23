@@ -36,6 +36,8 @@ const course = defineCollection({
     lesson: z.number().int().positive(),
     /** Blog posts to read next, by folder name. A name that doesn't exist stops the build. */
     readNext: z.array(reference('blog')).default([]),
+    /** A link shown as a card between the lesson and its quiz. */
+    card: z.strictObject({ href: z.url({ protocol: /^https$/ }), title: z.string(), text: z.string() }).optional(),
     /** The quiz under the lesson: three questions, answered by the lesson's own text. The build mixes the answers (quizOf in src/lib/course.ts). */
     quiz: z.array(z.strictObject({
       q: z.string(),

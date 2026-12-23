@@ -36,6 +36,9 @@ html[dir="rtl"] .lessons label { margin: -9px -10px 0 0; }
 /* On Arabic pages, a numbered list still in English has its numbers on the left: leave room on both sides (blog.css does it for bullets). */
 html[dir="rtl"] .course ol { padding-inline: 28px; }
 
+/* A lesson's card (LinkCards): a link worth a look, before the quiz. */
+.course .lesson-card { --lcards-accent: var(--accent); --lcards-on-accent: var(--night); --lcards-bg: #101c29; --lcards-font: var(--display); --lcards-scale: var(--scale); max-width: 44rem; margin: 32px 0 0; padding: 0; }
+
 .read-next { margin: 44px 0 0; padding: 4px 22px 12px; border: 1px solid var(--rule); border-radius: 12px; }
 .course .read-next h2 { margin: 14px 0 8px; font-size: calc(20px * var(--scale)); }
 .lesson-nav { display: flex; flex-wrap: wrap; gap: 14px; margin: 28px 0 0; }

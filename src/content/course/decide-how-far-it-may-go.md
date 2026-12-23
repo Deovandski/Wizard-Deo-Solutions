@@ -48,7 +48,13 @@ Ask for a list of the choices that it made without you. You will want to change 
 
 ## Where it stops
 
-A sentence in a prompt isn't a lock. If an agent must never be able to delete your database, don't give it the password.
+A limit in words is a rough limit. I once asked an AI to search a big network drive for old PDF files, only by reading, with this at the end:
+
+> if you find more than 100 matches, then pause and let me know
+
+It did pause, at 258. It was going through the drive one folder at a time, and the count jumped from 54 to 258 before it looked again. For a search, that's fine. For anything that costs money, it isn't.
+
+And a sentence in a prompt isn't a lock. If an agent must never be able to delete your database, don't give it the password.
 
 ## Try it
 

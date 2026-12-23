@@ -45,6 +45,12 @@ Then keep the file healthy:
 
 ## Where it stops
 
+A rule can be wrong. An AI once took over the screen of my PC to save files to the project's history, by clicking through a program. It worked. I still told it:
+
+> Next time when checking in files, don't take over the PC and instead use the git commands you have access to.
+
+It agreed to leave my screen alone. It also told me that it had no way to run git on my PC, so the second half of my rule could never work. It offered two ways that would. When you give a new rule, ask if it can be followed.
+
 A rule in a file is still a request. The agent will follow it almost every time. For the times when almost isn't enough, read [the next lesson](../replace-shouting-with-a-check/).
 
 ## Try it

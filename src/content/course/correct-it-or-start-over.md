@@ -28,7 +28,11 @@ I didn't correct the patch. I questioned the route. When every fix is ugly, the 
 
 ## How to do it
 
-**The first miss:** correct it with something new. "Still wrong" isn't new. Name what it misread, what you meant and what must stay.
+**The first miss:** correct it with something new. "Still wrong" isn't new. Name what it misread, what you meant and what must stay. I once asked for a small mark on a menu link, and the AI put it inside the text. This was my answer:
+
+> You did it wrong. Not within the text of the header but literally like an "unread notification badge" like in iOS/Android.
+
+It's blunt, and it still helps. It says what went wrong, and it names something that everybody has seen on a phone. [The next version](https://github.com/Deovandski/Deovandski/pull/611) put the badge on the corner.
 
 **The second miss:** ask about the route. "What are you assuming here?" and "Why can't we do X instead?" are both good.
 

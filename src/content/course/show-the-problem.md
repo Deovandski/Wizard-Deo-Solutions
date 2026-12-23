@@ -26,7 +26,11 @@ There are two problems there, and each one has a place: too big on mobile, not c
 
 Look at that last part. I hadn't mentioned the headline, because I didn't know that it was the cause. The AI could find it because I said where to look.
 
-**The error, even when you blame the wrong thing.** One of my tools runs an AI inside the browser. One evening its test page stopped working, a few hours after two updates. I told the AI that its changes had broken the page, and I pasted the message that the page showed. It said that the browser had no WebGPU, which is how a website uses the graphics card.
+**The error, even when you blame the wrong thing.** One of my tools runs an AI inside the browser. One evening its test page stopped working, a few hours after two updates. I wrote this:
+
+> Whatever you did completely broke the test
+
+Under it, I pasted the message that the page showed. It said that the browser had no WebGPU, which is how a website uses the graphics card.
 
 I was wrong about the updates. Neither of them had touched that part. The browser itself had switched WebGPU off, and closing and opening it again fixed the page. If I had only sent the blame, the AI would have searched for a mistake in code that was fine.
 

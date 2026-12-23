@@ -30,6 +30,12 @@ So the winner became the homepage, and the runner-up became a part of it. You ca
 
 It happened again with the way the homepage opens its sections. There were three versions in an artifact, and I didn't take the recommended one. The AI can compare designs. It can't know which one feels like you.
 
+Small questions work the same way, without an artifact. For another app, I gave the AI this standing order:
+
+> For answering questions, make proposals with 2-3 options and I will answer.
+
+It wrote two or three options under each open ticket and marked the one it would pick. Choosing is faster than inventing an answer.
+
 ## How to do it
 
 1. Say what bothers you today, and name one or two things that you like.

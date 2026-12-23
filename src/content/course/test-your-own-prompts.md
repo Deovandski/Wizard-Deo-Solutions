@@ -30,7 +30,11 @@ So it got a [test page](https://deovandski.github.io/HusbandOutWorld-SoundAlike/
 | Whole paragraphs at once, and more example lines | 91 | 77 | 12 |
 | The prompt says which names to keep | 138 | 39 | 3 |
 
-You can't see any of this by reading a few answers:
+After the third run, I wrote:
+
+> Ran it... Less yellows and more reds or greens. I think we are in the right space.
+
+Going from 4 reds to 56 doesn't look like the right space. But the yellows had split up, so there was something clear to fix. You can't see any of this by reading a few answers:
 
 - **The second row is a fix that did almost nothing.** It sounded good, but one more green light is luck.
 - **The bigger model needed another setup.** The old one cut the text into small pieces, because the small model needed that. When a piece failed, the names in it were gone too.

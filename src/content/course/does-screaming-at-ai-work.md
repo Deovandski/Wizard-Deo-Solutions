@@ -27,7 +27,9 @@ Being extra sweet is not a trick either. In the larger study, flattery cost one 
 
 I was proving to Google that I own this website's domain, and it kept failing. I pasted Google's error into the chat, along with the domain I had typed. One letter was missing. My answer:
 
-> Oh shit. That's what I get for multitasking. Verficiation went through
+```deo
+Oh shit. That's what I get for multitasking. Verficiation went through
+```
 
 I do swear, but that message came after the fix. What found the mistake was the pasted text. No amount of capital letters would have put the missing letter back.
 

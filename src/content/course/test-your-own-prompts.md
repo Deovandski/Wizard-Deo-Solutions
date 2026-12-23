@@ -32,7 +32,9 @@ So it got a [test page](https://deovandski.github.io/HusbandOutWorld-SoundAlike/
 
 After the third run, I wrote:
 
-> Ran it... Less yellows and more reds or greens. I think we are in the right space.
+```deo
+Ran it... Less yellows and more reds or greens. I think we are in the right space.
+```
 
 Going from 4 reds to 56 doesn't look like the right space. But the yellows had split up, so there was something clear to fix. You can't see any of this by reading a few answers:
 

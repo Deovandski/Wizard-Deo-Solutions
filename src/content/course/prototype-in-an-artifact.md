@@ -20,11 +20,15 @@ The designer behind Claude Design gives [the same advice](https://claude.com/blo
 
 This is one of the first messages behind this website's homepage:
 
-> Push the landing page ideas into an artifact for me to choose and tweak
+```deo
+Push the landing page ideas into an artifact for me to choose and tweak
+```
 
 Three layouts came back in one artifact, and all three worked. The AI recommended one of them, a minigame called Fix the Slop. I picked another:
 
-> I love circuit Map! We can take the Fix the Slop as a full minigame on the website, an option they click.
+```deo
+I love circuit Map! We can take the Fix the Slop as a full minigame on the website, an option they click.
+```
 
 So the winner became the homepage, and the runner-up became a part of it. You can only make that call when you can touch both.
 
@@ -32,7 +36,9 @@ It happened again with the way the homepage opens its sections. There were three
 
 Small questions work the same way, without an artifact. For another app, I gave the AI this standing order:
 
-> For answering questions, make proposals with 2-3 options and I will answer.
+```deo
+For answering questions, make proposals with 2-3 options and I will answer.
+```
 
 It wrote two or three options under each open ticket and marked the one it would pick. Choosing is faster than inventing an answer.
 

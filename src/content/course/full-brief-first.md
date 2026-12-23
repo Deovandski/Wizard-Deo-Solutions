@@ -20,7 +20,9 @@ The conversations were simulated, so real people may do better or worse. A [late
 
 The minigames on this website started with one long message that I dictated. It said what was wrong with the old game, named two classic games to learn from, and set the limits: touch and mouse, five rounds, and no defenses at the beginning. It ended with this:
 
-> I want you to create an artifact for each and go as far as you can and let me know when ready so that I can have a rough idea on the artifact play for me to approve or not going with it
+```deo
+I want you to create an artifact for each and go as far as you can and let me know when ready so that I can have a rough idea on the artifact play for me to approve or not going with it
+```
 
 It isn't good English. It does say what to hand back, how far to go and who decides. About ten minutes later I had two games that I could play, and both are [on this website](../../bugs-vs-wizard/) now.
 

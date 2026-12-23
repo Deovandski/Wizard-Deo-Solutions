@@ -22,7 +22,9 @@ The same guide has a good test. Show your prompt to a colleague who knows little
 
 This is part of what I wrote when I wanted a new homepage for this website:
 
-> I hate the endless scrolling websites so none of that shite, but I want something punch, iteractive right on the landing page.
+```deo
+I hate the endless scrolling websites so none of that shite, but I want something punch, iteractive right on the landing page.
+```
 
 It's not pretty, and it has two spelling mistakes. But it says what I want (something with punch, interactive, right on the landing page) and what I can't stand (endless scrolling). Those two together ruled out most of the usual designs before anything was drawn. The homepage that came out of it is one screen.
 

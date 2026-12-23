@@ -20,7 +20,9 @@ For facts, [Anthropic's guide](https://platform.claude.com/docs/en/build-with-cl
 
 This blog was going to say that AI agents wrote most of the code of my fishing game. That needed an explanation of what my part was. I could have asked for a nice paragraph. I wrote this instead:
 
-> It's your job to not just butter me/game up about it, but to proof by seeing the specs
+```deo
+It's your job to not just butter me/game up about it, but to proof by seeing the specs
+```
 
 So the AI had to go and read the design documents, the decisions and the playtest notes, and link to them. The posts that came out of it link to the decision and the ticket, and you can judge for yourself.
 

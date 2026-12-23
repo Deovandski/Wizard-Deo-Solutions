@@ -22,7 +22,9 @@ The rule explains why. The script makes sure. If an agent forgets, it gets an er
 
 Another one started with a small annoyance. A new text on my personal website was bigger than the same kind of text on other pages. I asked for more than the fix:
 
-> Fix that, and also do a scan for other text that is also not matching the format, and put up a rule to prevent that from happening again
+```deo
+Fix that, and also do a scan for other text that is also not matching the format, and put up a rule to prevent that from happening again
+```
 
 The scan found four other tabs with the same mistake. [The rule came with a script](https://github.com/Deovandski/Deovandski/pull/614) that stops the build when one of these texts gets another size.
 

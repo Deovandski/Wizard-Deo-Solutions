@@ -20,7 +20,11 @@ No study turned up that measures how much this helps.
 
 **A screenshot and a place.** An early version of this website's homepage had a problem with the cat in the middle. I sent a screenshot from my phone with this:
 
-> On mobile, the logo in the center is taking up too much space. Also it is not actually centered on desktop either.
+```deo
+On mobile, the logo in the center is taking up too much space.
+
+Also it is not actually centered on desktop either.
+```
 
 There are two problems there, and each one has a place: too big on mobile, not centered on desktop. [The fix](https://github.com/Deovandski/Wizard-Deo-Solutions/pull/8) took one round. The circle had filled the whole width of the map on phones, and it went down to 58%. On desktop, the headline above the logo had been pushing it down.
 
@@ -28,7 +32,9 @@ Look at that last part. I hadn't mentioned the headline, because I didn't know t
 
 **The error, even when you blame the wrong thing.** One of my tools runs an AI inside the browser. One evening its test page stopped working, a few hours after two updates. I wrote this:
 
-> Whatever you did completely broke the test
+```deo
+Whatever you did compeltely broke the test
+```
 
 Under it, I pasted the message that the page showed. It said that the browser had no WebGPU, which is how a website uses the graphics card.
 

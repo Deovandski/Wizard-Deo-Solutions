@@ -23,6 +23,7 @@ const posts = published(await getEntries(readNext));
     <h1>{title}</h1>
     <p class="post-subtitle">{description}</p>
     <Content />
+    {lesson.body?.includes('```deo') && <p class="typed-notice">{COURSE.typedNotice}</p>}
     {posts.length > 0 && (
       <aside class="read-next">
         <h2>Read next</h2>

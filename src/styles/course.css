@@ -9,7 +9,11 @@
 
 .lesson-place { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; margin: 0 0 10px; font-size: calc(16px * var(--scale)); }
 .prose .lesson-n { color: var(--ink-soft); }
-.course blockquote { margin: 20px 0; padding: 4px 20px; border-inline-start: 4px solid var(--accent); }
+/* Deovandski's own messages (```deo in a lesson): a code box, exactly as typed. Long lines wrap instead of scrolling. */
+.course pre[data-language="deo"] { border-inline-start: 4px solid var(--accent); white-space: pre-wrap; }
+.course pre[data-language="deo"] code { overflow-wrap: anywhere; }
+.typed-notice { padding: 14px 20px; border: 1px solid var(--rule); border-radius: 12px; }
+article.course .typed-notice { margin: 44px 0 0; color: var(--ink-soft); font-size: calc(16px * var(--scale)); }
 /* Break between words, not inside them: the tables have short words in narrow columns. */
 .course th, .course td { overflow-wrap: break-word; }
 /* On Arabic pages, a numbered list still in English has its numbers on the left: leave room on both sides (blog.css does it for bullets). */

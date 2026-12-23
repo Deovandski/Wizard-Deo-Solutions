@@ -20,7 +20,9 @@ The study didn't look at how many tries you should wait. Two is my rule of thumb
 
 When this website moved to a new home, the links in my invoice emails broke. They still pointed to the old address. The AI and I went through a few ways to patch the links. Then I asked this:
 
-> and why we couldn't use a subdomain of wizarddeosolutions.com for this?
+```deo
+and why we couldn't use a subdomain of wizarddeosolutions.com for this?
+```
 
 There was no good reason why not. The invoices got an address of their own, billing.wizarddeosolutions.com, and the links worked.
 
@@ -30,7 +32,11 @@ I didn't correct the patch. I questioned the route. When every fix is ugly, the 
 
 **The first miss:** correct it with something new. "Still wrong" isn't new. Name what it misread, what you meant and what must stay. I once asked for a small mark on a menu link, and the AI put it inside the text. This was my answer:
 
-> You did it wrong. Not within the text of the header but literally like an "unread notification badge" like in iOS/Android.
+```deo
+You did it wrong.
+
+Not within the text of the header but literally like a "unread notification badge" like in iOS/android.
+```
 
 It's blunt, and it still helps. It says what went wrong, and it names something that everybody has seen on a phone. [The next version](https://github.com/Deovandski/Deovandski/pull/611) put the badge on the corner.
 

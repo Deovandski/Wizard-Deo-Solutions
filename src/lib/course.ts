@@ -5,6 +5,8 @@ import type { CollectionEntry } from 'astro:content';
 export const COURSE = {
   title: 'Prompt Engineering Course',
   description: 'A free course on talking to AI, in three levels: say it clearly, work in rounds, and run a crew of agents. Built on published research and real prompts.',
+  /** On the course page, and under every lesson that shows one of his messages (a ```deo box). His idea, 2026-12-23. */
+  typedNotice: 'My brain runs faster than my mouth or my fingers, and the AI has to take that into account too. In the lessons, the boxes with a blue edge are my messages, word for word, typos included.',
 };
 
 /** The three levels, in order. */

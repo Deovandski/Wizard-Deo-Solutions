@@ -20,19 +20,25 @@ So this lesson stands on examples. Judge it by what happens when you try it.
 
 **A place and a goal.** After the logo on this website was fixed, I sent a screenshot and this:
 
-> On mobile can we reduce the gap between the top and bottom row to fit it all in one screen?
+```deo
+On mobile can we reduce the gap between the top and bottom row to fit it all in one screen?
+```
 
 It says where (between the two rows, on mobile), which direction (smaller) and when to stop (it all fits on one screen). [The next version](https://github.com/Deovandski/Wizard-Deo-Solutions/pull/9) fit.
 
 **An exact version.** I had asked for screenshots of older versions of my game, and the wrong ones came back. [This message](https://github.com/Deovandski/sinoi-the-fisherman/issues/234) ended it:
 
-> 0.2.x screenshots are still wrong. Use the code from PR #124.
+```deo
+0.2.x screenshots are still wrong. Use the code from PR #124.
+```
 
 "The old version" can be many versions. There is only one number 124.
 
 **A goal with a plan B.** My game flashed for a moment at the end of a trip. [I wrote](https://github.com/Deovandski/sinoi-the-fisherman/issues/301):
 
-> If you can't get rid of that flash or whatever is changing very quickly, put up a dark fade to handle it
+```deo
+If you can't get rid of that flash or whatever is changing very quickly, put up a dark fade to handle it
+```
 
 The flash turned out to have two parts. One could be removed. The other belongs to the game engine, so it got the dark fade. Without the plan B, the AI would have come back with a question or with half a fix.
 

@@ -14,6 +14,7 @@ const lessons = inOrder(await getCollection('course'));
     <h1>{COURSE.title}</h1>
     <p class="post-subtitle">Screaming at AI doesn't work. Here is what does.</p>
     <p>Each lesson makes one claim and takes about five minutes. You get the research behind it, a real example and one exercise. Start at 101, or jump to the level that fits you.</p>
+    <p class="typed-notice">{COURSE.typedNotice}</p>
     {LEVEL_IDS.map((level) => (
       <section aria-labelledby={`level-${level}`}>
         <h2 id={`level-${level}`}><span class="level-n" translate="no">{level}</span> <span>{LEVELS[level].name}</span></h2>
@@ -30,6 +31,6 @@ const lessons = inOrder(await getCollection('course'));
     ))}
     <h2>Where the evidence comes from</h2>
     <p>The research is published work, and every lesson links to it. Some of it is a company's advice about its own product, or a study that is small or old. The lesson says so.</p>
-    <p>The examples are my own messages to AI, with the typos and the swearing left in. They show a practice at work. One person's chats can't prove that it works for everybody, so the examples never count as research here.</p>
+    <p>The examples are my own messages to AI, typos and swearing included. They show a practice at work. One person's chats can't prove that it works for everybody, so the examples never count as research here.</p>
   </div>
 </Base>

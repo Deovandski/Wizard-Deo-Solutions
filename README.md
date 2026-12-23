@@ -12,6 +12,7 @@ It is being moved here from Squarespace. The **contact form** and **invoicing** 
 - The home page is `src/pages/index.astro`: one screen, a circuit map whose chips open each part. Its words are in that file and in `src/lib/home.ts`.
 - **Minigames** on the home page offers two games: **Bugs vs. Wizard** (`src/pages/bugs-vs-wizard.astro`), where you guard five servers lane by lane, and **Bug storm** (`src/pages/bug-storm.astro`), where bugs come from every side. They replaced Fix the slop, and its address leads to them.
 - The company's address, email and links are in `COMPANY` in `src/lib/site.ts`.
+- [Tech Specs](src/pages/tech-specs.astro) (`/tech-specs/`) explains how the site works and why payments, client accounts and the contact form stay on Squarespace.
 - Blog posts are Markdown files in `src/content/blog/`.
 - The site is set up for 15 languages. Everything is translated except the blog posts, which are in English, and the recommendations, which stay as their authors wrote them ([CLAUDE.md](CLAUDE.md), "Translations").
 - Every build also writes `llms.txt`, a Markdown copy of each page and `sitemap.xml`.

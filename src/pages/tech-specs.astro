@@ -1,0 +1,456 @@
+---
+// Tech Specs (/tech-specs/): how this website works, how it connects to its back office on Squarespace, and why the two
+// are split, in Deovandski's voice. Laid out like the Tech Specs page on deovandski.com (Deovandski/Deovandski,
+// src/pages/tech-specs.astro). The reasons for the split are his (2026-12-23). What the page says about Squarespace
+// and GitHub Pages comes from the pages it links to. Numbers are read from the code, never typed in; /debug/ has the
+// live ones.
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import FlowChart from '../components/reusable/FlowChart.astro';
+import { published } from '../lib/blog';
+import { COMPANY, REPO_URL, SITE_NAME, site, url } from '../lib/site';
+
+const languages = site.languages.length + 1; // plus English
+const posts = published(await getCollection('blog')).length;
+const reusable = Object.keys(import.meta.glob('../components/reusable/*.astro')).length;
+const file = (p: string) => `${REPO_URL}/blob/main/${p}`;
+
+// The outside pages the claims below rest on.
+const SOURCES = {
+  squarespaceSecurity: 'https://www.squarespace.com/security',
+  squarespaceInvoices: 'https://support.squarespace.com/hc/en-us/articles/30494284979085-Invoicing-clients-and-wholesalers',
+  squarespaceAccounts: 'https://support.squarespace.com/hc/en-us/articles/115012777327-Customer-accounts',
+  pagesLimits: 'https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits',
+};
+
+const toc = [
+  ['big-picture', 'One company, two halves'],
+  ['why-split', 'Why I split it'],
+  ['payments', 'Where your payment goes'],
+  ['connection', 'How the two halves connect'],
+  ['build', 'How this half gets built'],
+  ['stack', 'Stack, and why'],
+  ['your-browser', 'What stays in your browser'],
+  ['workflow', 'How the work gets done'],
+];
+
+const stats = [
+  { n: 0, label: 'card numbers this half ever sees' },
+  { n: 0, label: 'servers, databases and cookies here' },
+  { n: languages, label: 'languages' },
+  { n: posts, label: 'blog posts' },
+  { n: reusable, label: 'reusable components' },
+];
+
+/** Who looks after what. */
+const halves = [
+  { what: 'Home page, services and rates', where: 'This website' },
+  { what: 'Blog', where: 'This website' },
+  { what: 'Recommendations', where: 'This website' },
+  { what: 'Minigames', where: 'This website' },
+  { what: 'Contact form', where: 'Squarespace' },
+  { what: 'Invoices and payments', where: 'Squarespace' },
+  { what: 'Client accounts', where: 'Squarespace' },
+];
+---
+
+<Base title="Tech Specs" section={SITE_NAME} description="How the Wizard Deo Solutions website works, how it connects to its back office on Squarespace, and why payments and customer data stay there, with flowcharts.">
+  <div class="specs">
+    <header class="specs__head">
+      <p class="specs__kicker">Under the hood</p>
+      <h1>Tech Specs</h1>
+      <p class="specs__lede">
+        This company runs on two websites. The one you're reading is open source, and it's where I have my fun. The other one is the back
+        office on Squarespace, and it handles payments and customer data. This page explains how each half works, how they connect, and why I
+        didn't build it all myself.
+      </p>
+      <p>Want the live numbers for this exact build? That's <a href={url('debug/')}>Stats for nerds</a>.</p>
+      <ul class="specs__stats">
+        {
+          stats.map((s) => (
+            <li>
+              <b translate="no">{s.n}</b>
+              <span>{s.label}</span>
+            </li>
+          ))
+        }
+      </ul>
+      <nav class="specs__toc" aria-labelledby="specs-toc-h">
+        <h2 id="specs-toc-h">Specs sheet</h2>
+        <ol>
+          {
+            toc.map(([id, label]) => (
+              <li>
+                <a href={`#${id}`}>{label}</a>
+              </li>
+            ))
+          }
+        </ol>
+      </nav>
+    </header>
+
+    <section class="spec" id="big-picture" aria-labelledby="big-picture-h">
+      <p class="spec__n" aria-hidden="true">SPEC 01</p>
+      <h2 id="big-picture-h">One company, two halves</h2>
+      <FlowChart
+        title="Which half are you on?"
+        steps={[
+          { kind: 'start', icon: '🧙', title: 'You visit Wizard Deo Solutions' },
+          {
+            kind: 'decision',
+            title: 'What did you come for?',
+            branches: [
+              {
+                label: 'To look around',
+                steps: [
+                  { icon: '🌐', title: 'This website', text: 'services, blog, recommendations and minigames' },
+                  { kind: 'end', icon: '🐙', title: 'GitHub', text: 'open source, plain files' },
+                ],
+              },
+              {
+                label: 'To write to me or pay an invoice',
+                steps: [
+                  { icon: '🏢', title: 'The back office', text: 'contact form, invoices, payments and client accounts' },
+                  { kind: 'end', icon: '🔒', title: 'Squarespace', text: 'a hosted service' },
+                ],
+              },
+            ],
+          },
+        ]}
+      />
+      <p>
+        The rule is simple. If it's something I want everyone to see, it lives here, and <a href={REPO_URL}>the code is on GitHub</a> for
+        anyone to read. If it involves your money or your details, it lives on Squarespace.
+      </p>
+      <div class="specs__table">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">What</th>
+              <th scope="col">Where it lives</th>
+            </tr>
+          </thead>
+          <tbody>
+            {
+              halves.map((h) => (
+                <tr>
+                  <td>{h.what}</td>
+                  <td>{h.where}</td>
+                </tr>
+              ))
+            }
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="spec" id="why-split" aria-labelledby="why-split-h">
+      <p class="spec__n" aria-hidden="true">SPEC 02</p>
+      <h2 id="why-split-h">Why I split it</h2>
+      <FlowChart
+        title="How I decide where something goes"
+        steps={[
+          { kind: 'start', icon: '💡', title: 'The company needs something new' },
+          {
+            kind: 'decision',
+            title: 'Does it touch payments or customer data?',
+            branches: [
+              { label: 'Yes', steps: [{ kind: 'end', icon: '🏢', title: 'Squarespace', text: 'use what is already built and protected' }] },
+              { label: 'No', steps: [{ kind: 'end', icon: '🧪', title: 'This website', text: 'build it, and have fun with it' }] },
+            ],
+          },
+        ]}
+      />
+      <p>
+        I could have built my own system for invoices and payments. I could even have vibe coded an entire core that handles the whole website. I
+        build software for a living, so whether I could was never the question. The question was what makes the most sense.
+      </p>
+      <dl class="specs__why">
+        <dt>Why not build my own payments?</dt>
+        <dd>
+          Because then I'd be the one protecting card numbers and customer accounts, every hour of every day. Anyone who handles card payments has
+          to follow PCI DSS, the card industry's security standard, and the more of the payment you handle yourself, the more of it you
+          have to secure and prove. That's a lot of risk to take on for something that already exists and works.
+        </dd>
+        <dt>Why not vibe code it?</dt>
+        <dd>
+          AI could write an invoicing system quickly. Writing it is the easy part. Someone still has to patch it, watch it and answer for it
+          when something goes wrong. AI is a tool, not the solution, and that goes for my own website too.
+        </dd>
+        <dt>Why Squarespace for the back office?</dt>
+        <dd>
+          It comes with user accounts, invoices, payments and the infrastructure to protect them. <a href={SOURCES.squarespaceSecurity}>Squarespace
+          says</a> that its built-in payment integrations comply with PCI DSS, that it never handles your sensitive card data itself, and that
+          its security team watches for threats around the clock.
+        </dd>
+        <dt>Then why not keep everything there?</dt>
+        <dd>
+          Because this is the half where I get to play. A circuit map for a home page, two minigames, a blog that lives in the repository and{' '}
+          {languages} languages are all much easier to do when I own the code. It's also a work sample: you can read how I build things before you
+          hire me.
+        </dd>
+        <dt>Why not take payments on GitHub?</dt>
+        <dd>
+          GitHub Pages, which hosts this half, isn't made for it. <a href={SOURCES.pagesLimits}>GitHub's own rules</a> say it isn't for online
+          stores or sites that are mainly about taking payments, and not to send passwords or card numbers through it.
+        </dd>
+        <dt>What I gave up, on purpose</dt>
+        <dd>
+          There are two places to look after instead of one, and Squarespace costs money. The contact form and the invoices also look different
+          from this website, because they are on a different one.
+        </dd>
+      </dl>
+      <p>
+        This is the same advice I'd give a client. Build the parts that make you different, and don't rebuild the parts where a mistake costs
+        your customers.
+      </p>
+    </section>
+
+    <section class="spec" id="payments" aria-labelledby="payments-h">
+      <p class="spec__n" aria-hidden="true">SPEC 03</p>
+      <h2 id="payments-h">Where your payment goes</h2>
+      <FlowChart
+        title="From finished work to a paid invoice"
+        steps={[
+          { kind: 'start', icon: '🧾', title: 'I create your invoice', text: 'in Squarespace' },
+          { icon: '✉️', title: 'Squarespace emails it to you' },
+          { icon: '💳', title: 'You press Pay invoice', text: 'and enter your payment details on a secure payment page' },
+          { icon: '🏦', title: 'The payment processor takes the payment', text: 'card details go straight to its servers' },
+          { kind: 'end', icon: '✅', title: 'The invoice is marked as paid', text: 'and we both get an email' },
+        ]}
+      />
+      <p>
+        This website isn't in that chart, and that's the whole point. It never sees your invoice, your card or your account. There's nothing here
+        to steal, because nothing was ever sent here. You can check that yourself, since <a href={REPO_URL}>all of the code is public</a>.
+      </p>
+      <p>
+        <strong>You don't need an account to pay an invoice.</strong> Accounts also live on Squarespace. If you save a card to one,{' '}
+        <a href={SOURCES.squarespaceAccounts}>Squarespace keeps it with the payment processor</a>. The steps above are Squarespace's own, from{' '}
+        <a href={SOURCES.squarespaceInvoices}>its guide to invoices</a>.
+      </p>
+      <p>
+        One honest note about PCI: using a compliant service doesn't make my own duties disappear. I still have to follow the standard as a business
+        that accepts cards. What the split does is keep card data out of my hands, so there is far less that can go wrong.
+      </p>
+    </section>
+
+    <section class="spec" id="connection" aria-labelledby="connection-h">
+      <p class="spec__n" aria-hidden="true">SPEC 04</p>
+      <h2 id="connection-h">How the two halves connect</h2>
+      <FlowChart
+        title="The whole integration"
+        across
+        steps={[
+          { kind: 'start', icon: '🌐', title: 'This website', text: 'you open Let’s Talk' },
+          { icon: '🔗', title: 'One ordinary link', text: 'nothing about you is attached' },
+          { icon: '📝', title: 'The contact form', text: 'on Squarespace' },
+          { kind: 'end', icon: '📬', title: 'I read it and answer' },
+        ]}
+      />
+      <p>
+        It's a link. That's the integration. <a href={COMPANY.contactForm}>The contact form</a> opens on Squarespace, and what you type there never
+        passes through this website. Invoices don't come through here at all, because Squarespace emails them to you directly.
+      </p>
+      <p>
+        There's no shared login, no shared database, no API and no secret key between the two. I kept it that way on purpose:
+      </p>
+      <ul>
+        <li><strong>A problem on one side stays there.</strong> A bug in a minigame can't reach an invoice.</li>
+        <li><strong>The code can be public.</strong> There's no key in it to leak.</li>
+        <li><strong>Either half can change alone.</strong> If the back office ever moves, one line changes here: the address of the form, in <a href={file('src/lib/site.ts')} translate="no">src/lib/site.ts</a>.</li>
+      </ul>
+    </section>
+
+    <section class="spec" id="build" aria-labelledby="build-h">
+      <p class="spec__n" aria-hidden="true">SPEC 05</p>
+      <h2 id="build-h">How this half gets built</h2>
+      <FlowChart
+        title="From a change to your screen"
+        steps={[
+          { kind: 'start', icon: '⬆️', title: 'A pull request is merged' },
+          { icon: '📍', title: 'Photos are checked for a location', text: 'the build stops if one has it', code: 'tools/strip-gps.ts' },
+          { icon: '🚀', title: 'Astro builds every page', text: 'into plain HTML', code: 'astro build' },
+          { icon: '🌐', title: `The ${languages - 1} translated sites are written`, text: 'from translations already in the repository', code: 'tools/i18n.ts' },
+          { icon: '🤖', title: 'Text copies for AI readers', text: 'llms.txt, a Markdown copy of each page and the sitemap', code: 'tools/llms.ts' },
+          { icon: '⏱️', title: 'Every page is weighed', text: 'against a performance budget', code: 'tools/perf-budget.ts' },
+          {
+            kind: 'decision',
+            title: 'Did it all build?',
+            branches: [
+              { label: 'Yes', steps: [{ kind: 'end', title: 'Live on GitHub Pages' }] },
+              { label: 'No', steps: [{ kind: 'warn', title: 'Nothing changes', text: 'the last good site stays up' }] },
+            ],
+          },
+        ]}
+      />
+      <p>
+        It's a <strong>static site</strong>. Every page is a plain file made ahead of time, so there's no server of mine to patch and no
+        database to break into. The page weight only gives a warning. A broken build or a photo with a location stops the deploy.
+      </p>
+      <p>
+        Claude writes the translations ahead of time, and they're saved in the repository. Nothing is sent to a translation service when you
+        visit. Blog posts stay in English, and recommendations stay in the words of the people who wrote them.
+      </p>
+    </section>
+
+    <section class="spec" id="stack" aria-labelledby="stack-h">
+      <p class="spec__n" aria-hidden="true">SPEC 06</p>
+      <h2 id="stack-h">Stack, and why</h2>
+      <FlowChart
+        title="What's under the hood"
+        across
+        steps={[
+          { icon: '📝', title: 'Content', text: 'Markdown and JSON files' },
+          { icon: '🧩', title: 'Astro components', text: 'with TypeScript' },
+          { icon: '⚙️', title: 'GitHub Actions', text: 'checks and builds' },
+          { kind: 'end', icon: '📄', title: 'Plain HTML, CSS and a little JavaScript' },
+        ]}
+      />
+      <dl class="specs__why">
+        <dt>Astro</dt>
+        <dd>
+          The header, footer and Settings are written once, and every page uses them. A folder of Markdown files becomes the blog. It's the same
+          stack as <a href={COMPANY.blog}>my personal site</a>, so what I learn on one carries over to the other.
+        </dd>
+        <dt>TypeScript</dt>
+        <dd>
+          Claude does a lot of the grunt work here, so the stack should catch Claude's mistakes before you do. Every pull request is type
+          checked before I look at it.
+        </dd>
+        <dt>GitHub Pages and GitHub Actions</dt>
+        <dd>The code, the history and the hosting are in one place, and every change has a pull request that says why it was made.</dd>
+        <dt>No framework in the browser</dt>
+        <dd>
+          Each part ships its own small script. The minigames download only when you open them.
+        </dd>
+      </dl>
+      <p>
+        The longer version, with the options I turned down, is in <a href={file('docs/ARCHITECTURE.md')}>the architecture notes</a>.
+      </p>
+    </section>
+
+    <section class="spec" id="your-browser" aria-labelledby="your-browser-h">
+      <p class="spec__n" aria-hidden="true">SPEC 07</p>
+      <h2 id="your-browser-h">What stays in your browser</h2>
+      <FlowChart
+        title="Where your settings go"
+        across
+        steps={[
+          { kind: 'start', icon: '🎮', title: 'You change a setting or play' },
+          { kind: 'store', icon: '💾', title: "Your browser's storage", text: 'language, text size, sound and best score' },
+          { kind: 'store', icon: '📴', title: 'Copies of pages you visited', text: 'so the site opens offline' },
+          { kind: 'end', icon: '🔒', title: 'It stays there', text: 'never a cookie, never sent anywhere' },
+        ]}
+      />
+      <p>
+        There are no analytics and no ads. GitHub hosts the pages, so it sees your IP address when it sends you one. Squarespace has its own
+        privacy policy for the contact form and invoices. The full list is on the <a href={url('privacy/')}>Privacy</a> page.
+      </p>
+    </section>
+
+    <section class="spec" id="workflow" aria-labelledby="workflow-h">
+      <p class="spec__n" aria-hidden="true">SPEC 08</p>
+      <h2 id="workflow-h">How the work gets done</h2>
+      <FlowChart
+        title="From an idea to the site"
+        steps={[
+          { kind: 'start', icon: '💡', title: 'I decide what to build' },
+          { icon: '🤖', title: 'Claude does the grunt work', text: 'under my rules and my architecture' },
+          { icon: '🧪', title: 'GitHub runs the checks', text: 'types, build, secrets, photo locations and locked build tools' },
+          {
+            kind: 'decision',
+            title: 'Do I like it?',
+            branches: [
+              { label: 'Yes', steps: [{ kind: 'end', title: 'I merge it' }] },
+              { label: 'No', steps: [{ kind: 'warn', title: 'Back to work', text: 'with my notes' }] },
+            ],
+          },
+        ]}
+      />
+      <p>
+        AI is the tool, not the creator. The rules Claude follows are public in <a href={file('CLAUDE.md')} translate="no">CLAUDE.md</a>, and{' '}
+        <a href={file('AI-DISCLOSURE.md')}>the AI disclosure</a> says which parts it wrote, this page's first draft included.
+      </p>
+      <p>
+        Open source doesn't mean open door. If someone else suggests a change, I talk with them first, and nobody runs their code until I've
+        reviewed it.
+      </p>
+    </section>
+  </div>
+</Base>
+
+<style>
+  /* Laid out like deovandski.com's Tech Specs, on this site's colours (site.css). */
+  .specs {
+    --spec-grid: color-mix(in srgb, var(--accent) 7%, transparent);
+    --fc-line: var(--accent);
+    --fc-node: var(--paper);
+    --fc-ink: var(--ink);
+    --fc-muted: var(--ink-soft);
+    --fc-accent: var(--band);
+    --fc-decision: color-mix(in srgb, var(--accent) 26%, var(--paper));
+    --fc-warn: #ffb454;
+    max-width: 68rem;
+    margin: 0 auto;
+    padding-top: 32px;
+  }
+  .specs__head h1 { margin: 0 0 .5rem; font-size: calc(44px * var(--scale)); }
+  .specs__kicker, .spec__n {
+    margin: 0;
+    font-family: ui-monospace, "Cascadia Mono", Consolas, monospace;
+    font-size: calc(13px * var(--scale));
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    color: var(--band);
+  }
+  /* Letter spacing pulls Arabic letters apart (they join) and breaks the line over Hindi and Thai words. */
+  :global(html:is([lang|='ar'], [lang|='hi'], [lang|='th'])) .specs__kicker { letter-spacing: normal; }
+  .specs__lede { font-size: calc(19px * var(--scale)); }
+  .specs__head p { max-width: 48rem; }
+  .specs__stats {
+    list-style: none;
+    margin: 1.4rem 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(9.5rem, 1fr));
+    gap: .6rem;
+  }
+  .specs__stats li {
+    display: flex;
+    flex-direction: column;
+    gap: .25rem;
+    padding: .7rem .9rem;
+    border: 1px solid var(--rule);
+    border-top: 3px solid var(--band);
+    border-radius: 6px;
+    background: var(--paper-2);
+  }
+  .specs__stats b { font-family: var(--display); font-size: calc(30px * var(--scale)); line-height: 1; color: var(--accent); }
+  .specs__stats span { font-size: calc(14px * var(--scale)); color: var(--ink-soft); }
+  .specs__toc { padding: .9rem 1.1rem; border: 1px dashed var(--rule); border-radius: 6px; }
+  .specs__toc h2 { margin: 0 0 .4rem; font-size: calc(17px * var(--scale)); }
+  .specs__toc ol { margin: 0; padding-inline-start: 1.6rem; columns: 2 16rem; column-gap: 2rem; }
+  .specs__toc li { margin: .15rem 0; }
+
+  /* Each spec sits on squared paper. */
+  .spec {
+    margin-top: 2.2rem;
+    padding: 1.3rem clamp(.9rem, 3vw, 1.8rem) .6rem;
+    border: 1px solid var(--rule);
+    border-radius: var(--radius);
+    background-color: var(--paper-2);
+    background-image: linear-gradient(var(--spec-grid) 1px, transparent 1px), linear-gradient(90deg, var(--spec-grid) 1px, transparent 1px);
+    background-size: 24px 24px;
+    scroll-margin-top: 1rem;
+  }
+  .spec h2 { margin: .1rem 0 .6rem; }
+  .spec p, .spec li, .specs__why dd { max-width: 52rem; }
+  .spec li { margin: .3rem 0; }
+  .specs__why { margin: 1rem 0; }
+  .specs__why dt { font-weight: 700; margin-top: .9rem; color: var(--accent); }
+  .specs__why dd { margin: .2rem 0 0; }
+  .specs__table { overflow-x: auto; margin: 1rem 0; }
+  .specs__table table { border-collapse: collapse; width: 100%; max-width: 52rem; background: var(--paper); }
+  .specs__table :is(th, td) { padding: .45rem .8rem; border: 1px solid var(--rule); text-align: start; }
+  .specs__table th { color: var(--accent); }
+</style>

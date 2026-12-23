@@ -1,0 +1,170 @@
+{
+ "03e5b8a67264": {
+  "en": "<strong>It isn’t exact to the millisecond.</strong> The same documentation says that the timer follows the system clock, which moves in steps of about 15 milliseconds on older versions of Windows. For sound or fast games, you need another kind of timer.",
+  "t": "<strong>Ini tidak tepat sampai milidetik.</strong> Dokumentasi yang sama mengatakan bahwa pengatur waktunya mengikuti jam sistem, yang bergerak dalam langkah sekitar 15 milidetik di versi Windows yang lebih lama. Untuk suara atau gim cepat, Anda butuh jenis pengatur waktu yang lain."
+ },
+ "08bc54d54441": {
+  "en": "One such app is hard to notice. A laptop runs many programs at once, and a processor saves the most power when it is left alone for a while. This article shows how to replace the fixed timer with one that knows when the next change is due.",
+  "t": "Satu aplikasi seperti itu sulit disadari. Laptop menjalankan banyak program sekaligus, dan prosesor paling menghemat daya ketika dibiarkan sendiri sebentar. Artikel ini menunjukkan cara mengganti pengatur waktu tetap dengan yang tahu kapan perubahan berikutnya tiba."
+ },
+ "103694fee7d0": {
+  "en": "Your app shows the time in a corner of the screen. It has nothing else to do. Still, it wakes up twenty times a second, all day long, looks at the clock, finds that it is still 9:41, and goes back to sleep.",
+  "t": "Aplikasi Anda menampilkan waktu di sudut layar. Tidak ada hal lain yang harus dilakukannya. Tetap saja, ia bangun dua puluh kali per detik, sepanjang hari, melihat jam, mendapati bahwa masih pukul 9:41, lalu tidur lagi."
+ },
+ "172a30957c00": {
+  "en": "when the clock or the time zone was changed.",
+  "t": "ketika jam atau zona waktunya diubah."
+ },
+ "27a6db8fbb39": {
+  "en": "<strong>Option B: A slower timer.</strong> Check once a second. This is twenty times better, and it brings a new problem: the minute now changes up to a second late.",
+  "t": "<strong>Opsi B: Pengatur waktu yang lebih lambat.</strong> Periksa sekali per detik. Ini dua puluh kali lebih baik, dan membawa masalah baru: menitnya sekarang berubah terlambat sampai satu detik."
+ },
+ "30ebf30e78bf": {
+  "en": "Option C fits anything that knows its own future: clocks, slow animations, reminders, retries and data that expires.",
+  "t": "Opsi C cocok untuk apa pun yang tahu masa depannya sendiri: jam, animasi lambat, pengingat, percobaan ulang, dan data yang kedaluwarsa."
+ },
+ "36258ac853d0": {
+  "en": "The examples need the .NET 10 SDK. Each one is a single file that you start with <code>dotnet run</code>.",
+  "t": "Contoh-contohnya butuh .NET 10 SDK. Masing-masing adalah satu file yang Anda jalankan dengan <code>dotnet run</code>."
+ },
+ "365531f187f3": {
+  "en": "The last line is worth a thought. One part that wants every second sets the pace for the whole app. If the seconds on your clock aren’t important, leaving them out saves 59 of 60 wake-ups.",
+  "t": "Baris terakhir layak dipikirkan. Satu bagian yang menginginkan setiap detik menentukan laju seluruh aplikasi. Jika detik di jam Anda tidak penting, menghilangkannya menghemat 59 dari 60 kali bangun."
+ },
+ "39c73b0c216f": {
+  "en": "<strong>Option A: A fast timer.</strong> Check every 50 milliseconds and act when something changed. It is the easiest code to write, and it can’t miss anything. For a game that draws a new picture every time, it is right.",
+  "t": "<strong>Opsi A: Pengatur waktu yang cepat.</strong> Periksa setiap 50 milidetik dan bertindak ketika ada yang berubah. Ini kode yang paling mudah ditulis, dan tidak mungkin melewatkan apa pun. Untuk gim yang menggambar gambar baru setiap kali, ini tepat."
+ },
+ "4ef0c31ff35d": {
+  "en": "“Check often” feels safe, and that is why it is everywhere. “When is this next due?” is a better question, because it makes you say what your app is waiting for. Once you know that, most of the work disappears.",
+  "t": "“Periksa sesering mungkin” terasa aman, dan itulah sebabnya ia ada di mana-mana. “Kapan giliran berikutnya?” adalah pertanyaan yang lebih baik, karena memaksa Anda mengatakan apa yang ditunggu aplikasi Anda. Begitu Anda tahu itu, sebagian besar pekerjaannya lenyap."
+ },
+ "4fe3cd30ff8c": {
+  "en": "That app adds one more idea. Time only counts while its clock runs, so an animation that was paused continues where it stopped, and doesn’t jump ahead.",
+  "t": "Aplikasi itu menambahkan satu gagasan lagi. Waktu hanya dihitung selama jamnya berjalan, jadi animasi yang dijeda berlanjut dari tempat berhentinya, dan tidak melompat ke depan."
+ },
+ "5618ce2d707b": {
+  "en": "Write the number of wake-ups to <a href=\"../log-performance-once-a-minute/\">a performance log</a> and look at it after a week.",
+  "t": "Tulis jumlah bangunnya ke <a href=\"../log-performance-once-a-minute/\">log performa</a> dan lihat setelah seminggu."
+ },
+ "673fbee2f90d": {
+  "en": "Step 4: Wake it when the world changes",
+  "t": "Langkah 4: Bangunkan ketika dunia berubah"
+ },
+ "686d2d13163c": {
+  "en": "If you have software that is busy doing nothing, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you find out what it is waiting for.",
+  "t": "Jika Anda punya perangkat lunak yang sibuk tidak melakukan apa-apa, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> bisa membantu Anda mencari tahu apa yang ditunggunya."
+ },
+ "688962f3e951": {
+  "en": "Use .NET’s <code>TimeProvider</code> instead of <code>DateTimeOffset.Now</code>, so that your tests can move the clock. <a href=\"../test-a-device-app-without-the-device/\">Test a device app without the device</a> shows how.",
+  "t": "Pakai <code>TimeProvider</code> milik .NET alih-alih <code>DateTimeOffset.Now</code>, supaya pengujian Anda bisa memindahkan jamnya. <a href=\"../test-a-device-app-without-the-device/\">Menguji aplikasi perangkat tanpa perangkatnya</a> menunjukkan caranya."
+ },
+ "6cfd56b6655b": {
+  "en": "Save this as <code>due.cs</code>. The work is a function that returns how long to wait. <code>null</code> means that nothing will change until somebody calls <code>Wake()</code>.",
+  "t": "Simpan ini sebagai <code>due.cs</code>. Pekerjaannya adalah fungsi yang mengembalikan berapa lama harus menunggu. <code>null</code> berarti tidak akan ada yang berubah sampai seseorang memanggil <code>Wake()</code>."
+ },
+ "6d3ce1ef0550": {
+  "en": "<strong>Waking up a moment too early.</strong> If the timer fires at 9:41:59.99, the app shows 9:41 again. The extra 20 milliseconds in <code>NextMinute</code> push it safely over the line.",
+  "t": "<strong>Bangun sesaat terlalu cepat.</strong> Jika pengatur waktunya menyala pada 9:41:59.99, aplikasi menampilkan 9:41 lagi. Tambahan 20 milidetik di <code>NextMinute</code> mendorongnya melewati garis dengan aman."
+ },
+ "746147a18cba": {
+  "en": "Step 2: Let the work say when it is next needed",
+  "t": "Langkah 2: Biarkan pekerjaannya mengatakan kapan ia dibutuhkan lagi"
+ },
+ "7bae1c912f36": {
+  "en": "The app’s own log on my Framework Laptop 16 shows the same idea at work. With falling snow at 8 steps a second, its clock woke up 480 times a minute, which is exactly 8 a second. With the lid closed and the LEDs off, it didn’t wake up at all.",
+  "t": "Log aplikasi itu sendiri di Framework Laptop 16 saya menunjukkan gagasan yang sama saat bekerja. Dengan salju turun pada 8 langkah per detik, jamnya bangun 480 kali per menit, yaitu persis 8 per detik. Dengan penutup laptop tertutup dan LED mati, ia tidak bangun sama sekali."
+ },
+ "7bd4fcc3c47e": {
+  "en": "An app rarely shows only one thing. Give each part its own answer, and sleep until the earliest of them. This program jumps through one hour without waiting for it, so you can check the plan before you build it. Save it as <code>simulate.cs</code>:",
+  "t": "Aplikasi jarang menampilkan hanya satu hal. Beri setiap bagian jawabannya sendiri, dan tidurlah sampai yang paling awal. Program ini melompati satu jam tanpa menunggunya, jadi Anda bisa memeriksa rencananya sebelum membangunnya. Simpan sebagai <code>simulate.cs</code>:"
+ },
+ "7f1b4abdb553": {
+  "en": "Ask when the next change is due, and sleep until then.",
+  "t": "Tanyakan kapan perubahan berikutnya tiba, dan tidurlah sampai saat itu."
+ },
+ "8169aaab83a7": {
+  "en": "Three useful wake-ups, and 2,398 that found nothing to do.",
+  "t": "Tiga kali bangun yang berguna, dan 2.398 kali yang tidak menemukan pekerjaan."
+ },
+ "8923ae33ceb7": {
+  "en": "Step 3: Combine several things",
+  "t": "Langkah 3: Gabungkan beberapa hal"
+ },
+ "8ccade719391": {
+  "en": "When an Idle App Never Rests: Building a Clock That Waits · Blog",
+  "t": "Saat Aplikasi yang Menganggur Tak Pernah Istirahat: Membangun Jam yang Menunggu · Blog"
+ },
+ "8f922abbf227": {
+  "en": "<strong>It doesn’t help when you really poll.</strong> If you wait for a file, a device or a message, use the event that the system offers for it. Only ask again and again when there is none.",
+  "t": "<strong>Ini tidak membantu ketika Anda memang harus bertanya terus-menerus.</strong> Jika Anda menunggu file, perangkat, atau pesan, pakai peristiwa yang disediakan sistem untuk itu. Bertanyalah berulang-ulang hanya ketika tidak ada."
+ },
+ "95ed3c3f7465": {
+  "en": "when the window becomes visible again;",
+  "t": "ketika jendelanya terlihat lagi;"
+ },
+ "ad39052b9a7d": {
+  "en": "<a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager\">Deo’s LED Matrix Manager</a>, a tray app that Claude wrote under my architecture, made this change in <a href=\"../push-ai-written-code-to-be-fast/\">its performance pass</a>. It also changed the worker that talks to each LED panel. It used to wake up every second to look for work, and now it sleeps until something is sent, or until the next sign of life that the panel needs. In a comparison with simulated panels, showing a clock went from 6,479 thread wake-ups a minute to 29.",
+  "t": "<a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager\">Deo’s LED Matrix Manager</a>, aplikasi baki sistem yang ditulis Claude di bawah arsitektur saya, melakukan perubahan ini dalam <a href=\"../push-ai-written-code-to-be-fast/\">tinjauan performanya</a>. Ia juga mengubah worker yang berbicara dengan setiap panel LED. Dulu worker itu bangun setiap detik untuk mencari pekerjaan, dan sekarang ia tidur sampai ada yang dikirim, atau sampai tanda kehidupan berikutnya yang dibutuhkan panel. Dalam perbandingan dengan panel simulasi, menampilkan jam turun dari 6.479 kali bangunnya utas per menit menjadi 29."
+ },
+ "add5d030d9d4": {
+  "en": "Search your code for repeating timers, and add a comment to each one that stays, with the reason.",
+  "t": "Cari pengatur waktu berulang di kode Anda, dan tambahkan komentar berisi alasannya pada setiap yang dipertahankan."
+ },
+ "b17872117d20": {
+  "en": "when the computer comes back from sleep;",
+  "t": "ketika komputer kembali dari tidur;"
+ },
+ "b52048e37aad": {
+  "en": "A fixed timer hides a mistake that this version doesn’t forgive: if something changes and nobody calls <code>Wake()</code>, the screen stays old. Call it in these places:",
+  "t": "Pengatur waktu tetap menyembunyikan kesalahan yang tidak dimaafkan versi ini: jika ada yang berubah dan tidak ada yang memanggil <code>Wake()</code>, layarnya tetap lama. Panggil di tempat-tempat ini:"
+ },
+ "b61ed2cbeeaf": {
+  "en": "<strong>Option C: Sleep until it is due.</strong> Every time the app wakes up, it does its work, works out when the next change comes, and sets the timer for that moment. If nothing will change, it doesn’t set one.",
+  "t": "<strong>Opsi C: Tidur sampai waktunya.</strong> Setiap kali aplikasi bangun, ia mengerjakan tugasnya, menghitung kapan perubahan berikutnya datang, dan mengatur pengatur waktunya untuk saat itu. Jika tidak ada yang akan berubah, ia tidak mengaturnya."
+ },
+ "b934de4c1b85": {
+  "en": "<strong>A wait of zero.</strong> A wrong calculation can ask for zero milliseconds, again and again, and use a whole processor core. <code>Shortest</code> puts a floor under it.",
+  "t": "<strong>Menunggu selama nol.</strong> Hitungan yang salah bisa meminta nol milidetik, berulang-ulang, dan memakai satu inti prosesor penuh. <code>Shortest</code> memberi batas bawah."
+ },
+ "bdd5f532c568": {
+  "en": "There is one gain that you get for free. Microsoft’s documentation <a href=\"https://learn.microsoft.com/dotnet/api/system.threading.timer\">warns</a> that a repeating timer can call your code twice at the same time when the work takes longer than the interval. A timer that is set again after the work can’t get ahead of itself.",
+  "t": "Ada satu keuntungan yang Anda dapat cuma-cuma. Dokumentasi Microsoft <a href=\"https://learn.microsoft.com/dotnet/api/system.threading.timer\">memperingatkan</a> bahwa pengatur waktu berulang bisa memanggil kode Anda dua kali pada saat yang sama ketika pekerjaannya lebih lama daripada jedanya. Pengatur waktu yang diatur lagi setelah pekerjaannya tidak bisa mendahului dirinya sendiri."
+ },
+ "c0b5438d23d1": {
+  "en": "This is the usual version, with a counter added. Save it as <code>fixed.cs</code>:",
+  "t": "Ini versi yang lazim, dengan tambahan penghitung. Simpan sebagai <code>fixed.cs</code>:"
+ },
+ "c1761aae1048": {
+  "en": "<strong>Skipping when busy.</strong> With a fixed timer, it is common to skip a turn if the last one is still running. Here a skipped turn is the last turn. <code>Run()</code> waits for the lock instead.",
+  "t": "<strong>Melewatkan giliran saat sibuk.</strong> Dengan pengatur waktu tetap, lazim untuk melewatkan satu giliran jika yang terakhir masih berjalan. Di sini giliran yang dilewatkan adalah giliran terakhir. <code>Run()</code> memilih menunggu kuncinya."
+ },
+ "cb59a90669cb": {
+  "en": "<strong>An error that stops the clock.</strong> A fixed timer simply comes back. This one is only set again at the end of the work, so an error would silence it for good. The <code>catch</code> keeps a next attempt.",
+  "t": "<strong>Galat yang menghentikan jamnya.</strong> Pengatur waktu tetap akan datang lagi begitu saja. Yang ini hanya diatur lagi di akhir pekerjaan, jadi sebuah galat akan membungkamnya selamanya. <code>catch</code> mempertahankan percobaan berikutnya."
+ },
+ "d5b4111b1c19": {
+  "en": "<strong>It wasn’t measured on a battery.</strong> The programs in this article ran on Linux, and they count wake-ups. The laptop’s log counts them too, and it was only added after the change. How much time a laptop gains depends on everything else that runs on it.",
+  "t": "<strong>Ini tidak diukur pada baterai.</strong> Program di artikel ini berjalan di Linux, dan menghitung jumlah bangun. Log laptopnya juga menghitung itu, dan baru ditambahkan setelah perubahannya. Berapa banyak waktu yang didapat laptop tergantung pada semua hal lain yang berjalan di sana."
+ },
+ "d9b6118b9296": {
+  "en": "The picture is the same, and the minute changes at the same moment. The app was awake three times.",
+  "t": "Gambarnya sama, dan menitnya berubah pada saat yang sama. Aplikasinya terjaga tiga kali."
+ },
+ "de001ce88c28": {
+  "en": "after a setting or the content changed;",
+  "t": "setelah pengaturan atau isinya berubah;"
+ },
+ "ecccd423741c": {
+  "en": "This list is short, and it is the real work of the change. Ask your AI assistant for it: “List every event that can change what we show, and where we wake the clock for it.”",
+  "t": "Daftar ini pendek, dan inilah pekerjaan sebenarnya dari perubahan ini. Minta kepada asisten AI Anda: “Daftarkan setiap peristiwa yang bisa mengubah apa yang kita tampilkan, dan di mana kita membangunkan jamnya untuk itu.”"
+ },
+ "fa24ba7c402c": {
+  "en": "Step 1: Count what you have",
+  "t": "Langkah 1: Hitung apa yang Anda punya"
+ },
+ "fbf9b15fb424": {
+  "en": "Four traps",
+  "t": "Empat jebakan"
+ }
+}

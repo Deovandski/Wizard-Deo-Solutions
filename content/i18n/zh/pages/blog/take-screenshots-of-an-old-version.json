@@ -1,0 +1,130 @@
+{
+ "1407894a9d20": {
+  "en": "<strong>Option A: Check out the old commit.</strong> <code>git checkout v0.1</code> turns your folder back in time. Git refuses when that would overwrite your changes, so you put them away first, and have to remember to bring them back.",
+  "t": "<strong>方案 A：检出旧提交。</strong><code>git checkout v0.1</code> 会让你的文件夹回到过去。如果这会覆盖你的改动，Git 会拒绝，所以你得先把它们收起来，还要记得再拿回来。"
+ },
+ "36e97dca668b": {
+  "en": "I needed this for <a href=\"https://deovandski.github.io/Sinoi-the-fisherman/history.html\">the history page</a> of my fishing game. These are its home screens in version 0.1 and version 0.4. The left one was taken from the old code, when the game had already moved on to a later version.",
+  "t": "我为自己钓鱼游戏的<a href=\"https://deovandski.github.io/Sinoi-the-fisherman/history.html\">历史页面</a>需要用到它。这是它在 0.1 版和 0.4 版时的主屏幕。左边那张是从旧代码拍的，当时游戏早已走到了更新的版本。"
+ },
+ "4400559e3e6f": {
+  "en": "It isn’t lost. Every version is in Git, and a program that ran then can usually run again. This article shows how to photograph an old version without touching the work you have open.",
+  "t": "它并没有丢。每个版本都在 Git 里，当时能运行的程序，通常现在也能再运行。本文介绍如何给旧版本拍照，而不碰你手头打开的工作。"
+ },
+ "46451147d50f": {
+  "en": "<strong>It isn’t proof.</strong> You made these pictures afterwards. On a public page, say so if it matters to the reader.",
+  "t": "<strong>它不是证据。</strong>这些图片是你事后做的。在公开页面上，如果这对读者有意义，就说明一下。"
+ },
+ "5558c8520f06": {
+  "en": "<strong>Option C: A second folder on the same repository.</strong> Git calls it a <a href=\"https://git-scm.com/docs/git-worktree\">worktree</a>. It has the files of one commit, it shares the history with your normal folder, and it doesn’t notice your open changes.",
+  "t": "<strong>方案 C：同一个仓库的第二个文件夹。</strong>Git 把它叫作 <a href=\"https://git-scm.com/docs/git-worktree\">worktree</a>。它装着某一个提交的文件，与你平时的文件夹共享历史，也不会注意到你未提交的改动。"
+ },
+ "6a10918e5d57": {
+  "en": "<strong>It uses a small web server.</strong> Opening the file directly would break pages that load their styles from <code>/css</code>. The server picks a free port, so it doesn’t collide with the one you have running.",
+  "t": "<strong>它使用一个小型 Web 服务器。</strong>直接打开文件，会弄坏那些从 <code>/css</code> 加载样式的页面。服务器会挑一个空闲端口，所以不会和你正在运行的那个冲突。"
+ },
+ "77e6de28a697": {
+  "en": "Write the commit into your list of versions, so that anybody can take the same picture again. <a href=\"../build-a-history-page-from-git/\">Building a history page from Git</a> shows such a list.",
+  "t": "把提交写进你的版本列表，这样任何人都能再拍出同样的图片。<a href=\"../build-a-history-page-from-git/\">用 Git 制作历史页面</a>里就有这样一份列表。"
+ },
+ "78d7e884721c": {
+  "en": "Why it is built this way",
+  "t": "为什么要这样做"
+ },
+ "7efcc4d5f1a4": {
+  "en": "For my game, the pictures also needed test data. A screen with an empty journal shows nothing. So each version has its own small script that makes up a saved game and opens the screens, written for the code of that day. A script written for today’s code would fail, because the names have changed since.",
+  "t": "对我的游戏来说，图片还需要测试数据。空空的日志画面什么也说明不了。所以每个版本都有自己的小脚本，它编造一份存档并打开各个画面，是针对当时的代码写的。针对今天的代码写的脚本会失败，因为名称后来都变了。"
+ },
+ "810de6c3c319": {
+  "en": "<strong>It can’t bring back a server.</strong> A page that gets its data from a service shows today’s data, or an error. Use sample data.",
+  "t": "<strong>它没法让服务器回到过去。</strong>从某个服务获取数据的页面，会显示今天的数据，或者一个错误。请使用示例数据。"
+ },
+ "8baed376e4dc": {
+  "en": "Save it as <code>old_shots.py</code>, and list the pages that you want in <code>PAGES</code>.",
+  "t": "把它保存为 <code>old_shots.py</code>，并在 <code>PAGES</code> 里列出你想要的页面。"
+ },
+ "8bb28b86ccf0": {
+  "en": "Both pictures show their own version. The open change is in neither of them, and it is still there afterwards. The second folder is gone.",
+  "t": "两张图片都显示了各自的版本。未提交的改动不在其中任何一张里，而且之后仍然还在。第二个文件夹已经不见了。"
+ },
+ "9053d3840308": {
+  "en": "<strong>The cleanup is in <code>finally</code>.</strong> The folder is removed even when a page is missing or Chrome fails. A forgotten worktree isn’t dangerous, but Git remembers it. <code>git worktree prune</code> clears the list.",
+  "t": "<strong>清理工作放在 <code>finally</code> 里。</strong>即使缺了某个页面或 Chrome 出错，文件夹也会被删除。被遗忘的 worktree 并不危险，但 Git 会记着它。<code>git worktree prune</code> 可以清理那份列表。"
+ },
+ "94ced296b12e": {
+  "en": "The test site has two versions, and a change that isn’t committed yet. Run the script from inside your repository:",
+  "t": "测试网站有两个版本，还有一处尚未提交的改动。在你的仓库里运行脚本："
+ },
+ "9c242208aeed": {
+  "en": "If you have years of work and nothing to show for it, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you bring the old versions back long enough for a picture.",
+  "t": "如果你有多年的成果却拿不出东西来展示，<a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> 可以帮你把旧版本带回来，久到足够拍一张照片。"
+ },
+ "a99c0d94da6e": {
+  "en": "When You Forgot to Take Screenshots: Photographing an Old Version from Git · Blog",
+  "t": "当你忘了截图时：从 Git 里拍下旧版本 · 博客"
+ },
+ "ad2b1ae22019": {
+  "en": "On Windows and macOS, <code>chrome</code> usually isn’t a command. Put the full path to the program in <code>CHROME</code> instead.",
+  "t": "在 Windows 和 macOS 上，<code>chrome</code> 通常不是一个命令。请在 <code>CHROME</code> 里填入程序的完整路径。"
+ },
+ "b6940e9709f7": {
+  "en": "This is where old versions fight back. They may want an older Node, or a package that is no longer published. Try the version you need most, and give it a time limit. Only build old code that you trust, because installing packages runs other people’s scripts.",
+  "t": "旧版本就是在这里反抗的。它们可能需要更旧的 Node，或者一个已经不再发布的包。先试你最需要的版本，并给它设一个时间上限。只构建你信任的旧代码，因为安装包会运行别人的脚本。"
+ },
+ "c08e1b23e4a7": {
+  "en": "Photograph the version before your change and the version after it, and put both in the pull request.",
+  "t": "拍下改动之前的版本和之后的版本，把两张都放进拉取请求。"
+ },
+ "c2797718bd57": {
+  "en": "When the project needs a build",
+  "t": "当项目需要构建时"
+ },
+ "c2aaad0e4e13": {
+  "en": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Capture-GodotScreens\">Capture-GodotScreens</a> does the same for games made with Godot, and can put a banner on each picture.",
+  "t": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Capture-GodotScreens\">Capture-GodotScreens</a> 为用 Godot 做的游戏做同样的事，还能在每张图片上加横幅。"
+ },
+ "cfc47d58742a": {
+  "en": "<strong>It stops when a page doesn’t exist.</strong> Without that check, you would get a neat picture of “File not found” and maybe publish it.",
+  "t": "<strong>页面不存在时它会停下。</strong>没有这个检查，你会得到一张整洁的“File not found”图片，说不定还会把它发布出去。"
+ },
+ "db4ecd6848ae": {
+  "en": "Take pictures at phone size too, by adding a second window size.",
+  "t": "再加一个窗口尺寸，把手机尺寸的图片也拍下来。"
+ },
+ "e0033cbdd2c8": {
+  "en": "The code is still there, so the pictures are too.",
+  "t": "代码还在，所以图片也还在。"
+ },
+ "e0a3379fddaa": {
+  "en": "Two phone screens side by side. The first is a plain dark menu titled Sinoi the Fisherman with buttons such as Fish test and Export save. The second has pixel art of a sunset, a logo and a man fishing from a boat",
+  "t": "并排的两个手机屏幕。第一个是朴素的深色菜单，标题为 Sinoi the Fisherman，带有 Fish test 和 Export save 等按钮。第二个是像素画，有日落、徽标和一个在船上钓鱼的人"
+ },
+ "e5d5fcda10a1": {
+  "en": "Many sites have to be built first. Add the build after the worktree is made, and photograph its output folder instead:",
+  "t": "许多网站要先构建。在建好 worktree 之后加上构建步骤，并改为拍摄它的输出文件夹："
+ },
+ "e6cdf841caa7": {
+  "en": "The best time to take a screenshot is the day you finish a version. The second best is any day after that, as long as the code still runs. Do it soon, because it gets harder every year.",
+  "t": "截图的最佳时机，是完成一个版本的那天。其次是那之后的任何一天，只要代码还能运行。趁早去做，因为一年比一年难。"
+ },
+ "e9af720d40ad": {
+  "en": "<strong>Option B: Clone the repository again.</strong> It is safe and simple. For a big project with a long history, it is also slow, and you do it for every version.",
+  "t": "<strong>方案 B：再克隆一次仓库。</strong>它安全又简单。但对历史很长的大项目来说也很慢，而且每个版本都要来一次。"
+ },
+ "eb79bd944684": {
+  "en": "<strong>It shows today’s browser.</strong> The page may have looked slightly different in the browser of that time.",
+  "t": "<strong>它显示的是今天的浏览器。</strong>在当时的浏览器里，页面可能看起来略有不同。"
+ },
+ "f17c3a299161": {
+  "en": "<strong><code>--detach</code> keeps your branches clean.</strong> The worktree looks at a commit, not at a branch, so nothing you do there can move one.",
+  "t": "<strong><code>--detach</code> 让你的分支保持干净。</strong>worktree 看的是一个提交，而不是一个分支，所以你在那里做什么都不会移动分支。"
+ },
+ "f99322fbadde": {
+  "en": "You are writing a page about how far the project has come. You have the numbers and the dates. What you don’t have is a picture of the first version, because on the day it was finished, nobody thought of taking one.",
+  "t": "你在写一个页面，讲项目走了多远。你有数字，也有日期。你没有的是第一个版本的图片，因为在它完成的那天，没有人想到要拍一张。"
+ },
+ "fb3b8884f2fd": {
+  "en": "This version photographs a website, because most readers have one. It needs Python, Git and Chrome or Chromium, and nothing to install.",
+  "t": "这个版本拍的是网站，因为大多数读者都有一个。它需要 Python、Git 和 Chrome 或 Chromium，不用安装任何东西。"
+ }
+}

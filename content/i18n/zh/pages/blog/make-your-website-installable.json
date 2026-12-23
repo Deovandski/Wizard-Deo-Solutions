@@ -1,0 +1,170 @@
+{
+ "02974c6f430c": {
+  "en": "Step 1: The worker",
+  "t": "第 1 步：worker"
+ },
+ "0485f9d1618c": {
+  "en": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Add-WebAppInstall\">Add-WebAppInstall</a> is the longer version, with a settings file, shortcuts, several languages, a page that says you are offline, and a dry run.",
+  "t": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Add-WebAppInstall\">Add-WebAppInstall</a> 是加长版，带有设置文件、快捷方式、多种语言、告诉你已离线的页面，以及试运行。"
+ },
+ "20fc0a9f73c1": {
+  "en": "This is the part that most people get wrong, because it looks fine on their own phone. Here is a logo with a frame around it, so that you can see what gets lost:",
+  "t": "这是大多数人弄错的地方，因为在自己的手机上看起来没问题。这里有一个带边框的徽标，好让你看到会丢掉什么："
+ },
+ "2f990df0b6e0": {
+  "en": "If you are thinking about an app for your customers or your team, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you find out whether your website can already be one.",
+  "t": "如果你正考虑为客户或团队做一个应用，<a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> 可以帮你弄清楚，你的网站是不是已经能胜任。"
+ },
+ "375714bc7c6a": {
+  "en": "Run it on the finished site, after every build:",
+  "t": "每次构建之后，在成品网站上运行它："
+ },
+ "47795d65b0b4": {
+  "en": "For Chrome, the <a href=\"https://web.dev/articles/install-criteria\">list</a> is short: a secure address, a name, a start page, a way to display it, and icons of 192 and 512 pixels. Chrome <a href=\"https://developer.chrome.com/blog/update-install-criteria\">no longer needs a worker</a> to install a site from its menu. You still want one, because without it your app shows an error page as soon as the signal is gone.",
+  "t": "对 Chrome 来说，<a href=\"https://web.dev/articles/install-criteria\">清单</a>很短：安全的地址、名称、起始页、显示方式，以及 192 和 512 像素的图标。Chrome <a href=\"https://developer.chrome.com/blog/update-install-criteria\">不再需要 worker</a> 就能从菜单安装网站。但你还是需要一个，因为没有它，信号一断，你的应用就会显示错误页面。"
+ },
+ "4ff2d6cefbbc": {
+  "en": "Your customers use your website every day. They open the browser, type two letters, pick the address and wait. In the elevator, they get a dinosaur. Somebody suggests an app, and you think about two stores, two reviews and two codebases for pages that already work.",
+  "t": "你的客户每天都在用你的网站。他们打开浏览器，输入两个字母，选中地址，然后等待。在电梯里，他们看到的是一只恐龙。有人提议做个应用，于是你想到两个商店、两次审核和两套代码，只为了那些本来就能用的页面。"
+ },
+ "53d3f2757bdd": {
+  "en": "When a Bookmark Isn't Enough: Making a Website Installable · Blog",
+  "t": "当书签不够用时：让网站可以安装 · 博客"
+ },
+ "53f1d5014038": {
+  "en": "Save this as <code>worker.js</code>. It decides what the browser does when a page is requested.",
+  "t": "把它保存为 <code>worker.js</code>。它决定页面被请求时浏览器怎么做。"
+ },
+ "5784d808a661": {
+  "en": "What browsers ask for",
+  "t": "浏览器的要求"
+ },
+ "5a13bcad51e9": {
+  "en": "Save this next to it as <code>make_installable.py</code>, and change the names and colors at the top.",
+  "t": "把它保存为 <code>make_installable.py</code>，放在旁边，并修改顶部的名称和颜色。"
+ },
+ "5d4244a337cc": {
+  "en": "<strong>The Apple icon.</strong> iPhones round the corners and don’t like transparency, so it gets a background too.",
+  "t": "<strong>Apple 图标。</strong>iPhone 会把角切圆，而且不喜欢透明，所以它也有背景。"
+ },
+ "6aa75183d1fe": {
+  "en": "<strong>Option C: An installable website.</strong> The browser needs a small file that describes the app, and icons in the right sizes. A second file, the worker, makes it work offline. This is what we build.",
+  "t": "<strong>方案 C：可安装的网站。</strong>浏览器需要一个描述应用的小文件，以及合适尺寸的图标。第二个文件，也就是 worker，让它能离线工作。我们要做的就是这个。"
+ },
+ "73dba94e4c8d": {
+  "en": "Many business apps are a website with an icon. If that is what your customers need, you can build it from the pages that you already have. If they turn out to need more, you will know what, and you haven’t paid for a store app to find out.",
+  "t": "许多商业应用就是一个带图标的网站。如果你的客户需要的就是这个，你可以用现有的页面做出来。如果后来发现他们需要更多，你会知道需要什么，而不必花钱做一个商店应用才弄明白。"
+ },
+ "752181eb392e": {
+  "en": "Do the fourth line yourself before you publish. In Chrome, open the developer tools, go to <strong>Application</strong>, <strong>Service workers</strong>, tick <strong>Offline</strong> and reload.",
+  "t": "发布之前，请自己做一遍第四行。在 Chrome 里打开开发者工具，进入 <strong>Application</strong>、<strong>Service workers</strong>，勾选 <strong>Offline</strong>，然后重新加载。"
+ },
+ "7ac0714cad04": {
+  "en": "Add <code>shortcuts</code> to the manifest, so that a long press on the icon opens your most used page.",
+  "t": "在清单里加上 <code>shortcuts</code>，这样长按图标就能打开你最常用的页面。"
+ },
+ "7feb70272eb5": {
+  "en": "<strong>The plain logo on Android.</strong> The phone may cut every icon into a circle, and your logo loses its edges.",
+  "t": "<strong>Android 上的原始徽标。</strong>手机可能把每个图标都切成圆形，你的徽标就会丢掉边缘。"
+ },
+ "842686f74e31": {
+  "en": "It saves pages as people open them, along with their styles, scripts and fonts. It leaves pictures out, so it doesn’t fill anybody’s phone.",
+  "t": "它会在人们打开页面时保存页面，连同样式、脚本和字体。它不保存图片，所以不会塞满别人的手机。"
+ },
+ "907d2902a0b8": {
+  "en": "The order is the important decision. Many examples answer from the saved copy first, because it is fast. Then your visitors get last week’s prices, and you can’t reach their phones to fix it. This worker asks your server first. It uses the saved copy when there is no signal, or when no answer comes within four seconds.",
+  "t": "顺序是最重要的决定。许多例子先用保存的副本来回应，因为那样快。结果访客看到的是上周的价格，而你没办法跑到他们的手机上去修。这个 worker 先问你的服务器。只有没有信号，或者四秒内没有回应时，它才用保存的副本。"
+ },
+ "956a833bfc60": {
+  "en": "<strong>It doesn’t send notifications.</strong> That needs a server and permission from each person.",
+  "t": "<strong>它不会发送通知。</strong>那需要一台服务器，以及每个人的许可。"
+ },
+ "98b85273bd1a": {
+  "en": "Step 3: Look at the icons",
+  "t": "第 3 步：看看图标"
+ },
+ "9a3f2e7b69ba": {
+  "en": "There is a step in between. A website can be installed from the browser. It gets its own icon and its own window, and it can open without a signal. This article shows how to add that to a finished static site with two short files.",
+  "t": "中间还有一步。网站可以从浏览器安装。它有自己的图标和自己的窗口，没有信号也能打开。本文介绍如何用两个简短的文件，把这些加到做好的静态网站上。"
+ },
+ "a17fdcca6400": {
+  "en": "An icon on the home screen, a window of its own, and pages that open without a signal.",
+  "t": "主屏幕上的图标，自己的窗口，以及没有信号也能打开的页面。"
+ },
+ "a6f2918b7350": {
+  "en": "<strong>It doesn’t put you in a store.</strong> Nobody finds you there, and nobody reviews you either.",
+  "t": "<strong>它不会让你进商店。</strong>没有人会在那里找到你，也没有人会审核你。"
+ },
+ "a7a3a5925f78": {
+  "en": "Publish a new version and check what a returning visitor gets. <a href=\"../rehearse-a-deploy-before-visitors-see-it/\">Rehearsing a deploy</a> does that automatically.",
+  "t": "发布一个新版本，看看回访的访客会得到什么。<a href=\"../rehearse-a-deploy-before-visitors-see-it/\">排练一次部署</a>会自动做这件事。"
+ },
+ "a95b476872a9": {
+  "en": "<strong>Know how to take it back.</strong> A worker stays on people’s devices. To get rid of it, publish a worker that deletes its saved copies and unregisters itself. Deleting the file isn’t a plan.",
+  "t": "<strong>知道怎么撤回。</strong>worker 会留在人们的设备上。要去掉它，就发布一个会删除已保存副本并注销自己的 worker。直接删掉文件不算办法。"
+ },
+ "adaf5e252101": {
+  "en": "<strong>The plain logo</strong>, for browsers and desktops.",
+  "t": "<strong>原始徽标</strong>，用于浏览器和桌面。"
+ },
+ "b49b2aba2da2": {
+  "en": "<strong>Option A: A bookmark on the home screen.</strong> It costs nothing, and any website can do it. You get an icon, and often a blurry one. Nothing works offline.",
+  "t": "<strong>方案 A：主屏幕上的书签。</strong>它不花钱，任何网站都能做。你会得到一个图标，而且常常是模糊的。离线时什么都用不了。"
+ },
+ "bb01a629b3c5": {
+  "en": "Step 2: The rest",
+  "t": "第 2 步：其余部分"
+ },
+ "bc7c14c02b91": {
+  "en": "<strong>The maskable icon.</strong> The logo takes up 72 percent of the width and has a background, so that a circle cuts away only the background.",
+  "t": "<strong>可遮罩图标。</strong>徽标占宽度的 72%，并带有背景，所以圆形只会切掉背景。"
+ },
+ "bcf713095cb2": {
+  "en": "Show an install button on your own page. Mine is a <a href=\"https://github.com/Deovandski/Deovandski/tree/main/src/components/reusable\">part that you can copy</a>.",
+  "t": "在自己的页面上显示安装按钮。我的那个是<a href=\"https://github.com/Deovandski/Deovandski/tree/main/src/components/reusable\">可以复制的部件</a>。"
+ },
+ "c8124fb50630": {
+  "en": "<strong>iPhones have no install button.</strong> People use <strong>Share</strong> and then <strong>Add to Home Screen</strong>, and most don’t know that. A short note on your site helps.",
+  "t": "<strong>iPhone 没有安装按钮。</strong>人们要用<strong>共享</strong>，再选<strong>添加到主屏幕</strong>，而大多数人不知道。在网站上写一句简短的说明会有帮助。"
+ },
+ "cb5035121746": {
+  "en": "<strong>Say what you save.</strong> The worker keeps pages on the visitor’s device. That belongs in your privacy policy, even though nothing is sent to you.",
+  "t": "<strong>说明你保存了什么。</strong>worker 会把页面保存在访客的设备上。即使没有任何东西发送给你，这也应该写进隐私政策。"
+ },
+ "cf1cff0efd49": {
+  "en": "Testing it",
+  "t": "测试"
+ },
+ "d08dfed2e757": {
+  "en": "Four icons of a loaf of bread with a square frame. The first is the plain logo. In the second, a circle cuts off most of the frame. In the third, a smaller logo on a cream background fits inside the circle. The fourth is on a cream square with round corners",
+  "t": "四个带方框的面包图标。第一个是原始徽标。第二个里，圆形切掉了大部分边框。第三个里，奶油色背景上较小的徽标刚好放进圆里。第四个在带圆角的奶油色方块上"
+ },
+ "d30a48cb588d": {
+  "en": "<strong>It wasn’t installed on a phone for this article.</strong> The browser found nothing in the way, and the offline part was tested. Install it on your own phone before you tell your customers.",
+  "t": "<strong>本文没有在手机上安装它。</strong>浏览器没有发现任何障碍，离线部分也测试过。告诉客户之前，请先装到你自己的手机上。"
+ },
+ "dce83d017d5c": {
+  "en": "<strong>Option B: A store app.</strong> You need one if you want to be found in a store, or if you use parts of the phone that a browser can’t reach. For everything else, it is a lot of work for the same pages.",
+  "t": "<strong>方案 B：商店应用。</strong>如果你想在商店里被找到，或者要用浏览器够不到的手机功能，就需要它。除此之外，为了同样的页面，工作量太大。"
+ },
+ "e74242bbfe10": {
+  "en": "<strong>Leave out private pages.</strong> If your site has pages behind a login, don’t let the worker save them. On a shared computer, the next person could open them.",
+  "t": "<strong>别保存私密页面。</strong>如果你的网站有需要登录的页面，不要让 worker 保存它们。在共用的电脑上，下一个人就能打开。"
+ },
+ "ef0e96c4b212": {
+  "en": "You need Python with Pillow (<code>pip install pillow</code>), your finished site in a folder, and a square logo of 512 pixels or more.",
+  "t": "你需要装有 Pillow 的 Python（<code>pip install pillow</code>）、放在文件夹里的成品网站，以及一个 512 像素或更大的正方形徽标。"
+ },
+ "ef20849e1553": {
+  "en": "The test ran in Chromium, against a small bakery site with two pages:",
+  "t": "测试在 Chromium 里进行，对象是一个只有两页的小面包店网站："
+ },
+ "f3db822d159d": {
+  "en": "Before you publish",
+  "t": "发布之前"
+ },
+ "f571840e74dc": {
+  "en": "<strong>Never change the <code>id</code>.</strong> It is how a browser recognizes your app. With a new one, people who have installed it are left with the old app and are offered a second one.",
+  "t": "<strong>绝不要更改 <code>id</code>。</strong>浏览器靠它认出你的应用。换了新的，已经安装的人会留着旧应用，并被提示安装第二个。"
+ }
+}

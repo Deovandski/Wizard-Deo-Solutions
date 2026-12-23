@@ -1,0 +1,170 @@
+{
+ "03e5b8a67264": {
+  "en": "<strong>It isn’t exact to the millisecond.</strong> The same documentation says that the timer follows the system clock, which moves in steps of about 15 milliseconds on older versions of Windows. For sound or fast games, you need another kind of timer.",
+  "t": "<strong>Non è preciso al millisecondo.</strong> La stessa documentazione dice che il timer segue l’orologio di sistema, che nelle versioni più vecchie di Windows si muove a passi di circa 15 millisecondi. Per l’audio o i giochi veloci, ti serve un altro tipo di timer."
+ },
+ "08bc54d54441": {
+  "en": "One such app is hard to notice. A laptop runs many programs at once, and a processor saves the most power when it is left alone for a while. This article shows how to replace the fixed timer with one that knows when the next change is due.",
+  "t": "Una sola app così si nota a fatica. Un portatile esegue molti programmi insieme, e un processore risparmia più energia quando lo si lascia in pace per un po’. Questo articolo mostra come sostituire il timer fisso con uno che sa quando è previsto il prossimo cambiamento."
+ },
+ "103694fee7d0": {
+  "en": "Your app shows the time in a corner of the screen. It has nothing else to do. Still, it wakes up twenty times a second, all day long, looks at the clock, finds that it is still 9:41, and goes back to sleep.",
+  "t": "La tua app mostra l’ora in un angolo dello schermo. Non ha altro da fare. Eppure si sveglia venti volte al secondo, tutto il giorno, guarda l’orologio, vede che sono ancora le 9:41 e torna a dormire."
+ },
+ "172a30957c00": {
+  "en": "when the clock or the time zone was changed.",
+  "t": "quando sono stati cambiati l’orologio o il fuso orario."
+ },
+ "27a6db8fbb39": {
+  "en": "<strong>Option B: A slower timer.</strong> Check once a second. This is twenty times better, and it brings a new problem: the minute now changes up to a second late.",
+  "t": "<strong>Opzione B: un timer più lento.</strong> Controlla una volta al secondo. È venti volte meglio, e porta un problema nuovo: il minuto ora cambia con un ritardo fino a un secondo."
+ },
+ "30ebf30e78bf": {
+  "en": "Option C fits anything that knows its own future: clocks, slow animations, reminders, retries and data that expires.",
+  "t": "L’opzione C va bene per tutto ciò che conosce il proprio futuro: orologi, animazioni lente, promemoria, nuovi tentativi e dati che scadono."
+ },
+ "36258ac853d0": {
+  "en": "The examples need the .NET 10 SDK. Each one is a single file that you start with <code>dotnet run</code>.",
+  "t": "Gli esempi richiedono il .NET 10 SDK. Ognuno è un singolo file che avvii con <code>dotnet run</code>."
+ },
+ "365531f187f3": {
+  "en": "The last line is worth a thought. One part that wants every second sets the pace for the whole app. If the seconds on your clock aren’t important, leaving them out saves 59 of 60 wake-ups.",
+  "t": "L’ultima riga merita una riflessione. Una sola parte che vuole ogni secondo detta il ritmo a tutta l’app. Se i secondi del tuo orologio non sono importanti, toglierli fa risparmiare 59 risvegli su 60."
+ },
+ "39c73b0c216f": {
+  "en": "<strong>Option A: A fast timer.</strong> Check every 50 milliseconds and act when something changed. It is the easiest code to write, and it can’t miss anything. For a game that draws a new picture every time, it is right.",
+  "t": "<strong>Opzione A: un timer veloce.</strong> Controlla ogni 50 millisecondi e agisci quando è cambiato qualcosa. È il codice più facile da scrivere, e non può perdersi niente. Per un gioco che disegna ogni volta una nuova immagine, è giusto."
+ },
+ "4ef0c31ff35d": {
+  "en": "“Check often” feels safe, and that is why it is everywhere. “When is this next due?” is a better question, because it makes you say what your app is waiting for. Once you know that, most of the work disappears.",
+  "t": "“Controlla spesso” dà sicurezza, ed è per questo che si trova ovunque. “Quando è la prossima volta?” è una domanda migliore, perché ti fa dire che cosa sta aspettando la tua app. Una volta che lo sai, la maggior parte del lavoro sparisce."
+ },
+ "4fe3cd30ff8c": {
+  "en": "That app adds one more idea. Time only counts while its clock runs, so an animation that was paused continues where it stopped, and doesn’t jump ahead.",
+  "t": "Quell’app aggiunge un’altra idea. Il tempo conta solo mentre il suo orologio gira, quindi un’animazione messa in pausa riprende da dove si era fermata, e non salta in avanti."
+ },
+ "5618ce2d707b": {
+  "en": "Write the number of wake-ups to <a href=\"../log-performance-once-a-minute/\">a performance log</a> and look at it after a week.",
+  "t": "Scrivi il numero di risvegli in <a href=\"../log-performance-once-a-minute/\">un log delle prestazioni</a> e guardalo dopo una settimana."
+ },
+ "673fbee2f90d": {
+  "en": "Step 4: Wake it when the world changes",
+  "t": "Passo 4: svegliala quando il mondo cambia"
+ },
+ "686d2d13163c": {
+  "en": "If you have software that is busy doing nothing, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you find out what it is waiting for.",
+  "t": "Se hai un software occupato a non fare niente, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> può aiutarti a scoprire che cosa sta aspettando."
+ },
+ "688962f3e951": {
+  "en": "Use .NET’s <code>TimeProvider</code> instead of <code>DateTimeOffset.Now</code>, so that your tests can move the clock. <a href=\"../test-a-device-app-without-the-device/\">Test a device app without the device</a> shows how.",
+  "t": "Usa <code>TimeProvider</code> di .NET invece di <code>DateTimeOffset.Now</code>, così i tuoi test possono spostare l’orologio. <a href=\"../test-a-device-app-without-the-device/\">Provare un’app per dispositivi senza il dispositivo</a> mostra come."
+ },
+ "6cfd56b6655b": {
+  "en": "Save this as <code>due.cs</code>. The work is a function that returns how long to wait. <code>null</code> means that nothing will change until somebody calls <code>Wake()</code>.",
+  "t": "Salva questo come <code>due.cs</code>. Il lavoro è una funzione che restituisce quanto aspettare. <code>null</code> significa che non cambierà niente finché qualcuno non chiama <code>Wake()</code>."
+ },
+ "6d3ce1ef0550": {
+  "en": "<strong>Waking up a moment too early.</strong> If the timer fires at 9:41:59.99, the app shows 9:41 again. The extra 20 milliseconds in <code>NextMinute</code> push it safely over the line.",
+  "t": "<strong>Svegliarsi un attimo troppo presto.</strong> Se il timer scatta alle 9:41:59,99, l’app mostra di nuovo 9:41. I 20 millisecondi in più in <code>NextMinute</code> lo spingono con sicurezza oltre la linea."
+ },
+ "746147a18cba": {
+  "en": "Step 2: Let the work say when it is next needed",
+  "t": "Passo 2: lascia che sia il lavoro a dire quando servirà di nuovo"
+ },
+ "7bae1c912f36": {
+  "en": "The app’s own log on my Framework Laptop 16 shows the same idea at work. With falling snow at 8 steps a second, its clock woke up 480 times a minute, which is exactly 8 a second. With the lid closed and the LEDs off, it didn’t wake up at all.",
+  "t": "Il log dell’app sul mio Framework Laptop 16 mostra la stessa idea all’opera. Con la neve che cade a 8 passi al secondo, il suo orologio si è svegliato 480 volte al minuto, cioè esattamente 8 al secondo. Con il coperchio chiuso e i LED spenti, non si è svegliato affatto."
+ },
+ "7bd4fcc3c47e": {
+  "en": "An app rarely shows only one thing. Give each part its own answer, and sleep until the earliest of them. This program jumps through one hour without waiting for it, so you can check the plan before you build it. Save it as <code>simulate.cs</code>:",
+  "t": "Un’app mostra raramente una cosa sola. Dai a ogni parte la sua risposta, e dormi fino alla più vicina. Questo programma attraversa un’ora a salti senza aspettarla, così puoi controllare il piano prima di costruirlo. Salvalo come <code>simulate.cs</code>:"
+ },
+ "7f1b4abdb553": {
+  "en": "Ask when the next change is due, and sleep until then.",
+  "t": "Chiedi quando è previsto il prossimo cambiamento, e dormi fino ad allora."
+ },
+ "8169aaab83a7": {
+  "en": "Three useful wake-ups, and 2,398 that found nothing to do.",
+  "t": "Tre risvegli utili, e 2.398 che non hanno trovato niente da fare."
+ },
+ "8923ae33ceb7": {
+  "en": "Step 3: Combine several things",
+  "t": "Passo 3: combina più cose"
+ },
+ "8ccade719391": {
+  "en": "When an Idle App Never Rests: Building a Clock That Waits · Blog",
+  "t": "Quando un’app inattiva non riposa mai: creare un orologio che aspetta · Blog"
+ },
+ "8f922abbf227": {
+  "en": "<strong>It doesn’t help when you really poll.</strong> If you wait for a file, a device or a message, use the event that the system offers for it. Only ask again and again when there is none.",
+  "t": "<strong>Non aiuta quando devi davvero interrogare di continuo.</strong> Se aspetti un file, un dispositivo o un messaggio, usa l’evento che il sistema offre per questo. Chiedi ancora e ancora solo quando non ce n’è uno."
+ },
+ "95ed3c3f7465": {
+  "en": "when the window becomes visible again;",
+  "t": "quando la finestra torna visibile;"
+ },
+ "ad39052b9a7d": {
+  "en": "<a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager\">Deo’s LED Matrix Manager</a>, a tray app that Claude wrote under my architecture, made this change in <a href=\"../push-ai-written-code-to-be-fast/\">its performance pass</a>. It also changed the worker that talks to each LED panel. It used to wake up every second to look for work, and now it sleeps until something is sent, or until the next sign of life that the panel needs. In a comparison with simulated panels, showing a clock went from 6,479 thread wake-ups a minute to 29.",
+  "t": "<a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager\">Deo’s LED Matrix Manager</a>, un’app nell’area di notifica che Claude ha scritto sotto la mia architettura, ha fatto questo cambiamento nella <a href=\"../push-ai-written-code-to-be-fast/\">sua revisione delle prestazioni</a>. Ha cambiato anche il worker che parla con ogni pannello LED. Prima si svegliava ogni secondo per cercare lavoro, e ora dorme finché non viene mandato qualcosa, o fino al prossimo segno di vita di cui il pannello ha bisogno. In un confronto con pannelli simulati, mostrare un orologio è passato da 6.479 risvegli di thread al minuto a 29."
+ },
+ "add5d030d9d4": {
+  "en": "Search your code for repeating timers, and add a comment to each one that stays, with the reason.",
+  "t": "Cerca i timer ripetitivi nel tuo codice, e aggiungi a ognuno di quelli che restano un commento con il motivo."
+ },
+ "b17872117d20": {
+  "en": "when the computer comes back from sleep;",
+  "t": "quando il computer esce dalla sospensione;"
+ },
+ "b52048e37aad": {
+  "en": "A fixed timer hides a mistake that this version doesn’t forgive: if something changes and nobody calls <code>Wake()</code>, the screen stays old. Call it in these places:",
+  "t": "Un timer fisso nasconde un errore che questa versione non perdona: se cambia qualcosa e nessuno chiama <code>Wake()</code>, lo schermo resta vecchio. Chiamalo in questi punti:"
+ },
+ "b61ed2cbeeaf": {
+  "en": "<strong>Option C: Sleep until it is due.</strong> Every time the app wakes up, it does its work, works out when the next change comes, and sets the timer for that moment. If nothing will change, it doesn’t set one.",
+  "t": "<strong>Opzione C: dormi finché non è il momento.</strong> Ogni volta che l’app si sveglia, fa il suo lavoro, calcola quando arriva il prossimo cambiamento e imposta il timer per quel momento. Se non cambierà niente, non ne imposta nessuno."
+ },
+ "b934de4c1b85": {
+  "en": "<strong>A wait of zero.</strong> A wrong calculation can ask for zero milliseconds, again and again, and use a whole processor core. <code>Shortest</code> puts a floor under it.",
+  "t": "<strong>Un’attesa di zero.</strong> Un calcolo sbagliato può chiedere zero millisecondi, ancora e ancora, e occupare un intero core del processore. <code>Shortest</code> gli mette un limite minimo."
+ },
+ "bdd5f532c568": {
+  "en": "There is one gain that you get for free. Microsoft’s documentation <a href=\"https://learn.microsoft.com/dotnet/api/system.threading.timer\">warns</a> that a repeating timer can call your code twice at the same time when the work takes longer than the interval. A timer that is set again after the work can’t get ahead of itself.",
+  "t": "C’è un guadagno che ottieni gratis. La documentazione di Microsoft <a href=\"https://learn.microsoft.com/dotnet/api/system.threading.timer\">avverte</a> che un timer ripetitivo può chiamare il tuo codice due volte nello stesso momento quando il lavoro dura più dell’intervallo. Un timer che viene impostato di nuovo dopo il lavoro non può superare se stesso."
+ },
+ "c0b5438d23d1": {
+  "en": "This is the usual version, with a counter added. Save it as <code>fixed.cs</code>:",
+  "t": "Questa è la versione solita, con un contatore in più. Salvala come <code>fixed.cs</code>:"
+ },
+ "c1761aae1048": {
+  "en": "<strong>Skipping when busy.</strong> With a fixed timer, it is common to skip a turn if the last one is still running. Here a skipped turn is the last turn. <code>Run()</code> waits for the lock instead.",
+  "t": "<strong>Saltare il turno quando è occupato.</strong> Con un timer fisso è comune saltare un turno se quello prima è ancora in corso. Qui un turno saltato è l’ultimo turno. <code>Run()</code> aspetta invece il lock."
+ },
+ "cb59a90669cb": {
+  "en": "<strong>An error that stops the clock.</strong> A fixed timer simply comes back. This one is only set again at the end of the work, so an error would silence it for good. The <code>catch</code> keeps a next attempt.",
+  "t": "<strong>Un errore che ferma l’orologio.</strong> Un timer fisso semplicemente ritorna. Questo viene impostato di nuovo solo alla fine del lavoro, quindi un errore lo zittirebbe per sempre. Il <code>catch</code> conserva un prossimo tentativo."
+ },
+ "d5b4111b1c19": {
+  "en": "<strong>It wasn’t measured on a battery.</strong> The programs in this article ran on Linux, and they count wake-ups. The laptop’s log counts them too, and it was only added after the change. How much time a laptop gains depends on everything else that runs on it.",
+  "t": "<strong>Non è stato misurato a batteria.</strong> I programmi di questo articolo hanno girato su Linux, e contano i risvegli. Anche il log del portatile li conta, ed è stato aggiunto solo dopo il cambiamento. Quanto tempo guadagna un portatile dipende da tutto il resto che ci gira sopra."
+ },
+ "d9b6118b9296": {
+  "en": "The picture is the same, and the minute changes at the same moment. The app was awake three times.",
+  "t": "L’immagine è la stessa, e il minuto cambia nello stesso momento. L’app è stata sveglia tre volte."
+ },
+ "de001ce88c28": {
+  "en": "after a setting or the content changed;",
+  "t": "dopo che è cambiata un’impostazione o il contenuto;"
+ },
+ "ecccd423741c": {
+  "en": "This list is short, and it is the real work of the change. Ask your AI assistant for it: “List every event that can change what we show, and where we wake the clock for it.”",
+  "t": "Questo elenco è breve, ed è il vero lavoro del cambiamento. Chiedilo al tuo assistente IA: “Elenca ogni evento che può cambiare quello che mostriamo, e dove svegliamo l’orologio per ciascuno.”"
+ },
+ "fa24ba7c402c": {
+  "en": "Step 1: Count what you have",
+  "t": "Passo 1: conta quello che hai"
+ },
+ "fbf9b15fb424": {
+  "en": "Four traps",
+  "t": "Quattro trappole"
+ }
+}

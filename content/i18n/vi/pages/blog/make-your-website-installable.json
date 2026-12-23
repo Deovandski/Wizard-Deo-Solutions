@@ -1,0 +1,170 @@
+{
+ "02974c6f430c": {
+  "en": "Step 1: The worker",
+  "t": "Bước 1: Worker"
+ },
+ "0485f9d1618c": {
+  "en": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Add-WebAppInstall\">Add-WebAppInstall</a> is the longer version, with a settings file, shortcuts, several languages, a page that says you are offline, and a dry run.",
+  "t": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Add-WebAppInstall\">Add-WebAppInstall</a> là phiên bản dài hơn, với một tệp cài đặt, lối tắt, nhiều ngôn ngữ, một trang báo rằng bạn đang ngoại tuyến, và chạy thử không thay đổi gì."
+ },
+ "20fc0a9f73c1": {
+  "en": "This is the part that most people get wrong, because it looks fine on their own phone. Here is a logo with a frame around it, so that you can see what gets lost:",
+  "t": "Đây là phần mà hầu hết mọi người làm sai, vì trên điện thoại của chính họ thì trông vẫn ổn. Đây là một logo có khung bao quanh, để bạn thấy được những gì bị mất:"
+ },
+ "2f990df0b6e0": {
+  "en": "If you are thinking about an app for your customers or your team, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you find out whether your website can already be one.",
+  "t": "Nếu bạn đang nghĩ đến một ứng dụng cho khách hàng hay cho nhóm của mình, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> có thể giúp bạn biết liệu website của bạn đã có thể là một ứng dụng hay chưa."
+ },
+ "375714bc7c6a": {
+  "en": "Run it on the finished site, after every build:",
+  "t": "Chạy nó trên trang đã hoàn thiện, sau mỗi lần build:"
+ },
+ "47795d65b0b4": {
+  "en": "For Chrome, the <a href=\"https://web.dev/articles/install-criteria\">list</a> is short: a secure address, a name, a start page, a way to display it, and icons of 192 and 512 pixels. Chrome <a href=\"https://developer.chrome.com/blog/update-install-criteria\">no longer needs a worker</a> to install a site from its menu. You still want one, because without it your app shows an error page as soon as the signal is gone.",
+  "t": "Với Chrome, <a href=\"https://web.dev/articles/install-criteria\">danh sách</a> rất ngắn: một địa chỉ bảo mật, một cái tên, một trang bắt đầu, một cách hiển thị, và biểu tượng 192 và 512 pixel. Chrome <a href=\"https://developer.chrome.com/blog/update-install-criteria\">không còn cần worker</a> để cài một trang từ menu của nó. Bạn vẫn nên có, vì không có nó thì ứng dụng sẽ hiện trang lỗi ngay khi mất tín hiệu."
+ },
+ "4ff2d6cefbbc": {
+  "en": "Your customers use your website every day. They open the browser, type two letters, pick the address and wait. In the elevator, they get a dinosaur. Somebody suggests an app, and you think about two stores, two reviews and two codebases for pages that already work.",
+  "t": "Khách hàng dùng website của bạn mỗi ngày. Họ mở trình duyệt, gõ hai chữ cái, chọn địa chỉ rồi chờ. Trong thang máy, họ gặp một con khủng long. Có người gợi ý làm ứng dụng, và bạn nghĩ đến hai cửa hàng, hai lần xét duyệt và hai bộ mã cho những trang vốn đã chạy tốt."
+ },
+ "53d3f2757bdd": {
+  "en": "When a Bookmark Isn't Enough: Making a Website Installable · Blog",
+  "t": "Khi một dấu trang là chưa đủ: Làm cho website cài đặt được · Blog"
+ },
+ "53f1d5014038": {
+  "en": "Save this as <code>worker.js</code>. It decides what the browser does when a page is requested.",
+  "t": "Lưu đoạn này thành <code>worker.js</code>. Nó quyết định trình duyệt làm gì khi một trang được yêu cầu."
+ },
+ "5784d808a661": {
+  "en": "What browsers ask for",
+  "t": "Trình duyệt đòi hỏi gì"
+ },
+ "5a13bcad51e9": {
+  "en": "Save this next to it as <code>make_installable.py</code>, and change the names and colors at the top.",
+  "t": "Lưu đoạn này bên cạnh thành <code>make_installable.py</code>, và đổi tên cùng màu sắc ở trên cùng."
+ },
+ "5d4244a337cc": {
+  "en": "<strong>The Apple icon.</strong> iPhones round the corners and don’t like transparency, so it gets a background too.",
+  "t": "<strong>Biểu tượng của Apple.</strong> iPhone bo tròn các góc và không thích độ trong suốt, nên nó cũng có nền."
+ },
+ "6aa75183d1fe": {
+  "en": "<strong>Option C: An installable website.</strong> The browser needs a small file that describes the app, and icons in the right sizes. A second file, the worker, makes it work offline. This is what we build.",
+  "t": "<strong>Phương án C: Một website cài đặt được.</strong> Trình duyệt cần một tệp nhỏ mô tả ứng dụng, và các biểu tượng đúng kích thước. Tệp thứ hai, worker, giúp nó chạy ngoại tuyến. Đây là thứ chúng ta sẽ làm."
+ },
+ "73dba94e4c8d": {
+  "en": "Many business apps are a website with an icon. If that is what your customers need, you can build it from the pages that you already have. If they turn out to need more, you will know what, and you haven’t paid for a store app to find out.",
+  "t": "Nhiều ứng dụng kinh doanh chỉ là một website có biểu tượng. Nếu đó là thứ khách hàng của bạn cần, bạn có thể làm nó từ những trang đã có. Nếu hóa ra họ cần nhiều hơn, bạn sẽ biết đó là gì, và bạn không phải trả tiền làm ứng dụng cửa hàng để biết."
+ },
+ "752181eb392e": {
+  "en": "Do the fourth line yourself before you publish. In Chrome, open the developer tools, go to <strong>Application</strong>, <strong>Service workers</strong>, tick <strong>Offline</strong> and reload.",
+  "t": "Hãy tự làm dòng thứ tư trước khi bạn phát hành. Trong Chrome, mở công cụ cho nhà phát triển, vào <strong>Application</strong>, <strong>Service workers</strong>, đánh dấu <strong>Offline</strong> rồi tải lại."
+ },
+ "7ac0714cad04": {
+  "en": "Add <code>shortcuts</code> to the manifest, so that a long press on the icon opens your most used page.",
+  "t": "Thêm <code>shortcuts</code> vào manifest, để nhấn giữ biểu tượng sẽ mở trang được dùng nhiều nhất của bạn."
+ },
+ "7feb70272eb5": {
+  "en": "<strong>The plain logo on Android.</strong> The phone may cut every icon into a circle, and your logo loses its edges.",
+  "t": "<strong>Logo thường trên Android.</strong> Điện thoại có thể cắt mọi biểu tượng thành hình tròn, và logo của bạn mất các cạnh."
+ },
+ "842686f74e31": {
+  "en": "It saves pages as people open them, along with their styles, scripts and fonts. It leaves pictures out, so it doesn’t fill anybody’s phone.",
+  "t": "Nó lưu các trang khi người ta mở chúng, cùng với kiểu dáng, script và phông chữ. Nó bỏ qua hình ảnh, nên không làm đầy điện thoại của ai."
+ },
+ "907d2902a0b8": {
+  "en": "The order is the important decision. Many examples answer from the saved copy first, because it is fast. Then your visitors get last week’s prices, and you can’t reach their phones to fix it. This worker asks your server first. It uses the saved copy when there is no signal, or when no answer comes within four seconds.",
+  "t": "Thứ tự là quyết định quan trọng. Nhiều ví dụ trả lời từ bản đã lưu trước, vì như vậy nhanh. Khi đó khách truy cập nhận được giá của tuần trước, và bạn không với tới điện thoại của họ để sửa. Worker này hỏi máy chủ của bạn trước. Nó dùng bản đã lưu khi không có tín hiệu, hoặc khi không có câu trả lời trong vòng bốn giây."
+ },
+ "956a833bfc60": {
+  "en": "<strong>It doesn’t send notifications.</strong> That needs a server and permission from each person.",
+  "t": "<strong>Nó không gửi thông báo.</strong> Việc đó cần một máy chủ và sự cho phép của từng người."
+ },
+ "98b85273bd1a": {
+  "en": "Step 3: Look at the icons",
+  "t": "Bước 3: Nhìn vào các biểu tượng"
+ },
+ "9a3f2e7b69ba": {
+  "en": "There is a step in between. A website can be installed from the browser. It gets its own icon and its own window, and it can open without a signal. This article shows how to add that to a finished static site with two short files.",
+  "t": "Có một bước ở giữa. Một website có thể được cài từ trình duyệt. Nó có biểu tượng riêng và cửa sổ riêng, và mở được khi không có tín hiệu. Bài viết này chỉ cách thêm điều đó vào một trang tĩnh đã hoàn thiện bằng hai tệp ngắn."
+ },
+ "a17fdcca6400": {
+  "en": "An icon on the home screen, a window of its own, and pages that open without a signal.",
+  "t": "Một biểu tượng trên màn hình chính, một cửa sổ riêng, và những trang mở được khi không có tín hiệu."
+ },
+ "a6f2918b7350": {
+  "en": "<strong>It doesn’t put you in a store.</strong> Nobody finds you there, and nobody reviews you either.",
+  "t": "<strong>Nó không đưa bạn vào cửa hàng.</strong> Không ai tìm thấy bạn ở đó, và cũng không ai đánh giá bạn ở đó."
+ },
+ "a7a3a5925f78": {
+  "en": "Publish a new version and check what a returning visitor gets. <a href=\"../rehearse-a-deploy-before-visitors-see-it/\">Rehearsing a deploy</a> does that automatically.",
+  "t": "Phát hành một phiên bản mới và kiểm tra xem khách quay lại nhận được gì. <a href=\"../rehearse-a-deploy-before-visitors-see-it/\">Tập dượt một lần triển khai</a> làm việc đó tự động."
+ },
+ "a95b476872a9": {
+  "en": "<strong>Know how to take it back.</strong> A worker stays on people’s devices. To get rid of it, publish a worker that deletes its saved copies and unregisters itself. Deleting the file isn’t a plan.",
+  "t": "<strong>Biết cách rút nó lại.</strong> Worker ở lại trên thiết bị của người dùng. Để bỏ nó, hãy phát hành một worker biết xóa các bản đã lưu và tự hủy đăng ký. Xóa tệp đi không phải là một kế hoạch."
+ },
+ "adaf5e252101": {
+  "en": "<strong>The plain logo</strong>, for browsers and desktops.",
+  "t": "<strong>Logo thường</strong>, cho trình duyệt và máy tính để bàn."
+ },
+ "b49b2aba2da2": {
+  "en": "<strong>Option A: A bookmark on the home screen.</strong> It costs nothing, and any website can do it. You get an icon, and often a blurry one. Nothing works offline.",
+  "t": "<strong>Phương án A: Một dấu trang trên màn hình chính.</strong> Không tốn gì, và website nào cũng làm được. Bạn có một biểu tượng, và thường là một biểu tượng mờ. Không có gì chạy được khi ngoại tuyến."
+ },
+ "bb01a629b3c5": {
+  "en": "Step 2: The rest",
+  "t": "Bước 2: Phần còn lại"
+ },
+ "bc7c14c02b91": {
+  "en": "<strong>The maskable icon.</strong> The logo takes up 72 percent of the width and has a background, so that a circle cuts away only the background.",
+  "t": "<strong>Biểu tượng có thể cắt.</strong> Logo chiếm 72 phần trăm chiều rộng và có nền, nên hình tròn chỉ cắt đi phần nền."
+ },
+ "bcf713095cb2": {
+  "en": "Show an install button on your own page. Mine is a <a href=\"https://github.com/Deovandski/Deovandski/tree/main/src/components/reusable\">part that you can copy</a>.",
+  "t": "Hiện một nút cài đặt trên trang của chính bạn. Nút của tôi là một <a href=\"https://github.com/Deovandski/Deovandski/tree/main/src/components/reusable\">phần mà bạn chép được</a>."
+ },
+ "c8124fb50630": {
+  "en": "<strong>iPhones have no install button.</strong> People use <strong>Share</strong> and then <strong>Add to Home Screen</strong>, and most don’t know that. A short note on your site helps.",
+  "t": "<strong>iPhone không có nút cài đặt.</strong> Người ta dùng <strong>Chia sẻ</strong> rồi <strong>Thêm vào MH chính</strong>, và hầu hết không biết điều đó. Một ghi chú ngắn trên trang của bạn sẽ giúp ích."
+ },
+ "cb5035121746": {
+  "en": "<strong>Say what you save.</strong> The worker keeps pages on the visitor’s device. That belongs in your privacy policy, even though nothing is sent to you.",
+  "t": "<strong>Nói rõ bạn lưu gì.</strong> Worker giữ các trang trên thiết bị của khách truy cập. Điều đó phải có trong chính sách quyền riêng tư, dù không có gì được gửi cho bạn."
+ },
+ "cf1cff0efd49": {
+  "en": "Testing it",
+  "t": "Thử nghiệm"
+ },
+ "d08dfed2e757": {
+  "en": "Four icons of a loaf of bread with a square frame. The first is the plain logo. In the second, a circle cuts off most of the frame. In the third, a smaller logo on a cream background fits inside the circle. The fourth is on a cream square with round corners",
+  "t": "Bốn biểu tượng một ổ bánh mì trong khung vuông. Biểu tượng đầu là logo thường. Ở biểu tượng thứ hai, một hình tròn cắt mất phần lớn khung. Ở biểu tượng thứ ba, logo nhỏ hơn trên nền màu kem nằm gọn trong hình tròn. Biểu tượng thứ tư nằm trên hình vuông màu kem có góc bo tròn"
+ },
+ "d30a48cb588d": {
+  "en": "<strong>It wasn’t installed on a phone for this article.</strong> The browser found nothing in the way, and the offline part was tested. Install it on your own phone before you tell your customers.",
+  "t": "<strong>Nó chưa được cài trên điện thoại cho bài viết này.</strong> Trình duyệt không thấy gì cản trở, và phần ngoại tuyến đã được thử. Hãy cài trên điện thoại của chính bạn trước khi báo cho khách hàng."
+ },
+ "dce83d017d5c": {
+  "en": "<strong>Option B: A store app.</strong> You need one if you want to be found in a store, or if you use parts of the phone that a browser can’t reach. For everything else, it is a lot of work for the same pages.",
+  "t": "<strong>Phương án B: Một ứng dụng trên cửa hàng.</strong> Bạn cần nó nếu muốn được tìm thấy trong cửa hàng, hoặc nếu bạn dùng những phần của điện thoại mà trình duyệt không với tới. Với mọi thứ khác, đó là rất nhiều việc cho cùng những trang ấy."
+ },
+ "e74242bbfe10": {
+  "en": "<strong>Leave out private pages.</strong> If your site has pages behind a login, don’t let the worker save them. On a shared computer, the next person could open them.",
+  "t": "<strong>Bỏ các trang riêng tư ra ngoài.</strong> Nếu trang của bạn có những trang nằm sau đăng nhập, đừng để worker lưu chúng. Trên một máy tính dùng chung, người kế tiếp có thể mở chúng ra."
+ },
+ "ef0e96c4b212": {
+  "en": "You need Python with Pillow (<code>pip install pillow</code>), your finished site in a folder, and a square logo of 512 pixels or more.",
+  "t": "Bạn cần Python với Pillow (<code>pip install pillow</code>), trang đã hoàn thiện của bạn trong một thư mục, và một logo vuông từ 512 pixel trở lên."
+ },
+ "ef20849e1553": {
+  "en": "The test ran in Chromium, against a small bakery site with two pages:",
+  "t": "Bài thử chạy trong Chromium, trên một trang tiệm bánh nhỏ có hai trang:"
+ },
+ "f3db822d159d": {
+  "en": "Before you publish",
+  "t": "Trước khi bạn phát hành"
+ },
+ "f571840e74dc": {
+  "en": "<strong>Never change the <code>id</code>.</strong> It is how a browser recognizes your app. With a new one, people who have installed it are left with the old app and are offered a second one.",
+  "t": "<strong>Đừng bao giờ đổi <code>id</code>.</strong> Trình duyệt nhận ra ứng dụng của bạn nhờ nó. Với một giá trị mới, những người đã cài ứng dụng sẽ mắc kẹt với bản cũ và được mời cài bản thứ hai."
+ }
+}

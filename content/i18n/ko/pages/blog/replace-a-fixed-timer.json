@@ -1,0 +1,170 @@
+{
+ "03e5b8a67264": {
+  "en": "<strong>It isn’t exact to the millisecond.</strong> The same documentation says that the timer follows the system clock, which moves in steps of about 15 milliseconds on older versions of Windows. For sound or fast games, you need another kind of timer.",
+  "t": "<strong>밀리초까지 정확하지는 않습니다.</strong> 같은 문서에 따르면 타이머는 시스템 시계를 따르는데, 옛 Windows 버전에서는 약 15밀리초씩 움직입니다. 소리나 빠른 게임에는 다른 종류의 타이머가 필요합니다."
+ },
+ "08bc54d54441": {
+  "en": "One such app is hard to notice. A laptop runs many programs at once, and a processor saves the most power when it is left alone for a while. This article shows how to replace the fixed timer with one that knows when the next change is due.",
+  "t": "그런 앱 하나는 알아채기 어렵습니다. 노트북은 많은 프로그램을 동시에 돌리고, 프로세서는 한동안 가만히 놔둘 때 전력을 가장 많이 아낍니다. 이 글에서는 고정 타이머를, 다음 변화가 언제인지 아는 타이머로 바꾸는 방법을 소개합니다."
+ },
+ "103694fee7d0": {
+  "en": "Your app shows the time in a corner of the screen. It has nothing else to do. Still, it wakes up twenty times a second, all day long, looks at the clock, finds that it is still 9:41, and goes back to sleep.",
+  "t": "앱이 화면 구석에 시간을 보여 줍니다. 다른 할 일은 없습니다. 그런데도 하루 종일 1초에 스무 번 깨어나 시계를 보고, 아직 9:41인 걸 확인하고, 다시 잠듭니다."
+ },
+ "172a30957c00": {
+  "en": "when the clock or the time zone was changed.",
+  "t": "시계나 시간대가 바뀌었을 때."
+ },
+ "27a6db8fbb39": {
+  "en": "<strong>Option B: A slower timer.</strong> Check once a second. This is twenty times better, and it brings a new problem: the minute now changes up to a second late.",
+  "t": "<strong>옵션 B: 더 느린 타이머.</strong> 1초에 한 번 확인합니다. 스무 배 낫지만 새 문제가 생깁니다. 분이 최대 1초 늦게 바뀝니다."
+ },
+ "30ebf30e78bf": {
+  "en": "Option C fits anything that knows its own future: clocks, slow animations, reminders, retries and data that expires.",
+  "t": "옵션 C는 자기 미래를 아는 것이라면 무엇에든 맞습니다. 시계, 느린 애니메이션, 알림, 재시도, 만료되는 데이터 같은 것들입니다."
+ },
+ "36258ac853d0": {
+  "en": "The examples need the .NET 10 SDK. Each one is a single file that you start with <code>dotnet run</code>.",
+  "t": "예시에는 .NET 10 SDK가 필요합니다. 각각 파일 하나이고 <code>dotnet run</code>으로 시작합니다."
+ },
+ "365531f187f3": {
+  "en": "The last line is worth a thought. One part that wants every second sets the pace for the whole app. If the seconds on your clock aren’t important, leaving them out saves 59 of 60 wake-ups.",
+  "t": "마지막 줄은 생각해 볼 만합니다. 매초를 원하는 부분 하나가 앱 전체의 속도를 정합니다. 시계의 초가 중요하지 않다면, 빼는 것만으로 60번 중 59번을 깨어나지 않아도 됩니다."
+ },
+ "39c73b0c216f": {
+  "en": "<strong>Option A: A fast timer.</strong> Check every 50 milliseconds and act when something changed. It is the easiest code to write, and it can’t miss anything. For a game that draws a new picture every time, it is right.",
+  "t": "<strong>옵션 A: 빠른 타이머.</strong> 50밀리초마다 확인하고 바뀐 것이 있으면 움직입니다. 가장 쓰기 쉬운 코드이고, 아무것도 놓치지 않습니다. 매번 새 그림을 그리는 게임이라면 이것이 맞습니다."
+ },
+ "4ef0c31ff35d": {
+  "en": "“Check often” feels safe, and that is why it is everywhere. “When is this next due?” is a better question, because it makes you say what your app is waiting for. Once you know that, most of the work disappears.",
+  "t": "“자주 확인하기”는 안전하게 느껴지고, 그래서 어디에나 있습니다. “다음은 언제?”가 더 나은 질문입니다. 앱이 무엇을 기다리는지 말하게 만드니까요. 그걸 알고 나면 일의 대부분이 사라집니다."
+ },
+ "4fe3cd30ff8c": {
+  "en": "That app adds one more idea. Time only counts while its clock runs, so an animation that was paused continues where it stopped, and doesn’t jump ahead.",
+  "t": "그 앱에는 아이디어가 하나 더 있습니다. 시간은 시계가 도는 동안에만 흐르므로, 멈췄던 애니메이션은 멈춘 곳에서 이어지고 앞으로 건너뛰지 않습니다."
+ },
+ "5618ce2d707b": {
+  "en": "Write the number of wake-ups to <a href=\"../log-performance-once-a-minute/\">a performance log</a> and look at it after a week.",
+  "t": "깨어난 횟수를 <a href=\"../log-performance-once-a-minute/\">성능 로그</a>에 쓰고 일주일 뒤에 보세요."
+ },
+ "673fbee2f90d": {
+  "en": "Step 4: Wake it when the world changes",
+  "t": "4단계: 세상이 바뀌면 깨우기"
+ },
+ "686d2d13163c": {
+  "en": "If you have software that is busy doing nothing, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you find out what it is waiting for.",
+  "t": "아무것도 안 하느라 바쁜 소프트웨어가 있다면, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a>가 무엇을 기다리고 있는지 알아내도록 도와드립니다."
+ },
+ "688962f3e951": {
+  "en": "Use .NET’s <code>TimeProvider</code> instead of <code>DateTimeOffset.Now</code>, so that your tests can move the clock. <a href=\"../test-a-device-app-without-the-device/\">Test a device app without the device</a> shows how.",
+  "t": "<code>DateTimeOffset.Now</code> 대신 .NET의 <code>TimeProvider</code>를 써서 테스트가 시계를 움직일 수 있게 하세요. 방법은 <a href=\"../test-a-device-app-without-the-device/\">기기 없이 기기 앱 테스트하기</a>에 있습니다."
+ },
+ "6cfd56b6655b": {
+  "en": "Save this as <code>due.cs</code>. The work is a function that returns how long to wait. <code>null</code> means that nothing will change until somebody calls <code>Wake()</code>.",
+  "t": "이것을 <code>due.cs</code>라는 이름으로 저장하세요. 일은 얼마나 기다릴지 돌려주는 함수입니다. <code>null</code>은 누군가 <code>Wake()</code>를 부를 때까지 아무것도 바뀌지 않는다는 뜻입니다."
+ },
+ "6d3ce1ef0550": {
+  "en": "<strong>Waking up a moment too early.</strong> If the timer fires at 9:41:59.99, the app shows 9:41 again. The extra 20 milliseconds in <code>NextMinute</code> push it safely over the line.",
+  "t": "<strong>한순간 일찍 깨어나기.</strong> 타이머가 9:41:59.99에 울리면 앱은 다시 9:41을 보여 줍니다. <code>NextMinute</code>의 추가 20밀리초가 선을 확실히 넘게 해 줍니다."
+ },
+ "746147a18cba": {
+  "en": "Step 2: Let the work say when it is next needed",
+  "t": "2단계: 다음에 언제 필요한지 일이 스스로 말하게 하기"
+ },
+ "7bae1c912f36": {
+  "en": "The app’s own log on my Framework Laptop 16 shows the same idea at work. With falling snow at 8 steps a second, its clock woke up 480 times a minute, which is exactly 8 a second. With the lid closed and the LEDs off, it didn’t wake up at all.",
+  "t": "제 Framework Laptop 16에 있는 앱 자체 로그도 같은 생각을 보여 줍니다. 1초에 8단계로 눈이 내릴 때 시계는 1분에 480번 깨어났습니다. 정확히 1초에 8번입니다. 덮개를 닫고 LED를 끄면 한 번도 깨어나지 않았습니다."
+ },
+ "7bd4fcc3c47e": {
+  "en": "An app rarely shows only one thing. Give each part its own answer, and sleep until the earliest of them. This program jumps through one hour without waiting for it, so you can check the plan before you build it. Save it as <code>simulate.cs</code>:",
+  "t": "앱이 한 가지만 보여 주는 경우는 드뭅니다. 부분마다 자기 답을 갖게 하고, 그중 가장 이른 때까지 자세요. 이 프로그램은 기다리지 않고 한 시간을 건너뛰며 지나가므로, 만들기 전에 계획을 확인할 수 있습니다. <code>simulate.cs</code>라는 이름으로 저장하세요."
+ },
+ "7f1b4abdb553": {
+  "en": "Ask when the next change is due, and sleep until then.",
+  "t": "다음 변화가 언제인지 묻고, 그때까지 자세요."
+ },
+ "8169aaab83a7": {
+  "en": "Three useful wake-ups, and 2,398 that found nothing to do.",
+  "t": "쓸모 있게 깨어난 것은 세 번, 할 일이 없었던 것은 2,398번입니다."
+ },
+ "8923ae33ceb7": {
+  "en": "Step 3: Combine several things",
+  "t": "3단계: 여러 가지 합치기"
+ },
+ "8ccade719391": {
+  "en": "When an Idle App Never Rests: Building a Clock That Waits · Blog",
+  "t": "한가한 앱이 쉬지 않을 때: 기다리는 시계 만들기 · 블로그"
+ },
+ "8f922abbf227": {
+  "en": "<strong>It doesn’t help when you really poll.</strong> If you wait for a file, a device or a message, use the event that the system offers for it. Only ask again and again when there is none.",
+  "t": "<strong>정말로 폴링하는 경우에는 도움이 안 됩니다.</strong> 파일, 기기, 메시지를 기다린다면 시스템이 제공하는 이벤트를 쓰세요. 이벤트가 없을 때만 거듭 물어보세요."
+ },
+ "95ed3c3f7465": {
+  "en": "when the window becomes visible again;",
+  "t": "창이 다시 보이게 될 때,"
+ },
+ "ad39052b9a7d": {
+  "en": "<a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager\">Deo’s LED Matrix Manager</a>, a tray app that Claude wrote under my architecture, made this change in <a href=\"../push-ai-written-code-to-be-fast/\">its performance pass</a>. It also changed the worker that talks to each LED panel. It used to wake up every second to look for work, and now it sleeps until something is sent, or until the next sign of life that the panel needs. In a comparison with simulated panels, showing a clock went from 6,479 thread wake-ups a minute to 29.",
+  "t": "<a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager\">Deo’s LED Matrix Manager</a>는 제 아키텍처 아래 Claude가 쓴 트레이 앱으로, <a href=\"../push-ai-written-code-to-be-fast/\">성능 개선</a>에서 이렇게 바꿨습니다. LED 패널과 대화하는 워커도 바뀌었습니다. 예전에는 일을 찾느라 매초 깨어났지만, 이제는 보낼 것이 생기거나 패널에 필요한 다음 생존 신호 때까지 잡니다. 시뮬레이션한 패널로 비교하니, 시계를 보여 줄 때 스레드가 깨어나는 횟수가 1분에 6,479번에서 29번으로 줄었습니다."
+ },
+ "add5d030d9d4": {
+  "en": "Search your code for repeating timers, and add a comment to each one that stays, with the reason.",
+  "t": "코드에서 반복 타이머를 찾아, 남기는 것마다 이유를 주석으로 다세요."
+ },
+ "b17872117d20": {
+  "en": "when the computer comes back from sleep;",
+  "t": "컴퓨터가 절전에서 돌아올 때,"
+ },
+ "b52048e37aad": {
+  "en": "A fixed timer hides a mistake that this version doesn’t forgive: if something changes and nobody calls <code>Wake()</code>, the screen stays old. Call it in these places:",
+  "t": "고정 타이머가 감춰 주던 실수를 이 버전은 용서하지 않습니다. 무언가 바뀌었는데 아무도 <code>Wake()</code>를 부르지 않으면 화면은 옛것으로 남습니다. 다음과 같은 때에 부르세요."
+ },
+ "b61ed2cbeeaf": {
+  "en": "<strong>Option C: Sleep until it is due.</strong> Every time the app wakes up, it does its work, works out when the next change comes, and sets the timer for that moment. If nothing will change, it doesn’t set one.",
+  "t": "<strong>옵션 C: 때가 될 때까지 자기.</strong> 앱은 깨어날 때마다 일을 하고, 다음 변화가 언제인지 계산하고, 그 순간에 타이머를 맞춥니다. 아무것도 바뀌지 않는다면 맞추지 않습니다."
+ },
+ "b934de4c1b85": {
+  "en": "<strong>A wait of zero.</strong> A wrong calculation can ask for zero milliseconds, again and again, and use a whole processor core. <code>Shortest</code> puts a floor under it.",
+  "t": "<strong>대기 시간 0.</strong> 잘못된 계산은 0밀리초를 거듭 요구해 프로세서 코어 하나를 다 쓸 수 있습니다. <code>Shortest</code>가 바닥을 받쳐 줍니다."
+ },
+ "bdd5f532c568": {
+  "en": "There is one gain that you get for free. Microsoft’s documentation <a href=\"https://learn.microsoft.com/dotnet/api/system.threading.timer\">warns</a> that a repeating timer can call your code twice at the same time when the work takes longer than the interval. A timer that is set again after the work can’t get ahead of itself.",
+  "t": "공짜로 얻는 이득이 하나 있습니다. Microsoft 문서는 일이 간격보다 오래 걸리면 반복 타이머가 코드를 동시에 두 번 부를 수 있다고 <a href=\"https://learn.microsoft.com/dotnet/api/system.threading.timer\">경고합니다</a>. 일이 끝난 뒤 다시 맞추는 타이머는 자기 자신을 앞지를 수 없습니다."
+ },
+ "c0b5438d23d1": {
+  "en": "This is the usual version, with a counter added. Save it as <code>fixed.cs</code>:",
+  "t": "흔한 버전에 카운터를 더한 것입니다. <code>fixed.cs</code>라는 이름으로 저장하세요."
+ },
+ "c1761aae1048": {
+  "en": "<strong>Skipping when busy.</strong> With a fixed timer, it is common to skip a turn if the last one is still running. Here a skipped turn is the last turn. <code>Run()</code> waits for the lock instead.",
+  "t": "<strong>바쁠 때 건너뛰기.</strong> 고정 타이머에서는 앞의 것이 아직 돌고 있으면 한 번 건너뛰는 것이 보통입니다. 여기서는 건너뛴 차례가 마지막 차례가 됩니다. <code>Run()</code>은 대신 잠금을 기다립니다."
+ },
+ "cb59a90669cb": {
+  "en": "<strong>An error that stops the clock.</strong> A fixed timer simply comes back. This one is only set again at the end of the work, so an error would silence it for good. The <code>catch</code> keeps a next attempt.",
+  "t": "<strong>시계를 멈추는 오류.</strong> 고정 타이머는 그냥 다시 돌아옵니다. 이것은 일이 끝날 때만 다시 맞춰지므로, 오류가 나면 영영 조용해집니다. <code>catch</code>가 다음 시도를 남겨 둡니다."
+ },
+ "d5b4111b1c19": {
+  "en": "<strong>It wasn’t measured on a battery.</strong> The programs in this article ran on Linux, and they count wake-ups. The laptop’s log counts them too, and it was only added after the change. How much time a laptop gains depends on everything else that runs on it.",
+  "t": "<strong>배터리로 측정하지는 않았습니다.</strong> 이 글의 프로그램은 Linux에서 돌았고, 깨어난 횟수를 셉니다. 노트북의 로그도 그것을 세지만, 변경 뒤에야 추가한 것입니다. 노트북이 얼마나 더 오래 갈지는 거기서 도는 다른 모든 것에 달려 있습니다."
+ },
+ "d9b6118b9296": {
+  "en": "The picture is the same, and the minute changes at the same moment. The app was awake three times.",
+  "t": "그림은 같고, 분도 같은 순간에 바뀝니다. 앱은 세 번 깨어 있었습니다."
+ },
+ "de001ce88c28": {
+  "en": "after a setting or the content changed;",
+  "t": "설정이나 내용이 바뀐 뒤,"
+ },
+ "ecccd423741c": {
+  "en": "This list is short, and it is the real work of the change. Ask your AI assistant for it: “List every event that can change what we show, and where we wake the clock for it.”",
+  "t": "이 목록은 짧지만, 이 변경의 진짜 일은 여기에 있습니다. AI 도우미에게 부탁하세요. “우리가 보여 주는 것을 바꿀 수 있는 모든 이벤트와, 그때 시계를 어디서 깨우는지 나열해 줘.”"
+ },
+ "fa24ba7c402c": {
+  "en": "Step 1: Count what you have",
+  "t": "1단계: 지금 상태 세기"
+ },
+ "fbf9b15fb424": {
+  "en": "Four traps",
+  "t": "네 가지 함정"
+ }
+}

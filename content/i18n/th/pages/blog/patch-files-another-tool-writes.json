@@ -1,0 +1,138 @@
+{
+ "035071d7573c": {
+  "en": "<strong>Option A: Fix the output by hand.</strong> It works once. The export runs again on Tuesday.",
+  "t": "<strong>ทางเลือก A: แก้ผลลัพธ์ด้วยมือ</strong> ได้ผลหนึ่งครั้ง แล้ววันอังคารการส่งออกก็รันอีก"
+ },
+ "03b34e8afed0": {
+  "en": "The rules",
+  "t": "กฎ"
+ },
+ "168fa3bfe0c9": {
+  "en": "If your build depends on fixes that only one person remembers, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you turn them into steps that run by themselves.",
+  "t": "ถ้า build ของคุณพึ่งพาการแก้ที่มีคนจำได้แค่คนเดียว <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> ช่วยเปลี่ยนมันให้เป็นขั้นตอนที่รันเองได้"
+ },
+ "199d059c5d55": {
+  "en": "Step 2: Look before you change anything",
+  "t": "ขั้นตอนที่ 2: ดูก่อนเปลี่ยนอะไร"
+ },
+ "1ba95296ba22": {
+  "en": "<strong>Look for the exact text, and expect it exactly once.</strong> If it is missing, the tool has changed. If it is there twice, you don’t know which one you are changing.",
+  "t": "<strong>หาข้อความที่ตรงทุกตัวอักษร และคาดว่าจะเจอครั้งเดียวพอดี</strong> ถ้าไม่เจอ แปลว่าเครื่องมือเปลี่ยนไปแล้ว ถ้าเจอสองครั้ง คุณไม่รู้ว่ากำลังเปลี่ยนอันไหน"
+ },
+ "1bdb5a632191": {
+  "en": "My fishing game is made with Godot, which can export a game as a web page that also works offline. Its offline part answered from the saved copy first. After a new release, players could still get the old game. The game needed the opposite: the newest version first, and the saved copy for bad connections. Godot writes that file itself, on every export.",
+  "t": "เกมตกปลาของผมสร้างด้วย Godot ซึ่งส่งออกเกมเป็นหน้าเว็บที่ใช้งานออฟไลน์ได้ด้วย ส่วนออฟไลน์ของมันตอบจากสำเนาที่บันทึกไว้ก่อน หลังออกรุ่นใหม่ ผู้เล่นจึงยังอาจได้เกมเก่า เกมต้องการสิ่งที่ตรงข้าม: เวอร์ชันใหม่ล่าสุดก่อน และใช้สำเนาที่บันทึกไว้เมื่อการเชื่อมต่อแย่ Godot เขียนไฟล์นั้นเอง ทุกครั้งที่ส่งออก"
+ },
+ "1f8c1b5f371e": {
+  "en": "This is also what you want to show a colleague in a review: the difference, and the reason for each line.",
+  "t": "นี่คือสิ่งที่คุณอยากให้เพื่อนร่วมงานเห็นในการรีวิวด้วย: ความแตกต่าง และเหตุผลของแต่ละบรรทัด"
+ },
+ "24e470fe472f": {
+  "en": "<strong>Say why.</strong> Each change has a reason next to it. In a year, somebody has to decide whether it is still needed.",
+  "t": "<strong>บอกเหตุผล</strong> ทุกการเปลี่ยนมีเหตุผลเขียนไว้ข้าง ๆ อีกหนึ่งปีจะต้องมีคนตัดสินใจว่ามันยังจำเป็นอยู่ไหม"
+ },
+ "25f6a1c5544e": {
+  "en": "When the Generator Is Almost Right: Patching Files Another Tool Writes · Blog",
+  "t": "เมื่อตัวสร้างเกือบจะถูกแล้ว: แพตช์ไฟล์ที่เครื่องมืออื่นเขียน · บล็อก"
+ },
+ "28bc7de189e9": {
+  "en": "Write down which version of the tool the patches were made for, and print it in the error message.",
+  "t": "จดไว้ว่าแพตช์ทำมาสำหรับเครื่องมือเวอร์ชันไหน และพิมพ์มันในข้อความข้อผิดพลาด"
+ },
+ "3b5d4e306a6a": {
+  "en": "The script ends with an error, so the build stops. The changes to <code>index.html</code> would still have worked, and they weren’t written either. You read the new worker, decide whether your patch is still needed, and update one line.",
+  "t": "สคริปต์จบด้วยข้อผิดพลาด build จึงหยุด การเปลี่ยนใน <code>index.html</code> ยังทำได้อยู่ แต่ก็ไม่ได้ถูกเขียนเช่นกัน คุณอ่าน worker ใหม่ ตัดสินใจว่ายังต้องใช้แพตช์อยู่ไหม แล้วอัปเดตหนึ่งบรรทัด"
+ },
+ "3f8b84407d42": {
+  "en": "<strong>It isn’t for large changes.</strong> Five short patches are easy to follow. When you replace half of a file, write your own file instead.",
+  "t": "<strong>มันไม่เหมาะกับการเปลี่ยนครั้งใหญ่</strong> แพตช์สั้น ๆ ห้าอันตามดูได้ง่าย เมื่อคุณแทนที่ครึ่งไฟล์ ให้เขียนไฟล์ของตัวเองแทน"
+ },
+ "3fc815ff4046": {
+  "en": "The first run without <code>--dry-run</code> writes the files. The second one has nothing to do:",
+  "t": "การรันครั้งแรกที่ไม่มี <code>--dry-run</code> จะเขียนไฟล์ ครั้งที่สองไม่มีอะไรให้ทำ:"
+ },
+ "41a1d458e6fd": {
+  "en": "<strong>Option D: Search and replace that can say no.</strong> The same idea, with a few rules around it. That is what we build here.",
+  "t": "<strong>ทางเลือก D: ค้นหาและแทนที่ที่ปฏิเสธเป็น</strong> แนวคิดเดียวกัน มีกฎไม่กี่ข้อล้อมไว้ นี่คือสิ่งที่เราจะสร้างกัน"
+ },
+ "458e386e8944": {
+  "en": "<strong>Option C: Search and replace after the export.</strong> One line of <code>sed</code> in your build does it. When the text isn’t there, <code>sed</code> changes nothing and reports nothing. The build stays green, and the old problem is back.",
+  "t": "<strong>ทางเลือก C: ค้นหาและแทนที่หลังส่งออก</strong> <code>sed</code> บรรทัดเดียวใน build ก็ทำได้ แต่เมื่อไม่มีข้อความนั้น <code>sed</code> จะไม่เปลี่ยนอะไรและไม่รายงานอะไร build ยังเขียวอยู่ แล้วปัญหาเก่าก็กลับมา"
+ },
+ "4ea6bea54c04": {
+  "en": "The check for “already done” comes before the check for the old text, and the order matters. The second patch keeps <code>&lt;/title&gt;</code> and adds a line after it. The other way around, each run would add one more description.",
+  "t": "การตรวจว่า “ทำไปแล้ว” มาก่อนการตรวจหาข้อความเก่า และลำดับนี้สำคัญ แพตช์ที่สองเก็บ <code>&lt;/title&gt;</code> ไว้และเพิ่มบรรทัดต่อท้าย ถ้าสลับลำดับกัน ทุกครั้งที่รันจะเพิ่มคำอธิบายอีกหนึ่งอัน"
+ },
+ "5edcb8f3ace5": {
+  "en": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Update-GodotWebExport\">Update-GodotWebExport</a> is the script for Godot, with the network-first worker and a few more fixes. It was written for the export of Godot 4.7.",
+  "t": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Update-GodotWebExport\">Update-GodotWebExport</a> คือสคริปต์สำหรับ Godot มี worker แบบถามเครือข่ายก่อนและการแก้อีกสองสามอย่าง เขียนขึ้นสำหรับผลส่งออกของ Godot 4.7"
+ },
+ "7277ec806a8d": {
+  "en": "Pin the tool to that version, so that an update happens when you choose it. <a href=\"../check-every-program-your-build-downloads/\">Checking every program your build downloads</a> shows how.",
+  "t": "ปักหมุดเครื่องมือไว้ที่เวอร์ชันนั้น การอัปเดตจะได้เกิดเมื่อคุณเลือก <a href=\"../check-every-program-your-build-downloads/\">ตรวจทุกโปรแกรมที่ build ของคุณดาวน์โหลด</a>แสดงวิธีทำ"
+ },
+ "786463bc7871": {
+  "en": "<strong>Option B: Change the tool.</strong> Look for this first. Many tools have a template or a setting for the part you need, and then you should use it. If they don’t, you would have to keep your own copy of the tool and update it forever.",
+  "t": "<strong>ทางเลือก B: เปลี่ยนที่เครื่องมือ</strong> มองหาข้อนี้ก่อน เครื่องมือหลายตัวมีเทมเพลตหรือการตั้งค่าสำหรับส่วนที่คุณต้องการ และถ้ามีก็ควรใช้ ถ้าไม่มี คุณจะต้องเก็บสำเนาของเครื่องมือไว้เองและอัปเดตมันไปตลอด"
+ },
+ "8322e67daf0e": {
+  "en": "<strong>Write nothing until every change has worked.</strong> A half-patched export is worse than the original, because it looks finished.",
+  "t": "<strong>อย่าเขียนอะไรจนกว่าทุกการเปลี่ยนจะสำเร็จ</strong> ผลส่งออกที่แพตช์ไปครึ่งเดียวแย่กว่าต้นฉบับ เพราะมันดูเหมือนเสร็จแล้ว"
+ },
+ "93aef05dd48f": {
+  "en": "Save this as <code>patch_export.py</code>. It needs only Python. The list at the top is the part that you change.",
+  "t": "บันทึกเป็น <code>patch_export.py</code> มันต้องการแค่ Python รายการที่ด้านบนคือส่วนที่คุณเปลี่ยน"
+ },
+ "948b323354f0": {
+  "en": "Now pretend that the tool had an update. Its worker uses <code>??</code> where it had <code>||</code> before. It is one small change that no human would notice:",
+  "t": "ทีนี้สมมติว่าเครื่องมือมีอัปเดต worker ของมันใช้ <code>??</code> ตรงที่เคยเป็น <code>||</code> เป็นการเปลี่ยนเล็ก ๆ จุดเดียวที่ไม่มีคนไหนสังเกตเห็น:"
+ },
+ "a2ed95edee7f": {
+  "en": "Every project has a place where two tools almost fit together. A small patch is a fine way to close the gap. Just make sure that it speaks up when it stops working, because you will have forgotten about it by then.",
+  "t": "ทุกโปรเจกต์มีจุดที่เครื่องมือสองตัวเกือบจะเข้ากันได้ แพตช์เล็ก ๆ เป็นวิธีที่ดีในการปิดช่องว่าง แค่ต้องแน่ใจว่ามันจะส่งเสียงเมื่อหยุดทำงาน เพราะถึงตอนนั้นคุณจะลืมมันไปแล้ว"
+ },
+ "b2bcd818622e": {
+  "en": "<strong>It doesn’t understand the file.</strong> It compares text. If the tool renames a function somewhere else, your patch can still fit and no longer do its job. Test the result as well.",
+  "t": "<strong>มันไม่เข้าใจไฟล์</strong> มันแค่เทียบข้อความ ถ้าเครื่องมือเปลี่ยนชื่อฟังก์ชันที่อื่น แพตช์ของคุณอาจยังเข้ากันได้แต่ไม่ทำหน้าที่อีกแล้ว ให้ทดสอบผลลัพธ์ด้วย"
+ },
+ "b39fc7c90142": {
+  "en": "Run the script right after the export, in the same command or workflow. If it is a separate step that people have to remember, you are back at Option A.",
+  "t": "รันสคริปต์ทันทีหลังส่งออก ในคำสั่งหรือเวิร์กโฟลว์เดียวกัน ถ้ามันเป็นขั้นตอนแยกที่คนต้องคอยจำ คุณก็กลับไปที่ทางเลือก A"
+ },
+ "be3a08eaa12d": {
+  "en": "A tool exports your report, your game or your documentation as a website. The result is good, except for three lines. The page has the wrong language, there is no description, and visitors keep seeing yesterday’s version. You fix the three lines by hand. The next export writes the old ones back.",
+  "t": "เครื่องมือตัวหนึ่งส่งออกรายงาน เกม หรือเอกสารของคุณเป็นเว็บไซต์ ผลลัพธ์ดี ยกเว้นสามบรรทัด หน้าเว็บระบุภาษาผิด ไม่มีคำอธิบาย และผู้เข้าชมยังเห็นเวอร์ชันของเมื่อวาน คุณแก้สามบรรทัดนั้นด้วยมือ แล้วการส่งออกครั้งถัดไปก็เขียนของเก่ากลับมา"
+ },
+ "bf2d324e2ed7": {
+  "en": "Do this test with your own list. A check that has never failed might not be able to.",
+  "t": "ทำการทดสอบนี้กับรายการของคุณเอง การตรวจที่ไม่เคยล้มเหลวเลยอาจล้มเหลวไม่เป็นก็ได้"
+ },
+ "c9e052c84c1d": {
+  "en": "Change the output safely, and find out on the day the tool changes.",
+  "t": "เปลี่ยนผลลัพธ์อย่างปลอดภัย และรู้ในวันที่เครื่องมือเปลี่ยน"
+ },
+ "d305b439c487": {
+  "en": "<strong>Check the license.</strong> You are publishing a changed version of somebody else’s code. Most build tools allow that for their output, but look it up.",
+  "t": "<strong>ตรวจสัญญาอนุญาต</strong> คุณกำลังเผยแพร่โค้ดของคนอื่นที่ถูกแก้ไข เครื่องมือ build ส่วนใหญ่อนุญาตสำหรับผลลัพธ์ของมัน แต่ควรไปเปิดดู"
+ },
+ "d31f1a47a893": {
+  "en": "Step 3: Run it, and run it again",
+  "t": "ขั้นตอนที่ 3: รัน แล้วรันอีกครั้ง"
+ },
+ "d4cd9998d81f": {
+  "en": "<strong>It doesn’t replace asking.</strong> If the fix would help everybody, report it to the people who make the tool. The best patch is the one that you can delete.",
+  "t": "<strong>มันไม่แทนการถาม</strong> ถ้าการแก้นี้ช่วยทุกคนได้ ให้แจ้งคนที่สร้างเครื่องมือ แพตช์ที่ดีที่สุดคือแพตช์ที่คุณลบทิ้งได้"
+ },
+ "dd2ca6aba64f": {
+  "en": "This article shows how to make those fixes with a small script after every export. The interesting part isn’t the replacing. It is what happens a year later, when an update of the tool changes its output and your fix no longer fits.",
+  "t": "บทความนี้แสดงวิธีแก้ด้วยสคริปต์เล็ก ๆ หลังทุกครั้งที่ส่งออก ส่วนที่น่าสนใจไม่ใช่การแทนที่ แต่คือสิ่งที่เกิดขึ้นในหนึ่งปีต่อมา เมื่ออัปเดตของเครื่องมือเปลี่ยนผลลัพธ์และตัวแก้ของคุณไม่เข้ากันอีกแล้ว"
+ },
+ "e365cd4c7770": {
+  "en": "Step 1: The script",
+  "t": "ขั้นตอนที่ 1: สคริปต์"
+ },
+ "e3cda111e275": {
+  "en": "<strong>Allow a second run.</strong> If the new text is already there, say so and move on.",
+  "t": "<strong>ยอมให้รันครั้งที่สอง</strong> ถ้ามีข้อความใหม่อยู่แล้ว ให้บอกแล้วไปต่อ"
+ }
+}

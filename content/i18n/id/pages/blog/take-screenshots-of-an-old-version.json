@@ -1,0 +1,130 @@
+{
+ "1407894a9d20": {
+  "en": "<strong>Option A: Check out the old commit.</strong> <code>git checkout v0.1</code> turns your folder back in time. Git refuses when that would overwrite your changes, so you put them away first, and have to remember to bring them back.",
+  "t": "<strong>Opsi A: Check out commit lamanya.</strong> <code>git checkout v0.1</code> membawa folder Anda mundur ke masa lalu. Git menolak ketika itu akan menimpa perubahan Anda, jadi Anda menyimpannya dulu, dan harus ingat mengembalikannya."
+ },
+ "36e97dca668b": {
+  "en": "I needed this for <a href=\"https://deovandski.github.io/Sinoi-the-fisherman/history.html\">the history page</a> of my fishing game. These are its home screens in version 0.1 and version 0.4. The left one was taken from the old code, when the game had already moved on to a later version.",
+  "t": "Saya membutuhkannya untuk <a href=\"https://deovandski.github.io/Sinoi-the-fisherman/history.html\">halaman riwayat</a> gim memancing saya. Inilah layar utamanya di versi 0.1 dan versi 0.4. Yang kiri diambil dari kode lama, ketika gimnya sudah beranjak ke versi yang lebih baru."
+ },
+ "4400559e3e6f": {
+  "en": "It isn’t lost. Every version is in Git, and a program that ran then can usually run again. This article shows how to photograph an old version without touching the work you have open.",
+  "t": "Gambarnya tidak hilang. Setiap versi ada di Git, dan program yang dulu berjalan biasanya bisa berjalan lagi. Artikel ini menunjukkan cara memotret versi lama tanpa menyentuh pekerjaan yang sedang Anda buka."
+ },
+ "46451147d50f": {
+  "en": "<strong>It isn’t proof.</strong> You made these pictures afterwards. On a public page, say so if it matters to the reader.",
+  "t": "<strong>Ini bukan bukti.</strong> Anda membuat gambar-gambar ini belakangan. Di halaman publik, sebutkan itu jika penting bagi pembaca."
+ },
+ "5558c8520f06": {
+  "en": "<strong>Option C: A second folder on the same repository.</strong> Git calls it a <a href=\"https://git-scm.com/docs/git-worktree\">worktree</a>. It has the files of one commit, it shares the history with your normal folder, and it doesn’t notice your open changes.",
+  "t": "<strong>Opsi C: Folder kedua pada repositori yang sama.</strong> Git menyebutnya <a href=\"https://git-scm.com/docs/git-worktree\">worktree</a>. Ia berisi file dari satu commit, berbagi riwayat dengan folder biasa Anda, dan tidak memperhatikan perubahan Anda yang terbuka."
+ },
+ "6a10918e5d57": {
+  "en": "<strong>It uses a small web server.</strong> Opening the file directly would break pages that load their styles from <code>/css</code>. The server picks a free port, so it doesn’t collide with the one you have running.",
+  "t": "<strong>Ia memakai server web kecil.</strong> Membuka filenya langsung akan merusak halaman yang memuat gayanya dari <code>/css</code>. Servernya memilih porta yang kosong, jadi tidak bertabrakan dengan yang sedang Anda jalankan."
+ },
+ "77e6de28a697": {
+  "en": "Write the commit into your list of versions, so that anybody can take the same picture again. <a href=\"../build-a-history-page-from-git/\">Building a history page from Git</a> shows such a list.",
+  "t": "Tulis commit-nya di daftar versi Anda, supaya siapa pun bisa mengambil gambar yang sama lagi. <a href=\"../build-a-history-page-from-git/\">Membangun halaman riwayat dari Git</a> menunjukkan daftar seperti itu."
+ },
+ "78d7e884721c": {
+  "en": "Why it is built this way",
+  "t": "Mengapa dibangun seperti ini"
+ },
+ "7efcc4d5f1a4": {
+  "en": "For my game, the pictures also needed test data. A screen with an empty journal shows nothing. So each version has its own small script that makes up a saved game and opens the screens, written for the code of that day. A script written for today’s code would fail, because the names have changed since.",
+  "t": "Untuk gim saya, gambarnya juga butuh data uji. Layar dengan jurnal kosong tidak menunjukkan apa-apa. Jadi setiap versi punya skrip kecilnya sendiri yang mengarang gim tersimpan dan membuka layar-layarnya, ditulis untuk kode hari itu. Skrip yang ditulis untuk kode hari ini akan gagal, karena nama-namanya sudah berubah sejak itu."
+ },
+ "810de6c3c319": {
+  "en": "<strong>It can’t bring back a server.</strong> A page that gets its data from a service shows today’s data, or an error. Use sample data.",
+  "t": "<strong>Ia tidak bisa menghidupkan kembali sebuah server.</strong> Halaman yang mengambil datanya dari sebuah layanan menampilkan data hari ini, atau galat. Pakai data contoh."
+ },
+ "8baed376e4dc": {
+  "en": "Save it as <code>old_shots.py</code>, and list the pages that you want in <code>PAGES</code>.",
+  "t": "Simpan sebagai <code>old_shots.py</code>, dan daftarkan halaman yang Anda mau di <code>PAGES</code>."
+ },
+ "8bb28b86ccf0": {
+  "en": "Both pictures show their own version. The open change is in neither of them, and it is still there afterwards. The second folder is gone.",
+  "t": "Kedua gambar menampilkan versinya masing-masing. Perubahan yang terbuka tidak ada di keduanya, dan masih ada setelahnya. Folder keduanya sudah hilang."
+ },
+ "9053d3840308": {
+  "en": "<strong>The cleanup is in <code>finally</code>.</strong> The folder is removed even when a page is missing or Chrome fails. A forgotten worktree isn’t dangerous, but Git remembers it. <code>git worktree prune</code> clears the list.",
+  "t": "<strong>Pembersihannya ada di <code>finally</code>.</strong> Foldernya dihapus bahkan ketika sebuah halaman tidak ada atau Chrome gagal. Worktree yang terlupakan tidak berbahaya, tetapi Git mengingatnya. <code>git worktree prune</code> membersihkan daftarnya."
+ },
+ "94ced296b12e": {
+  "en": "The test site has two versions, and a change that isn’t committed yet. Run the script from inside your repository:",
+  "t": "Situs ujinya punya dua versi, dan satu perubahan yang belum di-commit. Jalankan skripnya dari dalam repositori Anda:"
+ },
+ "9c242208aeed": {
+  "en": "If you have years of work and nothing to show for it, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you bring the old versions back long enough for a picture.",
+  "t": "Jika Anda punya karya bertahun-tahun dan tidak ada yang bisa ditunjukkan, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> bisa membantu Anda menghidupkan kembali versi lamanya cukup lama untuk sebuah gambar."
+ },
+ "a99c0d94da6e": {
+  "en": "When You Forgot to Take Screenshots: Photographing an Old Version from Git · Blog",
+  "t": "Saat Anda Lupa Mengambil Tangkapan Layar: Memotret Versi Lama dari Git · Blog"
+ },
+ "ad2b1ae22019": {
+  "en": "On Windows and macOS, <code>chrome</code> usually isn’t a command. Put the full path to the program in <code>CHROME</code> instead.",
+  "t": "Di Windows dan macOS, <code>chrome</code> biasanya bukan sebuah perintah. Taruh jalur lengkap programnya di <code>CHROME</code> sebagai gantinya."
+ },
+ "b6940e9709f7": {
+  "en": "This is where old versions fight back. They may want an older Node, or a package that is no longer published. Try the version you need most, and give it a time limit. Only build old code that you trust, because installing packages runs other people’s scripts.",
+  "t": "Di sinilah versi lama melawan. Mereka mungkin menginginkan Node yang lebih lama, atau paket yang tidak lagi diterbitkan. Coba versi yang paling Anda butuhkan, dan beri batas waktu. Build hanya kode lama yang Anda percayai, karena memasang paket menjalankan skrip orang lain."
+ },
+ "c08e1b23e4a7": {
+  "en": "Photograph the version before your change and the version after it, and put both in the pull request.",
+  "t": "Potret versi sebelum perubahan Anda dan versi sesudahnya, dan taruh keduanya di pull request."
+ },
+ "c2797718bd57": {
+  "en": "When the project needs a build",
+  "t": "Ketika proyeknya butuh build"
+ },
+ "c2aaad0e4e13": {
+  "en": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Capture-GodotScreens\">Capture-GodotScreens</a> does the same for games made with Godot, and can put a banner on each picture.",
+  "t": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Capture-GodotScreens\">Capture-GodotScreens</a> melakukan hal yang sama untuk gim yang dibuat dengan Godot, dan bisa menaruh spanduk di setiap gambar."
+ },
+ "cfc47d58742a": {
+  "en": "<strong>It stops when a page doesn’t exist.</strong> Without that check, you would get a neat picture of “File not found” and maybe publish it.",
+  "t": "<strong>Ia berhenti ketika sebuah halaman tidak ada.</strong> Tanpa pemeriksaan itu, Anda akan mendapat gambar rapi bertuliskan “File not found” dan mungkin menerbitkannya."
+ },
+ "db4ecd6848ae": {
+  "en": "Take pictures at phone size too, by adding a second window size.",
+  "t": "Ambil juga gambar seukuran ponsel, dengan menambahkan ukuran jendela kedua."
+ },
+ "e0033cbdd2c8": {
+  "en": "The code is still there, so the pictures are too.",
+  "t": "Kodenya masih ada, jadi gambarnya juga."
+ },
+ "e0a3379fddaa": {
+  "en": "Two phone screens side by side. The first is a plain dark menu titled Sinoi the Fisherman with buttons such as Fish test and Export save. The second has pixel art of a sunset, a logo and a man fishing from a boat",
+  "t": "Dua layar ponsel berdampingan. Yang pertama adalah menu gelap polos berjudul Sinoi the Fisherman dengan tombol seperti Fish test dan Export save. Yang kedua berisi seni piksel matahari terbenam, sebuah logo, dan seorang pria memancing dari perahu"
+ },
+ "e5d5fcda10a1": {
+  "en": "Many sites have to be built first. Add the build after the worktree is made, and photograph its output folder instead:",
+  "t": "Banyak situs harus dibuild dulu. Tambahkan build setelah worktree-nya dibuat, dan potret folder keluarannya sebagai gantinya:"
+ },
+ "e6cdf841caa7": {
+  "en": "The best time to take a screenshot is the day you finish a version. The second best is any day after that, as long as the code still runs. Do it soon, because it gets harder every year.",
+  "t": "Waktu terbaik untuk mengambil tangkapan layar adalah hari Anda menyelesaikan sebuah versi. Yang terbaik kedua adalah hari mana pun setelah itu, selama kodenya masih berjalan. Lakukan segera, karena setiap tahun makin sulit."
+ },
+ "e9af720d40ad": {
+  "en": "<strong>Option B: Clone the repository again.</strong> It is safe and simple. For a big project with a long history, it is also slow, and you do it for every version.",
+  "t": "<strong>Opsi B: Klon repositorinya lagi.</strong> Aman dan sederhana. Untuk proyek besar dengan riwayat panjang, ini juga lambat, dan Anda melakukannya untuk setiap versi."
+ },
+ "eb79bd944684": {
+  "en": "<strong>It shows today’s browser.</strong> The page may have looked slightly different in the browser of that time.",
+  "t": "<strong>Ia menampilkan browser hari ini.</strong> Halamannya mungkin terlihat sedikit berbeda di browser zaman itu."
+ },
+ "f17c3a299161": {
+  "en": "<strong><code>--detach</code> keeps your branches clean.</strong> The worktree looks at a commit, not at a branch, so nothing you do there can move one.",
+  "t": "<strong><code>--detach</code> menjaga branch Anda tetap bersih.</strong> Worktree melihat sebuah commit, bukan sebuah branch, jadi tidak ada yang Anda lakukan di sana yang bisa memindahkan branch."
+ },
+ "f99322fbadde": {
+  "en": "You are writing a page about how far the project has come. You have the numbers and the dates. What you don’t have is a picture of the first version, because on the day it was finished, nobody thought of taking one.",
+  "t": "Anda sedang menulis halaman tentang seberapa jauh proyek Anda melangkah. Anda punya angka dan tanggalnya. Yang tidak Anda punya adalah gambar versi pertamanya, karena pada hari versi itu selesai, tidak ada yang terpikir untuk mengambilnya."
+ },
+ "fb3b8884f2fd": {
+  "en": "This version photographs a website, because most readers have one. It needs Python, Git and Chrome or Chromium, and nothing to install.",
+  "t": "Versi ini memotret situs web, karena kebanyakan pembaca punya. Ia butuh Python, Git, dan Chrome atau Chromium, tanpa ada yang perlu dipasang."
+ }
+}

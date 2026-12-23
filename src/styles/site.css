@@ -131,6 +131,8 @@ html:lang(ja) main { word-break: auto-phrase; }
 /* html[dir="rtl"] .example { margin-left: 0; margin-right: 1rem; } */
 /* A name or number inside a sentence keeps its own order, so the # stays in front of #HusbandOutWorld */
 html[dir="rtl"] p > span[translate="no"] { direction: ltr; unicode-bidi: isolate; }
+/* Code too: without this, .jpg reads as "jpg." */
+html[dir="rtl"] code { direction: ltr; unicode-bidi: isolate; }
 
 /* ---------- Small screens ---------- */
 /* Phones: a little less space between logo, menu and gear. */

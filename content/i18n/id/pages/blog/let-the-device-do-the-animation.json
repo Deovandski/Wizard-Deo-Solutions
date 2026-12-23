@@ -1,0 +1,190 @@
+{
+ "093f1be4d19a": {
+  "en": "<strong>Option C: Decide for each picture.</strong> The device gets the ones that loop cleanly. The app draws the rest. A small check decides, so that nobody has to remember the rule.",
+  "t": "<strong>Opsi C: Putuskan untuk setiap gambar.</strong> Perangkat mendapat gambar yang berulang dengan mulus. Aplikasi menggambar sisanya. Sebuah pemeriksaan kecil yang memutuskan, supaya tidak ada yang harus mengingat aturannya."
+ },
+ "17bed1a66c29": {
+  "en": "It holds on real hardware. In a log from my Framework Laptop 16, one panel showed a sliding text that it scrolled by itself, and the app sent it 2 commands a minute, 8 bytes in total. The other panel showed snow, which the app has to draw, and got 474 to 480 commands.",
+  "t": "Ini juga berlaku di perangkat keras sungguhan. Di sebuah log dari Framework Laptop 16 saya, satu panel menampilkan teks berjalan yang digulirkannya sendiri, dan aplikasi mengiriminya 2 perintah per menit, total 8 byte. Panel lainnya menampilkan salju, yang harus digambar aplikasi, dan mendapat 474 sampai 480 perintah."
+ },
+ "222bbb069912": {
+  "en": "Three LED panels side by side. In the first, diagonal stripes jump sideways at the join. In the second, the last two rungs of a ladder are too close together. In the third, the ladder continues evenly across the join.",
+  "t": "Tiga panel LED berdampingan. Pada yang pertama, garis diagonal melompat ke samping di sambungan. Pada yang kedua, dua anak tangga terakhir terlalu berdekatan. Pada yang ketiga, tangganya berlanjut rata melewati sambungan."
+ },
+ "22dd73f6c670": {
+  "en": "A wave is made with a sine, and a sine comes with rounding. On paper, the wave one round later is the same. In the computer, it is almost the same:",
+  "t": "Gelombang dibuat dengan sinus, dan sinus datang bersama pembulatan. Di atas kertas, gelombang satu putaran kemudian sama persis. Di dalam komputer, ia hampir sama:"
+ },
+ "2307eba2858d": {
+  "en": "Two animations of that app, a wave and the helix, moved from the app to the panel in <a href=\"../push-ai-written-code-to-be-fast/\">its performance pass</a>. The helix ran for a minute on both versions, with simulated panels:",
+  "t": "Dua animasi aplikasi itu, sebuah gelombang dan heliksnya, pindah dari aplikasi ke panel dalam <a href=\"../push-ai-written-code-to-be-fast/\">tinjauan performanya</a>. Heliks itu berjalan selama satu menit di kedua versi, dengan panel simulasi:"
+ },
+ "235db29a944b": {
+  "en": "You can’t see these differences. They matter because a test that compares two pictures fails on them. You may then make the test less strict, and it stops catching real seams. Wrap the row number before you calculate with it, and both pictures are equal to the last digit.",
+  "t": "Anda tidak bisa melihat perbedaan ini. Perbedaan itu penting karena pengujian yang membandingkan dua gambar gagal karenanya. Anda mungkin lalu melonggarkan pengujiannya, dan ia berhenti menangkap sambungan yang nyata. Putar balik nomor barisnya sebelum menghitung dengannya, dan kedua gambar sama sampai digit terakhir."
+ },
+ "26dc13d7d7ab": {
+  "en": "<strong>Before:</strong> 9,600 commands, and 627 milliseconds of processor time.",
+  "t": "<strong>Sebelum:</strong> 9.600 perintah, dan 627 milidetik waktu prosesor."
+ },
+ "278a67c5e4ca": {
+  "en": "The example is the LED panel of the Framework Laptop 16. It is 9 lights wide and 34 high. Its <a href=\"https://github.com/FrameworkComputer/inputmodule-rs\">firmware</a>, the program inside the panel, is open source. That makes the first step possible.",
+  "t": "Contohnya adalah panel LED Framework Laptop 16. Lebarnya 9 lampu dan tingginya 34. <a href=\"https://github.com/FrameworkComputer/inputmodule-rs\">Firmware</a>-nya, yaitu program di dalam panel, bersumber terbuka. Itulah yang memungkinkan langkah pertama."
+ },
+ "2e03d6783c11": {
+  "en": "<strong>It doesn’t work with effects.</strong> A filter over the picture, or one picture across both panels, needs the app to draw every step.",
+  "t": "<strong>Tidak bisa dipakai dengan efek.</strong> Filter di atas gambar, atau satu gambar melintasi kedua panel, mengharuskan aplikasi menggambar setiap langkah."
+ },
+ "31e5d22e1ca5": {
+  "en": "Step 2: Do the arithmetic",
+  "t": "Langkah 2: Lakukan hitungannya"
+ },
+ "33173b0ca81d": {
+  "en": "Those four commands only keep the two panels from falling asleep.",
+  "t": "Keempat perintah itu hanya menjaga agar kedua panel tidak tertidur."
+ },
+ "3911f2f8685a": {
+  "en": "What does each command cost?",
+  "t": "Berapa beban setiap perintah?"
+ },
+ "3da894f4dc3f": {
+  "en": "What does it do while it is busy?",
+  "t": "Apa yang dilakukannya selagi sibuk?"
+ },
+ "509a565de647": {
+  "en": "Sometimes you don’t have to give up, because a small change to the picture is enough. Think of a ladder with a rung every 4 rows. The last gap comes out too short. Space the rungs 4, 4, 4 and 5 rows apart, and the ladder repeats every 17 rows:",
+  "t": "Kadang Anda tidak perlu menyerah, karena perubahan kecil pada gambarnya sudah cukup. Bayangkan tangga dengan anak tangga setiap 4 baris. Celah terakhirnya menjadi terlalu pendek. Beri jarak anak tangga 4, 4, 4 dan 5 baris, dan tangganya berulang setiap 17 baris:"
+ },
+ "517bc6b9315d": {
+  "en": "In <a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager\">Deo’s LED Matrix Manager</a>, this test found both problems above: the uneven rungs of a helix, and the rounding in four animations. Its <a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager/blob/main/docs/proposals/ANIMATION-TEXT-CRT.md\">design document</a> tells the story.",
+  "t": "Di <a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager\">Deo’s LED Matrix Manager</a>, pengujian ini menemukan kedua masalah di atas: anak tangga heliks yang tidak rata, dan pembulatan di empat animasi. <a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager/blob/main/docs/proposals/ANIMATION-TEXT-CRT.md\">Dokumen desainnya</a> menceritakan kisahnya."
+ },
+ "5bcb95c6ac53": {
+  "en": "<strong>After:</strong> 4 commands, and 8 milliseconds.",
+  "t": "<strong>Sesudah:</strong> 4 perintah, dan 8 milidetik."
+ },
+ "5bd396016538": {
+  "en": "The picture has 34 rows, and row 34 is row 0 again. A pattern only passes that point without a jump if it repeats a whole number of times in 34 rows. So the pattern has to repeat every 1, 2, 17 or 34 rows, because these are the only numbers that divide 34.",
+  "t": "Gambarnya punya 34 baris, dan baris 34 adalah baris 0 lagi. Sebuah pola hanya melewati titik itu tanpa lompatan jika berulang dalam jumlah bulat di 34 baris. Jadi polanya harus berulang setiap 1, 2, 17 atau 34 baris, karena hanya angka-angka itulah yang membagi habis 34."
+ },
+ "69aefdfd96d0": {
+  "en": "Send the picture once, let the hardware move it, and do the math that hides the join.",
+  "t": "Kirim gambarnya sekali, biarkan perangkat keras menggerakkannya, dan lakukan hitungan yang menyembunyikan sambungannya."
+ },
+ "729390a744bd": {
+  "en": "Step 1: Find out what the device really does",
+  "t": "Langkah 1: Cari tahu apa yang sebenarnya dilakukan perangkat"
+ },
+ "7c25b7bd9e81": {
+  "en": "Step 3: Bend the pattern until it fits",
+  "t": "Langkah 3: Lengkungkan polanya sampai pas"
+ },
+ "83075c235576": {
+  "en": "Stripes that repeat every 4 rows can’t work. After eight stripes there are 2 rows left over.",
+  "t": "Garis-garis yang berulang setiap 4 baris tidak bisa. Setelah delapan garis, tersisa 2 baris."
+ },
+ "886b8d156a42": {
+  "en": "What can the device do without us?",
+  "t": "Apa yang bisa dilakukan perangkat tanpa kita?"
+ },
+ "897e0b6885fd": {
+  "en": "What it saved",
+  "t": "Apa yang dihemat"
+ },
+ "8e9ac9b2da41": {
+  "en": "Make the check part of your drawing tool, so that people see the seam while they draw.",
+  "t": "Jadikan pemeriksaannya bagian dari alat gambar Anda, supaya orang melihat sambungannya selagi menggambar."
+ },
+ "92232f072b69": {
+  "en": "A command list says “scroll current pattern”. The source code says how: at every step, each column is rotated down by one, and the light that falls off the bottom comes back at the top.",
+  "t": "Daftar perintah menyebut “scroll current pattern”. Kode sumbernya mengatakan caranya: pada setiap langkah, setiap kolom diputar turun satu, dan lampu yang jatuh dari bawah muncul kembali di atas."
+ },
+ "9403081bd8ee": {
+  "en": "<strong>Option B: Hand everything to the device.</strong> It costs nothing, and it only looks right for some pictures. The others get a visible seam.",
+  "t": "<strong>Opsi B: Serahkan semuanya ke perangkat.</strong> Tidak ada bebannya, dan hanya terlihat benar untuk beberapa gambar. Yang lain mendapat sambungan yang kelihatan."
+ },
+ "97446a78f4a1": {
+  "en": "Show it in the interface. A line such as “Runs on the module” tells people which choice is the light one.",
+  "t": "Tunjukkan di antarmukanya. Baris seperti “Berjalan di modul” memberi tahu orang pilihan mana yang ringan."
+ },
+ "99f529c1ce85": {
+  "en": "You want stripes to run down a small LED panel. The obvious way is to work out a new picture eight times a second and send each one. It looks good, and your app is now busy for as long as the stripes run.",
+  "t": "Anda ingin garis-garis bergerak turun di panel LED kecil. Cara yang jelas adalah menghitung gambar baru delapan kali per detik dan mengirim semuanya satu per satu. Hasilnya bagus, dan aplikasi Anda sekarang sibuk selama garis-garis itu berjalan."
+ },
+ "9d34f14fcded": {
+  "en": "<strong>Option A: Send every picture.</strong> The app draws and sends them all. It works for any animation, and it costs time on the computer and on the cable.",
+  "t": "<strong>Opsi A: Kirim setiap gambar.</strong> Aplikasi menggambar dan mengirim semuanya. Ini berlaku untuk animasi apa pun, dan memakan waktu di komputer serta di kabel."
+ },
+ "a3f7706a8f2f": {
+  "en": "The checkerboard repeats every 2 rows, so the device can have it. The wave is one round long, so it fits too. The stripes stay with the app.",
+  "t": "Papan catur berulang setiap 2 baris, jadi perangkat boleh mengambilnya. Gelombangnya sepanjang satu putaran, jadi ia juga pas. Garis-garisnya tetap di aplikasi."
+ },
+ "aaa713e4d6b1": {
+  "en": "The bar marks the join. In the first line, two rungs come almost together there. In the second, nothing gives the join away, and hardly anybody will notice that one gap in four is a row longer.",
+  "t": "Garis tegak menandai sambungannya. Pada baris pertama, dua anak tangga nyaris menempel di sana. Pada baris kedua, tidak ada yang membocorkan sambungannya, dan hampir tidak ada orang yang menyadari bahwa satu dari empat celah lebih panjang satu baris."
+ },
+ "aae3300e3bec": {
+  "en": "For this panel, a picture in pure black and white takes one command. A picture with shades of gray takes ten. Scrolling takes one command to start, and then none at all.",
+  "t": "Untuk panel ini, gambar hitam putih murni butuh satu perintah. Gambar dengan gradasi abu-abu butuh sepuluh. Bergulir butuh satu perintah untuk memulai, lalu tidak ada lagi sama sekali."
+ },
+ "ae8fa3343e6c": {
+  "en": "This is a good job for an AI assistant. Ask it to read the firmware and to answer three questions, with the line that proves each answer:",
+  "t": "Ini pekerjaan yang cocok untuk asisten AI. Minta ia membaca firmware dan menjawab tiga pertanyaan, dengan baris yang membuktikan setiap jawaban:"
+ },
+ "aefb93420397": {
+  "en": "Save this as <code>seam.py</code>. It compares each row with the row that is one full round later:",
+  "t": "Simpan ini sebagai <code>seam.py</code>. Ia membandingkan setiap baris dengan baris yang berjarak satu putaran penuh sesudahnya:"
+ },
+ "af2d0a85313c": {
+  "en": "Look for the same chance elsewhere. A browser can animate with CSS instead of a script, and a database can add up a column instead of sending you every row.",
+  "t": "Cari peluang yang sama di tempat lain. Browser bisa membuat animasi dengan CSS alih-alih skrip, dan basis data bisa menjumlahkan sebuah kolom alih-alih mengirimi Anda setiap baris."
+ },
+ "b517874dbd40": {
+  "en": "Then you read the documentation of the panel and find a command called “Animate”. The device can move the picture by itself. You send one picture, and your program goes to sleep. There is only one problem: once in every round, the stripes jump.",
+  "t": "Lalu Anda membaca dokumentasi panelnya dan menemukan perintah bernama “Animate”. Perangkat itu bisa menggerakkan gambarnya sendiri. Anda mengirim satu gambar, dan program Anda pergi tidur. Hanya ada satu masalah: sekali di setiap putaran, garis-garisnya melompat."
+ },
+ "b658ba1f233b": {
+  "en": "The fastest code in this app is the code that doesn’t run. Finding it took two things: reading what the hardware can do, and noticing that 34 can’t be divided by 4. Both were written down in a design proposal before any animation was built, so there was a clear rule to build and to test.",
+  "t": "Kode tercepat di aplikasi ini adalah kode yang tidak berjalan. Untuk menemukannya perlu dua hal: membaca apa yang bisa dilakukan perangkat kerasnya, dan menyadari bahwa 34 tidak habis dibagi 4. Keduanya sudah ditulis dalam proposal desain sebelum satu animasi pun dibangun, jadi ada aturan yang jelas untuk dibangun dan diuji."
+ },
+ "b75570c57f3a": {
+  "en": "Step 5: Let a test keep the rule",
+  "t": "Langkah 5: Biarkan pengujian menjaga aturannya"
+ },
+ "cfbb0d57f873": {
+  "en": "<strong>It isn’t free for the device.</strong> The panel still does the work. That saves time on your computer. How much power it saves was not measured.",
+  "t": "<strong>Bagi perangkat, ini tidak gratis.</strong> Panelnya tetap bekerja. Yang dihemat adalah waktu di komputer Anda. Berapa banyak daya yang dihemat tidak diukur."
+ },
+ "db3693ebdef3": {
+  "en": "<strong>It only goes one way.</strong> This panel scrolls down. The same helix in reverse is drawn by the app.",
+  "t": "<strong>Hanya satu arah.</strong> Panel ini bergulir ke bawah. Heliks yang sama dengan arah terbalik digambar oleh aplikasi."
+ },
+ "df262bc9f1a5": {
+  "en": "This is the step where a person helps most. A program can tell you that a pattern doesn’t fit. Whether a ladder with uneven rungs still looks right is up to your eyes.",
+  "t": "Inilah langkah di mana manusia paling membantu. Program bisa memberi tahu bahwa sebuah pola tidak pas. Apakah tangga dengan anak tangga yang tidak rata masih terlihat benar, itu tergantung mata Anda."
+ },
+ "e507e89a0ea3": {
+  "en": "If your software does work that another part of the system could do better, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you find the right place for it.",
+  "t": "Jika perangkat lunak Anda melakukan pekerjaan yang bisa dikerjakan lebih baik oleh bagian lain dari sistem, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> bisa membantu Anda menemukan tempat yang tepat untuknya."
+ },
+ "f49bb934dbbd": {
+  "en": "When the Device Can Do It for You: Building a Loop Without a Seam · Blog",
+  "t": "Saat Perangkat Bisa Mengerjakannya untuk Anda: Membangun Putaran Tanpa Sambungan · Blog"
+ },
+ "f51e13dde68b": {
+  "en": "Step 4: Watch out for rounding",
+  "t": "Langkah 4: Waspadai pembulatan"
+ },
+ "fef69394259b": {
+  "en": "This article shows how to find work that the device can do, and how to make a picture that loops without that jump. The math fits in ten lines of Python.",
+  "t": "Artikel ini menunjukkan cara menemukan pekerjaan yang bisa dilakukan perangkat, dan cara membuat gambar yang berulang tanpa lompatan itu. Hitungannya muat dalam sepuluh baris Python."
+ },
+ "ff1b3b7c2952": {
+  "en": "<strong>You lose control.</strong> The app no longer knows which row is on top. To change the picture, it stops the scrolling, sends the new one and starts again.",
+  "t": "<strong>Anda kehilangan kendali.</strong> Aplikasi tidak lagi tahu baris mana yang ada di atas. Untuk mengganti gambar, ia menghentikan guliran, mengirim yang baru dan memulai lagi."
+ },
+ "ffc832f48e3b": {
+  "en": "Write one test that goes through all animations. It plays each one for a full round and compares the last picture with the first. New animations are covered from the day they are added.",
+  "t": "Tulis satu pengujian yang memeriksa semua animasi. Ia memutar masing-masing selama satu putaran penuh dan membandingkan gambar terakhir dengan yang pertama. Animasi baru tercakup sejak hari ditambahkan."
+ }
+}

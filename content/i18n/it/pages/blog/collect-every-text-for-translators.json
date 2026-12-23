@@ -1,0 +1,174 @@
+{
+ "04125ff097dd": {
+  "en": "<strong>Option C: A script.</strong> It reads your scripts and your data files, and it runs in the build. It is worth it when much of the text is in data, or when nobody should have to remember the button.",
+  "t": "<strong>Opzione C: uno script.</strong> Legge i tuoi script e i tuoi file di dati, e gira nella build. Ne vale la pena quando gran parte del testo è nei dati, o quando nessuno dovrebbe doversi ricordare del pulsante."
+ },
+ "04321e977670": {
+  "en": "<strong>One file for each language</strong>, such as <code>pt.po</code>, with the same texts and their translations. People, or an AI, fill them in.",
+  "t": "<strong>Un file per ogni lingua</strong>, come <code>pt.po</code>, con gli stessi testi e le loro traduzioni. Li compilano le persone, o un’IA."
+ },
+ "0809625b39aa": {
+  "en": "The gettext tools do this part. <code>msgmerge</code> brings the new texts into each language and keeps what is already translated:",
+  "t": "Questa parte la fanno gli strumenti di gettext. <code>msgmerge</code> porta i testi nuovi in ogni lingua e conserva quello che è già tradotto:"
+ },
+ "0e2a15ec4c9c": {
+  "en": "Translators can only work with what they can see. A script that finds the text answers their question every time, not only on the day they ask. The conflicts it avoids are a bonus.",
+  "t": "I traduttori possono lavorare solo con quello che vedono. Uno script che trova il testo risponde alla loro domanda ogni volta, non solo il giorno in cui la fanno. I conflitti che evita sono un vantaggio in più."
+ },
+ "11ef6fe201c9": {
+  "en": "Text from your data goes through it as well, as <code>tr(fish.name)</code>. The script can’t see the name there, so you tell it which data file and field to read.",
+  "t": "Anche il testo dei tuoi dati passa di lì, come <code>tr(fish.name)</code>. Lo script lì non può vedere il nome, quindi gli dici quale file di dati e quale campo leggere."
+ },
+ "165e234f49d5": {
+  "en": "The format",
+  "t": "Il formato"
+ },
+ "2151f95674c6": {
+  "en": "<strong>It doesn’t read scenes.</strong> Text that you typed into a label in the Godot editor isn’t found. Set it from a script, or use Godot’s own generator.",
+  "t": "<strong>Non legge le scene.</strong> Il testo che hai scritto in un’etichetta nell’editor di Godot non viene trovato. Impostalo da uno script, o usa il generatore di Godot."
+ },
+ "25159bb8ebd1": {
+  "en": "Save this as <code>collect_text.py</code> next to your <code>game</code> folder. It needs only Python. <code>DATA</code> lists the data files, and the fields in them that players see.",
+  "t": "Salva questo come <code>collect_text.py</code> accanto alla tua cartella <code>game</code>. Gli serve solo Python. <code>DATA</code> elenca i file di dati e i campi che i giocatori vedono."
+ },
+ "28036034f41f": {
+  "en": "<strong>It doesn’t know plurals.</strong> “1 pearl” and “2 pearls” need <code>tr_n()</code>, and some languages have more than two forms. The longer version below handles them.",
+  "t": "<strong>Non conosce i plurali.</strong> “1 pearl” e “2 pearls” hanno bisogno di <code>tr_n()</code>, e alcune lingue hanno più di due forme. La versione lunga qui sotto li gestisce."
+ },
+ "377fbff73776": {
+  "en": "One file with every sentence, that changes only when a sentence does.",
+  "t": "Un solo file con tutte le frasi, che cambia solo quando cambia una frase."
+ },
+ "3f65b82b19b5": {
+  "en": "<strong>It is sorted by the English text.</strong> Sorted by script, two people who work on the same screen add their lines in the same place. Sorted by text, new lines land all over the file, and Git can merge them by itself. <a href=\"../build-a-merge-friendly-repo-for-ai-agents/\">Building a merge-friendly repository</a> has more of these.",
+  "t": "<strong>È ordinato per testo inglese.</strong> Se l’ordine è per script, due persone che lavorano sulla stessa schermata aggiungono le loro righe nello stesso punto. Se l’ordine è per testo, le righe nuove finiscono sparse in tutto il file, e Git riesce a unirle da solo. <a href=\"../build-a-merge-friendly-repo-for-ai-agents/\">Creare un repository facile da unire</a> ha altre idee come queste."
+ },
+ "4849bedc46f5": {
+  "en": "“Buy” is used in two places and gets translated once. The comments tell the translator where a text comes from. “Only bites after dark” is much easier to translate when you know that it is about an eel.",
+  "t": "“Buy” è usato in due posti e viene tradotto una volta sola. I commenti dicono al traduttore da dove viene un testo. “Only bites after dark” è molto più facile da tradurre quando sai che parla di un’anguilla."
+ },
+ "4e5f99452a35": {
+  "en": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/New-GodotPot\">New-GodotPot</a> is the longer version, with plurals and with rules for data files on the command line. For websites, there is <a href=\"../translate-a-static-site-ahead-of-time/\">translating a static site ahead of time</a>.",
+  "t": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/New-GodotPot\">New-GodotPot</a> è la versione lunga, con i plurali e con le regole per i file di dati dalla riga di comando. Per i siti web c’è <a href=\"../translate-a-static-site-ahead-of-time/\">tradurre un sito statico in anticipo</a>."
+ },
+ "5552c1d96210": {
+  "en": "<strong>There are no line numbers.</strong> Most tools write <code>scripts/shop.gd:42</code>. Add one line at the top of the script, and every number below it changes, along with the template. In my game, two open pull requests nearly always had a conflict in this file until the line numbers were removed.",
+  "t": "<strong>Non ci sono numeri di riga.</strong> La maggior parte degli strumenti scrive <code>scripts/shop.gd:42</code>. Aggiungi una riga in cima allo script, e cambiano tutti i numeri sotto, e con loro il modello. Nel mio gioco, due pull request aperte avevano quasi sempre un conflitto in questo file, finché i numeri di riga non sono stati tolti."
+ },
+ "5a2066f3d2d6": {
+  "en": "Step 2: Collect it",
+  "t": "Passo 2: raccoglilo"
+ },
+ "65176313d18e": {
+  "en": "When Translators Ask for the Text: Collecting Every String in Your Game · Blog",
+  "t": "Quando i traduttori chiedono il testo: raccogliere tutte le stringhe del tuo gioco · Blog"
+ },
+ "68bd317c36c3": {
+  "en": "<strong>It doesn’t judge.</strong> A correct file can hold a bad translation. Ask a player who speaks the language.",
+  "t": "<strong>Non giudica.</strong> Un file corretto può contenere una cattiva traduzione. Chiedi a un giocatore che parla quella lingua."
+ },
+ "78cc9a41fbd9": {
+  "en": "Somebody offers to translate your game into Portuguese. All they need is the text. It is in forty scripts, in the list of fish, in the names of the towns, and in one message that only shows up when the bag is full. You copy what you can find into a spreadsheet. A week later you change three sentences, and the spreadsheet is wrong.",
+  "t": "Qualcuno si offre di tradurre il tuo gioco in portoghese. Gli serve solo il testo. È in quaranta script, nell’elenco dei pesci, nei nomi delle città e in un messaggio che compare solo quando la borsa è piena. Copi quello che trovi in un foglio di calcolo. Una settimana dopo cambi tre frasi, e il foglio di calcolo è sbagliato."
+ },
+ "7e348f623f86": {
+  "en": "Step 4: Let the build check it",
+  "t": "Passo 4: lascia che la build lo controlli"
+ },
+ "87c813eb9257": {
+  "en": "Step 3: Update the languages",
+  "t": "Passo 3: aggiorna le lingue"
+ },
+ "8e54c466f99b": {
+  "en": "<strong>Option A: A spreadsheet.</strong> Godot reads CSV files too. For a small game with two languages, this is enough.",
+  "t": "<strong>Opzione A: un foglio di calcolo.</strong> Godot legge anche i file CSV. Per un piccolo gioco in due lingue, basta."
+ },
+ "94e7b2fec9d2": {
+  "en": "In the second one, the finished sentence exists only while the game runs. No tool can find it in the code, and no translator can move the number to where their language needs it.",
+  "t": "Nel secondo caso, la frase finita esiste solo mentre il gioco è in esecuzione. Nessuno strumento può trovarla nel codice, e nessun traduttore può spostare il numero dove serve alla sua lingua."
+ },
+ "a2107ce9ada1": {
+  "en": "It kept the old translation as a suggestion and marked it <code>fuzzy</code>. Godot doesn’t show fuzzy texts, so the player sees English until somebody has looked at it.",
+  "t": "Ha tenuto la vecchia traduzione come suggerimento e l’ha segnata come <code>fuzzy</code>. Godot non mostra i testi fuzzy, quindi il giocatore vede l’inglese finché qualcuno non li ha controllati."
+ },
+ "a75d37b6b79a": {
+  "en": "<strong>A template</strong>, <code>messages.pot</code>, with every English text and no translations. A script writes it.",
+  "t": "<strong>Un modello</strong>, <code>messages.pot</code>, con tutti i testi inglesi e nessuna traduzione. Lo scrive uno script."
+ },
+ "aaea01866b3e": {
+  "en": "Use the same idea for an app. Change the pattern in <code>CALL</code> to the function that your code uses.",
+  "t": "Usa la stessa idea per un’app. Cambia lo schema in <code>CALL</code> con la funzione che usa il tuo codice."
+ },
+ "ae9042d2bdd0": {
+  "en": "In the test, “Fish market” became “The fish market” after it had been translated. This is what <code>msgmerge</code> made of it:",
+  "t": "Nel test, “Fish market” è diventato “The fish market” dopo essere stato tradotto. Ecco che cosa ne ha fatto <code>msgmerge</code>:"
+ },
+ "af1205f2a6ee": {
+  "en": "<strong>It reads one line at a time.</strong> It doesn’t see a <code>tr()</code> call with its text on the next line.",
+  "t": "<strong>Legge una riga alla volta.</strong> Non vede una chiamata a <code>tr()</code> che ha il testo nella riga successiva."
+ },
+ "b6c8ba53e73e": {
+  "en": "Keep a short list of names and how to write them in each language, and give it to every translator, human or AI.",
+  "t": "Tieni un breve elenco di nomi e di come si scrivono in ogni lingua, e dallo a ogni traduttore, umano o IA."
+ },
+ "c2678f20ffc5": {
+  "en": "Godot <a href=\"https://docs.godotengine.org/en/4.7/tutorials/i18n/localization_using_gettext.html\">reads <code>.po</code> files directly</a>. So do many other tools, and free editors such as Poedit.",
+  "t": "Godot <a href=\"https://docs.godotengine.org/en/4.7/tutorials/i18n/localization_using_gettext.html\">legge direttamente i file <code>.po</code></a>. Lo fanno anche molti altri strumenti ed editor gratuiti come Poedit."
+ },
+ "c540bba859c4": {
+  "en": "Two choices were made on purpose, and both were learned from real merge conflicts.",
+  "t": "Due scelte sono state fatte apposta, e tutte e due sono state imparate da veri conflitti di merge."
+ },
+ "c85f69536807": {
+  "en": "<strong>Option B: Godot’s own generator.</strong> In the project settings, under <strong>Localization</strong>, <strong>Template Generation</strong>, you list your scenes and scripts and press <strong>Generate</strong>. It also finds text that you typed into a scene. Try this first. Somebody has to press the button, though, and text in your own data files needs a plugin.",
+  "t": "<strong>Opzione B: il generatore di Godot.</strong> Nelle impostazioni del progetto, in <strong>Localization</strong>, <strong>Template Generation</strong>, elenchi le tue scene e i tuoi script e premi <strong>Generate</strong>. Trova anche il testo che hai scritto dentro una scena. Prova prima questo. Qualcuno però deve premere il pulsante, e il testo nei tuoi file di dati richiede un plugin."
+ },
+ "d8849ec9e210": {
+  "en": "It finds the texts in the scripts and in the data, and it complains about the one that it can’t read:",
+  "t": "Trova i testi negli script e nei dati, e si lamenta di quello che non riesce a leggere:"
+ },
+ "d8e1d552f5dd": {
+  "en": "Step 1: Mark the text",
+  "t": "Passo 1: segna il testo"
+ },
+ "d93b50a17eaa": {
+  "en": "When Translators Ask for the Text: Collecting Every String in Your Game",
+  "t": "Quando i traduttori chiedono il testo: raccogliere tutte le stringhe del tuo gioco"
+ },
+ "e07172362968": {
+  "en": "There is also no creation date, so the same game always gives the same file.",
+  "t": "Non c’è nemmeno una data di creazione, quindi lo stesso gioco dà sempre lo stesso file."
+ },
+ "e2cb45573741": {
+  "en": "If your app or game should speak more languages, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you get the text out of the code and keep it in order.",
+  "t": "Se la tua app o il tuo gioco dovrebbe parlare più lingue, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> può aiutarti a tirare fuori il testo dal codice e a tenerlo in ordine."
+ },
+ "e8332f9785ee": {
+  "en": "In Godot, text that should be translated goes through <code>tr()</code>. Always give it a fixed text, and fill in names and numbers afterwards:",
+  "t": "In Godot, il testo da tradurre passa per <code>tr()</code>. Dagli sempre un testo fisso, e inserisci nomi e numeri dopo:"
+ },
+ "ec877078c037": {
+  "en": "<a href=\"https://www.gnu.org/software/gettext/\">gettext</a> is decades old and still everywhere. It has two kinds of files:",
+  "t": "<a href=\"https://www.gnu.org/software/gettext/\">gettext</a> ha decenni e si trova ancora ovunque. Ha due tipi di file:"
+ },
+ "edfa0ee5ad55": {
+  "en": "Collect every translatable text from a Godot game's scripts and data files into one POT file, keep it in order, and let the build notice missing ones.",
+  "t": "Raccogli tutti i testi traducibili degli script e dei file di dati di un gioco Godot in un unico file POT, tienilo in ordine e lascia che la build segnali quelli mancanti."
+ },
+ "f67153e4bce3": {
+  "en": "This writes nothing. It ends with an error when the template is out of date, or when a text can’t be read. Now nobody can add a sentence and forget the translators.",
+  "t": "Questo non scrive niente. Finisce con un errore quando il modello non è aggiornato, o quando un testo non si può leggere. Ora nessuno può aggiungere una frase e dimenticarsi dei traduttori."
+ },
+ "f6eda94061ed": {
+  "en": "Why the file is so plain",
+  "t": "Perché il file è così semplice"
+ },
+ "f79ed733aac1": {
+  "en": "This article shows how to let a script collect the text, in a format that translators and their tools already know. My fishing game does it this way, with about 3,500 texts and 14 languages.",
+  "t": "Questo articolo mostra come lasciare che sia uno script a raccogliere il testo, in un formato che i traduttori e i loro strumenti conoscono già. Il mio gioco di pesca fa così, con circa 3.500 testi e 14 lingue."
+ },
+ "fd72ae9dbcab": {
+  "en": "This is part of the file:",
+  "t": "Questa è una parte del file:"
+ }
+}

@@ -1,0 +1,170 @@
+{
+ "03e5b8a67264": {
+  "en": "<strong>It isn’t exact to the millisecond.</strong> The same documentation says that the timer follows the system clock, which moves in steps of about 15 milliseconds on older versions of Windows. For sound or fast games, you need another kind of timer.",
+  "t": "<strong>มันไม่แม่นถึงมิลลิวินาที</strong> เอกสารเดียวกันบอกว่าตัวจับเวลาตามนาฬิกาของระบบ ซึ่งเดินทีละประมาณ 15 มิลลิวินาทีบน Windows รุ่นเก่า สำหรับเสียงหรือเกมที่เร็ว คุณต้องใช้ตัวจับเวลาอีกแบบ"
+ },
+ "08bc54d54441": {
+  "en": "One such app is hard to notice. A laptop runs many programs at once, and a processor saves the most power when it is left alone for a while. This article shows how to replace the fixed timer with one that knows when the next change is due.",
+  "t": "แอปแบบนี้แค่ตัวเดียวสังเกตได้ยาก แล็ปท็อปรันหลายโปรแกรมพร้อมกัน และตัวประมวลผลประหยัดไฟได้มากที่สุดเมื่อถูกปล่อยไว้เฉย ๆ สักพัก บทความนี้แสดงวิธีแทนตัวจับเวลาตายตัวด้วยตัวที่รู้ว่าการเปลี่ยนครั้งถัดไปคือเมื่อไร"
+ },
+ "103694fee7d0": {
+  "en": "Your app shows the time in a corner of the screen. It has nothing else to do. Still, it wakes up twenty times a second, all day long, looks at the clock, finds that it is still 9:41, and goes back to sleep.",
+  "t": "แอปของคุณแสดงเวลาที่มุมจอ ไม่มีอย่างอื่นต้องทำ แต่มันก็ยังตื่นวินาทีละยี่สิบครั้งทั้งวัน ดูนาฬิกา พบว่ายังเป็น 9:41 แล้วกลับไปหลับ"
+ },
+ "172a30957c00": {
+  "en": "when the clock or the time zone was changed.",
+  "t": "เมื่อมีการเปลี่ยนนาฬิกาหรือเขตเวลา"
+ },
+ "27a6db8fbb39": {
+  "en": "<strong>Option B: A slower timer.</strong> Check once a second. This is twenty times better, and it brings a new problem: the minute now changes up to a second late.",
+  "t": "<strong>ทางเลือก B: ตัวจับเวลาที่ช้าลง</strong> ตรวจวินาทีละครั้ง ดีขึ้นยี่สิบเท่า และนำปัญหาใหม่มา: ตอนนี้นาทีเปลี่ยนช้าได้ถึงหนึ่งวินาที"
+ },
+ "30ebf30e78bf": {
+  "en": "Option C fits anything that knows its own future: clocks, slow animations, reminders, retries and data that expires.",
+  "t": "ทางเลือก C เหมาะกับทุกอย่างที่รู้อนาคตของตัวเอง: นาฬิกา แอนิเมชันช้า ๆ การเตือน การลองใหม่ และข้อมูลที่หมดอายุ"
+ },
+ "36258ac853d0": {
+  "en": "The examples need the .NET 10 SDK. Each one is a single file that you start with <code>dotnet run</code>.",
+  "t": "ตัวอย่างต้องใช้ .NET 10 SDK แต่ละตัวเป็นไฟล์เดียวที่คุณเริ่มด้วย <code>dotnet run</code>"
+ },
+ "365531f187f3": {
+  "en": "The last line is worth a thought. One part that wants every second sets the pace for the whole app. If the seconds on your clock aren’t important, leaving them out saves 59 of 60 wake-ups.",
+  "t": "บรรทัดสุดท้ายควรค่าแก่การคิด ส่วนเดียวที่ต้องการทุกวินาทีเป็นตัวกำหนดจังหวะของทั้งแอป ถ้าวินาทีบนนาฬิกาของคุณไม่สำคัญ การตัดมันออกประหยัดการตื่น 59 จาก 60 ครั้ง"
+ },
+ "39c73b0c216f": {
+  "en": "<strong>Option A: A fast timer.</strong> Check every 50 milliseconds and act when something changed. It is the easiest code to write, and it can’t miss anything. For a game that draws a new picture every time, it is right.",
+  "t": "<strong>ทางเลือก A: ตัวจับเวลาที่เร็ว</strong> ตรวจทุก 50 มิลลิวินาทีและทำงานเมื่อมีอะไรเปลี่ยน เป็นโค้ดที่เขียนง่ายที่สุดและไม่มีทางพลาดอะไร สำหรับเกมที่วาดภาพใหม่ทุกครั้ง มันถูกต้องแล้ว"
+ },
+ "4ef0c31ff35d": {
+  "en": "“Check often” feels safe, and that is why it is everywhere. “When is this next due?” is a better question, because it makes you say what your app is waiting for. Once you know that, most of the work disappears.",
+  "t": "“ตรวจบ่อย ๆ” ให้ความรู้สึกปลอดภัย มันจึงมีอยู่ทุกที่ “ครั้งถัดไปคือเมื่อไร?” เป็นคำถามที่ดีกว่า เพราะมันทำให้คุณต้องบอกว่าแอปกำลังรออะไร เมื่อรู้ข้อนั้นแล้ว งานส่วนใหญ่ก็หายไป"
+ },
+ "4fe3cd30ff8c": {
+  "en": "That app adds one more idea. Time only counts while its clock runs, so an animation that was paused continues where it stopped, and doesn’t jump ahead.",
+  "t": "แอปนั้นเพิ่มอีกหนึ่งแนวคิด เวลานับเฉพาะตอนที่นาฬิกาของมันเดิน แอนิเมชันที่ถูกหยุดชั่วคราวจึงเล่นต่อจากจุดที่หยุด และไม่กระโดดข้ามไป"
+ },
+ "5618ce2d707b": {
+  "en": "Write the number of wake-ups to <a href=\"../log-performance-once-a-minute/\">a performance log</a> and look at it after a week.",
+  "t": "เขียนจำนวนการตื่นลงใน<a href=\"../log-performance-once-a-minute/\">ล็อกประสิทธิภาพ</a> แล้วกลับมาดูหลังหนึ่งสัปดาห์"
+ },
+ "673fbee2f90d": {
+  "en": "Step 4: Wake it when the world changes",
+  "t": "ขั้นตอนที่ 4: ปลุกมันเมื่อโลกเปลี่ยน"
+ },
+ "686d2d13163c": {
+  "en": "If you have software that is busy doing nothing, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you find out what it is waiting for.",
+  "t": "ถ้าคุณมีซอฟต์แวร์ที่ยุ่งอยู่กับการไม่ทำอะไร <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> ช่วยคุณหาว่ามันกำลังรออะไรอยู่ได้"
+ },
+ "688962f3e951": {
+  "en": "Use .NET’s <code>TimeProvider</code> instead of <code>DateTimeOffset.Now</code>, so that your tests can move the clock. <a href=\"../test-a-device-app-without-the-device/\">Test a device app without the device</a> shows how.",
+  "t": "ใช้ <code>TimeProvider</code> ของ .NET แทน <code>DateTimeOffset.Now</code> เพื่อให้การทดสอบของคุณเลื่อนนาฬิกาได้ <a href=\"../test-a-device-app-without-the-device/\">ทดสอบแอปอุปกรณ์โดยไม่มีอุปกรณ์</a>แสดงวิธีทำ"
+ },
+ "6cfd56b6655b": {
+  "en": "Save this as <code>due.cs</code>. The work is a function that returns how long to wait. <code>null</code> means that nothing will change until somebody calls <code>Wake()</code>.",
+  "t": "บันทึกเป็น <code>due.cs</code> งานคือฟังก์ชันที่คืนค่าว่าต้องรอนานเท่าไร <code>null</code> แปลว่าจะไม่มีอะไรเปลี่ยนจนกว่าจะมีคนเรียก <code>Wake()</code>"
+ },
+ "6d3ce1ef0550": {
+  "en": "<strong>Waking up a moment too early.</strong> If the timer fires at 9:41:59.99, the app shows 9:41 again. The extra 20 milliseconds in <code>NextMinute</code> push it safely over the line.",
+  "t": "<strong>ตื่นเร็วไปนิดเดียว</strong> ถ้าตัวจับเวลาทำงานตอน 9:41:59.99 แอปจะแสดง 9:41 อีกครั้ง 20 มิลลิวินาทีที่เพิ่มไว้ใน <code>NextMinute</code> ดันมันข้ามเส้นไปอย่างปลอดภัย"
+ },
+ "746147a18cba": {
+  "en": "Step 2: Let the work say when it is next needed",
+  "t": "ขั้นตอนที่ 2: ให้งานบอกเองว่าต้องใช้มันอีกเมื่อไร"
+ },
+ "7bae1c912f36": {
+  "en": "The app’s own log on my Framework Laptop 16 shows the same idea at work. With falling snow at 8 steps a second, its clock woke up 480 times a minute, which is exactly 8 a second. With the lid closed and the LEDs off, it didn’t wake up at all.",
+  "t": "ล็อกของแอปเองบน Framework Laptop 16 ของผมแสดงแนวคิดเดียวกันในการใช้งานจริง เมื่อหิมะตกที่ 8 ขั้นต่อวินาที นาฬิกาของมันตื่น 480 ครั้งต่อนาที ซึ่งเท่ากับ 8 ครั้งต่อวินาทีพอดี เมื่อปิดฝาและปิด LED มันไม่ตื่นเลย"
+ },
+ "7bd4fcc3c47e": {
+  "en": "An app rarely shows only one thing. Give each part its own answer, and sleep until the earliest of them. This program jumps through one hour without waiting for it, so you can check the plan before you build it. Save it as <code>simulate.cs</code>:",
+  "t": "แอปแทบไม่เคยแสดงแค่อย่างเดียว ให้แต่ละส่วนมีคำตอบของตัวเอง แล้วหลับจนถึงคำตอบที่เร็วที่สุด โปรแกรมนี้กระโดดผ่านหนึ่งชั่วโมงโดยไม่ต้องรอ คุณจึงตรวจแผนได้ก่อนสร้างจริง บันทึกเป็น <code>simulate.cs</code>:"
+ },
+ "7f1b4abdb553": {
+  "en": "Ask when the next change is due, and sleep until then.",
+  "t": "ถามว่าการเปลี่ยนครั้งถัดไปคือเมื่อไร แล้วหลับจนถึงตอนนั้น"
+ },
+ "8169aaab83a7": {
+  "en": "Three useful wake-ups, and 2,398 that found nothing to do.",
+  "t": "ตื่นที่มีประโยชน์สามครั้ง และ 2,398 ครั้งที่ไม่เจออะไรให้ทำ"
+ },
+ "8923ae33ceb7": {
+  "en": "Step 3: Combine several things",
+  "t": "ขั้นตอนที่ 3: รวมหลายอย่างเข้าด้วยกัน"
+ },
+ "8ccade719391": {
+  "en": "When an Idle App Never Rests: Building a Clock That Waits · Blog",
+  "t": "เมื่อแอปที่ว่างงานไม่เคยได้พัก: สร้างนาฬิกาที่รอเป็น · บล็อก"
+ },
+ "8f922abbf227": {
+  "en": "<strong>It doesn’t help when you really poll.</strong> If you wait for a file, a device or a message, use the event that the system offers for it. Only ask again and again when there is none.",
+  "t": "<strong>มันไม่ช่วยเมื่อคุณต้องวนถามจริง ๆ</strong> ถ้าคุณรอไฟล์ อุปกรณ์ หรือข้อความ ให้ใช้เหตุการณ์ที่ระบบมีให้ วนถามซ้ำ ๆ เฉพาะเมื่อไม่มีเหตุการณ์แบบนั้น"
+ },
+ "95ed3c3f7465": {
+  "en": "when the window becomes visible again;",
+  "t": "เมื่อหน้าต่างกลับมามองเห็นได้;"
+ },
+ "ad39052b9a7d": {
+  "en": "<a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager\">Deo’s LED Matrix Manager</a>, a tray app that Claude wrote under my architecture, made this change in <a href=\"../push-ai-written-code-to-be-fast/\">its performance pass</a>. It also changed the worker that talks to each LED panel. It used to wake up every second to look for work, and now it sleeps until something is sent, or until the next sign of life that the panel needs. In a comparison with simulated panels, showing a clock went from 6,479 thread wake-ups a minute to 29.",
+  "t": "<a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager\">Deo’s LED Matrix Manager</a> แอปในถาดระบบที่ Claude เขียนภายใต้สถาปัตยกรรมของผม ทำการเปลี่ยนนี้ใน<a href=\"../push-ai-written-code-to-be-fast/\">รอบตรวจประสิทธิภาพ</a> มันยังเปลี่ยน worker ที่คุยกับแผง LED แต่ละแผงด้วย เมื่อก่อนตื่นทุกวินาทีเพื่อหางาน ตอนนี้หลับจนกว่าจะมีการส่งอะไร หรือจนถึงสัญญาณชีพครั้งถัดไปที่แผงต้องการ ในการเปรียบเทียบกับแผงจำลอง การแสดงนาฬิกาลดการตื่นของเธรดจาก 6,479 ครั้งต่อนาทีเหลือ 29"
+ },
+ "add5d030d9d4": {
+  "en": "Search your code for repeating timers, and add a comment to each one that stays, with the reason.",
+  "t": "ค้นหาตัวจับเวลาแบบซ้ำในโค้ดของคุณ แล้วเพิ่มความคิดเห็นพร้อมเหตุผลให้ทุกตัวที่ยังอยู่"
+ },
+ "b17872117d20": {
+  "en": "when the computer comes back from sleep;",
+  "t": "เมื่อคอมพิวเตอร์ตื่นจากโหมดสลีป;"
+ },
+ "b52048e37aad": {
+  "en": "A fixed timer hides a mistake that this version doesn’t forgive: if something changes and nobody calls <code>Wake()</code>, the screen stays old. Call it in these places:",
+  "t": "ตัวจับเวลาตายตัวซ่อนความผิดพลาดที่เวอร์ชันนี้ไม่ยกโทษให้: ถ้ามีอะไรเปลี่ยนแล้วไม่มีใครเรียก <code>Wake()</code> หน้าจอก็จะค้างของเก่า เรียกมันในจุดเหล่านี้:"
+ },
+ "b61ed2cbeeaf": {
+  "en": "<strong>Option C: Sleep until it is due.</strong> Every time the app wakes up, it does its work, works out when the next change comes, and sets the timer for that moment. If nothing will change, it doesn’t set one.",
+  "t": "<strong>ทางเลือก C: หลับจนถึงเวลา</strong> ทุกครั้งที่แอปตื่น มันทำงานของมัน คำนวณว่าการเปลี่ยนครั้งถัดไปมาเมื่อไร แล้วตั้งตัวจับเวลาไว้ที่ช่วงเวลานั้น ถ้าไม่มีอะไรจะเปลี่ยน มันก็ไม่ตั้ง"
+ },
+ "b934de4c1b85": {
+  "en": "<strong>A wait of zero.</strong> A wrong calculation can ask for zero milliseconds, again and again, and use a whole processor core. <code>Shortest</code> puts a floor under it.",
+  "t": "<strong>รอศูนย์</strong> การคำนวณที่ผิดอาจขอศูนย์มิลลิวินาทีซ้ำแล้วซ้ำอีก และกินตัวประมวลผลไปทั้งคอร์ <code>Shortest</code> วางพื้นรองไว้ข้างใต้"
+ },
+ "bdd5f532c568": {
+  "en": "There is one gain that you get for free. Microsoft’s documentation <a href=\"https://learn.microsoft.com/dotnet/api/system.threading.timer\">warns</a> that a repeating timer can call your code twice at the same time when the work takes longer than the interval. A timer that is set again after the work can’t get ahead of itself.",
+  "t": "มีข้อดีหนึ่งอย่างที่ได้มาฟรี เอกสารของ Microsoft <a href=\"https://learn.microsoft.com/dotnet/api/system.threading.timer\">เตือน</a>ว่าตัวจับเวลาแบบซ้ำอาจเรียกโค้ดของคุณสองครั้งพร้อมกันเมื่องานใช้เวลานานกว่าช่วงห่าง ตัวจับเวลาที่ตั้งใหม่หลังงานเสร็จวิ่งแซงตัวเองไม่ได้"
+ },
+ "c0b5438d23d1": {
+  "en": "This is the usual version, with a counter added. Save it as <code>fixed.cs</code>:",
+  "t": "นี่คือเวอร์ชันทั่วไป เพิ่มตัวนับเข้าไป บันทึกเป็น <code>fixed.cs</code>:"
+ },
+ "c1761aae1048": {
+  "en": "<strong>Skipping when busy.</strong> With a fixed timer, it is common to skip a turn if the last one is still running. Here a skipped turn is the last turn. <code>Run()</code> waits for the lock instead.",
+  "t": "<strong>ข้ามเมื่อยุ่ง</strong> กับตัวจับเวลาตายตัว เป็นเรื่องปกติที่จะข้ามหนึ่งรอบถ้ารอบก่อนยังรันอยู่ ที่นี่รอบที่ถูกข้ามคือรอบสุดท้าย <code>Run()</code> จึงรอล็อกแทน"
+ },
+ "cb59a90669cb": {
+  "en": "<strong>An error that stops the clock.</strong> A fixed timer simply comes back. This one is only set again at the end of the work, so an error would silence it for good. The <code>catch</code> keeps a next attempt.",
+  "t": "<strong>ข้อผิดพลาดที่หยุดนาฬิกา</strong> ตัวจับเวลาตายตัวก็แค่กลับมาอีก ตัวนี้ถูกตั้งใหม่ตอนจบงานเท่านั้น ข้อผิดพลาดจึงทำให้มันเงียบไปตลอด <code>catch</code> เก็บการลองครั้งถัดไปไว้"
+ },
+ "d5b4111b1c19": {
+  "en": "<strong>It wasn’t measured on a battery.</strong> The programs in this article ran on Linux, and they count wake-ups. The laptop’s log counts them too, and it was only added after the change. How much time a laptop gains depends on everything else that runs on it.",
+  "t": "<strong>มันไม่ได้วัดบนแบตเตอรี่</strong> โปรแกรมในบทความนี้รันบน Linux และนับการตื่น ล็อกของแล็ปท็อปก็นับการตื่นเช่นกัน และถูกเพิ่มหลังการเปลี่ยนแล้วเท่านั้น แล็ปท็อปจะใช้ได้นานขึ้นเท่าไรขึ้นอยู่กับทุกอย่างอื่นที่รันอยู่บนมัน"
+ },
+ "d9b6118b9296": {
+  "en": "The picture is the same, and the minute changes at the same moment. The app was awake three times.",
+  "t": "ภาพเหมือนเดิม และนาทีเปลี่ยนในจังหวะเดียวกัน แอปตื่นแค่สามครั้ง"
+ },
+ "de001ce88c28": {
+  "en": "after a setting or the content changed;",
+  "t": "หลังจากการตั้งค่าหรือเนื้อหาเปลี่ยน;"
+ },
+ "ecccd423741c": {
+  "en": "This list is short, and it is the real work of the change. Ask your AI assistant for it: “List every event that can change what we show, and where we wake the clock for it.”",
+  "t": "รายการนี้สั้น และเป็นงานจริงของการเปลี่ยนครั้งนี้ ขอมันจากผู้ช่วย AI ของคุณ: “เขียนรายการทุกเหตุการณ์ที่เปลี่ยนสิ่งที่เราแสดงได้ และบอกว่าเราปลุกนาฬิกาตรงไหนสำหรับแต่ละเหตุการณ์”"
+ },
+ "fa24ba7c402c": {
+  "en": "Step 1: Count what you have",
+  "t": "ขั้นตอนที่ 1: นับสิ่งที่คุณมี"
+ },
+ "fbf9b15fb424": {
+  "en": "Four traps",
+  "t": "กับดักสี่ข้อ"
+ }
+}

@@ -1,0 +1,138 @@
+{
+ "035071d7573c": {
+  "en": "<strong>Option A: Fix the output by hand.</strong> It works once. The export runs again on Tuesday.",
+  "t": "<strong>選択肢 A：出力を手で直す。</strong>一度は効きます。火曜日にはまた書き出しが動きます。"
+ },
+ "03b34e8afed0": {
+  "en": "The rules",
+  "t": "ルール"
+ },
+ "168fa3bfe0c9": {
+  "en": "If your build depends on fixes that only one person remembers, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you turn them into steps that run by themselves.",
+  "t": "1 人しか覚えていない修正にビルドが頼っているなら、<a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> が、それを自動で動く手順に変えるお手伝いをします。"
+ },
+ "199d059c5d55": {
+  "en": "Step 2: Look before you change anything",
+  "t": "ステップ 2：変える前に見る"
+ },
+ "1ba95296ba22": {
+  "en": "<strong>Look for the exact text, and expect it exactly once.</strong> If it is missing, the tool has changed. If it is there twice, you don’t know which one you are changing.",
+  "t": "<strong>完全に一致する文を探し、ちょうど 1 回だけあることを求めます。</strong>なければ、ツールが変わったということです。2 回あれば、どちらを変えているのか分かりません。"
+ },
+ "1bdb5a632191": {
+  "en": "My fishing game is made with Godot, which can export a game as a web page that also works offline. Its offline part answered from the saved copy first. After a new release, players could still get the old game. The game needed the opposite: the newest version first, and the saved copy for bad connections. Godot writes that file itself, on every export.",
+  "t": "私の釣りゲームは Godot で作っています。Godot は、オフラインでも動くウェブページとしてゲームを書き出せます。そのオフラインの部分は、保存したコピーを先に返していました。新しいリリースの後でも、プレイヤーに古いゲームが届くことがあったのです。ゲームに必要なのは逆でした。最新バージョンが先で、保存したコピーは接続が悪いときのためです。Godot はそのファイルを、書き出しのたびに自分で書きます。"
+ },
+ "1f8c1b5f371e": {
+  "en": "This is also what you want to show a colleague in a review: the difference, and the reason for each line.",
+  "t": "これは、レビューで同僚に見せたいものでもあります。差分と、各行の理由です。"
+ },
+ "24e470fe472f": {
+  "en": "<strong>Say why.</strong> Each change has a reason next to it. In a year, somebody has to decide whether it is still needed.",
+  "t": "<strong>理由を書きます。</strong>どの変更にも、隣に理由があります。1 年後、まだ必要かどうかを誰かが決めなければなりません。"
+ },
+ "25f6a1c5544e": {
+  "en": "When the Generator Is Almost Right: Patching Files Another Tool Writes · Blog",
+  "t": "ジェネレーターがあと一歩のとき：別のツールが書いたファイルにパッチを当てる · ブログ"
+ },
+ "28bc7de189e9": {
+  "en": "Write down which version of the tool the patches were made for, and print it in the error message.",
+  "t": "どのバージョンのツールのためのパッチかを書き留め、エラーメッセージに表示します。"
+ },
+ "3b5d4e306a6a": {
+  "en": "The script ends with an error, so the build stops. The changes to <code>index.html</code> would still have worked, and they weren’t written either. You read the new worker, decide whether your patch is still needed, and update one line.",
+  "t": "スクリプトはエラーで終わるので、ビルドが止まります。<code>index.html</code> の変更は今でも成功したはずですが、それも書き込まれていません。新しいワーカーを読み、パッチがまだ必要かを決め、1 行を更新します。"
+ },
+ "3f8b84407d42": {
+  "en": "<strong>It isn’t for large changes.</strong> Five short patches are easy to follow. When you replace half of a file, write your own file instead.",
+  "t": "<strong>大きな変更には向きません。</strong>短いパッチが 5 つなら簡単に追えます。ファイルの半分を置き換えるなら、自分でファイルを書いてください。"
+ },
+ "3fc815ff4046": {
+  "en": "The first run without <code>--dry-run</code> writes the files. The second one has nothing to do:",
+  "t": "<code>--dry-run</code> を付けない最初の実行で、ファイルが書き込まれます。2 回目はすることがありません。"
+ },
+ "41a1d458e6fd": {
+  "en": "<strong>Option D: Search and replace that can say no.</strong> The same idea, with a few rules around it. That is what we build here.",
+  "t": "<strong>選択肢 D：「だめ」と言える検索と置き換え。</strong>同じ考え方に、いくつかのルールを付けます。ここで作るのはこれです。"
+ },
+ "458e386e8944": {
+  "en": "<strong>Option C: Search and replace after the export.</strong> One line of <code>sed</code> in your build does it. When the text isn’t there, <code>sed</code> changes nothing and reports nothing. The build stays green, and the old problem is back.",
+  "t": "<strong>選択肢 C：書き出しの後に検索して置き換える。</strong>ビルドに <code>sed</code> を 1 行書けばできます。文が見つからないとき、<code>sed</code> は何も変えず、何も知らせません。ビルドは緑のままで、古い問題が戻ってきます。"
+ },
+ "4ea6bea54c04": {
+  "en": "The check for “already done” comes before the check for the old text, and the order matters. The second patch keeps <code>&lt;/title&gt;</code> and adds a line after it. The other way around, each run would add one more description.",
+  "t": "「もう済んでいる」かどうかのチェックは、古い文のチェックより先に来ます。この順番が大事です。2 つ目のパッチは <code>&lt;/title&gt;</code> を残し、その後に 1 行加えます。順番が逆だと、動かすたびに説明が 1 つずつ増えてしまいます。"
+ },
+ "5edcb8f3ace5": {
+  "en": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Update-GodotWebExport\">Update-GodotWebExport</a> is the script for Godot, with the network-first worker and a few more fixes. It was written for the export of Godot 4.7.",
+  "t": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Update-GodotWebExport\">Update-GodotWebExport</a> は Godot 用のスクリプトで、ネットワークを優先するワーカーと、ほかのいくつかの修正が入っています。Godot 4.7 の書き出し用に書きました。"
+ },
+ "7277ec806a8d": {
+  "en": "Pin the tool to that version, so that an update happens when you choose it. <a href=\"../check-every-program-your-build-downloads/\">Checking every program your build downloads</a> shows how.",
+  "t": "ツールをそのバージョンに固定し、更新は自分が選んだときに起きるようにします。<a href=\"../check-every-program-your-build-downloads/\">ビルドがダウンロードするすべてのプログラムを確認する</a>で方法を紹介しています。"
+ },
+ "786463bc7871": {
+  "en": "<strong>Option B: Change the tool.</strong> Look for this first. Many tools have a template or a setting for the part you need, and then you should use it. If they don’t, you would have to keep your own copy of the tool and update it forever.",
+  "t": "<strong>選択肢 B：ツールを変える。</strong>まずこれを探してください。多くのツールには、必要な部分のテンプレートや設定があり、あるなら使うべきです。なければ、ツールの自分用コピーを持ち、永遠に更新し続けることになります。"
+ },
+ "8322e67daf0e": {
+  "en": "<strong>Write nothing until every change has worked.</strong> A half-patched export is worse than the original, because it looks finished.",
+  "t": "<strong>すべての変更が成功するまで、何も書き込みません。</strong>半分だけパッチの当たった書き出しは、元のものより悪いのです。完成しているように見えるからです。"
+ },
+ "93aef05dd48f": {
+  "en": "Save this as <code>patch_export.py</code>. It needs only Python. The list at the top is the part that you change.",
+  "t": "これを <code>patch_export.py</code> という名前で保存します。必要なのは Python だけです。変更するのは先頭の一覧です。"
+ },
+ "948b323354f0": {
+  "en": "Now pretend that the tool had an update. Its worker uses <code>??</code> where it had <code>||</code> before. It is one small change that no human would notice:",
+  "t": "ここで、ツールが更新されたとしましょう。ワーカーは、以前 <code>||</code> だったところに <code>??</code> を使っています。人間なら誰も気づかない小さな変更です。"
+ },
+ "a2ed95edee7f": {
+  "en": "Every project has a place where two tools almost fit together. A small patch is a fine way to close the gap. Just make sure that it speaks up when it stops working, because you will have forgotten about it by then.",
+  "t": "どのプロジェクトにも、2 つのツールがほとんど噛み合う場所があります。小さなパッチは、そのすき間を埋める良い方法です。効かなくなったら声を上げるようにしておくことだけは忘れずに。その頃には、あなたはパッチのことを忘れているからです。"
+ },
+ "b2bcd818622e": {
+  "en": "<strong>It doesn’t understand the file.</strong> It compares text. If the tool renames a function somewhere else, your patch can still fit and no longer do its job. Test the result as well.",
+  "t": "<strong>ファイルを理解してはいません。</strong>文字を比べるだけです。ツールが別の場所で関数の名前を変えると、パッチは合うのに、もう役目を果たさないことがあります。結果もテストしてください。"
+ },
+ "b39fc7c90142": {
+  "en": "Run the script right after the export, in the same command or workflow. If it is a separate step that people have to remember, you are back at Option A.",
+  "t": "スクリプトは書き出しの直後に、同じコマンドかワークフローの中で動かします。人が覚えておくべき別の手順になっているなら、選択肢 A に逆戻りです。"
+ },
+ "be3a08eaa12d": {
+  "en": "A tool exports your report, your game or your documentation as a website. The result is good, except for three lines. The page has the wrong language, there is no description, and visitors keep seeing yesterday’s version. You fix the three lines by hand. The next export writes the old ones back.",
+  "t": "あるツールが、レポートやゲーム、ドキュメントをウェブサイトとして書き出します。結果は上々です。3 行を除けば。ページの言語が違い、説明がなく、訪問者にはいつも昨日のバージョンが見えます。3 行を手で直します。次の書き出しで、元の行が戻ってきます。"
+ },
+ "bf2d324e2ed7": {
+  "en": "Do this test with your own list. A check that has never failed might not be able to.",
+  "t": "このテストを自分の一覧でもやってください。一度も失敗したことのないチェックは、失敗できないのかもしれません。"
+ },
+ "c9e052c84c1d": {
+  "en": "Change the output safely, and find out on the day the tool changes.",
+  "t": "出力を安全に変え、ツールが変わったその日に気づく。"
+ },
+ "d305b439c487": {
+  "en": "<strong>Check the license.</strong> You are publishing a changed version of somebody else’s code. Most build tools allow that for their output, but look it up.",
+  "t": "<strong>ライセンスを確認してください。</strong>公開するのは、他人のコードを変更したものです。ほとんどのビルドツールは出力についてそれを認めていますが、調べてください。"
+ },
+ "d31f1a47a893": {
+  "en": "Step 3: Run it, and run it again",
+  "t": "ステップ 3：動かして、もう一度動かす"
+ },
+ "d4cd9998d81f": {
+  "en": "<strong>It doesn’t replace asking.</strong> If the fix would help everybody, report it to the people who make the tool. The best patch is the one that you can delete.",
+  "t": "<strong>頼むことの代わりにはなりません。</strong>みんなの役に立つ修正なら、ツールを作っている人たちに報告してください。いちばん良いパッチは、消せるパッチです。"
+ },
+ "dd2ca6aba64f": {
+  "en": "This article shows how to make those fixes with a small script after every export. The interesting part isn’t the replacing. It is what happens a year later, when an update of the tool changes its output and your fix no longer fits.",
+  "t": "この記事では、書き出しのたびに小さなスクリプトで修正する方法を紹介します。面白いのは置き換えではありません。1 年後、ツールの更新で出力が変わり、修正が合わなくなったときに何が起きるかです。"
+ },
+ "e365cd4c7770": {
+  "en": "Step 1: The script",
+  "t": "ステップ 1：スクリプト"
+ },
+ "e3cda111e275": {
+  "en": "<strong>Allow a second run.</strong> If the new text is already there, say so and move on.",
+  "t": "<strong>2 回目の実行を許します。</strong>新しい文がすでにあるなら、そう伝えて先へ進みます。"
+ }
+}

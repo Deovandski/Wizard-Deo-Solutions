@@ -1,0 +1,138 @@
+{
+ "035071d7573c": {
+  "en": "<strong>Option A: Fix the output by hand.</strong> It works once. The export runs again on Tuesday.",
+  "t": "<strong>方案 A：手动修正输出。</strong>它只管用一次。到了星期二，导出又会运行。"
+ },
+ "03b34e8afed0": {
+  "en": "The rules",
+  "t": "规则"
+ },
+ "168fa3bfe0c9": {
+  "en": "If your build depends on fixes that only one person remembers, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you turn them into steps that run by themselves.",
+  "t": "如果你的构建依赖于只有一个人记得的修正，<a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> 可以帮你把它们变成自动运行的步骤。"
+ },
+ "199d059c5d55": {
+  "en": "Step 2: Look before you change anything",
+  "t": "第 2 步：改动之前先看一眼"
+ },
+ "1ba95296ba22": {
+  "en": "<strong>Look for the exact text, and expect it exactly once.</strong> If it is missing, the tool has changed. If it is there twice, you don’t know which one you are changing.",
+  "t": "<strong>查找完全一致的文本，并要求它恰好出现一次。</strong>如果没有，说明工具变了。如果出现两次，你就不知道改的是哪一处。"
+ },
+ "1bdb5a632191": {
+  "en": "My fishing game is made with Godot, which can export a game as a web page that also works offline. Its offline part answered from the saved copy first. After a new release, players could still get the old game. The game needed the opposite: the newest version first, and the saved copy for bad connections. Godot writes that file itself, on every export.",
+  "t": "我的钓鱼游戏是用 Godot 做的，它可以把游戏导出为能离线运行的网页。它的离线部分会先用保存的副本来回应。发布新版本之后，玩家仍可能得到旧游戏。游戏需要的正好相反：先用最新版本，网络不好时才用保存的副本。这个文件是 Godot 自己写的，每次导出都会重写。"
+ },
+ "1f8c1b5f371e": {
+  "en": "This is also what you want to show a colleague in a review: the difference, and the reason for each line.",
+  "t": "这也是你在评审时想给同事看的东西：差异，以及每一行的理由。"
+ },
+ "24e470fe472f": {
+  "en": "<strong>Say why.</strong> Each change has a reason next to it. In a year, somebody has to decide whether it is still needed.",
+  "t": "<strong>说明原因。</strong>每处修改旁边都有理由。一年之后，总得有人决定它是否还需要。"
+ },
+ "25f6a1c5544e": {
+  "en": "When the Generator Is Almost Right: Patching Files Another Tool Writes · Blog",
+  "t": "当生成器几乎正确时：修补别的工具写出的文件 · 博客"
+ },
+ "28bc7de189e9": {
+  "en": "Write down which version of the tool the patches were made for, and print it in the error message.",
+  "t": "写下这些补丁是为工具的哪个版本做的，并把它打印在错误消息里。"
+ },
+ "3b5d4e306a6a": {
+  "en": "The script ends with an error, so the build stops. The changes to <code>index.html</code> would still have worked, and they weren’t written either. You read the new worker, decide whether your patch is still needed, and update one line.",
+  "t": "脚本以错误结束，所以构建停下了。对 <code>index.html</code> 的修改本来仍能成功，但也没有写入。你读一读新的 worker，决定补丁是否还需要，然后更新一行。"
+ },
+ "3f8b84407d42": {
+  "en": "<strong>It isn’t for large changes.</strong> Five short patches are easy to follow. When you replace half of a file, write your own file instead.",
+  "t": "<strong>它不适合大改动。</strong>五个简短的补丁很容易看懂。要替换半个文件时，请直接写你自己的文件。"
+ },
+ "3fc815ff4046": {
+  "en": "The first run without <code>--dry-run</code> writes the files. The second one has nothing to do:",
+  "t": "第一次不带 <code>--dry-run</code> 运行会写入文件。第二次就没有事可做了："
+ },
+ "41a1d458e6fd": {
+  "en": "<strong>Option D: Search and replace that can say no.</strong> The same idea, with a few rules around it. That is what we build here.",
+  "t": "<strong>方案 D：会说“不”的搜索替换。</strong>同样的思路，外加几条规则。我们在这里做的就是它。"
+ },
+ "458e386e8944": {
+  "en": "<strong>Option C: Search and replace after the export.</strong> One line of <code>sed</code> in your build does it. When the text isn’t there, <code>sed</code> changes nothing and reports nothing. The build stays green, and the old problem is back.",
+  "t": "<strong>方案 C：导出后搜索并替换。</strong>构建里加一行 <code>sed</code> 就能做到。但文本不存在时，<code>sed</code> 什么都不改，也什么都不报告。构建保持绿色，旧问题又回来了。"
+ },
+ "4ea6bea54c04": {
+  "en": "The check for “already done” comes before the check for the old text, and the order matters. The second patch keeps <code>&lt;/title&gt;</code> and adds a line after it. The other way around, each run would add one more description.",
+  "t": "“已经完成”的检查排在查找旧文本之前，而且顺序很重要。第二个补丁保留 <code>&lt;/title&gt;</code>，并在它后面加一行。如果反过来，每次运行都会再多加一条描述。"
+ },
+ "5edcb8f3ace5": {
+  "en": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Update-GodotWebExport\">Update-GodotWebExport</a> is the script for Godot, with the network-first worker and a few more fixes. It was written for the export of Godot 4.7.",
+  "t": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Update-GodotWebExport\">Update-GodotWebExport</a> 是给 Godot 用的脚本，带有网络优先的 worker 和另外几处修正。它是为 Godot 4.7 的导出写的。"
+ },
+ "7277ec806a8d": {
+  "en": "Pin the tool to that version, so that an update happens when you choose it. <a href=\"../check-every-program-your-build-downloads/\">Checking every program your build downloads</a> shows how.",
+  "t": "把工具固定在那个版本，这样更新只在你选择时发生。<a href=\"../check-every-program-your-build-downloads/\">检查构建下载的每个程序</a>介绍了做法。"
+ },
+ "786463bc7871": {
+  "en": "<strong>Option B: Change the tool.</strong> Look for this first. Many tools have a template or a setting for the part you need, and then you should use it. If they don’t, you would have to keep your own copy of the tool and update it forever.",
+  "t": "<strong>方案 B：改变工具。</strong>先找找这条路。许多工具对你需要的部分有模板或设置，有的话就该用它。如果没有，你就得永远维护并更新一份自己的工具副本。"
+ },
+ "8322e67daf0e": {
+  "en": "<strong>Write nothing until every change has worked.</strong> A half-patched export is worse than the original, because it looks finished.",
+  "t": "<strong>所有修改都成功之前，什么都不写入。</strong>改了一半的导出比原来的更糟，因为它看起来像是完成了。"
+ },
+ "93aef05dd48f": {
+  "en": "Save this as <code>patch_export.py</code>. It needs only Python. The list at the top is the part that you change.",
+  "t": "把它保存为 <code>patch_export.py</code>。它只需要 Python。顶部的列表是你要改的部分。"
+ },
+ "948b323354f0": {
+  "en": "Now pretend that the tool had an update. Its worker uses <code>??</code> where it had <code>||</code> before. It is one small change that no human would notice:",
+  "t": "现在假设工具更新了。它的 worker 用 <code>??</code> 取代了之前的 <code>||</code>。这是一个没有人会注意到的小改动："
+ },
+ "a2ed95edee7f": {
+  "en": "Every project has a place where two tools almost fit together. A small patch is a fine way to close the gap. Just make sure that it speaks up when it stops working, because you will have forgotten about it by then.",
+  "t": "每个项目里都有一处，两个工具几乎能对上。用一个小补丁来填补缝隙是个好办法。只要确保它失效时会出声，因为到那时你早就忘了它。"
+ },
+ "b2bcd818622e": {
+  "en": "<strong>It doesn’t understand the file.</strong> It compares text. If the tool renames a function somewhere else, your patch can still fit and no longer do its job. Test the result as well.",
+  "t": "<strong>它不理解文件内容。</strong>它只比较文本。如果工具在别处给某个函数改了名，你的补丁可能仍然对得上，却不再起作用。结果也要测试。"
+ },
+ "b39fc7c90142": {
+  "en": "Run the script right after the export, in the same command or workflow. If it is a separate step that people have to remember, you are back at Option A.",
+  "t": "在导出之后立刻运行脚本，放在同一条命令或同一个工作流里。如果它是一个要靠人记住的单独步骤，你就又回到了方案 A。"
+ },
+ "be3a08eaa12d": {
+  "en": "A tool exports your report, your game or your documentation as a website. The result is good, except for three lines. The page has the wrong language, there is no description, and visitors keep seeing yesterday’s version. You fix the three lines by hand. The next export writes the old ones back.",
+  "t": "某个工具把你的报告、游戏或文档导出为网站。结果很好，除了三行。页面的语言不对，没有描述，访客总是看到昨天的版本。你手动改好这三行。下一次导出又把旧的写了回来。"
+ },
+ "bf2d324e2ed7": {
+  "en": "Do this test with your own list. A check that has never failed might not be able to.",
+  "t": "用你自己的列表做这个测试。从未失败过的检查，也许根本就不会失败。"
+ },
+ "c9e052c84c1d": {
+  "en": "Change the output safely, and find out on the day the tool changes.",
+  "t": "安全地修改输出，并在工具变化的当天就发现。"
+ },
+ "d305b439c487": {
+  "en": "<strong>Check the license.</strong> You are publishing a changed version of somebody else’s code. Most build tools allow that for their output, but look it up.",
+  "t": "<strong>查看许可证。</strong>你发布的是别人代码的修改版。大多数构建工具允许对其输出这样做，但还是要查一下。"
+ },
+ "d31f1a47a893": {
+  "en": "Step 3: Run it, and run it again",
+  "t": "第 3 步：运行它，再运行一次"
+ },
+ "d4cd9998d81f": {
+  "en": "<strong>It doesn’t replace asking.</strong> If the fix would help everybody, report it to the people who make the tool. The best patch is the one that you can delete.",
+  "t": "<strong>它不能代替提出请求。</strong>如果这个修正对所有人都有帮助，就报告给工具的作者。最好的补丁，是可以删掉的那个。"
+ },
+ "dd2ca6aba64f": {
+  "en": "This article shows how to make those fixes with a small script after every export. The interesting part isn’t the replacing. It is what happens a year later, when an update of the tool changes its output and your fix no longer fits.",
+  "t": "本文介绍如何在每次导出之后，用一个小脚本来做这些修正。有意思的不是替换，而是一年之后会发生什么：工具更新改变了输出，你的修正不再适用。"
+ },
+ "e365cd4c7770": {
+  "en": "Step 1: The script",
+  "t": "第 1 步：脚本"
+ },
+ "e3cda111e275": {
+  "en": "<strong>Allow a second run.</strong> If the new text is already there, say so and move on.",
+  "t": "<strong>允许第二次运行。</strong>如果新文本已经在那里，就说明一声，然后继续。"
+ }
+}

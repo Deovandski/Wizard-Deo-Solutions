@@ -1,0 +1,130 @@
+{
+ "1407894a9d20": {
+  "en": "<strong>Option A: Check out the old commit.</strong> <code>git checkout v0.1</code> turns your folder back in time. Git refuses when that would overwrite your changes, so you put them away first, and have to remember to bring them back.",
+  "t": "<strong>Opção A: fazer checkout do commit antigo.</strong> <code>git checkout v0.1</code> leva a sua pasta de volta no tempo. O Git recusa quando isso sobrescreveria as suas mudanças, então você as guarda antes e precisa se lembrar de trazê-las de volta."
+ },
+ "36e97dca668b": {
+  "en": "I needed this for <a href=\"https://deovandski.github.io/Sinoi-the-fisherman/history.html\">the history page</a> of my fishing game. These are its home screens in version 0.1 and version 0.4. The left one was taken from the old code, when the game had already moved on to a later version.",
+  "t": "Precisei disso para <a href=\"https://deovandski.github.io/Sinoi-the-fisherman/history.html\">a página de histórico</a> do meu jogo de pesca. Estas são as telas iniciais dele na versão 0.1 e na versão 0.4. A da esquerda foi tirada do código antigo, quando o jogo já tinha avançado para uma versão posterior."
+ },
+ "4400559e3e6f": {
+  "en": "It isn’t lost. Every version is in Git, and a program that ran then can usually run again. This article shows how to photograph an old version without touching the work you have open.",
+  "t": "Ela não se perdeu. Toda versão está no Git, e um programa que rodava naquela época geralmente ainda roda. Este artigo mostra como fotografar uma versão antiga sem tocar no trabalho que você tem aberto."
+ },
+ "46451147d50f": {
+  "en": "<strong>It isn’t proof.</strong> You made these pictures afterwards. On a public page, say so if it matters to the reader.",
+  "t": "<strong>Não é prova.</strong> Você fez estas imagens depois. Em uma página pública, diga isso se for importante para o leitor."
+ },
+ "5558c8520f06": {
+  "en": "<strong>Option C: A second folder on the same repository.</strong> Git calls it a <a href=\"https://git-scm.com/docs/git-worktree\">worktree</a>. It has the files of one commit, it shares the history with your normal folder, and it doesn’t notice your open changes.",
+  "t": "<strong>Opção C: uma segunda pasta no mesmo repositório.</strong> O Git chama isso de <a href=\"https://git-scm.com/docs/git-worktree\">worktree</a>. Ela tem os arquivos de um commit, compartilha o histórico com a sua pasta normal e não percebe as suas mudanças abertas."
+ },
+ "6a10918e5d57": {
+  "en": "<strong>It uses a small web server.</strong> Opening the file directly would break pages that load their styles from <code>/css</code>. The server picks a free port, so it doesn’t collide with the one you have running.",
+  "t": "<strong>Ele usa um pequeno servidor web.</strong> Abrir o arquivo diretamente quebraria páginas que carregam os estilos de <code>/css</code>. O servidor escolhe uma porta livre, então não colide com o que você já tem rodando."
+ },
+ "77e6de28a697": {
+  "en": "Write the commit into your list of versions, so that anybody can take the same picture again. <a href=\"../build-a-history-page-from-git/\">Building a history page from Git</a> shows such a list.",
+  "t": "Escreva o commit na sua lista de versões, para que qualquer pessoa possa tirar a mesma imagem de novo. <a href=\"../build-a-history-page-from-git/\">Criando uma página de histórico a partir do Git</a> mostra uma lista assim."
+ },
+ "78d7e884721c": {
+  "en": "Why it is built this way",
+  "t": "Por que foi feito assim"
+ },
+ "7efcc4d5f1a4": {
+  "en": "For my game, the pictures also needed test data. A screen with an empty journal shows nothing. So each version has its own small script that makes up a saved game and opens the screens, written for the code of that day. A script written for today’s code would fail, because the names have changed since.",
+  "t": "Para o meu jogo, as imagens também precisavam de dados de teste. Uma tela com um diário vazio não mostra nada. Então cada versão tem o seu próprio pequeno script, que inventa um jogo salvo e abre as telas, escrito para o código daquele dia. Um script escrito para o código de hoje falharia, porque os nomes mudaram desde então."
+ },
+ "810de6c3c319": {
+  "en": "<strong>It can’t bring back a server.</strong> A page that gets its data from a service shows today’s data, or an error. Use sample data.",
+  "t": "<strong>Ele não consegue trazer um servidor de volta.</strong> Uma página que busca dados em um serviço mostra os dados de hoje ou um erro. Use dados de exemplo."
+ },
+ "8baed376e4dc": {
+  "en": "Save it as <code>old_shots.py</code>, and list the pages that you want in <code>PAGES</code>.",
+  "t": "Salve como <code>old_shots.py</code> e liste em <code>PAGES</code> as páginas que você quer."
+ },
+ "8bb28b86ccf0": {
+  "en": "Both pictures show their own version. The open change is in neither of them, and it is still there afterwards. The second folder is gone.",
+  "t": "As duas imagens mostram a própria versão. A mudança aberta não está em nenhuma delas e continua lá depois. A segunda pasta sumiu."
+ },
+ "9053d3840308": {
+  "en": "<strong>The cleanup is in <code>finally</code>.</strong> The folder is removed even when a page is missing or Chrome fails. A forgotten worktree isn’t dangerous, but Git remembers it. <code>git worktree prune</code> clears the list.",
+  "t": "<strong>A limpeza está no <code>finally</code>.</strong> A pasta é removida mesmo quando falta uma página ou o Chrome falha. Uma worktree esquecida não é perigosa, mas o Git se lembra dela. <code>git worktree prune</code> limpa a lista."
+ },
+ "94ced296b12e": {
+  "en": "The test site has two versions, and a change that isn’t committed yet. Run the script from inside your repository:",
+  "t": "O site de teste tem duas versões e uma mudança que ainda não foi para um commit. Rode o script de dentro do seu repositório:"
+ },
+ "9c242208aeed": {
+  "en": "If you have years of work and nothing to show for it, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you bring the old versions back long enough for a picture.",
+  "t": "Se você tem anos de trabalho e nada para mostrar, a <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> pode ajudar você a trazer as versões antigas de volta por tempo suficiente para uma foto."
+ },
+ "a99c0d94da6e": {
+  "en": "When You Forgot to Take Screenshots: Photographing an Old Version from Git · Blog",
+  "t": "Quando você esqueceu de tirar capturas de tela: fotografando uma versão antiga a partir do Git · Blog"
+ },
+ "ad2b1ae22019": {
+  "en": "On Windows and macOS, <code>chrome</code> usually isn’t a command. Put the full path to the program in <code>CHROME</code> instead.",
+  "t": "No Windows e no macOS, <code>chrome</code> geralmente não é um comando. Coloque o caminho completo do programa em <code>CHROME</code>."
+ },
+ "b6940e9709f7": {
+  "en": "This is where old versions fight back. They may want an older Node, or a package that is no longer published. Try the version you need most, and give it a time limit. Only build old code that you trust, because installing packages runs other people’s scripts.",
+  "t": "É aqui que as versões antigas revidam. Elas podem querer um Node mais antigo ou um pacote que não é mais publicado. Tente a versão de que você mais precisa e dê um limite de tempo. Só faça o build de código antigo em que você confia, porque instalar pacotes roda scripts de outras pessoas."
+ },
+ "c08e1b23e4a7": {
+  "en": "Photograph the version before your change and the version after it, and put both in the pull request.",
+  "t": "Fotografe a versão antes da sua mudança e a versão depois dela, e coloque as duas no pull request."
+ },
+ "c2797718bd57": {
+  "en": "When the project needs a build",
+  "t": "Quando o projeto precisa de um build"
+ },
+ "c2aaad0e4e13": {
+  "en": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Capture-GodotScreens\">Capture-GodotScreens</a> does the same for games made with Godot, and can put a banner on each picture.",
+  "t": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Capture-GodotScreens\">Capture-GodotScreens</a> faz o mesmo para jogos feitos com o Godot e pode colocar uma faixa em cada imagem."
+ },
+ "cfc47d58742a": {
+  "en": "<strong>It stops when a page doesn’t exist.</strong> Without that check, you would get a neat picture of “File not found” and maybe publish it.",
+  "t": "<strong>Ele para quando uma página não existe.</strong> Sem essa verificação, você teria uma bela imagem de “File not found” e talvez a publicasse."
+ },
+ "db4ecd6848ae": {
+  "en": "Take pictures at phone size too, by adding a second window size.",
+  "t": "Tire também imagens no tamanho de celular, adicionando um segundo tamanho de janela."
+ },
+ "e0033cbdd2c8": {
+  "en": "The code is still there, so the pictures are too.",
+  "t": "O código ainda está lá, então as fotos também estão."
+ },
+ "e0a3379fddaa": {
+  "en": "Two phone screens side by side. The first is a plain dark menu titled Sinoi the Fisherman with buttons such as Fish test and Export save. The second has pixel art of a sunset, a logo and a man fishing from a boat",
+  "t": "Duas telas de celular lado a lado. A primeira é um menu escuro e simples com o título Sinoi the Fisherman e botões como Fish test e Export save. A segunda tem pixel art de um pôr do sol, um logotipo e um homem pescando em um barco"
+ },
+ "e5d5fcda10a1": {
+  "en": "Many sites have to be built first. Add the build after the worktree is made, and photograph its output folder instead:",
+  "t": "Muitos sites precisam passar por um build antes. Adicione o build depois que a worktree é criada e fotografe a pasta de saída dele:"
+ },
+ "e6cdf841caa7": {
+  "en": "The best time to take a screenshot is the day you finish a version. The second best is any day after that, as long as the code still runs. Do it soon, because it gets harder every year.",
+  "t": "O melhor momento para tirar uma captura de tela é o dia em que você termina uma versão. O segundo melhor é qualquer dia depois disso, enquanto o código ainda rodar. Faça logo, porque fica mais difícil a cada ano."
+ },
+ "e9af720d40ad": {
+  "en": "<strong>Option B: Clone the repository again.</strong> It is safe and simple. For a big project with a long history, it is also slow, and you do it for every version.",
+  "t": "<strong>Opção B: clonar o repositório de novo.</strong> É seguro e simples. Para um projeto grande com um histórico longo, também é lento, e você faz isso para cada versão."
+ },
+ "eb79bd944684": {
+  "en": "<strong>It shows today’s browser.</strong> The page may have looked slightly different in the browser of that time.",
+  "t": "<strong>Ele mostra o navegador de hoje.</strong> A página pode ter tido uma aparência um pouco diferente no navegador daquela época."
+ },
+ "f17c3a299161": {
+  "en": "<strong><code>--detach</code> keeps your branches clean.</strong> The worktree looks at a commit, not at a branch, so nothing you do there can move one.",
+  "t": "<strong><code>--detach</code> mantém os seus branches limpos.</strong> A worktree olha para um commit, não para um branch, então nada do que você faz ali consegue mover um."
+ },
+ "f99322fbadde": {
+  "en": "You are writing a page about how far the project has come. You have the numbers and the dates. What you don’t have is a picture of the first version, because on the day it was finished, nobody thought of taking one.",
+  "t": "Você está escrevendo uma página sobre o quanto o projeto avançou. Tem os números e as datas. O que não tem é uma imagem da primeira versão, porque, no dia em que ela ficou pronta, ninguém pensou em tirar uma."
+ },
+ "fb3b8884f2fd": {
+  "en": "This version photographs a website, because most readers have one. It needs Python, Git and Chrome or Chromium, and nothing to install.",
+  "t": "Esta versão fotografa um site, porque a maioria dos leitores tem um. Precisa de Python, Git e Chrome ou Chromium, e nada para instalar."
+ }
+}

@@ -1,0 +1,170 @@
+{
+ "02974c6f430c": {
+  "en": "Step 1: The worker",
+  "t": "ขั้นตอนที่ 1: worker"
+ },
+ "0485f9d1618c": {
+  "en": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Add-WebAppInstall\">Add-WebAppInstall</a> is the longer version, with a settings file, shortcuts, several languages, a page that says you are offline, and a dry run.",
+  "t": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Add-WebAppInstall\">Add-WebAppInstall</a> คือเวอร์ชันที่ยาวกว่า มีไฟล์ตั้งค่า ทางลัด หลายภาษา หน้าที่บอกว่าคุณออฟไลน์ และการลองรันโดยไม่เปลี่ยนอะไร"
+ },
+ "20fc0a9f73c1": {
+  "en": "This is the part that most people get wrong, because it looks fine on their own phone. Here is a logo with a frame around it, so that you can see what gets lost:",
+  "t": "นี่คือส่วนที่คนส่วนใหญ่ทำผิด เพราะบนโทรศัพท์ของตัวเองมันดูดี นี่คือโลโก้ที่มีกรอบล้อมรอบ เพื่อให้คุณเห็นว่าอะไรหายไป:"
+ },
+ "2f990df0b6e0": {
+  "en": "If you are thinking about an app for your customers or your team, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you find out whether your website can already be one.",
+  "t": "ถ้าคุณกำลังคิดจะทำแอปให้ลูกค้าหรือทีม <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> ช่วยหาคำตอบได้ว่าเว็บไซต์ของคุณเป็นแอปได้แล้วหรือยัง"
+ },
+ "375714bc7c6a": {
+  "en": "Run it on the finished site, after every build:",
+  "t": "รันกับเว็บไซต์ที่เสร็จแล้ว หลังทุก build:"
+ },
+ "47795d65b0b4": {
+  "en": "For Chrome, the <a href=\"https://web.dev/articles/install-criteria\">list</a> is short: a secure address, a name, a start page, a way to display it, and icons of 192 and 512 pixels. Chrome <a href=\"https://developer.chrome.com/blog/update-install-criteria\">no longer needs a worker</a> to install a site from its menu. You still want one, because without it your app shows an error page as soon as the signal is gone.",
+  "t": "สำหรับ Chrome <a href=\"https://web.dev/articles/install-criteria\">รายการ</a>นั้นสั้น: ที่อยู่ที่ปลอดภัย ชื่อ หน้าเริ่มต้น วิธีแสดงผล และไอคอนขนาด 192 กับ 512 พิกเซล Chrome <a href=\"https://developer.chrome.com/blog/update-install-criteria\">ไม่ต้องใช้ worker อีกแล้ว</a>ในการติดตั้งเว็บไซต์จากเมนู แต่คุณก็ยังอยากมี เพราะถ้าไม่มี แอปของคุณจะแสดงหน้าข้อผิดพลาดทันทีที่สัญญาณหาย"
+ },
+ "4ff2d6cefbbc": {
+  "en": "Your customers use your website every day. They open the browser, type two letters, pick the address and wait. In the elevator, they get a dinosaur. Somebody suggests an app, and you think about two stores, two reviews and two codebases for pages that already work.",
+  "t": "ลูกค้าใช้เว็บไซต์ของคุณทุกวัน เขาเปิดเบราว์เซอร์ พิมพ์สองตัวอักษร เลือกที่อยู่ แล้วรอ ในลิฟต์เขาได้เจอไดโนเสาร์ มีคนเสนอให้ทำแอป แล้วคุณก็นึกถึงร้านค้าสองแห่ง การตรวจรับสองรอบ และโค้ดสองชุด สำหรับหน้าที่ใช้งานได้อยู่แล้ว"
+ },
+ "53d3f2757bdd": {
+  "en": "When a Bookmark Isn't Enough: Making a Website Installable · Blog",
+  "t": "เมื่อบุ๊กมาร์กไม่เพียงพอ: ทำให้เว็บไซต์ติดตั้งได้ · บล็อก"
+ },
+ "53f1d5014038": {
+  "en": "Save this as <code>worker.js</code>. It decides what the browser does when a page is requested.",
+  "t": "บันทึกเป็น <code>worker.js</code> มันตัดสินว่าเบราว์เซอร์จะทำอะไรเมื่อมีการขอหน้า"
+ },
+ "5784d808a661": {
+  "en": "What browsers ask for",
+  "t": "เบราว์เซอร์ต้องการอะไร"
+ },
+ "5a13bcad51e9": {
+  "en": "Save this next to it as <code>make_installable.py</code>, and change the names and colors at the top.",
+  "t": "บันทึกไว้ข้างกันเป็น <code>make_installable.py</code> แล้วเปลี่ยนชื่อและสีที่ด้านบน"
+ },
+ "5d4244a337cc": {
+  "en": "<strong>The Apple icon.</strong> iPhones round the corners and don’t like transparency, so it gets a background too.",
+  "t": "<strong>ไอคอนของ Apple</strong> iPhone ทำมุมให้มนและไม่ชอบความโปร่งใส จึงมีพื้นหลังเช่นกัน"
+ },
+ "6aa75183d1fe": {
+  "en": "<strong>Option C: An installable website.</strong> The browser needs a small file that describes the app, and icons in the right sizes. A second file, the worker, makes it work offline. This is what we build.",
+  "t": "<strong>ทางเลือก C: เว็บไซต์ที่ติดตั้งได้</strong> เบราว์เซอร์ต้องการไฟล์เล็ก ๆ ที่อธิบายแอป และไอคอนขนาดที่ถูกต้อง ไฟล์ที่สองคือ worker ทำให้ใช้งานออฟไลน์ได้ นี่คือสิ่งที่เราจะสร้าง"
+ },
+ "73dba94e4c8d": {
+  "en": "Many business apps are a website with an icon. If that is what your customers need, you can build it from the pages that you already have. If they turn out to need more, you will know what, and you haven’t paid for a store app to find out.",
+  "t": "แอปธุรกิจจำนวนมากก็คือเว็บไซต์ที่มีไอคอน ถ้านั่นคือสิ่งที่ลูกค้าต้องการ คุณสร้างได้จากหน้าที่มีอยู่แล้ว ถ้าปรากฏว่าเขาต้องการมากกว่านั้น คุณก็จะรู้ว่าอะไร และไม่ต้องจ่ายค่าทำแอปในร้านค้าเพื่อหาคำตอบ"
+ },
+ "752181eb392e": {
+  "en": "Do the fourth line yourself before you publish. In Chrome, open the developer tools, go to <strong>Application</strong>, <strong>Service workers</strong>, tick <strong>Offline</strong> and reload.",
+  "t": "ทำข้อที่สี่ด้วยตัวเองก่อนเผยแพร่ ใน Chrome เปิดเครื่องมือสำหรับนักพัฒนา ไปที่ <strong>Application</strong>, <strong>Service workers</strong> ติ๊ก <strong>Offline</strong> แล้วโหลดใหม่"
+ },
+ "7ac0714cad04": {
+  "en": "Add <code>shortcuts</code> to the manifest, so that a long press on the icon opens your most used page.",
+  "t": "เพิ่ม <code>shortcuts</code> ลงในแมนิเฟสต์ เพื่อให้การกดไอคอนค้างเปิดหน้าที่ใช้บ่อยที่สุด"
+ },
+ "7feb70272eb5": {
+  "en": "<strong>The plain logo on Android.</strong> The phone may cut every icon into a circle, and your logo loses its edges.",
+  "t": "<strong>โลโก้ธรรมดาบน Android</strong> โทรศัพท์อาจตัดทุกไอคอนให้เป็นวงกลม แล้วโลโก้ของคุณก็เสียขอบไป"
+ },
+ "842686f74e31": {
+  "en": "It saves pages as people open them, along with their styles, scripts and fonts. It leaves pictures out, so it doesn’t fill anybody’s phone.",
+  "t": "มันบันทึกหน้าเมื่อมีคนเปิด พร้อมสไตล์ สคริปต์ และฟอนต์ของหน้านั้น มันไม่เก็บรูปภาพ จึงไม่ทำให้โทรศัพท์ของใครเต็ม"
+ },
+ "907d2902a0b8": {
+  "en": "The order is the important decision. Many examples answer from the saved copy first, because it is fast. Then your visitors get last week’s prices, and you can’t reach their phones to fix it. This worker asks your server first. It uses the saved copy when there is no signal, or when no answer comes within four seconds.",
+  "t": "ลำดับคือการตัดสินใจที่สำคัญ ตัวอย่างหลายแห่งตอบจากสำเนาที่บันทึกไว้ก่อนเพราะมันเร็ว แล้วผู้เข้าชมก็จะได้ราคาของสัปดาห์ก่อน และคุณเอื้อมไปแก้ในโทรศัพท์ของเขาไม่ได้ worker ตัวนี้ถามเซิร์ฟเวอร์ของคุณก่อน และใช้สำเนาที่บันทึกไว้เมื่อไม่มีสัญญาณ หรือเมื่อไม่มีคำตอบภายในสี่วินาที"
+ },
+ "956a833bfc60": {
+  "en": "<strong>It doesn’t send notifications.</strong> That needs a server and permission from each person.",
+  "t": "<strong>มันไม่ส่งการแจ้งเตือน</strong> เรื่องนั้นต้องมีเซิร์ฟเวอร์และการอนุญาตจากแต่ละคน"
+ },
+ "98b85273bd1a": {
+  "en": "Step 3: Look at the icons",
+  "t": "ขั้นตอนที่ 3: ดูไอคอน"
+ },
+ "9a3f2e7b69ba": {
+  "en": "There is a step in between. A website can be installed from the browser. It gets its own icon and its own window, and it can open without a signal. This article shows how to add that to a finished static site with two short files.",
+  "t": "มีขั้นตอนที่อยู่ตรงกลาง เว็บไซต์ติดตั้งจากเบราว์เซอร์ได้ มันมีไอคอนและหน้าต่างของตัวเอง และเปิดได้โดยไม่มีสัญญาณ บทความนี้แสดงวิธีเพิ่มสิ่งนี้ให้เว็บไซต์สแตติกที่เสร็จแล้วด้วยไฟล์สั้น ๆ สองไฟล์"
+ },
+ "a17fdcca6400": {
+  "en": "An icon on the home screen, a window of its own, and pages that open without a signal.",
+  "t": "ไอคอนบนหน้าจอโฮม หน้าต่างของตัวเอง และหน้าที่เปิดได้โดยไม่มีสัญญาณ"
+ },
+ "a6f2918b7350": {
+  "en": "<strong>It doesn’t put you in a store.</strong> Nobody finds you there, and nobody reviews you either.",
+  "t": "<strong>มันไม่พาคุณเข้าร้านค้า</strong> ไม่มีใครหาคุณเจอที่นั่น และไม่มีใครรีวิวคุณที่นั่นเช่นกัน"
+ },
+ "a7a3a5925f78": {
+  "en": "Publish a new version and check what a returning visitor gets. <a href=\"../rehearse-a-deploy-before-visitors-see-it/\">Rehearsing a deploy</a> does that automatically.",
+  "t": "เผยแพร่เวอร์ชันใหม่แล้วตรวจว่าผู้เข้าชมที่กลับมาได้อะไร <a href=\"../rehearse-a-deploy-before-visitors-see-it/\">การซ้อม deploy</a>ทำเรื่องนี้ให้อัตโนมัติ"
+ },
+ "a95b476872a9": {
+  "en": "<strong>Know how to take it back.</strong> A worker stays on people’s devices. To get rid of it, publish a worker that deletes its saved copies and unregisters itself. Deleting the file isn’t a plan.",
+  "t": "<strong>รู้วิธีถอนมันกลับ</strong> worker อยู่บนอุปกรณ์ของคนต่อไป ถ้าจะกำจัดมัน ให้เผยแพร่ worker ที่ลบสำเนาที่บันทึกไว้และยกเลิกการลงทะเบียนตัวเอง การลบไฟล์ทิ้งไม่ใช่แผน"
+ },
+ "adaf5e252101": {
+  "en": "<strong>The plain logo</strong>, for browsers and desktops.",
+  "t": "<strong>โลโก้ธรรมดา</strong> สำหรับเบราว์เซอร์และเดสก์ท็อป"
+ },
+ "b49b2aba2da2": {
+  "en": "<strong>Option A: A bookmark on the home screen.</strong> It costs nothing, and any website can do it. You get an icon, and often a blurry one. Nothing works offline.",
+  "t": "<strong>ทางเลือก A: บุ๊กมาร์กบนหน้าจอโฮม</strong> ไม่เสียอะไรเลย และเว็บไซต์ไหนก็ทำได้ คุณได้ไอคอน ซึ่งมักจะเบลอ และออฟไลน์แล้วใช้อะไรไม่ได้"
+ },
+ "bb01a629b3c5": {
+  "en": "Step 2: The rest",
+  "t": "ขั้นตอนที่ 2: ส่วนที่เหลือ"
+ },
+ "bc7c14c02b91": {
+  "en": "<strong>The maskable icon.</strong> The logo takes up 72 percent of the width and has a background, so that a circle cuts away only the background.",
+  "t": "<strong>ไอคอนแบบมาสก์ได้</strong> โลโก้กว้าง 72 เปอร์เซ็นต์และมีพื้นหลัง วงกลมจึงตัดออกแค่พื้นหลัง"
+ },
+ "bcf713095cb2": {
+  "en": "Show an install button on your own page. Mine is a <a href=\"https://github.com/Deovandski/Deovandski/tree/main/src/components/reusable\">part that you can copy</a>.",
+  "t": "แสดงปุ่มติดตั้งบนหน้าของคุณเอง ของผมเป็น<a href=\"https://github.com/Deovandski/Deovandski/tree/main/src/components/reusable\">ชิ้นส่วนที่คุณคัดลอกได้</a>"
+ },
+ "c8124fb50630": {
+  "en": "<strong>iPhones have no install button.</strong> People use <strong>Share</strong> and then <strong>Add to Home Screen</strong>, and most don’t know that. A short note on your site helps.",
+  "t": "<strong>iPhone ไม่มีปุ่มติดตั้ง</strong> ต้องใช้ <strong>แชร์</strong> แล้วตามด้วย <strong>เพิ่มไปยังหน้าจอโฮม</strong> และคนส่วนใหญ่ไม่รู้ ข้อความสั้น ๆ บนเว็บไซต์ช่วยได้"
+ },
+ "cb5035121746": {
+  "en": "<strong>Say what you save.</strong> The worker keeps pages on the visitor’s device. That belongs in your privacy policy, even though nothing is sent to you.",
+  "t": "<strong>บอกว่าคุณบันทึกอะไร</strong> worker เก็บหน้าไว้บนอุปกรณ์ของผู้เข้าชม เรื่องนี้ควรอยู่ในนโยบายความเป็นส่วนตัว แม้จะไม่มีอะไรถูกส่งถึงคุณ"
+ },
+ "cf1cff0efd49": {
+  "en": "Testing it",
+  "t": "ทดสอบ"
+ },
+ "d08dfed2e757": {
+  "en": "Four icons of a loaf of bread with a square frame. The first is the plain logo. In the second, a circle cuts off most of the frame. In the third, a smaller logo on a cream background fits inside the circle. The fourth is on a cream square with round corners",
+  "t": "ไอคอนขนมปังหนึ่งก้อนในกรอบสี่เหลี่ยมสี่แบบ แบบแรกเป็นโลโก้ธรรมดา แบบที่สอง วงกลมตัดกรอบเกือบทั้งหมดออก แบบที่สาม โลโก้ที่เล็กลงบนพื้นหลังสีครีมอยู่ในวงกลมพอดี แบบที่สี่อยู่บนสี่เหลี่ยมสีครีมมุมมน"
+ },
+ "d30a48cb588d": {
+  "en": "<strong>It wasn’t installed on a phone for this article.</strong> The browser found nothing in the way, and the offline part was tested. Install it on your own phone before you tell your customers.",
+  "t": "<strong>บทความนี้ไม่ได้ติดตั้งบนโทรศัพท์</strong> เบราว์เซอร์ไม่พบอะไรที่ขวางอยู่ และส่วนออฟไลน์ได้ทดสอบแล้ว ให้ติดตั้งบนโทรศัพท์ของคุณเองก่อนบอกลูกค้า"
+ },
+ "dce83d017d5c": {
+  "en": "<strong>Option B: A store app.</strong> You need one if you want to be found in a store, or if you use parts of the phone that a browser can’t reach. For everything else, it is a lot of work for the same pages.",
+  "t": "<strong>ทางเลือก B: แอปในร้านค้า</strong> คุณต้องมีถ้าอยากให้คนหาเจอในร้านค้า หรือถ้าใช้ส่วนของโทรศัพท์ที่เบราว์เซอร์เข้าไม่ถึง สำหรับเรื่องอื่น ๆ มันเป็นงานมากมายเพื่อหน้าเดิม ๆ"
+ },
+ "e74242bbfe10": {
+  "en": "<strong>Leave out private pages.</strong> If your site has pages behind a login, don’t let the worker save them. On a shared computer, the next person could open them.",
+  "t": "<strong>เว้นหน้าส่วนตัวไว้</strong> ถ้าเว็บไซต์มีหน้าที่ต้องเข้าสู่ระบบ อย่าให้ worker บันทึก บนคอมพิวเตอร์ที่ใช้ร่วมกัน คนถัดไปอาจเปิดดูได้"
+ },
+ "ef0e96c4b212": {
+  "en": "You need Python with Pillow (<code>pip install pillow</code>), your finished site in a folder, and a square logo of 512 pixels or more.",
+  "t": "คุณต้องมี Python กับ Pillow (<code>pip install pillow</code>) เว็บไซต์ที่เสร็จแล้วในโฟลเดอร์ และโลโก้สี่เหลี่ยมจัตุรัสขนาด 512 พิกเซลขึ้นไป"
+ },
+ "ef20849e1553": {
+  "en": "The test ran in Chromium, against a small bakery site with two pages:",
+  "t": "การทดสอบรันใน Chromium กับเว็บไซต์ร้านเบเกอรีเล็ก ๆ ที่มีสองหน้า:"
+ },
+ "f3db822d159d": {
+  "en": "Before you publish",
+  "t": "ก่อนเผยแพร่"
+ },
+ "f571840e74dc": {
+  "en": "<strong>Never change the <code>id</code>.</strong> It is how a browser recognizes your app. With a new one, people who have installed it are left with the old app and are offered a second one.",
+  "t": "<strong>อย่าเปลี่ยน <code>id</code> เด็ดขาด</strong> เบราว์เซอร์ใช้มันจำแอปของคุณ ถ้าเปลี่ยนใหม่ คนที่ติดตั้งไว้แล้วจะค้างอยู่กับแอปเก่าและถูกเสนอแอปที่สอง"
+ }
+}

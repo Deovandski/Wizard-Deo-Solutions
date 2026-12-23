@@ -1,0 +1,150 @@
+{
+ "01b35c0005cd": {
+  "en": "<strong>It stops at table 32.</strong> Embedded resources, generic types and nested classes are described in the tables after it.",
+  "t": "<strong>它在第 32 号表停下。</strong>嵌入资源、泛型类型和嵌套类都在它后面的表里描述。"
+ },
+ "078479e22a1d": {
+  "en": "My <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/New-DataverseSolution\">New-DataverseSolution</a> script uses the same approach to register plug-ins, so the solution always matches the DLL. <a href=\"../build-a-dataverse-solution-from-one-json-file/\">Building a Dataverse solution from one JSON file</a> shows the rest of it.",
+  "t": "我的 <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/New-DataverseSolution\">New-DataverseSolution</a> 脚本用同样的方法注册插件，所以解决方案总是和 DLL 一致。<a href=\"../build-a-dataverse-solution-from-one-json-file/\">从一个 JSON 文件构建 Dataverse 解决方案</a>介绍了其余部分。"
+ },
+ "0bab29360851": {
+  "en": "The DLL knows all of this already. This article shows how to read it with plain Python, with no packages and no .NET on the machine. It is the nerdy way, and it shows what is really inside a file that most of us only ever copy around.",
+  "t": "这些信息 DLL 自己早就知道。本文介绍如何用普通的 Python 来读取，不装任何包，机器上也不需要 .NET。这是极客的做法，它会让你看到，这个大多数人只是复制来复制去的文件里到底有什么。"
+ },
+ "0d045554c097": {
+  "en": "<strong>Option A: Ask .NET.</strong> <code>AssemblyName.GetAssemblyName</code> gives you the name, version and token in one line. For the classes, Microsoft has <a href=\"https://learn.microsoft.com/dotnet/standard/assembly/inspect-contents-using-metadataloadcontext\">MetadataLoadContext</a>, which examines types without running any code from the DLL. You have to point it to the DLLs that yours depends on. If .NET is installed, start here.",
+  "t": "<strong>方案 A：问 .NET。</strong><code>AssemblyName.GetAssemblyName</code> 一行就能给你名称、版本和标记。至于类，Microsoft 提供了 <a href=\"https://learn.microsoft.com/dotnet/standard/assembly/inspect-contents-using-metadataloadcontext\">MetadataLoadContext</a>，它检查类型时不会运行 DLL 里的任何代码。你得告诉它你的 DLL 所依赖的那些 DLL 在哪里。如果装有 .NET，就从这里开始。"
+ },
+ "12127249354a": {
+  "en": "Change <code>WANTED</code> to another interface to list the parts of any program that uses plug-ins.",
+  "t": "把 <code>WANTED</code> 改成另一个接口，就能列出任何使用插件的程序的部件。"
+ },
+ "128d48b21d97": {
+  "en": "The .NET part starts with the letters <code>BSJB</code> and a short list of streams. We need three of them: <code>#~</code> has the tables, <code>#Strings</code> has the names, and <code>#Blob</code> has everything else, including the public key.",
+  "t": ".NET 部分以字母 <code>BSJB</code> 和一份简短的流列表开头。我们需要其中三个：<code>#~</code> 里是各个表，<code>#Strings</code> 里是名称，<code>#Blob</code> 里是其他一切，包括公钥。"
+ },
+ "1658f76ca8ad": {
+  "en": "Step 4: Work out the widths",
+  "t": "第 4 步：算出宽度"
+ },
+ "16cec6235aa9": {
+  "en": "The test project has two real plug-ins, an abstract base class, an internal class and a helper with no plug-in in it:",
+  "t": "测试项目里有两个真正的插件、一个抽象基类、一个内部类，以及一个不含插件的辅助类："
+ },
+ "1b37212289ee": {
+  "en": "Step 3: Describe the tables",
+  "t": "第 3 步：描述这些表"
+ },
+ "262b311e99d2": {
+  "en": "When You Can't Run .NET: Reading a DLL in Pure Python · Blog",
+  "t": "当你没法运行 .NET 时：用纯 Python 读取 DLL · 博客"
+ },
+ "27c8094fc596": {
+  "en": "Step 6: Find the plug-in classes",
+  "t": "第 6 步：找到插件类"
+ },
+ "2c40d69a4cb1": {
+  "en": "If your builds depend on numbers that somebody has to remember to change, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you find them and let the build read them instead.",
+  "t": "如果你的构建依赖于要靠人记得去改的数字，<a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> 可以帮你找出它们，让构建自己去读。"
+ },
+ "461802f40233": {
+  "en": "<strong>It trusts the file.</strong> A damaged DLL ends in a Python error. That is fine for your own builds. For files from strangers, use a tested library.",
+  "t": "<strong>它信任文件。</strong>损坏的 DLL 会以 Python 错误告终。对你自己的构建来说没问题。对陌生人的文件，请用经过测试的库。"
+ },
+ "50f557771234": {
+  "en": "This is the surprise. A .NET DLL contains a small relational database. There is a table of types, a table of methods, a table of which type implements which interface, and rows point to rows in other tables.",
+  "t": "令人惊讶的地方来了。.NET DLL 里有一个小小的关系数据库。有一张类型表，一张方法表，一张哪个类型实现了哪个接口的表，而且行会指向其他表里的行。"
+ },
+ "6188a238a853": {
+  "en": "The <code>offset</code> function matters more than it looks. The file gives every location as an address in memory, after Windows has loaded it. We read the file from disk, where the parts sit closer together, so each address has to be translated.",
+  "t": "<code>offset</code> 函数比看上去更重要。文件把每个位置都写成 Windows 加载之后的内存地址。而我们是从磁盘读取文件，各部分挨得更近，所以每个地址都要换算。"
+ },
+ "62c349c581bf": {
+  "en": "Some columns can point to several tables. Those use their lowest bits to say which table, which leaves fewer bits for the row number, and they grow to four bytes sooner.",
+  "t": "有些列可以指向好几张表。它们用最低的几位来说明是哪张表，留给行号的位就更少，因此会更早变成四个字节。"
+ },
+ "6a5930924978": {
+  "en": "Follow the parents by row number and not by name. The first version of this sample used names, and it ran in circles on four large DLLs. A nested class is stored without the name of its outer class, so two classes can look the same.",
+  "t": "沿着父类查找时，要用行号，不要用名称。这个示例的第一个版本用的是名称，结果在四个大型 DLL 上原地打转。嵌套类存储时不带外层类的名称，所以两个类可能看起来一样。"
+ },
+ "724e57f3321b": {
+  "en": "Step 5: Read the name, version and token",
+  "t": "第 5 步：读取名称、版本和标记"
+ },
+ "73e5e3f5ee59": {
+  "en": "Trying it",
+  "t": "试一试"
+ },
+ "79ef87486b15": {
+  "en": "The format saves space where it can. A row number takes two bytes in a small DLL, and four bytes when the table it points to has 65,536 rows or more. The heaps work the same way, so the widths are different from one DLL to the next.",
+  "t": "这种格式能省空间就省。在小的 DLL 里，行号占两个字节；当它指向的表有 65,536 行或更多时，占四个字节。堆也是同样的道理，所以每个 DLL 的宽度都不一样。"
+ },
+ "7ac988df8354": {
+  "en": "You will rarely need to read a DLL by hand. The idea behind it is useful every week, though: when a file already knows something, read it from the file. A version number that people copy into a second place will be wrong one day.",
+  "t": "你很少需要手工读取 DLL。但背后的思路每周都用得上：当文件已经知道某件事时，就从文件里读。人们复制到第二个地方的版本号，总有一天会出错。"
+ },
+ "8af62179ea32": {
+  "en": "A .NET DLL is an ordinary Windows file first. It starts with the letters <code>MZ</code>, says where its real header is, and that header has a list of 16 folders. Entry 14, counting from zero, belongs to .NET. If it is empty, you have a native DLL.",
+  "t": ".NET DLL 首先是一个普通的 Windows 文件。它以字母 <code>MZ</code> 开头，说明真正的文件头在哪里，而那个文件头里有一份 16 个文件夹的列表。从零数起，第 14 项属于 .NET。如果它是空的，你手上的就是原生 DLL。"
+ },
+ "8d77f6d3c247": {
+  "en": "The name, the version, the signature and the classes are all in the file, if you know where to look.",
+  "t": "名称、版本、签名和类都在文件里，只要你知道去哪里找。"
+ },
+ "9151176b5592": {
+  "en": "The public key token isn’t in the DLL’s own row. The full public key is there, and the token is made from it: the last eight bytes of its SHA-1 hash, in reverse order.",
+  "t": "公钥标记并不在 DLL 自己的那一行里。那里存的是完整的公钥，标记由它得出：取其 SHA-1 哈希的最后八个字节，顺序颠倒。"
+ },
+ "933a745697a8": {
+  "en": "<strong>Option B: A Python package.</strong> <a href=\"https://pypi.org/project/dnfile/\">dnfile</a> reads .NET files and does much more than this article. If your script may have dependencies, it is the sensible choice.",
+  "t": "<strong>方案 B：一个 Python 包。</strong><a href=\"https://pypi.org/project/dnfile/\">dnfile</a> 能读取 .NET 文件，做的事也比本文多得多。如果你的脚本可以有依赖，这是明智的选择。"
+ },
+ "9b435f7e962e": {
+  "en": "Step 1: Find the .NET part of the file",
+  "t": "第 1 步：找到文件里的 .NET 部分"
+ },
+ "afdc4bf6acd9": {
+  "en": "You have a DLL with Dataverse plug-ins, and a script that packages it. The package needs the exact version of the DLL, its public key token and the full name of every plug-in class. You could type them into a settings file. Then somebody raises the version to 1.5, forgets the settings file, and the package describes a DLL that no longer exists.",
+  "t": "你有一个包含 Dataverse 插件的 DLL，还有一个给它打包的脚本。包需要 DLL 的确切版本、公钥标记，以及每个插件类的完整名称。你可以把它们手工写进设置文件。然后有人把版本升到 1.5，忘了设置文件，于是包描述的是一个已经不存在的 DLL。"
+ },
+ "b7518024ebd3": {
+  "en": "One DLL proves little, so the same script ran on every DLL of a .NET 10 installation and its packages, and the first line was compared with the answer from .NET itself. Of 4,574 files, 4,537 gave the same name, version and token. Both refused the other 37, because those have no .NET inside.",
+  "t": "一个 DLL 证明不了什么，所以同一个脚本又在一套 .NET 10 安装及其包的每个 DLL 上运行，并把第一行与 .NET 自己的答案作比较。在 4,574 个文件中，4,537 个给出了相同的名称、版本和标记。另外 37 个两者都拒绝了，因为里面没有 .NET。"
+ },
+ "b913ae6f344c": {
+  "en": "<code>CloseProject</code> gets its interface from the base class, and the script found it. The abstract class, the internal class and the helper are left out, as they should be.",
+  "t": "<code>CloseProject</code> 的接口来自基类，脚本找到了它。抽象类、内部类和辅助类都被排除在外，正如应有的那样。"
+ },
+ "c1b4f528639f": {
+  "en": "<strong>It sees only one file.</strong> If your base class is in another DLL, the script can’t follow it there, and it won’t list the class. Read that DLL as well, or list such classes by hand.",
+  "t": "<strong>它只看得到一个文件。</strong>如果你的基类在另一个 DLL 里，脚本没法跟过去，也就不会列出那个类。把那个 DLL 也读一遍，或者手工列出这样的类。"
+ },
+ "c3d3035e9b1f": {
+  "en": "A plug-in is a public class that implements <code>IPlugin</code>. Many projects have one base class that does this, and every real plug-in extends the base class. So the script has to follow the parents too.",
+  "t": "插件是一个实现了 <code>IPlugin</code> 的公共类。许多项目用一个基类来实现它，每个真正的插件都继承这个基类。所以脚本还得沿着父类往上找。"
+ },
+ "ca99adf0f2be": {
+  "en": "The six blocks below go into one file, <code>read_dll.py</code>, in this order.",
+  "t": "下面的六段代码按这个顺序放进同一个文件 <code>read_dll.py</code>。"
+ },
+ "e8eb7a742a90": {
+  "en": "The tables sit one after the other, with no list of where each one begins. The one that has the DLL’s name and version is number 32. To find it, you have to know how wide a row is in each table before it.",
+  "t": "这些表一张接着一张，没有列表说明每张从哪里开始。含有 DLL 名称和版本的是第 32 号表。要找到它，你必须知道它前面每张表的一行有多宽。"
+ },
+ "f671896f392e": {
+  "en": "Compare the version in the DLL with the version in your release notes, and stop the build when they differ.",
+  "t": "把 DLL 里的版本和发布说明里的版本作比较，不一致时就停止构建。"
+ },
+ "fcd741231675": {
+  "en": "<strong>It doesn’t check the signature.</strong> It reads the key that the file claims to have. It doesn’t prove that the file was signed with it, or that nobody changed the file later.",
+  "t": "<strong>它不检查签名。</strong>它读取的是文件声称拥有的密钥。它不能证明文件确实用它签了名，也不能证明之后没有人改过文件。"
+ },
+ "fd79b903ea63": {
+  "en": "<strong>Option C: Read the bytes.</strong> The format is a public standard, <a href=\"https://ecma-international.org/publications-and-standards/standards/ecma-335/\">ECMA-335</a>, and we need only a small part of it. It makes sense for a script that people copy to a server and run as it is, and that is why my own script does it.",
+  "t": "<strong>方案 C：读取字节。</strong>这种格式是公开标准，<a href=\"https://ecma-international.org/publications-and-standards/standards/ecma-335/\">ECMA-335</a>，而我们只需要其中一小部分。对于复制到服务器上就直接运行的脚本，这样做有道理，我自己的脚本也正是因此才这么做。"
+ },
+ "ff97136118a6": {
+  "en": "Step 2: Find the streams",
+  "t": "第 2 步：找到各个流"
+ }
+}

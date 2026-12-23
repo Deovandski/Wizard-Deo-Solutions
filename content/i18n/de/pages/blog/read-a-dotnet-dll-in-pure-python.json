@@ -1,0 +1,150 @@
+{
+ "01b35c0005cd": {
+  "en": "<strong>It stops at table 32.</strong> Embedded resources, generic types and nested classes are described in the tables after it.",
+  "t": "<strong>Es hört bei Tabelle 32 auf.</strong> Eingebettete Ressourcen, generische Typen und verschachtelte Klassen sind in den Tabellen danach beschrieben."
+ },
+ "078479e22a1d": {
+  "en": "My <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/New-DataverseSolution\">New-DataverseSolution</a> script uses the same approach to register plug-ins, so the solution always matches the DLL. <a href=\"../build-a-dataverse-solution-from-one-json-file/\">Building a Dataverse solution from one JSON file</a> shows the rest of it.",
+  "t": "Mein Skript <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/New-DataverseSolution\">New-DataverseSolution</a> nutzt denselben Ansatz, um Plug-ins zu registrieren, also passt die Lösung immer zur DLL. <a href=\"../build-a-dataverse-solution-from-one-json-file/\">Eine Dataverse-Lösung aus einer JSON-Datei bauen</a> zeigt den Rest davon."
+ },
+ "0bab29360851": {
+  "en": "The DLL knows all of this already. This article shows how to read it with plain Python, with no packages and no .NET on the machine. It is the nerdy way, and it shows what is really inside a file that most of us only ever copy around.",
+  "t": "Die DLL weiß das alles schon. Dieser Artikel zeigt, wie du sie mit einfachem Python liest, ohne Pakete und ohne .NET auf dem Rechner. Es ist der nerdige Weg, und er zeigt, was wirklich in einer Datei steckt, die die meisten von uns immer nur herumkopieren."
+ },
+ "0d045554c097": {
+  "en": "<strong>Option A: Ask .NET.</strong> <code>AssemblyName.GetAssemblyName</code> gives you the name, version and token in one line. For the classes, Microsoft has <a href=\"https://learn.microsoft.com/dotnet/standard/assembly/inspect-contents-using-metadataloadcontext\">MetadataLoadContext</a>, which examines types without running any code from the DLL. You have to point it to the DLLs that yours depends on. If .NET is installed, start here.",
+  "t": "<strong>Option A: .NET fragen.</strong> <code>AssemblyName.GetAssemblyName</code> gibt dir Name, Version und Token in einer Zeile. Für die Klassen hat Microsoft <a href=\"https://learn.microsoft.com/dotnet/standard/assembly/inspect-contents-using-metadataloadcontext\">MetadataLoadContext</a>, das Typen untersucht, ohne Code aus der DLL auszuführen. Du musst ihm die DLLs zeigen, von denen deine abhängt. Wenn .NET installiert ist, fang hier an."
+ },
+ "12127249354a": {
+  "en": "Change <code>WANTED</code> to another interface to list the parts of any program that uses plug-ins.",
+  "t": "Ändere <code>WANTED</code> auf eine andere Schnittstelle, um die Teile jedes Programms aufzulisten, das Plug-ins nutzt."
+ },
+ "128d48b21d97": {
+  "en": "The .NET part starts with the letters <code>BSJB</code> and a short list of streams. We need three of them: <code>#~</code> has the tables, <code>#Strings</code> has the names, and <code>#Blob</code> has everything else, including the public key.",
+  "t": "Der .NET-Teil beginnt mit den Buchstaben <code>BSJB</code> und einer kurzen Liste von Streams. Wir brauchen drei davon: <code>#~</code> hat die Tabellen, <code>#Strings</code> hat die Namen, und <code>#Blob</code> hat alles andere, auch den öffentlichen Schlüssel."
+ },
+ "1658f76ca8ad": {
+  "en": "Step 4: Work out the widths",
+  "t": "Schritt 4: Die Breiten ausrechnen"
+ },
+ "16cec6235aa9": {
+  "en": "The test project has two real plug-ins, an abstract base class, an internal class and a helper with no plug-in in it:",
+  "t": "Das Testprojekt hat zwei echte Plug-ins, eine abstrakte Basisklasse, eine interne Klasse und eine Hilfsklasse ohne Plug-in:"
+ },
+ "1b37212289ee": {
+  "en": "Step 3: Describe the tables",
+  "t": "Schritt 3: Die Tabellen beschreiben"
+ },
+ "262b311e99d2": {
+  "en": "When You Can't Run .NET: Reading a DLL in Pure Python · Blog",
+  "t": "Wenn du .NET nicht ausführen kannst: eine DLL in reinem Python lesen · Blog"
+ },
+ "27c8094fc596": {
+  "en": "Step 6: Find the plug-in classes",
+  "t": "Schritt 6: Die Plug-in-Klassen finden"
+ },
+ "2c40d69a4cb1": {
+  "en": "If your builds depend on numbers that somebody has to remember to change, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you find them and let the build read them instead.",
+  "t": "Wenn deine Builds an Zahlen hängen, an deren Änderung jemand denken muss, kann <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> dir helfen, sie zu finden und sie stattdessen vom Build lesen zu lassen."
+ },
+ "461802f40233": {
+  "en": "<strong>It trusts the file.</strong> A damaged DLL ends in a Python error. That is fine for your own builds. For files from strangers, use a tested library.",
+  "t": "<strong>Es vertraut der Datei.</strong> Eine beschädigte DLL endet in einem Python-Fehler. Für deine eigenen Builds ist das in Ordnung. Für Dateien von Fremden nimm eine erprobte Bibliothek."
+ },
+ "50f557771234": {
+  "en": "This is the surprise. A .NET DLL contains a small relational database. There is a table of types, a table of methods, a table of which type implements which interface, and rows point to rows in other tables.",
+  "t": "Das ist die Überraschung. Eine .NET-DLL enthält eine kleine relationale Datenbank. Es gibt eine Tabelle der Typen, eine Tabelle der Methoden, eine Tabelle, welcher Typ welche Schnittstelle implementiert, und Zeilen zeigen auf Zeilen in anderen Tabellen."
+ },
+ "6188a238a853": {
+  "en": "The <code>offset</code> function matters more than it looks. The file gives every location as an address in memory, after Windows has loaded it. We read the file from disk, where the parts sit closer together, so each address has to be translated.",
+  "t": "Die Funktion <code>offset</code> ist wichtiger, als sie aussieht. Die Datei gibt jeden Ort als Adresse im Speicher an, so wie er ist, nachdem Windows sie geladen hat. Wir lesen die Datei von der Festplatte, wo die Teile enger beieinanderliegen, also muss jede Adresse übersetzt werden."
+ },
+ "62c349c581bf": {
+  "en": "Some columns can point to several tables. Those use their lowest bits to say which table, which leaves fewer bits for the row number, and they grow to four bytes sooner.",
+  "t": "Manche Spalten können auf mehrere Tabellen zeigen. Sie sagen mit ihren niedrigsten Bits, auf welche Tabelle, dadurch bleiben weniger Bits für die Zeilennummer, und sie wachsen früher auf vier Bytes."
+ },
+ "6a5930924978": {
+  "en": "Follow the parents by row number and not by name. The first version of this sample used names, and it ran in circles on four large DLLs. A nested class is stored without the name of its outer class, so two classes can look the same.",
+  "t": "Folge den Eltern nach Zeilennummer und nicht nach Namen. Die erste Version dieses Beispiels nahm Namen, und sie lief bei vier großen DLLs im Kreis. Eine verschachtelte Klasse wird ohne den Namen ihrer äußeren Klasse gespeichert, also können zwei Klassen gleich aussehen."
+ },
+ "724e57f3321b": {
+  "en": "Step 5: Read the name, version and token",
+  "t": "Schritt 5: Name, Version und Token lesen"
+ },
+ "73e5e3f5ee59": {
+  "en": "Trying it",
+  "t": "Ausprobieren"
+ },
+ "79ef87486b15": {
+  "en": "The format saves space where it can. A row number takes two bytes in a small DLL, and four bytes when the table it points to has 65,536 rows or more. The heaps work the same way, so the widths are different from one DLL to the next.",
+  "t": "Das Format spart Platz, wo es kann. Eine Zeilennummer braucht in einer kleinen DLL zwei Bytes, und vier Bytes, wenn die Tabelle, auf die sie zeigt, 65.536 Zeilen oder mehr hat. Die Heaps funktionieren genauso, also sind die Breiten von einer DLL zur nächsten verschieden."
+ },
+ "7ac988df8354": {
+  "en": "You will rarely need to read a DLL by hand. The idea behind it is useful every week, though: when a file already knows something, read it from the file. A version number that people copy into a second place will be wrong one day.",
+  "t": "Selten wirst du eine DLL von Hand lesen müssen. Die Idee dahinter ist aber jede Woche nützlich: Wenn eine Datei etwas schon weiß, lies es aus der Datei. Eine Versionsnummer, die Leute an eine zweite Stelle kopieren, wird eines Tages falsch sein."
+ },
+ "8af62179ea32": {
+  "en": "A .NET DLL is an ordinary Windows file first. It starts with the letters <code>MZ</code>, says where its real header is, and that header has a list of 16 folders. Entry 14, counting from zero, belongs to .NET. If it is empty, you have a native DLL.",
+  "t": "Eine .NET-DLL ist zuerst eine gewöhnliche Windows-Datei. Sie beginnt mit den Buchstaben <code>MZ</code>, sagt, wo ihr eigentlicher Kopf steht, und dieser Kopf hat eine Liste von 16 Ordnern. Eintrag 14, von null an gezählt, gehört zu .NET. Wenn er leer ist, hast du eine native DLL."
+ },
+ "8d77f6d3c247": {
+  "en": "The name, the version, the signature and the classes are all in the file, if you know where to look.",
+  "t": "Der Name, die Version, die Signatur und die Klassen stehen alle in der Datei, wenn du weißt, wo du hinsehen musst."
+ },
+ "9151176b5592": {
+  "en": "The public key token isn’t in the DLL’s own row. The full public key is there, and the token is made from it: the last eight bytes of its SHA-1 hash, in reverse order.",
+  "t": "Das Token des öffentlichen Schlüssels steht nicht in der eigenen Zeile der DLL. Dort steht der vollständige öffentliche Schlüssel, und das Token entsteht daraus: die letzten acht Bytes seines SHA-1-Hashs, in umgekehrter Reihenfolge."
+ },
+ "933a745697a8": {
+  "en": "<strong>Option B: A Python package.</strong> <a href=\"https://pypi.org/project/dnfile/\">dnfile</a> reads .NET files and does much more than this article. If your script may have dependencies, it is the sensible choice.",
+  "t": "<strong>Option B: Ein Python-Paket.</strong> <a href=\"https://pypi.org/project/dnfile/\">dnfile</a> liest .NET-Dateien und kann viel mehr als dieser Artikel. Wenn dein Skript Abhängigkeiten haben darf, ist es die vernünftige Wahl."
+ },
+ "9b435f7e962e": {
+  "en": "Step 1: Find the .NET part of the file",
+  "t": "Schritt 1: Den .NET-Teil der Datei finden"
+ },
+ "afdc4bf6acd9": {
+  "en": "You have a DLL with Dataverse plug-ins, and a script that packages it. The package needs the exact version of the DLL, its public key token and the full name of every plug-in class. You could type them into a settings file. Then somebody raises the version to 1.5, forgets the settings file, and the package describes a DLL that no longer exists.",
+  "t": "Du hast eine DLL mit Dataverse-Plug-ins und ein Skript, das sie verpackt. Das Paket braucht die genaue Version der DLL, ihr Token des öffentlichen Schlüssels und den vollständigen Namen jeder Plug-in-Klasse. Du könntest das in eine Einstellungsdatei tippen. Dann hebt jemand die Version auf 1.5 an, vergisst die Einstellungsdatei, und das Paket beschreibt eine DLL, die es nicht mehr gibt."
+ },
+ "b7518024ebd3": {
+  "en": "One DLL proves little, so the same script ran on every DLL of a .NET 10 installation and its packages, and the first line was compared with the answer from .NET itself. Of 4,574 files, 4,537 gave the same name, version and token. Both refused the other 37, because those have no .NET inside.",
+  "t": "Eine DLL beweist wenig, also lief dasselbe Skript mit jeder DLL einer .NET-10-Installation und ihrer Pakete, und die erste Zeile wurde mit der Antwort von .NET selbst verglichen. Von 4.574 Dateien ergaben 4.537 denselben Namen, dieselbe Version und dasselbe Token. Die anderen 37 lehnten beide ab, weil kein .NET darin steckt."
+ },
+ "b913ae6f344c": {
+  "en": "<code>CloseProject</code> gets its interface from the base class, and the script found it. The abstract class, the internal class and the helper are left out, as they should be.",
+  "t": "<code>CloseProject</code> bekommt seine Schnittstelle von der Basisklasse, und das Skript hat es gefunden. Die abstrakte Klasse, die interne Klasse und die Hilfsklasse bleiben draußen, wie es sein soll."
+ },
+ "c1b4f528639f": {
+  "en": "<strong>It sees only one file.</strong> If your base class is in another DLL, the script can’t follow it there, and it won’t list the class. Read that DLL as well, or list such classes by hand.",
+  "t": "<strong>Es sieht nur eine Datei.</strong> Wenn deine Basisklasse in einer anderen DLL liegt, kann das Skript ihr dorthin nicht folgen, und es wird die Klasse nicht auflisten. Lies diese DLL auch, oder trag solche Klassen von Hand ein."
+ },
+ "c3d3035e9b1f": {
+  "en": "A plug-in is a public class that implements <code>IPlugin</code>. Many projects have one base class that does this, and every real plug-in extends the base class. So the script has to follow the parents too.",
+  "t": "Ein Plug-in ist eine öffentliche Klasse, die <code>IPlugin</code> implementiert. Viele Projekte haben eine Basisklasse, die das tut, und jedes echte Plug-in erweitert die Basisklasse. Also muss das Skript auch den Eltern folgen."
+ },
+ "ca99adf0f2be": {
+  "en": "The six blocks below go into one file, <code>read_dll.py</code>, in this order.",
+  "t": "Die sechs Blöcke unten kommen in eine Datei, <code>read_dll.py</code>, in dieser Reihenfolge."
+ },
+ "e8eb7a742a90": {
+  "en": "The tables sit one after the other, with no list of where each one begins. The one that has the DLL’s name and version is number 32. To find it, you have to know how wide a row is in each table before it.",
+  "t": "Die Tabellen liegen hintereinander, ohne eine Liste, wo jede anfängt. Die mit dem Namen und der Version der DLL ist Nummer 32. Um sie zu finden, musst du wissen, wie breit eine Zeile in jeder Tabelle davor ist."
+ },
+ "f671896f392e": {
+  "en": "Compare the version in the DLL with the version in your release notes, and stop the build when they differ.",
+  "t": "Vergleiche die Version in der DLL mit der Version in deinen Versionshinweisen, und halte den Build an, wenn sie sich unterscheiden."
+ },
+ "fcd741231675": {
+  "en": "<strong>It doesn’t check the signature.</strong> It reads the key that the file claims to have. It doesn’t prove that the file was signed with it, or that nobody changed the file later.",
+  "t": "<strong>Es prüft die Signatur nicht.</strong> Es liest den Schlüssel, den die Datei zu haben behauptet. Es beweist nicht, dass die Datei damit signiert wurde oder dass sie danach niemand geändert hat."
+ },
+ "fd79b903ea63": {
+  "en": "<strong>Option C: Read the bytes.</strong> The format is a public standard, <a href=\"https://ecma-international.org/publications-and-standards/standards/ecma-335/\">ECMA-335</a>, and we need only a small part of it. It makes sense for a script that people copy to a server and run as it is, and that is why my own script does it.",
+  "t": "<strong>Option C: Die Bytes lesen.</strong> Das Format ist ein öffentlicher Standard, <a href=\"https://ecma-international.org/publications-and-standards/standards/ecma-335/\">ECMA-335</a>, und wir brauchen nur einen kleinen Teil davon. Das ist sinnvoll für ein Skript, das Leute auf einen Server kopieren und so ausführen, wie es ist, und deshalb macht mein eigenes Skript es so."
+ },
+ "ff97136118a6": {
+  "en": "Step 2: Find the streams",
+  "t": "Schritt 2: Die Streams finden"
+ }
+}

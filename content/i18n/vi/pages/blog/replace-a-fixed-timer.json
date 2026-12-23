@@ -1,0 +1,170 @@
+{
+ "03e5b8a67264": {
+  "en": "<strong>It isn’t exact to the millisecond.</strong> The same documentation says that the timer follows the system clock, which moves in steps of about 15 milliseconds on older versions of Windows. For sound or fast games, you need another kind of timer.",
+  "t": "<strong>Nó không chính xác đến từng mili giây.</strong> Cũng tài liệu đó nói rằng bộ hẹn giờ đi theo đồng hồ hệ thống, vốn nhảy từng bước khoảng 15 mili giây trên các phiên bản Windows cũ. Với âm thanh hay game nhanh, bạn cần một loại bộ hẹn giờ khác."
+ },
+ "08bc54d54441": {
+  "en": "One such app is hard to notice. A laptop runs many programs at once, and a processor saves the most power when it is left alone for a while. This article shows how to replace the fixed timer with one that knows when the next change is due.",
+  "t": "Một ứng dụng như thế thì khó nhận ra. Laptop chạy nhiều chương trình cùng lúc, và bộ xử lý tiết kiệm điện nhất khi được để yên một lúc. Bài viết này chỉ cách thay bộ hẹn giờ cố định bằng một bộ biết khi nào có thay đổi kế tiếp."
+ },
+ "103694fee7d0": {
+  "en": "Your app shows the time in a corner of the screen. It has nothing else to do. Still, it wakes up twenty times a second, all day long, looks at the clock, finds that it is still 9:41, and goes back to sleep.",
+  "t": "Ứng dụng của bạn hiện giờ ở một góc màn hình. Nó không có việc gì khác. Vậy mà nó vẫn thức dậy hai mươi lần mỗi giây, suốt cả ngày, nhìn đồng hồ, thấy vẫn là 9:41, rồi ngủ lại."
+ },
+ "172a30957c00": {
+  "en": "when the clock or the time zone was changed.",
+  "t": "khi đồng hồ hoặc múi giờ bị thay đổi."
+ },
+ "27a6db8fbb39": {
+  "en": "<strong>Option B: A slower timer.</strong> Check once a second. This is twenty times better, and it brings a new problem: the minute now changes up to a second late.",
+  "t": "<strong>Phương án B: Bộ hẹn giờ chậm hơn.</strong> Kiểm tra mỗi giây một lần. Tốt hơn hai mươi lần, và kéo theo một vấn đề mới: giờ thì phút đổi trễ đến một giây."
+ },
+ "30ebf30e78bf": {
+  "en": "Option C fits anything that knows its own future: clocks, slow animations, reminders, retries and data that expires.",
+  "t": "Phương án C hợp với bất cứ thứ gì biết trước tương lai của mình: đồng hồ, hoạt ảnh chậm, lời nhắc, việc thử lại và dữ liệu có hạn dùng."
+ },
+ "36258ac853d0": {
+  "en": "The examples need the .NET 10 SDK. Each one is a single file that you start with <code>dotnet run</code>.",
+  "t": "Các ví dụ cần .NET 10 SDK. Mỗi ví dụ là một tệp duy nhất mà bạn chạy bằng <code>dotnet run</code>."
+ },
+ "365531f187f3": {
+  "en": "The last line is worth a thought. One part that wants every second sets the pace for the whole app. If the seconds on your clock aren’t important, leaving them out saves 59 of 60 wake-ups.",
+  "t": "Dòng cuối đáng để suy nghĩ. Một phần muốn từng giây sẽ đặt nhịp cho cả ứng dụng. Nếu số giây trên đồng hồ của bạn không quan trọng, bỏ chúng đi sẽ tiết kiệm 59 trong 60 lần thức dậy."
+ },
+ "39c73b0c216f": {
+  "en": "<strong>Option A: A fast timer.</strong> Check every 50 milliseconds and act when something changed. It is the easiest code to write, and it can’t miss anything. For a game that draws a new picture every time, it is right.",
+  "t": "<strong>Phương án A: Bộ hẹn giờ nhanh.</strong> Kiểm tra mỗi 50 mili giây và hành động khi có gì thay đổi. Đây là đoạn mã dễ viết nhất, và nó không thể bỏ lỡ điều gì. Với một game vẽ hình mới mỗi lần, nó là đúng."
+ },
+ "4ef0c31ff35d": {
+  "en": "“Check often” feels safe, and that is why it is everywhere. “When is this next due?” is a better question, because it makes you say what your app is waiting for. Once you know that, most of the work disappears.",
+  "t": "“Kiểm tra thường xuyên” cho cảm giác an toàn, và vì thế nó có mặt khắp nơi. “Lần kế tiếp là khi nào?” là câu hỏi hay hơn, vì nó buộc bạn nói ra ứng dụng của mình đang chờ gì. Một khi biết điều đó, phần lớn công việc biến mất."
+ },
+ "4fe3cd30ff8c": {
+  "en": "That app adds one more idea. Time only counts while its clock runs, so an animation that was paused continues where it stopped, and doesn’t jump ahead.",
+  "t": "Ứng dụng đó còn thêm một ý nữa. Thời gian chỉ được tính khi đồng hồ của nó chạy, nên một hoạt ảnh bị tạm dừng sẽ tiếp tục từ chỗ đã dừng, chứ không nhảy vọt lên trước."
+ },
+ "5618ce2d707b": {
+  "en": "Write the number of wake-ups to <a href=\"../log-performance-once-a-minute/\">a performance log</a> and look at it after a week.",
+  "t": "Ghi số lần thức dậy vào <a href=\"../log-performance-once-a-minute/\">một log hiệu năng</a> rồi xem lại sau một tuần."
+ },
+ "673fbee2f90d": {
+  "en": "Step 4: Wake it when the world changes",
+  "t": "Bước 4: Đánh thức nó khi thế giới thay đổi"
+ },
+ "686d2d13163c": {
+  "en": "If you have software that is busy doing nothing, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you find out what it is waiting for.",
+  "t": "Nếu bạn có phần mềm đang bận rộn không làm gì cả, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> có thể giúp bạn tìm ra nó đang chờ gì."
+ },
+ "688962f3e951": {
+  "en": "Use .NET’s <code>TimeProvider</code> instead of <code>DateTimeOffset.Now</code>, so that your tests can move the clock. <a href=\"../test-a-device-app-without-the-device/\">Test a device app without the device</a> shows how.",
+  "t": "Dùng <code>TimeProvider</code> của .NET thay cho <code>DateTimeOffset.Now</code>, để các bài kiểm thử của bạn dời được đồng hồ. <a href=\"../test-a-device-app-without-the-device/\">Kiểm thử ứng dụng thiết bị mà không cần thiết bị</a> chỉ cách làm."
+ },
+ "6cfd56b6655b": {
+  "en": "Save this as <code>due.cs</code>. The work is a function that returns how long to wait. <code>null</code> means that nothing will change until somebody calls <code>Wake()</code>.",
+  "t": "Lưu đoạn này thành <code>due.cs</code>. Công việc là một hàm trả về thời gian phải chờ. <code>null</code> nghĩa là sẽ không có gì thay đổi cho đến khi ai đó gọi <code>Wake()</code>."
+ },
+ "6d3ce1ef0550": {
+  "en": "<strong>Waking up a moment too early.</strong> If the timer fires at 9:41:59.99, the app shows 9:41 again. The extra 20 milliseconds in <code>NextMinute</code> push it safely over the line.",
+  "t": "<strong>Thức dậy sớm hơn một chút.</strong> Nếu bộ hẹn giờ kích hoạt lúc 9:41:59.99, ứng dụng lại hiện 9:41. 20 mili giây cộng thêm trong <code>NextMinute</code> đẩy nó qua vạch một cách an toàn."
+ },
+ "746147a18cba": {
+  "en": "Step 2: Let the work say when it is next needed",
+  "t": "Bước 2: Để công việc tự nói khi nào cần đến nó lần nữa"
+ },
+ "7bae1c912f36": {
+  "en": "The app’s own log on my Framework Laptop 16 shows the same idea at work. With falling snow at 8 steps a second, its clock woke up 480 times a minute, which is exactly 8 a second. With the lid closed and the LEDs off, it didn’t wake up at all.",
+  "t": "Log của chính ứng dụng trên chiếc Framework Laptop 16 của tôi cho thấy cùng ý tưởng đó trong thực tế. Với tuyết rơi 8 bước mỗi giây, đồng hồ của nó thức dậy 480 lần mỗi phút, đúng bằng 8 lần mỗi giây. Khi gập nắp và tắt LED, nó không thức dậy lần nào."
+ },
+ "7bd4fcc3c47e": {
+  "en": "An app rarely shows only one thing. Give each part its own answer, and sleep until the earliest of them. This program jumps through one hour without waiting for it, so you can check the plan before you build it. Save it as <code>simulate.cs</code>:",
+  "t": "Hiếm khi một ứng dụng chỉ hiện một thứ. Cho mỗi phần câu trả lời của riêng nó, rồi ngủ đến câu trả lời sớm nhất. Chương trình này nhảy qua một giờ mà không phải chờ, nên bạn kiểm tra được kế hoạch trước khi làm thật. Lưu nó thành <code>simulate.cs</code>:"
+ },
+ "7f1b4abdb553": {
+  "en": "Ask when the next change is due, and sleep until then.",
+  "t": "Hỏi xem lần thay đổi kế tiếp là khi nào, rồi ngủ đến lúc đó."
+ },
+ "8169aaab83a7": {
+  "en": "Three useful wake-ups, and 2,398 that found nothing to do.",
+  "t": "Ba lần thức dậy có ích, và 2.398 lần không thấy việc gì để làm."
+ },
+ "8923ae33ceb7": {
+  "en": "Step 3: Combine several things",
+  "t": "Bước 3: Kết hợp nhiều thứ"
+ },
+ "8ccade719391": {
+  "en": "When an Idle App Never Rests: Building a Clock That Waits · Blog",
+  "t": "Khi một ứng dụng rảnh rỗi không bao giờ nghỉ: Làm một chiếc đồng hồ biết chờ · Blog"
+ },
+ "8f922abbf227": {
+  "en": "<strong>It doesn’t help when you really poll.</strong> If you wait for a file, a device or a message, use the event that the system offers for it. Only ask again and again when there is none.",
+  "t": "<strong>Nó không giúp gì khi bạn thật sự phải hỏi liên tục.</strong> Nếu bạn đang chờ một tệp, một thiết bị hay một thông điệp, hãy dùng sự kiện mà hệ thống cung cấp cho việc đó. Chỉ hỏi đi hỏi lại khi không có sự kiện nào."
+ },
+ "95ed3c3f7465": {
+  "en": "when the window becomes visible again;",
+  "t": "khi cửa sổ hiện ra trở lại;"
+ },
+ "ad39052b9a7d": {
+  "en": "<a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager\">Deo’s LED Matrix Manager</a>, a tray app that Claude wrote under my architecture, made this change in <a href=\"../push-ai-written-code-to-be-fast/\">its performance pass</a>. It also changed the worker that talks to each LED panel. It used to wake up every second to look for work, and now it sleeps until something is sent, or until the next sign of life that the panel needs. In a comparison with simulated panels, showing a clock went from 6,479 thread wake-ups a minute to 29.",
+  "t": "<a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager\">Deo’s LED Matrix Manager</a>, một ứng dụng khay hệ thống do Claude viết dưới kiến trúc của tôi, đã thực hiện thay đổi này trong <a href=\"../push-ai-written-code-to-be-fast/\">đợt rà soát hiệu năng</a>. Nó cũng thay đổi worker nói chuyện với từng tấm LED. Trước đây worker thức dậy mỗi giây để tìm việc, còn giờ nó ngủ cho đến khi có gì được gửi, hoặc đến tín hiệu báo còn sống kế tiếp mà tấm LED cần. Trong một phép so sánh với các tấm LED mô phỏng, việc hiện đồng hồ giảm từ 6.479 lần luồng thức dậy mỗi phút xuống 29."
+ },
+ "add5d030d9d4": {
+  "en": "Search your code for repeating timers, and add a comment to each one that stays, with the reason.",
+  "t": "Tìm các bộ hẹn giờ lặp lại trong mã của bạn, và thêm cho mỗi cái còn giữ một chú thích kèm lý do."
+ },
+ "b17872117d20": {
+  "en": "when the computer comes back from sleep;",
+  "t": "khi máy tính trở lại từ chế độ ngủ;"
+ },
+ "b52048e37aad": {
+  "en": "A fixed timer hides a mistake that this version doesn’t forgive: if something changes and nobody calls <code>Wake()</code>, the screen stays old. Call it in these places:",
+  "t": "Bộ hẹn giờ cố định che giấu một lỗi mà phiên bản này không tha thứ: nếu có gì thay đổi mà không ai gọi <code>Wake()</code>, màn hình vẫn cũ. Hãy gọi nó ở những chỗ này:"
+ },
+ "b61ed2cbeeaf": {
+  "en": "<strong>Option C: Sleep until it is due.</strong> Every time the app wakes up, it does its work, works out when the next change comes, and sets the timer for that moment. If nothing will change, it doesn’t set one.",
+  "t": "<strong>Phương án C: Ngủ cho đến lúc cần.</strong> Mỗi lần ứng dụng thức dậy, nó làm việc của mình, tính xem thay đổi kế tiếp đến khi nào, và đặt bộ hẹn giờ vào đúng lúc đó. Nếu không có gì sẽ thay đổi, nó không đặt."
+ },
+ "b934de4c1b85": {
+  "en": "<strong>A wait of zero.</strong> A wrong calculation can ask for zero milliseconds, again and again, and use a whole processor core. <code>Shortest</code> puts a floor under it.",
+  "t": "<strong>Chờ bằng không.</strong> Một phép tính sai có thể yêu cầu không mili giây, hết lần này đến lần khác, và chiếm trọn một nhân xử lý. <code>Shortest</code> đặt một mức sàn bên dưới."
+ },
+ "bdd5f532c568": {
+  "en": "There is one gain that you get for free. Microsoft’s documentation <a href=\"https://learn.microsoft.com/dotnet/api/system.threading.timer\">warns</a> that a repeating timer can call your code twice at the same time when the work takes longer than the interval. A timer that is set again after the work can’t get ahead of itself.",
+  "t": "Có một lợi ích bạn nhận được miễn phí. Tài liệu của Microsoft <a href=\"https://learn.microsoft.com/dotnet/api/system.threading.timer\">cảnh báo</a> rằng bộ hẹn giờ lặp lại có thể gọi mã của bạn hai lần cùng lúc khi công việc lâu hơn khoảng cách giữa các lần. Bộ hẹn giờ được đặt lại sau khi xong việc thì không thể vượt lên trước chính nó."
+ },
+ "c0b5438d23d1": {
+  "en": "This is the usual version, with a counter added. Save it as <code>fixed.cs</code>:",
+  "t": "Đây là phiên bản thường gặp, có thêm một bộ đếm. Lưu nó thành <code>fixed.cs</code>:"
+ },
+ "c1761aae1048": {
+  "en": "<strong>Skipping when busy.</strong> With a fixed timer, it is common to skip a turn if the last one is still running. Here a skipped turn is the last turn. <code>Run()</code> waits for the lock instead.",
+  "t": "<strong>Bỏ qua khi bận.</strong> Với bộ hẹn giờ cố định, người ta thường bỏ qua một lượt nếu lượt trước vẫn đang chạy. Ở đây lượt bị bỏ qua là lượt cuối cùng. <code>Run()</code> chờ khóa thay vì vậy."
+ },
+ "cb59a90669cb": {
+  "en": "<strong>An error that stops the clock.</strong> A fixed timer simply comes back. This one is only set again at the end of the work, so an error would silence it for good. The <code>catch</code> keeps a next attempt.",
+  "t": "<strong>Một lỗi làm dừng đồng hồ.</strong> Bộ hẹn giờ cố định cứ thế quay lại. Bộ này chỉ được đặt lại ở cuối công việc, nên một lỗi sẽ làm nó im lặng vĩnh viễn. <code>catch</code> giữ lại một lần thử kế tiếp."
+ },
+ "d5b4111b1c19": {
+  "en": "<strong>It wasn’t measured on a battery.</strong> The programs in this article ran on Linux, and they count wake-ups. The laptop’s log counts them too, and it was only added after the change. How much time a laptop gains depends on everything else that runs on it.",
+  "t": "<strong>Nó chưa được đo trên pin.</strong> Các chương trình trong bài viết này chạy trên Linux, và chúng đếm số lần thức dậy. Log của laptop cũng đếm như vậy, và chỉ được thêm vào sau thay đổi. Laptop dùng được lâu hơn bao nhiêu còn tùy vào mọi thứ khác đang chạy trên đó."
+ },
+ "d9b6118b9296": {
+  "en": "The picture is the same, and the minute changes at the same moment. The app was awake three times.",
+  "t": "Hình vẫn như cũ, và phút đổi vào đúng thời điểm đó. Ứng dụng thức ba lần."
+ },
+ "de001ce88c28": {
+  "en": "after a setting or the content changed;",
+  "t": "sau khi một cài đặt hoặc nội dung thay đổi;"
+ },
+ "ecccd423741c": {
+  "en": "This list is short, and it is the real work of the change. Ask your AI assistant for it: “List every event that can change what we show, and where we wake the clock for it.”",
+  "t": "Danh sách này ngắn, và nó mới là phần việc thật sự của thay đổi này. Hãy nhờ trợ lý AI của bạn: “Liệt kê mọi sự kiện có thể thay đổi những gì ta hiển thị, và chỗ ta đánh thức đồng hồ cho từng sự kiện.”"
+ },
+ "fa24ba7c402c": {
+  "en": "Step 1: Count what you have",
+  "t": "Bước 1: Đếm những gì bạn đang có"
+ },
+ "fbf9b15fb424": {
+  "en": "Four traps",
+  "t": "Bốn cái bẫy"
+ }
+}

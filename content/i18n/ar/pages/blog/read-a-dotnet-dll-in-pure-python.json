@@ -1,0 +1,150 @@
+{
+ "01b35c0005cd": {
+  "en": "<strong>It stops at table 32.</strong> Embedded resources, generic types and nested classes are described in the tables after it.",
+  "t": "<strong>يتوقف عند الجدول 32.</strong> توصف الموارد المضمّنة والأنواع العامة والأصناف المتداخلة في الجداول التي بعده."
+ },
+ "078479e22a1d": {
+  "en": "My <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/New-DataverseSolution\">New-DataverseSolution</a> script uses the same approach to register plug-ins, so the solution always matches the DLL. <a href=\"../build-a-dataverse-solution-from-one-json-file/\">Building a Dataverse solution from one JSON file</a> shows the rest of it.",
+  "t": "يستخدم سكربت <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/New-DataverseSolution\">New-DataverseSolution</a> الخاص بي الأسلوب نفسه لتسجيل الإضافات، فيطابق الحل الـ DLL دائمًا. ويعرض <a href=\"../build-a-dataverse-solution-from-one-json-file/\">بناء حل Dataverse من ملف JSON واحد</a> بقية ذلك."
+ },
+ "0bab29360851": {
+  "en": "The DLL knows all of this already. This article shows how to read it with plain Python, with no packages and no .NET on the machine. It is the nerdy way, and it shows what is really inside a file that most of us only ever copy around.",
+  "t": "يعرف الـ DLL كل هذا بالفعل. يوضّح هذا المقال كيف تقرؤه بلغة Python وحدها، دون حزم ودون ‎.NET على الجهاز. إنها طريقة المهووسين بالتقنية، وهي تُظهر ما يوجد حقًا داخل ملف لا يفعل معظمنا به سوى نسخه من مكان إلى آخر."
+ },
+ "0d045554c097": {
+  "en": "<strong>Option A: Ask .NET.</strong> <code>AssemblyName.GetAssemblyName</code> gives you the name, version and token in one line. For the classes, Microsoft has <a href=\"https://learn.microsoft.com/dotnet/standard/assembly/inspect-contents-using-metadataloadcontext\">MetadataLoadContext</a>, which examines types without running any code from the DLL. You have to point it to the DLLs that yours depends on. If .NET is installed, start here.",
+  "t": "<strong>الخيار أ: اسأل ‎.NET.</strong> يعطيك <code>AssemblyName.GetAssemblyName</code> الاسم والإصدار والرمز في سطر واحد. وللأصناف لدى Microsoft ‏<a href=\"https://learn.microsoft.com/dotnet/standard/assembly/inspect-contents-using-metadataloadcontext\">MetadataLoadContext</a>، الذي يفحص الأنواع دون تشغيل أي شيفرة من الـ DLL. وعليك أن تدلّه على ملفات DLL التي يعتمد عليها ملفك. إذا كان ‎.NET مثبتًا، فابدأ من هنا."
+ },
+ "12127249354a": {
+  "en": "Change <code>WANTED</code> to another interface to list the parts of any program that uses plug-ins.",
+  "t": "غيّر <code>WANTED</code> إلى واجهة أخرى لتسرد أجزاء أي برنامج يستخدم الإضافات."
+ },
+ "128d48b21d97": {
+  "en": "The .NET part starts with the letters <code>BSJB</code> and a short list of streams. We need three of them: <code>#~</code> has the tables, <code>#Strings</code> has the names, and <code>#Blob</code> has everything else, including the public key.",
+  "t": "يبدأ جزء ‎.NET بالأحرف <code>BSJB</code> وقائمة قصيرة من التدفقات. نحتاج إلى ثلاثة منها: في <code>#~</code> الجداول، وفي <code>#Strings</code> الأسماء، وفي <code>#Blob</code> كل ما عدا ذلك، بما فيه المفتاح العام."
+ },
+ "1658f76ca8ad": {
+  "en": "Step 4: Work out the widths",
+  "t": "الخطوة 4: احسب العروض"
+ },
+ "16cec6235aa9": {
+  "en": "The test project has two real plug-ins, an abstract base class, an internal class and a helper with no plug-in in it:",
+  "t": "في مشروع الاختبار إضافتان حقيقيتان، وصنف أساسي مجرد، وصنف داخلي، وصنف مساعد لا إضافة فيه:"
+ },
+ "1b37212289ee": {
+  "en": "Step 3: Describe the tables",
+  "t": "الخطوة 3: صِف الجداول"
+ },
+ "262b311e99d2": {
+  "en": "When You Can't Run .NET: Reading a DLL in Pure Python · Blog",
+  "t": "عندما لا تستطيع تشغيل ‎.NET: قراءة ملف DLL بلغة Python وحدها · المدونة"
+ },
+ "27c8094fc596": {
+  "en": "Step 6: Find the plug-in classes",
+  "t": "الخطوة 6: اعثر على أصناف الإضافات"
+ },
+ "2c40d69a4cb1": {
+  "en": "If your builds depend on numbers that somebody has to remember to change, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you find them and let the build read them instead.",
+  "t": "إذا كانت عمليات البناء لديك تعتمد على أرقام على أحدهم أن يتذكر تغييرها، فيمكن لـ <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> مساعدتك في العثور عليها وجعل البناء يقرؤها بدلًا من ذلك."
+ },
+ "461802f40233": {
+  "en": "<strong>It trusts the file.</strong> A damaged DLL ends in a Python error. That is fine for your own builds. For files from strangers, use a tested library.",
+  "t": "<strong>يثق بالملف.</strong> ينتهي DLL التالف بخطأ في Python. وهذا مقبول لملفاتك أنت. أما ملفات الغرباء، فاستخدم لها مكتبة مجرّبة."
+ },
+ "50f557771234": {
+  "en": "This is the surprise. A .NET DLL contains a small relational database. There is a table of types, a table of methods, a table of which type implements which interface, and rows point to rows in other tables.",
+  "t": "هذه هي المفاجأة. يحتوي ملف ‎.NET DLL على قاعدة بيانات علائقية صغيرة. هناك جدول للأنواع، وجدول للدوال، وجدول يبيّن أي نوع ينفّذ أي واجهة، وصفوف تشير إلى صفوف في جداول أخرى."
+ },
+ "6188a238a853": {
+  "en": "The <code>offset</code> function matters more than it looks. The file gives every location as an address in memory, after Windows has loaded it. We read the file from disk, where the parts sit closer together, so each address has to be translated.",
+  "t": "دالة <code>offset</code> أهم مما تبدو. يعطي الملف كل موضع كعنوان في الذاكرة بعد أن يحمّله Windows. ونحن نقرأ الملف من القرص، حيث الأجزاء أقرب بعضها إلى بعض، فلا بد من ترجمة كل عنوان."
+ },
+ "62c349c581bf": {
+  "en": "Some columns can point to several tables. Those use their lowest bits to say which table, which leaves fewer bits for the row number, and they grow to four bytes sooner.",
+  "t": "تستطيع بعض الأعمدة أن تشير إلى عدة جداول. وهي تستخدم أدنى بتاتها لتحدد أي جدول، فتبقى بتات أقل لرقم الصف، وتكبر إلى أربعة بايتات في وقت أبكر."
+ },
+ "6a5930924978": {
+  "en": "Follow the parents by row number and not by name. The first version of this sample used names, and it ran in circles on four large DLLs. A nested class is stored without the name of its outer class, so two classes can look the same.",
+  "t": "تتبّع الآباء برقم الصف لا بالاسم. استخدمت النسخة الأولى من هذا المثال الأسماء، فدارت في حلقة مفرغة في أربعة ملفات DLL كبيرة. يُخزَّن الصنف المتداخل دون اسم صنفه الخارجي، فقد يبدو صنفان كأنهما الصنف نفسه."
+ },
+ "724e57f3321b": {
+  "en": "Step 5: Read the name, version and token",
+  "t": "الخطوة 5: اقرأ الاسم والإصدار والرمز"
+ },
+ "73e5e3f5ee59": {
+  "en": "Trying it",
+  "t": "تجربته"
+ },
+ "79ef87486b15": {
+  "en": "The format saves space where it can. A row number takes two bytes in a small DLL, and four bytes when the table it points to has 65,536 rows or more. The heaps work the same way, so the widths are different from one DLL to the next.",
+  "t": "توفّر الصيغة المساحة حيثما استطاعت. يأخذ رقم الصف بايتين في DLL صغير، وأربعة بايتات عندما يكون في الجدول الذي يشير إليه 65536 صفًا أو أكثر. وتعمل الأكوام بالطريقة نفسها، فتختلف العروض من DLL إلى آخر."
+ },
+ "7ac988df8354": {
+  "en": "You will rarely need to read a DLL by hand. The idea behind it is useful every week, though: when a file already knows something, read it from the file. A version number that people copy into a second place will be wrong one day.",
+  "t": "نادرًا ما ستحتاج إلى قراءة DLL يدويًا. لكن الفكرة وراء ذلك مفيدة كل أسبوع: عندما يعرف ملف شيئًا بالفعل، فاقرأه من الملف. فرقم الإصدار الذي ينسخه الناس إلى مكان ثانٍ سيكون خاطئًا يومًا ما."
+ },
+ "8af62179ea32": {
+  "en": "A .NET DLL is an ordinary Windows file first. It starts with the letters <code>MZ</code>, says where its real header is, and that header has a list of 16 folders. Entry 14, counting from zero, belongs to .NET. If it is empty, you have a native DLL.",
+  "t": "ملف ‎.NET DLL هو أولًا ملف Windows عادي. يبدأ بالحرفين <code>MZ</code>، ويذكر أين ترويسته الحقيقية، وفي تلك الترويسة قائمة من 16 مجلدًا. والمدخل 14، بالعدّ من الصفر، يخص ‎.NET. فإذا كان فارغًا، فلديك DLL أصلي."
+ },
+ "8d77f6d3c247": {
+  "en": "The name, the version, the signature and the classes are all in the file, if you know where to look.",
+  "t": "الاسم والإصدار والتوقيع والأصناف كلها في الملف، إذا عرفت أين تنظر."
+ },
+ "9151176b5592": {
+  "en": "The public key token isn’t in the DLL’s own row. The full public key is there, and the token is made from it: the last eight bytes of its SHA-1 hash, in reverse order.",
+  "t": "رمز المفتاح العام ليس في صف الـ DLL نفسه. بل هناك المفتاح العام الكامل، ويُشتق الرمز منه: آخر ثمانية بايتات من تجزئة SHA-1 له، بترتيب معكوس."
+ },
+ "933a745697a8": {
+  "en": "<strong>Option B: A Python package.</strong> <a href=\"https://pypi.org/project/dnfile/\">dnfile</a> reads .NET files and does much more than this article. If your script may have dependencies, it is the sensible choice.",
+  "t": "<strong>الخيار ب: حزمة Python.</strong> تقرأ <a href=\"https://pypi.org/project/dnfile/\">dnfile</a> ملفات ‎.NET وتفعل أكثر بكثير من هذا المقال. وإذا جاز أن تكون لسكربتك اعتماديات، فهي الخيار المعقول."
+ },
+ "9b435f7e962e": {
+  "en": "Step 1: Find the .NET part of the file",
+  "t": "الخطوة 1: اعثر على جزء ‎.NET في الملف"
+ },
+ "afdc4bf6acd9": {
+  "en": "You have a DLL with Dataverse plug-ins, and a script that packages it. The package needs the exact version of the DLL, its public key token and the full name of every plug-in class. You could type them into a settings file. Then somebody raises the version to 1.5, forgets the settings file, and the package describes a DLL that no longer exists.",
+  "t": "لديك DLL فيه إضافات Dataverse، وسكربت يحزّمه. تحتاج الحزمة إلى إصدار الـ DLL بدقة، ورمز مفتاحه العام، والاسم الكامل لكل صنف إضافة. يمكنك كتابتها في ملف إعدادات. ثم يرفع أحدهم الإصدار إلى 1.5 وينسى ملف الإعدادات، فتصف الحزمة DLL لم يعد موجودًا."
+ },
+ "b7518024ebd3": {
+  "en": "One DLL proves little, so the same script ran on every DLL of a .NET 10 installation and its packages, and the first line was compared with the answer from .NET itself. Of 4,574 files, 4,537 gave the same name, version and token. Both refused the other 37, because those have no .NET inside.",
+  "t": "لا يثبت DLL واحد الكثير، لذلك شُغّل السكربت نفسه على كل DLL في تثبيت ‎.NET 10 وحزمه، وقورن السطر الأول بجواب ‎.NET نفسه. من بين 4574 ملفًا، أعطى 4537 الاسم والإصدار والرمز نفسها. ورفض كلاهما الـ 37 الباقية، لأنه لا ‎.NET بداخلها."
+ },
+ "b913ae6f344c": {
+  "en": "<code>CloseProject</code> gets its interface from the base class, and the script found it. The abstract class, the internal class and the helper are left out, as they should be.",
+  "t": "تحصل <code>CloseProject</code> على واجهتها من الصنف الأساسي، وقد وجدها السكربت. واستُبعد الصنف المجرد والصنف الداخلي والمساعد، كما ينبغي."
+ },
+ "c1b4f528639f": {
+  "en": "<strong>It sees only one file.</strong> If your base class is in another DLL, the script can’t follow it there, and it won’t list the class. Read that DLL as well, or list such classes by hand.",
+  "t": "<strong>يرى ملفًا واحدًا فقط.</strong> إذا كان صنفك الأساسي في DLL آخر، فلا يستطيع السكربت تتبّعه إلى هناك، ولن يسرد الصنف. اقرأ ذلك الـ DLL أيضًا، أو اسرد مثل هذه الأصناف يدويًا."
+ },
+ "c3d3035e9b1f": {
+  "en": "A plug-in is a public class that implements <code>IPlugin</code>. Many projects have one base class that does this, and every real plug-in extends the base class. So the script has to follow the parents too.",
+  "t": "الإضافة صنف عام ينفّذ <code>IPlugin</code>. وفي مشاريع كثيرة صنف أساسي واحد يفعل ذلك، وكل إضافة حقيقية توسّع الصنف الأساسي. لذلك على السكربت أن يتتبّع الآباء أيضًا."
+ },
+ "ca99adf0f2be": {
+  "en": "The six blocks below go into one file, <code>read_dll.py</code>, in this order.",
+  "t": "توضع الكتل الست أدناه في ملف واحد، <code>read_dll.py</code>، بهذا الترتيب."
+ },
+ "e8eb7a742a90": {
+  "en": "The tables sit one after the other, with no list of where each one begins. The one that has the DLL’s name and version is number 32. To find it, you have to know how wide a row is in each table before it.",
+  "t": "تتوالى الجداول واحدًا بعد الآخر، دون قائمة بموضع بداية كل منها. والجدول الذي فيه اسم الـ DLL وإصداره رقمه 32. وللعثور عليه، عليك أن تعرف عرض الصف في كل جدول قبله."
+ },
+ "f671896f392e": {
+  "en": "Compare the version in the DLL with the version in your release notes, and stop the build when they differ.",
+  "t": "قارن الإصدار في الـ DLL بالإصدار في ملاحظات الإصدار لديك، وأوقف البناء عندما يختلفان."
+ },
+ "fcd741231675": {
+  "en": "<strong>It doesn’t check the signature.</strong> It reads the key that the file claims to have. It doesn’t prove that the file was signed with it, or that nobody changed the file later.",
+  "t": "<strong>لا يتحقق من التوقيع.</strong> يقرأ المفتاح الذي يزعم الملف أنه يملكه. ولا يثبت أن الملف وُقّع به، ولا أن أحدًا لم يغيّر الملف لاحقًا."
+ },
+ "fd79b903ea63": {
+  "en": "<strong>Option C: Read the bytes.</strong> The format is a public standard, <a href=\"https://ecma-international.org/publications-and-standards/standards/ecma-335/\">ECMA-335</a>, and we need only a small part of it. It makes sense for a script that people copy to a server and run as it is, and that is why my own script does it.",
+  "t": "<strong>الخيار ج: اقرأ البايتات.</strong> الصيغة معيار علني، <a href=\"https://ecma-international.org/publications-and-standards/standards/ecma-335/\">ECMA-335</a>، ولا نحتاج إلا إلى جزء صغير منه. وهذا منطقي لسكربت ينسخه الناس إلى خادم ويشغّلونه كما هو، ولهذا يفعل سكربتي ذلك."
+ },
+ "ff97136118a6": {
+  "en": "Step 2: Find the streams",
+  "t": "الخطوة 2: اعثر على التدفقات"
+ }
+}

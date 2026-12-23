@@ -1,0 +1,170 @@
+{
+ "03e5b8a67264": {
+  "en": "<strong>It isn’t exact to the millisecond.</strong> The same documentation says that the timer follows the system clock, which moves in steps of about 15 milliseconds on older versions of Windows. For sound or fast games, you need another kind of timer.",
+  "t": "<strong>ミリ秒まで正確ではありません。</strong>同じドキュメントによると、タイマーはシステムの時計に従い、その時計は古いバージョンの Windows では約 15 ミリ秒刻みで進みます。音や速いゲームには、別の種類のタイマーが必要です。"
+ },
+ "08bc54d54441": {
+  "en": "One such app is hard to notice. A laptop runs many programs at once, and a processor saves the most power when it is left alone for a while. This article shows how to replace the fixed timer with one that knows when the next change is due.",
+  "t": "こうしたアプリが 1 つだけなら、なかなか気づきません。ノートパソコンは多くのプログラムを同時に動かしていて、プロセッサーは、しばらく放っておかれたときにいちばん電力を節約します。この記事では、固定のタイマーを、次の変化がいつ来るかを知っているタイマーに置き換える方法を紹介します。"
+ },
+ "103694fee7d0": {
+  "en": "Your app shows the time in a corner of the screen. It has nothing else to do. Still, it wakes up twenty times a second, all day long, looks at the clock, finds that it is still 9:41, and goes back to sleep.",
+  "t": "アプリは画面の隅に時刻を表示します。ほかにすることはありません。それでも 1 日中、1 秒に 20 回起きて、時計を見て、まだ 9:41 だと知り、また眠ります。"
+ },
+ "172a30957c00": {
+  "en": "when the clock or the time zone was changed.",
+  "t": "時計やタイムゾーンが変更されたとき。"
+ },
+ "27a6db8fbb39": {
+  "en": "<strong>Option B: A slower timer.</strong> Check once a second. This is twenty times better, and it brings a new problem: the minute now changes up to a second late.",
+  "t": "<strong>選択肢 B：遅いタイマー。</strong>1 秒に 1 回確認します。20 倍良くなりますが、新しい問題が出てきます。分の変化が最大 1 秒遅れるのです。"
+ },
+ "30ebf30e78bf": {
+  "en": "Option C fits anything that knows its own future: clocks, slow animations, reminders, retries and data that expires.",
+  "t": "選択肢 C は、自分の未来を知っているものなら何にでも合います。時計、ゆっくりしたアニメーション、リマインダー、再試行、期限のあるデータなどです。"
+ },
+ "36258ac853d0": {
+  "en": "The examples need the .NET 10 SDK. Each one is a single file that you start with <code>dotnet run</code>.",
+  "t": "例には .NET 10 SDK が必要です。どれも 1 つのファイルで、<code>dotnet run</code> で始められます。"
+ },
+ "365531f187f3": {
+  "en": "The last line is worth a thought. One part that wants every second sets the pace for the whole app. If the seconds on your clock aren’t important, leaving them out saves 59 of 60 wake-ups.",
+  "t": "最後の行は考えてみる価値があります。毎秒を求める部分が 1 つあるだけで、アプリ全体のペースが決まります。時計の秒が重要でないなら、なくすだけで 60 回のうち 59 回の起床を省けます。"
+ },
+ "39c73b0c216f": {
+  "en": "<strong>Option A: A fast timer.</strong> Check every 50 milliseconds and act when something changed. It is the easiest code to write, and it can’t miss anything. For a game that draws a new picture every time, it is right.",
+  "t": "<strong>選択肢 A：速いタイマー。</strong>50 ミリ秒ごとに確認し、何か変わっていたら動きます。いちばん簡単に書けるコードで、何も見逃しません。毎回新しい画面を描くゲームなら、これが正解です。"
+ },
+ "4ef0c31ff35d": {
+  "en": "“Check often” feels safe, and that is why it is everywhere. “When is this next due?” is a better question, because it makes you say what your app is waiting for. Once you know that, most of the work disappears.",
+  "t": "「こまめに確認する」は安心に感じられるので、どこにでもあります。「次はいつ？」のほうが良い質問です。アプリが何を待っているのかを言わされるからです。それが分かれば、仕事のほとんどは消えます。"
+ },
+ "4fe3cd30ff8c": {
+  "en": "That app adds one more idea. Time only counts while its clock runs, so an animation that was paused continues where it stopped, and doesn’t jump ahead.",
+  "t": "このアプリには、もう 1 つ工夫があります。時間は時計が動いている間だけ進むので、一時停止したアニメーションは止まったところから続き、先へ飛びません。"
+ },
+ "5618ce2d707b": {
+  "en": "Write the number of wake-ups to <a href=\"../log-performance-once-a-minute/\">a performance log</a> and look at it after a week.",
+  "t": "起床の回数を<a href=\"../log-performance-once-a-minute/\">性能ログ</a>に書き、1 週間後に見てみます。"
+ },
+ "673fbee2f90d": {
+  "en": "Step 4: Wake it when the world changes",
+  "t": "ステップ 4：世界が変わったら起こす"
+ },
+ "686d2d13163c": {
+  "en": "If you have software that is busy doing nothing, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you find out what it is waiting for.",
+  "t": "何もしないことに忙しいソフトウェアがあるなら、<a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> が、何を待っているのかを突き止めるお手伝いをします。"
+ },
+ "688962f3e951": {
+  "en": "Use .NET’s <code>TimeProvider</code> instead of <code>DateTimeOffset.Now</code>, so that your tests can move the clock. <a href=\"../test-a-device-app-without-the-device/\">Test a device app without the device</a> shows how.",
+  "t": "<code>DateTimeOffset.Now</code> の代わりに .NET の <code>TimeProvider</code> を使い、テストから時計を動かせるようにします。方法は<a href=\"../test-a-device-app-without-the-device/\">デバイスなしでデバイスのアプリをテストする</a>にあります。"
+ },
+ "6cfd56b6655b": {
+  "en": "Save this as <code>due.cs</code>. The work is a function that returns how long to wait. <code>null</code> means that nothing will change until somebody calls <code>Wake()</code>.",
+  "t": "これを <code>due.cs</code> という名前で保存します。仕事は、どれだけ待つかを返す関数です。<code>null</code> は、誰かが <code>Wake()</code> を呼ぶまで何も変わらないという意味です。"
+ },
+ "6d3ce1ef0550": {
+  "en": "<strong>Waking up a moment too early.</strong> If the timer fires at 9:41:59.99, the app shows 9:41 again. The extra 20 milliseconds in <code>NextMinute</code> push it safely over the line.",
+  "t": "<strong>ほんの少し早く起きる。</strong>タイマーが 9:41:59.99 に発火すると、アプリはまた 9:41 を表示します。<code>NextMinute</code> の余分な 20 ミリ秒が、確実に境目を越えさせます。"
+ },
+ "746147a18cba": {
+  "en": "Step 2: Let the work say when it is next needed",
+  "t": "ステップ 2：次にいつ必要かを、仕事自身に言わせる"
+ },
+ "7bae1c912f36": {
+  "en": "The app’s own log on my Framework Laptop 16 shows the same idea at work. With falling snow at 8 steps a second, its clock woke up 480 times a minute, which is exactly 8 a second. With the lid closed and the LEDs off, it didn’t wake up at all.",
+  "t": "私の Framework Laptop 16 にあるアプリ自身のログにも、同じ考え方が表れています。1 秒に 8 ステップで雪が降っているとき、時計は 1 分に 480 回起きました。ちょうど 1 秒に 8 回です。ふたを閉じて LED を消すと、一度も起きませんでした。"
+ },
+ "7bd4fcc3c47e": {
+  "en": "An app rarely shows only one thing. Give each part its own answer, and sleep until the earliest of them. This program jumps through one hour without waiting for it, so you can check the plan before you build it. Save it as <code>simulate.cs</code>:",
+  "t": "アプリが 1 つのものだけを表示することはめったにありません。部分ごとに自分の答えを持たせ、その中でいちばん早い時刻まで眠ります。このプログラムは 1 時間分を待たずに飛んで進むので、作る前に計画を確かめられます。<code>simulate.cs</code> という名前で保存します。"
+ },
+ "7f1b4abdb553": {
+  "en": "Ask when the next change is due, and sleep until then.",
+  "t": "次の変化がいつ来るかを聞き、それまで眠る。"
+ },
+ "8169aaab83a7": {
+  "en": "Three useful wake-ups, and 2,398 that found nothing to do.",
+  "t": "役に立った起床は 3 回、することがなかった起床は 2,398 回です。"
+ },
+ "8923ae33ceb7": {
+  "en": "Step 3: Combine several things",
+  "t": "ステップ 3：いくつかのものを組み合わせる"
+ },
+ "8ccade719391": {
+  "en": "When an Idle App Never Rests: Building a Clock That Waits · Blog",
+  "t": "暇なアプリが休まないとき：待つ時計を作る · ブログ"
+ },
+ "8f922abbf227": {
+  "en": "<strong>It doesn’t help when you really poll.</strong> If you wait for a file, a device or a message, use the event that the system offers for it. Only ask again and again when there is none.",
+  "t": "<strong>本当にポーリングしているときは役に立ちません。</strong>ファイル、デバイス、メッセージを待つなら、システムが用意しているイベントを使ってください。何度も聞くのは、それがないときだけにします。"
+ },
+ "95ed3c3f7465": {
+  "en": "when the window becomes visible again;",
+  "t": "ウィンドウが再び見えるようになったとき。"
+ },
+ "ad39052b9a7d": {
+  "en": "<a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager\">Deo’s LED Matrix Manager</a>, a tray app that Claude wrote under my architecture, made this change in <a href=\"../push-ai-written-code-to-be-fast/\">its performance pass</a>. It also changed the worker that talks to each LED panel. It used to wake up every second to look for work, and now it sleeps until something is sent, or until the next sign of life that the panel needs. In a comparison with simulated panels, showing a clock went from 6,479 thread wake-ups a minute to 29.",
+  "t": "<a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager\">Deo’s LED Matrix Manager</a> は、私のアーキテクチャのもとで Claude が書いたトレイアプリで、<a href=\"../push-ai-written-code-to-be-fast/\">性能改善</a>の中でこの変更を行いました。各 LED パネルと話すワーカーも変わりました。以前は仕事を探して毎秒起きていましたが、今は、何かが送られるまで、またはパネルに必要な次の生存信号まで眠ります。シミュレートしたパネルでの比較では、時計を表示するときのスレッドの起床が 1 分に 6,479 回から 29 回になりました。"
+ },
+ "add5d030d9d4": {
+  "en": "Search your code for repeating timers, and add a comment to each one that stays, with the reason.",
+  "t": "コードの中の繰り返しタイマーを探し、残すものには理由をコメントで付けます。"
+ },
+ "b17872117d20": {
+  "en": "when the computer comes back from sleep;",
+  "t": "コンピューターがスリープから復帰したとき。"
+ },
+ "b52048e37aad": {
+  "en": "A fixed timer hides a mistake that this version doesn’t forgive: if something changes and nobody calls <code>Wake()</code>, the screen stays old. Call it in these places:",
+  "t": "固定のタイマーが隠してくれる間違いを、このバージョンは許しません。何かが変わったのに誰も <code>Wake()</code> を呼ばなければ、画面は古いままです。次の場所で呼んでください。"
+ },
+ "b61ed2cbeeaf": {
+  "en": "<strong>Option C: Sleep until it is due.</strong> Every time the app wakes up, it does its work, works out when the next change comes, and sets the timer for that moment. If nothing will change, it doesn’t set one.",
+  "t": "<strong>選択肢 C：時間になるまで眠る。</strong>アプリは起きるたびに仕事をし、次の変化がいつ来るかを計算し、その瞬間にタイマーを合わせます。何も変わらないなら、合わせません。"
+ },
+ "b934de4c1b85": {
+  "en": "<strong>A wait of zero.</strong> A wrong calculation can ask for zero milliseconds, again and again, and use a whole processor core. <code>Shortest</code> puts a floor under it.",
+  "t": "<strong>待ち時間がゼロ。</strong>計算を間違えると、ゼロミリ秒を何度も何度も求めて、プロセッサーのコアを 1 つ使い切ることがあります。<code>Shortest</code> がその下限になります。"
+ },
+ "bdd5f532c568": {
+  "en": "There is one gain that you get for free. Microsoft’s documentation <a href=\"https://learn.microsoft.com/dotnet/api/system.threading.timer\">warns</a> that a repeating timer can call your code twice at the same time when the work takes longer than the interval. A timer that is set again after the work can’t get ahead of itself.",
+  "t": "ただで付いてくる利点が 1 つあります。Microsoft のドキュメントは、仕事が間隔より長くかかると、繰り返しタイマーがコードを同時に 2 回呼ぶことがあると<a href=\"https://learn.microsoft.com/dotnet/api/system.threading.timer\">警告しています</a>。仕事の後で合わせ直すタイマーなら、自分を追い越すことはありません。"
+ },
+ "c0b5438d23d1": {
+  "en": "This is the usual version, with a counter added. Save it as <code>fixed.cs</code>:",
+  "t": "これはよくあるバージョンに、カウンターを付けたものです。<code>fixed.cs</code> という名前で保存します。"
+ },
+ "c1761aae1048": {
+  "en": "<strong>Skipping when busy.</strong> With a fixed timer, it is common to skip a turn if the last one is still running. Here a skipped turn is the last turn. <code>Run()</code> waits for the lock instead.",
+  "t": "<strong>忙しいときに飛ばす。</strong>固定のタイマーでは、前の回がまだ動いていれば 1 回飛ばすのが普通です。ここでは、飛ばした回が最後の回になります。<code>Run()</code> は代わりにロックを待ちます。"
+ },
+ "cb59a90669cb": {
+  "en": "<strong>An error that stops the clock.</strong> A fixed timer simply comes back. This one is only set again at the end of the work, so an error would silence it for good. The <code>catch</code> keeps a next attempt.",
+  "t": "<strong>時計を止めるエラー。</strong>固定のタイマーなら、また戻ってくるだけです。こちらは仕事の最後にしか合わせ直さないので、エラーが起きると永遠に黙ってしまいます。<code>catch</code> が次の試みを残します。"
+ },
+ "d5b4111b1c19": {
+  "en": "<strong>It wasn’t measured on a battery.</strong> The programs in this article ran on Linux, and they count wake-ups. The laptop’s log counts them too, and it was only added after the change. How much time a laptop gains depends on everything else that runs on it.",
+  "t": "<strong>バッテリーでは測っていません。</strong>この記事のプログラムは Linux で動かし、起床を数えました。ノートパソコンのログも起床を数えていますが、変更の後に加えたものです。ノートパソコンがどれだけ長く動くようになるかは、そこで動くほかのすべてによります。"
+ },
+ "d9b6118b9296": {
+  "en": "The picture is the same, and the minute changes at the same moment. The app was awake three times.",
+  "t": "表示は同じで、分も同じ瞬間に変わります。アプリが起きていたのは 3 回でした。"
+ },
+ "de001ce88c28": {
+  "en": "after a setting or the content changed;",
+  "t": "設定や内容が変わった後。"
+ },
+ "ecccd423741c": {
+  "en": "This list is short, and it is the real work of the change. Ask your AI assistant for it: “List every event that can change what we show, and where we wake the clock for it.”",
+  "t": "この一覧は短いのですが、この変更の本当の仕事はここにあります。AI アシスタントに頼みましょう。「表示するものを変えうるイベントをすべて挙げて、そのとき時計をどこで起こすかを教えて」。"
+ },
+ "fa24ba7c402c": {
+  "en": "Step 1: Count what you have",
+  "t": "ステップ 1：今の回数を数える"
+ },
+ "fbf9b15fb424": {
+  "en": "Four traps",
+  "t": "4 つの落とし穴"
+ }
+}

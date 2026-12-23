@@ -1,0 +1,174 @@
+{
+ "04125ff097dd": {
+  "en": "<strong>Option C: A script.</strong> It reads your scripts and your data files, and it runs in the build. It is worth it when much of the text is in data, or when nobody should have to remember the button.",
+  "t": "<strong>الخيار ج: سكربت.</strong> يقرأ سكربتاتك وملفات بياناتك، ويعمل ضمن البناء. ويستحق العناء عندما يكون جزء كبير من النص في البيانات، أو عندما لا ينبغي أن يضطر أحد إلى تذكّر الزر."
+ },
+ "04321e977670": {
+  "en": "<strong>One file for each language</strong>, such as <code>pt.po</code>, with the same texts and their translations. People, or an AI, fill them in.",
+  "t": "<strong>ملف واحد لكل لغة</strong>، مثل <code>pt.po</code>، فيه النصوص نفسها وترجماتها. يملؤه أشخاص أو ذكاء اصطناعي."
+ },
+ "0809625b39aa": {
+  "en": "The gettext tools do this part. <code>msgmerge</code> brings the new texts into each language and keeps what is already translated:",
+  "t": "تتولى أدوات gettext هذا الجزء. يُدخل <code>msgmerge</code> النصوص الجديدة إلى كل لغة ويحتفظ بما تُرجم من قبل:"
+ },
+ "0e2a15ec4c9c": {
+  "en": "Translators can only work with what they can see. A script that finds the text answers their question every time, not only on the day they ask. The conflicts it avoids are a bonus.",
+  "t": "لا يستطيع المترجمون العمل إلا بما يرونه. والسكربت الذي يجد النص يجيب عن سؤالهم في كل مرة، لا في اليوم الذي يسألون فيه فقط. أما التعارضات التي يتجنبها فهي مكسب إضافي."
+ },
+ "11ef6fe201c9": {
+  "en": "Text from your data goes through it as well, as <code>tr(fish.name)</code>. The script can’t see the name there, so you tell it which data file and field to read.",
+  "t": "ويمر النص الآتي من بياناتك عبرها أيضًا، بصورة <code>tr(fish.name)</code>. لا يستطيع السكربت رؤية الاسم هناك، لذلك تخبره أي ملف بيانات وأي حقل يقرأ."
+ },
+ "165e234f49d5": {
+  "en": "The format",
+  "t": "الصيغة"
+ },
+ "2151f95674c6": {
+  "en": "<strong>It doesn’t read scenes.</strong> Text that you typed into a label in the Godot editor isn’t found. Set it from a script, or use Godot’s own generator.",
+  "t": "<strong>لا يقرأ المشاهد.</strong> لا يُعثر على النص الذي كتبته في عنصر تسمية داخل محرر Godot. اضبطه من سكربت، أو استخدم المولّد الخاص بـ Godot."
+ },
+ "25159bb8ebd1": {
+  "en": "Save this as <code>collect_text.py</code> next to your <code>game</code> folder. It needs only Python. <code>DATA</code> lists the data files, and the fields in them that players see.",
+  "t": "احفظ هذا باسم <code>collect_text.py</code> بجانب مجلد <code>game</code> لديك. لا يحتاج إلا إلى Python. وتسرد <code>DATA</code> ملفات البيانات والحقول التي يراها اللاعبون فيها."
+ },
+ "28036034f41f": {
+  "en": "<strong>It doesn’t know plurals.</strong> “1 pearl” and “2 pearls” need <code>tr_n()</code>, and some languages have more than two forms. The longer version below handles them.",
+  "t": "<strong>لا يعرف صيغ الجمع.</strong> تحتاج «1 pearl» و«2 pearls» إلى <code>tr_n()</code>، ولبعض اللغات أكثر من صيغتين. النسخة الأطول أدناه تتعامل معها."
+ },
+ "377fbff73776": {
+  "en": "One file with every sentence, that changes only when a sentence does.",
+  "t": "ملف واحد فيه كل جملة، ولا يتغيّر إلا عندما تتغيّر جملة."
+ },
+ "3f65b82b19b5": {
+  "en": "<strong>It is sorted by the English text.</strong> Sorted by script, two people who work on the same screen add their lines in the same place. Sorted by text, new lines land all over the file, and Git can merge them by itself. <a href=\"../build-a-merge-friendly-repo-for-ai-agents/\">Building a merge-friendly repository</a> has more of these.",
+  "t": "<strong>وهو مرتب حسب النص الإنجليزي.</strong> لو رُتّب حسب السكربت، لأضاف شخصان يعملان على الشاشة نفسها أسطرهما في الموضع نفسه. أما عند الترتيب حسب النص، فتتوزع الأسطر الجديدة على الملف كله، ويستطيع Git دمجها وحده. وفي <a href=\"../build-a-merge-friendly-repo-for-ai-agents/\">بناء مستودع يسهل الدمج فيه</a> أفكار أخرى من هذا النوع."
+ },
+ "4849bedc46f5": {
+  "en": "“Buy” is used in two places and gets translated once. The comments tell the translator where a text comes from. “Only bites after dark” is much easier to translate when you know that it is about an eel.",
+  "t": "تُستخدم «Buy» في مكانين وتُترجم مرة واحدة. وتخبر التعليقات المترجمَ من أين يأتي النص. وتصبح ترجمة «Only bites after dark» أسهل بكثير عندما تعرف أنها عن ثعبان بحر."
+ },
+ "4e5f99452a35": {
+  "en": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/New-GodotPot\">New-GodotPot</a> is the longer version, with plurals and with rules for data files on the command line. For websites, there is <a href=\"../translate-a-static-site-ahead-of-time/\">translating a static site ahead of time</a>.",
+  "t": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/New-GodotPot\">New-GodotPot</a> هو النسخة الأطول، وفيه صيغ الجمع وقواعد لملفات البيانات من سطر الأوامر. أما لمواقع الويب، فهناك <a href=\"../translate-a-static-site-ahead-of-time/\">ترجمة موقع ثابت مسبقًا</a>."
+ },
+ "5552c1d96210": {
+  "en": "<strong>There are no line numbers.</strong> Most tools write <code>scripts/shop.gd:42</code>. Add one line at the top of the script, and every number below it changes, along with the template. In my game, two open pull requests nearly always had a conflict in this file until the line numbers were removed.",
+  "t": "<strong>لا توجد أرقام أسطر.</strong> معظم الأدوات تكتب <code>scripts/shop.gd:42</code>. أضف سطرًا واحدًا في أعلى السكربت، فيتغيّر كل رقم تحته، ومعه القالب. في لعبتي، كان بين كل طلبي سحب مفتوحين تعارض في هذا الملف في كل مرة تقريبًا، إلى أن أُزيلت أرقام الأسطر."
+ },
+ "5a2066f3d2d6": {
+  "en": "Step 2: Collect it",
+  "t": "الخطوة 2: اجمعه"
+ },
+ "65176313d18e": {
+  "en": "When Translators Ask for the Text: Collecting Every String in Your Game · Blog",
+  "t": "عندما يطلب المترجمون النص: جمع كل نصوص لعبتك · المدونة"
+ },
+ "68bd317c36c3": {
+  "en": "<strong>It doesn’t judge.</strong> A correct file can hold a bad translation. Ask a player who speaks the language.",
+  "t": "<strong>لا يحكم على الجودة.</strong> قد يحتوي ملف صحيح على ترجمة سيئة. اسأل لاعبًا يتحدث اللغة."
+ },
+ "78cc9a41fbd9": {
+  "en": "Somebody offers to translate your game into Portuguese. All they need is the text. It is in forty scripts, in the list of fish, in the names of the towns, and in one message that only shows up when the bag is full. You copy what you can find into a spreadsheet. A week later you change three sentences, and the spreadsheet is wrong.",
+  "t": "يعرض أحدهم أن يترجم لعبتك إلى البرتغالية. كل ما يحتاج إليه هو النص. وهو موزّع على أربعين سكربتًا، وفي قائمة الأسماك، وفي أسماء البلدات، وفي رسالة لا تظهر إلا عندما تمتلئ الحقيبة. تنسخ ما تجده إلى جدول بيانات. وبعد أسبوع تغيّر ثلاث جمل، فيصبح الجدول خاطئًا."
+ },
+ "7e348f623f86": {
+  "en": "Step 4: Let the build check it",
+  "t": "الخطوة 4: دع البناء يفحصه"
+ },
+ "87c813eb9257": {
+  "en": "Step 3: Update the languages",
+  "t": "الخطوة 3: حدِّث اللغات"
+ },
+ "8e54c466f99b": {
+  "en": "<strong>Option A: A spreadsheet.</strong> Godot reads CSV files too. For a small game with two languages, this is enough.",
+  "t": "<strong>الخيار أ: جدول بيانات.</strong> يقرأ Godot ملفات CSV أيضًا. وهذا يكفي للعبة صغيرة بلغتين."
+ },
+ "94e7b2fec9d2": {
+  "en": "In the second one, the finished sentence exists only while the game runs. No tool can find it in the code, and no translator can move the number to where their language needs it.",
+  "t": "في الحالة الثانية، لا توجد الجملة المكتملة إلا أثناء تشغيل اللعبة. لا تستطيع أي أداة أن تجدها في الشيفرة، ولا يستطيع أي مترجم أن ينقل الرقم إلى الموضع الذي تحتاج إليه لغته."
+ },
+ "a2107ce9ada1": {
+  "en": "It kept the old translation as a suggestion and marked it <code>fuzzy</code>. Godot doesn’t show fuzzy texts, so the player sees English until somebody has looked at it.",
+  "t": "احتفظ بالترجمة القديمة كاقتراح ووضع عليها علامة <code>fuzzy</code>. لا يعرض Godot النصوص التي تحمل هذه العلامة، فيرى اللاعب الإنجليزية إلى أن يراجعها أحدهم."
+ },
+ "a75d37b6b79a": {
+  "en": "<strong>A template</strong>, <code>messages.pot</code>, with every English text and no translations. A script writes it.",
+  "t": "<strong>قالب</strong>، <code>messages.pot</code>، فيه كل النصوص الإنجليزية ولا ترجمات فيه. يكتبه سكربت."
+ },
+ "aaea01866b3e": {
+  "en": "Use the same idea for an app. Change the pattern in <code>CALL</code> to the function that your code uses.",
+  "t": "استخدم الفكرة نفسها في تطبيق. غيّر النمط في <code>CALL</code> إلى الدالة التي تستخدمها شيفرتك."
+ },
+ "ae9042d2bdd0": {
+  "en": "In the test, “Fish market” became “The fish market” after it had been translated. This is what <code>msgmerge</code> made of it:",
+  "t": "في الاختبار، أصبحت «Fish market» هي «The fish market» بعد أن كانت قد تُرجمت. وهذا ما فعله <code>msgmerge</code> بها:"
+ },
+ "af1205f2a6ee": {
+  "en": "<strong>It reads one line at a time.</strong> It doesn’t see a <code>tr()</code> call with its text on the next line.",
+  "t": "<strong>يقرأ سطرًا واحدًا في كل مرة.</strong> فلا يرى استدعاء <code>tr()</code> إذا كان نصه في السطر التالي."
+ },
+ "b6c8ba53e73e": {
+  "en": "Keep a short list of names and how to write them in each language, and give it to every translator, human or AI.",
+  "t": "احتفظ بقائمة قصيرة بالأسماء وكيفية كتابتها بكل لغة، وأعطِها لكل مترجم، بشرًا كان أو ذكاءً اصطناعيًا."
+ },
+ "c2678f20ffc5": {
+  "en": "Godot <a href=\"https://docs.godotengine.org/en/4.7/tutorials/i18n/localization_using_gettext.html\">reads <code>.po</code> files directly</a>. So do many other tools, and free editors such as Poedit.",
+  "t": "‏Godot <a href=\"https://docs.godotengine.org/en/4.7/tutorials/i18n/localization_using_gettext.html\">يقرأ ملفات <code>.po</code> مباشرة</a>. وكذلك تفعل أدوات كثيرة أخرى، ومحررات مجانية مثل Poedit."
+ },
+ "c540bba859c4": {
+  "en": "Two choices were made on purpose, and both were learned from real merge conflicts.",
+  "t": "اتُّخذ خياران عن قصد، وكلاهما درس من تعارضات دمج حقيقية."
+ },
+ "c85f69536807": {
+  "en": "<strong>Option B: Godot’s own generator.</strong> In the project settings, under <strong>Localization</strong>, <strong>Template Generation</strong>, you list your scenes and scripts and press <strong>Generate</strong>. It also finds text that you typed into a scene. Try this first. Somebody has to press the button, though, and text in your own data files needs a plugin.",
+  "t": "<strong>الخيار ب: المولّد الخاص بـ Godot.</strong> في إعدادات المشروع، تحت <strong>Localization</strong> ثم <strong>Template Generation</strong>، تضيف مشاهدك وسكربتاتك إلى القائمة وتضغط <strong>Generate</strong>. وهو يجد أيضًا النص الذي كتبته داخل مشهد. جرّب هذا أولًا. لكن لا بد أن يضغط أحدهم الزر، والنص الموجود في ملفات بياناتك يحتاج إلى إضافة."
+ },
+ "d8849ec9e210": {
+  "en": "It finds the texts in the scripts and in the data, and it complains about the one that it can’t read:",
+  "t": "يجد النصوص في السكربتات وفي البيانات، ويشتكي من النص الوحيد الذي لا يستطيع قراءته:"
+ },
+ "d8e1d552f5dd": {
+  "en": "Step 1: Mark the text",
+  "t": "الخطوة 1: علِّم النص"
+ },
+ "d93b50a17eaa": {
+  "en": "When Translators Ask for the Text: Collecting Every String in Your Game",
+  "t": "عندما يطلب المترجمون النص: جمع كل نصوص لعبتك"
+ },
+ "e07172362968": {
+  "en": "There is also no creation date, so the same game always gives the same file.",
+  "t": "ولا يوجد أيضًا تاريخ إنشاء، فاللعبة نفسها تعطي دائمًا الملف نفسه."
+ },
+ "e2cb45573741": {
+  "en": "If your app or game should speak more languages, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you get the text out of the code and keep it in order.",
+  "t": "إذا كان ينبغي لتطبيقك أو لعبتك أن تتحدث لغات أكثر، فيمكن لـ <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> مساعدتك في إخراج النص من الشيفرة وإبقائه مرتبًا."
+ },
+ "e8332f9785ee": {
+  "en": "In Godot, text that should be translated goes through <code>tr()</code>. Always give it a fixed text, and fill in names and numbers afterwards:",
+  "t": "في Godot، يمر النص المراد ترجمته عبر <code>tr()</code>. أعطِه دائمًا نصًا ثابتًا، واملأ الأسماء والأرقام بعد ذلك:"
+ },
+ "ec877078c037": {
+  "en": "<a href=\"https://www.gnu.org/software/gettext/\">gettext</a> is decades old and still everywhere. It has two kinds of files:",
+  "t": "<a href=\"https://www.gnu.org/software/gettext/\">gettext</a> عمره عقود وما زال في كل مكان. وله نوعان من الملفات:"
+ },
+ "edfa0ee5ad55": {
+  "en": "Collect every translatable text from a Godot game's scripts and data files into one POT file, keep it in order, and let the build notice missing ones.",
+  "t": "اجمع كل نص قابل للترجمة من سكربتات لعبة Godot وملفات بياناتها في ملف POT واحد، وأبقِه مرتبًا، ودع البناء ينبّهك إلى ما ينقص."
+ },
+ "f67153e4bce3": {
+  "en": "This writes nothing. It ends with an error when the template is out of date, or when a text can’t be read. Now nobody can add a sentence and forget the translators.",
+  "t": "هذا لا يكتب شيئًا. وينتهي بخطأ عندما يكون القالب قديمًا أو عندما تتعذّر قراءة نص. والآن لا يستطيع أحد أن يضيف جملة وينسى المترجمين."
+ },
+ "f6eda94061ed": {
+  "en": "Why the file is so plain",
+  "t": "لماذا الملف بهذه البساطة"
+ },
+ "f79ed733aac1": {
+  "en": "This article shows how to let a script collect the text, in a format that translators and their tools already know. My fishing game does it this way, with about 3,500 texts and 14 languages.",
+  "t": "يوضّح هذا المقال كيف تدع سكربتًا يجمع النص، بصيغة يعرفها المترجمون وأدواتهم من قبل. لعبة الصيد الخاصة بي تفعل ذلك بهذه الطريقة، بنحو 3500 نص و14 لغة."
+ },
+ "fd72ae9dbcab": {
+  "en": "This is part of the file:",
+  "t": "هذا جزء من الملف:"
+ }
+}

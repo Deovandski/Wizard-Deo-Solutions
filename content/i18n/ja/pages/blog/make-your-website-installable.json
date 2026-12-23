@@ -1,0 +1,170 @@
+{
+ "02974c6f430c": {
+  "en": "Step 1: The worker",
+  "t": "ステップ 1：ワーカー"
+ },
+ "0485f9d1618c": {
+  "en": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Add-WebAppInstall\">Add-WebAppInstall</a> is the longer version, with a settings file, shortcuts, several languages, a page that says you are offline, and a dry run.",
+  "t": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Add-WebAppInstall\">Add-WebAppInstall</a> は長いバージョンで、設定ファイル、ショートカット、複数の言語、オフラインだと伝えるページ、ドライランがあります。"
+ },
+ "20fc0a9f73c1": {
+  "en": "This is the part that most people get wrong, because it looks fine on their own phone. Here is a logo with a frame around it, so that you can see what gets lost:",
+  "t": "ほとんどの人が間違えるのがここです。自分のスマートフォンでは問題なく見えるからです。何が切り落とされるか分かるように、枠の付いたロゴを用意しました。"
+ },
+ "2f990df0b6e0": {
+  "en": "If you are thinking about an app for your customers or your team, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you find out whether your website can already be one.",
+  "t": "お客さんやチームのためのアプリを考えているなら、<a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> が、あなたのウェブサイトがすでにそのアプリになれるかを一緒に確かめます。"
+ },
+ "375714bc7c6a": {
+  "en": "Run it on the finished site, after every build:",
+  "t": "ビルドのたびに、完成したサイトに対して動かします。"
+ },
+ "47795d65b0b4": {
+  "en": "For Chrome, the <a href=\"https://web.dev/articles/install-criteria\">list</a> is short: a secure address, a name, a start page, a way to display it, and icons of 192 and 512 pixels. Chrome <a href=\"https://developer.chrome.com/blog/update-install-criteria\">no longer needs a worker</a> to install a site from its menu. You still want one, because without it your app shows an error page as soon as the signal is gone.",
+  "t": "Chrome の<a href=\"https://web.dev/articles/install-criteria\">一覧</a>は短いものです。安全なアドレス、名前、開始ページ、表示のしかた、そして 192 と 512 ピクセルのアイコンです。Chrome はメニューからサイトをインストールするのに、<a href=\"https://developer.chrome.com/blog/update-install-criteria\">もうワーカーを必要としません</a>。それでも用意したほうが良いでしょう。ないと、電波が切れたとたんにアプリがエラーページを表示します。"
+ },
+ "4ff2d6cefbbc": {
+  "en": "Your customers use your website every day. They open the browser, type two letters, pick the address and wait. In the elevator, they get a dinosaur. Somebody suggests an app, and you think about two stores, two reviews and two codebases for pages that already work.",
+  "t": "お客さんは毎日あなたのウェブサイトを使います。ブラウザーを開き、2 文字入力し、アドレスを選んで待ちます。エレベーターの中では恐竜が出てきます。誰かがアプリを提案し、あなたは、すでに動いているページのために 2 つのストア、2 つの審査、2 つのコードベースを思い浮かべます。"
+ },
+ "53d3f2757bdd": {
+  "en": "When a Bookmark Isn't Enough: Making a Website Installable · Blog",
+  "t": "ブックマークでは足りないとき：ウェブサイトをインストールできるようにする · ブログ"
+ },
+ "53f1d5014038": {
+  "en": "Save this as <code>worker.js</code>. It decides what the browser does when a page is requested.",
+  "t": "これを <code>worker.js</code> という名前で保存します。ページが要求されたときにブラウザーがどうするかを決めます。"
+ },
+ "5784d808a661": {
+  "en": "What browsers ask for",
+  "t": "ブラウザーが求めるもの"
+ },
+ "5a13bcad51e9": {
+  "en": "Save this next to it as <code>make_installable.py</code>, and change the names and colors at the top.",
+  "t": "これを <code>make_installable.py</code> という名前でその隣に保存し、先頭の名前と色を変えます。"
+ },
+ "5d4244a337cc": {
+  "en": "<strong>The Apple icon.</strong> iPhones round the corners and don’t like transparency, so it gets a background too.",
+  "t": "<strong>Apple のアイコン。</strong>iPhone は角を丸くし、透明を好まないので、こちらにも背景を付けます。"
+ },
+ "6aa75183d1fe": {
+  "en": "<strong>Option C: An installable website.</strong> The browser needs a small file that describes the app, and icons in the right sizes. A second file, the worker, makes it work offline. This is what we build.",
+  "t": "<strong>選択肢 C：インストールできるウェブサイト。</strong>ブラウザーには、アプリを説明する小さなファイルと、適切なサイズのアイコンが必要です。2 つ目のファイル、ワーカーが、オフラインで動くようにします。ここで作るのはこれです。"
+ },
+ "73dba94e4c8d": {
+  "en": "Many business apps are a website with an icon. If that is what your customers need, you can build it from the pages that you already have. If they turn out to need more, you will know what, and you haven’t paid for a store app to find out.",
+  "t": "業務アプリの多くは、アイコンの付いたウェブサイトです。お客さんに必要なのがそれなら、すでにあるページから作れます。もっと必要だと分かったときには、何が必要かも分かっていて、それを知るためにストアのアプリへお金を払わずに済んでいます。"
+ },
+ "752181eb392e": {
+  "en": "Do the fourth line yourself before you publish. In Chrome, open the developer tools, go to <strong>Application</strong>, <strong>Service workers</strong>, tick <strong>Offline</strong> and reload.",
+  "t": "公開する前に、4 行目は自分でもやってみてください。Chrome で開発者ツールを開き、<strong>Application</strong> の <strong>Service workers</strong> で <strong>Offline</strong> にチェックを入れ、再読み込みします。"
+ },
+ "7ac0714cad04": {
+  "en": "Add <code>shortcuts</code> to the manifest, so that a long press on the icon opens your most used page.",
+  "t": "マニフェストに <code>shortcuts</code> を加え、アイコンの長押しでいちばん使われるページが開くようにします。"
+ },
+ "7feb70272eb5": {
+  "en": "<strong>The plain logo on Android.</strong> The phone may cut every icon into a circle, and your logo loses its edges.",
+  "t": "<strong>Android での元のロゴ。</strong>スマートフォンはすべてのアイコンを円に切り抜くことがあり、ロゴは端を失います。"
+ },
+ "842686f74e31": {
+  "en": "It saves pages as people open them, along with their styles, scripts and fonts. It leaves pictures out, so it doesn’t fill anybody’s phone.",
+  "t": "人が開いたページを、スタイル、スクリプト、フォントと一緒に保存します。画像は保存しないので、誰かのスマートフォンをいっぱいにすることはありません。"
+ },
+ "907d2902a0b8": {
+  "en": "The order is the important decision. Many examples answer from the saved copy first, because it is fast. Then your visitors get last week’s prices, and you can’t reach their phones to fix it. This worker asks your server first. It uses the saved copy when there is no signal, or when no answer comes within four seconds.",
+  "t": "大事なのは順番です。多くの例は、速いからと、保存したコピーを先に返します。すると訪問者には先週の価格が見え、あなたは直しに行けません。このワーカーは、まずサーバーに聞きます。電波がないとき、または 4 秒以内に答えがないときに、保存したコピーを使います。"
+ },
+ "956a833bfc60": {
+  "en": "<strong>It doesn’t send notifications.</strong> That needs a server and permission from each person.",
+  "t": "<strong>通知は送りません。</strong>それにはサーバーと、一人ひとりの許可が必要です。"
+ },
+ "98b85273bd1a": {
+  "en": "Step 3: Look at the icons",
+  "t": "ステップ 3：アイコンを確かめる"
+ },
+ "9a3f2e7b69ba": {
+  "en": "There is a step in between. A website can be installed from the browser. It gets its own icon and its own window, and it can open without a signal. This article shows how to add that to a finished static site with two short files.",
+  "t": "その間に、もう 1 つの段階があります。ウェブサイトはブラウザーからインストールできます。専用のアイコンとウィンドウを持ち、電波がなくても開けます。この記事では、完成した静的サイトに、短い 2 つのファイルでそれを加える方法を紹介します。"
+ },
+ "a17fdcca6400": {
+  "en": "An icon on the home screen, a window of its own, and pages that open without a signal.",
+  "t": "ホーム画面のアイコン、専用のウィンドウ、そして電波がなくても開くページ。"
+ },
+ "a6f2918b7350": {
+  "en": "<strong>It doesn’t put you in a store.</strong> Nobody finds you there, and nobody reviews you either.",
+  "t": "<strong>ストアには載りません。</strong>そこで見つけてもらえることも、審査されることもありません。"
+ },
+ "a7a3a5925f78": {
+  "en": "Publish a new version and check what a returning visitor gets. <a href=\"../rehearse-a-deploy-before-visitors-see-it/\">Rehearsing a deploy</a> does that automatically.",
+  "t": "新しいバージョンを公開し、再訪した人に何が届くかを確かめます。<a href=\"../rehearse-a-deploy-before-visitors-see-it/\">デプロイのリハーサル</a>なら自動でやってくれます。"
+ },
+ "a95b476872a9": {
+  "en": "<strong>Know how to take it back.</strong> A worker stays on people’s devices. To get rid of it, publish a worker that deletes its saved copies and unregisters itself. Deleting the file isn’t a plan.",
+  "t": "<strong>引っ込める方法を知っておきます。</strong>ワーカーは人のデバイスに残ります。取り除くには、保存したコピーを消して自分の登録を解除するワーカーを公開します。ファイルを消すだけでは解決になりません。"
+ },
+ "adaf5e252101": {
+  "en": "<strong>The plain logo</strong>, for browsers and desktops.",
+  "t": "<strong>元のロゴ</strong>。ブラウザーとデスクトップ用です。"
+ },
+ "b49b2aba2da2": {
+  "en": "<strong>Option A: A bookmark on the home screen.</strong> It costs nothing, and any website can do it. You get an icon, and often a blurry one. Nothing works offline.",
+  "t": "<strong>選択肢 A：ホーム画面のブックマーク。</strong>費用はかからず、どのウェブサイトでもできます。アイコンはできますが、ぼやけていることがよくあります。オフラインでは何も動きません。"
+ },
+ "bb01a629b3c5": {
+  "en": "Step 2: The rest",
+  "t": "ステップ 2：残りの部分"
+ },
+ "bc7c14c02b91": {
+  "en": "<strong>The maskable icon.</strong> The logo takes up 72 percent of the width and has a background, so that a circle cuts away only the background.",
+  "t": "<strong>マスカブルアイコン。</strong>ロゴは幅の 72 パーセントで、背景があります。だから円が切り落とすのは背景だけです。"
+ },
+ "bcf713095cb2": {
+  "en": "Show an install button on your own page. Mine is a <a href=\"https://github.com/Deovandski/Deovandski/tree/main/src/components/reusable\">part that you can copy</a>.",
+  "t": "自分のページにインストールボタンを出します。私のものは<a href=\"https://github.com/Deovandski/Deovandski/tree/main/src/components/reusable\">コピーして使える部品</a>です。"
+ },
+ "c8124fb50630": {
+  "en": "<strong>iPhones have no install button.</strong> People use <strong>Share</strong> and then <strong>Add to Home Screen</strong>, and most don’t know that. A short note on your site helps.",
+  "t": "<strong>iPhone にはインストールボタンがありません。</strong><strong>共有</strong>から<strong>ホーム画面に追加</strong>を選びますが、ほとんどの人は知りません。サイトに短い説明があると助かります。"
+ },
+ "cb5035121746": {
+  "en": "<strong>Say what you save.</strong> The worker keeps pages on the visitor’s device. That belongs in your privacy policy, even though nothing is sent to you.",
+  "t": "<strong>何を保存するかを伝えます。</strong>ワーカーは訪問者のデバイスにページを保存します。あなたには何も送られませんが、プライバシーポリシーに書くべきことです。"
+ },
+ "cf1cff0efd49": {
+  "en": "Testing it",
+  "t": "テストする"
+ },
+ "d08dfed2e757": {
+  "en": "Four icons of a loaf of bread with a square frame. The first is the plain logo. In the second, a circle cuts off most of the frame. In the third, a smaller logo on a cream background fits inside the circle. The fourth is on a cream square with round corners",
+  "t": "四角い枠の付いた食パンのアイコンが 4 つ。1 つ目は元のロゴ。2 つ目では、円が枠の大部分を切り落としている。3 つ目では、クリーム色の背景の上の小さめのロゴが円の中に収まっている。4 つ目は角の丸いクリーム色の正方形の上にある"
+ },
+ "d30a48cb588d": {
+  "en": "<strong>It wasn’t installed on a phone for this article.</strong> The browser found nothing in the way, and the offline part was tested. Install it on your own phone before you tell your customers.",
+  "t": "<strong>この記事のために、スマートフォンへのインストールはしていません。</strong>ブラウザーは支障を見つけず、オフラインの部分はテストしました。お客さんに知らせる前に、自分のスマートフォンにインストールしてみてください。"
+ },
+ "dce83d017d5c": {
+  "en": "<strong>Option B: A store app.</strong> You need one if you want to be found in a store, or if you use parts of the phone that a browser can’t reach. For everything else, it is a lot of work for the same pages.",
+  "t": "<strong>選択肢 B：ストアのアプリ。</strong>ストアで見つけてもらいたいとき、またはブラウザーの手が届かないスマートフォンの機能を使うときに必要です。それ以外では、同じページのために手間がかかりすぎます。"
+ },
+ "e74242bbfe10": {
+  "en": "<strong>Leave out private pages.</strong> If your site has pages behind a login, don’t let the worker save them. On a shared computer, the next person could open them.",
+  "t": "<strong>非公開のページは除きます。</strong>ログインが必要なページがあるなら、ワーカーに保存させないでください。共有のコンピューターでは、次の人が開けてしまいます。"
+ },
+ "ef0e96c4b212": {
+  "en": "You need Python with Pillow (<code>pip install pillow</code>), your finished site in a folder, and a square logo of 512 pixels or more.",
+  "t": "必要なのは、Pillow の入った Python（<code>pip install pillow</code>）、フォルダーに入った完成済みのサイト、そして 512 ピクセル以上の正方形のロゴです。"
+ },
+ "ef20849e1553": {
+  "en": "The test ran in Chromium, against a small bakery site with two pages:",
+  "t": "テストは Chromium で、2 ページの小さなパン屋のサイトに対して行いました。"
+ },
+ "f3db822d159d": {
+  "en": "Before you publish",
+  "t": "公開する前に"
+ },
+ "f571840e74dc": {
+  "en": "<strong>Never change the <code>id</code>.</strong> It is how a browser recognizes your app. With a new one, people who have installed it are left with the old app and are offered a second one.",
+  "t": "<strong><code>id</code> は決して変えないでください。</strong>ブラウザーはこれでアプリを見分けます。新しくすると、インストール済みの人には古いアプリが残り、2 つ目のアプリを勧められます。"
+ }
+}

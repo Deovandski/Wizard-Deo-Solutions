@@ -1,0 +1,138 @@
+{
+ "035071d7573c": {
+  "en": "<strong>Option A: Fix the output by hand.</strong> It works once. The export runs again on Tuesday.",
+  "t": "<strong>Opción A: arreglar la salida a mano.</strong> Funciona una vez. El martes se vuelve a exportar."
+ },
+ "03b34e8afed0": {
+  "en": "The rules",
+  "t": "Las reglas"
+ },
+ "168fa3bfe0c9": {
+  "en": "If your build depends on fixes that only one person remembers, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you turn them into steps that run by themselves.",
+  "t": "Si tu build depende de arreglos que solo recuerda una persona, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> puede ayudarte a convertirlos en pasos que se ejecutan solos."
+ },
+ "199d059c5d55": {
+  "en": "Step 2: Look before you change anything",
+  "t": "Paso 2: mira antes de cambiar nada"
+ },
+ "1ba95296ba22": {
+  "en": "<strong>Look for the exact text, and expect it exactly once.</strong> If it is missing, the tool has changed. If it is there twice, you don’t know which one you are changing.",
+  "t": "<strong>Busca el texto exacto, y espera encontrarlo exactamente una vez.</strong> Si falta, la herramienta ha cambiado. Si está dos veces, no sabes cuál estás cambiando."
+ },
+ "1bdb5a632191": {
+  "en": "My fishing game is made with Godot, which can export a game as a web page that also works offline. Its offline part answered from the saved copy first. After a new release, players could still get the old game. The game needed the opposite: the newest version first, and the saved copy for bad connections. Godot writes that file itself, on every export.",
+  "t": "Mi juego de pesca está hecho con Godot, que puede exportar un juego como una página web que también funciona sin conexión. Su parte sin conexión respondía primero con la copia guardada. Después de un nuevo lanzamiento, los jugadores aún podían recibir el juego antiguo. El juego necesitaba lo contrario: primero la versión más nueva, y la copia guardada para las malas conexiones. Ese archivo lo escribe el propio Godot, en cada exportación."
+ },
+ "1f8c1b5f371e": {
+  "en": "This is also what you want to show a colleague in a review: the difference, and the reason for each line.",
+  "t": "Esto es también lo que quieres enseñarle a un compañero en una revisión: la diferencia y el motivo de cada línea."
+ },
+ "24e470fe472f": {
+  "en": "<strong>Say why.</strong> Each change has a reason next to it. In a year, somebody has to decide whether it is still needed.",
+  "t": "<strong>Di por qué.</strong> Cada cambio lleva un motivo al lado. Dentro de un año, alguien tendrá que decidir si sigue haciendo falta."
+ },
+ "25f6a1c5544e": {
+  "en": "When the Generator Is Almost Right: Patching Files Another Tool Writes · Blog",
+  "t": "Cuando el generador casi acierta: parchear archivos que escribe otra herramienta · Blog"
+ },
+ "28bc7de189e9": {
+  "en": "Write down which version of the tool the patches were made for, and print it in the error message.",
+  "t": "Apunta para qué versión de la herramienta se hicieron los parches, y muéstrala en el mensaje de error."
+ },
+ "3b5d4e306a6a": {
+  "en": "The script ends with an error, so the build stops. The changes to <code>index.html</code> would still have worked, and they weren’t written either. You read the new worker, decide whether your patch is still needed, and update one line.",
+  "t": "El script termina con un error, así que el build se detiene. Los cambios en <code>index.html</code> habrían funcionado igualmente, y tampoco se escribieron. Lees el nuevo worker, decides si tu parche sigue haciendo falta y actualizas una línea."
+ },
+ "3f8b84407d42": {
+  "en": "<strong>It isn’t for large changes.</strong> Five short patches are easy to follow. When you replace half of a file, write your own file instead.",
+  "t": "<strong>No es para cambios grandes.</strong> Cinco parches cortos son fáciles de seguir. Si vas a sustituir medio archivo, escribe tu propio archivo."
+ },
+ "3fc815ff4046": {
+  "en": "The first run without <code>--dry-run</code> writes the files. The second one has nothing to do:",
+  "t": "La primera ejecución sin <code>--dry-run</code> escribe los archivos. La segunda no tiene nada que hacer:"
+ },
+ "41a1d458e6fd": {
+  "en": "<strong>Option D: Search and replace that can say no.</strong> The same idea, with a few rules around it. That is what we build here.",
+  "t": "<strong>Opción D: buscar y reemplazar que sabe decir que no.</strong> La misma idea, con unas cuantas reglas alrededor. Esto es lo que creamos aquí."
+ },
+ "458e386e8944": {
+  "en": "<strong>Option C: Search and replace after the export.</strong> One line of <code>sed</code> in your build does it. When the text isn’t there, <code>sed</code> changes nothing and reports nothing. The build stays green, and the old problem is back.",
+  "t": "<strong>Opción C: buscar y reemplazar después de exportar.</strong> Lo hace una línea de <code>sed</code> en tu build. Cuando el texto no está, <code>sed</code> no cambia nada y no avisa de nada. El build sigue en verde, y vuelve el problema de siempre."
+ },
+ "4ea6bea54c04": {
+  "en": "The check for “already done” comes before the check for the old text, and the order matters. The second patch keeps <code>&lt;/title&gt;</code> and adds a line after it. The other way around, each run would add one more description.",
+  "t": "La comprobación de «ya hecho» va antes que la del texto antiguo, y el orden importa. El segundo parche conserva <code>&lt;/title&gt;</code> y añade una línea después. Al revés, cada ejecución añadiría una descripción más."
+ },
+ "5edcb8f3ace5": {
+  "en": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Update-GodotWebExport\">Update-GodotWebExport</a> is the script for Godot, with the network-first worker and a few more fixes. It was written for the export of Godot 4.7.",
+  "t": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Update-GodotWebExport\">Update-GodotWebExport</a> es el script para Godot, con el worker que da prioridad a la red y algunos arreglos más. Se escribió para la exportación de Godot 4.7."
+ },
+ "7277ec806a8d": {
+  "en": "Pin the tool to that version, so that an update happens when you choose it. <a href=\"../check-every-program-your-build-downloads/\">Checking every program your build downloads</a> shows how.",
+  "t": "Fija la herramienta a esa versión, para que una actualización ocurra cuando tú decidas. <a href=\"../check-every-program-your-build-downloads/\">Comprobar cada programa que descarga tu build</a> muestra cómo."
+ },
+ "786463bc7871": {
+  "en": "<strong>Option B: Change the tool.</strong> Look for this first. Many tools have a template or a setting for the part you need, and then you should use it. If they don’t, you would have to keep your own copy of the tool and update it forever.",
+  "t": "<strong>Opción B: cambiar la herramienta.</strong> Busca esto primero. Muchas herramientas tienen una plantilla o un ajuste para la parte que necesitas, y entonces deberías usarlo. Si no lo tienen, tendrías que mantener tu propia copia de la herramienta y actualizarla para siempre."
+ },
+ "8322e67daf0e": {
+  "en": "<strong>Write nothing until every change has worked.</strong> A half-patched export is worse than the original, because it looks finished.",
+  "t": "<strong>No escribas nada hasta que todos los cambios hayan funcionado.</strong> Una exportación a medio parchear es peor que la original, porque parece terminada."
+ },
+ "93aef05dd48f": {
+  "en": "Save this as <code>patch_export.py</code>. It needs only Python. The list at the top is the part that you change.",
+  "t": "Guarda esto como <code>patch_export.py</code>. Solo necesita Python. La lista del principio es la parte que cambias tú."
+ },
+ "948b323354f0": {
+  "en": "Now pretend that the tool had an update. Its worker uses <code>??</code> where it had <code>||</code> before. It is one small change that no human would notice:",
+  "t": "Ahora imagina que la herramienta se ha actualizado. Su worker usa <code>??</code> donde antes tenía <code>||</code>. Es un pequeño cambio que ningún humano notaría:"
+ },
+ "a2ed95edee7f": {
+  "en": "Every project has a place where two tools almost fit together. A small patch is a fine way to close the gap. Just make sure that it speaks up when it stops working, because you will have forgotten about it by then.",
+  "t": "Todo proyecto tiene un lugar en el que dos herramientas casi encajan. Un pequeño parche es una buena manera de cerrar el hueco. Solo asegúrate de que avise cuando deje de funcionar, porque para entonces ya te habrás olvidado de él."
+ },
+ "b2bcd818622e": {
+  "en": "<strong>It doesn’t understand the file.</strong> It compares text. If the tool renames a function somewhere else, your patch can still fit and no longer do its job. Test the result as well.",
+  "t": "<strong>No entiende el archivo.</strong> Compara texto. Si la herramienta cambia el nombre de una función en otro sitio, tu parche puede seguir encajando y ya no cumplir su función. Prueba también el resultado."
+ },
+ "b39fc7c90142": {
+  "en": "Run the script right after the export, in the same command or workflow. If it is a separate step that people have to remember, you are back at Option A.",
+  "t": "Ejecuta el script justo después de la exportación, en el mismo comando o flujo de trabajo. Si es un paso aparte que la gente tiene que recordar, has vuelto a la opción A."
+ },
+ "be3a08eaa12d": {
+  "en": "A tool exports your report, your game or your documentation as a website. The result is good, except for three lines. The page has the wrong language, there is no description, and visitors keep seeing yesterday’s version. You fix the three lines by hand. The next export writes the old ones back.",
+  "t": "Una herramienta exporta tu informe, tu juego o tu documentación como sitio web. El resultado es bueno, salvo tres líneas. La página tiene el idioma equivocado, no hay descripción y los visitantes siguen viendo la versión de ayer. Arreglas las tres líneas a mano. La siguiente exportación vuelve a escribir las antiguas."
+ },
+ "bf2d324e2ed7": {
+  "en": "Do this test with your own list. A check that has never failed might not be able to.",
+  "t": "Haz esta prueba con tu propia lista. Una comprobación que nunca ha fallado quizá no sea capaz de fallar."
+ },
+ "c9e052c84c1d": {
+  "en": "Change the output safely, and find out on the day the tool changes.",
+  "t": "Cambia la salida sin riesgo, y entérate el mismo día en que cambie la herramienta."
+ },
+ "d305b439c487": {
+  "en": "<strong>Check the license.</strong> You are publishing a changed version of somebody else’s code. Most build tools allow that for their output, but look it up.",
+  "t": "<strong>Revisa la licencia.</strong> Estás publicando una versión modificada del código de otra persona. La mayoría de las herramientas de build lo permiten con su salida, pero compruébalo."
+ },
+ "d31f1a47a893": {
+  "en": "Step 3: Run it, and run it again",
+  "t": "Paso 3: ejecútalo, y ejecútalo otra vez"
+ },
+ "d4cd9998d81f": {
+  "en": "<strong>It doesn’t replace asking.</strong> If the fix would help everybody, report it to the people who make the tool. The best patch is the one that you can delete.",
+  "t": "<strong>No sustituye a preguntar.</strong> Si el arreglo ayudaría a todo el mundo, comunícaselo a quienes hacen la herramienta. El mejor parche es el que puedes borrar."
+ },
+ "dd2ca6aba64f": {
+  "en": "This article shows how to make those fixes with a small script after every export. The interesting part isn’t the replacing. It is what happens a year later, when an update of the tool changes its output and your fix no longer fits.",
+  "t": "Este artículo muestra cómo hacer esos arreglos con un pequeño script después de cada exportación. Lo interesante no es la sustitución. Es lo que pasa un año después, cuando una actualización de la herramienta cambia su salida y tu arreglo ya no encaja."
+ },
+ "e365cd4c7770": {
+  "en": "Step 1: The script",
+  "t": "Paso 1: el script"
+ },
+ "e3cda111e275": {
+  "en": "<strong>Allow a second run.</strong> If the new text is already there, say so and move on.",
+  "t": "<strong>Permite una segunda ejecución.</strong> Si el texto nuevo ya está, dilo y sigue adelante."
+ }
+}

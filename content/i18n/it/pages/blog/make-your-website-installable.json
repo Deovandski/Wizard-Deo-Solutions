@@ -1,0 +1,170 @@
+{
+ "02974c6f430c": {
+  "en": "Step 1: The worker",
+  "t": "Passo 1: il worker"
+ },
+ "0485f9d1618c": {
+  "en": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Add-WebAppInstall\">Add-WebAppInstall</a> is the longer version, with a settings file, shortcuts, several languages, a page that says you are offline, and a dry run.",
+  "t": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Add-WebAppInstall\">Add-WebAppInstall</a> è la versione lunga, con un file di impostazioni, scorciatoie, più lingue, una pagina che dice che sei offline e una simulazione."
+ },
+ "20fc0a9f73c1": {
+  "en": "This is the part that most people get wrong, because it looks fine on their own phone. Here is a logo with a frame around it, so that you can see what gets lost:",
+  "t": "È la parte che la maggior parte delle persone sbaglia, perché sul proprio telefono sembra a posto. Ecco un logo con una cornice intorno, così puoi vedere che cosa si perde:"
+ },
+ "2f990df0b6e0": {
+  "en": "If you are thinking about an app for your customers or your team, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you find out whether your website can already be one.",
+  "t": "Se stai pensando a un’app per i tuoi clienti o per il tuo team, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> può aiutarti a capire se il tuo sito web può già esserlo."
+ },
+ "375714bc7c6a": {
+  "en": "Run it on the finished site, after every build:",
+  "t": "Eseguilo sul sito finito, dopo ogni build:"
+ },
+ "47795d65b0b4": {
+  "en": "For Chrome, the <a href=\"https://web.dev/articles/install-criteria\">list</a> is short: a secure address, a name, a start page, a way to display it, and icons of 192 and 512 pixels. Chrome <a href=\"https://developer.chrome.com/blog/update-install-criteria\">no longer needs a worker</a> to install a site from its menu. You still want one, because without it your app shows an error page as soon as the signal is gone.",
+  "t": "Per Chrome, l’<a href=\"https://web.dev/articles/install-criteria\">elenco</a> è breve: un indirizzo sicuro, un nome, una pagina iniziale, un modo di mostrarsi e icone di 192 e 512 pixel. Chrome <a href=\"https://developer.chrome.com/blog/update-install-criteria\">non richiede più un worker</a> per installare un sito dal suo menu. Te ne serve comunque uno, perché senza la tua app mostra una pagina di errore appena manca il segnale."
+ },
+ "4ff2d6cefbbc": {
+  "en": "Your customers use your website every day. They open the browser, type two letters, pick the address and wait. In the elevator, they get a dinosaur. Somebody suggests an app, and you think about two stores, two reviews and two codebases for pages that already work.",
+  "t": "I tuoi clienti usano il tuo sito web ogni giorno. Aprono il browser, scrivono due lettere, scelgono l’indirizzo e aspettano. In ascensore, si ritrovano un dinosauro. Qualcuno propone un’app, e tu pensi a due store, due revisioni e due basi di codice per pagine che funzionano già."
+ },
+ "53d3f2757bdd": {
+  "en": "When a Bookmark Isn't Enough: Making a Website Installable · Blog",
+  "t": "Quando un segnalibro non basta: rendere installabile un sito web · Blog"
+ },
+ "53f1d5014038": {
+  "en": "Save this as <code>worker.js</code>. It decides what the browser does when a page is requested.",
+  "t": "Salva questo come <code>worker.js</code>. Decide che cosa fa il browser quando viene richiesta una pagina."
+ },
+ "5784d808a661": {
+  "en": "What browsers ask for",
+  "t": "Che cosa chiedono i browser"
+ },
+ "5a13bcad51e9": {
+  "en": "Save this next to it as <code>make_installable.py</code>, and change the names and colors at the top.",
+  "t": "Salva questo lì accanto come <code>make_installable.py</code>, e cambia i nomi e i colori in cima."
+ },
+ "5d4244a337cc": {
+  "en": "<strong>The Apple icon.</strong> iPhones round the corners and don’t like transparency, so it gets a background too.",
+  "t": "<strong>L’icona per Apple.</strong> Gli iPhone arrotondano gli angoli e non amano la trasparenza, quindi anche questa ha uno sfondo."
+ },
+ "6aa75183d1fe": {
+  "en": "<strong>Option C: An installable website.</strong> The browser needs a small file that describes the app, and icons in the right sizes. A second file, the worker, makes it work offline. This is what we build.",
+  "t": "<strong>Opzione C: un sito web installabile.</strong> Il browser ha bisogno di un piccolo file che descrive l’app, e di icone delle dimensioni giuste. Un secondo file, il worker, lo fa funzionare offline. È quello che creiamo."
+ },
+ "73dba94e4c8d": {
+  "en": "Many business apps are a website with an icon. If that is what your customers need, you can build it from the pages that you already have. If they turn out to need more, you will know what, and you haven’t paid for a store app to find out.",
+  "t": "Molte app aziendali sono un sito web con un’icona. Se è quello che serve ai tuoi clienti, puoi crearla con le pagine che hai già. Se poi risulta che serve di più, saprai che cosa, e non avrai pagato un’app da store per scoprirlo."
+ },
+ "752181eb392e": {
+  "en": "Do the fourth line yourself before you publish. In Chrome, open the developer tools, go to <strong>Application</strong>, <strong>Service workers</strong>, tick <strong>Offline</strong> and reload.",
+  "t": "Prova tu stesso la quarta riga prima di pubblicare. In Chrome, apri gli strumenti per sviluppatori, vai in <strong>Application</strong>, <strong>Service workers</strong>, spunta <strong>Offline</strong> e ricarica."
+ },
+ "7ac0714cad04": {
+  "en": "Add <code>shortcuts</code> to the manifest, so that a long press on the icon opens your most used page.",
+  "t": "Aggiungi <code>shortcuts</code> al manifest, così una pressione prolungata sull’icona apre la tua pagina più usata."
+ },
+ "7feb70272eb5": {
+  "en": "<strong>The plain logo on Android.</strong> The phone may cut every icon into a circle, and your logo loses its edges.",
+  "t": "<strong>Il logo semplice su Android.</strong> Il telefono può ritagliare ogni icona in un cerchio, e il tuo logo perde i bordi."
+ },
+ "842686f74e31": {
+  "en": "It saves pages as people open them, along with their styles, scripts and fonts. It leaves pictures out, so it doesn’t fill anybody’s phone.",
+  "t": "Salva le pagine man mano che le persone le aprono, insieme a stili, script e font. Lascia fuori le immagini, quindi non riempie il telefono di nessuno."
+ },
+ "907d2902a0b8": {
+  "en": "The order is the important decision. Many examples answer from the saved copy first, because it is fast. Then your visitors get last week’s prices, and you can’t reach their phones to fix it. This worker asks your server first. It uses the saved copy when there is no signal, or when no answer comes within four seconds.",
+  "t": "L’ordine è la decisione importante. Molti esempi rispondono prima con la copia salvata, perché è veloce. Così i visitatori vedono i prezzi della settimana scorsa, e tu non puoi raggiungere i loro telefoni per rimediare. Questo worker chiede prima al tuo server. Usa la copia salvata quando non c’è segnale, o quando non arriva una risposta entro quattro secondi."
+ },
+ "956a833bfc60": {
+  "en": "<strong>It doesn’t send notifications.</strong> That needs a server and permission from each person.",
+  "t": "<strong>Non manda notifiche.</strong> Per quello servono un server e il permesso di ogni persona."
+ },
+ "98b85273bd1a": {
+  "en": "Step 3: Look at the icons",
+  "t": "Passo 3: guarda le icone"
+ },
+ "9a3f2e7b69ba": {
+  "en": "There is a step in between. A website can be installed from the browser. It gets its own icon and its own window, and it can open without a signal. This article shows how to add that to a finished static site with two short files.",
+  "t": "C’è un passo in mezzo. Un sito web si può installare dal browser. Ha la sua icona e la sua finestra, e può aprirsi senza segnale. Questo articolo mostra come aggiungere tutto questo a un sito statico finito, con due file brevi."
+ },
+ "a17fdcca6400": {
+  "en": "An icon on the home screen, a window of its own, and pages that open without a signal.",
+  "t": "Un’icona nella schermata Home, una finestra tutta sua e pagine che si aprono senza segnale."
+ },
+ "a6f2918b7350": {
+  "en": "<strong>It doesn’t put you in a store.</strong> Nobody finds you there, and nobody reviews you either.",
+  "t": "<strong>Non ti mette in uno store.</strong> Lì nessuno ti trova, e nessuno ti recensisce nemmeno."
+ },
+ "a7a3a5925f78": {
+  "en": "Publish a new version and check what a returning visitor gets. <a href=\"../rehearse-a-deploy-before-visitors-see-it/\">Rehearsing a deploy</a> does that automatically.",
+  "t": "Pubblica una nuova versione e controlla che cosa riceve un visitatore che ritorna. <a href=\"../rehearse-a-deploy-before-visitors-see-it/\">Provare un deploy</a> lo fa in automatico."
+ },
+ "a95b476872a9": {
+  "en": "<strong>Know how to take it back.</strong> A worker stays on people’s devices. To get rid of it, publish a worker that deletes its saved copies and unregisters itself. Deleting the file isn’t a plan.",
+  "t": "<strong>Sappi come tornare indietro.</strong> Un worker resta sui dispositivi delle persone. Per liberartene, pubblica un worker che cancella le sue copie salvate e annulla la propria registrazione. Cancellare il file non è un piano."
+ },
+ "adaf5e252101": {
+  "en": "<strong>The plain logo</strong>, for browsers and desktops.",
+  "t": "<strong>Il logo semplice</strong>, per browser e computer."
+ },
+ "b49b2aba2da2": {
+  "en": "<strong>Option A: A bookmark on the home screen.</strong> It costs nothing, and any website can do it. You get an icon, and often a blurry one. Nothing works offline.",
+  "t": "<strong>Opzione A: un segnalibro nella schermata Home.</strong> Non costa niente, e può farlo qualsiasi sito web. Ottieni un’icona, spesso sfocata. Offline non funziona niente."
+ },
+ "bb01a629b3c5": {
+  "en": "Step 2: The rest",
+  "t": "Passo 2: il resto"
+ },
+ "bc7c14c02b91": {
+  "en": "<strong>The maskable icon.</strong> The logo takes up 72 percent of the width and has a background, so that a circle cuts away only the background.",
+  "t": "<strong>L’icona maskable.</strong> Il logo occupa il 72 per cento della larghezza e ha uno sfondo, quindi un cerchio taglia via solo lo sfondo."
+ },
+ "bcf713095cb2": {
+  "en": "Show an install button on your own page. Mine is a <a href=\"https://github.com/Deovandski/Deovandski/tree/main/src/components/reusable\">part that you can copy</a>.",
+  "t": "Mostra un pulsante per installare nella tua pagina. Il mio è una <a href=\"https://github.com/Deovandski/Deovandski/tree/main/src/components/reusable\">parte che puoi copiare</a>."
+ },
+ "c8124fb50630": {
+  "en": "<strong>iPhones have no install button.</strong> People use <strong>Share</strong> and then <strong>Add to Home Screen</strong>, and most don’t know that. A short note on your site helps.",
+  "t": "<strong>Gli iPhone non hanno un pulsante per installare.</strong> Si usa <strong>Condividi</strong> e poi <strong>Aggiungi alla schermata Home</strong>, e la maggior parte delle persone non lo sa. Una breve nota sul tuo sito aiuta."
+ },
+ "cb5035121746": {
+  "en": "<strong>Say what you save.</strong> The worker keeps pages on the visitor’s device. That belongs in your privacy policy, even though nothing is sent to you.",
+  "t": "<strong>Di’ che cosa salvi.</strong> Il worker tiene delle pagine sul dispositivo del visitatore. Va scritto nella tua informativa sulla privacy, anche se non ti viene mandato niente."
+ },
+ "cf1cff0efd49": {
+  "en": "Testing it",
+  "t": "Provarlo"
+ },
+ "d08dfed2e757": {
+  "en": "Four icons of a loaf of bread with a square frame. The first is the plain logo. In the second, a circle cuts off most of the frame. In the third, a smaller logo on a cream background fits inside the circle. The fourth is on a cream square with round corners",
+  "t": "Quattro icone di una pagnotta con una cornice quadrata. La prima è il logo semplice. Nella seconda, un cerchio taglia gran parte della cornice. Nella terza, un logo più piccolo su sfondo crema sta dentro il cerchio. La quarta è su un quadrato crema con gli angoli arrotondati"
+ },
+ "d30a48cb588d": {
+  "en": "<strong>It wasn’t installed on a phone for this article.</strong> The browser found nothing in the way, and the offline part was tested. Install it on your own phone before you tell your customers.",
+  "t": "<strong>Per questo articolo non è stato installato su un telefono.</strong> Il browser non ha trovato ostacoli, e la parte offline è stata provata. Installalo sul tuo telefono prima di dirlo ai clienti."
+ },
+ "dce83d017d5c": {
+  "en": "<strong>Option B: A store app.</strong> You need one if you want to be found in a store, or if you use parts of the phone that a browser can’t reach. For everything else, it is a lot of work for the same pages.",
+  "t": "<strong>Opzione B: un’app da store.</strong> Ti serve se vuoi farti trovare in uno store, o se usi parti del telefono a cui un browser non arriva. Per tutto il resto, è molto lavoro per le stesse pagine."
+ },
+ "e74242bbfe10": {
+  "en": "<strong>Leave out private pages.</strong> If your site has pages behind a login, don’t let the worker save them. On a shared computer, the next person could open them.",
+  "t": "<strong>Lascia fuori le pagine private.</strong> Se il tuo sito ha pagine dietro un accesso, non lasciare che il worker le salvi. Su un computer condiviso, la persona dopo potrebbe aprirle."
+ },
+ "ef0e96c4b212": {
+  "en": "You need Python with Pillow (<code>pip install pillow</code>), your finished site in a folder, and a square logo of 512 pixels or more.",
+  "t": "Ti servono Python con Pillow (<code>pip install pillow</code>), il tuo sito finito in una cartella e un logo quadrato di 512 pixel o più."
+ },
+ "ef20849e1553": {
+  "en": "The test ran in Chromium, against a small bakery site with two pages:",
+  "t": "Il test è stato fatto in Chromium, con il piccolo sito di due pagine di un panificio:"
+ },
+ "f3db822d159d": {
+  "en": "Before you publish",
+  "t": "Prima di pubblicare"
+ },
+ "f571840e74dc": {
+  "en": "<strong>Never change the <code>id</code>.</strong> It is how a browser recognizes your app. With a new one, people who have installed it are left with the old app and are offered a second one.",
+  "t": "<strong>Non cambiare mai l’<code>id</code>.</strong> È da lì che un browser riconosce la tua app. Con uno nuovo, chi l’ha installata si ritrova con l’app vecchia e se ne vede proporre una seconda."
+ }
+}

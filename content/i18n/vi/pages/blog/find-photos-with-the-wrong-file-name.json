@@ -1,0 +1,154 @@
+{
+ "00f2af413758": {
+  "en": "Why the build fails",
+  "t": "Vì sao build thất bại"
+ },
+ "0cbda7b8febf": {
+  "en": "<strong>Option C: Check the bytes and convert.</strong> It works for any photo from anybody. You can run it before every build, so the next one never gets that far.",
+  "t": "<strong>Phương án C: Kiểm tra byte và chuyển đổi.</strong> Cách này dùng được cho mọi ảnh của bất kỳ ai. Bạn có thể chạy nó trước mỗi lần build, để tấm ảnh kế tiếp không bao giờ đi xa đến thế."
+ },
+ "0d468f5e759c": {
+  "en": "<strong>It ignores Live Photos.</strong> The moving part is a separate video, and it stays behind.",
+  "t": "<strong>Nó bỏ qua Live Photos.</strong> Phần chuyển động là một video riêng, và nó bị bỏ lại."
+ },
+ "0e39e089d25c": {
+  "en": "When a .jpg Isn't a JPEG: Catching iPhone Photos Before They Break Your Build · Blog",
+  "t": "Khi tệp .jpg không phải JPEG: Bắt ảnh iPhone trước khi chúng làm hỏng build · Blog"
+ },
+ "148d053c70cd": {
+  "en": "It ends with an error code when it finds something, so it also works as a check in your build. A file it doesn’t recognize counts as wrong too. That catches the web page that somebody saved as <code>logo.png</code>.",
+  "t": "Nó kết thúc bằng mã lỗi khi tìm thấy gì đó, nên cũng dùng được làm bước kiểm tra trong build. Tệp mà nó không nhận ra cũng bị tính là sai. Nhờ vậy bắt được trang web mà ai đó đã lưu thành <code>logo.png</code>."
+ },
+ "16b0ef001dc5": {
+  "en": "<strong>It ran on test files here.</strong> The samples in this article used HEIC files that were made on a computer, with a rotated photo among them. Try it on a copy of your own photos first.",
+  "t": "<strong>Ở đây nó chạy trên tệp thử.</strong> Các mẫu trong bài này dùng tệp HEIC được tạo trên máy tính, trong đó có một ảnh đã xoay. Hãy thử trên bản sao ảnh của chính bạn trước."
+ },
+ "22ed05d398a4": {
+  "en": "If your website or app stumbles over the files that people send you, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you check them at the door.",
+  "t": "Nếu website hay ứng dụng của bạn vấp phải những tệp mà người khác gửi đến, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> có thể giúp bạn kiểm tra chúng ngay từ cửa."
+ },
+ "29133bfd0bfd": {
+  "en": "Almost every picture format starts with a few fixed bytes. These are the first twelve of a real JPEG and of a HEIC file that is named <code>.jpg</code>:",
+  "t": "Hầu như định dạng ảnh nào cũng bắt đầu bằng vài byte cố định. Đây là mười hai byte đầu của một JPEG thật và của một tệp HEIC mang tên <code>.jpg</code>:"
+ },
+ "3e327a4d54aa": {
+  "en": "<strong>It writes to a second file first.</strong> If the conversion fails halfway, the original is still whole. The swap at the end is a single step.",
+  "t": "<strong>Nó ghi vào một tệp thứ hai trước.</strong> Nếu việc chuyển đổi thất bại giữa chừng, bản gốc vẫn còn nguyên. Việc tráo tệp ở cuối chỉ là một bước duy nhất."
+ },
+ "3ee501e94174": {
+  "en": "A photo that was only named <code>.jpg</code> is replaced by a real one with the same name, so your pages don’t change. A <code>.heic</code> file keeps its original, and gets a <code>.jpg</code> next to it.",
+  "t": "Ảnh chỉ mang tên <code>.jpg</code> được thay bằng một ảnh thật cùng tên, nên các trang của bạn không đổi. Tệp <code>.heic</code> giữ nguyên bản gốc, và có thêm một tệp <code>.jpg</code> bên cạnh."
+ },
+ "4cf2e3949dd6": {
+  "en": "A JPEG always starts with <code>ff d8 ff</code>. In the second file, the bytes from the fifth on spell <code>ftypheic</code>: a file type, and its name.",
+  "t": "JPEG luôn bắt đầu bằng <code>ff d8 ff</code>. Ở tệp thứ hai, các byte từ byte thứ năm trở đi ghép thành <code>ftypheic</code>: một loại tệp, và tên của nó."
+ },
+ "549a1beeae84": {
+  "en": "Python’s picture library, Pillow, can’t read HEIC by itself. A second package adds it:",
+  "t": "Pillow, thư viện ảnh của Python, không tự đọc được HEIC. Một gói thứ hai bổ sung khả năng đó:"
+ },
+ "5c21607f8b2f": {
+  "en": "Converting replaces the original file, so commit your work first.",
+  "t": "Chuyển đổi sẽ thay thế tệp gốc, vì vậy hãy commit công việc của bạn trước."
+ },
+ "5fc4442b904c": {
+  "en": "Step 1: Ask the file what it is",
+  "t": "Bước 1: Hỏi tệp xem nó là gì"
+ },
+ "6a85975333f5": {
+  "en": "<strong>Option A: Change the phone.</strong> Under <strong>Settings</strong>, <strong>Camera</strong>, <strong>Formats</strong>, choose <strong>Most Compatible</strong>, and new photos are saved <a href=\"https://support.apple.com/en-us/116944\">as JPEG</a>. This is a good fix for one phone. It doesn’t help with old photos or with pictures from other people.",
+  "t": "<strong>Phương án A: Đổi trên điện thoại.</strong> Trong <strong>Cài đặt</strong>, <strong>Camera</strong>, <strong>Định dạng</strong>, chọn <strong>Tương thích nhất</strong>, và ảnh mới sẽ được lưu <a href=\"https://support.apple.com/en-us/116944\">dưới dạng JPEG</a>. Đây là cách sửa tốt cho một chiếc điện thoại. Nó không giúp gì với ảnh cũ hay ảnh của người khác."
+ },
+ "6ea6ed0f4fb5": {
+  "en": "You add two travel photos to your website. Both are called <code>.jpg</code>, both open on your phone, and the build fails with a message about a missing decoder. You check the file names again. They are fine. The files aren’t JPEGs.",
+  "t": "Bạn thêm hai ảnh du lịch vào website. Cả hai đều tên <code>.jpg</code>, cả hai đều mở được trên điện thoại, và build thất bại với thông báo thiếu bộ giải mã. Bạn kiểm tra lại tên tệp. Tên không có vấn đề gì. Chỉ là các tệp đó không phải JPEG."
+ },
+ "70f11aed63e2": {
+  "en": "The error said HEVC, the file said JPG, and both were telling part of the truth. Looking at the first bytes takes a moment, and it settles the argument. It is a good habit for any file that comes from outside.",
+  "t": "Lỗi nói HEVC, tệp nói JPG, và cả hai đều nói một phần sự thật. Nhìn vào các byte đầu chỉ mất một lát, và nó chấm dứt cuộc tranh cãi. Đó là thói quen tốt với mọi tệp đến từ bên ngoài."
+ },
+ "73e0de35fe68": {
+  "en": "Use the same check on a form where people upload files. The browser tells you a type, and that is often just the file name again.",
+  "t": "Dùng cùng phép kiểm tra cho một biểu mẫu nơi người ta tải tệp lên. Trình duyệt cho bạn biết loại tệp, và thường đó cũng chỉ lại là tên tệp."
+ },
+ "81ea797fab40": {
+  "en": "Save this as <code>what_is_it.py</code>. It needs only Python.",
+  "t": "Lưu đoạn này thành <code>what_is_it.py</code>. Nó chỉ cần Python."
+ },
+ "862ffedab33f": {
+  "en": "<strong>It never overwrites a different photo.</strong> If <code>harbor.jpg</code> already exists next to <code>harbor.heic</code>, the script skips it and says so.",
+  "t": "<strong>Nó không bao giờ ghi đè lên một ảnh khác.</strong> Nếu <code>harbor.jpg</code> đã có sẵn bên cạnh <code>harbor.heic</code>, script bỏ qua và báo cho bạn biết."
+ },
+ "99649427c191": {
+  "en": "<strong>It keeps the location.</strong> The JPEG has the same hidden details as the original, and on a phone those often include where the photo was taken. <a href=\"../remove-photo-locations-from-git-history/\">Remove the location</a> before you publish.",
+  "t": "<strong>Nó giữ lại vị trí.</strong> Tệp JPEG có cùng những thông tin ẩn như bản gốc, và trên điện thoại chúng thường gồm cả nơi chụp ảnh. <a href=\"../remove-photo-locations-from-git-history/\">Hãy xóa vị trí</a> trước khi bạn đăng."
+ },
+ "9e08f08ad516": {
+  "en": "Save this next to the first script as <code>convert.py</code>:",
+  "t": "Lưu đoạn này bên cạnh script đầu tiên thành <code>convert.py</code>:"
+ },
+ "9e1f07bb1f99": {
+  "en": "Step 3: Run it at the right time",
+  "t": "Bước 3: Chạy đúng lúc"
+ },
+ "9f7f2ed793dd": {
+  "en": "<strong>It loses a little quality.</strong> Every conversion to JPEG does. Quality 90 is hard to tell apart on a screen. Keep the original if it matters.",
+  "t": "<strong>Nó mất một chút chất lượng.</strong> Lần chuyển sang JPEG nào cũng vậy. Chất lượng 90 khó phân biệt trên màn hình. Hãy giữ bản gốc nếu nó quan trọng."
+ },
+ "b3f00f533655": {
+  "en": "You can convert before every build, as my website does. For a team, it is better to check in the build and convert by hand. A build that changes files hides the problem, and a person should look at a converted photo once.",
+  "t": "Bạn có thể chuyển đổi trước mỗi lần build, như website của tôi làm. Với một nhóm, tốt hơn là kiểm tra trong build và chuyển đổi bằng tay. Một build tự sửa tệp sẽ che đi vấn đề, và nên có người nhìn qua ảnh đã chuyển đổi một lần."
+ },
+ "b74c33360fd0": {
+  "en": "A file name is a claim. The first twelve bytes are the evidence.",
+  "t": "Tên tệp là một lời khẳng định. Mười hai byte đầu tiên là bằng chứng."
+ },
+ "be9d1fda7936": {
+  "en": "Step 2: Convert the photos",
+  "t": "Bước 2: Chuyển đổi ảnh"
+ },
+ "c0660ff7093c": {
+  "en": "Some iPhone photos arrive as HEIC files named .jpg, and website builds fail on them. Check the first bytes of every picture, and convert the wrong ones.",
+  "t": "Một số ảnh iPhone đến dưới dạng tệp HEIC mang tên .jpg, và build website thất bại vì chúng. Kiểm tra các byte đầu của mọi ảnh, rồi chuyển đổi những ảnh sai."
+ },
+ "c3e668e6a3aa": {
+  "en": "When a .jpg Isn't a JPEG: Catching iPhone Photos Before They Break Your Build",
+  "t": "Khi tệp .jpg không phải JPEG: Bắt ảnh iPhone trước khi chúng làm hỏng build"
+ },
+ "c47f5c2d42f3": {
+  "en": "<strong>Option B: Rename the file to .heic.</strong> Now the name is honest. The build still can’t read it, and most browsers can’t show it.",
+  "t": "<strong>Phương án B: Đổi tên tệp thành .heic.</strong> Giờ thì cái tên đã thành thật. Build vẫn không đọc được, và hầu hết trình duyệt không hiển thị được."
+ },
+ "d2df226f0b29": {
+  "en": "A HEIC photo is compressed with HEVC, and many tools leave out the part that reads it. This website uses an image library called sharp. In a test with a HEIC file named <code>.jpg</code>, it recognized the file, and then it gave up:",
+  "t": "Ảnh HEIC được nén bằng HEVC, và nhiều công cụ bỏ đi phần đọc được nó. Website này dùng một thư viện ảnh tên là sharp. Trong một lần thử với tệp HEIC mang tên <code>.jpg</code>, nó nhận ra tệp, rồi bỏ cuộc:"
+ },
+ "d60520fbc9ca": {
+  "en": "Add PDF, SVG or video to the first script. Look up the first bytes of a format before you trust a guess.",
+  "t": "Thêm PDF, SVG hoặc video vào script đầu tiên. Hãy tra các byte đầu của một định dạng trước khi tin vào phỏng đoán."
+ },
+ "d7cbdc208680": {
+  "en": "<strong>It makes bigger files, or smaller ones.</strong> HEIC usually needs less space than a JPEG of the same quality. If your site generator resizes your pictures, this doesn’t reach your visitors.",
+  "t": "<strong>Nó tạo ra tệp lớn hơn, hoặc nhỏ hơn.</strong> HEIC thường cần ít chỗ hơn JPEG cùng chất lượng. Nếu trình tạo trang của bạn đổi kích thước ảnh, chuyện này không ảnh hưởng đến khách truy cập."
+ },
+ "dfd3c72743e7": {
+  "en": "Three details are there for a reason:",
+  "t": "Có ba chi tiết được đặt vào đều có lý do:"
+ },
+ "e502434f5316": {
+  "en": "<strong>It doesn’t turn the picture.</strong> Phones save a photo sideways, with a note that says how to turn it. Here the library has already followed the note and reset it. Code that turns the photo again gets it wrong.",
+  "t": "<strong>Nó không xoay ảnh.</strong> Điện thoại lưu ảnh nằm ngang, kèm một ghi chú cho biết phải xoay thế nào. Ở đây thư viện đã làm theo ghi chú đó và đặt lại nó. Đoạn mã nào xoay ảnh thêm lần nữa sẽ làm sai."
+ },
+ "f7b158902a7e": {
+  "en": "This happened to my own website. iPhones save photos in a format called HEIC, and somewhere between the phone and the repository, two of them had been given a <code>.jpg</code> name without being converted. This article shows how to find such files by their first bytes, and how to turn them into real JPEGs.",
+  "t": "Chuyện này đã xảy ra với website của chính tôi. iPhone lưu ảnh ở một định dạng gọi là HEIC, và đâu đó giữa điện thoại và repository, hai tấm đã được đặt tên <code>.jpg</code> mà không hề được chuyển đổi. Bài viết này chỉ cách tìm những tệp như vậy qua các byte đầu, và cách biến chúng thành JPEG thật."
+ },
+ "f967bb2f134b": {
+  "en": "The message is honest and not much help, because nobody looking at <code>market.jpg</code> thinks of HEVC.",
+  "t": "Thông báo này thành thật nhưng không giúp được bao nhiêu, vì chẳng ai nhìn <code>market.jpg</code> mà nghĩ đến HEVC."
+ },
+ "fa25b0a3764e": {
+  "en": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Convert-HeicPhotos\">Convert-HeicPhotos</a> is the longer version, with a dry run, a quality setting and an option to delete the originals.",
+  "t": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Convert-HeicPhotos\">Convert-HeicPhotos</a> là phiên bản dài hơn, có chạy thử không thay đổi gì, cài đặt chất lượng và tùy chọn xóa bản gốc."
+ }
+}

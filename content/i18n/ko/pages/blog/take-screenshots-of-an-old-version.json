@@ -1,0 +1,130 @@
+{
+ "1407894a9d20": {
+  "en": "<strong>Option A: Check out the old commit.</strong> <code>git checkout v0.1</code> turns your folder back in time. Git refuses when that would overwrite your changes, so you put them away first, and have to remember to bring them back.",
+  "t": "<strong>옵션 A: 옛 커밋 체크아웃하기.</strong> <code>git checkout v0.1</code>을 실행하면 폴더가 과거로 돌아갑니다. 변경한 내용을 덮어쓰게 되면 Git이 거부하므로, 먼저 치워 두고 나중에 되돌리는 것을 기억해야 합니다."
+ },
+ "36e97dca668b": {
+  "en": "I needed this for <a href=\"https://deovandski.github.io/Sinoi-the-fisherman/history.html\">the history page</a> of my fishing game. These are its home screens in version 0.1 and version 0.4. The left one was taken from the old code, when the game had already moved on to a later version.",
+  "t": "저는 낚시 게임의 <a href=\"https://deovandski.github.io/Sinoi-the-fisherman/history.html\">역사 페이지</a>에 이것이 필요했습니다. 버전 0.1과 버전 0.4의 홈 화면입니다. 왼쪽 것은 게임이 이미 더 나중 버전으로 넘어간 뒤에 옛 코드에서 찍었습니다."
+ },
+ "4400559e3e6f": {
+  "en": "It isn’t lost. Every version is in Git, and a program that ran then can usually run again. This article shows how to photograph an old version without touching the work you have open.",
+  "t": "사라진 것이 아닙니다. 모든 버전이 Git에 있고, 그때 돌던 프로그램은 대개 지금도 돕니다. 이 글에서는 열어 둔 작업을 건드리지 않고 옛 버전을 촬영하는 방법을 소개합니다."
+ },
+ "46451147d50f": {
+  "en": "<strong>It isn’t proof.</strong> You made these pictures afterwards. On a public page, say so if it matters to the reader.",
+  "t": "<strong>증거가 아닙니다.</strong> 이 사진들은 나중에 만든 것입니다. 공개 페이지에서 독자에게 중요한 일이라면 그렇게 밝히세요."
+ },
+ "5558c8520f06": {
+  "en": "<strong>Option C: A second folder on the same repository.</strong> Git calls it a <a href=\"https://git-scm.com/docs/git-worktree\">worktree</a>. It has the files of one commit, it shares the history with your normal folder, and it doesn’t notice your open changes.",
+  "t": "<strong>옵션 C: 같은 저장소에 두 번째 폴더.</strong> Git은 이것을 <a href=\"https://git-scm.com/docs/git-worktree\">worktree</a>라고 부릅니다. 커밋 하나의 파일을 갖고, 평소 폴더와 기록을 공유하며, 열려 있는 변경은 알아채지 못합니다."
+ },
+ "6a10918e5d57": {
+  "en": "<strong>It uses a small web server.</strong> Opening the file directly would break pages that load their styles from <code>/css</code>. The server picks a free port, so it doesn’t collide with the one you have running.",
+  "t": "<strong>작은 웹 서버를 씁니다.</strong> 파일을 바로 열면 <code>/css</code>에서 스타일을 불러오는 페이지가 깨집니다. 서버는 비어 있는 포트를 고르므로 이미 돌고 있는 것과 부딪히지 않습니다."
+ },
+ "77e6de28a697": {
+  "en": "Write the commit into your list of versions, so that anybody can take the same picture again. <a href=\"../build-a-history-page-from-git/\">Building a history page from Git</a> shows such a list.",
+  "t": "버전 목록에 커밋을 적어 두면 누구나 같은 사진을 다시 찍을 수 있습니다. <a href=\"../build-a-history-page-from-git/\">Git으로 역사 페이지 만들기</a>에 그런 목록이 있습니다."
+ },
+ "78d7e884721c": {
+  "en": "Why it is built this way",
+  "t": "이렇게 만든 이유"
+ },
+ "7efcc4d5f1a4": {
+  "en": "For my game, the pictures also needed test data. A screen with an empty journal shows nothing. So each version has its own small script that makes up a saved game and opens the screens, written for the code of that day. A script written for today’s code would fail, because the names have changed since.",
+  "t": "제 게임에서는 사진에 테스트 데이터도 필요했습니다. 텅 빈 기록장 화면은 아무것도 보여 주지 않습니다. 그래서 버전마다 저장된 게임을 꾸며 내고 화면을 여는 작은 스크립트가 있고, 그날의 코드에 맞춰 썼습니다. 이름이 그 뒤로 바뀌었기 때문에, 오늘의 코드용 스크립트라면 실패할 겁니다."
+ },
+ "810de6c3c319": {
+  "en": "<strong>It can’t bring back a server.</strong> A page that gets its data from a service shows today’s data, or an error. Use sample data.",
+  "t": "<strong>서버를 되돌릴 수는 없습니다.</strong> 서비스에서 데이터를 가져오는 페이지는 오늘의 데이터나 오류를 보여 줍니다. 샘플 데이터를 쓰세요."
+ },
+ "8baed376e4dc": {
+  "en": "Save it as <code>old_shots.py</code>, and list the pages that you want in <code>PAGES</code>.",
+  "t": "이것을 <code>old_shots.py</code>라는 이름으로 저장하고, 원하는 페이지를 <code>PAGES</code>에 적으세요."
+ },
+ "8bb28b86ccf0": {
+  "en": "Both pictures show their own version. The open change is in neither of them, and it is still there afterwards. The second folder is gone.",
+  "t": "두 사진 모두 각자의 버전을 보여 줍니다. 열려 있는 변경은 어느 쪽에도 없고, 끝난 뒤에도 그대로 있습니다. 두 번째 폴더는 사라졌습니다."
+ },
+ "9053d3840308": {
+  "en": "<strong>The cleanup is in <code>finally</code>.</strong> The folder is removed even when a page is missing or Chrome fails. A forgotten worktree isn’t dangerous, but Git remembers it. <code>git worktree prune</code> clears the list.",
+  "t": "<strong>정리는 <code>finally</code> 안에 있습니다.</strong> 페이지가 없거나 Chrome이 실패해도 폴더는 지워집니다. 잊힌 worktree는 위험하지 않지만 Git은 기억합니다. <code>git worktree prune</code>이 목록을 비워 줍니다."
+ },
+ "94ced296b12e": {
+  "en": "The test site has two versions, and a change that isn’t committed yet. Run the script from inside your repository:",
+  "t": "테스트 사이트에는 버전이 두 개 있고, 아직 커밋하지 않은 변경이 하나 있습니다. 저장소 안에서 스크립트를 실행하세요."
+ },
+ "9c242208aeed": {
+  "en": "If you have years of work and nothing to show for it, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you bring the old versions back long enough for a picture.",
+  "t": "몇 년 치 작업이 있는데 보여 줄 것이 없다면, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a>가 사진 한 장 찍을 동안 옛 버전을 되살리도록 도와드립니다."
+ },
+ "a99c0d94da6e": {
+  "en": "When You Forgot to Take Screenshots: Photographing an Old Version from Git · Blog",
+  "t": "스크린샷 찍는 걸 잊었을 때: Git에서 옛 버전 촬영하기 · 블로그"
+ },
+ "ad2b1ae22019": {
+  "en": "On Windows and macOS, <code>chrome</code> usually isn’t a command. Put the full path to the program in <code>CHROME</code> instead.",
+  "t": "Windows와 macOS에서는 보통 <code>chrome</code>이 명령이 아닙니다. 대신 프로그램의 전체 경로를 <code>CHROME</code>에 넣으세요."
+ },
+ "b6940e9709f7": {
+  "en": "This is where old versions fight back. They may want an older Node, or a package that is no longer published. Try the version you need most, and give it a time limit. Only build old code that you trust, because installing packages runs other people’s scripts.",
+  "t": "옛 버전이 저항하는 곳이 여기입니다. 더 오래된 Node나, 이제는 배포되지 않는 패키지를 원할 수 있습니다. 가장 필요한 버전부터, 시간 제한을 두고 시도하세요. 패키지를 설치하면 다른 사람의 스크립트가 실행되므로, 믿을 수 있는 옛 코드만 빌드하세요."
+ },
+ "c08e1b23e4a7": {
+  "en": "Photograph the version before your change and the version after it, and put both in the pull request.",
+  "t": "변경 전 버전과 변경 후 버전을 찍어, 둘 다 풀 리퀘스트에 넣으세요."
+ },
+ "c2797718bd57": {
+  "en": "When the project needs a build",
+  "t": "프로젝트에 빌드가 필요할 때"
+ },
+ "c2aaad0e4e13": {
+  "en": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Capture-GodotScreens\">Capture-GodotScreens</a> does the same for games made with Godot, and can put a banner on each picture.",
+  "t": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Capture-GodotScreens\">Capture-GodotScreens</a>는 Godot으로 만든 게임에 같은 일을 하고, 사진마다 배너를 넣을 수 있습니다."
+ },
+ "cfc47d58742a": {
+  "en": "<strong>It stops when a page doesn’t exist.</strong> Without that check, you would get a neat picture of “File not found” and maybe publish it.",
+  "t": "<strong>페이지가 없으면 멈춥니다.</strong> 이 검사가 없으면 “File not found”의 깔끔한 사진을 얻고, 어쩌면 게시까지 할지도 모릅니다."
+ },
+ "db4ecd6848ae": {
+  "en": "Take pictures at phone size too, by adding a second window size.",
+  "t": "두 번째 창 크기를 추가해 휴대폰 크기로도 찍으세요."
+ },
+ "e0033cbdd2c8": {
+  "en": "The code is still there, so the pictures are too.",
+  "t": "코드가 아직 있으니, 사진도 아직 있습니다."
+ },
+ "e0a3379fddaa": {
+  "en": "Two phone screens side by side. The first is a plain dark menu titled Sinoi the Fisherman with buttons such as Fish test and Export save. The second has pixel art of a sunset, a logo and a man fishing from a boat",
+  "t": "나란히 놓인 휴대폰 화면 두 개. 첫 번째는 Sinoi the Fisherman이라는 제목의 단순하고 어두운 메뉴로, Fish test와 Export save 같은 버튼이 있다. 두 번째에는 노을, 로고, 배에서 낚시하는 남자의 픽셀 아트가 있다"
+ },
+ "e5d5fcda10a1": {
+  "en": "Many sites have to be built first. Add the build after the worktree is made, and photograph its output folder instead:",
+  "t": "많은 사이트는 먼저 빌드해야 합니다. worktree를 만든 뒤에 빌드를 추가하고, 대신 그 출력 폴더를 촬영하세요."
+ },
+ "e6cdf841caa7": {
+  "en": "The best time to take a screenshot is the day you finish a version. The second best is any day after that, as long as the code still runs. Do it soon, because it gets harder every year.",
+  "t": "스크린샷을 찍기에 가장 좋은 때는 버전을 끝낸 날입니다. 그다음으로 좋은 때는 코드가 아직 돌아가는 한 그 뒤의 어느 날이든 좋습니다. 해마다 어려워지니 서두르세요."
+ },
+ "e9af720d40ad": {
+  "en": "<strong>Option B: Clone the repository again.</strong> It is safe and simple. For a big project with a long history, it is also slow, and you do it for every version.",
+  "t": "<strong>옵션 B: 저장소를 다시 복제하기.</strong> 안전하고 간단합니다. 역사가 긴 큰 프로젝트에서는 느리고, 버전마다 해야 합니다."
+ },
+ "eb79bd944684": {
+  "en": "<strong>It shows today’s browser.</strong> The page may have looked slightly different in the browser of that time.",
+  "t": "<strong>오늘의 브라우저로 보여 줍니다.</strong> 당시의 브라우저에서는 페이지가 조금 다르게 보였을 수 있습니다."
+ },
+ "f17c3a299161": {
+  "en": "<strong><code>--detach</code> keeps your branches clean.</strong> The worktree looks at a commit, not at a branch, so nothing you do there can move one.",
+  "t": "<strong><code>--detach</code>가 브랜치를 깨끗하게 지킵니다.</strong> worktree는 브랜치가 아니라 커밋을 보므로, 거기서 무엇을 해도 브랜치가 움직이지 않습니다."
+ },
+ "f99322fbadde": {
+  "en": "You are writing a page about how far the project has come. You have the numbers and the dates. What you don’t have is a picture of the first version, because on the day it was finished, nobody thought of taking one.",
+  "t": "프로젝트가 얼마나 왔는지 보여 주는 페이지를 쓰고 있습니다. 숫자도 있고 날짜도 있습니다. 없는 것은 첫 버전의 사진입니다. 완성한 날에는 아무도 찍을 생각을 못 했으니까요."
+ },
+ "fb3b8884f2fd": {
+  "en": "This version photographs a website, because most readers have one. It needs Python, Git and Chrome or Chromium, and nothing to install.",
+  "t": "이 버전은 웹사이트를 촬영합니다. 독자 대부분이 하나쯤 갖고 있으니까요. Python, Git, 그리고 Chrome이나 Chromium이 필요하고, 설치할 것은 없습니다."
+ }
+}

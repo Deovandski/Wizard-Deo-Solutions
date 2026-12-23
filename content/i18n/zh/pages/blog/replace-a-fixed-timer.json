@@ -1,0 +1,170 @@
+{
+ "03e5b8a67264": {
+  "en": "<strong>It isn’t exact to the millisecond.</strong> The same documentation says that the timer follows the system clock, which moves in steps of about 15 milliseconds on older versions of Windows. For sound or fast games, you need another kind of timer.",
+  "t": "<strong>它不会精确到毫秒。</strong>同一份文档说，定时器跟随系统时钟，而在较旧的 Windows 版本上，系统时钟以大约 15 毫秒为一步。对声音或快节奏的游戏，你需要另一种定时器。"
+ },
+ "08bc54d54441": {
+  "en": "One such app is hard to notice. A laptop runs many programs at once, and a processor saves the most power when it is left alone for a while. This article shows how to replace the fixed timer with one that knows when the next change is due.",
+  "t": "这样的应用只有一个时，很难察觉。但笔记本同时运行着许多程序，而处理器在能安静一会儿的时候最省电。本文介绍如何把固定定时器换成一个知道下一次变化何时到来的定时器。"
+ },
+ "103694fee7d0": {
+  "en": "Your app shows the time in a corner of the screen. It has nothing else to do. Still, it wakes up twenty times a second, all day long, looks at the clock, finds that it is still 9:41, and goes back to sleep.",
+  "t": "你的应用在屏幕一角显示时间。它没有别的事可做。可它仍然整天每秒醒来二十次，看一眼时钟，发现还是 9:41，又接着睡。"
+ },
+ "172a30957c00": {
+  "en": "when the clock or the time zone was changed.",
+  "t": "时钟或时区被更改时。"
+ },
+ "27a6db8fbb39": {
+  "en": "<strong>Option B: A slower timer.</strong> Check once a second. This is twenty times better, and it brings a new problem: the minute now changes up to a second late.",
+  "t": "<strong>方案 B：更慢的定时器。</strong>每秒检查一次。这好了二十倍，但带来了一个新问题：分钟的变化现在最多会晚一秒。"
+ },
+ "30ebf30e78bf": {
+  "en": "Option C fits anything that knows its own future: clocks, slow animations, reminders, retries and data that expires.",
+  "t": "方案 C 适合任何知道自己未来的东西：时钟、慢速动画、提醒、重试，以及会过期的数据。"
+ },
+ "36258ac853d0": {
+  "en": "The examples need the .NET 10 SDK. Each one is a single file that you start with <code>dotnet run</code>.",
+  "t": "这些例子需要 .NET 10 SDK。每个都是单个文件，用 <code>dotnet run</code> 启动。"
+ },
+ "365531f187f3": {
+  "en": "The last line is worth a thought. One part that wants every second sets the pace for the whole app. If the seconds on your clock aren’t important, leaving them out saves 59 of 60 wake-ups.",
+  "t": "最后一行值得想一想。只要有一个部分要求每秒更新，它就决定了整个应用的节奏。如果时钟上的秒数不重要，去掉它能省下 60 次唤醒中的 59 次。"
+ },
+ "39c73b0c216f": {
+  "en": "<strong>Option A: A fast timer.</strong> Check every 50 milliseconds and act when something changed. It is the easiest code to write, and it can’t miss anything. For a game that draws a new picture every time, it is right.",
+  "t": "<strong>方案 A：快速定时器。</strong>每 50 毫秒检查一次，有变化就行动。这是最容易写的代码，而且不会漏掉任何东西。对每次都要画新画面的游戏来说，它是对的。"
+ },
+ "4ef0c31ff35d": {
+  "en": "“Check often” feels safe, and that is why it is everywhere. “When is this next due?” is a better question, because it makes you say what your app is waiting for. Once you know that, most of the work disappears.",
+  "t": "“勤检查”让人觉得安全，所以到处都是它。“下一次什么时候到？”是更好的问题，因为它让你说出应用在等什么。一旦知道了这一点，大部分工作就消失了。"
+ },
+ "4fe3cd30ff8c": {
+  "en": "That app adds one more idea. Time only counts while its clock runs, so an animation that was paused continues where it stopped, and doesn’t jump ahead.",
+  "t": "那个应用还多了一个思路。只有时钟在走时，时间才算数，所以暂停过的动画会从停下的地方继续，而不会往前跳。"
+ },
+ "5618ce2d707b": {
+  "en": "Write the number of wake-ups to <a href=\"../log-performance-once-a-minute/\">a performance log</a> and look at it after a week.",
+  "t": "把唤醒次数写进<a href=\"../log-performance-once-a-minute/\">性能日志</a>，一周后看一看。"
+ },
+ "673fbee2f90d": {
+  "en": "Step 4: Wake it when the world changes",
+  "t": "第 4 步：世界变化时把它唤醒"
+ },
+ "686d2d13163c": {
+  "en": "If you have software that is busy doing nothing, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you find out what it is waiting for.",
+  "t": "如果你的软件正忙着什么也不做，<a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> 可以帮你弄清它在等什么。"
+ },
+ "688962f3e951": {
+  "en": "Use .NET’s <code>TimeProvider</code> instead of <code>DateTimeOffset.Now</code>, so that your tests can move the clock. <a href=\"../test-a-device-app-without-the-device/\">Test a device app without the device</a> shows how.",
+  "t": "用 .NET 的 <code>TimeProvider</code> 代替 <code>DateTimeOffset.Now</code>，这样你的测试就能拨动时钟。<a href=\"../test-a-device-app-without-the-device/\">没有设备也能测试设备应用</a>介绍了做法。"
+ },
+ "6cfd56b6655b": {
+  "en": "Save this as <code>due.cs</code>. The work is a function that returns how long to wait. <code>null</code> means that nothing will change until somebody calls <code>Wake()</code>.",
+  "t": "把它保存为 <code>due.cs</code>。工作是一个返回等待时长的函数。<code>null</code> 表示在有人调用 <code>Wake()</code> 之前，什么都不会变。"
+ },
+ "6d3ce1ef0550": {
+  "en": "<strong>Waking up a moment too early.</strong> If the timer fires at 9:41:59.99, the app shows 9:41 again. The extra 20 milliseconds in <code>NextMinute</code> push it safely over the line.",
+  "t": "<strong>醒得早了一点点。</strong>如果定时器在 9:41:59.99 触发，应用会再次显示 9:41。<code>NextMinute</code> 里多加的 20 毫秒能把它稳稳推过界线。"
+ },
+ "746147a18cba": {
+  "en": "Step 2: Let the work say when it is next needed",
+  "t": "第 2 步：让工作自己说出下一次什么时候需要它"
+ },
+ "7bae1c912f36": {
+  "en": "The app’s own log on my Framework Laptop 16 shows the same idea at work. With falling snow at 8 steps a second, its clock woke up 480 times a minute, which is exactly 8 a second. With the lid closed and the LEDs off, it didn’t wake up at all.",
+  "t": "应用在我的 Framework Laptop 16 上自己的日志，也显示出同样的思路。雪花以每秒 8 步落下时，它的时钟每分钟醒来 480 次，正好每秒 8 次。合上盖子、关闭 LED 时，它一次也没有醒。"
+ },
+ "7bd4fcc3c47e": {
+  "en": "An app rarely shows only one thing. Give each part its own answer, and sleep until the earliest of them. This program jumps through one hour without waiting for it, so you can check the plan before you build it. Save it as <code>simulate.cs</code>:",
+  "t": "应用很少只显示一样东西。给每个部分自己的答案，然后睡到其中最早的那个。这个程序不用等待就能跳着走完一小时，所以你可以在动手之前先检查计划。把它保存为 <code>simulate.cs</code>："
+ },
+ "7f1b4abdb553": {
+  "en": "Ask when the next change is due, and sleep until then.",
+  "t": "问清楚下一次变化什么时候到，然后一直睡到那时。"
+ },
+ "8169aaab83a7": {
+  "en": "Three useful wake-ups, and 2,398 that found nothing to do.",
+  "t": "三次有用的唤醒，以及 2,398 次无事可做。"
+ },
+ "8923ae33ceb7": {
+  "en": "Step 3: Combine several things",
+  "t": "第 3 步：把几件事合在一起"
+ },
+ "8ccade719391": {
+  "en": "When an Idle App Never Rests: Building a Clock That Waits · Blog",
+  "t": "当闲置的应用从不休息时：制作会等待的时钟 · 博客"
+ },
+ "8f922abbf227": {
+  "en": "<strong>It doesn’t help when you really poll.</strong> If you wait for a file, a device or a message, use the event that the system offers for it. Only ask again and again when there is none.",
+  "t": "<strong>如果你真的在轮询，它帮不上忙。</strong>如果你在等待文件、设备或消息，请使用系统为此提供的事件。只有在没有事件时，才一遍又一遍地去问。"
+ },
+ "95ed3c3f7465": {
+  "en": "when the window becomes visible again;",
+  "t": "窗口重新可见时；"
+ },
+ "ad39052b9a7d": {
+  "en": "<a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager\">Deo’s LED Matrix Manager</a>, a tray app that Claude wrote under my architecture, made this change in <a href=\"../push-ai-written-code-to-be-fast/\">its performance pass</a>. It also changed the worker that talks to each LED panel. It used to wake up every second to look for work, and now it sleeps until something is sent, or until the next sign of life that the panel needs. In a comparison with simulated panels, showing a clock went from 6,479 thread wake-ups a minute to 29.",
+  "t": "<a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager\">Deo’s LED Matrix Manager</a> 是 Claude 按照我的架构编写的托盘应用，它在<a href=\"../push-ai-written-code-to-be-fast/\">性能优化</a>中做了这个改动。它也改了与每块 LED 面板通信的 worker。以前它每秒醒来找活干，现在它一直睡到有东西要发送，或者到了面板需要的下一次“我还活着”的信号。在使用模拟面板的对比中，显示时钟时线程唤醒次数从每分钟 6,479 次降到 29 次。"
+ },
+ "add5d030d9d4": {
+  "en": "Search your code for repeating timers, and add a comment to each one that stays, with the reason.",
+  "t": "在你的代码里搜索重复的定时器，给每个留下来的加一条注释，写明理由。"
+ },
+ "b17872117d20": {
+  "en": "when the computer comes back from sleep;",
+  "t": "电脑从睡眠中恢复时；"
+ },
+ "b52048e37aad": {
+  "en": "A fixed timer hides a mistake that this version doesn’t forgive: if something changes and nobody calls <code>Wake()</code>, the screen stays old. Call it in these places:",
+  "t": "固定定时器会掩盖一个错误，而这个版本不会原谅它：如果有东西变了，却没有人调用 <code>Wake()</code>，屏幕就会停留在旧内容。请在这些地方调用它："
+ },
+ "b61ed2cbeeaf": {
+  "en": "<strong>Option C: Sleep until it is due.</strong> Every time the app wakes up, it does its work, works out when the next change comes, and sets the timer for that moment. If nothing will change, it doesn’t set one.",
+  "t": "<strong>方案 C：一直睡到该醒的时候。</strong>应用每次醒来就做它的工作，算出下一次变化何时到来，并把定时器设到那一刻。如果什么都不会变，就不设。"
+ },
+ "b934de4c1b85": {
+  "en": "<strong>A wait of zero.</strong> A wrong calculation can ask for zero milliseconds, again and again, and use a whole processor core. <code>Shortest</code> puts a floor under it.",
+  "t": "<strong>等待时间为零。</strong>错误的计算可能一次又一次要求零毫秒，占满整个处理器核心。<code>Shortest</code> 给它设了一个下限。"
+ },
+ "bdd5f532c568": {
+  "en": "There is one gain that you get for free. Microsoft’s documentation <a href=\"https://learn.microsoft.com/dotnet/api/system.threading.timer\">warns</a> that a repeating timer can call your code twice at the same time when the work takes longer than the interval. A timer that is set again after the work can’t get ahead of itself.",
+  "t": "还有一个免费的好处。Microsoft 的文档<a href=\"https://learn.microsoft.com/dotnet/api/system.threading.timer\">警告说</a>，当工作耗时超过间隔时，重复的定时器可能会同时两次调用你的代码。在工作之后才重新设定的定时器，不会跑到自己前面去。"
+ },
+ "c0b5438d23d1": {
+  "en": "This is the usual version, with a counter added. Save it as <code>fixed.cs</code>:",
+  "t": "这是常见的版本，加了一个计数器。把它保存为 <code>fixed.cs</code>："
+ },
+ "c1761aae1048": {
+  "en": "<strong>Skipping when busy.</strong> With a fixed timer, it is common to skip a turn if the last one is still running. Here a skipped turn is the last turn. <code>Run()</code> waits for the lock instead.",
+  "t": "<strong>忙的时候跳过。</strong>使用固定定时器时，如果上一次还在运行，通常会跳过这一次。在这里，跳过的那次就是最后一次。<code>Run()</code> 会改为等待锁。"
+ },
+ "cb59a90669cb": {
+  "en": "<strong>An error that stops the clock.</strong> A fixed timer simply comes back. This one is only set again at the end of the work, so an error would silence it for good. The <code>catch</code> keeps a next attempt.",
+  "t": "<strong>让时钟停下的错误。</strong>固定定时器总会再来。而这个只在工作结束时才重新设定，所以一个错误就会让它永远沉默。<code>catch</code> 保住了下一次尝试。"
+ },
+ "d5b4111b1c19": {
+  "en": "<strong>It wasn’t measured on a battery.</strong> The programs in this article ran on Linux, and they count wake-ups. The laptop’s log counts them too, and it was only added after the change. How much time a laptop gains depends on everything else that runs on it.",
+  "t": "<strong>没有在电池上测量过。</strong>本文的程序在 Linux 上运行，数的是唤醒次数。笔记本的日志也数唤醒次数，而且是在改动之后才加的。笔记本能多用多少时间，取决于上面运行的其他一切。"
+ },
+ "d9b6118b9296": {
+  "en": "The picture is the same, and the minute changes at the same moment. The app was awake three times.",
+  "t": "画面一样，分钟也在同一时刻变化。应用只醒了三次。"
+ },
+ "de001ce88c28": {
+  "en": "after a setting or the content changed;",
+  "t": "设置或内容改变之后；"
+ },
+ "ecccd423741c": {
+  "en": "This list is short, and it is the real work of the change. Ask your AI assistant for it: “List every event that can change what we show, and where we wake the clock for it.”",
+  "t": "这份清单很短，却是这次改动真正的工作。向你的 AI 助手要这份清单：“列出每一个可能改变我们所显示内容的事件，以及我们在哪里为它唤醒时钟。”"
+ },
+ "fa24ba7c402c": {
+  "en": "Step 1: Count what you have",
+  "t": "第 1 步：数一数你现在有多少次"
+ },
+ "fbf9b15fb424": {
+  "en": "Four traps",
+  "t": "四个陷阱"
+ }
+}

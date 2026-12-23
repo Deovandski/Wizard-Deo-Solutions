@@ -9,6 +9,7 @@
  * Props:
  *   items  [{ href, title, text, image?, count? }]: image is an imported picture (decorative, because the title says what
  *          it is); count is how many things are behind the link.
+ *   wide   for longer lines: smaller titles, and one card per row on a narrow container, instead of two by two.
  *   class  extra class.
  *
  * Columns by width, no script. Cards with a picture are wide, and on a narrow container the picture moves beside the
@@ -21,10 +22,10 @@ import type { ImageMetadata } from 'astro';
 import { Image } from 'astro:assets';
 
 interface Item { href: string; title: string; text: string; image?: ImageMetadata; count?: number }
-interface Props { items: Item[]; class?: string }
-const { items, class: className } = Astro.props;
+interface Props { items: Item[]; wide?: boolean; class?: string }
+const { items, wide = false, class: className } = Astro.props;
 ---
-<ul class:list={['lcards', { 'lcards--pics': items.some((i) => i.image) }, className]}>
+<ul class:list={['lcards', { 'lcards--pics': items.some((i) => i.image), 'lcards--wide': wide }, className]}>
   {items.map((i) => (
     <li><a href={i.href}>
       {i.image && <Image src={i.image} alt="" widths={[360, 720, 1000]} sizes="(max-width: 760px) 88vw, 380px" quality={80} />}
@@ -49,6 +50,7 @@ const { items, class: className } = Astro.props;
   i { grid-area: i; align-self: start; min-width: 1.2em; padding: 3px 9px; border-radius: 999px; background: var(--_a); color: var(--_on); font-style: normal; font-weight: 700; font-size: calc(15px * var(--_s)); line-height: 1.4; text-align: center; }
   a:hover i { background: var(--_on); color: var(--_a); }
   span { grid-area: s; }
+  .lcards--wide b { font-size: calc(clamp(20px, 4cqi, 24px) * var(--_s)); }
   .lcards--pics a { grid-template: "p p" auto "b i" auto "s s" 1fr / minmax(0, 1fr) auto; gap: 2px 10px; padding: 0 0 14px; }
   .lcards--pics :is(b, span) { padding: 0 16px; }
   .lcards--pics i { margin-inline-end: 16px; }
@@ -56,6 +58,7 @@ const { items, class: className } = Astro.props;
   @container (max-width: 540px) {
     /* Two by two; one by one once large text wouldn't leave room for a word. */
     .lcards:not(.lcards--pics) { grid-template-columns: repeat(auto-fit, minmax(min(100%, max(40%, 125px * var(--_s))), 1fr)); gap: 14px; }
+    .lcards--wide:not(.lcards--pics) { grid-template-columns: minmax(0, 1fr); }
     .lcards:not(.lcards--pics) a { gap: 6px; padding: 12px 12px 14px; }
     .lcards:not(.lcards--pics) b { font-size: calc(18px * var(--_s)); }
     .lcards:not(.lcards--pics) i { padding: 2px 7px; font-size: calc(13px * var(--_s)); }

@@ -49,12 +49,10 @@ export const COMPANY = {
 };
 
 /** The header menu (NavMenu in Base.astro): a row of links on wide screens, a drop-down on phones. Add a page by adding
- *  a file under src/pages/ and, if it belongs in the menu, a line here. An empty list shows no menu at all. */
+ *  a file under src/pages/ and, if it belongs in the menu, a line here. An empty list shows no menu at all.
+ *  Only Login is left in it (Deovandski, 2026-12-23): Privacy is in the footer, Blog is a chip on the home page, and Tech
+ *  Specs and GitHub are cards in that Blog part. */
 export const NAV: { href: string; label: string }[] = [
-  { href: url('blog/'), label: 'Blog' },
-  { href: url('tech-specs/'), label: 'Tech Specs' },
-  { href: url('privacy/'), label: 'Privacy' },
-  { href: REPO_URL, label: 'GitHub' },
   { href: COMPANY.login, label: 'Login' },
 ];
 

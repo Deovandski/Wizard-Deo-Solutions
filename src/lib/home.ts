@@ -1,5 +1,6 @@
-// The words of the home page (src/pages/index.astro). They are Deovandski's, from the Squarespace site (FOUNDER_STORY says
-// where it comes from): change them only when he asks.
+// The words of the home page (src/pages/index.astro). They are Deovandski's, from the Squarespace site (PHILOSOPHY and
+// FOUNDER_STORY say what changed): change them only when he asks.
+import { url } from './site';
 
 export const HEADLINE = 'Vibeslop fixer! From F&O to PHP and React.js, Deo is here to make it happen!🧙';
 
@@ -7,36 +8,38 @@ export const HEADLINE = 'Vibeslop fixer! From F&O to PHP and React.js, Deo is he
 export const RATE = 109;
 export const RATE_STEP = 0.5;
 
-/** Our philosophy: one collapsible point each, paragraphs as HTML. */
+/** Our philosophy: one collapsible point each, paragraphs as HTML. Claude made the Squarespace texts punchier, and
+ *  Deovandski picked all of them on 2026-12-23. */
 export const PHILOSOPHY: { title: string; paragraphs: string[] }[] = [
   {
     title: 'Async Availability',
     paragraphs: [
-      'Our business provides ad hoc support across many technology stacks, with a focus on x++, React.js, C# &amp; PHP.',
-      'We are your go-to contact for complex issues your in-house devs can’t solve, or for lower-priority items you don’t need on a tight deadline.',
-      'If you need 24/7 F&amp;O support or don’t have in-house personnel to support the system, consider companies like Stoneridge Software. They were the CEO’s stepping stone to becoming an F&amp;O-certified technical architect.',
+      'Got an issue your in-house devs can’t crack? Or a task that keeps sliding down the list? Send it our way. We do ad hoc support across many tech stacks, mostly X++, React.js, C# and PHP.',
+      'Need 24/7 F&amp;O support, or have nobody in-house to run the system? Consider a company like Stoneridge Software. It was our CEO’s stepping stone to becoming an F&amp;O-certified technical architect.',
     ],
   },
   {
     title: 'AI is a tool, not the solution',
     paragraphs: [
-      "AI, like the internet itself, is a tool. We will use it to increase efficiency and cut costs, but we won't push it on everything without a second thought just because it’s the new hot thing everyone talks about.",
-      'That is why we also specialize in fixing vibe slop! We know how to get the most out of AI tooling!',
-      'Claude Code is our favorite tool to assist with coding.',
+      'AI is a tool, just like the internet. We use it where it saves time and money, not because it’s the hot new thing.',
+      'Stuck with vibe slop? We specialize in fixing it, because we know how to get the most out of AI tooling!',
+      'Claude Code is our favorite coding sidekick.',
+      // Deovandski asked for this line on 2026-12-23. The page it links to explains the site's architecture.
+      `The architecture of this very website is a perfect example of using the best tools for the job. <a href="${url('tech-specs/')}">See in depth how we roll!</a>`,
     ],
   },
   {
     title: 'Long term friends and partners',
     paragraphs: [
-      'We’re here long-term, and we want to connect and help each other grow! It brings us satisfaction to collaborate and have a partner happy to see the fruits of our labor!',
+      'We’re in it for the long run. We help each other grow, and nothing beats a partner who’s happy with what we built together!',
     ],
   },
   {
     title: 'Straight to the point!',
     paragraphs: [
-      'Software should make life easier. We like money, but we’ll still tell you when a requirement is unfeasible, creates <strong>massive technical debt</strong>, or wastes development budget.',
-      'If something threatens the long‑term health of your architecture, we’ll help you assess the fit, explore alternatives, and bring in additional wizards to evaluate third‑party tools that reduce custom code and maintenance.',
-      'Our goal is simple: deliver the strongest solution using your business needs, technical realities, and the best tools available.',
+      'Software should make life easier. We like money, but we’ll still tell you when a requirement is unfeasible, creates <strong>massive technical debt</strong>, or burns your budget.',
+      'If something threatens your architecture’s long-term health, we’ll find alternatives and summon more wizards to evaluate third-party tools. Less custom code, less maintenance.',
+      'The goal: the strongest solution for your business needs, your technical realities, and the best tools available.',
     ],
   },
 ];
@@ -50,3 +53,9 @@ export const FOUNDER_STORY: string[] = [
   'I’ve spent my career in software development, architecture and consulting, across retail, manufacturing, supply chain, agriculture and ERP systems. I built large-scale retail solutions at Scheels and partnered with agriculture clients at Stoneridge Software. Then I launched Wizard Deo Solutions, to keep learning from organizations across many industries. I also joined 701x to shake up the beef cattle industry: they use cutting-edge technology, in both software and hardware, to advance humanity.',
   'Today I’m a Senior Software Engineer and Dynamics 365 F&amp;O Architect, fully bilingual in English and Portuguese. Outside of technology, I’m the author of the <span translate="no">#HusbandOutWorld</span> light novels, a game maker, mentor, world traveler and cat dad.',
 ];
+
+/** The taglines of the cards under the line in the Blog part (2026-12-23). Tech Specs is in Deovandski's words. The
+ *  Stoneridge one is his, with the grammar fixed and made punchier at his ask. The GitHub one is Claude's. */
+export const TECH_SPECS_LINE = 'Explore the technical architecture of this very website!';
+export const GITHUB_LINE = 'Look under the hood! All the code behind this website is open source.';
+export const STONERIDGE_LINE = 'Where Deo was summoned into the F&O world, and went from “What’s X++?” to certified architect in 3 years and 9 months!';

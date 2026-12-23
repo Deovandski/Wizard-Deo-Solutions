@@ -38,9 +38,9 @@ export const COMPANY = {
   stoneridgeBlogs: 'https://stoneridgesoftware.com/author/deovandskis/',
   linkedin: 'https://www.linkedin.com/in/deovandski',
   blog: 'https://deovandski.com/',
-  /** The contact form stays on Squarespace: this opens it on the current site. When wizarddeosolutions.com moves to
-   *  this site, the form needs an address of its own on Squarespace, and this line has to change with it. */
-  contactForm: 'https://www.wizarddeosolutions.com/#block-8510f64e2f90849cf2ba',
+  /** The contact form stays on Squarespace, at that site's built-in address, so it keeps working after
+   *  wizarddeosolutions.com moves to this site. The part after # is the form's place on that page. */
+  contactForm: 'https://mandolin-piano-p4fd.squarespace.com/#block-8510f64e2f90849cf2ba',
 };
 
 /** The header menu (NavMenu in Base.astro): a row of links on wide screens, a drop-down on phones. Add a page by adding

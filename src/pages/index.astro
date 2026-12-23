@@ -8,6 +8,8 @@ import Base from '../layouts/Base.astro';
 import LinkedInSections from '../components/LinkedInSections.astro';
 import CircuitMap from '../components/reusable/CircuitMap.astro';
 import CircuitSky from '../components/reusable/CircuitSky.astro';
+import CredentialList from '../components/reusable/CredentialList.astro';
+import { CERTIFICATIONS } from '../lib/certifications';
 import FastTab from '../components/reusable/FastTab.astro';
 import HourCost from '../components/reusable/HourCost.astro';
 import LinkCards from '../components/reusable/LinkCards.astro';
@@ -84,8 +86,10 @@ const nodes = [
       {FOUNDER_STORY.map((html) => <p set:html={html} />)}
       <div class="links">
         <a class="btn" href={COMPANY.linkedin} translate="no">LinkedIn</a>
-        <a class="btn" href={COMPANY.blog}>Blog</a>
+        <a class="btn" href={COMPANY.blog}>Personal Website</a>
       </div>
+      <h3 id="certifications">Certifications</h3>
+      <CredentialList items={CERTIFICATIONS} />
     </section>
 
     <section id="blog">
@@ -141,6 +145,9 @@ const nodes = [
   .name { font: 700 calc(clamp(20px, 4.4cqi, 32px) * var(--scale))/1.12 var(--display); color: var(--ink-soft); }
   .photos { display: grid; grid-template-columns: repeat(2, minmax(0, 340px)); gap: 14px; margin: 16px 0; }
   .photos img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: 14px; }
+  #certifications { margin: 30px 0 10px; font-size: calc(clamp(20px, 4.4cqi, 30px) * var(--scale)); }
+  #ceo { --cred-line: #ffffff80; --cred-muted: var(--ink-soft); --cred-accent: var(--accent); --cred-font: var(--display); }
+  #ceo :global(.credentials) { max-width: 694px; } /* as wide as the two photos */
   .links { display: grid; grid-template-columns: repeat(2, minmax(0, 340px)); gap: 14px; margin-top: 18px; } /* the photos' two columns, so each button sits centered under one */
   .btn { padding: 15px 26px; }
   .btn:hover { background: #fff; }

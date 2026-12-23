@@ -1,5 +1,6 @@
 // The words of the home page (src/pages/index.astro). They are Deovandski's, from the Squarespace site (FOUNDER_STORY says
 // where it comes from): change them only when he asks.
+import { url } from './site';
 
 export const HEADLINE = 'Vibeslop fixer! From F&O to PHP and React.js, Deo is here to make it happen!🧙';
 
@@ -23,6 +24,8 @@ export const PHILOSOPHY: { title: string; paragraphs: string[] }[] = [
       "AI, like the internet itself, is a tool. We will use it to increase efficiency and cut costs, but we won't push it on everything without a second thought just because it’s the new hot thing everyone talks about.",
       'That is why we also specialize in fixing vibe slop! We know how to get the most out of AI tooling!',
       'Claude Code is our favorite tool to assist with coding.',
+      // Deovandski asked for this line on 2026-12-23. The page it links to explains the site's architecture.
+      `The architecture of this very website is a perfect example of using the best tools for the job. <a href="${url('tech-specs/')}">See in depth how we roll!</a>`,
     ],
   },
   {

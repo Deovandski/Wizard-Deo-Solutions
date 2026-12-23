@@ -2,6 +2,7 @@
 // FOUNDER_STORY say what changed): change them only when he asks.
 import { url } from './site';
 
+/** WizardDeoCard, the card for Deovandski's other sites, has the same words: change both (a component that other repos copy can't import this). */
 export const HEADLINE = 'Vibeslop fixer! From F&O to PHP and React.js, Deo is here to make it happen!🧙';
 
 /** Dollars an hour, and the smallest amount of time billed. */

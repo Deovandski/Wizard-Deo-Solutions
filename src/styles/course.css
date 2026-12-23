@@ -36,9 +36,8 @@ html[dir="rtl"] .lessons label { margin: -9px -10px 0 0; }
 /* On Arabic pages, a numbered list still in English has its numbers on the left: leave room on both sides (blog.css does it for bullets). */
 html[dir="rtl"] .course ol { padding-inline: 28px; }
 
-/* Cards (LinkCards): before a lesson's quiz, and at the end of the course page with the skill (CalloutCard). */
+/* Cards (LinkCards): before a lesson's quiz, and at the end of the course page. */
 .course .lesson-card { --lcards-accent: var(--accent); --lcards-on-accent: var(--night); --lcards-bg: #101c29; --lcards-font: var(--display); --lcards-scale: var(--scale); max-width: 44rem; margin: 32px 0 0; padding: 0; }
-.course .skill-card { --callout-surface: #0a0e1e; --callout-font: var(--display); --callout-scale: var(--scale); --callout-muted: var(--ink-soft); margin: 20px -3px 0; }
 
 .read-next { margin: 44px 0 0; padding: 4px 22px 12px; border: 1px solid var(--rule); border-radius: 12px; }
 .course .read-next h2 { margin: 14px 0 8px; font-size: calc(20px * var(--scale)); }

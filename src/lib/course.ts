@@ -21,15 +21,6 @@ export const CARDS = {
 } as const;
 export const CARD_IDS = Object.keys(CARDS) as [keyof typeof CARDS, ...(keyof typeof CARDS)[]];
 
-/** The course page's last card. The words, and the card itself, are from the Contact page of deovandski.com. */
-export const SKILL_CARD = {
-  kicker: '🧙 For builders',
-  title: 'Want to build a website like this? Buy my skill!',
-  text: 'The playbook behind this site, packaged as a skill for Claude, on the Agensi marketplace.',
-  href: 'https://www.agensi.io/users/deovandski',
-  action: 'Get it on Agensi',
-};
-
 /** The three levels, in order. */
 export const LEVELS = {
   '101': { name: 'Say it clearly', about: 'For anyone who uses a chat window.' },

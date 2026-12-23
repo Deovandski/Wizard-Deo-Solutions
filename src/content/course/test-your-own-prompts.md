@@ -16,6 +16,28 @@ This is the biggest lesson from the studies on tone. When [Wharton](https://gail
 
 They asked every question 25 times in each version. You don't need that many to start, but you need more than one.
 
+## A real example
+
+I have a website that [rewrites your text in the voice of a character](https://deovandski.github.io/HusbandOutWorld-SoundAlike/) from my books. In the first rounds, I pasted a text and read the answers. Some got better and some got worse, and I couldn't say how much.
+
+So it got a [test page](https://deovandski.github.io/HusbandOutWorld-SoundAlike/smoke-test/). The same 12 texts go through all 15 characters, and each of the 180 answers gets a light. Green is fine, yellow needs a look, and red is a real problem, such as a lost name or a "no" that turned into a "yes". These are five runs in a row:
+
+| Main change before the run | Green | Yellow | Red |
+|---|---|---|---|
+| First full run, with a small model | 27 | 148 | 5 |
+| A fix for copied wording and a lost name | 28 | 148 | 4 |
+| A bigger model, and parts that fail are left out | 65 | 59 | 56 |
+| Whole paragraphs at once, and more example lines | 91 | 77 | 12 |
+| The prompt says which names to keep | 138 | 39 | 3 |
+
+You can't see any of this by reading a few answers:
+
+- **The second row is a fix that did almost nothing.** It sounded good, but one more green light is luck.
+- **The bigger model needed another setup.** The old one cut the text into small pieces, because the small model needed that. When a piece failed, the names in it were gone too.
+- **The test can be wrong.** Some red lights were good answers that a check had misread. Those checks were fixed along the way, so part of the gain in the last two rows is a fairer test. More than one thing changed each time, too, so the table can't say how much each change did.
+
+Later, the prompt got new example lines, and they came from good answers in this same test. The AI started to copy them when it saw the same texts again. Now those lines are left out during a test. **Never test a prompt with something that is already in it.**
+
 ## An example you can run
 
 This is the scream test, so that you don't have to believe the first lesson:
@@ -50,7 +72,7 @@ If the two are close, keep the shorter prompt. It's cheaper, and it's easier to 
 
 Your result is true for your task, on this model, this month. When the model changes, run it again. Keep the task, the two prompts and the counts in a file, and that takes a few minutes.
 
-I haven't run this one on my own work yet. When I do, the numbers will go here.
+I haven't run the scream test on my own work yet. When I do, the numbers will go here.
 
 ## Try it
 

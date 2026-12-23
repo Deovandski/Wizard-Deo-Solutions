@@ -24,7 +24,7 @@ The minigames on this website started with one long message that I dictated. It 
 
 It isn't good English. It does say what to hand back, how far to go and who decides. About ten minutes later I had two games that I could play, and both are [on this website](../../bugs-vs-wizard/) now.
 
-After that, my messages were short. About one in seven of my messages starts with "Also". That works when the big picture is already there.
+After that, my messages were short. That is the usual pattern. In the 476 messages that were counted for this course, half have 17 words or fewer, and about one in seven has more than 60. About one in twelve starts with "Also". Short works when the big picture is already there.
 
 ## How to do it
 

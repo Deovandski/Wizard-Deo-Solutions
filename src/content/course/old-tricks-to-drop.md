@@ -24,7 +24,7 @@ They don't all agree with the companies. [Anthropic's guide](https://platform.cl
 
 ## A real example
 
-For this course, 95 of my own messages were counted, from the days when this website was built. I didn't say "please" in any of them, and I didn't write "you are an expert" or "step by step" either. The website got built anyway.
+For this course, 476 of my own messages were counted, from 17 chats and 9 projects between October and December 2026. The only "please" in them came from error messages that I had pasted. I never wrote "you are an expert" or "step by step". A Windows app, this website and a few other things got built anyway.
 
 That proves nothing about your work. It only shows that you can leave all of them out and still get somewhere.
 

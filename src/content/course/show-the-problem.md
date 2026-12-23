@@ -16,15 +16,19 @@ This is again advice from a company about its own tool. [Claude Code's guide](ht
 
 No study turned up that measures how much this helps.
 
-## A real example
+## Real examples
 
-An early version of this website's homepage had a problem with the cat in the middle. I sent a screenshot from my phone with this:
+**A screenshot and a place.** An early version of this website's homepage had a problem with the cat in the middle. I sent a screenshot from my phone with this:
 
 > On mobile, the logo in the center is taking up too much space. Also it is not actually centered on desktop either.
 
 There are two problems there, and each one has a place: too big on mobile, not centered on desktop. [The fix](https://github.com/Deovandski/Wizard-Deo-Solutions/pull/8) took one round. The circle had filled the whole width of the map on phones, and it went down to 58%. On desktop, the headline above the logo had been pushing it down.
 
 Look at that last part. I hadn't mentioned the headline, because I didn't know that it was the cause. The AI could find it because I said where to look.
+
+**The error, even when you blame the wrong thing.** One of my tools runs an AI inside the browser. One evening its test page stopped working, a few hours after two updates. I told the AI that its changes had broken the page, and I pasted the message that the page showed. It said that the browser had no WebGPU, which is how a website uses the graphics card.
+
+I was wrong about the updates. Neither of them had touched that part. The browser itself had switched WebGPU off, and closing and opening it again fixed the page. If I had only sent the blame, the AI would have searched for a mistake in code that was fine.
 
 ## How to do it
 

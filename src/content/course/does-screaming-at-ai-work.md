@@ -31,6 +31,8 @@ I was proving to Google that I own this website's domain, and it kept failing. I
 
 I do swear, but that message came after the fix. What found the mistake was the pasted text. No amount of capital letters would have put the missing letter back.
 
+For this course, 476 of my messages to Claude were counted. There was no shouting in capitals, no threat and no insult in them. There were five swear words, and none of them was aimed at the AI. That isn't proof that being calm works better. It only means that you won't find a screaming success story here.
+
 ## How to do it
 
 1. Notice that you are angry. It usually means that the AI is missing something you know.

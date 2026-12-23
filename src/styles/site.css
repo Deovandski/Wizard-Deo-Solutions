@@ -26,7 +26,8 @@
   --radius: 18px;
   --scale: 1;
   --sans: "Nunito Sans", "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
-  --display: "Sansita", "Nunito Sans", "Segoe UI", system-ui, sans-serif; /* headings and the name in the header */
+  --brand-font: "Sansita", "Nunito Sans", "Segoe UI", system-ui, sans-serif; /* the name in the header, in every language: it stays in English */
+  --display: var(--brand-font); /* headings; some languages change it (Translations, below) */
   /* The photo viewer (src/components/reusable/PhotoViewer.astro) follows the site's colours. */
   --photo-viewer-accent: var(--accent);
   --photo-viewer-bg: var(--paper);
@@ -59,7 +60,7 @@ code { font-size: .9em; background: var(--paper-2); padding: 1px 6px; border-rad
 
 /* ---------- Top bar ---------- */
 .top { display: flex; align-items: center; justify-content: space-between; padding: 20px 0; gap: 16px; }
-.brand { flex: none; font-family: var(--display); color: var(--accent); font-weight: 700; text-decoration: none; line-height: 1.2; white-space: nowrap; font-size: 23px; }
+.brand { flex: none; font-family: var(--brand-font); color: var(--accent); font-weight: 700; text-decoration: none; line-height: 1.2; white-space: nowrap; font-size: 23px; }
 /* The menu and the gear share everything right of the logo, so the menu knows how much room it has. */
 .top-end { flex: 1 1 0; min-width: 0; display: flex; align-items: center; justify-content: flex-end; gap: 18px; }
 /* The header menu (NavMenu, CLAUDE.md "Change the header menu"): a row of pills while they fit, one drop-down button
@@ -142,6 +143,10 @@ html[dir="rtl"] p > span[translate="no"] { direction: ltr; unicode-bidi: isolate
   .brand { font-size: 17px; }
   .top-end { gap: 12px; }
   .gear { width: 32px; height: 32px; }
+}
+/* The narrowest phones (320px): a smaller name leaves the menu button room for its word in every language. */
+@media (max-width: 340px) {
+  .brand { font-size: 14px; }
 }
 
 /* ---------- One-screen pages (<Base bodyClass="page-full">: the home page, the minigames) ----------

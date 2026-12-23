@@ -103,7 +103,7 @@ There is one new row and no duplicates. "Done" moved to fourth place and kept it
 
 Dataverse lets you choose the ID of a record when you create it. Its [upsert](https://learn.microsoft.com/en-us/power-apps/developer/data-platform/use-upsert-insert-update-record) request does the same as the example above: it updates the record with that ID, or creates it when there is none.
 
-My [New-DataverseSolution](https://github.com/Deovandski/Deo-Scripts/tree/main/Python/New-DataverseSolution) script makes all its IDs this way, for views, forms, security roles, flows and starting rows. In a test, two builds of its example gave rows with the same IDs both times, and that is what lets a second import update the first one.
+My [New-DataverseSolution](https://github.com/Deovandski/Deo-Scripts/tree/main/Python/New-DataverseSolution) script makes all its IDs this way, for views, forms, security roles, flows and starting rows. In a test, two builds of its example gave rows with the same IDs both times, and that is what lets a second import update the first one. The test stopped at the finished files and didn't import them into Dataverse, so try it in a development environment first.
 
 How you load the rows matters. The script's data package carries the IDs. A CSV file loaded with **Import from CSV** doesn't, so Dataverse gives each row a new random ID, and loading the file twice brings the duplicates back.
 

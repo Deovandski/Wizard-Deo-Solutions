@@ -1,0 +1,35 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import { COURSE, LEVELS, LEVEL_IDS, inOrder } from '../../lib/course';
+import { SITE_NAME, url } from '../../lib/site';
+import '../../styles/blog.css';
+import '../../styles/course.css';
+
+const lessons = inOrder(await getCollection('course'));
+---
+<Base title={COURSE.title} section={SITE_NAME} description={COURSE.description}>
+  <div class="page prose post course">
+    <p class="crumbs"><a href={url('blog/topic/prompt-engineering/')}>Prompt Engineering</a></p>
+    <h1>{COURSE.title}</h1>
+    <p class="post-subtitle">Screaming at AI doesn't work. Here is what does.</p>
+    <p>Each lesson makes one claim and takes about five minutes. You get the research behind it, a real example and one exercise. Start at 101, or jump to the level that fits you.</p>
+    {LEVEL_IDS.map((level) => (
+      <section aria-labelledby={`level-${level}`}>
+        <h2 id={`level-${level}`}><span class="level-n" translate="no">{level}</span> <span>{LEVELS[level].name}</span></h2>
+        <p>{LEVELS[level].about}</p>
+        <ol class="lessons">
+          {lessons.filter((l) => l.data.level === level).map((l) => (
+            <li>
+              <a href={url(`prompt-course/${l.id}/`)}>{l.data.title}</a>
+              <span>{l.data.description}</span>
+            </li>
+          ))}
+        </ol>
+      </section>
+    ))}
+    <h2>Where the evidence comes from</h2>
+    <p>The research is published work, and every lesson links to it. Some of it is a company's advice about its own product, or a study that is small or old. The lesson says so.</p>
+    <p>The examples are my own messages to AI, with the typos and the swearing left in. They show a practice at work. One person's chats can't prove that it works for everybody, so the examples never count as research here.</p>
+  </div>
+</Base>

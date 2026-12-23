@@ -1,0 +1,24 @@
+/* The prompt engineering course (src/pages/prompt-course/), on top of blog.css. Colours and --scale come from site.css. */
+.level-n { display: inline-block; padding: 1px 12px; border-radius: 999px; background: var(--accent); color: var(--night); font-size: .8em; font-weight: 700; }
+.course section { padding: 0; }
+.course h2 .level-n { margin-inline-end: 6px; }
+.lessons { margin: 16px 0 0; padding-inline-start: 1.6em; }
+.lessons li { margin: 0 0 16px; padding-inline-start: 4px; }
+.lessons a { font-weight: 700; }
+.lessons li > span { display: block; color: var(--ink-soft); font-size: calc(16px * var(--scale)); line-height: 1.5; }
+
+.lesson-place { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; margin: 0 0 10px; font-size: calc(16px * var(--scale)); }
+.prose .lesson-n { color: var(--ink-soft); }
+.course blockquote { margin: 20px 0; padding: 4px 20px; border-inline-start: 4px solid var(--accent); }
+/* Break between words, not inside them: the tables have short words in narrow columns. */
+.course th, .course td { overflow-wrap: break-word; }
+/* On Arabic pages, a numbered list still in English has its numbers on the left: leave room on both sides (blog.css does it for bullets). */
+html[dir="rtl"] .course ol { padding-inline: 28px; }
+
+.read-next { margin: 44px 0 0; padding: 4px 22px 12px; border: 1px solid var(--rule); border-radius: 12px; }
+.course .read-next h2 { margin: 14px 0 8px; font-size: calc(20px * var(--scale)); }
+.lesson-nav { display: flex; flex-wrap: wrap; gap: 14px; margin: 28px 0 0; }
+.lesson-nav a { flex: 1 1 240px; padding: 14px 18px; border: 1px solid var(--rule); border-radius: 12px; text-decoration: none; }
+.lesson-nav a:hover { background: color-mix(in srgb, var(--accent) 16%, transparent); }
+.lesson-nav span { display: block; color: var(--ink-soft); font-size: calc(14px * var(--scale)); }
+.lesson-next { text-align: end; }

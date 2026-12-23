@@ -19,6 +19,9 @@
 .topics a[aria-current] .topic-n { color: inherit; }
 .topic-soon { border-style: dashed; color: var(--ink-soft); }
 .topic-n { font-size: .86em; color: var(--ink-soft); }
+/* The way to the prompt engineering course, on its topic's page. */
+.topic-course { max-width: 44rem; box-sizing: border-box; margin: 0 0 28px; padding: 16px 20px; border: 1px solid var(--accent); border-radius: 12px; }
+.topic-course a { display: block; font-size: calc(20px * var(--scale)); font-weight: 700; }
 
 /* ---------- A post ---------- */
 .post h1 { font-size: calc(clamp(28px, 4.4vw, 38px) * var(--scale)); line-height: 1.18; text-wrap: balance; }

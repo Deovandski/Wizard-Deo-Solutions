@@ -1,0 +1,37 @@
+---
+import { getCollection, getEntries, render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import { published } from '../../lib/blog';
+import { COURSE, LEVELS, inOrder } from '../../lib/course';
+import { url } from '../../lib/site';
+import '../../styles/blog.css';
+import '../../styles/course.css';
+
+export async function getStaticPaths() {
+  const lessons = inOrder(await getCollection('course'));
+  return lessons.map((lesson, i) => ({ params: { lesson: lesson.id }, props: { lesson, previous: lessons[i - 1], next: lessons[i + 1] } }));
+}
+const { lesson, previous, next } = Astro.props;
+const { title, description, level, lesson: number, readNext } = lesson.data;
+const { Content } = await render(lesson);
+const posts = published(await getEntries(readNext));
+---
+<Base title={title} section={COURSE.title} description={description}>
+  <article class="page prose post course">
+    <p class="crumbs"><a href={url('prompt-course/')}>{COURSE.title}</a></p>
+    <p class="lesson-place"><span class="level-n" translate="no">{level}</span> <span>{LEVELS[level].name}</span> <span class="lesson-n">Lesson <span translate="no">{number}</span></span></p>
+    <h1>{title}</h1>
+    <p class="post-subtitle">{description}</p>
+    <Content />
+    {posts.length > 0 && (
+      <aside class="read-next">
+        <h2>Read next</h2>
+        <ul>{posts.map((p) => <li><a href={url(`blog/${p.id}/`)}>{p.data.title}</a></li>)}</ul>
+      </aside>
+    )}
+    <nav class="lesson-nav" aria-label="Lessons">
+      {previous && <a href={url(`prompt-course/${previous.id}/`)} rel="prev"><span>Previous lesson</span><b>{previous.data.title}</b></a>}
+      {next && <a class="lesson-next" href={url(`prompt-course/${next.id}/`)} rel="next"><span>Next lesson</span><b>{next.data.title}</b></a>}
+    </nav>
+  </article>
+</Base>

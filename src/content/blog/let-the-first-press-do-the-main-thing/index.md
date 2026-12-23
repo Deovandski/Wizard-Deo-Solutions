@@ -173,7 +173,7 @@ The last line does more than the rest. It's hard to write down "what did they co
 
 - **It counts, and it doesn't judge.** Two presses to the wrong button are worse than five to the right one.
 - **Tab isn't everything.** People with screen readers jump between headings, and phone users scroll. Good headings matter as much as good order.
-- **Numbers aren't people.** When the game's change was finished, the description said that nobody had tried it on a real controller yet. After a script says "good", watch somebody use it.
+- **Numbers aren't people.** When the game's change was finished, the description said that nobody had tried it on a real controller yet. I did that the same evening, and [19 tickets](https://github.com/Deovandski/Sinoi-the-fisherman/issues/1075) came out of it. Five were bugs. After a script says "good", use it yourself.
 
 ## Final Thoughts
 

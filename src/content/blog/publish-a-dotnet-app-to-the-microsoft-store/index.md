@@ -76,7 +76,7 @@ Save this as `packaging\AppxManifest.template.xml` and change `MyApp.exe` and th
 </Package>
 ```
 
-Put your three logos in `packaging\Assets`: 50, 150 and 44 pixels square, with the names used above.
+Put your three logos in `packaging\Assets`: 50, 150 and 44 pixels square, with the names used above. If you have one square picture of your logo, [New-MsixLogos](https://github.com/Deovandski/Deo-Scripts/tree/main/Python/New-MsixLogos) makes them all from it. Its file names include the scale, such as `StoreLogo.scale-100.png`. For this package, copy the three `scale-100` files to the names above.
 
 ### Step 3: Keep your identity out of Git
 

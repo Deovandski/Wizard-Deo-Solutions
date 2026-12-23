@@ -1,0 +1,138 @@
+{
+ "035071d7573c": {
+  "en": "<strong>Option A: Fix the output by hand.</strong> It works once. The export runs again on Tuesday.",
+  "t": "<strong>الخيار أ: أصلِح المخرجات يدويًا.</strong> ينجح ذلك مرة. ثم يعمل التصدير من جديد يوم الثلاثاء."
+ },
+ "03b34e8afed0": {
+  "en": "The rules",
+  "t": "القواعد"
+ },
+ "168fa3bfe0c9": {
+  "en": "If your build depends on fixes that only one person remembers, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you turn them into steps that run by themselves.",
+  "t": "إذا كان البناء لديك يعتمد على إصلاحات لا يتذكرها إلا شخص واحد، فيمكن لـ <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> مساعدتك في تحويلها إلى خطوات تعمل وحدها."
+ },
+ "199d059c5d55": {
+  "en": "Step 2: Look before you change anything",
+  "t": "الخطوة 2: انظر قبل أن تغيّر أي شيء"
+ },
+ "1ba95296ba22": {
+  "en": "<strong>Look for the exact text, and expect it exactly once.</strong> If it is missing, the tool has changed. If it is there twice, you don’t know which one you are changing.",
+  "t": "<strong>ابحث عن النص المطابق تمامًا، وتوقّع وجوده مرة واحدة بالضبط.</strong> إذا كان مفقودًا فقد تغيّرت الأداة. وإذا كان موجودًا مرتين فلن تعرف أيهما تغيّر."
+ },
+ "1bdb5a632191": {
+  "en": "My fishing game is made with Godot, which can export a game as a web page that also works offline. Its offline part answered from the saved copy first. After a new release, players could still get the old game. The game needed the opposite: the newest version first, and the saved copy for bad connections. Godot writes that file itself, on every export.",
+  "t": "لعبة الصيد الخاصة بي مصنوعة بـ Godot، الذي يستطيع تصدير لعبة كصفحة ويب تعمل أيضًا دون اتصال. كان الجزء الخاص بالعمل دون اتصال يجيب من النسخة المحفوظة أولًا. وبعد إصدار جديد، كان يمكن أن يحصل اللاعبون على اللعبة القديمة. احتاجت اللعبة إلى العكس: أحدث إصدار أولًا، والنسخة المحفوظة للاتصالات السيئة. ويكتب Godot ذلك الملف بنفسه، في كل تصدير."
+ },
+ "1f8c1b5f371e": {
+  "en": "This is also what you want to show a colleague in a review: the difference, and the reason for each line.",
+  "t": "وهذا أيضًا ما تريد أن تعرضه على زميل في مراجعة: الفرق، وسبب كل سطر."
+ },
+ "24e470fe472f": {
+  "en": "<strong>Say why.</strong> Each change has a reason next to it. In a year, somebody has to decide whether it is still needed.",
+  "t": "<strong>قل لماذا.</strong> لكل تغيير سبب بجانبه. فبعد سنة، سيكون على أحدهم أن يقرر هل ما زال لازمًا."
+ },
+ "25f6a1c5544e": {
+  "en": "When the Generator Is Almost Right: Patching Files Another Tool Writes · Blog",
+  "t": "عندما يكون المولّد شبه صحيح: ترقيع ملفات تكتبها أداة أخرى · المدونة"
+ },
+ "28bc7de189e9": {
+  "en": "Write down which version of the tool the patches were made for, and print it in the error message.",
+  "t": "دوّن إصدار الأداة الذي صُنعت له الرقع، واطبعه في رسالة الخطأ."
+ },
+ "3b5d4e306a6a": {
+  "en": "The script ends with an error, so the build stops. The changes to <code>index.html</code> would still have worked, and they weren’t written either. You read the new worker, decide whether your patch is still needed, and update one line.",
+  "t": "ينتهي السكربت بخطأ، فيتوقف البناء. كانت التغييرات في <code>index.html</code> لتنجح، لكنها لم تُكتب هي أيضًا. تقرأ الـ worker الجديد، وتقرر هل ما زالت رقعتك لازمة، وتحدّث سطرًا واحدًا."
+ },
+ "3f8b84407d42": {
+  "en": "<strong>It isn’t for large changes.</strong> Five short patches are easy to follow. When you replace half of a file, write your own file instead.",
+  "t": "<strong>ليس للتغييرات الكبيرة.</strong> خمس رقع قصيرة يسهل تتبّعها. وعندما تستبدل نصف ملف، اكتب ملفك أنت بدلًا من ذلك."
+ },
+ "3fc815ff4046": {
+  "en": "The first run without <code>--dry-run</code> writes the files. The second one has nothing to do:",
+  "t": "يكتب التشغيل الأول من دون <code>--dry-run</code> الملفات. ولا يجد الثاني ما يفعله:"
+ },
+ "41a1d458e6fd": {
+  "en": "<strong>Option D: Search and replace that can say no.</strong> The same idea, with a few rules around it. That is what we build here.",
+  "t": "<strong>الخيار د: بحث واستبدال يستطيع أن يقول لا.</strong> الفكرة نفسها، مع بضع قواعد حولها. وهذا ما نبنيه هنا."
+ },
+ "458e386e8944": {
+  "en": "<strong>Option C: Search and replace after the export.</strong> One line of <code>sed</code> in your build does it. When the text isn’t there, <code>sed</code> changes nothing and reports nothing. The build stays green, and the old problem is back.",
+  "t": "<strong>الخيار ج: ابحث واستبدل بعد التصدير.</strong> يكفي سطر واحد من <code>sed</code> في البناء. وعندما لا يكون النص موجودًا، لا يغيّر <code>sed</code> شيئًا ولا يبلّغ عن شيء. يبقى البناء أخضر، وتعود المشكلة القديمة."
+ },
+ "4ea6bea54c04": {
+  "en": "The check for “already done” comes before the check for the old text, and the order matters. The second patch keeps <code>&lt;/title&gt;</code> and adds a line after it. The other way around, each run would add one more description.",
+  "t": "يأتي فحص «تم بالفعل» قبل فحص النص القديم، والترتيب مهم. تحتفظ الرقعة الثانية بـ <code>&lt;/title&gt;</code> وتضيف سطرًا بعدها. ولو كان الترتيب معكوسًا لأضاف كل تشغيل وصفًا آخر."
+ },
+ "5edcb8f3ace5": {
+  "en": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Update-GodotWebExport\">Update-GodotWebExport</a> is the script for Godot, with the network-first worker and a few more fixes. It was written for the export of Godot 4.7.",
+  "t": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Update-GodotWebExport\">Update-GodotWebExport</a> هو السكربت الخاص بـ Godot، ومعه الـ worker الذي يبدأ بالشبكة وبضعة إصلاحات أخرى. وقد كُتب لتصدير Godot 4.7."
+ },
+ "7277ec806a8d": {
+  "en": "Pin the tool to that version, so that an update happens when you choose it. <a href=\"../check-every-program-your-build-downloads/\">Checking every program your build downloads</a> shows how.",
+  "t": "ثبّت الأداة على ذلك الإصدار، ليحدث التحديث عندما تختاره أنت. ويوضّح <a href=\"../check-every-program-your-build-downloads/\">فحص كل برنامج ينزّله البناء</a> كيفية ذلك."
+ },
+ "786463bc7871": {
+  "en": "<strong>Option B: Change the tool.</strong> Look for this first. Many tools have a template or a setting for the part you need, and then you should use it. If they don’t, you would have to keep your own copy of the tool and update it forever.",
+  "t": "<strong>الخيار ب: غيّر الأداة.</strong> ابحث عن هذا أولًا. لدى أدوات كثيرة قالب أو إعداد للجزء الذي تحتاج إليه، وعندئذ ينبغي أن تستخدمه. وإلا فعليك أن تحتفظ بنسختك من الأداة وتحدّثها إلى الأبد."
+ },
+ "8322e67daf0e": {
+  "en": "<strong>Write nothing until every change has worked.</strong> A half-patched export is worse than the original, because it looks finished.",
+  "t": "<strong>لا تكتب شيئًا حتى ينجح كل تغيير.</strong> التصدير نصف المرقّع أسوأ من الأصل، لأنه يبدو مكتملًا."
+ },
+ "93aef05dd48f": {
+  "en": "Save this as <code>patch_export.py</code>. It needs only Python. The list at the top is the part that you change.",
+  "t": "احفظ هذا باسم <code>patch_export.py</code>. لا يحتاج إلا إلى Python. والقائمة في أعلاه هي الجزء الذي تغيّره أنت."
+ },
+ "948b323354f0": {
+  "en": "Now pretend that the tool had an update. Its worker uses <code>??</code> where it had <code>||</code> before. It is one small change that no human would notice:",
+  "t": "تخيّل الآن أن الأداة حصلت على تحديث. يستخدم الـ worker فيها <code>??</code> حيث كان <code>||</code> من قبل. إنه تغيير صغير واحد لن يلاحظه أي إنسان:"
+ },
+ "a2ed95edee7f": {
+  "en": "Every project has a place where two tools almost fit together. A small patch is a fine way to close the gap. Just make sure that it speaks up when it stops working, because you will have forgotten about it by then.",
+  "t": "في كل مشروع مكان تكاد فيه أداتان تتطابقان. والرقعة الصغيرة طريقة جيدة لسد الفجوة. فقط تأكد من أنها تتكلم عندما تتوقف عن العمل، لأنك ستكون قد نسيتها حينها."
+ },
+ "b2bcd818622e": {
+  "en": "<strong>It doesn’t understand the file.</strong> It compares text. If the tool renames a function somewhere else, your patch can still fit and no longer do its job. Test the result as well.",
+  "t": "<strong>لا يفهم الملف.</strong> بل يقارن نصًا. إذا غيّرت الأداة اسم دالة في مكان آخر، فقد تظل رقعتك مناسبة ولا تعود تؤدي عملها. اختبر النتيجة أيضًا."
+ },
+ "b39fc7c90142": {
+  "en": "Run the script right after the export, in the same command or workflow. If it is a separate step that people have to remember, you are back at Option A.",
+  "t": "شغّل السكربت بعد التصدير مباشرة، في الأمر نفسه أو سير العمل نفسه. وإذا كان خطوة منفصلة على الناس أن يتذكروها، فقد عدت إلى الخيار أ."
+ },
+ "be3a08eaa12d": {
+  "en": "A tool exports your report, your game or your documentation as a website. The result is good, except for three lines. The page has the wrong language, there is no description, and visitors keep seeing yesterday’s version. You fix the three lines by hand. The next export writes the old ones back.",
+  "t": "تصدّر أداة تقريرك أو لعبتك أو توثيقك كموقع ويب. النتيجة جيدة، ما عدا ثلاثة أسطر. لغة الصفحة خاطئة، ولا يوجد وصف، ويظل الزوار يرون إصدار الأمس. تصلح الأسطر الثلاثة يدويًا. ثم يكتب التصدير التالي القديمة من جديد."
+ },
+ "bf2d324e2ed7": {
+  "en": "Do this test with your own list. A check that has never failed might not be able to.",
+  "t": "أجرِ هذا الاختبار بقائمتك أنت. فالفحص الذي لم يفشل قط ربما لا يستطيع أن يفشل."
+ },
+ "c9e052c84c1d": {
+  "en": "Change the output safely, and find out on the day the tool changes.",
+  "t": "غيّر المخرجات بأمان، واعرف في اليوم نفسه أن الأداة تغيّرت."
+ },
+ "d305b439c487": {
+  "en": "<strong>Check the license.</strong> You are publishing a changed version of somebody else’s code. Most build tools allow that for their output, but look it up.",
+  "t": "<strong>راجع الرخصة.</strong> أنت تنشر نسخة معدّلة من شيفرة شخص آخر. تسمح معظم أدوات البناء بذلك لمخرجاتها، لكن تأكد."
+ },
+ "d31f1a47a893": {
+  "en": "Step 3: Run it, and run it again",
+  "t": "الخطوة 3: شغّله، ثم شغّله مرة أخرى"
+ },
+ "d4cd9998d81f": {
+  "en": "<strong>It doesn’t replace asking.</strong> If the fix would help everybody, report it to the people who make the tool. The best patch is the one that you can delete.",
+  "t": "<strong>لا يغني عن السؤال.</strong> إذا كان الإصلاح سيفيد الجميع، فأبلغ به من يصنعون الأداة. أفضل رقعة هي التي تستطيع حذفها."
+ },
+ "dd2ca6aba64f": {
+  "en": "This article shows how to make those fixes with a small script after every export. The interesting part isn’t the replacing. It is what happens a year later, when an update of the tool changes its output and your fix no longer fits.",
+  "t": "يوضّح هذا المقال كيف تجري تلك الإصلاحات بسكربت صغير بعد كل تصدير. الجزء المثير للاهتمام ليس الاستبدال. بل ما يحدث بعد سنة، عندما يغيّر تحديث للأداة مخرجاتها ولا يعود إصلاحك مناسبًا."
+ },
+ "e365cd4c7770": {
+  "en": "Step 1: The script",
+  "t": "الخطوة 1: السكربت"
+ },
+ "e3cda111e275": {
+  "en": "<strong>Allow a second run.</strong> If the new text is already there, say so and move on.",
+  "t": "<strong>اسمح بتشغيل ثانٍ.</strong> إذا كان النص الجديد موجودًا بالفعل، فقل ذلك وتابع."
+ }
+}

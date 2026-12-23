@@ -1,0 +1,130 @@
+{
+ "1407894a9d20": {
+  "en": "<strong>Option A: Check out the old commit.</strong> <code>git checkout v0.1</code> turns your folder back in time. Git refuses when that would overwrite your changes, so you put them away first, and have to remember to bring them back.",
+  "t": "<strong>Phương án A: Check out commit cũ.</strong> <code>git checkout v0.1</code> đưa thư mục của bạn ngược thời gian. Git từ chối khi việc đó ghi đè lên thay đổi của bạn, nên bạn phải cất chúng đi trước, và phải nhớ lấy lại."
+ },
+ "36e97dca668b": {
+  "en": "I needed this for <a href=\"https://deovandski.github.io/Sinoi-the-fisherman/history.html\">the history page</a> of my fishing game. These are its home screens in version 0.1 and version 0.4. The left one was taken from the old code, when the game had already moved on to a later version.",
+  "t": "Tôi cần việc này cho <a href=\"https://deovandski.github.io/Sinoi-the-fisherman/history.html\">trang lịch sử</a> của game câu cá của mình. Đây là màn hình chính của nó ở phiên bản 0.1 và phiên bản 0.4. Hình bên trái được chụp từ mã cũ, khi game đã đi tới một phiên bản sau đó."
+ },
+ "4400559e3e6f": {
+  "en": "It isn’t lost. Every version is in Git, and a program that ran then can usually run again. This article shows how to photograph an old version without touching the work you have open.",
+  "t": "Nó chưa mất. Phiên bản nào cũng nằm trong Git, và chương trình từng chạy hồi đó thường chạy lại được. Bài viết này chỉ cách chụp một phiên bản cũ mà không động đến công việc bạn đang mở."
+ },
+ "46451147d50f": {
+  "en": "<strong>It isn’t proof.</strong> You made these pictures afterwards. On a public page, say so if it matters to the reader.",
+  "t": "<strong>Nó không phải bằng chứng.</strong> Bạn làm những hình này về sau. Trên một trang công khai, hãy nói rõ nếu điều đó quan trọng với người đọc."
+ },
+ "5558c8520f06": {
+  "en": "<strong>Option C: A second folder on the same repository.</strong> Git calls it a <a href=\"https://git-scm.com/docs/git-worktree\">worktree</a>. It has the files of one commit, it shares the history with your normal folder, and it doesn’t notice your open changes.",
+  "t": "<strong>Phương án C: Một thư mục thứ hai trên cùng repository.</strong> Git gọi nó là <a href=\"https://git-scm.com/docs/git-worktree\">worktree</a>. Nó có các tệp của một commit, dùng chung lịch sử với thư mục bình thường của bạn, và không để ý đến những thay đổi bạn đang mở."
+ },
+ "6a10918e5d57": {
+  "en": "<strong>It uses a small web server.</strong> Opening the file directly would break pages that load their styles from <code>/css</code>. The server picks a free port, so it doesn’t collide with the one you have running.",
+  "t": "<strong>Nó dùng một máy chủ web nhỏ.</strong> Mở tệp trực tiếp sẽ làm hỏng những trang tải kiểu dáng từ <code>/css</code>. Máy chủ chọn một cổng trống, nên không đụng với cái bạn đang chạy."
+ },
+ "77e6de28a697": {
+  "en": "Write the commit into your list of versions, so that anybody can take the same picture again. <a href=\"../build-a-history-page-from-git/\">Building a history page from Git</a> shows such a list.",
+  "t": "Ghi commit vào danh sách phiên bản của bạn, để ai cũng chụp lại được đúng hình đó. <a href=\"../build-a-history-page-from-git/\">Tạo trang lịch sử từ Git</a> cho thấy một danh sách như vậy."
+ },
+ "78d7e884721c": {
+  "en": "Why it is built this way",
+  "t": "Vì sao nó được làm như vậy"
+ },
+ "7efcc4d5f1a4": {
+  "en": "For my game, the pictures also needed test data. A screen with an empty journal shows nothing. So each version has its own small script that makes up a saved game and opens the screens, written for the code of that day. A script written for today’s code would fail, because the names have changed since.",
+  "t": "Với game của tôi, các hình còn cần dữ liệu thử. Một màn hình có cuốn nhật ký trống thì chẳng cho thấy gì. Vì vậy mỗi phiên bản có một script nhỏ riêng, dựng ra một game đã lưu và mở các màn hình, viết cho mã của ngày đó. Script viết cho mã hôm nay sẽ thất bại, vì các tên đã đổi từ dạo ấy."
+ },
+ "810de6c3c319": {
+  "en": "<strong>It can’t bring back a server.</strong> A page that gets its data from a service shows today’s data, or an error. Use sample data.",
+  "t": "<strong>Nó không mang máy chủ trở lại được.</strong> Một trang lấy dữ liệu từ một dịch vụ sẽ hiện dữ liệu hôm nay, hoặc một lỗi. Hãy dùng dữ liệu mẫu."
+ },
+ "8baed376e4dc": {
+  "en": "Save it as <code>old_shots.py</code>, and list the pages that you want in <code>PAGES</code>.",
+  "t": "Lưu nó thành <code>old_shots.py</code>, và liệt kê các trang bạn muốn trong <code>PAGES</code>."
+ },
+ "8bb28b86ccf0": {
+  "en": "Both pictures show their own version. The open change is in neither of them, and it is still there afterwards. The second folder is gone.",
+  "t": "Cả hai hình đều hiện đúng phiên bản của mình. Thay đổi đang mở không có trong hình nào, và sau đó nó vẫn còn nguyên. Thư mục thứ hai đã biến mất."
+ },
+ "9053d3840308": {
+  "en": "<strong>The cleanup is in <code>finally</code>.</strong> The folder is removed even when a page is missing or Chrome fails. A forgotten worktree isn’t dangerous, but Git remembers it. <code>git worktree prune</code> clears the list.",
+  "t": "<strong>Phần dọn dẹp nằm trong <code>finally</code>.</strong> Thư mục được xóa ngay cả khi thiếu một trang hoặc Chrome thất bại. Một worktree bị bỏ quên không nguy hiểm, nhưng Git nhớ nó. <code>git worktree prune</code> dọn sạch danh sách."
+ },
+ "94ced296b12e": {
+  "en": "The test site has two versions, and a change that isn’t committed yet. Run the script from inside your repository:",
+  "t": "Trang thử có hai phiên bản, và một thay đổi chưa được commit. Hãy chạy script từ bên trong repository của bạn:"
+ },
+ "9c242208aeed": {
+  "en": "If you have years of work and nothing to show for it, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you bring the old versions back long enough for a picture.",
+  "t": "Nếu bạn có nhiều năm làm việc mà không có gì để khoe, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> có thể giúp bạn đưa các phiên bản cũ trở lại đủ lâu để chụp một tấm hình."
+ },
+ "a99c0d94da6e": {
+  "en": "When You Forgot to Take Screenshots: Photographing an Old Version from Git · Blog",
+  "t": "Khi bạn quên chụp ảnh màn hình: Chụp lại một phiên bản cũ từ Git · Blog"
+ },
+ "ad2b1ae22019": {
+  "en": "On Windows and macOS, <code>chrome</code> usually isn’t a command. Put the full path to the program in <code>CHROME</code> instead.",
+  "t": "Trên Windows và macOS, <code>chrome</code> thường không phải là một lệnh. Thay vào đó hãy đặt đường dẫn đầy đủ của chương trình vào <code>CHROME</code>."
+ },
+ "b6940e9709f7": {
+  "en": "This is where old versions fight back. They may want an older Node, or a package that is no longer published. Try the version you need most, and give it a time limit. Only build old code that you trust, because installing packages runs other people’s scripts.",
+  "t": "Đây là chỗ các phiên bản cũ chống trả. Chúng có thể đòi một bản Node cũ hơn, hoặc một gói không còn được phát hành. Hãy thử phiên bản bạn cần nhất, và đặt giới hạn thời gian. Chỉ build mã cũ mà bạn tin tưởng, vì việc cài gói sẽ chạy script của người khác."
+ },
+ "c08e1b23e4a7": {
+  "en": "Photograph the version before your change and the version after it, and put both in the pull request.",
+  "t": "Chụp phiên bản trước thay đổi của bạn và phiên bản sau nó, rồi đặt cả hai vào pull request."
+ },
+ "c2797718bd57": {
+  "en": "When the project needs a build",
+  "t": "Khi dự án cần build"
+ },
+ "c2aaad0e4e13": {
+  "en": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Capture-GodotScreens\">Capture-GodotScreens</a> does the same for games made with Godot, and can put a banner on each picture.",
+  "t": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Capture-GodotScreens\">Capture-GodotScreens</a> làm điều tương tự cho game làm bằng Godot, và có thể đặt một dải chữ lên mỗi hình."
+ },
+ "cfc47d58742a": {
+  "en": "<strong>It stops when a page doesn’t exist.</strong> Without that check, you would get a neat picture of “File not found” and maybe publish it.",
+  "t": "<strong>Nó dừng khi một trang không tồn tại.</strong> Không có phép kiểm tra đó, bạn sẽ nhận được một tấm hình gọn gàng của “File not found” và có khi còn đăng nó lên."
+ },
+ "db4ecd6848ae": {
+  "en": "Take pictures at phone size too, by adding a second window size.",
+  "t": "Chụp cả hình cỡ điện thoại, bằng cách thêm một kích thước cửa sổ thứ hai."
+ },
+ "e0033cbdd2c8": {
+  "en": "The code is still there, so the pictures are too.",
+  "t": "Mã vẫn còn đó, nên hình ảnh cũng vậy."
+ },
+ "e0a3379fddaa": {
+  "en": "Two phone screens side by side. The first is a plain dark menu titled Sinoi the Fisherman with buttons such as Fish test and Export save. The second has pixel art of a sunset, a logo and a man fishing from a boat",
+  "t": "Hai màn hình điện thoại cạnh nhau. Màn hình đầu là một menu tối đơn giản mang tên Sinoi the Fisherman, với các nút như Fish test và Export save. Màn hình thứ hai có tranh pixel cảnh hoàng hôn, một logo và một người đàn ông câu cá trên thuyền"
+ },
+ "e5d5fcda10a1": {
+  "en": "Many sites have to be built first. Add the build after the worktree is made, and photograph its output folder instead:",
+  "t": "Nhiều trang phải được build trước. Hãy thêm bước build sau khi tạo worktree, và chụp thư mục đầu ra của nó:"
+ },
+ "e6cdf841caa7": {
+  "en": "The best time to take a screenshot is the day you finish a version. The second best is any day after that, as long as the code still runs. Do it soon, because it gets harder every year.",
+  "t": "Lúc tốt nhất để chụp màn hình là ngày bạn hoàn thành một phiên bản. Lúc tốt thứ nhì là bất kỳ ngày nào sau đó, miễn là mã vẫn chạy. Hãy làm sớm, vì mỗi năm nó lại khó hơn."
+ },
+ "e9af720d40ad": {
+  "en": "<strong>Option B: Clone the repository again.</strong> It is safe and simple. For a big project with a long history, it is also slow, and you do it for every version.",
+  "t": "<strong>Phương án B: Clone lại repository.</strong> Cách này an toàn và đơn giản. Với một dự án lớn có lịch sử dài thì nó cũng chậm, và bạn phải làm cho từng phiên bản."
+ },
+ "eb79bd944684": {
+  "en": "<strong>It shows today’s browser.</strong> The page may have looked slightly different in the browser of that time.",
+  "t": "<strong>Nó cho thấy trình duyệt của hôm nay.</strong> Trang có thể đã trông hơi khác trong trình duyệt thời đó."
+ },
+ "f17c3a299161": {
+  "en": "<strong><code>--detach</code> keeps your branches clean.</strong> The worktree looks at a commit, not at a branch, so nothing you do there can move one.",
+  "t": "<strong><code>--detach</code> giữ cho các nhánh của bạn sạch.</strong> Worktree nhìn vào một commit, không phải một nhánh, nên không gì bạn làm ở đó di chuyển được nhánh nào."
+ },
+ "f99322fbadde": {
+  "en": "You are writing a page about how far the project has come. You have the numbers and the dates. What you don’t have is a picture of the first version, because on the day it was finished, nobody thought of taking one.",
+  "t": "Bạn đang viết một trang về chặng đường dự án đã đi. Bạn có các con số và ngày tháng. Thứ bạn không có là hình của phiên bản đầu tiên, vì vào ngày nó hoàn thành, chẳng ai nghĩ đến chuyện chụp lại."
+ },
+ "fb3b8884f2fd": {
+  "en": "This version photographs a website, because most readers have one. It needs Python, Git and Chrome or Chromium, and nothing to install.",
+  "t": "Phiên bản này chụp một website, vì hầu hết bạn đọc đều có. Nó cần Python, Git và Chrome hoặc Chromium, và không phải cài thêm gì."
+ }
+}

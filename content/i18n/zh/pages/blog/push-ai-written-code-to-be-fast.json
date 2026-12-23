@@ -1,0 +1,310 @@
+{
+ "011e1f28e0e3": {
+  "en": "Running the pass",
+  "t": "进行优化"
+ },
+ "080cddbc6c6a": {
+  "en": "Digital rain",
+  "t": "数字雨"
+ },
+ "096df703ca5a": {
+  "en": "Helix",
+  "t": "螺旋"
+ },
+ "14f16e387a3b": {
+  "en": "<strong>Milliseconds are small numbers.</strong> 654 ms in a minute is about 1% of one processor core. For a tray app that runs all day, that is worth an evening. For your app, it may not be.",
+  "t": "<strong>毫秒是很小的数字。</strong>一分钟里的 654 毫秒，大约是一个处理器核心的 1%。对一个整天运行的托盘应用来说，这值得花一个晚上。对你的应用来说，也许不值得。"
+ },
+ "163d8174ff4b": {
+  "en": "Showing",
+  "t": "显示内容"
+ },
+ "169dd0247470": {
+  "en": "Step 4: Read the row that didn’t improve",
+  "t": "第 4 步：读一读没有改善的那一行"
+ },
+ "16a7bf558d5d": {
+  "en": "Still picture",
+  "t": "静止图片"
+ },
+ "18aba9dc29b2": {
+  "en": "Option C needs somebody who knows how the parts fit together: what a timer does to a laptop, what the device can do by itself, and which work can simply be left out. That is architecture, and it is the part that you can’t vibe code away.",
+  "t": "方案 C 需要一个懂得各部分如何配合的人：定时器会对笔记本做什么，设备自己能做什么，哪些工作干脆可以省掉。这就是架构，也是你没法靠氛围编程糊弄过去的部分。"
+ },
+ "18da971d3d43": {
+  "en": "The CPU column is the share of all cores together. The last column counts one minute of the app’s own clock, so don’t compare it with the thread wake-ups in the first table.",
+  "t": "CPU 一列是占所有核心总和的比例。最后一列数的是应用自己的时钟在一分钟内的次数，所以不要拿它和第一张表里的线程唤醒次数比较。"
+ },
+ "193803a4889c": {
+  "en": "<strong>The first build worked.</strong> It passed all of its 100 tests, and a still picture cost next to nothing, as the target said. Almost everything else ran on a fixed clock, twenty times a second.",
+  "t": "<strong>第一个构建就能用。</strong>它通过了全部 100 个测试，静止图片几乎没有开销，正如目标所说。其他几乎所有东西都跟着一个固定时钟运行，每秒二十次。"
+ },
+ "2922a1b9466a": {
+  "en": "<strong>Is this quality visible?</strong> The old TV effect ran at 20 pictures a second. At 10 it costs half. Later I asked for the same with the battery and volume meters: “Have the dashboard update 2 times a second to save performance.” This one is a decision about looks, so a person has to make it.",
+  "t": "<strong>这种画质看得出来吗？</strong>老电视效果每秒运行 20 张图片。降到 10 张，开销减半。后来我对电池和音量表也提了同样的要求：“让仪表板每秒更新 2 次，以节省性能。”这关乎外观，所以必须由人来决定。"
+ },
+ "2d0c2b219111": {
+  "en": "Step 6: Turn the win into a test",
+  "t": "第 6 步：把成果变成测试"
+ },
+ "30fd897a1e3d": {
+  "en": "The goal was an app that you don’t notice in the background. Today, the Task Manager shows 9.3 MB for the published version, in the tray with the laptop docked. That is a different version, and the Task Manager may count memory in another way than the log, so don’t subtract one number from the other.",
+  "t": "目标是一个在后台让人察觉不到的应用。如今，任务管理器显示已发布的版本占用 9.3 MB，当时它在托盘里，笔记本接着扩展坞。那是另一个版本，而且任务管理器统计内存的方式可能与日志不同，所以不要拿一个数字去减另一个。"
+ },
+ "3eefd9b2bcb2": {
+  "en": "Claude wrote the slow clock, Claude found it, and Claude wrote the fast one. In between was a person with a goal, who asked for a review of code that already worked and then checked the answer on a real laptop. AI is very good at the work and has no opinion about your battery. The architecture is still yours.",
+  "t": "慢的时钟是 Claude 写的，是 Claude 发现的，快的那个也是 Claude 写的。在这之间，有一个带着目标的人，他要求评审已经能用的代码，然后在真实的笔记本上核对答案。AI 非常擅长干活，但对你的电池没有任何看法。架构仍然是你的事。"
+ },
+ "4268e5bf5196": {
+  "en": "<a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager\">Deo’s LED Matrix Manager</a> is a Windows tray app for the two LED panels of a Framework Laptop 16. Claude wrote most of the code. The history is public, so you can follow who brought what:",
+  "t": "<a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager\">Deo’s LED Matrix Manager</a> 是一个 Windows 托盘应用，用于 Framework Laptop 16 的两块 LED 面板。大部分代码是 Claude 写的。历史是公开的，所以你可以看到谁带来了什么："
+ },
+ "450ed4f6081a": {
+  "en": "So the findings are Claude’s. The goal, the request for a review, and the decision what to do with it are mine. The version with the busy clock passed every test, so no test would have asked for this.",
+  "t": "所以，发现是 Claude 的。目标、评审的要求，以及如何处理的决定是我的。带着忙碌时钟的版本通过了每一个测试，所以没有哪个测试会提出这个要求。"
+ },
+ "452670451c6a": {
+  "en": "And this is the processor time in the same minute, in milliseconds:",
+  "t": "这是同一分钟内的处理器时间，单位为毫秒："
+ },
+ "45e9c62a9eb4": {
+  "en": "The AI writes the code. Somebody still has to say what fast means, and ask why.",
+  "t": "代码由 AI 来写。但仍得有人说清楚什么叫快，并追问为什么。"
+ },
+ "46b47bffc406": {
+  "en": "Clock wake-ups",
+  "t": "时钟唤醒次数"
+ },
+ "4da43b2f00a7": {
+  "en": "A fast app gets slow again one harmless change at a time. The tests of this project check that a still picture is sent once and that its clock stays stopped. If a later change starts the clock for nothing, the build says so.",
+  "t": "快的应用会再次变慢，一次一个看似无害的改动。这个项目的测试会检查静止图片只发送一次，以及它的时钟保持停止。如果以后的改动无缘无故启动了时钟，构建会说出来。"
+ },
+ "4e4e510ceb8f": {
+  "en": "Step 1: Write the budget before the code",
+  "t": "第 1 步：在写代码之前先写预算"
+ },
+ "4f7c9affe3eb": {
+  "en": "<strong>The questions fit an app that waits.</strong> A website or a report has other costs. <a href=\"../set-a-page-weight-budget/\">A budget for your pages</a> covers that side.",
+  "t": "<strong>这些问题适合一个会等待的应用。</strong>网站或报表有别的开销。<a href=\"../set-a-page-weight-budget/\">为你的页面设一个预算</a>讲的就是那一面。"
+ },
+ "525b06256d03": {
+  "en": "Lid closed, LEDs off",
+  "t": "合上盖子，LED 关闭"
+ },
+ "5657a52a06e7": {
+  "en": "Snow was set to 8 steps a second, and 480 a minute is exactly that. The old clock would have ticked 1,200 times. With the lid closed, there was no wake-up of the clock and nothing on the USB cable.",
+  "t": "雪花设为每秒 8 步，每分钟 480 次正好就是这个数。旧时钟会走 1,200 次。合上盖子时，时钟没有唤醒，USB 线上也什么都没有。"
+ },
+ "5a8058a8088a": {
+  "en": "That is not a failure. It tells you where the next gain would have to come from: fewer pictures, or a rain without gray. Both change how it looks, so it is a decision and not a bug.",
+  "t": "这不是失败。它告诉你下一步的收益只能从哪里来：更少的图片，或者没有灰阶的雨。两者都会改变外观，所以这是一个决定，而不是一个 bug。"
+ },
+ "5b122d5ca350": {
+  "en": "<strong>The “before” is simulated only.</strong> The comparison ran on a Linux computer in the cloud with simulated panels. It covers the engine and the worker for each panel, not the window, Windows itself or a real USB port.",
+  "t": "<strong>“之前”只有模拟数据。</strong>对比是在云端的一台 Linux 电脑上，用模拟面板进行的。它涵盖引擎和每块面板的 worker，不包括窗口、Windows 本身或真实的 USB 端口。"
+ },
+ "5ea3dbf5de0f": {
+  "en": "<strong>Option A: Ship what works.</strong> For a script that runs once a day, this is the right answer. Speed that nobody notices is not worth an evening.",
+  "t": "<strong>方案 A：能用就发布。</strong>对一天只运行一次的脚本来说，这是正确答案。没有人注意到的速度，不值得花一个晚上。"
+ },
+ "62899839e82c": {
+  "en": "This is how often the threads of the app woke up in one minute:",
+  "t": "这是应用的线程在一分钟内醒来的次数："
+ },
+ "64b6be53c2db": {
+  "en": "You ask an AI for a small app that sits in the tray and shows the time on a pair of LED panels. It works on the first evening. The tests pass, the picture is right, and there is nothing left to complain about.",
+  "t": "你请 AI 做一个小应用，常驻系统托盘，在一对 LED 面板上显示时间。第一个晚上它就能用了。测试通过，画面正确，没有什么可挑剔的。"
+ },
+ "73f56c32ed5a": {
+  "en": "0.023 to 0.039%",
+  "t": "0.023% 到 0.039%"
+ },
+ "74e83cee8cd8": {
+  "en": "Then you look closer. The clock on the panel changes once a minute. The app behind it wakes up twenty times a second to check whether it is time yet.",
+  "t": "然后你看得更仔细一些。面板上的时钟每分钟变一次。它背后的应用却每秒醒来二十次，检查时间到了没有。"
+ },
+ "74f39697ac32": {
+  "en": "Before",
+  "t": "之前"
+ },
+ "7589d0e18e75": {
+  "en": "These go to the AI after the feature works, one at a time. Each of them has an answer in the commit above.",
+  "t": "功能能用之后，把这些问题逐个交给 AI。每个问题在上面的提交里都有答案。"
+ },
+ "79ba5e1b3f99": {
+  "en": "After",
+  "t": "之后"
+ },
+ "7b6d90b06979": {
+  "en": "<strong>The laptop numbers are only an “after”.</strong> The log was added after the pass. It ran in a debug build, started from Visual Studio, with its own logging switched on, and before version 1.1.",
+  "t": "<strong>笔记本上的数字只是“之后”。</strong>日志是在优化之后加的。它在调试构建里运行，从 Visual Studio 启动，开着自己的日志，而且早于 1.1 版本。"
+ },
+ "7c4c7bd698b2": {
+  "en": "Step 5: Check it on the real computer",
+  "t": "第 5 步：在真实的电脑上检查"
+ },
+ "7e2487dcd9f6": {
+  "en": "Snow and sliding text, window closed",
+  "t": "雪花和滑动文字，窗口关闭"
+ },
+ "7f265c04b57a": {
+  "en": "<strong>What wakes this app up when nothing changes?</strong> Ask for a complete list. Here it was the 50 ms clock, and a worker for each panel that woke up every second to look for work.",
+  "t": "<strong>没有任何变化时，是什么唤醒了这个应用？</strong>要一份完整的清单。这里是那个 50 毫秒的时钟，以及每块面板各有一个每秒醒来找活干的 worker。"
+ },
+ "85f2efc038e9": {
+  "en": "Nobody asked for that, and nobody asked for the opposite either. This article shows how to run a performance pass with an AI: the numbers to write down first, the questions to ask, and a real before and after from an app that Claude wrote under a human’s architecture.",
+  "t": "没有人要求这样，也没有人要求不这样。本文介绍如何和 AI 一起做一轮性能优化：先写下哪些数字，要问哪些问题，以及一个真实的前后对比。这个应用由 Claude 编写，架构由人来定。"
+ },
+ "8dd14c3a97d5": {
+  "en": "<strong>It isn’t proof about AI in general.</strong> It is one app and one review.",
+  "t": "<strong>这不能证明 AI 普遍如何。</strong>这只是一个应用和一次评审。"
+ },
+ "90bcc2184075": {
+  "en": "The example",
+  "t": "示例"
+ },
+ "96710880d98f": {
+  "en": "<strong>Claude came back with 18 findings.</strong> The first one was the clock that ticks twenty times a second, even for a text that changes once a minute. My answer was “Go for it all.” The result is <a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager/commit/0ee91c1\">one commit</a> in 26 files that adds no new feature.",
+  "t": "<strong>Claude 带回了 18 条发现。</strong>第一条就是那个每秒走二十次的时钟，哪怕文字每分钟才变一次。我的回答是：“全都做。”结果是 26 个文件中的<a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager/commit/0ee91c1\">一个提交</a>，没有增加任何新功能。"
+ },
+ "96821c7b6e8d": {
+  "en": "<strong>Then I asked for a review.</strong> My request to Claude was to “do a code review of the code, try to find bottlenecks or things that can help make the app more efficient.” It ran as a new task, apart from the work that wrote the code.",
+  "t": "<strong>然后我要求做一次评审。</strong>我对 Claude 的要求是：“对代码做一次代码评审，试着找出瓶颈，或者能让应用更高效的地方。”它作为一个新任务运行，与编写代码的工作分开。"
+ },
+ "97f418e196a5": {
+  "en": "Simulated panels are good for counting. They don’t tell you what happens on a desk, so the app got <a href=\"../log-performance-once-a-minute/\">a log with one line a minute</a>, and I recorded it on my Framework Laptop 16:",
+  "t": "模拟面板适合计数。但它们不会告诉你桌面上发生了什么，所以应用有了<a href=\"../log-performance-once-a-minute/\">一份每分钟一行的日志</a>，我在自己的 Framework Laptop 16 上记录了它："
+ },
+ "9d8c2658078e": {
+  "en": "<strong>Can somebody else do this work?</strong> The panels can scroll a picture by themselves. Two more animations could use that. <a href=\"../let-the-device-do-the-animation/\">Let the device do the work</a> explains how.",
+  "t": "<strong>这项工作能让别人来做吗？</strong>面板可以自己滚动图片。还有两个动画可以利用这一点。<a href=\"../let-the-device-do-the-animation/\">让设备来做</a>解释了方法。"
+ },
+ "9f3c87c01050": {
+  "en": "On the laptop",
+  "t": "在笔记本上"
+ },
+ "a45ec4c7b067": {
+  "en": "<strong>The goal came first.</strong> My brief for the project said: “The goal is to keep the most window compliant, light interface.” The first version of <a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager/blob/main/docs/REQUIREMENTS.md\">the requirements</a> says that the app “uses almost no resources when idle”. It sets about 0% processor time and less than 60 MB of memory, and it rules out third-party packages in the finished app.",
+  "t": "<strong>先有目标。</strong>我给项目的说明写道：“目标是保持最符合 Windows 规范的轻量界面。”<a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager/blob/main/docs/REQUIREMENTS.md\">需求文档</a>的第一个版本说，应用“闲置时几乎不使用资源”。它定下的数字是大约 0% 的处理器时间和不到 60 MB 的内存，并且排除了成品应用里的第三方包。"
+ },
+ "a4bee5d69020": {
+  "en": "When Working Code Isn't Fast Code: Building a Performance Pass with Claude · Blog",
+  "t": "当能用的代码并不快时：和 Claude 一起做一轮性能优化 · 博客"
+ },
+ "b50f921e450c": {
+  "en": "LEDs off",
+  "t": "LED 关闭"
+ },
+ "b722ec55cec2": {
+  "en": "<strong>What do we create again and again, only to throw it away?</strong> Lists, small arrays for each command, a text layout that was worked out again although the text was the same.",
+  "t": "<strong>我们反复创建又立刻扔掉的是什么？</strong>列表、每条命令用的小数组，以及文字没变却重新计算的文字布局。"
+ },
+ "ba4f761fe43e": {
+  "en": "A budget has a situation and a number. “Fast” is a wish. “0% when nothing moves” is something that a test can fail.",
+  "t": "预算包含一种情形和一个数字。“快”是愿望。“没有东西在动时为 0%”是测试可以判为失败的东西。"
+ },
+ "bcc7fc51f0a1": {
+  "en": "If you have an app that works and should cost less to run, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can go through it with you, budget first.",
+  "t": "如果你有一个能用、但运行开销应该更低的应用，<a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> 可以和你一起过一遍，先从预算开始。"
+ },
+ "be96793c24be": {
+  "en": "Old TV effect",
+  "t": "老电视效果"
+ },
+ "c89acba21024": {
+  "en": "Ask “why” about the answers as well. In <a href=\"https://community.frame.work/t/led-matrix-windows-app-white-rabbit/85889/11\">a discussion about the app</a>, I put it like this: “the more detailed the info, the more you question it, and the more you push it to create Claude rules and structure, the more changes you catch when Claude slips up and vibe-codes instead of executing the grunt work you structured.”",
+  "t": "对答案也要追问“为什么”。在<a href=\"https://community.frame.work/t/led-matrix-windows-app-white-rabbit/85889/11\">一次关于这个应用的讨论</a>里，我是这样说的：“信息越详细，你就越会去质疑它；你越推动它建立 Claude 规则和结构，当 Claude 失误、去搞氛围编程而不是执行你安排好的苦活时，你抓到的改动就越多。”"
+ },
+ "ca78d66edd30": {
+  "en": "<strong>Say which memory you mean.</strong> My target was less than 60 MB for the app itself with the window closed, and the log shows 52 to 53 MB. The total was 101 to 104 MB, because Windows also counts what the app can share with other programs. The requirements document only said “working set”, which is the total, so an AI that read it would have checked the wrong number. <a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager/pull/5\">The corrected line</a> names the exact measure. Do that for every limit you write down.",
+  "t": "<strong>说清楚你指的是哪种内存。</strong>我的目标是窗口关闭时应用本身不到 60 MB，日志显示为 52 到 53 MB。总量是 101 到 104 MB，因为 Windows 还会计入应用可以与其他程序共享的部分。需求文档当时只写了“working set”，也就是总量，所以读到它的 AI 会检查错误的数字。<a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager/pull/5\">更正后的那一行</a>写明了确切的度量。你写下的每个上限都该这样做。"
+ },
+ "cbdeb6594f5c": {
+  "en": "Clock (HH:MM)",
+  "t": "时钟（HH:MM）"
+ },
+ "cec638781913": {
+  "en": "<strong>The design was a discussion.</strong> Before the animations were built, <a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager/blob/main/docs/proposals/ANIMATION-TEXT-CRT.md\">a proposal</a> listed what the device can do, a target for each kind of picture, and questions for the owner. The answers are written at the end of it.",
+  "t": "<strong>设计是讨论出来的。</strong>在做动画之前，<a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager/blob/main/docs/proposals/ANIMATION-TEXT-CRT.md\">一份提案</a>列出了设备能做什么、每种图片的目标，以及要问所有者的问题。答案写在提案末尾。"
+ },
+ "d39b6fed3044": {
+  "en": "<strong>Option C: Give it a budget and question the design.</strong> You decide what the app may cost and where that cost comes from. The AI finds the places, writes the code and the tests. You measure.",
+  "t": "<strong>方案 C：给它一个预算，并质疑设计。</strong>由你决定应用可以花多少开销，以及开销从哪里来。AI 找出这些地方，编写代码和测试。你来测量。"
+ },
+ "d93a5d55fdf7": {
+  "en": "300 to 850",
+  "t": "300 到 850"
+ },
+ "dbbefc868c02": {
+  "en": "<strong>What runs while nobody is looking?</strong> The preview in the window kept moving while the window was minimized. The project’s website got the same treatment: “When the user scrolls away from the animation, have it pause.”",
+  "t": "<strong>没有人看的时候，什么在运行？</strong>窗口最小化时，窗口里的预览还在动。项目的网站也得到了同样的处理：“当用户滚动离开动画时，让它暂停。”"
+ },
+ "e0d9694f1abb": {
+  "en": "<strong>Option B: Ask the AI to “make it faster”.</strong> You get changes, and some of them help. But the AI has to guess what matters to you. It may speed up a function that takes one thousandth of the time and leave the timer that never stops.",
+  "t": "<strong>方案 B：让 AI“把它变快”。</strong>你会得到一些改动，其中有些有帮助。但 AI 只能猜什么对你重要。它可能加快了一个只占千分之一时间的函数，却留着那个从不停止的定时器。"
+ },
+ "e6edf1d31ebc": {
+  "en": "<strong>Do we send something that the other side already has?</strong> The app sent both pictures again whenever a setting changed or the window opened. Now it skips a picture that is already on the panel.",
+  "t": "<strong>我们是否发送了对方已经有的东西？</strong>每当设置改变或窗口打开，应用都会重新发送两张图片。现在它会跳过面板上已有的图片。"
+ },
+ "e809ed45da07": {
+  "en": "Ask for the next review when the next big feature is done, again as a task of its own.",
+  "t": "下一个大功能完成后，再要求做一次评审，同样作为单独的任务。"
+ },
+ "eba1b6843bd4": {
+  "en": "Digital rain still sends 9,600 commands a minute, exactly as many as before. Its drops fall at random, so the panel can’t repeat them by itself, and each picture has shades of gray, which take ten commands instead of one.",
+  "t": "数字雨仍然每分钟发送 9,600 条命令，和以前一模一样。它的雨滴随机落下，所以面板没法自己重复，而且每张图片都有灰阶，需要十条命令而不是一条。"
+ },
+ "ec10e61f7e31": {
+  "en": "Ask the AI for that test in the same change as the improvement. It is good at this, and it doesn’t get bored.",
+  "t": "让 AI 在做改进的同一个改动里写好这个测试。它很擅长这个，而且不会觉得无聊。"
+ },
+ "ee1e2aff8576": {
+  "en": "Window open, with live preview",
+  "t": "窗口打开，带实时预览"
+ },
+ "f0b4c63eea7f": {
+  "en": "Step 2: Ask seven questions",
+  "t": "第 2 步：问七个问题"
+ },
+ "f1a3c3bf83b6": {
+  "en": "Replace your own fixed timers with <a href=\"../replace-a-fixed-timer/\">a clock that waits</a>.",
+  "t": "用<a href=\"../replace-a-fixed-timer/\">会等待的时钟</a>替换你自己的固定定时器。"
+ },
+ "f22b45bb60d4": {
+  "en": "<strong>What did we get for this package?</strong> That answer has <a href=\"../call-windows-directly-instead-of-adding-a-nuget-package/\">its own article</a>.",
+  "t": "<strong>这个包给我们带来了什么？</strong>这个答案有<a href=\"../call-windows-directly-instead-of-adding-a-nuget-package/\">单独的一篇文章</a>。"
+ },
+ "f5c560e6c758": {
+  "en": "Step 3: Measure both versions the same way",
+  "t": "第 3 步：用同样的方式测量两个版本"
+ },
+ "f7d63124a0da": {
+  "en": "<strong>It isn’t a battery test.</strong> Nobody measured how much longer the laptop runs.",
+  "t": "<strong>这不是电池测试。</strong>没有人测量过笔记本能多用多久。"
+ },
+ "f8253bbb321f": {
+  "en": "What this does not show",
+  "t": "这没有说明什么"
+ },
+ "f92f1566698e": {
+  "en": "For this article, the version before the pass and the commit itself ran side by side for one minute per situation. The panels were simulated, so that every command could be counted.",
+  "t": "为了写这篇文章，优化之前的版本和那个提交本身并排运行，每种情形一分钟。面板是模拟的，这样每条命令都能数到。"
+ },
+ "fc4233060a8d": {
+  "en": "0.3 to 1.6%",
+  "t": "0.3% 到 1.6%"
+ },
+ "fc857407a54b": {
+  "en": "The clock is the row to look at. Both versions sent the same two pictures to the panels in that minute. All the rest was checking.",
+  "t": "该看的是时钟那一行。在那一分钟里，两个版本发给面板的都是同样的两张图片。其余的全是检查。"
+ },
+ "fdc70fc0b8f3": {
+  "en": "Put it where the AI reads it at the start of every session, such as <code>CLAUDE.md</code>:",
+  "t": "把它放在 AI 每次会话开始时都会读的地方，例如 <code>CLAUDE.md</code>："
+ },
+ "ff221d4752ce": {
+  "en": "CPU",
+  "t": "CPU"
+ }
+}

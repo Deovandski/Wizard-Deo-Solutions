@@ -1,0 +1,138 @@
+{
+ "035071d7573c": {
+  "en": "<strong>Option A: Fix the output by hand.</strong> It works once. The export runs again on Tuesday.",
+  "t": "<strong>Phương án A: Sửa đầu ra bằng tay.</strong> Được một lần. Thứ Ba lại xuất nữa."
+ },
+ "03b34e8afed0": {
+  "en": "The rules",
+  "t": "Các quy tắc"
+ },
+ "168fa3bfe0c9": {
+  "en": "If your build depends on fixes that only one person remembers, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you turn them into steps that run by themselves.",
+  "t": "Nếu build của bạn phụ thuộc vào những bản sửa mà chỉ một người nhớ, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> có thể giúp bạn biến chúng thành những bước tự chạy."
+ },
+ "199d059c5d55": {
+  "en": "Step 2: Look before you change anything",
+  "t": "Bước 2: Nhìn trước khi thay đổi bất cứ thứ gì"
+ },
+ "1ba95296ba22": {
+  "en": "<strong>Look for the exact text, and expect it exactly once.</strong> If it is missing, the tool has changed. If it is there twice, you don’t know which one you are changing.",
+  "t": "<strong>Tìm đúng văn bản khớp hoàn toàn, và mong nó xuất hiện đúng một lần.</strong> Nếu thiếu, công cụ đã thay đổi. Nếu có hai, bạn không biết mình đang đổi cái nào."
+ },
+ "1bdb5a632191": {
+  "en": "My fishing game is made with Godot, which can export a game as a web page that also works offline. Its offline part answered from the saved copy first. After a new release, players could still get the old game. The game needed the opposite: the newest version first, and the saved copy for bad connections. Godot writes that file itself, on every export.",
+  "t": "Game câu cá của tôi làm bằng Godot, công cụ có thể xuất game thành một trang web chạy được cả khi ngoại tuyến. Phần ngoại tuyến của nó trả lời từ bản đã lưu trước. Sau một bản phát hành mới, người chơi vẫn có thể nhận được game cũ. Game cần điều ngược lại: phiên bản mới nhất trước, và bản đã lưu dành cho kết nối kém. Godot tự viết tệp đó, trong mỗi lần xuất."
+ },
+ "1f8c1b5f371e": {
+  "en": "This is also what you want to show a colleague in a review: the difference, and the reason for each line.",
+  "t": "Đây cũng là thứ bạn muốn cho đồng nghiệp xem trong lúc review: phần khác biệt, và lý do cho từng dòng."
+ },
+ "24e470fe472f": {
+  "en": "<strong>Say why.</strong> Each change has a reason next to it. In a year, somebody has to decide whether it is still needed.",
+  "t": "<strong>Nói rõ vì sao.</strong> Mỗi thay đổi có một lý do bên cạnh. Một năm nữa, sẽ có người phải quyết định xem nó còn cần không."
+ },
+ "25f6a1c5544e": {
+  "en": "When the Generator Is Almost Right: Patching Files Another Tool Writes · Blog",
+  "t": "Khi trình tạo gần như đã đúng: Vá những tệp do công cụ khác viết ra · Blog"
+ },
+ "28bc7de189e9": {
+  "en": "Write down which version of the tool the patches were made for, and print it in the error message.",
+  "t": "Ghi lại các bản vá được làm cho phiên bản nào của công cụ, và in nó ra trong thông báo lỗi."
+ },
+ "3b5d4e306a6a": {
+  "en": "The script ends with an error, so the build stops. The changes to <code>index.html</code> would still have worked, and they weren’t written either. You read the new worker, decide whether your patch is still needed, and update one line.",
+  "t": "Script kết thúc bằng lỗi, nên build dừng lại. Các thay đổi cho <code>index.html</code> vẫn làm được, và chúng cũng không được ghi. Bạn đọc worker mới, quyết định xem bản vá còn cần không, và cập nhật một dòng."
+ },
+ "3f8b84407d42": {
+  "en": "<strong>It isn’t for large changes.</strong> Five short patches are easy to follow. When you replace half of a file, write your own file instead.",
+  "t": "<strong>Nó không dành cho thay đổi lớn.</strong> Năm bản vá ngắn thì dễ theo dõi. Khi bạn thay nửa tệp, hãy tự viết tệp của mình."
+ },
+ "3fc815ff4046": {
+  "en": "The first run without <code>--dry-run</code> writes the files. The second one has nothing to do:",
+  "t": "Lần chạy đầu không có <code>--dry-run</code> sẽ ghi các tệp. Lần thứ hai không còn gì để làm:"
+ },
+ "41a1d458e6fd": {
+  "en": "<strong>Option D: Search and replace that can say no.</strong> The same idea, with a few rules around it. That is what we build here.",
+  "t": "<strong>Phương án D: Tìm và thay thế biết nói không.</strong> Cùng ý tưởng đó, với vài quy tắc bao quanh. Đó là thứ chúng ta làm ở đây."
+ },
+ "458e386e8944": {
+  "en": "<strong>Option C: Search and replace after the export.</strong> One line of <code>sed</code> in your build does it. When the text isn’t there, <code>sed</code> changes nothing and reports nothing. The build stays green, and the old problem is back.",
+  "t": "<strong>Phương án C: Tìm và thay thế sau khi xuất.</strong> Một dòng <code>sed</code> trong build là xong. Khi không có văn bản đó, <code>sed</code> không thay đổi gì và không báo gì. Build vẫn xanh, và vấn đề cũ quay lại."
+ },
+ "4ea6bea54c04": {
+  "en": "The check for “already done” comes before the check for the old text, and the order matters. The second patch keeps <code>&lt;/title&gt;</code> and adds a line after it. The other way around, each run would add one more description.",
+  "t": "Phép kiểm tra “đã làm rồi” đến trước phép kiểm tra văn bản cũ, và thứ tự này quan trọng. Bản vá thứ hai giữ <code>&lt;/title&gt;</code> và thêm một dòng sau nó. Nếu làm ngược lại, mỗi lần chạy sẽ thêm một mô tả nữa."
+ },
+ "5edcb8f3ace5": {
+  "en": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Update-GodotWebExport\">Update-GodotWebExport</a> is the script for Godot, with the network-first worker and a few more fixes. It was written for the export of Godot 4.7.",
+  "t": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Update-GodotWebExport\">Update-GodotWebExport</a> là script dành cho Godot, với worker hỏi mạng trước và thêm vài bản sửa. Nó được viết cho bản xuất của Godot 4.7."
+ },
+ "7277ec806a8d": {
+  "en": "Pin the tool to that version, so that an update happens when you choose it. <a href=\"../check-every-program-your-build-downloads/\">Checking every program your build downloads</a> shows how.",
+  "t": "Ghim công cụ ở phiên bản đó, để việc cập nhật xảy ra khi bạn chọn. <a href=\"../check-every-program-your-build-downloads/\">Kiểm tra mọi chương trình mà build của bạn tải về</a> chỉ cách làm."
+ },
+ "786463bc7871": {
+  "en": "<strong>Option B: Change the tool.</strong> Look for this first. Many tools have a template or a setting for the part you need, and then you should use it. If they don’t, you would have to keep your own copy of the tool and update it forever.",
+  "t": "<strong>Phương án B: Thay đổi công cụ.</strong> Hãy tìm cách này trước. Nhiều công cụ có mẫu hoặc cài đặt cho phần bạn cần, và khi đó bạn nên dùng nó. Nếu không có, bạn sẽ phải giữ một bản sao riêng của công cụ và cập nhật nó mãi mãi."
+ },
+ "8322e67daf0e": {
+  "en": "<strong>Write nothing until every change has worked.</strong> A half-patched export is worse than the original, because it looks finished.",
+  "t": "<strong>Không ghi gì cho đến khi mọi thay đổi đều thành công.</strong> Một bản xuất vá dở còn tệ hơn bản gốc, vì trông nó như đã xong."
+ },
+ "93aef05dd48f": {
+  "en": "Save this as <code>patch_export.py</code>. It needs only Python. The list at the top is the part that you change.",
+  "t": "Lưu đoạn này thành <code>patch_export.py</code>. Nó chỉ cần Python. Danh sách ở trên cùng là phần bạn thay đổi."
+ },
+ "948b323354f0": {
+  "en": "Now pretend that the tool had an update. Its worker uses <code>??</code> where it had <code>||</code> before. It is one small change that no human would notice:",
+  "t": "Giờ hãy giả sử công cụ có bản cập nhật. Worker của nó dùng <code>??</code> ở chỗ trước đây là <code>||</code>. Đó là một thay đổi nhỏ mà không ai nhận ra:"
+ },
+ "a2ed95edee7f": {
+  "en": "Every project has a place where two tools almost fit together. A small patch is a fine way to close the gap. Just make sure that it speaks up when it stops working, because you will have forgotten about it by then.",
+  "t": "Dự án nào cũng có một chỗ mà hai công cụ gần như khớp với nhau. Một bản vá nhỏ là cách hay để khép khoảng hở lại. Chỉ cần chắc rằng nó sẽ lên tiếng khi ngừng hoạt động, vì đến lúc đó bạn đã quên nó rồi."
+ },
+ "b2bcd818622e": {
+  "en": "<strong>It doesn’t understand the file.</strong> It compares text. If the tool renames a function somewhere else, your patch can still fit and no longer do its job. Test the result as well.",
+  "t": "<strong>Nó không hiểu tệp.</strong> Nó so sánh văn bản. Nếu công cụ đổi tên một hàm ở chỗ khác, bản vá của bạn vẫn có thể khớp mà không còn làm đúng việc. Hãy thử cả kết quả."
+ },
+ "b39fc7c90142": {
+  "en": "Run the script right after the export, in the same command or workflow. If it is a separate step that people have to remember, you are back at Option A.",
+  "t": "Chạy script ngay sau khi xuất, trong cùng lệnh hoặc cùng workflow. Nếu nó là một bước riêng mà người ta phải nhớ, bạn đã quay về Phương án A."
+ },
+ "be3a08eaa12d": {
+  "en": "A tool exports your report, your game or your documentation as a website. The result is good, except for three lines. The page has the wrong language, there is no description, and visitors keep seeing yesterday’s version. You fix the three lines by hand. The next export writes the old ones back.",
+  "t": "Một công cụ xuất báo cáo, game hay tài liệu của bạn thành website. Kết quả tốt, trừ ba dòng. Trang ghi sai ngôn ngữ, không có mô tả, và khách truy cập cứ thấy phiên bản hôm qua. Bạn sửa ba dòng đó bằng tay. Lần xuất kế tiếp lại ghi các dòng cũ trở lại."
+ },
+ "bf2d324e2ed7": {
+  "en": "Do this test with your own list. A check that has never failed might not be able to.",
+  "t": "Hãy làm phép thử này với danh sách của chính bạn. Một phép kiểm tra chưa từng thất bại có thể là không biết thất bại."
+ },
+ "c9e052c84c1d": {
+  "en": "Change the output safely, and find out on the day the tool changes.",
+  "t": "Thay đổi đầu ra một cách an toàn, và biết ngay vào ngày công cụ thay đổi."
+ },
+ "d305b439c487": {
+  "en": "<strong>Check the license.</strong> You are publishing a changed version of somebody else’s code. Most build tools allow that for their output, but look it up.",
+  "t": "<strong>Kiểm tra giấy phép.</strong> Bạn đang phát hành phiên bản đã sửa của mã người khác. Hầu hết công cụ build cho phép điều đó với đầu ra của chúng, nhưng hãy tra lại."
+ },
+ "d31f1a47a893": {
+  "en": "Step 3: Run it, and run it again",
+  "t": "Bước 3: Chạy, rồi chạy lại"
+ },
+ "d4cd9998d81f": {
+  "en": "<strong>It doesn’t replace asking.</strong> If the fix would help everybody, report it to the people who make the tool. The best patch is the one that you can delete.",
+  "t": "<strong>Nó không thay cho việc hỏi.</strong> Nếu bản sửa giúp ích cho mọi người, hãy báo cho những người làm ra công cụ. Bản vá tốt nhất là bản vá bạn xóa đi được."
+ },
+ "dd2ca6aba64f": {
+  "en": "This article shows how to make those fixes with a small script after every export. The interesting part isn’t the replacing. It is what happens a year later, when an update of the tool changes its output and your fix no longer fits.",
+  "t": "Bài viết này chỉ cách sửa bằng một script nhỏ sau mỗi lần xuất. Phần thú vị không phải là việc thay thế. Đó là chuyện xảy ra một năm sau, khi một bản cập nhật của công cụ thay đổi đầu ra và bản sửa của bạn không còn khớp."
+ },
+ "e365cd4c7770": {
+  "en": "Step 1: The script",
+  "t": "Bước 1: Script"
+ },
+ "e3cda111e275": {
+  "en": "<strong>Allow a second run.</strong> If the new text is already there, say so and move on.",
+  "t": "<strong>Cho phép chạy lần thứ hai.</strong> Nếu văn bản mới đã có sẵn, hãy báo rồi đi tiếp."
+ }
+}

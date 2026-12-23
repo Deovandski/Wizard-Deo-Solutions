@@ -1,0 +1,134 @@
+{
+ "0be5148f1dc5": {
+  "en": "You load a list of project statuses into a new system. One of them has a typo, so you fix the file and load it again. Now every status is there twice. Half of your records point to the old ones, and nobody can tell which is which.",
+  "t": "Du lädst eine Liste von Projektstatus in ein neues System. Einer hat einen Tippfehler, also korrigierst du die Datei und lädst sie noch einmal. Jetzt ist jeder Status zweimal da. Die Hälfte deiner Datensätze zeigt auf die alten, und niemand kann sagen, welcher welcher ist."
+ },
+ "17d289c4a767": {
+  "en": "The first file has three statuses. In the second file, somebody added “On hold” in the middle:",
+  "t": "Die erste Datei hat drei Status. In der zweiten hat jemand „On hold“ in der Mitte eingefügt:"
+ },
+ "19857a13cfb8": {
+  "en": "<strong>These IDs aren’t secret.</strong> Anybody who knows the namespace and the name can calculate the ID. Never use them for password resets or private links.",
+  "t": "<strong>Diese IDs sind nicht geheim.</strong> Wer den Namensraum und den Namen kennt, kann die ID berechnen. Nutze sie nie zum Zurücksetzen von Passwörtern oder für private Links."
+ },
+ "1a99638e56f3": {
+  "en": "When Every Import Creates Duplicates: Making IDs from Names · Blog",
+  "t": "Wenn jeder Import Duplikate erzeugt: IDs aus Namen machen · Blog"
+ },
+ "1b7e27d4b102": {
+  "en": "<strong>Option C: Make the ID from the name.</strong> A standard kind of ID, version 5, is calculated from text. You can work it out on any computer without asking the system, and links between rows are easy, because you can calculate the other row’s ID too.",
+  "t": "<strong>Option C: Die ID aus dem Namen machen.</strong> Eine genormte Art von ID, Version 5, wird aus Text berechnet. Du kannst sie auf jedem Computer ausrechnen, ohne das System zu fragen, und Verknüpfungen zwischen Zeilen sind einfach, weil du auch die ID der anderen Zeile berechnen kannst."
+ },
+ "20718da46618": {
+  "en": "<strong>It doesn’t adopt old rows.</strong> Rows that already have random IDs stay as they are. Start with a clean environment, or move the links over first.",
+  "t": "<strong>Es übernimmt keine alten Zeilen.</strong> Zeilen, die schon zufällige IDs haben, bleiben, wie sie sind. Fang mit einer sauberen Umgebung an, oder zieh zuerst die Verknüpfungen um."
+ },
+ "296a16ab24eb": {
+  "en": "<strong>Option B: Look up each row first.</strong> Search by name, update the row if it exists, and create it if it doesn’t. This works. It needs a connection to the system while you prepare the data, and every link between two rows needs another search.",
+  "t": "<strong>Option B: Jede Zeile erst nachschlagen.</strong> Such nach dem Namen, aktualisiere die Zeile, wenn es sie gibt, und leg sie an, wenn nicht. Das klappt. Es braucht eine Verbindung zum System, während du die Daten vorbereitest, und jede Verknüpfung zwischen zwei Zeilen braucht noch eine Suche."
+ },
+ "2c9225c7edbe": {
+  "en": "The namespace is a fixed ID that belongs to you. It keeps your “Active” apart from the “Active” of anybody else who uses the same method. Make your own once, with <code>python3 -c \"import uuid; print(uuid.uuid4())\"</code>, and never change it, because all your IDs change with it.",
+  "t": "Der Namensraum ist eine feste ID, die dir gehört. Er hält dein „Active“ vom „Active“ aller anderen getrennt, die dieselbe Methode nutzen. Erzeuge einmal deinen eigenen, mit <code>python3 -c \"import uuid; print(uuid.uuid4())\"</code>, und ändere ihn nie, denn mit ihm ändern sich alle deine IDs."
+ },
+ "42dd07a53d9b": {
+  "en": "Doing it in another language",
+  "t": "In einer anderen Sprache"
+ },
+ "4f56b40045c0": {
+  "en": "How you load the rows matters. The script’s data package carries the IDs. A CSV file loaded with <strong>Import from CSV</strong> doesn’t, so Dataverse gives each row a new random ID, and loading the file twice brings the duplicates back.",
+  "t": "Es kommt darauf an, wie du die Zeilen lädst. Das Datenpaket des Skripts trägt die IDs. Eine CSV-Datei, die mit <strong>Aus CSV importieren</strong> geladen wird, tut das nicht, also gibt Dataverse jeder Zeile eine neue zufällige ID, und die Datei zweimal zu laden bringt die Duplikate zurück."
+ },
+ "5774f839921b": {
+  "en": "<strong>Watch the separator.</strong> <code>stable_id(\"a/b\", \"c\")</code> and <code>stable_id(\"a\", \"b/c\")</code> give the same ID. If your names can contain a slash, use a separator that they can’t contain.",
+  "t": "<strong>Achte auf das Trennzeichen.</strong> <code>stable_id(\"a/b\", \"c\")</code> und <code>stable_id(\"a\", \"b/c\")</code> ergeben dieselbe ID. Wenn deine Namen einen Schrägstrich enthalten können, nimm ein Trennzeichen, das sie nicht enthalten können."
+ },
+ "581da07869d9": {
+  "en": "Save this as <code>ids.py</code>. Python has everything that it needs.",
+  "t": "Speichere das als <code>ids.py</code>. Python hat alles, was es braucht."
+ },
+ "599633f85584": {
+  "en": "Step 2: Load with it",
+  "t": "Schritt 2: Damit laden"
+ },
+ "7d1f5808d2f6": {
+  "en": "The cause is the ID. Each load gave every row a new random one, so the system had no way to know that it had seen “Active” before. This article shows how to make the ID from the name, so that loading a file again updates the rows that are already there.",
+  "t": "Die Ursache ist die ID. Jedes Laden hat jeder Zeile eine neue zufällige gegeben, also konnte das System nicht wissen, dass es „Active“ schon einmal gesehen hat. Dieser Artikel zeigt, wie du die ID aus dem Namen machst, damit ein erneutes Laden die Zeilen aktualisiert, die schon da sind."
+ },
+ "801ae2d6385c": {
+  "en": "Step 1: One function",
+  "t": "Schritt 1: Eine Funktion"
+ },
+ "836dd33a849d": {
+  "en": "<strong>A new name is a new thing.</strong> Rename “Active” to “In progress” and you get a second row, while the old one stays. If names change often, give each row a short code that never changes, and make the ID from the code.",
+  "t": "<strong>Ein neuer Name ist etwas Neues.</strong> Benenne „Active“ in „In progress“ um, und du bekommst eine zweite Zeile, während die alte bleibt. Wenn sich Namen oft ändern, gib jeder Zeile einen kurzen Code, der sich nie ändert, und mach die ID aus dem Code."
+ },
+ "88cb7577680e": {
+  "en": "This example uses SQLite, so that you can run it as it is. It adds a row when the ID is new and updates the row when it isn’t.",
+  "t": "Dieses Beispiel nutzt SQLite, damit du es so ausführen kannst, wie es ist. Es fügt eine Zeile hinzu, wenn die ID neu ist, und aktualisiert die Zeile, wenn nicht."
+ },
+ "8f73bda31301": {
+  "en": "<strong>Decide what counts as the same name.</strong> The function ignores capital letters and spaces at the ends. “On hold” and “On-hold” are still two names.",
+  "t": "<strong>Entscheide, was als derselbe Name zählt.</strong> Die Funktion ignoriert Großbuchstaben und Leerzeichen an den Enden. „On hold“ und „On-hold“ sind immer noch zwei Namen."
+ },
+ "96f216dd3efa": {
+  "en": "Print the IDs that a build would create, and compare the list with the previous build. A line that disappears is a renamed item that will leave an old copy behind.",
+  "t": "Gib die IDs aus, die ein Build erzeugen würde, und vergleiche die Liste mit dem vorigen Build. Eine Zeile, die verschwindet, ist ein umbenannter Eintrag, der eine alte Kopie zurücklassen wird."
+ },
+ "9af41a843a0c": {
+  "en": "My <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/New-DataverseSolution\">New-DataverseSolution</a> script makes all its IDs this way, for views, forms, security roles, flows and starting rows. In a test, two builds of its example gave rows with the same IDs both times, and that is what lets a second import update the first one. The test stopped at the finished files and didn’t import them into Dataverse, so try it in a development environment first.",
+  "t": "Mein Skript <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/New-DataverseSolution\">New-DataverseSolution</a> macht alle seine IDs auf diese Weise, für Ansichten, Formulare, Sicherheitsrollen, Flows und Startzeilen. In einem Test ergaben zwei Builds seines Beispiels beide Male Zeilen mit denselben IDs, und genau das lässt einen zweiten Import den ersten aktualisieren. Der Test endete bei den fertigen Dateien und hat sie nicht in Dataverse importiert, also probier es zuerst in einer Entwicklungsumgebung."
+ },
+ "a0c4b868e968": {
+  "en": "The first two are the same view, written with different capital letters. The third is a form with the same name, and the first word keeps it apart from the view. The last one has a new name, so it is a new thing.",
+  "t": "Die ersten beiden sind dieselbe Ansicht, mit unterschiedlicher Groß- und Kleinschreibung. Die dritte ist ein Formular mit demselben Namen, und das erste Wort trennt es von der Ansicht. Die letzte hat einen neuen Namen, also ist sie etwas Neues."
+ },
+ "a9c555727986": {
+  "en": "Keep the namespace in the same file as the function, with a comment that says never to change it. An AI agent that tidies up your code should be told as well.",
+  "t": "Bewahre den Namensraum in derselben Datei auf wie die Funktion, mit einem Kommentar, dass er nie geändert werden darf. Einem KI-Agenten, der deinen Code aufräumt, solltest du das auch sagen."
+ },
+ "b23b734d08b7": {
+  "en": "The same name gives the same ID, on every computer, every time.",
+  "t": "Derselbe Name ergibt dieselbe ID, auf jedem Computer, jedes Mal."
+ },
+ "b2c619f8549d": {
+  "en": "What to watch for",
+  "t": "Worauf du achten solltest"
+ },
+ "c1c3ce528ed8": {
+  "en": ".NET has one trap. It stores the first half of a GUID in a different byte order. Use <code>ToByteArray(bigEndian: true)</code> and the matching constructor, which need .NET 8 or newer. Without them you get an ID that looks right and matches nothing.",
+  "t": ".NET hat eine Falle. Es speichert die erste Hälfte einer GUID in einer anderen Byte-Reihenfolge. Nimm <code>ToByteArray(bigEndian: true)</code> und den passenden Konstruktor, die .NET 8 oder neuer brauchen. Ohne sie bekommst du eine ID, die richtig aussieht und zu nichts passt."
+ },
+ "c500ae09911e": {
+  "en": "Most duplicate data doesn’t come from careless people. It comes from an import that couldn’t recognize its own rows. If you make the ID from the name, you can run the same import as many times as you like, and that makes fixing a typo boring again.",
+  "t": "Die meisten doppelten Daten kommen nicht von unachtsamen Leuten. Sie kommen von einem Import, der seine eigenen Zeilen nicht erkennen konnte. Wenn du die ID aus dem Namen machst, kannst du denselben Import so oft ausführen, wie du willst, und einen Tippfehler zu korrigieren ist wieder langweilig."
+ },
+ "cacd8521a494": {
+  "en": "Step 3: Use it in Dataverse",
+  "t": "Schritt 3: In Dataverse verwenden"
+ },
+ "d2ff987a4d8d": {
+  "en": "There is one new row and no duplicates. “Done” moved to fourth place and kept its ID, so every record that points to it still does.",
+  "t": "Es gibt eine neue Zeile und keine Duplikate. „Done“ ist auf den vierten Platz gerückt und hat seine ID behalten, also zeigt jeder Datensatz, der darauf zeigte, immer noch darauf."
+ },
+ "e46ed6fe16d6": {
+  "en": "The method is a standard, <a href=\"https://www.rfc-editor.org/rfc/rfc9562\">RFC 9562</a>, so other languages give the same answer. The same ID came out of Python, Node and .NET in a test.",
+  "t": "Die Methode ist ein Standard, <a href=\"https://www.rfc-editor.org/rfc/rfc9562\">RFC 9562</a>, also geben andere Sprachen dieselbe Antwort. In einem Test kam aus Python, Node und .NET dieselbe ID heraus."
+ },
+ "e9fc3544750c": {
+  "en": "Option C fits data that belongs to the setup of a system: statuses, categories, countries, roles, templates and views.",
+  "t": "Option C passt zu Daten, die zur Einrichtung eines Systems gehören: Status, Kategorien, Länder, Rollen, Vorlagen und Ansichten."
+ },
+ "edf40503eb68": {
+  "en": "<strong>Option A: Random IDs.</strong> This is what you get when you do nothing. They are right for records that people create, such as orders, because two orders with the same text are still two orders.",
+  "t": "<strong>Option A: Zufällige IDs.</strong> Die bekommst du, wenn du nichts tust. Sie sind richtig für Datensätze, die Menschen anlegen, wie Bestellungen, denn zwei Bestellungen mit demselben Text sind immer noch zwei Bestellungen."
+ },
+ "f6250667f477": {
+  "en": "Dataverse lets you choose the ID of a record when you create it. Its <a href=\"https://learn.microsoft.com/en-us/power-apps/developer/data-platform/use-upsert-insert-update-record\">upsert</a> request does the same as the example above: it updates the record with that ID, or creates it when there is none.",
+  "t": "Dataverse lässt dich die ID eines Datensatzes beim Anlegen selbst wählen. Seine <a href=\"https://learn.microsoft.com/en-us/power-apps/developer/data-platform/use-upsert-insert-update-record\">Upsert</a>-Anfrage tut dasselbe wie das Beispiel oben: Sie aktualisiert den Datensatz mit dieser ID oder legt ihn an, wenn es keinen gibt."
+ },
+ "f81094e81ea0": {
+  "en": "If your imports leave duplicates behind, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you find the cause and make them safe to run twice.",
+  "t": "Wenn deine Importe Duplikate hinterlassen, kann <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> dir helfen, die Ursache zu finden und sie gefahrlos zweimal ausführbar zu machen."
+ }
+}

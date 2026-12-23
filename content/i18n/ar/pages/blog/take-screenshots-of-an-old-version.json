@@ -1,0 +1,130 @@
+{
+ "1407894a9d20": {
+  "en": "<strong>Option A: Check out the old commit.</strong> <code>git checkout v0.1</code> turns your folder back in time. Git refuses when that would overwrite your changes, so you put them away first, and have to remember to bring them back.",
+  "t": "<strong>الخيار أ: استخرج الـ commit القديم.</strong> يعيد <code>git checkout v0.1</code> مجلدك إلى الماضي. ويرفض Git عندما يكون ذلك سيكتب فوق تغييراتك، فتضعها جانبًا أولًا، وعليك أن تتذكر استعادتها."
+ },
+ "36e97dca668b": {
+  "en": "I needed this for <a href=\"https://deovandski.github.io/Sinoi-the-fisherman/history.html\">the history page</a> of my fishing game. These are its home screens in version 0.1 and version 0.4. The left one was taken from the old code, when the game had already moved on to a later version.",
+  "t": "احتجت إلى هذا من أجل <a href=\"https://deovandski.github.io/Sinoi-the-fisherman/history.html\">صفحة تاريخ</a> لعبة الصيد الخاصة بي. هاتان شاشتاها الرئيسيتان في الإصدار 0.1 والإصدار 0.4. التُقطت اليسرى من الشيفرة القديمة، بعد أن كانت اللعبة قد انتقلت إلى إصدار لاحق."
+ },
+ "4400559e3e6f": {
+  "en": "It isn’t lost. Every version is in Git, and a program that ran then can usually run again. This article shows how to photograph an old version without touching the work you have open.",
+  "t": "لم تضِع. كل إصدار موجود في Git، والبرنامج الذي كان يعمل حينها يستطيع عادةً أن يعمل من جديد. يوضّح هذا المقال كيف تصوّر إصدارًا قديمًا دون أن تلمس العمل المفتوح لديك."
+ },
+ "46451147d50f": {
+  "en": "<strong>It isn’t proof.</strong> You made these pictures afterwards. On a public page, say so if it matters to the reader.",
+  "t": "<strong>ليس دليلًا.</strong> صنعت هذه الصور لاحقًا. وعلى صفحة عامة، اذكر ذلك إن كان يهم القارئ."
+ },
+ "5558c8520f06": {
+  "en": "<strong>Option C: A second folder on the same repository.</strong> Git calls it a <a href=\"https://git-scm.com/docs/git-worktree\">worktree</a>. It has the files of one commit, it shares the history with your normal folder, and it doesn’t notice your open changes.",
+  "t": "<strong>الخيار ج: مجلد ثانٍ على المستودع نفسه.</strong> يسميه Git ‏<a href=\"https://git-scm.com/docs/git-worktree\">worktree</a>. فيه ملفات commit واحد، ويشارك التاريخ مع مجلدك العادي، ولا يلاحظ تغييراتك المفتوحة."
+ },
+ "6a10918e5d57": {
+  "en": "<strong>It uses a small web server.</strong> Opening the file directly would break pages that load their styles from <code>/css</code>. The server picks a free port, so it doesn’t collide with the one you have running.",
+  "t": "<strong>يستخدم خادم ويب صغيرًا.</strong> فتح الملف مباشرة يُفسد الصفحات التي تحمّل أنماطها من <code>/css</code>. ويختار الخادم منفذًا حرًا، فلا يتعارض مع الخادم الذي تشغّله."
+ },
+ "77e6de28a697": {
+  "en": "Write the commit into your list of versions, so that anybody can take the same picture again. <a href=\"../build-a-history-page-from-git/\">Building a history page from Git</a> shows such a list.",
+  "t": "اكتب الـ commit في قائمة إصداراتك، ليستطيع أي شخص التقاط الصورة نفسها من جديد. ويعرض <a href=\"../build-a-history-page-from-git/\">بناء صفحة تاريخ من Git</a> قائمة كهذه."
+ },
+ "78d7e884721c": {
+  "en": "Why it is built this way",
+  "t": "لماذا بُني هكذا"
+ },
+ "7efcc4d5f1a4": {
+  "en": "For my game, the pictures also needed test data. A screen with an empty journal shows nothing. So each version has its own small script that makes up a saved game and opens the screens, written for the code of that day. A script written for today’s code would fail, because the names have changed since.",
+  "t": "بالنسبة إلى لعبتي، احتاجت الصور أيضًا إلى بيانات اختبار. فشاشة فيها دفتر يوميات فارغ لا تُظهر شيئًا. لذلك لكل إصدار سكربت صغير خاص به يختلق لعبة محفوظة ويفتح الشاشات، مكتوب لشيفرة ذلك اليوم. وكان سكربت مكتوب لشيفرة اليوم ليفشل، لأن الأسماء تغيّرت منذ ذلك الحين."
+ },
+ "810de6c3c319": {
+  "en": "<strong>It can’t bring back a server.</strong> A page that gets its data from a service shows today’s data, or an error. Use sample data.",
+  "t": "<strong>لا يستطيع إعادة خادم.</strong> الصفحة التي تأخذ بياناتها من خدمة تعرض بيانات اليوم، أو خطأ. استخدم بيانات نموذجية."
+ },
+ "8baed376e4dc": {
+  "en": "Save it as <code>old_shots.py</code>, and list the pages that you want in <code>PAGES</code>.",
+  "t": "احفظه باسم <code>old_shots.py</code>، واسرد الصفحات التي تريدها في <code>PAGES</code>."
+ },
+ "8bb28b86ccf0": {
+  "en": "Both pictures show their own version. The open change is in neither of them, and it is still there afterwards. The second folder is gone.",
+  "t": "تُظهر كل صورة إصدارها. والتغيير المفتوح ليس في أي منهما، وما زال موجودًا بعد ذلك. واختفى المجلد الثاني."
+ },
+ "9053d3840308": {
+  "en": "<strong>The cleanup is in <code>finally</code>.</strong> The folder is removed even when a page is missing or Chrome fails. A forgotten worktree isn’t dangerous, but Git remembers it. <code>git worktree prune</code> clears the list.",
+  "t": "<strong>التنظيف موجود في <code>finally</code>.</strong> يُزال المجلد حتى عندما تكون صفحة مفقودة أو يفشل Chrome. الـ worktree المنسي ليس خطرًا، لكن Git يتذكره. ويمسح <code>git worktree prune</code> القائمة."
+ },
+ "94ced296b12e": {
+  "en": "The test site has two versions, and a change that isn’t committed yet. Run the script from inside your repository:",
+  "t": "لموقع الاختبار إصداران، وتغيير لم يُحفظ في commit بعد. شغّل السكربت من داخل مستودعك:"
+ },
+ "9c242208aeed": {
+  "en": "If you have years of work and nothing to show for it, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you bring the old versions back long enough for a picture.",
+  "t": "إذا كانت لديك سنوات من العمل ولا شيء تُريه، فيمكن لـ <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> مساعدتك في إعادة الإصدارات القديمة وقتًا يكفي لالتقاط صورة."
+ },
+ "a99c0d94da6e": {
+  "en": "When You Forgot to Take Screenshots: Photographing an Old Version from Git · Blog",
+  "t": "عندما تنسى التقاط لقطات الشاشة: تصوير إصدار قديم من Git · المدونة"
+ },
+ "ad2b1ae22019": {
+  "en": "On Windows and macOS, <code>chrome</code> usually isn’t a command. Put the full path to the program in <code>CHROME</code> instead.",
+  "t": "على Windows وmacOS، لا يكون <code>chrome</code> أمرًا في العادة. ضع بدلًا من ذلك المسار الكامل للبرنامج في <code>CHROME</code>."
+ },
+ "b6940e9709f7": {
+  "en": "This is where old versions fight back. They may want an older Node, or a package that is no longer published. Try the version you need most, and give it a time limit. Only build old code that you trust, because installing packages runs other people’s scripts.",
+  "t": "هنا تقاوم الإصدارات القديمة. فقد تريد Node أقدم، أو حزمة لم تعد منشورة. جرّب الإصدار الذي تحتاج إليه أكثر من غيره، وضع له حدًا زمنيًا. ولا تبنِ إلا شيفرة قديمة تثق بها، لأن تثبيت الحزم يشغّل سكربتات أشخاص آخرين."
+ },
+ "c08e1b23e4a7": {
+  "en": "Photograph the version before your change and the version after it, and put both in the pull request.",
+  "t": "صوّر الإصدار الذي قبل تغييرك والإصدار الذي بعده، وضع كليهما في طلب السحب."
+ },
+ "c2797718bd57": {
+  "en": "When the project needs a build",
+  "t": "عندما يحتاج المشروع إلى بناء"
+ },
+ "c2aaad0e4e13": {
+  "en": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Capture-GodotScreens\">Capture-GodotScreens</a> does the same for games made with Godot, and can put a banner on each picture.",
+  "t": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Capture-GodotScreens\">Capture-GodotScreens</a> يفعل الشيء نفسه للألعاب المصنوعة بـ Godot، ويستطيع وضع شريط على كل صورة."
+ },
+ "cfc47d58742a": {
+  "en": "<strong>It stops when a page doesn’t exist.</strong> Without that check, you would get a neat picture of “File not found” and maybe publish it.",
+  "t": "<strong>يتوقف عندما لا توجد صفحة.</strong> من دون ذلك الفحص، ستحصل على صورة أنيقة لعبارة «File not found» وربما تنشرها."
+ },
+ "db4ecd6848ae": {
+  "en": "Take pictures at phone size too, by adding a second window size.",
+  "t": "التقط صورًا بحجم الهاتف أيضًا، بإضافة حجم نافذة ثانٍ."
+ },
+ "e0033cbdd2c8": {
+  "en": "The code is still there, so the pictures are too.",
+  "t": "الشيفرة ما زالت موجودة، وكذلك الصور."
+ },
+ "e0a3379fddaa": {
+  "en": "Two phone screens side by side. The first is a plain dark menu titled Sinoi the Fisherman with buttons such as Fish test and Export save. The second has pixel art of a sunset, a logo and a man fishing from a boat",
+  "t": "شاشتا هاتف جنبًا إلى جنب. الأولى قائمة داكنة بسيطة بعنوان Sinoi the Fisherman فيها أزرار مثل Fish test وExport save. وفي الثانية رسم بكسلي لغروب الشمس وشعار ورجل يصطاد من قارب"
+ },
+ "e5d5fcda10a1": {
+  "en": "Many sites have to be built first. Add the build after the worktree is made, and photograph its output folder instead:",
+  "t": "يجب بناء مواقع كثيرة أولًا. أضف البناء بعد إنشاء الـ worktree، وصوّر مجلد المخرجات بدلًا منه:"
+ },
+ "e6cdf841caa7": {
+  "en": "The best time to take a screenshot is the day you finish a version. The second best is any day after that, as long as the code still runs. Do it soon, because it gets harder every year.",
+  "t": "أفضل وقت لالتقاط لقطة شاشة هو اليوم الذي تكمل فيه إصدارًا. وثاني أفضل وقت هو أي يوم بعده، ما دامت الشيفرة تعمل. افعل ذلك قريبًا، لأنه يصعب أكثر كل سنة."
+ },
+ "e9af720d40ad": {
+  "en": "<strong>Option B: Clone the repository again.</strong> It is safe and simple. For a big project with a long history, it is also slow, and you do it for every version.",
+  "t": "<strong>الخيار ب: استنسخ المستودع مرة أخرى.</strong> هذا آمن وبسيط. لكنه بطيء أيضًا لمشروع كبير بتاريخ طويل، وتفعله لكل إصدار."
+ },
+ "eb79bd944684": {
+  "en": "<strong>It shows today’s browser.</strong> The page may have looked slightly different in the browser of that time.",
+  "t": "<strong>يُظهر متصفح اليوم.</strong> ربما بدت الصفحة مختلفة قليلًا في متصفح ذلك الوقت."
+ },
+ "f17c3a299161": {
+  "en": "<strong><code>--detach</code> keeps your branches clean.</strong> The worktree looks at a commit, not at a branch, so nothing you do there can move one.",
+  "t": "<strong><code>--detach</code> يُبقي فروعك نظيفة.</strong> ينظر الـ worktree إلى commit لا إلى فرع، فلا شيء تفعله هناك يستطيع تحريك فرع."
+ },
+ "f99322fbadde": {
+  "en": "You are writing a page about how far the project has come. You have the numbers and the dates. What you don’t have is a picture of the first version, because on the day it was finished, nobody thought of taking one.",
+  "t": "تكتب صفحة عن المسافة التي قطعها المشروع. لديك الأرقام والتواريخ. وما ليس لديك هو صورة للإصدار الأول، لأن أحدًا لم يفكّر في التقاط واحدة يوم اكتماله."
+ },
+ "fb3b8884f2fd": {
+  "en": "This version photographs a website, because most readers have one. It needs Python, Git and Chrome or Chromium, and nothing to install.",
+  "t": "تصوّر هذه النسخة موقع ويب، لأن معظم القراء لديهم موقع. تحتاج إلى Python وGit وChrome أو Chromium، ولا شيء للتثبيت."
+ }
+}

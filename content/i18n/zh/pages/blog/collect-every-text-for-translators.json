@@ -1,0 +1,174 @@
+{
+ "04125ff097dd": {
+  "en": "<strong>Option C: A script.</strong> It reads your scripts and your data files, and it runs in the build. It is worth it when much of the text is in data, or when nobody should have to remember the button.",
+  "t": "<strong>方案 C：一个脚本。</strong>它读取你的脚本和数据文件，并在构建时运行。当大量文本都在数据里，或者不该让任何人去记那个按钮时，它就值得。"
+ },
+ "04321e977670": {
+  "en": "<strong>One file for each language</strong>, such as <code>pt.po</code>, with the same texts and their translations. People, or an AI, fill them in.",
+  "t": "<strong>每种语言一个文件</strong>，例如 <code>pt.po</code>，包含同样的文本和对应的译文。由人或 AI 来填写。"
+ },
+ "0809625b39aa": {
+  "en": "The gettext tools do this part. <code>msgmerge</code> brings the new texts into each language and keeps what is already translated:",
+  "t": "这一步由 gettext 工具完成。<code>msgmerge</code> 把新文本带进每种语言，并保留已经翻译好的内容："
+ },
+ "0e2a15ec4c9c": {
+  "en": "Translators can only work with what they can see. A script that finds the text answers their question every time, not only on the day they ask. The conflicts it avoids are a bonus.",
+  "t": "译者只能处理他们看得到的内容。一个能找到文本的脚本，每次都能回答他们的问题，而不只是在他们开口的那一天。它避免的冲突则是额外的好处。"
+ },
+ "11ef6fe201c9": {
+  "en": "Text from your data goes through it as well, as <code>tr(fish.name)</code>. The script can’t see the name there, so you tell it which data file and field to read.",
+  "t": "来自数据的文本也要经过它，写成 <code>tr(fish.name)</code>。脚本在那里看不到名字，所以你要告诉它该读哪个数据文件和哪个字段。"
+ },
+ "165e234f49d5": {
+  "en": "The format",
+  "t": "格式"
+ },
+ "2151f95674c6": {
+  "en": "<strong>It doesn’t read scenes.</strong> Text that you typed into a label in the Godot editor isn’t found. Set it from a script, or use Godot’s own generator.",
+  "t": "<strong>它不读取场景。</strong>你在 Godot 编辑器里直接输入到标签中的文本不会被找到。请在脚本里设置它，或者使用 Godot 自带的生成器。"
+ },
+ "25159bb8ebd1": {
+  "en": "Save this as <code>collect_text.py</code> next to your <code>game</code> folder. It needs only Python. <code>DATA</code> lists the data files, and the fields in them that players see.",
+  "t": "把它保存为 <code>collect_text.py</code>，放在 <code>game</code> 文件夹旁边。它只需要 Python。<code>DATA</code> 列出数据文件，以及其中玩家看得到的字段。"
+ },
+ "28036034f41f": {
+  "en": "<strong>It doesn’t know plurals.</strong> “1 pearl” and “2 pearls” need <code>tr_n()</code>, and some languages have more than two forms. The longer version below handles them.",
+  "t": "<strong>它不懂复数。</strong>“1 pearl”和“2 pearls”需要 <code>tr_n()</code>，而且有些语言的复数形式不止两种。下面的加长版能处理它们。"
+ },
+ "377fbff73776": {
+  "en": "One file with every sentence, that changes only when a sentence does.",
+  "t": "一个文件装下每一句话，只有句子变了它才会变。"
+ },
+ "3f65b82b19b5": {
+  "en": "<strong>It is sorted by the English text.</strong> Sorted by script, two people who work on the same screen add their lines in the same place. Sorted by text, new lines land all over the file, and Git can merge them by itself. <a href=\"../build-a-merge-friendly-repo-for-ai-agents/\">Building a merge-friendly repository</a> has more of these.",
+  "t": "<strong>它按英文文本排序。</strong>如果按脚本排序，两个人在同一个界面上工作时，会把行加在同一个地方。按文本排序，新行会散落在整个文件里，Git 自己就能合并。<a href=\"../build-a-merge-friendly-repo-for-ai-agents/\">搭建一个便于合并的仓库</a>里有更多这样的做法。"
+ },
+ "4849bedc46f5": {
+  "en": "“Buy” is used in two places and gets translated once. The comments tell the translator where a text comes from. “Only bites after dark” is much easier to translate when you know that it is about an eel.",
+  "t": "“Buy”用在两个地方，但只需翻译一次。注释告诉译者一段文本来自哪里。知道“Only bites after dark”说的是一条鳗鱼，翻译起来就容易多了。"
+ },
+ "4e5f99452a35": {
+  "en": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/New-GodotPot\">New-GodotPot</a> is the longer version, with plurals and with rules for data files on the command line. For websites, there is <a href=\"../translate-a-static-site-ahead-of-time/\">translating a static site ahead of time</a>.",
+  "t": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/New-GodotPot\">New-GodotPot</a> 是加长版，支持复数，还能在命令行上为数据文件指定规则。对于网站，可以看<a href=\"../translate-a-static-site-ahead-of-time/\">提前翻译静态网站</a>。"
+ },
+ "5552c1d96210": {
+  "en": "<strong>There are no line numbers.</strong> Most tools write <code>scripts/shop.gd:42</code>. Add one line at the top of the script, and every number below it changes, along with the template. In my game, two open pull requests nearly always had a conflict in this file until the line numbers were removed.",
+  "t": "<strong>没有行号。</strong>大多数工具会写 <code>scripts/shop.gd:42</code>。在脚本顶部加一行，下面的每个行号都会变，模板也跟着变。在我的游戏里，去掉行号之前，两个同时打开的拉取请求几乎总会在这个文件里冲突。"
+ },
+ "5a2066f3d2d6": {
+  "en": "Step 2: Collect it",
+  "t": "第 2 步：收集文本"
+ },
+ "65176313d18e": {
+  "en": "When Translators Ask for the Text: Collecting Every String in Your Game · Blog",
+  "t": "当译者来要文本时：收集游戏里的每一句话 · 博客"
+ },
+ "68bd317c36c3": {
+  "en": "<strong>It doesn’t judge.</strong> A correct file can hold a bad translation. Ask a player who speaks the language.",
+  "t": "<strong>它不评判质量。</strong>一个格式正确的文件里也可能有糟糕的译文。请找一位说这种语言的玩家看看。"
+ },
+ "78cc9a41fbd9": {
+  "en": "Somebody offers to translate your game into Portuguese. All they need is the text. It is in forty scripts, in the list of fish, in the names of the towns, and in one message that only shows up when the bag is full. You copy what you can find into a spreadsheet. A week later you change three sentences, and the spreadsheet is wrong.",
+  "t": "有人愿意把你的游戏翻译成葡萄牙语。他们只需要文本。文本散落在四十个脚本里、鱼的列表里、城镇的名字里，还有一条只在背包满了时才出现的消息里。你把能找到的都复制到一张电子表格里。一周后你改了三句话，表格就不对了。"
+ },
+ "7e348f623f86": {
+  "en": "Step 4: Let the build check it",
+  "t": "第 4 步：让构建来检查"
+ },
+ "87c813eb9257": {
+  "en": "Step 3: Update the languages",
+  "t": "第 3 步：更新各语言"
+ },
+ "8e54c466f99b": {
+  "en": "<strong>Option A: A spreadsheet.</strong> Godot reads CSV files too. For a small game with two languages, this is enough.",
+  "t": "<strong>方案 A：电子表格。</strong>Godot 也能读取 CSV 文件。对只有两种语言的小游戏来说，这就够了。"
+ },
+ "94e7b2fec9d2": {
+  "en": "In the second one, the finished sentence exists only while the game runs. No tool can find it in the code, and no translator can move the number to where their language needs it.",
+  "t": "在第二种写法里，完整的句子只在游戏运行时才存在。没有工具能在代码里找到它，也没有译者能把数字移到自己语言需要的位置。"
+ },
+ "a2107ce9ada1": {
+  "en": "It kept the old translation as a suggestion and marked it <code>fuzzy</code>. Godot doesn’t show fuzzy texts, so the player sees English until somebody has looked at it.",
+  "t": "它把旧译文留作建议，并标记为 <code>fuzzy</code>。Godot 不会显示 fuzzy 文本，所以在有人看过之前，玩家看到的是英文。"
+ },
+ "a75d37b6b79a": {
+  "en": "<strong>A template</strong>, <code>messages.pot</code>, with every English text and no translations. A script writes it.",
+  "t": "<strong>一个模板</strong>，<code>messages.pot</code>，包含所有英文文本，没有译文。由脚本写出。"
+ },
+ "aaea01866b3e": {
+  "en": "Use the same idea for an app. Change the pattern in <code>CALL</code> to the function that your code uses.",
+  "t": "把同样的思路用在应用上。把 <code>CALL</code> 里的模式改成你的代码所用的函数。"
+ },
+ "ae9042d2bdd0": {
+  "en": "In the test, “Fish market” became “The fish market” after it had been translated. This is what <code>msgmerge</code> made of it:",
+  "t": "在测试中，“Fish market”在翻译之后变成了“The fish market”。<code>msgmerge</code> 是这样处理的："
+ },
+ "af1205f2a6ee": {
+  "en": "<strong>It reads one line at a time.</strong> It doesn’t see a <code>tr()</code> call with its text on the next line.",
+  "t": "<strong>它一次只读一行。</strong>如果 <code>tr()</code> 调用的文本写在下一行，它就看不到。"
+ },
+ "b6c8ba53e73e": {
+  "en": "Keep a short list of names and how to write them in each language, and give it to every translator, human or AI.",
+  "t": "维护一份简短的名称表，写明每种语言里怎么写，并交给每一位译者，不管是人还是 AI。"
+ },
+ "c2678f20ffc5": {
+  "en": "Godot <a href=\"https://docs.godotengine.org/en/4.7/tutorials/i18n/localization_using_gettext.html\">reads <code>.po</code> files directly</a>. So do many other tools, and free editors such as Poedit.",
+  "t": "Godot <a href=\"https://docs.godotengine.org/en/4.7/tutorials/i18n/localization_using_gettext.html\">可以直接读取 <code>.po</code> 文件</a>。许多其他工具也可以，还有 Poedit 这样的免费编辑器。"
+ },
+ "c540bba859c4": {
+  "en": "Two choices were made on purpose, and both were learned from real merge conflicts.",
+  "t": "有两个选择是有意为之，而且都是从真实的合并冲突里学来的。"
+ },
+ "c85f69536807": {
+  "en": "<strong>Option B: Godot’s own generator.</strong> In the project settings, under <strong>Localization</strong>, <strong>Template Generation</strong>, you list your scenes and scripts and press <strong>Generate</strong>. It also finds text that you typed into a scene. Try this first. Somebody has to press the button, though, and text in your own data files needs a plugin.",
+  "t": "<strong>方案 B：Godot 自带的生成器。</strong>在项目设置的 <strong>Localization</strong>、<strong>Template Generation</strong> 下，列出你的场景和脚本，然后按 <strong>Generate</strong>。它也能找到你直接输入在场景里的文本。先试试这个。不过得有人去按那个按钮，而且你自己的数据文件里的文本需要一个插件。"
+ },
+ "d8849ec9e210": {
+  "en": "It finds the texts in the scripts and in the data, and it complains about the one that it can’t read:",
+  "t": "它会找到脚本和数据里的文本，并对那条它读不懂的提出警告："
+ },
+ "d8e1d552f5dd": {
+  "en": "Step 1: Mark the text",
+  "t": "第 1 步：标记文本"
+ },
+ "d93b50a17eaa": {
+  "en": "When Translators Ask for the Text: Collecting Every String in Your Game",
+  "t": "当译者来要文本时：收集游戏里的每一句话"
+ },
+ "e07172362968": {
+  "en": "There is also no creation date, so the same game always gives the same file.",
+  "t": "文件里也没有创建日期，所以同样的游戏总是得到同样的文件。"
+ },
+ "e2cb45573741": {
+  "en": "If your app or game should speak more languages, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you get the text out of the code and keep it in order.",
+  "t": "如果你的应用或游戏该说更多语言了，<a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> 可以帮你把文本从代码里取出来，并保持井井有条。"
+ },
+ "e8332f9785ee": {
+  "en": "In Godot, text that should be translated goes through <code>tr()</code>. Always give it a fixed text, and fill in names and numbers afterwards:",
+  "t": "在 Godot 里，需要翻译的文本要经过 <code>tr()</code>。始终给它一段固定的文本，之后再填入名字和数字："
+ },
+ "ec877078c037": {
+  "en": "<a href=\"https://www.gnu.org/software/gettext/\">gettext</a> is decades old and still everywhere. It has two kinds of files:",
+  "t": "<a href=\"https://www.gnu.org/software/gettext/\">gettext</a> 已经有几十年历史，至今仍随处可见。它有两种文件："
+ },
+ "edfa0ee5ad55": {
+  "en": "Collect every translatable text from a Godot game's scripts and data files into one POT file, keep it in order, and let the build notice missing ones.",
+  "t": "把 Godot 游戏的脚本和数据文件里所有可翻译的文本收集到一个 POT 文件中，保持顺序，并让构建发现遗漏的文本。"
+ },
+ "f67153e4bce3": {
+  "en": "This writes nothing. It ends with an error when the template is out of date, or when a text can’t be read. Now nobody can add a sentence and forget the translators.",
+  "t": "这一步什么也不写。当模板过期，或者有文本读不出来时，它会以错误结束。这样就没有人能加了一句话却忘了译者。"
+ },
+ "f6eda94061ed": {
+  "en": "Why the file is so plain",
+  "t": "文件为什么这么朴素"
+ },
+ "f79ed733aac1": {
+  "en": "This article shows how to let a script collect the text, in a format that translators and their tools already know. My fishing game does it this way, with about 3,500 texts and 14 languages.",
+  "t": "本文介绍如何让一个脚本来收集文本，并采用译者和他们的工具早已熟悉的格式。我的钓鱼游戏就是这么做的，大约有 3,500 条文本和 14 种语言。"
+ },
+ "fd72ae9dbcab": {
+  "en": "This is part of the file:",
+  "t": "这是文件的一部分："
+ }
+}

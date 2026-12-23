@@ -1,0 +1,130 @@
+{
+ "1407894a9d20": {
+  "en": "<strong>Option A: Check out the old commit.</strong> <code>git checkout v0.1</code> turns your folder back in time. Git refuses when that would overwrite your changes, so you put them away first, and have to remember to bring them back.",
+  "t": "<strong>Pilihan A: Check out commit lama.</strong> <code>git checkout v0.1</code> membawa folder anda kembali ke masa lalu. Git enggan apabila itu akan menulis ganti perubahan anda, jadi anda menyimpannya dahulu, dan perlu ingat untuk membawanya kembali."
+ },
+ "36e97dca668b": {
+  "en": "I needed this for <a href=\"https://deovandski.github.io/Sinoi-the-fisherman/history.html\">the history page</a> of my fishing game. These are its home screens in version 0.1 and version 0.4. The left one was taken from the old code, when the game had already moved on to a later version.",
+  "t": "Saya memerlukannya untuk <a href=\"https://deovandski.github.io/Sinoi-the-fisherman/history.html\">halaman sejarah</a> permainan memancing saya. Inilah skrin utamanya dalam versi 0.1 dan versi 0.4. Yang kiri diambil daripada kod lama, ketika permainan itu sudah beralih ke versi yang lebih baharu."
+ },
+ "4400559e3e6f": {
+  "en": "It isn’t lost. Every version is in Git, and a program that ran then can usually run again. This article shows how to photograph an old version without touching the work you have open.",
+  "t": "Ia tidak hilang. Setiap versi ada dalam Git, dan program yang berjalan pada masa itu biasanya boleh berjalan lagi. Artikel ini menunjukkan cara merakam gambar versi lama tanpa menyentuh kerja yang sedang anda buka."
+ },
+ "46451147d50f": {
+  "en": "<strong>It isn’t proof.</strong> You made these pictures afterwards. On a public page, say so if it matters to the reader.",
+  "t": "<strong>Ia bukan bukti.</strong> Anda membuat gambar-gambar ini kemudian. Pada halaman awam, nyatakannya jika ia penting kepada pembaca."
+ },
+ "5558c8520f06": {
+  "en": "<strong>Option C: A second folder on the same repository.</strong> Git calls it a <a href=\"https://git-scm.com/docs/git-worktree\">worktree</a>. It has the files of one commit, it shares the history with your normal folder, and it doesn’t notice your open changes.",
+  "t": "<strong>Pilihan C: Folder kedua pada repositori yang sama.</strong> Git memanggilnya <a href=\"https://git-scm.com/docs/git-worktree\">worktree</a>. Ia mempunyai fail bagi satu commit, ia berkongsi sejarah dengan folder biasa anda, dan ia tidak menghiraukan perubahan anda yang terbuka."
+ },
+ "6a10918e5d57": {
+  "en": "<strong>It uses a small web server.</strong> Opening the file directly would break pages that load their styles from <code>/css</code>. The server picks a free port, so it doesn’t collide with the one you have running.",
+  "t": "<strong>Ia menggunakan pelayan web kecil.</strong> Membuka fail secara terus akan merosakkan halaman yang memuatkan gayanya daripada <code>/css</code>. Pelayan itu memilih port yang kosong, jadi ia tidak berlanggar dengan yang sedang anda jalankan."
+ },
+ "77e6de28a697": {
+  "en": "Write the commit into your list of versions, so that anybody can take the same picture again. <a href=\"../build-a-history-page-from-git/\">Building a history page from Git</a> shows such a list.",
+  "t": "Tulis commit itu dalam senarai versi anda, supaya sesiapa sahaja boleh mengambil gambar yang sama lagi. <a href=\"../build-a-history-page-from-git/\">Membina halaman sejarah daripada Git</a> menunjukkan senarai sebegitu."
+ },
+ "78d7e884721c": {
+  "en": "Why it is built this way",
+  "t": "Mengapa ia dibina begini"
+ },
+ "7efcc4d5f1a4": {
+  "en": "For my game, the pictures also needed test data. A screen with an empty journal shows nothing. So each version has its own small script that makes up a saved game and opens the screens, written for the code of that day. A script written for today’s code would fail, because the names have changed since.",
+  "t": "Untuk permainan saya, gambar-gambar itu juga memerlukan data ujian. Skrin dengan jurnal kosong tidak menunjukkan apa-apa. Jadi setiap versi mempunyai skrip kecilnya sendiri yang mereka-reka permainan tersimpan dan membuka skrin-skrinnya, ditulis untuk kod pada hari itu. Skrip yang ditulis untuk kod hari ini akan gagal, kerana nama-namanya sudah berubah sejak itu."
+ },
+ "810de6c3c319": {
+  "en": "<strong>It can’t bring back a server.</strong> A page that gets its data from a service shows today’s data, or an error. Use sample data.",
+  "t": "<strong>Ia tidak boleh membawa pelayan kembali.</strong> Halaman yang mendapat datanya daripada perkhidmatan memaparkan data hari ini, atau ralat. Gunakan data contoh."
+ },
+ "8baed376e4dc": {
+  "en": "Save it as <code>old_shots.py</code>, and list the pages that you want in <code>PAGES</code>.",
+  "t": "Simpannya sebagai <code>old_shots.py</code>, dan senaraikan halaman yang anda mahu dalam <code>PAGES</code>."
+ },
+ "8bb28b86ccf0": {
+  "en": "Both pictures show their own version. The open change is in neither of them, and it is still there afterwards. The second folder is gone.",
+  "t": "Kedua-dua gambar menunjukkan versinya sendiri. Perubahan yang terbuka tiada dalam mana-mana satu, dan ia masih ada selepas itu. Folder kedua sudah hilang."
+ },
+ "9053d3840308": {
+  "en": "<strong>The cleanup is in <code>finally</code>.</strong> The folder is removed even when a page is missing or Chrome fails. A forgotten worktree isn’t dangerous, but Git remembers it. <code>git worktree prune</code> clears the list.",
+  "t": "<strong>Pembersihannya ada dalam <code>finally</code>.</strong> Folder itu dibuang walaupun ada halaman yang tiada atau Chrome gagal. Worktree yang terlupa tidak berbahaya, tetapi Git mengingatinya. <code>git worktree prune</code> membersihkan senarainya."
+ },
+ "94ced296b12e": {
+  "en": "The test site has two versions, and a change that isn’t committed yet. Run the script from inside your repository:",
+  "t": "Laman ujian mempunyai dua versi, dan satu perubahan yang belum di-commit. Jalankan skrip dari dalam repositori anda:"
+ },
+ "9c242208aeed": {
+  "en": "If you have years of work and nothing to show for it, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you bring the old versions back long enough for a picture.",
+  "t": "Jika anda mempunyai hasil kerja bertahun-tahun dan tiada apa untuk ditunjukkan, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> boleh membantu anda membawa kembali versi lama cukup lama untuk satu gambar."
+ },
+ "a99c0d94da6e": {
+  "en": "When You Forgot to Take Screenshots: Photographing an Old Version from Git · Blog",
+  "t": "Apabila Anda Terlupa Mengambil Tangkapan Skrin: Merakam Versi Lama daripada Git · Blog"
+ },
+ "ad2b1ae22019": {
+  "en": "On Windows and macOS, <code>chrome</code> usually isn’t a command. Put the full path to the program in <code>CHROME</code> instead.",
+  "t": "Pada Windows dan macOS, <code>chrome</code> biasanya bukan satu perintah. Sebaliknya, letakkan laluan penuh ke program itu dalam <code>CHROME</code>."
+ },
+ "b6940e9709f7": {
+  "en": "This is where old versions fight back. They may want an older Node, or a package that is no longer published. Try the version you need most, and give it a time limit. Only build old code that you trust, because installing packages runs other people’s scripts.",
+  "t": "Di sinilah versi lama melawan. Ia mungkin mahukan Node yang lebih lama, atau pakej yang tidak lagi diterbitkan. Cuba versi yang paling anda perlukan, dan beri had masa. Bina hanya kod lama yang anda percayai, kerana memasang pakej menjalankan skrip orang lain."
+ },
+ "c08e1b23e4a7": {
+  "en": "Photograph the version before your change and the version after it, and put both in the pull request.",
+  "t": "Rakam gambar versi sebelum perubahan anda dan versi selepasnya, dan letakkan kedua-duanya dalam pull request."
+ },
+ "c2797718bd57": {
+  "en": "When the project needs a build",
+  "t": "Apabila projek memerlukan binaan"
+ },
+ "c2aaad0e4e13": {
+  "en": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Capture-GodotScreens\">Capture-GodotScreens</a> does the same for games made with Godot, and can put a banner on each picture.",
+  "t": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Capture-GodotScreens\">Capture-GodotScreens</a> melakukan perkara yang sama untuk permainan yang dibuat dengan Godot, dan boleh meletakkan sepanduk pada setiap gambar."
+ },
+ "cfc47d58742a": {
+  "en": "<strong>It stops when a page doesn’t exist.</strong> Without that check, you would get a neat picture of “File not found” and maybe publish it.",
+  "t": "<strong>Ia berhenti apabila sesuatu halaman tidak wujud.</strong> Tanpa semakan itu, anda akan mendapat gambar “File not found” yang kemas dan mungkin menerbitkannya."
+ },
+ "db4ecd6848ae": {
+  "en": "Take pictures at phone size too, by adding a second window size.",
+  "t": "Ambil juga gambar bersaiz telefon, dengan menambah saiz tetingkap kedua."
+ },
+ "e0033cbdd2c8": {
+  "en": "The code is still there, so the pictures are too.",
+  "t": "Kodnya masih ada, jadi gambarnya juga ada."
+ },
+ "e0a3379fddaa": {
+  "en": "Two phone screens side by side. The first is a plain dark menu titled Sinoi the Fisherman with buttons such as Fish test and Export save. The second has pixel art of a sunset, a logo and a man fishing from a boat",
+  "t": "Dua skrin telefon sebelah-menyebelah. Yang pertama ialah menu gelap ringkas bertajuk Sinoi the Fisherman dengan butang seperti Fish test dan Export save. Yang kedua mempunyai seni piksel matahari terbenam, sebuah logo dan seorang lelaki memancing dari perahu"
+ },
+ "e5d5fcda10a1": {
+  "en": "Many sites have to be built first. Add the build after the worktree is made, and photograph its output folder instead:",
+  "t": "Banyak laman perlu dibina dahulu. Tambah binaan selepas worktree dibuat, dan rakam gambar folder outputnya:"
+ },
+ "e6cdf841caa7": {
+  "en": "The best time to take a screenshot is the day you finish a version. The second best is any day after that, as long as the code still runs. Do it soon, because it gets harder every year.",
+  "t": "Masa terbaik untuk mengambil tangkapan skrin ialah pada hari anda menyiapkan sesuatu versi. Yang kedua terbaik ialah mana-mana hari selepas itu, selagi kodnya masih berjalan. Lakukannya segera, kerana ia semakin sukar setiap tahun."
+ },
+ "e9af720d40ad": {
+  "en": "<strong>Option B: Clone the repository again.</strong> It is safe and simple. For a big project with a long history, it is also slow, and you do it for every version.",
+  "t": "<strong>Pilihan B: Klon repositori sekali lagi.</strong> Ia selamat dan mudah. Untuk projek besar dengan sejarah yang panjang, ia juga perlahan, dan anda melakukannya untuk setiap versi."
+ },
+ "eb79bd944684": {
+  "en": "<strong>It shows today’s browser.</strong> The page may have looked slightly different in the browser of that time.",
+  "t": "<strong>Ia menunjukkan penyemak imbas hari ini.</strong> Halaman itu mungkin kelihatan sedikit berbeza dalam penyemak imbas pada masa itu."
+ },
+ "f17c3a299161": {
+  "en": "<strong><code>--detach</code> keeps your branches clean.</strong> The worktree looks at a commit, not at a branch, so nothing you do there can move one.",
+  "t": "<strong><code>--detach</code> memastikan branch anda bersih.</strong> Worktree itu melihat pada satu commit, bukan pada satu branch, jadi tiada apa yang anda lakukan di situ boleh menggerakkan mana-mana branch."
+ },
+ "f99322fbadde": {
+  "en": "You are writing a page about how far the project has come. You have the numbers and the dates. What you don’t have is a picture of the first version, because on the day it was finished, nobody thought of taking one.",
+  "t": "Anda sedang menulis halaman tentang sejauh mana projek itu telah pergi. Anda ada nombor dan tarikhnya. Yang anda tiada ialah gambar versi pertama, kerana pada hari ia siap, tiada sesiapa terfikir untuk mengambilnya."
+ },
+ "fb3b8884f2fd": {
+  "en": "This version photographs a website, because most readers have one. It needs Python, Git and Chrome or Chromium, and nothing to install.",
+  "t": "Versi ini merakam gambar laman web, kerana kebanyakan pembaca mempunyainya. Ia memerlukan Python, Git dan Chrome atau Chromium, dan tiada apa yang perlu dipasang."
+ }
+}

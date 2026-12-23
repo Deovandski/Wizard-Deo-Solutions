@@ -1,0 +1,170 @@
+{
+ "02974c6f430c": {
+  "en": "Step 1: The worker",
+  "t": "चरण 1: वर्कर"
+ },
+ "0485f9d1618c": {
+  "en": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Add-WebAppInstall\">Add-WebAppInstall</a> is the longer version, with a settings file, shortcuts, several languages, a page that says you are offline, and a dry run.",
+  "t": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Add-WebAppInstall\">Add-WebAppInstall</a> लंबा संस्करण है, जिसमें सेटिंग्स फ़ाइल, शॉर्टकट, कई भाषाएँ, ऑफ़लाइन होने की सूचना देने वाला पेज और ड्राई रन है।"
+ },
+ "20fc0a9f73c1": {
+  "en": "This is the part that most people get wrong, because it looks fine on their own phone. Here is a logo with a frame around it, so that you can see what gets lost:",
+  "t": "यही वह हिस्सा है जिसमें ज़्यादातर लोग चूकते हैं, क्योंकि उनके अपने फ़ोन पर यह ठीक दिखता है। यहाँ चारों ओर फ़्रेम वाला एक लोगो है, ताकि आप देख सकें कि क्या कट जाता है:"
+ },
+ "2f990df0b6e0": {
+  "en": "If you are thinking about an app for your customers or your team, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you find out whether your website can already be one.",
+  "t": "अगर आप अपने ग्राहकों या टीम के लिए ऐप के बारे में सोच रहे हैं, तो <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> यह पता करने में मदद कर सकता है कि क्या आपकी वेबसाइट अभी से ऐप बन सकती है।"
+ },
+ "375714bc7c6a": {
+  "en": "Run it on the finished site, after every build:",
+  "t": "हर बिल्ड के बाद इसे तैयार साइट पर चलाएँ:"
+ },
+ "47795d65b0b4": {
+  "en": "For Chrome, the <a href=\"https://web.dev/articles/install-criteria\">list</a> is short: a secure address, a name, a start page, a way to display it, and icons of 192 and 512 pixels. Chrome <a href=\"https://developer.chrome.com/blog/update-install-criteria\">no longer needs a worker</a> to install a site from its menu. You still want one, because without it your app shows an error page as soon as the signal is gone.",
+  "t": "Chrome के लिए <a href=\"https://web.dev/articles/install-criteria\">सूची</a> छोटी है: एक सुरक्षित पता, एक नाम, एक शुरुआती पेज, दिखाने का तरीक़ा, और 192 व 512 पिक्सेल के आइकन। Chrome को अपने मेन्यू से साइट इंस्टॉल करने के लिए <a href=\"https://developer.chrome.com/blog/update-install-criteria\">अब वर्कर नहीं चाहिए</a>। फिर भी आप एक चाहेंगे, क्योंकि उसके बिना सिग्नल जाते ही आपका ऐप त्रुटि पेज दिखाता है।"
+ },
+ "4ff2d6cefbbc": {
+  "en": "Your customers use your website every day. They open the browser, type two letters, pick the address and wait. In the elevator, they get a dinosaur. Somebody suggests an app, and you think about two stores, two reviews and two codebases for pages that already work.",
+  "t": "आपके ग्राहक हर दिन आपकी वेबसाइट इस्तेमाल करते हैं। वे ब्राउज़र खोलते हैं, दो अक्षर लिखते हैं, पता चुनते हैं और इंतज़ार करते हैं। लिफ़्ट में उन्हें डायनासोर मिलता है। कोई ऐप का सुझाव देता है, और आप दो स्टोर, दो समीक्षाओं और दो कोडबेस के बारे में सोचते हैं, उन पेजों के लिए जो पहले से चल रहे हैं।"
+ },
+ "53d3f2757bdd": {
+  "en": "When a Bookmark Isn't Enough: Making a Website Installable · Blog",
+  "t": "जब बुकमार्क काफ़ी न हो: वेबसाइट को इंस्टॉल करने लायक बनाना · ब्लॉग"
+ },
+ "53f1d5014038": {
+  "en": "Save this as <code>worker.js</code>. It decides what the browser does when a page is requested.",
+  "t": "इसे <code>worker.js</code> नाम से सहेजें। यह तय करता है कि पेज माँगे जाने पर ब्राउज़र क्या करे।"
+ },
+ "5784d808a661": {
+  "en": "What browsers ask for",
+  "t": "ब्राउज़र क्या माँगते हैं"
+ },
+ "5a13bcad51e9": {
+  "en": "Save this next to it as <code>make_installable.py</code>, and change the names and colors at the top.",
+  "t": "इसे उसके बगल में <code>make_installable.py</code> नाम से सहेजें, और ऊपर के नाम और रंग बदलें।"
+ },
+ "5d4244a337cc": {
+  "en": "<strong>The Apple icon.</strong> iPhones round the corners and don’t like transparency, so it gets a background too.",
+  "t": "<strong>Apple का आइकन।</strong> iPhone कोनों को गोल करते हैं और उन्हें पारदर्शिता पसंद नहीं, इसलिए इसे भी पृष्ठभूमि मिलती है।"
+ },
+ "6aa75183d1fe": {
+  "en": "<strong>Option C: An installable website.</strong> The browser needs a small file that describes the app, and icons in the right sizes. A second file, the worker, makes it work offline. This is what we build.",
+  "t": "<strong>विकल्प C: इंस्टॉल करने लायक वेबसाइट।</strong> ब्राउज़र को ऐप का वर्णन करने वाली एक छोटी फ़ाइल और सही आकार के आइकन चाहिए। दूसरी फ़ाइल, यानी वर्कर, उसे ऑफ़लाइन चलने लायक बनाती है। हम यही बनाते हैं।"
+ },
+ "73dba94e4c8d": {
+  "en": "Many business apps are a website with an icon. If that is what your customers need, you can build it from the pages that you already have. If they turn out to need more, you will know what, and you haven’t paid for a store app to find out.",
+  "t": "कई कारोबारी ऐप आइकन वाली वेबसाइट ही होते हैं। अगर आपके ग्राहकों को यही चाहिए, तो आप इसे उन पेजों से बना सकते हैं जो आपके पास पहले से हैं। अगर पता चले कि उन्हें ज़्यादा चाहिए, तो आप जान जाएँगे कि क्या, और यह जानने के लिए आपने स्टोर ऐप का पैसा नहीं दिया होगा।"
+ },
+ "752181eb392e": {
+  "en": "Do the fourth line yourself before you publish. In Chrome, open the developer tools, go to <strong>Application</strong>, <strong>Service workers</strong>, tick <strong>Offline</strong> and reload.",
+  "t": "प्रकाशित करने से पहले चौथी लाइन ख़ुद करके देखें। Chrome में डेवलपर टूल खोलें, <strong>Application</strong>, <strong>Service workers</strong> पर जाएँ, <strong>Offline</strong> पर निशान लगाएँ और पेज फिर से लोड करें।"
+ },
+ "7ac0714cad04": {
+  "en": "Add <code>shortcuts</code> to the manifest, so that a long press on the icon opens your most used page.",
+  "t": "मैनिफ़ेस्ट में <code>shortcuts</code> जोड़ें, ताकि आइकन को देर तक दबाने पर आपका सबसे ज़्यादा इस्तेमाल होने वाला पेज खुले।"
+ },
+ "7feb70272eb5": {
+  "en": "<strong>The plain logo on Android.</strong> The phone may cut every icon into a circle, and your logo loses its edges.",
+  "t": "<strong>Android पर सादा लोगो।</strong> फ़ोन हर आइकन को गोल काट सकता है, और आपके लोगो के किनारे चले जाते हैं।"
+ },
+ "842686f74e31": {
+  "en": "It saves pages as people open them, along with their styles, scripts and fonts. It leaves pictures out, so it doesn’t fill anybody’s phone.",
+  "t": "यह पेजों को उनके स्टाइल, स्क्रिप्ट और फ़ॉन्ट के साथ तब सहेजता है जब लोग उन्हें खोलते हैं। तस्वीरें छोड़ देता है, इसलिए किसी का फ़ोन नहीं भरता।"
+ },
+ "907d2902a0b8": {
+  "en": "The order is the important decision. Many examples answer from the saved copy first, because it is fast. Then your visitors get last week’s prices, and you can’t reach their phones to fix it. This worker asks your server first. It uses the saved copy when there is no signal, or when no answer comes within four seconds.",
+  "t": "क्रम ही अहम फ़ैसला है। कई उदाहरण पहले सहेजी हुई प्रति से जवाब देते हैं, क्योंकि वह तेज़ है। तब आपके विज़िटर को पिछले हफ़्ते के दाम दिखते हैं, और उसे ठीक करने के लिए आप उनके फ़ोन तक नहीं पहुँच सकते। यह वर्कर पहले आपके सर्वर से पूछता है। सहेजी हुई प्रति वह तब इस्तेमाल करता है जब सिग्नल न हो, या चार सेकंड में जवाब न आए।"
+ },
+ "956a833bfc60": {
+  "en": "<strong>It doesn’t send notifications.</strong> That needs a server and permission from each person.",
+  "t": "<strong>यह नोटिफ़िकेशन नहीं भेजता।</strong> उसके लिए सर्वर और हर व्यक्ति की अनुमति चाहिए।"
+ },
+ "98b85273bd1a": {
+  "en": "Step 3: Look at the icons",
+  "t": "चरण 3: आइकन देखें"
+ },
+ "9a3f2e7b69ba": {
+  "en": "There is a step in between. A website can be installed from the browser. It gets its own icon and its own window, and it can open without a signal. This article shows how to add that to a finished static site with two short files.",
+  "t": "बीच में एक और क़दम है। वेबसाइट को ब्राउज़र से इंस्टॉल किया जा सकता है। उसे अपना आइकन और अपनी विंडो मिलती है, और वह बिना सिग्नल के खुल सकती है। यह लेख दिखाता है कि एक तैयार स्टैटिक साइट में दो छोटी फ़ाइलों से यह कैसे जोड़ें।"
+ },
+ "a17fdcca6400": {
+  "en": "An icon on the home screen, a window of its own, and pages that open without a signal.",
+  "t": "होम स्क्रीन पर एक आइकन, अपनी अलग विंडो, और ऐसे पेज जो बिना सिग्नल के खुलें।"
+ },
+ "a6f2918b7350": {
+  "en": "<strong>It doesn’t put you in a store.</strong> Nobody finds you there, and nobody reviews you either.",
+  "t": "<strong>यह आपको स्टोर में नहीं पहुँचाता।</strong> वहाँ आपको कोई नहीं ढूँढ पाता, और वहाँ कोई आपकी समीक्षा भी नहीं लिखता।"
+ },
+ "a7a3a5925f78": {
+  "en": "Publish a new version and check what a returning visitor gets. <a href=\"../rehearse-a-deploy-before-visitors-see-it/\">Rehearsing a deploy</a> does that automatically.",
+  "t": "नया संस्करण प्रकाशित करें और जाँचें कि लौटकर आए विज़िटर को क्या मिलता है। <a href=\"../rehearse-a-deploy-before-visitors-see-it/\">डिप्लॉय का पूर्वाभ्यास</a> यह अपने आप करता है।"
+ },
+ "a95b476872a9": {
+  "en": "<strong>Know how to take it back.</strong> A worker stays on people’s devices. To get rid of it, publish a worker that deletes its saved copies and unregisters itself. Deleting the file isn’t a plan.",
+  "t": "<strong>जानें कि इसे वापस कैसे लें।</strong> वर्कर लोगों के डिवाइस पर बना रहता है। उससे छुटकारा पाने के लिए ऐसा वर्कर प्रकाशित करें जो अपनी सहेजी प्रतियाँ मिटाए और ख़ुद का पंजीकरण हटाए। फ़ाइल मिटा देना कोई योजना नहीं है।"
+ },
+ "adaf5e252101": {
+  "en": "<strong>The plain logo</strong>, for browsers and desktops.",
+  "t": "<strong>सादा लोगो</strong>, ब्राउज़र और डेस्कटॉप के लिए।"
+ },
+ "b49b2aba2da2": {
+  "en": "<strong>Option A: A bookmark on the home screen.</strong> It costs nothing, and any website can do it. You get an icon, and often a blurry one. Nothing works offline.",
+  "t": "<strong>विकल्प A: होम स्क्रीन पर बुकमार्क।</strong> इसमें कुछ ख़र्च नहीं, और कोई भी वेबसाइट यह कर सकती है। आपको एक आइकन मिलता है, अक्सर धुँधला। ऑफ़लाइन कुछ नहीं चलता।"
+ },
+ "bb01a629b3c5": {
+  "en": "Step 2: The rest",
+  "t": "चरण 2: बाक़ी सब"
+ },
+ "bc7c14c02b91": {
+  "en": "<strong>The maskable icon.</strong> The logo takes up 72 percent of the width and has a background, so that a circle cuts away only the background.",
+  "t": "<strong>मास्क होने लायक आइकन।</strong> लोगो चौड़ाई का 72 प्रतिशत लेता है और उसकी पृष्ठभूमि है, इसलिए गोला सिर्फ़ पृष्ठभूमि काटता है।"
+ },
+ "bcf713095cb2": {
+  "en": "Show an install button on your own page. Mine is a <a href=\"https://github.com/Deovandski/Deovandski/tree/main/src/components/reusable\">part that you can copy</a>.",
+  "t": "अपने पेज पर इंस्टॉल बटन दिखाएँ। मेरा बटन एक <a href=\"https://github.com/Deovandski/Deovandski/tree/main/src/components/reusable\">हिस्सा है जिसे आप कॉपी कर सकते हैं</a>।"
+ },
+ "c8124fb50630": {
+  "en": "<strong>iPhones have no install button.</strong> People use <strong>Share</strong> and then <strong>Add to Home Screen</strong>, and most don’t know that. A short note on your site helps.",
+  "t": "<strong>iPhone में इंस्टॉल बटन नहीं होता।</strong> लोग <strong>शेयर करें</strong> और फिर <strong>होम स्क्रीन में जोड़ें</strong> इस्तेमाल करते हैं, और ज़्यादातर को यह पता नहीं। आपकी साइट पर एक छोटा नोट मदद करता है।"
+ },
+ "cb5035121746": {
+  "en": "<strong>Say what you save.</strong> The worker keeps pages on the visitor’s device. That belongs in your privacy policy, even though nothing is sent to you.",
+  "t": "<strong>बताएँ कि आप क्या सहेजते हैं।</strong> वर्कर विज़िटर के डिवाइस पर पेज रखता है। यह आपकी निजता नीति में होना चाहिए, भले ही आपको कुछ भेजा न जाता हो।"
+ },
+ "cf1cff0efd49": {
+  "en": "Testing it",
+  "t": "इसे परखना"
+ },
+ "d08dfed2e757": {
+  "en": "Four icons of a loaf of bread with a square frame. The first is the plain logo. In the second, a circle cuts off most of the frame. In the third, a smaller logo on a cream background fits inside the circle. The fourth is on a cream square with round corners",
+  "t": "चौकोर फ़्रेम वाली ब्रेड के चार आइकन। पहला सादा लोगो है। दूसरे में एक गोला फ़्रेम का ज़्यादातर हिस्सा काट देता है। तीसरे में क्रीम रंग की पृष्ठभूमि पर छोटा लोगो गोले के भीतर आ जाता है। चौथा गोल कोनों वाले क्रीम रंग के चौकोर पर है"
+ },
+ "d30a48cb588d": {
+  "en": "<strong>It wasn’t installed on a phone for this article.</strong> The browser found nothing in the way, and the offline part was tested. Install it on your own phone before you tell your customers.",
+  "t": "<strong>इस लेख के लिए इसे किसी फ़ोन पर इंस्टॉल नहीं किया गया।</strong> ब्राउज़र को कोई रुकावट नहीं मिली, और ऑफ़लाइन हिस्सा परखा गया। ग्राहकों को बताने से पहले इसे अपने फ़ोन पर इंस्टॉल करें।"
+ },
+ "dce83d017d5c": {
+  "en": "<strong>Option B: A store app.</strong> You need one if you want to be found in a store, or if you use parts of the phone that a browser can’t reach. For everything else, it is a lot of work for the same pages.",
+  "t": "<strong>विकल्प B: स्टोर का ऐप।</strong> इसकी ज़रूरत तब है जब आप चाहते हैं कि लोग आपको स्टोर में पाएँ, या जब आप फ़ोन के वे हिस्से इस्तेमाल करते हैं जहाँ ब्राउज़र नहीं पहुँच सकता। बाक़ी सब के लिए यह उन्हीं पेजों पर बहुत सारा काम है।"
+ },
+ "e74242bbfe10": {
+  "en": "<strong>Leave out private pages.</strong> If your site has pages behind a login, don’t let the worker save them. On a shared computer, the next person could open them.",
+  "t": "<strong>निजी पेज छोड़ दें।</strong> अगर आपकी साइट पर लॉगिन के पीछे पेज हैं, तो वर्कर को उन्हें सहेजने न दें। साझा कंप्यूटर पर अगला व्यक्ति उन्हें खोल सकता है।"
+ },
+ "ef0e96c4b212": {
+  "en": "You need Python with Pillow (<code>pip install pillow</code>), your finished site in a folder, and a square logo of 512 pixels or more.",
+  "t": "आपको चाहिए Pillow के साथ Python (<code>pip install pillow</code>), एक फ़ोल्डर में आपकी तैयार साइट, और 512 पिक्सेल या उससे बड़ा एक चौकोर लोगो।"
+ },
+ "ef20849e1553": {
+  "en": "The test ran in Chromium, against a small bakery site with two pages:",
+  "t": "परीक्षण Chromium में चला, दो पेज वाली एक छोटी बेकरी साइट पर:"
+ },
+ "f3db822d159d": {
+  "en": "Before you publish",
+  "t": "प्रकाशित करने से पहले"
+ },
+ "f571840e74dc": {
+  "en": "<strong>Never change the <code>id</code>.</strong> It is how a browser recognizes your app. With a new one, people who have installed it are left with the old app and are offered a second one.",
+  "t": "<strong><code>id</code> कभी न बदलें।</strong> ब्राउज़र आपके ऐप को इसी से पहचानता है। नई होने पर, जिन लोगों ने ऐप इंस्टॉल किया है उनके पास पुराना ऐप रह जाता है और उन्हें दूसरा पेश किया जाता है।"
+ }
+}

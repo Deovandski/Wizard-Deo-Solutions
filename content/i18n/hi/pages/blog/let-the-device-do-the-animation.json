@@ -1,0 +1,190 @@
+{
+ "093f1be4d19a": {
+  "en": "<strong>Option C: Decide for each picture.</strong> The device gets the ones that loop cleanly. The app draws the rest. A small check decides, so that nobody has to remember the rule.",
+  "t": "<strong>विकल्प C: हर तस्वीर के लिए फ़ैसला करें।</strong> जो साफ़-साफ़ दोहराती हैं, वे डिवाइस को मिलती हैं। बाक़ी ऐप बनाता है। फ़ैसला एक छोटी जाँच करती है, ताकि नियम किसी को याद न रखना पड़े।"
+ },
+ "17bed1a66c29": {
+  "en": "It holds on real hardware. In a log from my Framework Laptop 16, one panel showed a sliding text that it scrolled by itself, and the app sent it 2 commands a minute, 8 bytes in total. The other panel showed snow, which the app has to draw, and got 474 to 480 commands.",
+  "t": "असली हार्डवेयर पर भी यह सही निकलता है। मेरे Framework Laptop 16 के एक लॉग में एक पैनल पर सरकता टेक्स्ट था जिसे वह ख़ुद स्क्रॉल कर रहा था, और ऐप ने उसे मिनट में 2 कमांड भेजीं, कुल 8 बाइट। दूसरे पैनल पर बर्फ़ थी, जिसे ऐप को बनाना पड़ता है, और उसे 474 से 480 कमांड मिलीं।"
+ },
+ "222bbb069912": {
+  "en": "Three LED panels side by side. In the first, diagonal stripes jump sideways at the join. In the second, the last two rungs of a ladder are too close together. In the third, the ladder continues evenly across the join.",
+  "t": "अगल-बगल तीन LED पैनल। पहले में तिरछी धारियाँ जोड़ पर बग़ल में उछल जाती हैं। दूसरे में सीढ़ी के आख़िरी दो डंडे बहुत पास हैं। तीसरे में सीढ़ी जोड़ के पार बराबर चलती रहती है।"
+ },
+ "22dd73f6c670": {
+  "en": "A wave is made with a sine, and a sine comes with rounding. On paper, the wave one round later is the same. In the computer, it is almost the same:",
+  "t": "लहर साइन से बनती है, और साइन के साथ राउंडिंग आती है। काग़ज़ पर एक चक्कर बाद की लहर वही होती है। कंप्यूटर में वह लगभग वही होती है:"
+ },
+ "2307eba2858d": {
+  "en": "Two animations of that app, a wave and the helix, moved from the app to the panel in <a href=\"../push-ai-written-code-to-be-fast/\">its performance pass</a>. The helix ran for a minute on both versions, with simulated panels:",
+  "t": "उस ऐप के दो ऐनिमेशन, एक लहर और हेलिक्स, <a href=\"../push-ai-written-code-to-be-fast/\">परफ़ॉर्मेंस की समीक्षा</a> में ऐप से पैनल पर चले गए। हेलिक्स दोनों संस्करणों पर एक मिनट चला, नक़ली पैनलों के साथ:"
+ },
+ "235db29a944b": {
+  "en": "You can’t see these differences. They matter because a test that compares two pictures fails on them. You may then make the test less strict, and it stops catching real seams. Wrap the row number before you calculate with it, and both pictures are equal to the last digit.",
+  "t": "ये फ़र्क़ आपको दिखाई नहीं देते। वे इसलिए मायने रखते हैं कि दो तस्वीरों की तुलना करने वाला परीक्षण इन पर नाकाम हो जाता है। तब शायद आप परीक्षण को कम सख़्त कर दें, और वह असली जोड़ पकड़ना बंद कर दे। हिसाब करने से पहले पंक्ति संख्या को चक्कर के भीतर ले आएँ, और दोनों तस्वीरें आख़िरी अंक तक बराबर होंगी।"
+ },
+ "26dc13d7d7ab": {
+  "en": "<strong>Before:</strong> 9,600 commands, and 627 milliseconds of processor time.",
+  "t": "<strong>पहले:</strong> 9,600 कमांड, और प्रोसेसर के 627 मिलीसेकंड।"
+ },
+ "278a67c5e4ca": {
+  "en": "The example is the LED panel of the Framework Laptop 16. It is 9 lights wide and 34 high. Its <a href=\"https://github.com/FrameworkComputer/inputmodule-rs\">firmware</a>, the program inside the panel, is open source. That makes the first step possible.",
+  "t": "उदाहरण है Framework Laptop 16 का LED पैनल। यह 9 लाइट चौड़ा और 34 ऊँचा है। इसका <a href=\"https://github.com/FrameworkComputer/inputmodule-rs\">फ़र्मवेयर</a>, यानी पैनल के भीतर का प्रोग्राम, ओपन सोर्स है। इसी से पहला चरण मुमकिन होता है।"
+ },
+ "2e03d6783c11": {
+  "en": "<strong>It doesn’t work with effects.</strong> A filter over the picture, or one picture across both panels, needs the app to draw every step.",
+  "t": "<strong>यह इफ़ेक्ट के साथ नहीं चलता।</strong> तस्वीर पर कोई फ़िल्टर हो, या दोनों पैनलों पर फैली एक तस्वीर, तो हर क़दम ऐप को बनाना पड़ता है।"
+ },
+ "31e5d22e1ca5": {
+  "en": "Step 2: Do the arithmetic",
+  "t": "चरण 2: गणित करें"
+ },
+ "33173b0ca81d": {
+  "en": "Those four commands only keep the two panels from falling asleep.",
+  "t": "ये चार कमांड बस दोनों पैनलों को सो जाने से रोकती हैं।"
+ },
+ "3911f2f8685a": {
+  "en": "What does each command cost?",
+  "t": "हर कमांड का ख़र्च कितना है?"
+ },
+ "3da894f4dc3f": {
+  "en": "What does it do while it is busy?",
+  "t": "व्यस्त रहते हुए वह क्या करता है?"
+ },
+ "509a565de647": {
+  "en": "Sometimes you don’t have to give up, because a small change to the picture is enough. Think of a ladder with a rung every 4 rows. The last gap comes out too short. Space the rungs 4, 4, 4 and 5 rows apart, and the ladder repeats every 17 rows:",
+  "t": "कभी-कभी हार मानने की ज़रूरत नहीं होती, क्योंकि तस्वीर में छोटा-सा बदलाव काफ़ी होता है। ऐसी सीढ़ी सोचें जिसमें हर 4 पंक्तियों पर एक डंडा हो। आख़िरी ख़ाली जगह बहुत छोटी रह जाती है। डंडों के बीच 4, 4, 4 और 5 पंक्तियाँ रखें, और सीढ़ी हर 17 पंक्तियों पर दोहराती है:"
+ },
+ "517bc6b9315d": {
+  "en": "In <a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager\">Deo’s LED Matrix Manager</a>, this test found both problems above: the uneven rungs of a helix, and the rounding in four animations. Its <a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager/blob/main/docs/proposals/ANIMATION-TEXT-CRT.md\">design document</a> tells the story.",
+  "t": "<a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager\">Deo’s LED Matrix Manager</a> में इस परीक्षण ने ऊपर की दोनों समस्याएँ पकड़ीं: हेलिक्स के असमान डंडे, और चार ऐनिमेशन में राउंडिंग। इसका <a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager/blob/main/docs/proposals/ANIMATION-TEXT-CRT.md\">डिज़ाइन दस्तावेज़</a> पूरी कहानी बताता है।"
+ },
+ "5bcb95c6ac53": {
+  "en": "<strong>After:</strong> 4 commands, and 8 milliseconds.",
+  "t": "<strong>बाद में:</strong> 4 कमांड, और 8 मिलीसेकंड।"
+ },
+ "5bd396016538": {
+  "en": "The picture has 34 rows, and row 34 is row 0 again. A pattern only passes that point without a jump if it repeats a whole number of times in 34 rows. So the pattern has to repeat every 1, 2, 17 or 34 rows, because these are the only numbers that divide 34.",
+  "t": "तस्वीर में 34 पंक्तियाँ हैं, और पंक्ति 34 फिर से पंक्ति 0 है। कोई पैटर्न उस जगह से बिना झटके के तभी गुज़रता है जब वह 34 पंक्तियों में पूरी संख्या में बार-बार आए। इसलिए पैटर्न को हर 1, 2, 17 या 34 पंक्तियों पर दोहराना होगा, क्योंकि 34 को सिर्फ़ यही संख्याएँ पूरा भाग देती हैं।"
+ },
+ "69aefdfd96d0": {
+  "en": "Send the picture once, let the hardware move it, and do the math that hides the join.",
+  "t": "तस्वीर एक बार भेजें, उसे हिलाने का काम हार्डवेयर को दें, और वह गणित करें जो जोड़ को छिपा दे।"
+ },
+ "729390a744bd": {
+  "en": "Step 1: Find out what the device really does",
+  "t": "चरण 1: पता करें कि डिवाइस असल में क्या करता है"
+ },
+ "7c25b7bd9e81": {
+  "en": "Step 3: Bend the pattern until it fits",
+  "t": "चरण 3: पैटर्न को तब तक मोड़ें जब तक वह बैठ न जाए"
+ },
+ "83075c235576": {
+  "en": "Stripes that repeat every 4 rows can’t work. After eight stripes there are 2 rows left over.",
+  "t": "जो धारियाँ हर 4 पंक्तियों पर दोहराती हैं, वे नहीं चल सकतीं। आठ धारियों के बाद 2 पंक्तियाँ बच जाती हैं।"
+ },
+ "886b8d156a42": {
+  "en": "What can the device do without us?",
+  "t": "डिवाइस हमारे बिना क्या कर सकता है?"
+ },
+ "897e0b6885fd": {
+  "en": "What it saved",
+  "t": "इससे क्या बचा"
+ },
+ "8e9ac9b2da41": {
+  "en": "Make the check part of your drawing tool, so that people see the seam while they draw.",
+  "t": "इस जाँच को अपने ड्रॉइंग टूल का हिस्सा बनाएँ, ताकि लोग बनाते-बनाते ही जोड़ देख लें।"
+ },
+ "92232f072b69": {
+  "en": "A command list says “scroll current pattern”. The source code says how: at every step, each column is rotated down by one, and the light that falls off the bottom comes back at the top.",
+  "t": "कमांड की एक सूची कहती है “scroll current pattern”। सोर्स कोड बताता है कैसे: हर क़दम पर हर कॉलम एक स्थान नीचे घूमता है, और जो लाइट नीचे से गिरती है वह ऊपर वापस आ जाती है।"
+ },
+ "9403081bd8ee": {
+  "en": "<strong>Option B: Hand everything to the device.</strong> It costs nothing, and it only looks right for some pictures. The others get a visible seam.",
+  "t": "<strong>विकल्प B: सब कुछ डिवाइस को सौंप दें।</strong> इसमें कुछ ख़र्च नहीं होता, और यह सिर्फ़ कुछ तस्वीरों पर सही दिखता है। बाक़ी में जोड़ दिखने लगता है।"
+ },
+ "97446a78f4a1": {
+  "en": "Show it in the interface. A line such as “Runs on the module” tells people which choice is the light one.",
+  "t": "इसे इंटरफ़ेस में दिखाएँ। “मॉड्यूल पर चलता है” जैसी एक लाइन लोगों को बताती है कि हल्का विकल्प कौन-सा है।"
+ },
+ "99f529c1ce85": {
+  "en": "You want stripes to run down a small LED panel. The obvious way is to work out a new picture eight times a second and send each one. It looks good, and your app is now busy for as long as the stripes run.",
+  "t": "आप चाहते हैं कि एक छोटे LED पैनल पर धारियाँ नीचे की ओर चलें। सीधा तरीक़ा है कि सेकंड में आठ बार नई तस्वीर निकालें और हर एक भेजें। यह अच्छा दिखता है, और जब तक धारियाँ चलती हैं तब तक आपका ऐप व्यस्त रहता है।"
+ },
+ "9d34f14fcded": {
+  "en": "<strong>Option A: Send every picture.</strong> The app draws and sends them all. It works for any animation, and it costs time on the computer and on the cable.",
+  "t": "<strong>विकल्प A: हर तस्वीर भेजें।</strong> ऐप सब बनाता और भेजता है। यह किसी भी ऐनिमेशन पर चलता है, और इसमें कंप्यूटर और केबल, दोनों पर समय लगता है।"
+ },
+ "a3f7706a8f2f": {
+  "en": "The checkerboard repeats every 2 rows, so the device can have it. The wave is one round long, so it fits too. The stripes stay with the app.",
+  "t": "शतरंज की बिसात हर 2 पंक्तियों पर दोहराती है, इसलिए वह डिवाइस को मिल सकती है। लहर एक चक्कर लंबी है, इसलिए वह भी बैठ जाती है। धारियाँ ऐप के पास ही रहती हैं।"
+ },
+ "aaa713e4d6b1": {
+  "en": "The bar marks the join. In the first line, two rungs come almost together there. In the second, nothing gives the join away, and hardly anybody will notice that one gap in four is a row longer.",
+  "t": "खड़ी लकीर जोड़ दिखाती है। पहली लाइन में वहाँ दो डंडे लगभग मिल जाते हैं। दूसरी में जोड़ का कोई सुराग़ नहीं, और शायद ही कोई ग़ौर करेगा कि चार में से एक ख़ाली जगह एक पंक्ति लंबी है।"
+ },
+ "aae3300e3bec": {
+  "en": "For this panel, a picture in pure black and white takes one command. A picture with shades of gray takes ten. Scrolling takes one command to start, and then none at all.",
+  "t": "इस पैनल के लिए, शुद्ध काले-सफ़ेद की तस्वीर में एक कमांड लगती है। स्लेटी रंगतों वाली तस्वीर में दस लगती हैं। स्क्रॉलिंग शुरू करने में एक कमांड लगती है, और उसके बाद एक भी नहीं।"
+ },
+ "ae8fa3343e6c": {
+  "en": "This is a good job for an AI assistant. Ask it to read the firmware and to answer three questions, with the line that proves each answer:",
+  "t": "यह AI सहायक के लिए अच्छा काम है। उससे कहें कि फ़र्मवेयर पढ़े और तीन सवालों के जवाब दे, हर जवाब को साबित करने वाली लाइन के साथ:"
+ },
+ "aefb93420397": {
+  "en": "Save this as <code>seam.py</code>. It compares each row with the row that is one full round later:",
+  "t": "इसे <code>seam.py</code> नाम से सहेजें। यह हर पंक्ति की तुलना ठीक एक पूरे चक्कर बाद वाली पंक्ति से करती है:"
+ },
+ "af2d0a85313c": {
+  "en": "Look for the same chance elsewhere. A browser can animate with CSS instead of a script, and a database can add up a column instead of sending you every row.",
+  "t": "यही मौक़ा और जगह भी ढूँढें। ब्राउज़र स्क्रिप्ट की जगह CSS से ऐनिमेट कर सकता है, और डेटाबेस आपको हर पंक्ति भेजने के बजाय एक कॉलम का जोड़ कर सकता है।"
+ },
+ "b517874dbd40": {
+  "en": "Then you read the documentation of the panel and find a command called “Animate”. The device can move the picture by itself. You send one picture, and your program goes to sleep. There is only one problem: once in every round, the stripes jump.",
+  "t": "फिर आप पैनल का दस्तावेज़ पढ़ते हैं और “Animate” नाम की एक कमांड पाते हैं। डिवाइस तस्वीर को ख़ुद हिला सकता है। आप एक तस्वीर भेजते हैं, और आपका प्रोग्राम सो जाता है। बस एक समस्या है: हर चक्कर में एक बार धारियाँ उछल जाती हैं।"
+ },
+ "b658ba1f233b": {
+  "en": "The fastest code in this app is the code that doesn’t run. Finding it took two things: reading what the hardware can do, and noticing that 34 can’t be divided by 4. Both were written down in a design proposal before any animation was built, so there was a clear rule to build and to test.",
+  "t": "इस ऐप का सबसे तेज़ कोड वह है जो चलता ही नहीं। उसे ढूँढने में दो बातें लगीं: यह पढ़ना कि हार्डवेयर क्या कर सकता है, और यह ग़ौर करना कि 34 को 4 से भाग नहीं दिया जा सकता। दोनों बातें कोई भी ऐनिमेशन बनने से पहले एक डिज़ाइन प्रस्ताव में लिखी थीं, इसलिए बनाने और परखने के लिए एक साफ़ नियम मौजूद था।"
+ },
+ "b75570c57f3a": {
+  "en": "Step 5: Let a test keep the rule",
+  "t": "चरण 5: नियम की रखवाली परीक्षण से कराएँ"
+ },
+ "cfbb0d57f873": {
+  "en": "<strong>It isn’t free for the device.</strong> The panel still does the work. That saves time on your computer. How much power it saves was not measured.",
+  "t": "<strong>डिवाइस के लिए यह मुफ़्त नहीं है।</strong> काम अब भी पैनल करता है। इससे आपके कंप्यूटर पर समय बचता है। बिजली कितनी बचती है, यह नहीं मापा गया।"
+ },
+ "db3693ebdef3": {
+  "en": "<strong>It only goes one way.</strong> This panel scrolls down. The same helix in reverse is drawn by the app.",
+  "t": "<strong>यह सिर्फ़ एक दिशा में चलता है।</strong> यह पैनल नीचे की ओर स्क्रॉल करता है। वही हेलिक्स उलटी दिशा में हो तो उसे ऐप बनाता है।"
+ },
+ "df262bc9f1a5": {
+  "en": "This is the step where a person helps most. A program can tell you that a pattern doesn’t fit. Whether a ladder with uneven rungs still looks right is up to your eyes.",
+  "t": "यही वह चरण है जहाँ इंसान सबसे ज़्यादा काम आता है। प्रोग्राम बता सकता है कि पैटर्न नहीं बैठता। असमान डंडों वाली सीढ़ी अब भी ठीक दिखती है या नहीं, यह आपकी आँखें तय करती हैं।"
+ },
+ "e507e89a0ea3": {
+  "en": "If your software does work that another part of the system could do better, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you find the right place for it.",
+  "t": "अगर आपका सॉफ़्टवेयर ऐसा काम करता है जिसे सिस्टम का कोई दूसरा हिस्सा बेहतर कर सकता है, तो <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> उसकी सही जगह ढूँढने में आपकी मदद कर सकता है।"
+ },
+ "f49bb934dbbd": {
+  "en": "When the Device Can Do It for You: Building a Loop Without a Seam · Blog",
+  "t": "जब डिवाइस आपके लिए यह कर सके: बिना जोड़ वाला लूप बनाना · ब्लॉग"
+ },
+ "f51e13dde68b": {
+  "en": "Step 4: Watch out for rounding",
+  "t": "चरण 4: राउंडिंग से सावधान रहें"
+ },
+ "fef69394259b": {
+  "en": "This article shows how to find work that the device can do, and how to make a picture that loops without that jump. The math fits in ten lines of Python.",
+  "t": "यह लेख दिखाता है कि ऐसा काम कैसे ढूँढें जो डिवाइस कर सके, और ऐसी तस्वीर कैसे बनाएँ जो उस झटके के बिना दोहराए। गणित Python की दस लाइनों में आ जाता है।"
+ },
+ "ff1b3b7c2952": {
+  "en": "<strong>You lose control.</strong> The app no longer knows which row is on top. To change the picture, it stops the scrolling, sends the new one and starts again.",
+  "t": "<strong>नियंत्रण आपके हाथ से चला जाता है।</strong> ऐप को अब पता नहीं होता कि सबसे ऊपर कौन-सी पंक्ति है। तस्वीर बदलने के लिए वह स्क्रॉलिंग रोकता है, नई भेजता है और फिर से शुरू करता है।"
+ },
+ "ffc832f48e3b": {
+  "en": "Write one test that goes through all animations. It plays each one for a full round and compares the last picture with the first. New animations are covered from the day they are added.",
+  "t": "एक परीक्षण लिखें जो सारे ऐनिमेशन से गुज़रे। वह हर एक को पूरे एक चक्कर तक चलाता है और आख़िरी तस्वीर की पहली से तुलना करता है। नए ऐनिमेशन जिस दिन जुड़ते हैं, उसी दिन से इसमें आ जाते हैं।"
+ }
+}

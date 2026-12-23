@@ -1,0 +1,150 @@
+{
+ "01b35c0005cd": {
+  "en": "<strong>It stops at table 32.</strong> Embedded resources, generic types and nested classes are described in the tables after it.",
+  "t": "<strong>Ia berhenti pada jadual 32.</strong> Sumber terbenam, jenis generik dan kelas bersarang diterangkan dalam jadual selepasnya."
+ },
+ "078479e22a1d": {
+  "en": "My <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/New-DataverseSolution\">New-DataverseSolution</a> script uses the same approach to register plug-ins, so the solution always matches the DLL. <a href=\"../build-a-dataverse-solution-from-one-json-file/\">Building a Dataverse solution from one JSON file</a> shows the rest of it.",
+  "t": "Skrip <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/New-DataverseSolution\">New-DataverseSolution</a> saya menggunakan pendekatan yang sama untuk mendaftarkan pemalam, jadi penyelesaian itu sentiasa sepadan dengan DLL. <a href=\"../build-a-dataverse-solution-from-one-json-file/\">Membina penyelesaian Dataverse daripada satu fail JSON</a> menunjukkan selebihnya."
+ },
+ "0bab29360851": {
+  "en": "The DLL knows all of this already. This article shows how to read it with plain Python, with no packages and no .NET on the machine. It is the nerdy way, and it shows what is really inside a file that most of us only ever copy around.",
+  "t": "DLL itu sudah tahu semua ini. Artikel ini menunjukkan cara membacanya dengan Python biasa, tanpa pakej dan tanpa .NET pada mesin. Ini cara yang nerda, dan ia menunjukkan apa yang sebenarnya ada di dalam fail yang kebanyakan kita hanya salin ke sana ke mari."
+ },
+ "0d045554c097": {
+  "en": "<strong>Option A: Ask .NET.</strong> <code>AssemblyName.GetAssemblyName</code> gives you the name, version and token in one line. For the classes, Microsoft has <a href=\"https://learn.microsoft.com/dotnet/standard/assembly/inspect-contents-using-metadataloadcontext\">MetadataLoadContext</a>, which examines types without running any code from the DLL. You have to point it to the DLLs that yours depends on. If .NET is installed, start here.",
+  "t": "<strong>Pilihan A: Tanya .NET.</strong> <code>AssemblyName.GetAssemblyName</code> memberi anda nama, versi dan token dalam satu baris. Untuk kelasnya, Microsoft mempunyai <a href=\"https://learn.microsoft.com/dotnet/standard/assembly/inspect-contents-using-metadataloadcontext\">MetadataLoadContext</a>, yang memeriksa jenis tanpa menjalankan sebarang kod daripada DLL. Anda perlu menunjukkan kepadanya DLL yang menjadi pergantungan DLL anda. Jika .NET sudah dipasang, mulakan di sini."
+ },
+ "12127249354a": {
+  "en": "Change <code>WANTED</code> to another interface to list the parts of any program that uses plug-ins.",
+  "t": "Tukar <code>WANTED</code> kepada antara muka lain untuk menyenaraikan bahagian mana-mana program yang menggunakan pemalam."
+ },
+ "128d48b21d97": {
+  "en": "The .NET part starts with the letters <code>BSJB</code> and a short list of streams. We need three of them: <code>#~</code> has the tables, <code>#Strings</code> has the names, and <code>#Blob</code> has everything else, including the public key.",
+  "t": "Bahagian .NET bermula dengan huruf <code>BSJB</code> dan senarai pendek strim. Kita memerlukan tiga daripadanya: <code>#~</code> mengandungi jadual, <code>#Strings</code> mengandungi nama, dan <code>#Blob</code> mengandungi yang lain-lain, termasuk kunci awam."
+ },
+ "1658f76ca8ad": {
+  "en": "Step 4: Work out the widths",
+  "t": "Langkah 4: Kira lebarnya"
+ },
+ "16cec6235aa9": {
+  "en": "The test project has two real plug-ins, an abstract base class, an internal class and a helper with no plug-in in it:",
+  "t": "Projek ujian mempunyai dua pemalam sebenar, satu kelas asas abstrak, satu kelas dalaman dan satu kelas pembantu tanpa pemalam di dalamnya:"
+ },
+ "1b37212289ee": {
+  "en": "Step 3: Describe the tables",
+  "t": "Langkah 3: Terangkan jadualnya"
+ },
+ "262b311e99d2": {
+  "en": "When You Can't Run .NET: Reading a DLL in Pure Python · Blog",
+  "t": "Apabila Anda Tidak Boleh Menjalankan .NET: Membaca DLL dalam Python Tulen · Blog"
+ },
+ "27c8094fc596": {
+  "en": "Step 6: Find the plug-in classes",
+  "t": "Langkah 6: Cari kelas pemalam"
+ },
+ "2c40d69a4cb1": {
+  "en": "If your builds depend on numbers that somebody has to remember to change, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you find them and let the build read them instead.",
+  "t": "Jika binaan anda bergantung pada nombor yang perlu diingati oleh seseorang untuk diubah, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> boleh membantu anda mencarinya dan membiarkan binaan membacanya."
+ },
+ "461802f40233": {
+  "en": "<strong>It trusts the file.</strong> A damaged DLL ends in a Python error. That is fine for your own builds. For files from strangers, use a tested library.",
+  "t": "<strong>Ia mempercayai fail itu.</strong> DLL yang rosak berakhir dengan ralat Python. Itu tidak mengapa untuk binaan anda sendiri. Untuk fail daripada orang yang tidak dikenali, gunakan pustaka yang teruji."
+ },
+ "50f557771234": {
+  "en": "This is the surprise. A .NET DLL contains a small relational database. There is a table of types, a table of methods, a table of which type implements which interface, and rows point to rows in other tables.",
+  "t": "Inilah kejutannya. DLL .NET mengandungi pangkalan data hubungan yang kecil. Ada jadual jenis, jadual kaedah, jadual tentang jenis mana yang melaksanakan antara muka mana, dan baris menunjuk ke baris dalam jadual lain."
+ },
+ "6188a238a853": {
+  "en": "The <code>offset</code> function matters more than it looks. The file gives every location as an address in memory, after Windows has loaded it. We read the file from disk, where the parts sit closer together, so each address has to be translated.",
+  "t": "Fungsi <code>offset</code> lebih penting daripada rupanya. Fail itu memberi setiap lokasi sebagai alamat dalam memori, selepas Windows memuatkannya. Kita membaca fail daripada cakera, tempat bahagian-bahagiannya duduk lebih rapat, jadi setiap alamat perlu diterjemahkan."
+ },
+ "62c349c581bf": {
+  "en": "Some columns can point to several tables. Those use their lowest bits to say which table, which leaves fewer bits for the row number, and they grow to four bytes sooner.",
+  "t": "Sesetengah lajur boleh menunjuk ke beberapa jadual. Lajur itu menggunakan bit terendahnya untuk menyatakan jadual yang mana, yang meninggalkan lebih sedikit bit untuk nombor baris, dan ia membesar kepada empat bait lebih awal."
+ },
+ "6a5930924978": {
+  "en": "Follow the parents by row number and not by name. The first version of this sample used names, and it ran in circles on four large DLLs. A nested class is stored without the name of its outer class, so two classes can look the same.",
+  "t": "Ikuti induk mengikut nombor baris dan bukan mengikut nama. Versi pertama contoh ini menggunakan nama, dan ia berpusing-pusing tanpa henti pada empat DLL besar. Kelas bersarang disimpan tanpa nama kelas luarnya, jadi dua kelas boleh kelihatan sama."
+ },
+ "724e57f3321b": {
+  "en": "Step 5: Read the name, version and token",
+  "t": "Langkah 5: Baca nama, versi dan token"
+ },
+ "73e5e3f5ee59": {
+  "en": "Trying it",
+  "t": "Mencubanya"
+ },
+ "79ef87486b15": {
+  "en": "The format saves space where it can. A row number takes two bytes in a small DLL, and four bytes when the table it points to has 65,536 rows or more. The heaps work the same way, so the widths are different from one DLL to the next.",
+  "t": "Format ini menjimatkan ruang di mana-mana yang boleh. Nombor baris mengambil dua bait dalam DLL kecil, dan empat bait apabila jadual yang ditunjuknya mempunyai 65,536 baris atau lebih. Timbunan berfungsi dengan cara yang sama, jadi lebarnya berbeza antara satu DLL dengan DLL yang lain."
+ },
+ "7ac988df8354": {
+  "en": "You will rarely need to read a DLL by hand. The idea behind it is useful every week, though: when a file already knows something, read it from the file. A version number that people copy into a second place will be wrong one day.",
+  "t": "Anda jarang perlu membaca DLL dengan tangan. Namun idea di sebaliknya berguna setiap minggu: apabila sesuatu fail sudah tahu sesuatu, bacalah daripada fail itu. Nombor versi yang disalin orang ke tempat kedua akan menjadi salah pada suatu hari nanti."
+ },
+ "8af62179ea32": {
+  "en": "A .NET DLL is an ordinary Windows file first. It starts with the letters <code>MZ</code>, says where its real header is, and that header has a list of 16 folders. Entry 14, counting from zero, belongs to .NET. If it is empty, you have a native DLL.",
+  "t": "DLL .NET ialah fail Windows biasa terlebih dahulu. Ia bermula dengan huruf <code>MZ</code>, menyatakan di mana pengepala sebenarnya, dan pengepala itu mempunyai senarai 16 folder. Entri 14, dikira dari sifar, milik .NET. Jika ia kosong, anda mempunyai DLL natif."
+ },
+ "8d77f6d3c247": {
+  "en": "The name, the version, the signature and the classes are all in the file, if you know where to look.",
+  "t": "Nama, versi, tandatangan dan kelas semuanya ada dalam fail, jika anda tahu di mana hendak dilihat."
+ },
+ "9151176b5592": {
+  "en": "The public key token isn’t in the DLL’s own row. The full public key is there, and the token is made from it: the last eight bytes of its SHA-1 hash, in reverse order.",
+  "t": "Token kunci awam tidak berada dalam baris DLL itu sendiri. Kunci awam yang penuh ada di situ, dan token dibuat daripadanya: lapan bait terakhir cincangan SHA-1, dalam susunan terbalik."
+ },
+ "933a745697a8": {
+  "en": "<strong>Option B: A Python package.</strong> <a href=\"https://pypi.org/project/dnfile/\">dnfile</a> reads .NET files and does much more than this article. If your script may have dependencies, it is the sensible choice.",
+  "t": "<strong>Pilihan B: Pakej Python.</strong> <a href=\"https://pypi.org/project/dnfile/\">dnfile</a> membaca fail .NET dan melakukan jauh lebih banyak daripada artikel ini. Jika skrip anda boleh mempunyai kebergantungan, inilah pilihan yang wajar."
+ },
+ "9b435f7e962e": {
+  "en": "Step 1: Find the .NET part of the file",
+  "t": "Langkah 1: Cari bahagian .NET dalam fail"
+ },
+ "afdc4bf6acd9": {
+  "en": "You have a DLL with Dataverse plug-ins, and a script that packages it. The package needs the exact version of the DLL, its public key token and the full name of every plug-in class. You could type them into a settings file. Then somebody raises the version to 1.5, forgets the settings file, and the package describes a DLL that no longer exists.",
+  "t": "Anda mempunyai DLL dengan pemalam Dataverse, dan skrip yang membungkusnya. Pakej itu memerlukan versi DLL yang tepat, token kunci awamnya dan nama penuh setiap kelas pemalam. Anda boleh menaipnya ke dalam fail tetapan. Kemudian seseorang menaikkan versi kepada 1.5, terlupa fail tetapan, dan pakej itu menerangkan DLL yang tidak lagi wujud."
+ },
+ "b7518024ebd3": {
+  "en": "One DLL proves little, so the same script ran on every DLL of a .NET 10 installation and its packages, and the first line was compared with the answer from .NET itself. Of 4,574 files, 4,537 gave the same name, version and token. Both refused the other 37, because those have no .NET inside.",
+  "t": "Satu DLL tidak membuktikan banyak, jadi skrip yang sama berjalan pada setiap DLL dalam pemasangan .NET 10 dan pakejnya, dan baris pertama dibandingkan dengan jawapan daripada .NET sendiri. Daripada 4,574 fail, 4,537 memberi nama, versi dan token yang sama. Kedua-duanya menolak 37 yang lain, kerana tiada .NET di dalamnya."
+ },
+ "b913ae6f344c": {
+  "en": "<code>CloseProject</code> gets its interface from the base class, and the script found it. The abstract class, the internal class and the helper are left out, as they should be.",
+  "t": "<code>CloseProject</code> mendapat antara mukanya daripada kelas asas, dan skrip menemuinya. Kelas abstrak, kelas dalaman dan pembantu ditinggalkan, seperti yang sepatutnya."
+ },
+ "c1b4f528639f": {
+  "en": "<strong>It sees only one file.</strong> If your base class is in another DLL, the script can’t follow it there, and it won’t list the class. Read that DLL as well, or list such classes by hand.",
+  "t": "<strong>Ia nampak satu fail sahaja.</strong> Jika kelas asas anda berada dalam DLL lain, skrip tidak dapat mengikutinya ke sana, dan ia tidak akan menyenaraikan kelas itu. Baca DLL itu juga, atau senaraikan kelas sebegitu dengan tangan."
+ },
+ "c3d3035e9b1f": {
+  "en": "A plug-in is a public class that implements <code>IPlugin</code>. Many projects have one base class that does this, and every real plug-in extends the base class. So the script has to follow the parents too.",
+  "t": "Pemalam ialah kelas awam yang melaksanakan <code>IPlugin</code>. Banyak projek mempunyai satu kelas asas yang melakukannya, dan setiap pemalam sebenar memperluas kelas asas itu. Jadi skrip perlu mengikuti induknya juga."
+ },
+ "ca99adf0f2be": {
+  "en": "The six blocks below go into one file, <code>read_dll.py</code>, in this order.",
+  "t": "Enam blok di bawah masuk ke dalam satu fail, <code>read_dll.py</code>, mengikut susunan ini."
+ },
+ "e8eb7a742a90": {
+  "en": "The tables sit one after the other, with no list of where each one begins. The one that has the DLL’s name and version is number 32. To find it, you have to know how wide a row is in each table before it.",
+  "t": "Jadual-jadual itu terletak satu demi satu, tanpa senarai tempat setiap satunya bermula. Jadual yang mengandungi nama dan versi DLL ialah nombor 32. Untuk mencarinya, anda perlu tahu selebar mana satu baris dalam setiap jadual sebelumnya."
+ },
+ "f671896f392e": {
+  "en": "Compare the version in the DLL with the version in your release notes, and stop the build when they differ.",
+  "t": "Bandingkan versi dalam DLL dengan versi dalam nota keluaran anda, dan hentikan binaan apabila kedua-duanya berbeza."
+ },
+ "fcd741231675": {
+  "en": "<strong>It doesn’t check the signature.</strong> It reads the key that the file claims to have. It doesn’t prove that the file was signed with it, or that nobody changed the file later.",
+  "t": "<strong>Ia tidak menyemak tandatangan.</strong> Ia membaca kunci yang didakwa ada pada fail itu. Ia tidak membuktikan bahawa fail itu ditandatangani dengannya, atau bahawa tiada sesiapa mengubah fail itu kemudian."
+ },
+ "fd79b903ea63": {
+  "en": "<strong>Option C: Read the bytes.</strong> The format is a public standard, <a href=\"https://ecma-international.org/publications-and-standards/standards/ecma-335/\">ECMA-335</a>, and we need only a small part of it. It makes sense for a script that people copy to a server and run as it is, and that is why my own script does it.",
+  "t": "<strong>Pilihan C: Baca baitnya.</strong> Formatnya ialah standard awam, <a href=\"https://ecma-international.org/publications-and-standards/standards/ecma-335/\">ECMA-335</a>, dan kita hanya memerlukan sebahagian kecil daripadanya. Ia wajar untuk skrip yang disalin orang ke pelayan dan dijalankan begitu sahaja, dan itulah sebabnya skrip saya sendiri melakukannya."
+ },
+ "ff97136118a6": {
+  "en": "Step 2: Find the streams",
+  "t": "Langkah 2: Cari strimnya"
+ }
+}

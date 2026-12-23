@@ -1,0 +1,154 @@
+{
+ "00f2af413758": {
+  "en": "Why the build fails",
+  "t": "构建为什么失败"
+ },
+ "0cbda7b8febf": {
+  "en": "<strong>Option C: Check the bytes and convert.</strong> It works for any photo from anybody. You can run it before every build, so the next one never gets that far.",
+  "t": "<strong>方案 C：检查字节并转换。</strong>它适用于任何人的任何照片。你可以在每次构建前运行它，这样下一张就走不到那一步。"
+ },
+ "0d468f5e759c": {
+  "en": "<strong>It ignores Live Photos.</strong> The moving part is a separate video, and it stays behind.",
+  "t": "<strong>它忽略实况照片。</strong>会动的部分是一段单独的视频，会被留在原处。"
+ },
+ "0e39e089d25c": {
+  "en": "When a .jpg Isn't a JPEG: Catching iPhone Photos Before They Break Your Build · Blog",
+  "t": "当 .jpg 并不是 JPEG 时：在 iPhone 照片弄坏构建之前抓住它们 · 博客"
+ },
+ "148d053c70cd": {
+  "en": "It ends with an error code when it finds something, so it also works as a check in your build. A file it doesn’t recognize counts as wrong too. That catches the web page that somebody saved as <code>logo.png</code>.",
+  "t": "它找到问题时会以错误码结束，所以也能用作构建里的检查。它认不出的文件也算有问题。这样就能抓住有人存成 <code>logo.png</code> 的网页。"
+ },
+ "16b0ef001dc5": {
+  "en": "<strong>It ran on test files here.</strong> The samples in this article used HEIC files that were made on a computer, with a rotated photo among them. Try it on a copy of your own photos first.",
+  "t": "<strong>这里用的是测试文件。</strong>本文的样本是在电脑上生成的 HEIC 文件，其中有一张旋转过的照片。请先在你自己照片的副本上试试。"
+ },
+ "22ed05d398a4": {
+  "en": "If your website or app stumbles over the files that people send you, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you check them at the door.",
+  "t": "如果你的网站或应用总被别人发来的文件绊倒，<a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> 可以帮你在门口就把它们查清楚。"
+ },
+ "29133bfd0bfd": {
+  "en": "Almost every picture format starts with a few fixed bytes. These are the first twelve of a real JPEG and of a HEIC file that is named <code>.jpg</code>:",
+  "t": "几乎每种图片格式都以几个固定的字节开头。这是一个真正的 JPEG，以及一个名为 <code>.jpg</code> 的 HEIC 文件的前十二个字节："
+ },
+ "3e327a4d54aa": {
+  "en": "<strong>It writes to a second file first.</strong> If the conversion fails halfway, the original is still whole. The swap at the end is a single step.",
+  "t": "<strong>它先写到另一个文件。</strong>如果转换到一半失败，原件仍然完好。最后的替换是一步完成的。"
+ },
+ "3ee501e94174": {
+  "en": "A photo that was only named <code>.jpg</code> is replaced by a real one with the same name, so your pages don’t change. A <code>.heic</code> file keeps its original, and gets a <code>.jpg</code> next to it.",
+  "t": "只是名字叫 <code>.jpg</code> 的照片，会被一个同名的真 JPEG 替换，所以你的页面不用改。<code>.heic</code> 文件会保留原件，并在旁边得到一个 <code>.jpg</code>。"
+ },
+ "4cf2e3949dd6": {
+  "en": "A JPEG always starts with <code>ff d8 ff</code>. In the second file, the bytes from the fifth on spell <code>ftypheic</code>: a file type, and its name.",
+  "t": "JPEG 总是以 <code>ff d8 ff</code> 开头。在第二个文件里，从第五个字节起拼出的是 <code>ftypheic</code>：文件类型，以及它的名称。"
+ },
+ "549a1beeae84": {
+  "en": "Python’s picture library, Pillow, can’t read HEIC by itself. A second package adds it:",
+  "t": "Python 的图片库 Pillow 自己读不了 HEIC。再装一个包就行："
+ },
+ "5c21607f8b2f": {
+  "en": "Converting replaces the original file, so commit your work first.",
+  "t": "转换会替换原文件，所以请先提交你的工作。"
+ },
+ "5fc4442b904c": {
+  "en": "Step 1: Ask the file what it is",
+  "t": "第 1 步：问问文件它是什么"
+ },
+ "6a85975333f5": {
+  "en": "<strong>Option A: Change the phone.</strong> Under <strong>Settings</strong>, <strong>Camera</strong>, <strong>Formats</strong>, choose <strong>Most Compatible</strong>, and new photos are saved <a href=\"https://support.apple.com/en-us/116944\">as JPEG</a>. This is a good fix for one phone. It doesn’t help with old photos or with pictures from other people.",
+  "t": "<strong>方案 A：改手机设置。</strong>在<strong>设置</strong>、<strong>相机</strong>、<strong>格式</strong>里选择<strong>兼容性最佳</strong>，新照片就会<a href=\"https://support.apple.com/en-us/116944\">保存为 JPEG</a>。对一部手机来说这是个好办法。但它帮不了旧照片，也帮不了别人发来的图片。"
+ },
+ "6ea6ed0f4fb5": {
+  "en": "You add two travel photos to your website. Both are called <code>.jpg</code>, both open on your phone, and the build fails with a message about a missing decoder. You check the file names again. They are fine. The files aren’t JPEGs.",
+  "t": "你往网站上加了两张旅行照片。两张都叫 <code>.jpg</code>，在手机上都能打开，构建却失败了，报错说缺少解码器。你又检查了一遍文件名，没问题。有问题的是文件：它们并不是 JPEG。"
+ },
+ "70f11aed63e2": {
+  "en": "The error said HEVC, the file said JPG, and both were telling part of the truth. Looking at the first bytes takes a moment, and it settles the argument. It is a good habit for any file that comes from outside.",
+  "t": "报错说是 HEVC，文件说是 JPG，两者都只说了一部分真相。看一眼前几个字节只要一会儿，争论也就结束了。对任何来自外部的文件，这都是个好习惯。"
+ },
+ "73e0de35fe68": {
+  "en": "Use the same check on a form where people upload files. The browser tells you a type, and that is often just the file name again.",
+  "t": "在让人上传文件的表单上用同样的检查。浏览器会告诉你一个类型，但那往往只是又一次的文件名。"
+ },
+ "81ea797fab40": {
+  "en": "Save this as <code>what_is_it.py</code>. It needs only Python.",
+  "t": "把它保存为 <code>what_is_it.py</code>。它只需要 Python。"
+ },
+ "862ffedab33f": {
+  "en": "<strong>It never overwrites a different photo.</strong> If <code>harbor.jpg</code> already exists next to <code>harbor.heic</code>, the script skips it and says so.",
+  "t": "<strong>它从不覆盖另一张照片。</strong>如果 <code>harbor.heic</code> 旁边已经有 <code>harbor.jpg</code>，脚本会跳过它并告诉你。"
+ },
+ "99649427c191": {
+  "en": "<strong>It keeps the location.</strong> The JPEG has the same hidden details as the original, and on a phone those often include where the photo was taken. <a href=\"../remove-photo-locations-from-git-history/\">Remove the location</a> before you publish.",
+  "t": "<strong>它会保留位置信息。</strong>JPEG 带有和原件一样的隐藏信息，在手机上，这往往包括照片的拍摄地点。发布之前请<a href=\"../remove-photo-locations-from-git-history/\">去除位置信息</a>。"
+ },
+ "9e08f08ad516": {
+  "en": "Save this next to the first script as <code>convert.py</code>:",
+  "t": "把它保存为 <code>convert.py</code>，放在第一个脚本旁边："
+ },
+ "9e1f07bb1f99": {
+  "en": "Step 3: Run it at the right time",
+  "t": "第 3 步：在合适的时候运行"
+ },
+ "9f7f2ed793dd": {
+  "en": "<strong>It loses a little quality.</strong> Every conversion to JPEG does. Quality 90 is hard to tell apart on a screen. Keep the original if it matters.",
+  "t": "<strong>会损失一点画质。</strong>每次转成 JPEG 都会。质量 90 在屏幕上很难看出差别。如果很重要，就保留原件。"
+ },
+ "b3f00f533655": {
+  "en": "You can convert before every build, as my website does. For a team, it is better to check in the build and convert by hand. A build that changes files hides the problem, and a person should look at a converted photo once.",
+  "t": "你可以像我的网站那样，在每次构建前转换。对团队来说，更好的做法是在构建里检查，手动转换。会改动文件的构建会掩盖问题，而且转换后的照片应该有人看一眼。"
+ },
+ "b74c33360fd0": {
+  "en": "A file name is a claim. The first twelve bytes are the evidence.",
+  "t": "文件名是一种说法，前十二个字节才是证据。"
+ },
+ "be9d1fda7936": {
+  "en": "Step 2: Convert the photos",
+  "t": "第 2 步：转换照片"
+ },
+ "c0660ff7093c": {
+  "en": "Some iPhone photos arrive as HEIC files named .jpg, and website builds fail on them. Check the first bytes of every picture, and convert the wrong ones.",
+  "t": "有些 iPhone 照片其实是名为 .jpg 的 HEIC 文件，会让网站构建失败。检查每张图片的前几个字节，并转换不对的那些。"
+ },
+ "c3e668e6a3aa": {
+  "en": "When a .jpg Isn't a JPEG: Catching iPhone Photos Before They Break Your Build",
+  "t": "当 .jpg 并不是 JPEG 时：在 iPhone 照片弄坏构建之前抓住它们"
+ },
+ "c47f5c2d42f3": {
+  "en": "<strong>Option B: Rename the file to .heic.</strong> Now the name is honest. The build still can’t read it, and most browsers can’t show it.",
+  "t": "<strong>方案 B：把文件改名为 .heic。</strong>名字现在诚实了。但构建还是读不了它，大多数浏览器也显示不了。"
+ },
+ "d2df226f0b29": {
+  "en": "A HEIC photo is compressed with HEVC, and many tools leave out the part that reads it. This website uses an image library called sharp. In a test with a HEIC file named <code>.jpg</code>, it recognized the file, and then it gave up:",
+  "t": "HEIC 照片用 HEVC 压缩，而许多工具没有附带读取它的那一部分。这个网站使用一个叫 sharp 的图片库。用一个名为 <code>.jpg</code> 的 HEIC 文件测试时，它认出了文件，然后放弃了："
+ },
+ "d60520fbc9ca": {
+  "en": "Add PDF, SVG or video to the first script. Look up the first bytes of a format before you trust a guess.",
+  "t": "给第一个脚本加上 PDF、SVG 或视频。在相信猜测之前，先查清楚格式的前几个字节。"
+ },
+ "d7cbdc208680": {
+  "en": "<strong>It makes bigger files, or smaller ones.</strong> HEIC usually needs less space than a JPEG of the same quality. If your site generator resizes your pictures, this doesn’t reach your visitors.",
+  "t": "<strong>文件可能变大，也可能变小。</strong>同等质量下，HEIC 通常比 JPEG 占用更少空间。如果你的网站生成器会缩放图片，访客就不会受影响。"
+ },
+ "dfd3c72743e7": {
+  "en": "Three details are there for a reason:",
+  "t": "有三个细节各有原因："
+ },
+ "e502434f5316": {
+  "en": "<strong>It doesn’t turn the picture.</strong> Phones save a photo sideways, with a note that says how to turn it. Here the library has already followed the note and reset it. Code that turns the photo again gets it wrong.",
+  "t": "<strong>它不旋转图片。</strong>手机会把照片横着保存，并附上一条说明该怎么转的记录。在这里，图片库已经照着记录转好，并把记录重置了。再转一次的代码就会转错。"
+ },
+ "f7b158902a7e": {
+  "en": "This happened to my own website. iPhones save photos in a format called HEIC, and somewhere between the phone and the repository, two of them had been given a <code>.jpg</code> name without being converted. This article shows how to find such files by their first bytes, and how to turn them into real JPEGs.",
+  "t": "这事就发生在我自己的网站上。iPhone 用一种叫 HEIC 的格式保存照片，在从手机到仓库的路上，有两张没经过转换就被改成了 <code>.jpg</code> 的名字。本文介绍如何用前几个字节找出这样的文件，以及如何把它们变成真正的 JPEG。"
+ },
+ "f967bb2f134b": {
+  "en": "The message is honest and not much help, because nobody looking at <code>market.jpg</code> thinks of HEVC.",
+  "t": "这条消息很诚实，却帮不上什么忙，因为看着 <code>market.jpg</code> 的人不会想到 HEVC。"
+ },
+ "fa25b0a3764e": {
+  "en": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Convert-HeicPhotos\">Convert-HeicPhotos</a> is the longer version, with a dry run, a quality setting and an option to delete the originals.",
+  "t": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Convert-HeicPhotos\">Convert-HeicPhotos</a> 是加长版，带有试运行、质量设置和删除原件的选项。"
+ }
+}

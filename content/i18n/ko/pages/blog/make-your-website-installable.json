@@ -1,0 +1,170 @@
+{
+ "02974c6f430c": {
+  "en": "Step 1: The worker",
+  "t": "1단계: 워커"
+ },
+ "0485f9d1618c": {
+  "en": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Add-WebAppInstall\">Add-WebAppInstall</a> is the longer version, with a settings file, shortcuts, several languages, a page that says you are offline, and a dry run.",
+  "t": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Add-WebAppInstall\">Add-WebAppInstall</a>은 더 긴 버전으로, 설정 파일, 바로 가기, 여러 언어, 오프라인임을 알리는 페이지, 시험 실행이 있습니다."
+ },
+ "20fc0a9f73c1": {
+  "en": "This is the part that most people get wrong, because it looks fine on their own phone. Here is a logo with a frame around it, so that you can see what gets lost:",
+  "t": "대부분의 사람이 틀리는 부분입니다. 자기 휴대폰에서는 괜찮아 보이기 때문입니다. 무엇이 잘려 나가는지 볼 수 있도록 테두리가 있는 로고를 준비했습니다."
+ },
+ "2f990df0b6e0": {
+  "en": "If you are thinking about an app for your customers or your team, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you find out whether your website can already be one.",
+  "t": "고객이나 팀을 위한 앱을 생각하고 있다면, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a>가 여러분의 웹사이트가 이미 그 앱이 될 수 있는지 알아보도록 도와드립니다."
+ },
+ "375714bc7c6a": {
+  "en": "Run it on the finished site, after every build:",
+  "t": "빌드할 때마다 완성된 사이트에 실행하세요."
+ },
+ "47795d65b0b4": {
+  "en": "For Chrome, the <a href=\"https://web.dev/articles/install-criteria\">list</a> is short: a secure address, a name, a start page, a way to display it, and icons of 192 and 512 pixels. Chrome <a href=\"https://developer.chrome.com/blog/update-install-criteria\">no longer needs a worker</a> to install a site from its menu. You still want one, because without it your app shows an error page as soon as the signal is gone.",
+  "t": "Chrome의 <a href=\"https://web.dev/articles/install-criteria\">목록</a>은 짧습니다. 안전한 주소, 이름, 시작 페이지, 표시 방식, 그리고 192와 512픽셀 아이콘입니다. Chrome은 메뉴에서 사이트를 설치하는 데 <a href=\"https://developer.chrome.com/blog/update-install-criteria\">더는 워커를 요구하지 않습니다</a>. 그래도 있는 편이 좋습니다. 없으면 신호가 끊기는 순간 앱이 오류 페이지를 보여 주니까요."
+ },
+ "4ff2d6cefbbc": {
+  "en": "Your customers use your website every day. They open the browser, type two letters, pick the address and wait. In the elevator, they get a dinosaur. Somebody suggests an app, and you think about two stores, two reviews and two codebases for pages that already work.",
+  "t": "고객은 날마다 여러분의 웹사이트를 씁니다. 브라우저를 열고, 두 글자를 치고, 주소를 고르고, 기다립니다. 엘리베이터 안에서는 공룡이 나옵니다. 누군가 앱을 제안하고, 여러분은 이미 잘 되는 페이지를 위해 스토어 두 곳, 심사 두 번, 코드베이스 두 개를 떠올립니다."
+ },
+ "53d3f2757bdd": {
+  "en": "When a Bookmark Isn't Enough: Making a Website Installable · Blog",
+  "t": "북마크로는 부족할 때: 웹사이트를 설치할 수 있게 만들기 · 블로그"
+ },
+ "53f1d5014038": {
+  "en": "Save this as <code>worker.js</code>. It decides what the browser does when a page is requested.",
+  "t": "이것을 <code>worker.js</code>라는 이름으로 저장하세요. 페이지가 요청될 때 브라우저가 무엇을 할지 정합니다."
+ },
+ "5784d808a661": {
+  "en": "What browsers ask for",
+  "t": "브라우저가 요구하는 것"
+ },
+ "5a13bcad51e9": {
+  "en": "Save this next to it as <code>make_installable.py</code>, and change the names and colors at the top.",
+  "t": "이것을 <code>make_installable.py</code>라는 이름으로 그 옆에 저장하고, 맨 위의 이름과 색을 바꾸세요."
+ },
+ "5d4244a337cc": {
+  "en": "<strong>The Apple icon.</strong> iPhones round the corners and don’t like transparency, so it gets a background too.",
+  "t": "<strong>Apple 아이콘.</strong> 아이폰은 모서리를 둥글게 하고 투명한 것을 좋아하지 않으므로, 이것도 배경이 있습니다."
+ },
+ "6aa75183d1fe": {
+  "en": "<strong>Option C: An installable website.</strong> The browser needs a small file that describes the app, and icons in the right sizes. A second file, the worker, makes it work offline. This is what we build.",
+  "t": "<strong>옵션 C: 설치할 수 있는 웹사이트.</strong> 브라우저에는 앱을 설명하는 작은 파일과 알맞은 크기의 아이콘이 필요합니다. 두 번째 파일인 워커가 오프라인에서 작동하게 합니다. 여기서 만드는 것이 이것입니다."
+ },
+ "73dba94e4c8d": {
+  "en": "Many business apps are a website with an icon. If that is what your customers need, you can build it from the pages that you already have. If they turn out to need more, you will know what, and you haven’t paid for a store app to find out.",
+  "t": "많은 업무용 앱은 아이콘이 달린 웹사이트입니다. 고객에게 필요한 것이 그것이라면, 이미 있는 페이지로 만들 수 있습니다. 나중에 더 필요하다는 게 드러나면, 무엇이 필요한지도 알게 되고, 그걸 알아내려고 스토어 앱에 돈을 쓰지 않아도 됩니다."
+ },
+ "752181eb392e": {
+  "en": "Do the fourth line yourself before you publish. In Chrome, open the developer tools, go to <strong>Application</strong>, <strong>Service workers</strong>, tick <strong>Offline</strong> and reload.",
+  "t": "게시하기 전에 네 번째 줄은 직접 해 보세요. Chrome에서 개발자 도구를 열고, <strong>Application</strong>, <strong>Service workers</strong>로 가서 <strong>Offline</strong>에 체크한 뒤 새로 고치세요."
+ },
+ "7ac0714cad04": {
+  "en": "Add <code>shortcuts</code> to the manifest, so that a long press on the icon opens your most used page.",
+  "t": "매니페스트에 <code>shortcuts</code>를 추가해, 아이콘을 길게 누르면 가장 많이 쓰는 페이지가 열리게 하세요."
+ },
+ "7feb70272eb5": {
+  "en": "<strong>The plain logo on Android.</strong> The phone may cut every icon into a circle, and your logo loses its edges.",
+  "t": "<strong>Android에서의 원래 로고.</strong> 휴대폰은 모든 아이콘을 원으로 자를 수 있고, 그러면 로고의 가장자리가 사라집니다."
+ },
+ "842686f74e31": {
+  "en": "It saves pages as people open them, along with their styles, scripts and fonts. It leaves pictures out, so it doesn’t fill anybody’s phone.",
+  "t": "사람들이 연 페이지를 스타일, 스크립트, 글꼴과 함께 저장합니다. 사진은 저장하지 않으므로 누구의 휴대폰도 채우지 않습니다."
+ },
+ "907d2902a0b8": {
+  "en": "The order is the important decision. Many examples answer from the saved copy first, because it is fast. Then your visitors get last week’s prices, and you can’t reach their phones to fix it. This worker asks your server first. It uses the saved copy when there is no signal, or when no answer comes within four seconds.",
+  "t": "중요한 결정은 순서입니다. 많은 예제가 빠르다는 이유로 저장된 사본을 먼저 내놓습니다. 그러면 방문자는 지난주 가격을 보고, 여러분은 고치러 그들의 휴대폰까지 갈 수 없습니다. 이 워커는 서버에 먼저 묻습니다. 신호가 없거나 4초 안에 답이 오지 않을 때 저장된 사본을 씁니다."
+ },
+ "956a833bfc60": {
+  "en": "<strong>It doesn’t send notifications.</strong> That needs a server and permission from each person.",
+  "t": "<strong>알림을 보내지 않습니다.</strong> 그러려면 서버와 각 사람의 허락이 필요합니다."
+ },
+ "98b85273bd1a": {
+  "en": "Step 3: Look at the icons",
+  "t": "3단계: 아이콘 확인하기"
+ },
+ "9a3f2e7b69ba": {
+  "en": "There is a step in between. A website can be installed from the browser. It gets its own icon and its own window, and it can open without a signal. This article shows how to add that to a finished static site with two short files.",
+  "t": "그 사이에 한 단계가 더 있습니다. 웹사이트는 브라우저에서 설치할 수 있습니다. 자기 아이콘과 자기 창이 생기고, 신호가 없어도 열립니다. 이 글에서는 완성된 정적 사이트에 짧은 파일 두 개로 이것을 더하는 방법을 소개합니다."
+ },
+ "a17fdcca6400": {
+  "en": "An icon on the home screen, a window of its own, and pages that open without a signal.",
+  "t": "홈 화면의 아이콘, 자기만의 창, 그리고 신호가 없어도 열리는 페이지."
+ },
+ "a6f2918b7350": {
+  "en": "<strong>It doesn’t put you in a store.</strong> Nobody finds you there, and nobody reviews you either.",
+  "t": "<strong>스토어에 올라가지 않습니다.</strong> 거기서 여러분을 찾는 사람도, 심사하는 사람도 없습니다."
+ },
+ "a7a3a5925f78": {
+  "en": "Publish a new version and check what a returning visitor gets. <a href=\"../rehearse-a-deploy-before-visitors-see-it/\">Rehearsing a deploy</a> does that automatically.",
+  "t": "새 버전을 게시하고, 다시 온 방문자가 무엇을 받는지 확인하세요. <a href=\"../rehearse-a-deploy-before-visitors-see-it/\">배포 예행연습</a>이 이것을 자동으로 해 줍니다."
+ },
+ "a95b476872a9": {
+  "en": "<strong>Know how to take it back.</strong> A worker stays on people’s devices. To get rid of it, publish a worker that deletes its saved copies and unregisters itself. Deleting the file isn’t a plan.",
+  "t": "<strong>되돌리는 방법을 알아 두세요.</strong> 워커는 사람들의 기기에 남습니다. 없애려면, 저장된 사본을 지우고 스스로 등록을 해제하는 워커를 게시하세요. 파일을 지우는 것은 계획이 아닙니다."
+ },
+ "adaf5e252101": {
+  "en": "<strong>The plain logo</strong>, for browsers and desktops.",
+  "t": "<strong>원래 로고</strong>, 브라우저와 데스크톱용."
+ },
+ "b49b2aba2da2": {
+  "en": "<strong>Option A: A bookmark on the home screen.</strong> It costs nothing, and any website can do it. You get an icon, and often a blurry one. Nothing works offline.",
+  "t": "<strong>옵션 A: 홈 화면의 북마크.</strong> 비용이 없고 어떤 웹사이트든 됩니다. 아이콘이 생기지만 흐릿할 때가 많습니다. 오프라인에서는 아무것도 되지 않습니다."
+ },
+ "bb01a629b3c5": {
+  "en": "Step 2: The rest",
+  "t": "2단계: 나머지"
+ },
+ "bc7c14c02b91": {
+  "en": "<strong>The maskable icon.</strong> The logo takes up 72 percent of the width and has a background, so that a circle cuts away only the background.",
+  "t": "<strong>마스크 가능 아이콘.</strong> 로고가 너비의 72퍼센트를 차지하고 배경이 있어서, 원은 배경만 잘라 냅니다."
+ },
+ "bcf713095cb2": {
+  "en": "Show an install button on your own page. Mine is a <a href=\"https://github.com/Deovandski/Deovandski/tree/main/src/components/reusable\">part that you can copy</a>.",
+  "t": "자기 페이지에 설치 버튼을 보여 주세요. 제 것은 <a href=\"https://github.com/Deovandski/Deovandski/tree/main/src/components/reusable\">복사해 쓸 수 있는 부품</a>입니다."
+ },
+ "c8124fb50630": {
+  "en": "<strong>iPhones have no install button.</strong> People use <strong>Share</strong> and then <strong>Add to Home Screen</strong>, and most don’t know that. A short note on your site helps.",
+  "t": "<strong>아이폰에는 설치 버튼이 없습니다.</strong> <strong>공유</strong>를 누른 다음 <strong>홈 화면에 추가</strong>를 골라야 하는데, 대부분 모릅니다. 사이트에 짧은 안내가 있으면 도움이 됩니다."
+ },
+ "cb5035121746": {
+  "en": "<strong>Say what you save.</strong> The worker keeps pages on the visitor’s device. That belongs in your privacy policy, even though nothing is sent to you.",
+  "t": "<strong>무엇을 저장하는지 밝히세요.</strong> 워커는 방문자의 기기에 페이지를 보관합니다. 여러분에게 전송되는 것은 없지만, 개인정보 처리방침에 들어가야 할 내용입니다."
+ },
+ "cf1cff0efd49": {
+  "en": "Testing it",
+  "t": "테스트하기"
+ },
+ "d08dfed2e757": {
+  "en": "Four icons of a loaf of bread with a square frame. The first is the plain logo. In the second, a circle cuts off most of the frame. In the third, a smaller logo on a cream background fits inside the circle. The fourth is on a cream square with round corners",
+  "t": "네모난 테두리가 있는 빵 아이콘 네 개. 첫 번째는 원래 로고. 두 번째에서는 원이 테두리를 거의 잘라 낸다. 세 번째에서는 크림색 배경 위의 더 작은 로고가 원 안에 들어간다. 네 번째는 모서리가 둥근 크림색 정사각형 위에 있다"
+ },
+ "d30a48cb588d": {
+  "en": "<strong>It wasn’t installed on a phone for this article.</strong> The browser found nothing in the way, and the offline part was tested. Install it on your own phone before you tell your customers.",
+  "t": "<strong>이 글을 위해 휴대폰에 설치해 보지는 않았습니다.</strong> 브라우저는 걸림돌을 찾지 못했고, 오프라인 부분은 테스트했습니다. 고객에게 알리기 전에 자신의 휴대폰에 설치해 보세요."
+ },
+ "dce83d017d5c": {
+  "en": "<strong>Option B: A store app.</strong> You need one if you want to be found in a store, or if you use parts of the phone that a browser can’t reach. For everything else, it is a lot of work for the same pages.",
+  "t": "<strong>옵션 B: 스토어 앱.</strong> 스토어에서 발견되고 싶거나, 브라우저가 닿지 못하는 휴대폰 기능을 쓴다면 필요합니다. 그 밖에는 같은 페이지를 위해 너무 많은 일입니다."
+ },
+ "e74242bbfe10": {
+  "en": "<strong>Leave out private pages.</strong> If your site has pages behind a login, don’t let the worker save them. On a shared computer, the next person could open them.",
+  "t": "<strong>비공개 페이지는 빼세요.</strong> 로그인 뒤에 있는 페이지가 있다면 워커가 저장하지 못하게 하세요. 공용 컴퓨터에서는 다음 사람이 열어 볼 수 있습니다."
+ },
+ "ef0e96c4b212": {
+  "en": "You need Python with Pillow (<code>pip install pillow</code>), your finished site in a folder, and a square logo of 512 pixels or more.",
+  "t": "Pillow가 설치된 Python(<code>pip install pillow</code>), 폴더에 담긴 완성된 사이트, 그리고 512픽셀 이상의 정사각형 로고가 필요합니다."
+ },
+ "ef20849e1553": {
+  "en": "The test ran in Chromium, against a small bakery site with two pages:",
+  "t": "테스트는 Chromium에서, 두 페이지짜리 작은 빵집 사이트로 실행했습니다."
+ },
+ "f3db822d159d": {
+  "en": "Before you publish",
+  "t": "게시하기 전에"
+ },
+ "f571840e74dc": {
+  "en": "<strong>Never change the <code>id</code>.</strong> It is how a browser recognizes your app. With a new one, people who have installed it are left with the old app and are offered a second one.",
+  "t": "<strong><code>id</code>는 절대 바꾸지 마세요.</strong> 브라우저는 이것으로 앱을 알아봅니다. 새것으로 바꾸면, 이미 설치한 사람에게는 옛 앱이 남고 두 번째 앱이 제안됩니다."
+ }
+}

@@ -1,0 +1,134 @@
+{
+ "0be5148f1dc5": {
+  "en": "You load a list of project statuses into a new system. One of them has a typo, so you fix the file and load it again. Now every status is there twice. Half of your records point to the old ones, and nobody can tell which is which.",
+  "t": "プロジェクトのステータスの一覧を新しいシステムに読み込みます。1 つに誤字があったので、ファイルを直してもう一度読み込みます。すると、すべてのステータスが 2 つずつになりました。レコードの半分は古いほうを指していて、どちらがどちらなのか誰にも分かりません。"
+ },
+ "17d289c4a767": {
+  "en": "The first file has three statuses. In the second file, somebody added “On hold” in the middle:",
+  "t": "最初のファイルには 3 つのステータスがあります。2 つ目のファイルでは、誰かが真ん中に「On hold」を加えました。"
+ },
+ "19857a13cfb8": {
+  "en": "<strong>These IDs aren’t secret.</strong> Anybody who knows the namespace and the name can calculate the ID. Never use them for password resets or private links.",
+  "t": "<strong>この ID は秘密ではありません。</strong>名前空間と名前を知っていれば、誰でも ID を計算できます。パスワードの再設定や非公開のリンクには決して使わないでください。"
+ },
+ "1a99638e56f3": {
+  "en": "When Every Import Creates Duplicates: Making IDs from Names · Blog",
+  "t": "インポートのたびに重複ができるとき：名前から ID を作る · ブログ"
+ },
+ "1b7e27d4b102": {
+  "en": "<strong>Option C: Make the ID from the name.</strong> A standard kind of ID, version 5, is calculated from text. You can work it out on any computer without asking the system, and links between rows are easy, because you can calculate the other row’s ID too.",
+  "t": "<strong>選択肢 C：名前から ID を作る。</strong>バージョン 5 という標準的な ID は、文字列から計算されます。システムに聞かなくても、どのコンピューターでも求められます。相手の行の ID も計算できるので、行どうしのつながりも簡単です。"
+ },
+ "20718da46618": {
+  "en": "<strong>It doesn’t adopt old rows.</strong> Rows that already have random IDs stay as they are. Start with a clean environment, or move the links over first.",
+  "t": "<strong>古い行は引き取りません。</strong>すでにランダムな ID を持つ行は、そのままです。きれいな環境から始めるか、先につながりを移してください。"
+ },
+ "296a16ab24eb": {
+  "en": "<strong>Option B: Look up each row first.</strong> Search by name, update the row if it exists, and create it if it doesn’t. This works. It needs a connection to the system while you prepare the data, and every link between two rows needs another search.",
+  "t": "<strong>選択肢 B：先に 1 行ずつ探す。</strong>名前で検索し、行があれば更新し、なければ作ります。これでも動きます。ただし、データを準備する間システムへの接続が必要で、行と行のつながりごとにもう一度検索が要ります。"
+ },
+ "2c9225c7edbe": {
+  "en": "The namespace is a fixed ID that belongs to you. It keeps your “Active” apart from the “Active” of anybody else who uses the same method. Make your own once, with <code>python3 -c \"import uuid; print(uuid.uuid4())\"</code>, and never change it, because all your IDs change with it.",
+  "t": "名前空間は、あなたのものである固定の ID です。同じ方法を使うほかの誰かの「Active」と、あなたの「Active」を分けてくれます。<code>python3 -c \"import uuid; print(uuid.uuid4())\"</code> で一度だけ自分のものを作り、決して変えないでください。変えると、すべての ID が一緒に変わります。"
+ },
+ "42dd07a53d9b": {
+  "en": "Doing it in another language",
+  "t": "ほかの言語で行う"
+ },
+ "4f56b40045c0": {
+  "en": "How you load the rows matters. The script’s data package carries the IDs. A CSV file loaded with <strong>Import from CSV</strong> doesn’t, so Dataverse gives each row a new random ID, and loading the file twice brings the duplicates back.",
+  "t": "行の読み込み方も重要です。スクリプトのデータパッケージは ID を持っています。<strong>CSV からインポート</strong>で読み込む CSV ファイルは持っていないので、Dataverse が各行に新しいランダムな ID を付け、2 回読み込むと重複が戻ってきます。"
+ },
+ "5774f839921b": {
+  "en": "<strong>Watch the separator.</strong> <code>stable_id(\"a/b\", \"c\")</code> and <code>stable_id(\"a\", \"b/c\")</code> give the same ID. If your names can contain a slash, use a separator that they can’t contain.",
+  "t": "<strong>区切り文字に注意します。</strong><code>stable_id(\"a/b\", \"c\")</code> と <code>stable_id(\"a\", \"b/c\")</code> は同じ ID になります。名前にスラッシュが入りうるなら、名前に入りえない区切り文字を使ってください。"
+ },
+ "581da07869d9": {
+  "en": "Save this as <code>ids.py</code>. Python has everything that it needs.",
+  "t": "これを <code>ids.py</code> という名前で保存します。必要なものは Python にすべてそろっています。"
+ },
+ "599633f85584": {
+  "en": "Step 2: Load with it",
+  "t": "ステップ 2：それを使って読み込む"
+ },
+ "7d1f5808d2f6": {
+  "en": "The cause is the ID. Each load gave every row a new random one, so the system had no way to know that it had seen “Active” before. This article shows how to make the ID from the name, so that loading a file again updates the rows that are already there.",
+  "t": "原因は ID です。読み込むたびにすべての行に新しいランダムな ID が付いたので、システムには「Active」を前に見たと知るすべがありませんでした。この記事では、名前から ID を作り、ファイルを再び読み込むと既存の行が更新されるようにする方法を紹介します。"
+ },
+ "801ae2d6385c": {
+  "en": "Step 1: One function",
+  "t": "ステップ 1：1 つの関数"
+ },
+ "836dd33a849d": {
+  "en": "<strong>A new name is a new thing.</strong> Rename “Active” to “In progress” and you get a second row, while the old one stays. If names change often, give each row a short code that never changes, and make the ID from the code.",
+  "t": "<strong>新しい名前は、新しいものです。</strong>「Active」を「In progress」に変えると、2 つ目の行ができ、古い行も残ります。名前がよく変わるなら、各行に決して変わらない短いコードを付け、そのコードから ID を作ってください。"
+ },
+ "88cb7577680e": {
+  "en": "This example uses SQLite, so that you can run it as it is. It adds a row when the ID is new and updates the row when it isn’t.",
+  "t": "この例は、そのまま動かせるように SQLite を使います。ID が新しければ行を加え、そうでなければ行を更新します。"
+ },
+ "8f73bda31301": {
+  "en": "<strong>Decide what counts as the same name.</strong> The function ignores capital letters and spaces at the ends. “On hold” and “On-hold” are still two names.",
+  "t": "<strong>何を同じ名前とみなすか決めます。</strong>この関数は、大文字と小文字の違いと、前後の空白を無視します。「On hold」と「On-hold」は、それでも別の名前です。"
+ },
+ "96f216dd3efa": {
+  "en": "Print the IDs that a build would create, and compare the list with the previous build. A line that disappears is a renamed item that will leave an old copy behind.",
+  "t": "ビルドが作る ID を表示し、前のビルドの一覧と比べます。消えた行は名前が変わった項目で、古いコピーが残ることになります。"
+ },
+ "9af41a843a0c": {
+  "en": "My <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/New-DataverseSolution\">New-DataverseSolution</a> script makes all its IDs this way, for views, forms, security roles, flows and starting rows. In a test, two builds of its example gave rows with the same IDs both times, and that is what lets a second import update the first one. The test stopped at the finished files and didn’t import them into Dataverse, so try it in a development environment first.",
+  "t": "私の <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/New-DataverseSolution\">New-DataverseSolution</a> スクリプトは、ビュー、フォーム、セキュリティロール、フロー、初期データの行まで、すべての ID をこの方法で作ります。テストでは、例を 2 回ビルドすると、行の ID は 2 回とも同じでした。だから 2 回目のインポートで 1 回目の内容を更新できます。テストは完成したファイルまでで、Dataverse へのインポートはしていないので、まず開発環境で試してください。"
+ },
+ "a0c4b868e968": {
+  "en": "The first two are the same view, written with different capital letters. The third is a form with the same name, and the first word keeps it apart from the view. The last one has a new name, so it is a new thing.",
+  "t": "最初の 2 つは同じビューで、大文字と小文字だけが違います。3 つ目は同じ名前のフォームで、先頭の単語がビューと区別しています。最後のものは名前が新しいので、新しいものです。"
+ },
+ "a9c555727986": {
+  "en": "Keep the namespace in the same file as the function, with a comment that says never to change it. An AI agent that tidies up your code should be told as well.",
+  "t": "名前空間は関数と同じファイルに置き、決して変えないようにというコメントを付けます。コードを片付ける AI エージェントにも伝えておきましょう。"
+ },
+ "b23b734d08b7": {
+  "en": "The same name gives the same ID, on every computer, every time.",
+  "t": "同じ名前からは同じ ID。どのコンピューターでも、いつでも。"
+ },
+ "b2c619f8549d": {
+  "en": "What to watch for",
+  "t": "気をつけること"
+ },
+ "c1c3ce528ed8": {
+  "en": ".NET has one trap. It stores the first half of a GUID in a different byte order. Use <code>ToByteArray(bigEndian: true)</code> and the matching constructor, which need .NET 8 or newer. Without them you get an ID that looks right and matches nothing.",
+  "t": ".NET には落とし穴が 1 つあります。GUID の前半を違うバイト順で保存するのです。<code>ToByteArray(bigEndian: true)</code> と、対応するコンストラクターを使ってください。.NET 8 以降が必要です。これを使わないと、正しそうに見えて何とも一致しない ID になります。"
+ },
+ "c500ae09911e": {
+  "en": "Most duplicate data doesn’t come from careless people. It comes from an import that couldn’t recognize its own rows. If you make the ID from the name, you can run the same import as many times as you like, and that makes fixing a typo boring again.",
+  "t": "重複データのほとんどは、不注意な人から生まれるのではありません。自分の行を見分けられないインポートから生まれます。名前から ID を作れば、同じインポートを何度でも動かせます。そして誤字の修正は、また退屈な作業に戻ります。"
+ },
+ "cacd8521a494": {
+  "en": "Step 3: Use it in Dataverse",
+  "t": "ステップ 3：Dataverse で使う"
+ },
+ "d2ff987a4d8d": {
+  "en": "There is one new row and no duplicates. “Done” moved to fourth place and kept its ID, so every record that points to it still does.",
+  "t": "新しい行が 1 つでき、重複はありません。「Done」は 4 番目に移りましたが ID はそのままなので、それを指していたレコードは今も同じ行を指しています。"
+ },
+ "e46ed6fe16d6": {
+  "en": "The method is a standard, <a href=\"https://www.rfc-editor.org/rfc/rfc9562\">RFC 9562</a>, so other languages give the same answer. The same ID came out of Python, Node and .NET in a test.",
+  "t": "この方法は <a href=\"https://www.rfc-editor.org/rfc/rfc9562\">RFC 9562</a> という標準なので、ほかの言語でも同じ答えになります。テストでは、Python、Node、.NET から同じ ID が出ました。"
+ },
+ "e9fc3544750c": {
+  "en": "Option C fits data that belongs to the setup of a system: statuses, categories, countries, roles, templates and views.",
+  "t": "選択肢 C は、システムの設定に属するデータに合います。ステータス、分類、国、ロール、テンプレート、ビューなどです。"
+ },
+ "edf40503eb68": {
+  "en": "<strong>Option A: Random IDs.</strong> This is what you get when you do nothing. They are right for records that people create, such as orders, because two orders with the same text are still two orders.",
+  "t": "<strong>選択肢 A：ランダムな ID。</strong>何もしなければこうなります。注文のように人が作るレコードには、これが正解です。同じ文面の注文が 2 つあっても、やはり 2 つの注文だからです。"
+ },
+ "f6250667f477": {
+  "en": "Dataverse lets you choose the ID of a record when you create it. Its <a href=\"https://learn.microsoft.com/en-us/power-apps/developer/data-platform/use-upsert-insert-update-record\">upsert</a> request does the same as the example above: it updates the record with that ID, or creates it when there is none.",
+  "t": "Dataverse では、レコードを作るときに ID を選べます。<a href=\"https://learn.microsoft.com/en-us/power-apps/developer/data-platform/use-upsert-insert-update-record\">upsert</a> リクエストは上の例と同じことをします。その ID のレコードを更新し、なければ作ります。"
+ },
+ "f81094e81ea0": {
+  "en": "If your imports leave duplicates behind, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you find the cause and make them safe to run twice.",
+  "t": "インポートのたびに重複が残るなら、<a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> が原因を見つけ、2 回動かしても安全にするお手伝いをします。"
+ }
+}

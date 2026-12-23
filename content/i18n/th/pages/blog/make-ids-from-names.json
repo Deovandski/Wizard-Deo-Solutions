@@ -1,0 +1,134 @@
+{
+ "0be5148f1dc5": {
+  "en": "You load a list of project statuses into a new system. One of them has a typo, so you fix the file and load it again. Now every status is there twice. Half of your records point to the old ones, and nobody can tell which is which.",
+  "t": "คุณโหลดรายการสถานะโปรเจกต์เข้าระบบใหม่ มีรายการหนึ่งพิมพ์ผิด คุณจึงแก้ไฟล์แล้วโหลดอีกครั้ง ตอนนี้ทุกสถานะมีสองอัน ครึ่งหนึ่งของระเบียนชี้ไปที่อันเก่า และไม่มีใครบอกได้ว่าอันไหนเป็นอันไหน"
+ },
+ "17d289c4a767": {
+  "en": "The first file has three statuses. In the second file, somebody added “On hold” in the middle:",
+  "t": "ไฟล์แรกมีสามสถานะ ในไฟล์ที่สองมีคนเพิ่ม “On hold” ไว้ตรงกลาง:"
+ },
+ "19857a13cfb8": {
+  "en": "<strong>These IDs aren’t secret.</strong> Anybody who knows the namespace and the name can calculate the ID. Never use them for password resets or private links.",
+  "t": "<strong>ID เหล่านี้ไม่เป็นความลับ</strong> ใครก็ตามที่รู้เนมสเปซและชื่อจะคำนวณ ID ได้ อย่าใช้กับการรีเซ็ตรหัสผ่านหรือลิงก์ส่วนตัว"
+ },
+ "1a99638e56f3": {
+  "en": "When Every Import Creates Duplicates: Making IDs from Names · Blog",
+  "t": "เมื่อทุกการนำเข้าสร้างรายการซ้ำ: สร้าง ID จากชื่อ · บล็อก"
+ },
+ "1b7e27d4b102": {
+  "en": "<strong>Option C: Make the ID from the name.</strong> A standard kind of ID, version 5, is calculated from text. You can work it out on any computer without asking the system, and links between rows are easy, because you can calculate the other row’s ID too.",
+  "t": "<strong>ทางเลือก C: สร้าง ID จากชื่อ</strong> ID มาตรฐานชนิดหนึ่ง คือเวอร์ชัน 5 คำนวณจากข้อความ คุณคำนวณได้บนคอมพิวเตอร์เครื่องไหนก็ได้โดยไม่ต้องถามระบบ และการเชื่อมแถวก็ง่าย เพราะคุณคำนวณ ID ของอีกแถวได้ด้วย"
+ },
+ "20718da46618": {
+  "en": "<strong>It doesn’t adopt old rows.</strong> Rows that already have random IDs stay as they are. Start with a clean environment, or move the links over first.",
+  "t": "<strong>มันไม่รับแถวเก่ามาดูแล</strong> แถวที่มี ID แบบสุ่มอยู่แล้วจะอยู่อย่างเดิม ให้เริ่มจากสภาพแวดล้อมที่สะอาด หรือย้ายลิงก์มาก่อน"
+ },
+ "296a16ab24eb": {
+  "en": "<strong>Option B: Look up each row first.</strong> Search by name, update the row if it exists, and create it if it doesn’t. This works. It needs a connection to the system while you prepare the data, and every link between two rows needs another search.",
+  "t": "<strong>ทางเลือก B: ค้นหาแต่ละแถวก่อน</strong> ค้นด้วยชื่อ ถ้ามีแถวอยู่ก็อัปเดต ถ้าไม่มีก็สร้าง วิธีนี้ใช้ได้ แต่ต้องเชื่อมต่อกับระบบขณะเตรียมข้อมูล และทุกลิงก์ระหว่างสองแถวต้องค้นอีกครั้ง"
+ },
+ "2c9225c7edbe": {
+  "en": "The namespace is a fixed ID that belongs to you. It keeps your “Active” apart from the “Active” of anybody else who uses the same method. Make your own once, with <code>python3 -c \"import uuid; print(uuid.uuid4())\"</code>, and never change it, because all your IDs change with it.",
+  "t": "เนมสเปซคือ ID ตายตัวที่เป็นของคุณ มันแยก “Active” ของคุณออกจาก “Active” ของคนอื่นที่ใช้วิธีเดียวกัน สร้างของคุณเองครั้งเดียวด้วย <code>python3 -c \"import uuid; print(uuid.uuid4())\"</code> และอย่าเปลี่ยนมันอีก เพราะ ID ทั้งหมดของคุณจะเปลี่ยนตามไปด้วย"
+ },
+ "42dd07a53d9b": {
+  "en": "Doing it in another language",
+  "t": "ทำในภาษาอื่น"
+ },
+ "4f56b40045c0": {
+  "en": "How you load the rows matters. The script’s data package carries the IDs. A CSV file loaded with <strong>Import from CSV</strong> doesn’t, so Dataverse gives each row a new random ID, and loading the file twice brings the duplicates back.",
+  "t": "วิธีโหลดแถวก็สำคัญ แพ็กเกจข้อมูลของสคริปต์พก ID ไปด้วย ไฟล์ CSV ที่โหลดด้วย <strong>Import from CSV</strong> ไม่ได้พกไป Dataverse จึงให้ ID สุ่มใหม่กับแต่ละแถว และการโหลดไฟล์สองครั้งก็ทำให้รายการซ้ำกลับมา"
+ },
+ "5774f839921b": {
+  "en": "<strong>Watch the separator.</strong> <code>stable_id(\"a/b\", \"c\")</code> and <code>stable_id(\"a\", \"b/c\")</code> give the same ID. If your names can contain a slash, use a separator that they can’t contain.",
+  "t": "<strong>ระวังตัวคั่น</strong> <code>stable_id(\"a/b\", \"c\")</code> กับ <code>stable_id(\"a\", \"b/c\")</code> ให้ ID เดียวกัน ถ้าชื่อของคุณอาจมีเครื่องหมายทับ ให้ใช้ตัวคั่นที่ไม่มีทางอยู่ในชื่อ"
+ },
+ "581da07869d9": {
+  "en": "Save this as <code>ids.py</code>. Python has everything that it needs.",
+  "t": "บันทึกเป็น <code>ids.py</code> Python มีทุกอย่างที่มันต้องใช้"
+ },
+ "599633f85584": {
+  "en": "Step 2: Load with it",
+  "t": "ขั้นตอนที่ 2: ใช้มันโหลดข้อมูล"
+ },
+ "7d1f5808d2f6": {
+  "en": "The cause is the ID. Each load gave every row a new random one, so the system had no way to know that it had seen “Active” before. This article shows how to make the ID from the name, so that loading a file again updates the rows that are already there.",
+  "t": "สาเหตุคือ ID การโหลดแต่ละครั้งให้ ID สุ่มใหม่กับทุกแถว ระบบจึงไม่มีทางรู้ว่าเคยเห็น “Active” มาก่อน บทความนี้แสดงวิธีสร้าง ID จากชื่อ เพื่อให้การโหลดไฟล์ซ้ำเป็นการอัปเดตแถวที่มีอยู่แล้ว"
+ },
+ "801ae2d6385c": {
+  "en": "Step 1: One function",
+  "t": "ขั้นตอนที่ 1: ฟังก์ชันเดียว"
+ },
+ "836dd33a849d": {
+  "en": "<strong>A new name is a new thing.</strong> Rename “Active” to “In progress” and you get a second row, while the old one stays. If names change often, give each row a short code that never changes, and make the ID from the code.",
+  "t": "<strong>ชื่อใหม่คือของใหม่</strong> เปลี่ยนชื่อ “Active” เป็น “In progress” แล้วคุณจะได้แถวที่สอง ในขณะที่แถวเก่ายังอยู่ ถ้าชื่อเปลี่ยนบ่อย ให้แต่ละแถวมีรหัสสั้น ๆ ที่ไม่เปลี่ยน แล้วสร้าง ID จากรหัสนั้น"
+ },
+ "88cb7577680e": {
+  "en": "This example uses SQLite, so that you can run it as it is. It adds a row when the ID is new and updates the row when it isn’t.",
+  "t": "ตัวอย่างนี้ใช้ SQLite เพื่อให้คุณรันได้ทันที มันเพิ่มแถวเมื่อ ID เป็นของใหม่ และอัปเดตแถวเมื่อไม่ใช่"
+ },
+ "8f73bda31301": {
+  "en": "<strong>Decide what counts as the same name.</strong> The function ignores capital letters and spaces at the ends. “On hold” and “On-hold” are still two names.",
+  "t": "<strong>ตัดสินใจว่าอะไรนับเป็นชื่อเดียวกัน</strong> ฟังก์ชันไม่สนใจตัวพิมพ์เล็กใหญ่และช่องว่างที่ปลายทั้งสองข้าง แต่ “On hold” กับ “On-hold” ยังเป็นสองชื่อ"
+ },
+ "96f216dd3efa": {
+  "en": "Print the IDs that a build would create, and compare the list with the previous build. A line that disappears is a renamed item that will leave an old copy behind.",
+  "t": "พิมพ์ ID ที่ build จะสร้างออกมา แล้วเทียบรายการกับ build ก่อนหน้า บรรทัดที่หายไปคือรายการที่ถูกเปลี่ยนชื่อและจะทิ้งสำเนาเก่าไว้"
+ },
+ "9af41a843a0c": {
+  "en": "My <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/New-DataverseSolution\">New-DataverseSolution</a> script makes all its IDs this way, for views, forms, security roles, flows and starting rows. In a test, two builds of its example gave rows with the same IDs both times, and that is what lets a second import update the first one. The test stopped at the finished files and didn’t import them into Dataverse, so try it in a development environment first.",
+  "t": "สคริปต์ <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/New-DataverseSolution\">New-DataverseSolution</a> ของผมสร้าง ID ทั้งหมดด้วยวิธีนี้ สำหรับมุมมอง ฟอร์ม บทบาทความปลอดภัย โฟลว์ และแถวเริ่มต้น ในการทดสอบ build ตัวอย่างของมันสองครั้งให้แถวที่มี ID เดียวกันทั้งสองครั้ง และนั่นคือสิ่งที่ทำให้การนำเข้าครั้งที่สองอัปเดตครั้งแรกได้ การทดสอบหยุดที่ไฟล์ที่เสร็จแล้วและไม่ได้นำเข้า Dataverse ดังนั้นลองในสภาพแวดล้อมสำหรับพัฒนาก่อน"
+ },
+ "a0c4b868e968": {
+  "en": "The first two are the same view, written with different capital letters. The third is a form with the same name, and the first word keeps it apart from the view. The last one has a new name, so it is a new thing.",
+  "t": "สองอันแรกคือมุมมองเดียวกันที่เขียนตัวพิมพ์เล็กใหญ่ต่างกัน อันที่สามคือฟอร์มที่ชื่อเดียวกัน และคำแรกแยกมันออกจากมุมมอง อันสุดท้ายมีชื่อใหม่ จึงเป็นของใหม่"
+ },
+ "a9c555727986": {
+  "en": "Keep the namespace in the same file as the function, with a comment that says never to change it. An AI agent that tidies up your code should be told as well.",
+  "t": "เก็บเนมสเปซไว้ในไฟล์เดียวกับฟังก์ชัน พร้อมความคิดเห็นว่าห้ามเปลี่ยนเด็ดขาด AI เอเจนต์ที่จัดระเบียบโค้ดของคุณก็ควรได้รับคำบอกนี้ด้วย"
+ },
+ "b23b734d08b7": {
+  "en": "The same name gives the same ID, on every computer, every time.",
+  "t": "ชื่อเดียวกันให้ ID เดียวกัน บนทุกคอมพิวเตอร์ ทุกครั้ง"
+ },
+ "b2c619f8549d": {
+  "en": "What to watch for",
+  "t": "สิ่งที่ต้องระวัง"
+ },
+ "c1c3ce528ed8": {
+  "en": ".NET has one trap. It stores the first half of a GUID in a different byte order. Use <code>ToByteArray(bigEndian: true)</code> and the matching constructor, which need .NET 8 or newer. Without them you get an ID that looks right and matches nothing.",
+  "t": ".NET มีกับดักหนึ่งข้อ มันเก็บครึ่งแรกของ GUID ด้วยลำดับไบต์ที่ต่างออกไป ใช้ <code>ToByteArray(bigEndian: true)</code> และคอนสตรักเตอร์ที่คู่กัน ซึ่งต้องใช้ .NET 8 ขึ้นไป ถ้าไม่ใช้ คุณจะได้ ID ที่ดูถูกต้องแต่ไม่ตรงกับอะไรเลย"
+ },
+ "c500ae09911e": {
+  "en": "Most duplicate data doesn’t come from careless people. It comes from an import that couldn’t recognize its own rows. If you make the ID from the name, you can run the same import as many times as you like, and that makes fixing a typo boring again.",
+  "t": "ข้อมูลซ้ำส่วนใหญ่ไม่ได้มาจากคนสะเพร่า แต่มาจากการนำเข้าที่จำแถวของตัวเองไม่ได้ ถ้าคุณสร้าง ID จากชื่อ คุณจะรันการนำเข้าเดิมกี่ครั้งก็ได้ และการแก้คำผิดก็กลับมาเป็นเรื่องน่าเบื่ออีกครั้ง"
+ },
+ "cacd8521a494": {
+  "en": "Step 3: Use it in Dataverse",
+  "t": "ขั้นตอนที่ 3: ใช้ใน Dataverse"
+ },
+ "d2ff987a4d8d": {
+  "en": "There is one new row and no duplicates. “Done” moved to fourth place and kept its ID, so every record that points to it still does.",
+  "t": "มีแถวใหม่หนึ่งแถวและไม่มีรายการซ้ำ “Done” ย้ายไปอยู่ลำดับที่สี่และเก็บ ID เดิมไว้ ทุกระเบียนที่ชี้ไปหามันจึงยังชี้ถูก"
+ },
+ "e46ed6fe16d6": {
+  "en": "The method is a standard, <a href=\"https://www.rfc-editor.org/rfc/rfc9562\">RFC 9562</a>, so other languages give the same answer. The same ID came out of Python, Node and .NET in a test.",
+  "t": "วิธีนี้เป็นมาตรฐาน <a href=\"https://www.rfc-editor.org/rfc/rfc9562\">RFC 9562</a> ภาษาอื่นจึงให้คำตอบเดียวกัน ในการทดสอบ Python, Node และ .NET ได้ ID เดียวกันออกมา"
+ },
+ "e9fc3544750c": {
+  "en": "Option C fits data that belongs to the setup of a system: statuses, categories, countries, roles, templates and views.",
+  "t": "ทางเลือก C เหมาะกับข้อมูลที่เป็นส่วนหนึ่งของการตั้งค่าระบบ: สถานะ หมวดหมู่ ประเทศ บทบาท เทมเพลต และมุมมอง"
+ },
+ "edf40503eb68": {
+  "en": "<strong>Option A: Random IDs.</strong> This is what you get when you do nothing. They are right for records that people create, such as orders, because two orders with the same text are still two orders.",
+  "t": "<strong>ทางเลือก A: ID แบบสุ่ม</strong> นี่คือสิ่งที่ได้เมื่อไม่ทำอะไรเลย มันถูกต้องสำหรับระเบียนที่คนสร้าง เช่น คำสั่งซื้อ เพราะคำสั่งซื้อสองรายการที่ข้อความเหมือนกันก็ยังเป็นสองคำสั่งซื้อ"
+ },
+ "f6250667f477": {
+  "en": "Dataverse lets you choose the ID of a record when you create it. Its <a href=\"https://learn.microsoft.com/en-us/power-apps/developer/data-platform/use-upsert-insert-update-record\">upsert</a> request does the same as the example above: it updates the record with that ID, or creates it when there is none.",
+  "t": "Dataverse ให้คุณเลือก ID ของระเบียนได้ตอนสร้าง คำขอ <a href=\"https://learn.microsoft.com/en-us/power-apps/developer/data-platform/use-upsert-insert-update-record\">upsert</a> ของมันทำแบบเดียวกับตัวอย่างข้างต้น: อัปเดตระเบียนที่มี ID นั้น หรือสร้างขึ้นเมื่อยังไม่มี"
+ },
+ "f81094e81ea0": {
+  "en": "If your imports leave duplicates behind, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you find the cause and make them safe to run twice.",
+  "t": "ถ้าการนำเข้าของคุณทิ้งรายการซ้ำไว้ <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> ช่วยคุณหาสาเหตุและทำให้รันสองครั้งได้อย่างปลอดภัย"
+ }
+}

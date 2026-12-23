@@ -1,0 +1,174 @@
+{
+ "04125ff097dd": {
+  "en": "<strong>Option C: A script.</strong> It reads your scripts and your data files, and it runs in the build. It is worth it when much of the text is in data, or when nobody should have to remember the button.",
+  "t": "<strong>Pilihan C: Sebuah skrip.</strong> Ia membaca skrip dan fail data anda, dan berjalan dalam binaan. Ia berbaloi apabila kebanyakan teks berada dalam data, atau apabila tiada sesiapa patut perlu mengingati butang itu."
+ },
+ "04321e977670": {
+  "en": "<strong>One file for each language</strong>, such as <code>pt.po</code>, with the same texts and their translations. People, or an AI, fill them in.",
+  "t": "<strong>Satu fail untuk setiap bahasa</strong>, seperti <code>pt.po</code>, dengan teks yang sama dan terjemahannya. Manusia, atau AI, yang mengisinya."
+ },
+ "0809625b39aa": {
+  "en": "The gettext tools do this part. <code>msgmerge</code> brings the new texts into each language and keeps what is already translated:",
+  "t": "Alat gettext melakukan bahagian ini. <code>msgmerge</code> membawa teks baharu ke dalam setiap bahasa dan mengekalkan apa yang sudah diterjemah:"
+ },
+ "0e2a15ec4c9c": {
+  "en": "Translators can only work with what they can see. A script that finds the text answers their question every time, not only on the day they ask. The conflicts it avoids are a bonus.",
+  "t": "Penterjemah hanya dapat bekerja dengan apa yang mereka nampak. Skrip yang mencari teks menjawab soalan mereka setiap kali, bukan hanya pada hari mereka bertanya. Konflik yang dielakkannya ialah bonus."
+ },
+ "11ef6fe201c9": {
+  "en": "Text from your data goes through it as well, as <code>tr(fish.name)</code>. The script can’t see the name there, so you tell it which data file and field to read.",
+  "t": "Teks daripada data anda juga melaluinya, sebagai <code>tr(fish.name)</code>. Skrip tidak dapat melihat nama di situ, jadi anda memberitahunya fail data dan medan mana yang perlu dibaca."
+ },
+ "165e234f49d5": {
+  "en": "The format",
+  "t": "Formatnya"
+ },
+ "2151f95674c6": {
+  "en": "<strong>It doesn’t read scenes.</strong> Text that you typed into a label in the Godot editor isn’t found. Set it from a script, or use Godot’s own generator.",
+  "t": "<strong>Ia tidak membaca babak.</strong> Teks yang anda taip ke dalam label dalam editor Godot tidak ditemui. Tetapkannya daripada skrip, atau gunakan penjana Godot sendiri."
+ },
+ "25159bb8ebd1": {
+  "en": "Save this as <code>collect_text.py</code> next to your <code>game</code> folder. It needs only Python. <code>DATA</code> lists the data files, and the fields in them that players see.",
+  "t": "Simpan ini sebagai <code>collect_text.py</code> di sebelah folder <code>game</code> anda. Ia hanya memerlukan Python. <code>DATA</code> menyenaraikan fail data, dan medan di dalamnya yang dilihat oleh pemain."
+ },
+ "28036034f41f": {
+  "en": "<strong>It doesn’t know plurals.</strong> “1 pearl” and “2 pearls” need <code>tr_n()</code>, and some languages have more than two forms. The longer version below handles them.",
+  "t": "<strong>Ia tidak mengenal bentuk jamak.</strong> “1 pearl” dan “2 pearls” memerlukan <code>tr_n()</code>, dan sesetengah bahasa mempunyai lebih daripada dua bentuk. Versi yang lebih panjang di bawah mengendalikannya."
+ },
+ "377fbff73776": {
+  "en": "One file with every sentence, that changes only when a sentence does.",
+  "t": "Satu fail dengan setiap ayat, yang berubah hanya apabila sesuatu ayat berubah."
+ },
+ "3f65b82b19b5": {
+  "en": "<strong>It is sorted by the English text.</strong> Sorted by script, two people who work on the same screen add their lines in the same place. Sorted by text, new lines land all over the file, and Git can merge them by itself. <a href=\"../build-a-merge-friendly-repo-for-ai-agents/\">Building a merge-friendly repository</a> has more of these.",
+  "t": "<strong>Ia disusun mengikut teks bahasa Inggeris.</strong> Jika disusun mengikut skrip, dua orang yang mengerjakan skrin yang sama menambah baris mereka di tempat yang sama. Jika disusun mengikut teks, baris baharu bertaburan di seluruh fail, dan Git dapat menggabungkannya sendiri. <a href=\"../build-a-merge-friendly-repo-for-ai-agents/\">Membina repositori yang mesra gabungan</a> mempunyai lebih banyak contoh begini."
+ },
+ "4849bedc46f5": {
+  "en": "“Buy” is used in two places and gets translated once. The comments tell the translator where a text comes from. “Only bites after dark” is much easier to translate when you know that it is about an eel.",
+  "t": "“Buy” digunakan di dua tempat dan diterjemah sekali sahaja. Ulasan memberitahu penterjemah dari mana datangnya sesuatu teks. “Only bites after dark” jauh lebih mudah diterjemah apabila anda tahu bahawa ia tentang seekor belut."
+ },
+ "4e5f99452a35": {
+  "en": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/New-GodotPot\">New-GodotPot</a> is the longer version, with plurals and with rules for data files on the command line. For websites, there is <a href=\"../translate-a-static-site-ahead-of-time/\">translating a static site ahead of time</a>.",
+  "t": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/New-GodotPot\">New-GodotPot</a> ialah versi yang lebih panjang, dengan bentuk jamak dan peraturan untuk fail data pada baris perintah. Untuk laman web, ada <a href=\"../translate-a-static-site-ahead-of-time/\">menterjemah laman statik lebih awal</a>."
+ },
+ "5552c1d96210": {
+  "en": "<strong>There are no line numbers.</strong> Most tools write <code>scripts/shop.gd:42</code>. Add one line at the top of the script, and every number below it changes, along with the template. In my game, two open pull requests nearly always had a conflict in this file until the line numbers were removed.",
+  "t": "<strong>Tiada nombor baris.</strong> Kebanyakan alat menulis <code>scripts/shop.gd:42</code>. Tambah satu baris di bahagian atas skrip, dan setiap nombor di bawahnya berubah, bersama-sama templatnya. Dalam permainan saya, dua pull request yang terbuka hampir sentiasa berkonflik dalam fail ini sehinggalah nombor baris dibuang."
+ },
+ "5a2066f3d2d6": {
+  "en": "Step 2: Collect it",
+  "t": "Langkah 2: Kumpulkan"
+ },
+ "65176313d18e": {
+  "en": "When Translators Ask for the Text: Collecting Every String in Your Game · Blog",
+  "t": "Apabila Penterjemah Meminta Teksnya: Mengumpulkan Setiap Rentetan dalam Permainan Anda · Blog"
+ },
+ "68bd317c36c3": {
+  "en": "<strong>It doesn’t judge.</strong> A correct file can hold a bad translation. Ask a player who speaks the language.",
+  "t": "<strong>Ia tidak menghakimi.</strong> Fail yang betul boleh mengandungi terjemahan yang teruk. Tanya pemain yang bertutur bahasa itu."
+ },
+ "78cc9a41fbd9": {
+  "en": "Somebody offers to translate your game into Portuguese. All they need is the text. It is in forty scripts, in the list of fish, in the names of the towns, and in one message that only shows up when the bag is full. You copy what you can find into a spreadsheet. A week later you change three sentences, and the spreadsheet is wrong.",
+  "t": "Seseorang menawarkan diri untuk menterjemah permainan anda ke bahasa Portugis. Yang diperlukannya hanyalah teks. Teks itu berada dalam empat puluh skrip, dalam senarai ikan, dalam nama pekan, dan dalam satu mesej yang hanya muncul apabila beg sudah penuh. Anda menyalin apa yang sempat ditemui ke dalam hamparan. Seminggu kemudian anda mengubah tiga ayat, dan hamparan itu sudah salah."
+ },
+ "7e348f623f86": {
+  "en": "Step 4: Let the build check it",
+  "t": "Langkah 4: Biarkan binaan menyemaknya"
+ },
+ "87c813eb9257": {
+  "en": "Step 3: Update the languages",
+  "t": "Langkah 3: Kemas kini bahasa"
+ },
+ "8e54c466f99b": {
+  "en": "<strong>Option A: A spreadsheet.</strong> Godot reads CSV files too. For a small game with two languages, this is enough.",
+  "t": "<strong>Pilihan A: Hamparan.</strong> Godot juga membaca fail CSV. Untuk permainan kecil dengan dua bahasa, ini sudah memadai."
+ },
+ "94e7b2fec9d2": {
+  "en": "In the second one, the finished sentence exists only while the game runs. No tool can find it in the code, and no translator can move the number to where their language needs it.",
+  "t": "Dalam yang kedua, ayat yang lengkap hanya wujud semasa permainan berjalan. Tiada alat yang dapat menemuinya dalam kod, dan tiada penterjemah yang dapat memindahkan nombor itu ke tempat yang diperlukan oleh bahasanya."
+ },
+ "a2107ce9ada1": {
+  "en": "It kept the old translation as a suggestion and marked it <code>fuzzy</code>. Godot doesn’t show fuzzy texts, so the player sees English until somebody has looked at it.",
+  "t": "Ia menyimpan terjemahan lama sebagai cadangan dan menandakannya <code>fuzzy</code>. Godot tidak memaparkan teks bertanda begitu, jadi pemain melihat bahasa Inggeris sehingga seseorang menyemaknya."
+ },
+ "a75d37b6b79a": {
+  "en": "<strong>A template</strong>, <code>messages.pot</code>, with every English text and no translations. A script writes it.",
+  "t": "<strong>Sebuah templat</strong>, <code>messages.pot</code>, dengan setiap teks bahasa Inggeris dan tanpa terjemahan. Skrip yang menulisnya."
+ },
+ "aaea01866b3e": {
+  "en": "Use the same idea for an app. Change the pattern in <code>CALL</code> to the function that your code uses.",
+  "t": "Gunakan idea yang sama untuk aplikasi. Tukar corak dalam <code>CALL</code> kepada fungsi yang digunakan oleh kod anda."
+ },
+ "ae9042d2bdd0": {
+  "en": "In the test, “Fish market” became “The fish market” after it had been translated. This is what <code>msgmerge</code> made of it:",
+  "t": "Dalam ujian, “Fish market” menjadi “The fish market” selepas ia diterjemah. Inilah yang dilakukan oleh <code>msgmerge</code> terhadapnya:"
+ },
+ "af1205f2a6ee": {
+  "en": "<strong>It reads one line at a time.</strong> It doesn’t see a <code>tr()</code> call with its text on the next line.",
+  "t": "<strong>Ia membaca satu baris pada satu masa.</strong> Ia tidak nampak panggilan <code>tr()</code> yang teksnya berada pada baris berikutnya."
+ },
+ "b6c8ba53e73e": {
+  "en": "Keep a short list of names and how to write them in each language, and give it to every translator, human or AI.",
+  "t": "Simpan senarai pendek nama dan cara menulisnya dalam setiap bahasa, dan berikannya kepada setiap penterjemah, manusia atau AI."
+ },
+ "c2678f20ffc5": {
+  "en": "Godot <a href=\"https://docs.godotengine.org/en/4.7/tutorials/i18n/localization_using_gettext.html\">reads <code>.po</code> files directly</a>. So do many other tools, and free editors such as Poedit.",
+  "t": "Godot <a href=\"https://docs.godotengine.org/en/4.7/tutorials/i18n/localization_using_gettext.html\">membaca fail <code>.po</code> secara terus</a>. Begitu juga banyak alat lain, dan editor percuma seperti Poedit."
+ },
+ "c540bba859c4": {
+  "en": "Two choices were made on purpose, and both were learned from real merge conflicts.",
+  "t": "Dua pilihan dibuat dengan sengaja, dan kedua-duanya dipelajari daripada konflik gabungan yang sebenar."
+ },
+ "c85f69536807": {
+  "en": "<strong>Option B: Godot’s own generator.</strong> In the project settings, under <strong>Localization</strong>, <strong>Template Generation</strong>, you list your scenes and scripts and press <strong>Generate</strong>. It also finds text that you typed into a scene. Try this first. Somebody has to press the button, though, and text in your own data files needs a plugin.",
+  "t": "<strong>Pilihan B: Penjana Godot sendiri.</strong> Dalam tetapan projek, di bawah <strong>Localization</strong>, <strong>Template Generation</strong>, anda menyenaraikan babak dan skrip lalu menekan <strong>Generate</strong>. Ia juga menemui teks yang anda taip ke dalam babak. Cuba ini dahulu. Namun, seseorang perlu menekan butang itu, dan teks dalam fail data anda sendiri memerlukan pemalam."
+ },
+ "d8849ec9e210": {
+  "en": "It finds the texts in the scripts and in the data, and it complains about the one that it can’t read:",
+  "t": "Ia menemui teks dalam skrip dan dalam data, dan ia merungut tentang teks yang tidak dapat dibacanya:"
+ },
+ "d8e1d552f5dd": {
+  "en": "Step 1: Mark the text",
+  "t": "Langkah 1: Tandakan teks"
+ },
+ "d93b50a17eaa": {
+  "en": "When Translators Ask for the Text: Collecting Every String in Your Game",
+  "t": "Apabila Penterjemah Meminta Teksnya: Mengumpulkan Setiap Rentetan dalam Permainan Anda"
+ },
+ "e07172362968": {
+  "en": "There is also no creation date, so the same game always gives the same file.",
+  "t": "Tarikh ciptaan juga tiada, jadi permainan yang sama sentiasa menghasilkan fail yang sama."
+ },
+ "e2cb45573741": {
+  "en": "If your app or game should speak more languages, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you get the text out of the code and keep it in order.",
+  "t": "Jika aplikasi atau permainan anda patut bertutur lebih banyak bahasa, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> boleh membantu anda mengeluarkan teks daripada kod dan memastikannya tersusun."
+ },
+ "e8332f9785ee": {
+  "en": "In Godot, text that should be translated goes through <code>tr()</code>. Always give it a fixed text, and fill in names and numbers afterwards:",
+  "t": "Dalam Godot, teks yang patut diterjemah melalui <code>tr()</code>. Sentiasa beri teks yang tetap, dan isi nama serta nombor selepas itu:"
+ },
+ "ec877078c037": {
+  "en": "<a href=\"https://www.gnu.org/software/gettext/\">gettext</a> is decades old and still everywhere. It has two kinds of files:",
+  "t": "<a href=\"https://www.gnu.org/software/gettext/\">gettext</a> sudah berusia berpuluh tahun dan masih ada di mana-mana. Ia mempunyai dua jenis fail:"
+ },
+ "edfa0ee5ad55": {
+  "en": "Collect every translatable text from a Godot game's scripts and data files into one POT file, keep it in order, and let the build notice missing ones.",
+  "t": "Kumpulkan setiap teks yang boleh diterjemah daripada skrip dan fail data sebuah permainan Godot ke dalam satu fail POT, pastikan ia tersusun, dan biarkan binaan menyedari teks yang tertinggal."
+ },
+ "f67153e4bce3": {
+  "en": "This writes nothing. It ends with an error when the template is out of date, or when a text can’t be read. Now nobody can add a sentence and forget the translators.",
+  "t": "Perintah ini tidak menulis apa-apa. Ia berakhir dengan ralat apabila templat sudah lapuk, atau apabila ada teks yang tidak dapat dibaca. Kini tiada sesiapa boleh menambah ayat lalu melupakan penterjemah."
+ },
+ "f6eda94061ed": {
+  "en": "Why the file is so plain",
+  "t": "Mengapa fail ini begitu ringkas"
+ },
+ "f79ed733aac1": {
+  "en": "This article shows how to let a script collect the text, in a format that translators and their tools already know. My fishing game does it this way, with about 3,500 texts and 14 languages.",
+  "t": "Artikel ini menunjukkan cara membiarkan skrip mengumpulkan teks, dalam format yang sudah dikenali oleh penterjemah dan alat mereka. Permainan memancing saya melakukannya begini, dengan kira-kira 3,500 teks dan 14 bahasa."
+ },
+ "fd72ae9dbcab": {
+  "en": "This is part of the file:",
+  "t": "Ini sebahagian daripada fail itu:"
+ }
+}

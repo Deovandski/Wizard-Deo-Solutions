@@ -1,0 +1,134 @@
+{
+ "0be5148f1dc5": {
+  "en": "You load a list of project statuses into a new system. One of them has a typo, so you fix the file and load it again. Now every status is there twice. Half of your records point to the old ones, and nobody can tell which is which.",
+  "t": "Bạn nạp một danh sách trạng thái dự án vào hệ thống mới. Một trạng thái bị gõ sai, nên bạn sửa tệp rồi nạp lại. Giờ thì trạng thái nào cũng có hai lần. Một nửa số bản ghi trỏ đến những cái cũ, và không ai phân biệt nổi cái nào với cái nào."
+ },
+ "17d289c4a767": {
+  "en": "The first file has three statuses. In the second file, somebody added “On hold” in the middle:",
+  "t": "Tệp đầu có ba trạng thái. Trong tệp thứ hai, ai đó đã thêm “On hold” vào giữa:"
+ },
+ "19857a13cfb8": {
+  "en": "<strong>These IDs aren’t secret.</strong> Anybody who knows the namespace and the name can calculate the ID. Never use them for password resets or private links.",
+  "t": "<strong>Những ID này không bí mật.</strong> Ai biết không gian tên và cái tên đều tính được ID. Đừng bao giờ dùng chúng cho việc đặt lại mật khẩu hay liên kết riêng tư."
+ },
+ "1a99638e56f3": {
+  "en": "When Every Import Creates Duplicates: Making IDs from Names · Blog",
+  "t": "Khi lần nhập nào cũng tạo bản trùng: Tạo ID từ tên · Blog"
+ },
+ "1b7e27d4b102": {
+  "en": "<strong>Option C: Make the ID from the name.</strong> A standard kind of ID, version 5, is calculated from text. You can work it out on any computer without asking the system, and links between rows are easy, because you can calculate the other row’s ID too.",
+  "t": "<strong>Phương án C: Tạo ID từ tên.</strong> Một loại ID chuẩn, phiên bản 5, được tính từ văn bản. Bạn tính được nó trên bất kỳ máy tính nào mà không cần hỏi hệ thống, và liên kết giữa các hàng cũng dễ, vì bạn tính được cả ID của hàng kia."
+ },
+ "20718da46618": {
+  "en": "<strong>It doesn’t adopt old rows.</strong> Rows that already have random IDs stay as they are. Start with a clean environment, or move the links over first.",
+  "t": "<strong>Nó không nhận nuôi các hàng cũ.</strong> Những hàng đã có ID ngẫu nhiên vẫn giữ nguyên như cũ. Hãy bắt đầu với một môi trường sạch, hoặc chuyển các liên kết sang trước."
+ },
+ "296a16ab24eb": {
+  "en": "<strong>Option B: Look up each row first.</strong> Search by name, update the row if it exists, and create it if it doesn’t. This works. It needs a connection to the system while you prepare the data, and every link between two rows needs another search.",
+  "t": "<strong>Phương án B: Tra từng hàng trước.</strong> Tìm theo tên, cập nhật nếu hàng đã có, và tạo mới nếu chưa. Cách này dùng được. Nó cần kết nối đến hệ thống trong lúc bạn chuẩn bị dữ liệu, và mỗi liên kết giữa hai hàng lại cần thêm một lần tìm."
+ },
+ "2c9225c7edbe": {
+  "en": "The namespace is a fixed ID that belongs to you. It keeps your “Active” apart from the “Active” of anybody else who uses the same method. Make your own once, with <code>python3 -c \"import uuid; print(uuid.uuid4())\"</code>, and never change it, because all your IDs change with it.",
+  "t": "Không gian tên là một ID cố định thuộc về bạn. Nó tách “Active” của bạn khỏi “Active” của bất kỳ ai khác dùng cùng phương pháp. Hãy tạo cái của riêng bạn một lần, bằng <code>python3 -c \"import uuid; print(uuid.uuid4())\"</code>, và đừng bao giờ đổi nó, vì mọi ID của bạn sẽ đổi theo."
+ },
+ "42dd07a53d9b": {
+  "en": "Doing it in another language",
+  "t": "Làm trong một ngôn ngữ khác"
+ },
+ "4f56b40045c0": {
+  "en": "How you load the rows matters. The script’s data package carries the IDs. A CSV file loaded with <strong>Import from CSV</strong> doesn’t, so Dataverse gives each row a new random ID, and loading the file twice brings the duplicates back.",
+  "t": "Cách bạn nạp các hàng cũng quan trọng. Gói dữ liệu của script mang theo ID. Tệp CSV nạp bằng <strong>Import from CSV</strong> thì không, nên Dataverse gán cho mỗi hàng một ID ngẫu nhiên mới, và nạp tệp hai lần sẽ khiến bản trùng quay lại."
+ },
+ "5774f839921b": {
+  "en": "<strong>Watch the separator.</strong> <code>stable_id(\"a/b\", \"c\")</code> and <code>stable_id(\"a\", \"b/c\")</code> give the same ID. If your names can contain a slash, use a separator that they can’t contain.",
+  "t": "<strong>Để ý ký tự phân cách.</strong> <code>stable_id(\"a/b\", \"c\")</code> và <code>stable_id(\"a\", \"b/c\")</code> cho cùng một ID. Nếu tên của bạn có thể chứa dấu gạch chéo, hãy dùng một ký tự phân cách mà chúng không thể chứa."
+ },
+ "581da07869d9": {
+  "en": "Save this as <code>ids.py</code>. Python has everything that it needs.",
+  "t": "Lưu đoạn này thành <code>ids.py</code>. Python có sẵn mọi thứ nó cần."
+ },
+ "599633f85584": {
+  "en": "Step 2: Load with it",
+  "t": "Bước 2: Dùng nó để nạp dữ liệu"
+ },
+ "7d1f5808d2f6": {
+  "en": "The cause is the ID. Each load gave every row a new random one, so the system had no way to know that it had seen “Active” before. This article shows how to make the ID from the name, so that loading a file again updates the rows that are already there.",
+  "t": "Nguyên nhân là ID. Mỗi lần nạp lại gán cho mọi hàng một ID ngẫu nhiên mới, nên hệ thống không có cách nào biết rằng nó đã từng thấy “Active”. Bài viết này chỉ cách tạo ID từ tên, để việc nạp lại một tệp sẽ cập nhật những hàng đã có sẵn."
+ },
+ "801ae2d6385c": {
+  "en": "Step 1: One function",
+  "t": "Bước 1: Một hàm"
+ },
+ "836dd33a849d": {
+  "en": "<strong>A new name is a new thing.</strong> Rename “Active” to “In progress” and you get a second row, while the old one stays. If names change often, give each row a short code that never changes, and make the ID from the code.",
+  "t": "<strong>Tên mới là một thứ mới.</strong> Đổi “Active” thành “In progress” và bạn có hàng thứ hai, trong khi hàng cũ vẫn ở đó. Nếu tên hay đổi, hãy cho mỗi hàng một mã ngắn không bao giờ đổi, và tạo ID từ mã đó."
+ },
+ "88cb7577680e": {
+  "en": "This example uses SQLite, so that you can run it as it is. It adds a row when the ID is new and updates the row when it isn’t.",
+  "t": "Ví dụ này dùng SQLite, để bạn chạy được ngay như nó vốn có. Nó thêm một hàng khi ID là mới và cập nhật hàng khi không phải."
+ },
+ "8f73bda31301": {
+  "en": "<strong>Decide what counts as the same name.</strong> The function ignores capital letters and spaces at the ends. “On hold” and “On-hold” are still two names.",
+  "t": "<strong>Quyết định thế nào là cùng một tên.</strong> Hàm này bỏ qua chữ hoa và khoảng trắng ở hai đầu. “On hold” và “On-hold” vẫn là hai tên."
+ },
+ "96f216dd3efa": {
+  "en": "Print the IDs that a build would create, and compare the list with the previous build. A line that disappears is a renamed item that will leave an old copy behind.",
+  "t": "In ra các ID mà một build sẽ tạo, và so danh sách đó với build trước. Một dòng biến mất là một mục đã đổi tên và sẽ để lại một bản cũ."
+ },
+ "9af41a843a0c": {
+  "en": "My <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/New-DataverseSolution\">New-DataverseSolution</a> script makes all its IDs this way, for views, forms, security roles, flows and starting rows. In a test, two builds of its example gave rows with the same IDs both times, and that is what lets a second import update the first one. The test stopped at the finished files and didn’t import them into Dataverse, so try it in a development environment first.",
+  "t": "Script <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/New-DataverseSolution\">New-DataverseSolution</a> của tôi tạo mọi ID theo cách này, cho dạng xem, biểu mẫu, vai trò bảo mật, luồng và các hàng khởi đầu. Trong một lần thử, hai lần build ví dụ của nó đều cho ra các hàng có cùng ID, và chính điều đó cho phép lần nhập thứ hai cập nhật lần đầu. Lần thử dừng ở các tệp hoàn chỉnh và không nhập chúng vào Dataverse, nên hãy thử trong môi trường phát triển trước."
+ },
+ "a0c4b868e968": {
+  "en": "The first two are the same view, written with different capital letters. The third is a form with the same name, and the first word keeps it apart from the view. The last one has a new name, so it is a new thing.",
+  "t": "Hai dòng đầu là cùng một dạng xem, chỉ khác chữ hoa chữ thường. Dòng thứ ba là một biểu mẫu cùng tên, và từ đầu tiên tách nó khỏi dạng xem. Dòng cuối có tên mới, nên nó là một thứ mới."
+ },
+ "a9c555727986": {
+  "en": "Keep the namespace in the same file as the function, with a comment that says never to change it. An AI agent that tidies up your code should be told as well.",
+  "t": "Giữ không gian tên trong cùng tệp với hàm, kèm một chú thích rằng đừng bao giờ đổi nó. Một tác nhân AI dọn dẹp mã cho bạn cũng nên được dặn như vậy."
+ },
+ "b23b734d08b7": {
+  "en": "The same name gives the same ID, on every computer, every time.",
+  "t": "Cùng một cái tên cho cùng một ID, trên mọi máy tính, mọi lần."
+ },
+ "b2c619f8549d": {
+  "en": "What to watch for",
+  "t": "Những điều cần để ý"
+ },
+ "c1c3ce528ed8": {
+  "en": ".NET has one trap. It stores the first half of a GUID in a different byte order. Use <code>ToByteArray(bigEndian: true)</code> and the matching constructor, which need .NET 8 or newer. Without them you get an ID that looks right and matches nothing.",
+  "t": ".NET có một cái bẫy. Nó lưu nửa đầu của GUID theo thứ tự byte khác. Hãy dùng <code>ToByteArray(bigEndian: true)</code> và hàm khởi tạo tương ứng, cần .NET 8 trở lên. Không có chúng, bạn nhận được một ID trông đúng mà chẳng khớp với gì cả."
+ },
+ "c500ae09911e": {
+  "en": "Most duplicate data doesn’t come from careless people. It comes from an import that couldn’t recognize its own rows. If you make the ID from the name, you can run the same import as many times as you like, and that makes fixing a typo boring again.",
+  "t": "Hầu hết dữ liệu trùng không đến từ những người cẩu thả. Nó đến từ một lần nhập không nhận ra được các hàng của chính mình. Nếu bạn tạo ID từ tên, bạn có thể chạy cùng một lần nhập bao nhiêu lần tùy thích, và việc sửa một lỗi gõ lại trở nên nhàm chán như nó vốn nên thế."
+ },
+ "cacd8521a494": {
+  "en": "Step 3: Use it in Dataverse",
+  "t": "Bước 3: Dùng nó trong Dataverse"
+ },
+ "d2ff987a4d8d": {
+  "en": "There is one new row and no duplicates. “Done” moved to fourth place and kept its ID, so every record that points to it still does.",
+  "t": "Có một hàng mới và không có bản trùng nào. “Done” chuyển xuống vị trí thứ tư và giữ nguyên ID, nên mọi bản ghi trỏ đến nó vẫn trỏ đúng."
+ },
+ "e46ed6fe16d6": {
+  "en": "The method is a standard, <a href=\"https://www.rfc-editor.org/rfc/rfc9562\">RFC 9562</a>, so other languages give the same answer. The same ID came out of Python, Node and .NET in a test.",
+  "t": "Phương pháp này là một tiêu chuẩn, <a href=\"https://www.rfc-editor.org/rfc/rfc9562\">RFC 9562</a>, nên các ngôn ngữ khác cho cùng đáp án. Trong một lần thử, Python, Node và .NET cho ra cùng một ID."
+ },
+ "e9fc3544750c": {
+  "en": "Option C fits data that belongs to the setup of a system: statuses, categories, countries, roles, templates and views.",
+  "t": "Phương án C hợp với dữ liệu thuộc phần thiết lập của một hệ thống: trạng thái, danh mục, quốc gia, vai trò, mẫu và dạng xem."
+ },
+ "edf40503eb68": {
+  "en": "<strong>Option A: Random IDs.</strong> This is what you get when you do nothing. They are right for records that people create, such as orders, because two orders with the same text are still two orders.",
+  "t": "<strong>Phương án A: ID ngẫu nhiên.</strong> Đây là thứ bạn có khi không làm gì cả. Chúng phù hợp với những bản ghi do con người tạo ra, như đơn hàng, vì hai đơn hàng có cùng nội dung vẫn là hai đơn hàng."
+ },
+ "f6250667f477": {
+  "en": "Dataverse lets you choose the ID of a record when you create it. Its <a href=\"https://learn.microsoft.com/en-us/power-apps/developer/data-platform/use-upsert-insert-update-record\">upsert</a> request does the same as the example above: it updates the record with that ID, or creates it when there is none.",
+  "t": "Dataverse cho bạn chọn ID của một bản ghi khi tạo nó. Yêu cầu <a href=\"https://learn.microsoft.com/en-us/power-apps/developer/data-platform/use-upsert-insert-update-record\">upsert</a> của nó làm đúng như ví dụ ở trên: cập nhật bản ghi có ID đó, hoặc tạo mới khi chưa có."
+ },
+ "f81094e81ea0": {
+  "en": "If your imports leave duplicates behind, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you find the cause and make them safe to run twice.",
+  "t": "Nếu các lần nhập của bạn để lại bản trùng, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> có thể giúp bạn tìm ra nguyên nhân và làm cho chúng an toàn khi chạy hai lần."
+ }
+}

@@ -1,0 +1,150 @@
+{
+ "01b35c0005cd": {
+  "en": "<strong>It stops at table 32.</strong> Embedded resources, generic types and nested classes are described in the tables after it.",
+  "t": "<strong>यह तालिका 32 पर रुक जाती है।</strong> एम्बेड किए संसाधन, जेनेरिक टाइप और नेस्टेड क्लास उसके बाद की तालिकाओं में हैं।"
+ },
+ "078479e22a1d": {
+  "en": "My <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/New-DataverseSolution\">New-DataverseSolution</a> script uses the same approach to register plug-ins, so the solution always matches the DLL. <a href=\"../build-a-dataverse-solution-from-one-json-file/\">Building a Dataverse solution from one JSON file</a> shows the rest of it.",
+  "t": "मेरी <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/New-DataverseSolution\">New-DataverseSolution</a> स्क्रिप्ट प्लग-इन रजिस्टर करने के लिए यही तरीक़ा अपनाती है, इसलिए सॉल्यूशन हमेशा DLL से मेल खाता है। <a href=\"../build-a-dataverse-solution-from-one-json-file/\">एक JSON फ़ाइल से Dataverse सॉल्यूशन बनाना</a> बाक़ी हिस्सा दिखाता है।"
+ },
+ "0bab29360851": {
+  "en": "The DLL knows all of this already. This article shows how to read it with plain Python, with no packages and no .NET on the machine. It is the nerdy way, and it shows what is really inside a file that most of us only ever copy around.",
+  "t": "DLL यह सब पहले से जानती है। यह लेख दिखाता है कि उसे सादे Python से कैसे पढ़ें, बिना पैकेज के और मशीन पर .NET के बिना। यह गीक वाला तरीक़ा है, और यह दिखाता है कि उस फ़ाइल के भीतर असल में क्या है जिसे हममें से ज़्यादातर बस इधर-उधर कॉपी करते हैं।"
+ },
+ "0d045554c097": {
+  "en": "<strong>Option A: Ask .NET.</strong> <code>AssemblyName.GetAssemblyName</code> gives you the name, version and token in one line. For the classes, Microsoft has <a href=\"https://learn.microsoft.com/dotnet/standard/assembly/inspect-contents-using-metadataloadcontext\">MetadataLoadContext</a>, which examines types without running any code from the DLL. You have to point it to the DLLs that yours depends on. If .NET is installed, start here.",
+  "t": "<strong>विकल्प A: .NET से पूछें।</strong> <code>AssemblyName.GetAssemblyName</code> एक लाइन में नाम, संस्करण और टोकन देता है। क्लास के लिए Microsoft के पास <a href=\"https://learn.microsoft.com/dotnet/standard/assembly/inspect-contents-using-metadataloadcontext\">MetadataLoadContext</a> है, जो DLL का कोई कोड चलाए बिना टाइप की जाँच करता है। आपको उसे वे DLL दिखानी होती हैं जिन पर आपकी निर्भर है। .NET इंस्टॉल हो, तो यहीं से शुरू करें।"
+ },
+ "12127249354a": {
+  "en": "Change <code>WANTED</code> to another interface to list the parts of any program that uses plug-ins.",
+  "t": "<code>WANTED</code> को किसी और इंटरफ़ेस में बदलें, और प्लग-इन इस्तेमाल करने वाले किसी भी प्रोग्राम के हिस्सों की सूची पाएँ।"
+ },
+ "128d48b21d97": {
+  "en": "The .NET part starts with the letters <code>BSJB</code> and a short list of streams. We need three of them: <code>#~</code> has the tables, <code>#Strings</code> has the names, and <code>#Blob</code> has everything else, including the public key.",
+  "t": ".NET वाला हिस्सा <code>BSJB</code> अक्षरों और स्ट्रीम की एक छोटी सूची से शुरू होता है। हमें उनमें से तीन चाहिए: <code>#~</code> में तालिकाएँ हैं, <code>#Strings</code> में नाम हैं, और <code>#Blob</code> में बाक़ी सब, पब्लिक की समेत।"
+ },
+ "1658f76ca8ad": {
+  "en": "Step 4: Work out the widths",
+  "t": "चरण 4: चौड़ाइयाँ निकालें"
+ },
+ "16cec6235aa9": {
+  "en": "The test project has two real plug-ins, an abstract base class, an internal class and a helper with no plug-in in it:",
+  "t": "परीक्षण प्रोजेक्ट में दो असली प्लग-इन हैं, एक ऐब्स्ट्रैक्ट बेस क्लास, एक इंटरनल क्लास, और एक सहायक क्लास जिसमें कोई प्लग-इन नहीं:"
+ },
+ "1b37212289ee": {
+  "en": "Step 3: Describe the tables",
+  "t": "चरण 3: तालिकाओं का वर्णन करें"
+ },
+ "262b311e99d2": {
+  "en": "When You Can't Run .NET: Reading a DLL in Pure Python · Blog",
+  "t": "जब आप .NET न चला सकें: शुद्ध Python में DLL पढ़ना · ब्लॉग"
+ },
+ "27c8094fc596": {
+  "en": "Step 6: Find the plug-in classes",
+  "t": "चरण 6: प्लग-इन क्लास ढूँढें"
+ },
+ "2c40d69a4cb1": {
+  "en": "If your builds depend on numbers that somebody has to remember to change, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you find them and let the build read them instead.",
+  "t": "अगर आपके बिल्ड ऐसी संख्याओं पर निर्भर हैं जिन्हें बदलना किसी को याद रखना पड़ता है, तो <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> उन्हें ढूँढने और बिल्ड से ही पढ़वाने में आपकी मदद कर सकता है।"
+ },
+ "461802f40233": {
+  "en": "<strong>It trusts the file.</strong> A damaged DLL ends in a Python error. That is fine for your own builds. For files from strangers, use a tested library.",
+  "t": "<strong>यह फ़ाइल पर भरोसा करती है।</strong> बिगड़ी हुई DLL का अंत Python की त्रुटि में होता है। आपके अपने बिल्ड के लिए यह ठीक है। अजनबियों की फ़ाइलों के लिए परखी हुई लाइब्रेरी इस्तेमाल करें।"
+ },
+ "50f557771234": {
+  "en": "This is the surprise. A .NET DLL contains a small relational database. There is a table of types, a table of methods, a table of which type implements which interface, and rows point to rows in other tables.",
+  "t": "यहीं हैरानी है। .NET DLL के भीतर एक छोटा रिलेशनल डेटाबेस होता है। टाइप की एक तालिका है, मेथड की एक तालिका, एक तालिका कि कौन-सा टाइप कौन-सा इंटरफ़ेस लागू करता है, और पंक्तियाँ दूसरी तालिकाओं की पंक्तियों की ओर इशारा करती हैं।"
+ },
+ "6188a238a853": {
+  "en": "The <code>offset</code> function matters more than it looks. The file gives every location as an address in memory, after Windows has loaded it. We read the file from disk, where the parts sit closer together, so each address has to be translated.",
+  "t": "<code>offset</code> फ़ंक्शन जितना दिखता है उससे ज़्यादा अहम है। फ़ाइल हर जगह को मेमोरी के पते के रूप में देती है, यानी Windows के उसे लोड करने के बाद का। हम फ़ाइल डिस्क से पढ़ते हैं, जहाँ हिस्से एक-दूसरे के ज़्यादा पास होते हैं, इसलिए हर पते को बदलना पड़ता है।"
+ },
+ "62c349c581bf": {
+  "en": "Some columns can point to several tables. Those use their lowest bits to say which table, which leaves fewer bits for the row number, and they grow to four bytes sooner.",
+  "t": "कुछ कॉलम कई तालिकाओं की ओर इशारा कर सकते हैं। वे अपने सबसे निचले बिट से बताते हैं कि कौन-सी तालिका, इससे पंक्ति संख्या के लिए कम बिट बचते हैं, और वे जल्दी चार बाइट के हो जाते हैं।"
+ },
+ "6a5930924978": {
+  "en": "Follow the parents by row number and not by name. The first version of this sample used names, and it ran in circles on four large DLLs. A nested class is stored without the name of its outer class, so two classes can look the same.",
+  "t": "पैरेंट के पीछे नाम से नहीं, पंक्ति संख्या से जाएँ। इस नमूने का पहला संस्करण नाम इस्तेमाल करता था, और चार बड़ी DLL पर गोल-गोल घूमता रह गया। नेस्टेड क्लास अपनी बाहरी क्लास के नाम के बिना रखी जाती है, इसलिए दो क्लास एक जैसी दिख सकती हैं।"
+ },
+ "724e57f3321b": {
+  "en": "Step 5: Read the name, version and token",
+  "t": "चरण 5: नाम, संस्करण और टोकन पढ़ें"
+ },
+ "73e5e3f5ee59": {
+  "en": "Trying it",
+  "t": "इसे आज़माना"
+ },
+ "79ef87486b15": {
+  "en": "The format saves space where it can. A row number takes two bytes in a small DLL, and four bytes when the table it points to has 65,536 rows or more. The heaps work the same way, so the widths are different from one DLL to the next.",
+  "t": "फ़ॉर्मैट जहाँ हो सके जगह बचाता है। छोटी DLL में पंक्ति संख्या दो बाइट लेती है, और जब जिस तालिका की ओर वह इशारा करती है उसमें 65,536 या ज़्यादा पंक्तियाँ हों, तो चार बाइट। हीप भी इसी तरह चलते हैं, इसलिए हर DLL में चौड़ाइयाँ अलग होती हैं।"
+ },
+ "7ac988df8354": {
+  "en": "You will rarely need to read a DLL by hand. The idea behind it is useful every week, though: when a file already knows something, read it from the file. A version number that people copy into a second place will be wrong one day.",
+  "t": "आपको DLL हाथ से पढ़ने की ज़रूरत शायद ही पड़ेगी। लेकिन इसके पीछे का विचार हर हफ़्ते काम आता है: जब कोई फ़ाइल कुछ पहले से जानती है, तो उसे फ़ाइल से ही पढ़ें। जिस संस्करण संख्या को लोग दूसरी जगह कॉपी करते हैं, वह एक दिन गलत होगी।"
+ },
+ "8af62179ea32": {
+  "en": "A .NET DLL is an ordinary Windows file first. It starts with the letters <code>MZ</code>, says where its real header is, and that header has a list of 16 folders. Entry 14, counting from zero, belongs to .NET. If it is empty, you have a native DLL.",
+  "t": ".NET DLL सबसे पहले एक साधारण Windows फ़ाइल है। वह <code>MZ</code> अक्षरों से शुरू होती है, बताती है कि उसका असली हेडर कहाँ है, और उस हेडर में 16 फ़ोल्डर की सूची होती है। शून्य से गिनें तो 14वीं प्रविष्टि .NET की है। वह ख़ाली हो, तो आपके पास नेटिव DLL है।"
+ },
+ "8d77f6d3c247": {
+  "en": "The name, the version, the signature and the classes are all in the file, if you know where to look.",
+  "t": "नाम, संस्करण, हस्ताक्षर और क्लास, सब फ़ाइल में हैं, बस पता होना चाहिए कि कहाँ देखें।"
+ },
+ "9151176b5592": {
+  "en": "The public key token isn’t in the DLL’s own row. The full public key is there, and the token is made from it: the last eight bytes of its SHA-1 hash, in reverse order.",
+  "t": "पब्लिक की टोकन DLL की अपनी पंक्ति में नहीं है। वहाँ पूरी पब्लिक की है, और टोकन उसी से बनता है: उसके SHA-1 हैश के आख़िरी आठ बाइट, उलटे क्रम में।"
+ },
+ "933a745697a8": {
+  "en": "<strong>Option B: A Python package.</strong> <a href=\"https://pypi.org/project/dnfile/\">dnfile</a> reads .NET files and does much more than this article. If your script may have dependencies, it is the sensible choice.",
+  "t": "<strong>विकल्प B: एक Python पैकेज।</strong> <a href=\"https://pypi.org/project/dnfile/\">dnfile</a> .NET फ़ाइलें पढ़ता है और इस लेख से कहीं ज़्यादा करता है। अगर आपकी स्क्रिप्ट की निर्भरताएँ हो सकती हैं, तो यही समझदारी है।"
+ },
+ "9b435f7e962e": {
+  "en": "Step 1: Find the .NET part of the file",
+  "t": "चरण 1: फ़ाइल का .NET वाला हिस्सा ढूँढें"
+ },
+ "afdc4bf6acd9": {
+  "en": "You have a DLL with Dataverse plug-ins, and a script that packages it. The package needs the exact version of the DLL, its public key token and the full name of every plug-in class. You could type them into a settings file. Then somebody raises the version to 1.5, forgets the settings file, and the package describes a DLL that no longer exists.",
+  "t": "आपके पास Dataverse प्लग-इन वाली एक DLL है, और उसे पैक करने वाली एक स्क्रिप्ट। पैकेज को DLL का ठीक संस्करण, उसका पब्लिक की टोकन और हर प्लग-इन क्लास का पूरा नाम चाहिए। आप इन्हें सेटिंग्स फ़ाइल में लिख सकते हैं। फिर कोई संस्करण बढ़ाकर 1.5 कर देता है, सेटिंग्स फ़ाइल भूल जाता है, और पैकेज ऐसी DLL का वर्णन करता है जो अब है ही नहीं।"
+ },
+ "b7518024ebd3": {
+  "en": "One DLL proves little, so the same script ran on every DLL of a .NET 10 installation and its packages, and the first line was compared with the answer from .NET itself. Of 4,574 files, 4,537 gave the same name, version and token. Both refused the other 37, because those have no .NET inside.",
+  "t": "एक DLL से ज़्यादा कुछ साबित नहीं होता, इसलिए वही स्क्रिप्ट .NET 10 के इंस्टॉलेशन और उसके पैकेजों की हर DLL पर चली, और पहली लाइन की तुलना ख़ुद .NET के जवाब से की गई। 4,574 फ़ाइलों में से 4,537 ने वही नाम, संस्करण और टोकन दिया। बाक़ी 37 को दोनों ने मना कर दिया, क्योंकि उनके भीतर .NET नहीं है।"
+ },
+ "b913ae6f344c": {
+  "en": "<code>CloseProject</code> gets its interface from the base class, and the script found it. The abstract class, the internal class and the helper are left out, as they should be.",
+  "t": "<code>CloseProject</code> को अपना इंटरफ़ेस बेस क्लास से मिलता है, और स्क्रिप्ट ने उसे ढूँढ लिया। ऐब्स्ट्रैक्ट क्लास, इंटरनल क्लास और सहायक क्लास बाहर रहीं, जैसा होना चाहिए।"
+ },
+ "c1b4f528639f": {
+  "en": "<strong>It sees only one file.</strong> If your base class is in another DLL, the script can’t follow it there, and it won’t list the class. Read that DLL as well, or list such classes by hand.",
+  "t": "<strong>यह सिर्फ़ एक फ़ाइल देखती है।</strong> अगर आपकी बेस क्लास किसी दूसरी DLL में है, तो स्क्रिप्ट वहाँ उसके पीछे नहीं जा सकती, और वह क्लास सूची में नहीं आएगी। उस DLL को भी पढ़ें, या ऐसी क्लास हाथ से सूची में डालें।"
+ },
+ "c3d3035e9b1f": {
+  "en": "A plug-in is a public class that implements <code>IPlugin</code>. Many projects have one base class that does this, and every real plug-in extends the base class. So the script has to follow the parents too.",
+  "t": "प्लग-इन एक पब्लिक क्लास है जो <code>IPlugin</code> लागू करती है। कई प्रोजेक्ट में एक बेस क्लास यह करती है, और हर असली प्लग-इन उस बेस क्लास को आगे बढ़ाता है। इसलिए स्क्रिप्ट को पैरेंट के पीछे भी जाना पड़ता है।"
+ },
+ "ca99adf0f2be": {
+  "en": "The six blocks below go into one file, <code>read_dll.py</code>, in this order.",
+  "t": "नीचे के छह ब्लॉक एक ही फ़ाइल, <code>read_dll.py</code>, में इसी क्रम में जाते हैं।"
+ },
+ "e8eb7a742a90": {
+  "en": "The tables sit one after the other, with no list of where each one begins. The one that has the DLL’s name and version is number 32. To find it, you have to know how wide a row is in each table before it.",
+  "t": "तालिकाएँ एक के बाद एक रखी हैं, और कहीं सूची नहीं कि हर एक कहाँ शुरू होती है। जिसमें DLL का नाम और संस्करण है, वह 32वीं है। उसे ढूँढने के लिए आपको पता होना चाहिए कि उससे पहले की हर तालिका में एक पंक्ति कितनी चौड़ी है।"
+ },
+ "f671896f392e": {
+  "en": "Compare the version in the DLL with the version in your release notes, and stop the build when they differ.",
+  "t": "DLL के संस्करण की तुलना अपने रिलीज़ नोट्स के संस्करण से करें, और अलग हों तो बिल्ड रोक दें।"
+ },
+ "fcd741231675": {
+  "en": "<strong>It doesn’t check the signature.</strong> It reads the key that the file claims to have. It doesn’t prove that the file was signed with it, or that nobody changed the file later.",
+  "t": "<strong>यह हस्ताक्षर की जाँच नहीं करती।</strong> यह वह की पढ़ती है जिसके होने का दावा फ़ाइल करती है। इससे साबित नहीं होता कि फ़ाइल उसी से हस्ताक्षरित हुई थी, या बाद में किसी ने फ़ाइल नहीं बदली।"
+ },
+ "fd79b903ea63": {
+  "en": "<strong>Option C: Read the bytes.</strong> The format is a public standard, <a href=\"https://ecma-international.org/publications-and-standards/standards/ecma-335/\">ECMA-335</a>, and we need only a small part of it. It makes sense for a script that people copy to a server and run as it is, and that is why my own script does it.",
+  "t": "<strong>विकल्प C: बाइट पढ़ें।</strong> फ़ॉर्मैट एक सार्वजनिक मानक है, <a href=\"https://ecma-international.org/publications-and-standards/standards/ecma-335/\">ECMA-335</a>, और हमें उसका छोटा-सा हिस्सा ही चाहिए। यह उस स्क्रिप्ट के लिए ठीक है जिसे लोग सर्वर पर कॉपी करके जैसी है वैसी ही चलाते हैं, और इसीलिए मेरी अपनी स्क्रिप्ट यही करती है।"
+ },
+ "ff97136118a6": {
+  "en": "Step 2: Find the streams",
+  "t": "चरण 2: स्ट्रीम ढूँढें"
+ }
+}

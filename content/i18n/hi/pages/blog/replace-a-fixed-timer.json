@@ -1,0 +1,170 @@
+{
+ "03e5b8a67264": {
+  "en": "<strong>It isn’t exact to the millisecond.</strong> The same documentation says that the timer follows the system clock, which moves in steps of about 15 milliseconds on older versions of Windows. For sound or fast games, you need another kind of timer.",
+  "t": "<strong>यह मिलीसेकंड तक सटीक नहीं है।</strong> वही दस्तावेज़ कहता है कि टाइमर सिस्टम घड़ी के पीछे चलता है, जो Windows के पुराने संस्करणों में करीब 15 मिलीसेकंड के क़दमों में चलती है। आवाज़ या तेज़ गेम के लिए आपको दूसरी तरह का टाइमर चाहिए।"
+ },
+ "08bc54d54441": {
+  "en": "One such app is hard to notice. A laptop runs many programs at once, and a processor saves the most power when it is left alone for a while. This article shows how to replace the fixed timer with one that knows when the next change is due.",
+  "t": "ऐसे एक ऐप पर ध्यान जाना मुश्किल है। लैपटॉप एक साथ कई प्रोग्राम चलाता है, और प्रोसेसर सबसे ज़्यादा बिजली तब बचाता है जब उसे कुछ देर अकेला छोड़ दिया जाए। यह लेख दिखाता है कि तय टाइमर की जगह ऐसा टाइमर कैसे लगाएँ जो जानता हो कि अगला बदलाव कब है।"
+ },
+ "103694fee7d0": {
+  "en": "Your app shows the time in a corner of the screen. It has nothing else to do. Still, it wakes up twenty times a second, all day long, looks at the clock, finds that it is still 9:41, and goes back to sleep.",
+  "t": "आपका ऐप स्क्रीन के एक कोने में समय दिखाता है। उसके पास और कोई काम नहीं। फिर भी वह दिन भर, सेकंड में बीस बार जागता है, घड़ी देखता है, पाता है कि अब भी 9:41 ही है, और फिर सो जाता है।"
+ },
+ "172a30957c00": {
+  "en": "when the clock or the time zone was changed.",
+  "t": "जब घड़ी या टाइम ज़ोन बदला गया हो।"
+ },
+ "27a6db8fbb39": {
+  "en": "<strong>Option B: A slower timer.</strong> Check once a second. This is twenty times better, and it brings a new problem: the minute now changes up to a second late.",
+  "t": "<strong>विकल्प B: धीमा टाइमर।</strong> सेकंड में एक बार जाँचें। यह बीस गुना बेहतर है, और एक नई समस्या लाता है: मिनट अब एक सेकंड तक की देरी से बदलता है।"
+ },
+ "30ebf30e78bf": {
+  "en": "Option C fits anything that knows its own future: clocks, slow animations, reminders, retries and data that expires.",
+  "t": "विकल्प C हर उस चीज़ पर बैठता है जो अपना भविष्य जानती है: घड़ियाँ, धीमे ऐनिमेशन, रिमाइंडर, दोबारा कोशिशें और समय के साथ बेकार होने वाला डेटा।"
+ },
+ "36258ac853d0": {
+  "en": "The examples need the .NET 10 SDK. Each one is a single file that you start with <code>dotnet run</code>.",
+  "t": "उदाहरणों को .NET 10 SDK चाहिए। हर एक अकेली फ़ाइल है जिसे आप <code>dotnet run</code> से चलाते हैं।"
+ },
+ "365531f187f3": {
+  "en": "The last line is worth a thought. One part that wants every second sets the pace for the whole app. If the seconds on your clock aren’t important, leaving them out saves 59 of 60 wake-ups.",
+  "t": "आख़िरी लाइन पर सोचना बनता है। हर सेकंड चाहने वाला एक ही हिस्सा पूरे ऐप की रफ़्तार तय कर देता है। अगर आपकी घड़ी में सेकंड ज़रूरी नहीं, तो उन्हें हटाने से 60 में से 59 बार जागना बचता है।"
+ },
+ "39c73b0c216f": {
+  "en": "<strong>Option A: A fast timer.</strong> Check every 50 milliseconds and act when something changed. It is the easiest code to write, and it can’t miss anything. For a game that draws a new picture every time, it is right.",
+  "t": "<strong>विकल्प A: तेज़ टाइमर।</strong> हर 50 मिलीसेकंड पर जाँचें और कुछ बदला हो तो काम करें। यह लिखने में सबसे आसान कोड है, और इससे कुछ छूट नहीं सकता। जो गेम हर बार नई तस्वीर बनाता है, उसके लिए यही सही है।"
+ },
+ "4ef0c31ff35d": {
+  "en": "“Check often” feels safe, and that is why it is everywhere. “When is this next due?” is a better question, because it makes you say what your app is waiting for. Once you know that, most of the work disappears.",
+  "t": "“बार-बार जाँचो” सुरक्षित लगता है, और इसीलिए यह हर जगह है। “अगली बार कब?” बेहतर सवाल है, क्योंकि यह आपसे कहलवाता है कि आपका ऐप किसका इंतज़ार कर रहा है। यह पता चलते ही ज़्यादातर काम ग़ायब हो जाता है।"
+ },
+ "4fe3cd30ff8c": {
+  "en": "That app adds one more idea. Time only counts while its clock runs, so an animation that was paused continues where it stopped, and doesn’t jump ahead.",
+  "t": "वह ऐप एक और विचार जोड़ता है। समय तभी गिना जाता है जब उसकी घड़ी चल रही हो, इसलिए रोका गया ऐनिमेशन वहीं से चलता है जहाँ रुका था, और आगे नहीं कूदता।"
+ },
+ "5618ce2d707b": {
+  "en": "Write the number of wake-ups to <a href=\"../log-performance-once-a-minute/\">a performance log</a> and look at it after a week.",
+  "t": "जागने की संख्या <a href=\"../log-performance-once-a-minute/\">परफ़ॉर्मेंस लॉग</a> में लिखें और एक हफ़्ते बाद उसे देखें।"
+ },
+ "673fbee2f90d": {
+  "en": "Step 4: Wake it when the world changes",
+  "t": "चरण 4: दुनिया बदले तो इसे जगाएँ"
+ },
+ "686d2d13163c": {
+  "en": "If you have software that is busy doing nothing, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you find out what it is waiting for.",
+  "t": "अगर आपके पास ऐसा सॉफ़्टवेयर है जो कुछ न करने में व्यस्त है, तो <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> यह पता करने में मदद कर सकता है कि वह किसका इंतज़ार कर रहा है।"
+ },
+ "688962f3e951": {
+  "en": "Use .NET’s <code>TimeProvider</code> instead of <code>DateTimeOffset.Now</code>, so that your tests can move the clock. <a href=\"../test-a-device-app-without-the-device/\">Test a device app without the device</a> shows how.",
+  "t": "<code>DateTimeOffset.Now</code> की जगह .NET का <code>TimeProvider</code> इस्तेमाल करें, ताकि आपके परीक्षण घड़ी को आगे-पीछे कर सकें। <a href=\"../test-a-device-app-without-the-device/\">डिवाइस के बिना डिवाइस ऐप को परखना</a> दिखाता है कि कैसे।"
+ },
+ "6cfd56b6655b": {
+  "en": "Save this as <code>due.cs</code>. The work is a function that returns how long to wait. <code>null</code> means that nothing will change until somebody calls <code>Wake()</code>.",
+  "t": "इसे <code>due.cs</code> नाम से सहेजें। काम एक फ़ंक्शन है जो लौटाता है कि कितना इंतज़ार करना है। <code>null</code> का मतलब है कि जब तक कोई <code>Wake()</code> न बुलाए, कुछ नहीं बदलेगा।"
+ },
+ "6d3ce1ef0550": {
+  "en": "<strong>Waking up a moment too early.</strong> If the timer fires at 9:41:59.99, the app shows 9:41 again. The extra 20 milliseconds in <code>NextMinute</code> push it safely over the line.",
+  "t": "<strong>एक पल पहले जाग जाना।</strong> अगर टाइमर 9:41:59.99 पर चले, तो ऐप फिर 9:41 दिखाता है। <code>NextMinute</code> के अतिरिक्त 20 मिलीसेकंड उसे सुरक्षित रूप से रेखा के पार पहुँचा देते हैं।"
+ },
+ "746147a18cba": {
+  "en": "Step 2: Let the work say when it is next needed",
+  "t": "चरण 2: काम को ही बताने दें कि उसकी ज़रूरत फिर कब होगी"
+ },
+ "7bae1c912f36": {
+  "en": "The app’s own log on my Framework Laptop 16 shows the same idea at work. With falling snow at 8 steps a second, its clock woke up 480 times a minute, which is exactly 8 a second. With the lid closed and the LEDs off, it didn’t wake up at all.",
+  "t": "मेरे Framework Laptop 16 पर ऐप का अपना लॉग यही विचार काम करते दिखाता है। सेकंड में 8 क़दम पर गिरती बर्फ़ के साथ उसकी घड़ी मिनट में 480 बार जागी, यानी ठीक सेकंड में 8 बार। ढक्कन बंद और LED बंद होने पर वह एक बार भी नहीं जागी।"
+ },
+ "7bd4fcc3c47e": {
+  "en": "An app rarely shows only one thing. Give each part its own answer, and sleep until the earliest of them. This program jumps through one hour without waiting for it, so you can check the plan before you build it. Save it as <code>simulate.cs</code>:",
+  "t": "ऐप शायद ही कभी एक ही चीज़ दिखाता है। हर हिस्से को उसका अपना जवाब दें, और उनमें सबसे पहले वाले तक सोएँ। यह प्रोग्राम एक घंटे का इंतज़ार किए बिना उसे छलाँगों में पार करता है, इसलिए बनाने से पहले आप योजना जाँच सकते हैं। इसे <code>simulate.cs</code> नाम से सहेजें:"
+ },
+ "7f1b4abdb553": {
+  "en": "Ask when the next change is due, and sleep until then.",
+  "t": "पूछें कि अगला बदलाव कब है, और तब तक सोएँ।"
+ },
+ "8169aaab83a7": {
+  "en": "Three useful wake-ups, and 2,398 that found nothing to do.",
+  "t": "तीन बार काम का जागना, और 2,398 बार ऐसा जागना जिसमें करने को कुछ न मिला।"
+ },
+ "8923ae33ceb7": {
+  "en": "Step 3: Combine several things",
+  "t": "चरण 3: कई चीज़ें जोड़ें"
+ },
+ "8ccade719391": {
+  "en": "When an Idle App Never Rests: Building a Clock That Waits · Blog",
+  "t": "जब ख़ाली बैठा ऐप कभी आराम न करे: इंतज़ार करने वाली घड़ी बनाना · ब्लॉग"
+ },
+ "8f922abbf227": {
+  "en": "<strong>It doesn’t help when you really poll.</strong> If you wait for a file, a device or a message, use the event that the system offers for it. Only ask again and again when there is none.",
+  "t": "<strong>जब सचमुच बार-बार पूछना ही पड़े, तब यह मदद नहीं करता।</strong> अगर आप किसी फ़ाइल, डिवाइस या संदेश का इंतज़ार कर रहे हैं, तो वह इवेंट इस्तेमाल करें जो सिस्टम इसके लिए देता है। बार-बार तभी पूछें जब ऐसा इवेंट न हो।"
+ },
+ "95ed3c3f7465": {
+  "en": "when the window becomes visible again;",
+  "t": "जब विंडो फिर से दिखाई देने लगे;"
+ },
+ "ad39052b9a7d": {
+  "en": "<a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager\">Deo’s LED Matrix Manager</a>, a tray app that Claude wrote under my architecture, made this change in <a href=\"../push-ai-written-code-to-be-fast/\">its performance pass</a>. It also changed the worker that talks to each LED panel. It used to wake up every second to look for work, and now it sleeps until something is sent, or until the next sign of life that the panel needs. In a comparison with simulated panels, showing a clock went from 6,479 thread wake-ups a minute to 29.",
+  "t": "<a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager\">Deo’s LED Matrix Manager</a>, मेरे आर्किटेक्चर के तहत Claude का लिखा ट्रे ऐप, ने यह बदलाव अपनी <a href=\"../push-ai-written-code-to-be-fast/\">परफ़ॉर्मेंस की समीक्षा</a> में किया। हर LED पैनल से बात करने वाला वर्कर भी बदला। पहले वह काम ढूँढने के लिए हर सेकंड जागता था, और अब तब तक सोता है जब तक कुछ भेजा न जाए, या पैनल के लिए ज़रूरी जीवन का अगला संकेत देने का समय न आए। नक़ली पैनलों के साथ तुलना में, घड़ी दिखाने पर थ्रेड का जागना मिनट में 6,479 से घटकर 29 रह गया।"
+ },
+ "add5d030d9d4": {
+  "en": "Search your code for repeating timers, and add a comment to each one that stays, with the reason.",
+  "t": "अपने कोड में दोहराने वाले टाइमर खोजें, और जो रह जाएँ उनमें से हर एक पर वजह के साथ टिप्पणी जोड़ें।"
+ },
+ "b17872117d20": {
+  "en": "when the computer comes back from sleep;",
+  "t": "जब कंप्यूटर स्लीप से लौटे;"
+ },
+ "b52048e37aad": {
+  "en": "A fixed timer hides a mistake that this version doesn’t forgive: if something changes and nobody calls <code>Wake()</code>, the screen stays old. Call it in these places:",
+  "t": "तय टाइमर एक ऐसी गलती छिपा देता है जिसे यह संस्करण माफ़ नहीं करता: अगर कुछ बदले और कोई <code>Wake()</code> न बुलाए, तो स्क्रीन पुरानी ही रहती है। इसे इन जगहों पर बुलाएँ:"
+ },
+ "b61ed2cbeeaf": {
+  "en": "<strong>Option C: Sleep until it is due.</strong> Every time the app wakes up, it does its work, works out when the next change comes, and sets the timer for that moment. If nothing will change, it doesn’t set one.",
+  "t": "<strong>विकल्प C: समय आने तक सोएँ।</strong> ऐप जब भी जागता है, अपना काम करता है, निकालता है कि अगला बदलाव कब आएगा, और टाइमर को उस पल के लिए लगा देता है। कुछ बदलने वाला न हो, तो टाइमर लगाता ही नहीं।"
+ },
+ "b934de4c1b85": {
+  "en": "<strong>A wait of zero.</strong> A wrong calculation can ask for zero milliseconds, again and again, and use a whole processor core. <code>Shortest</code> puts a floor under it.",
+  "t": "<strong>शून्य का इंतज़ार।</strong> गलत हिसाब बार-बार शून्य मिलीसेकंड माँग सकता है, और प्रोसेसर का पूरा एक कोर खा सकता है। <code>Shortest</code> उसके नीचे एक न्यूनतम सीमा रखता है।"
+ },
+ "bdd5f532c568": {
+  "en": "There is one gain that you get for free. Microsoft’s documentation <a href=\"https://learn.microsoft.com/dotnet/api/system.threading.timer\">warns</a> that a repeating timer can call your code twice at the same time when the work takes longer than the interval. A timer that is set again after the work can’t get ahead of itself.",
+  "t": "एक फ़ायदा मुफ़्त में मिलता है। Microsoft का दस्तावेज़ <a href=\"https://learn.microsoft.com/dotnet/api/system.threading.timer\">चेतावनी देता है</a> कि काम अंतराल से लंबा चले, तो दोहराने वाला टाइमर आपका कोड एक ही समय में दो बार बुला सकता है। जो टाइमर काम के बाद दोबारा लगता है, वह ख़ुद से आगे नहीं निकल सकता।"
+ },
+ "c0b5438d23d1": {
+  "en": "This is the usual version, with a counter added. Save it as <code>fixed.cs</code>:",
+  "t": "यह आम संस्करण है, जिसमें एक काउंटर जोड़ा गया है। इसे <code>fixed.cs</code> नाम से सहेजें:"
+ },
+ "c1761aae1048": {
+  "en": "<strong>Skipping when busy.</strong> With a fixed timer, it is common to skip a turn if the last one is still running. Here a skipped turn is the last turn. <code>Run()</code> waits for the lock instead.",
+  "t": "<strong>व्यस्त होने पर बारी छोड़ना।</strong> तय टाइमर में, पिछली बारी अब भी चल रही हो तो एक बारी छोड़ देना आम है। यहाँ छोड़ी गई बारी आख़िरी बारी है। इसके बजाय <code>Run()</code> लॉक का इंतज़ार करता है।"
+ },
+ "cb59a90669cb": {
+  "en": "<strong>An error that stops the clock.</strong> A fixed timer simply comes back. This one is only set again at the end of the work, so an error would silence it for good. The <code>catch</code> keeps a next attempt.",
+  "t": "<strong>घड़ी रोक देने वाली त्रुटि।</strong> तय टाइमर बस लौट आता है। यह वाला काम के आख़िर में ही दोबारा लगता है, इसलिए एक त्रुटि उसे हमेशा के लिए चुप करा देती। <code>catch</code> अगली कोशिश बनाए रखता है।"
+ },
+ "d5b4111b1c19": {
+  "en": "<strong>It wasn’t measured on a battery.</strong> The programs in this article ran on Linux, and they count wake-ups. The laptop’s log counts them too, and it was only added after the change. How much time a laptop gains depends on everything else that runs on it.",
+  "t": "<strong>इसे बैटरी पर नहीं मापा गया।</strong> इस लेख के प्रोग्राम Linux पर चले, और वे जागना गिनते हैं। लैपटॉप का लॉग भी जागना गिनता है, और वह बदलाव के बाद ही जोड़ा गया। लैपटॉप को कितना समय और मिलता है, यह उस पर चलने वाली बाक़ी हर चीज़ पर निर्भर है।"
+ },
+ "d9b6118b9296": {
+  "en": "The picture is the same, and the minute changes at the same moment. The app was awake three times.",
+  "t": "तस्वीर वही है, और मिनट उसी पल बदलता है। ऐप तीन बार जागा।"
+ },
+ "de001ce88c28": {
+  "en": "after a setting or the content changed;",
+  "t": "कोई सेटिंग या सामग्री बदलने के बाद;"
+ },
+ "ecccd423741c": {
+  "en": "This list is short, and it is the real work of the change. Ask your AI assistant for it: “List every event that can change what we show, and where we wake the clock for it.”",
+  "t": "यह सूची छोटी है, और इस बदलाव का असली काम यही है। इसे अपने AI सहायक से माँगें: “हर उस घटना की सूची बनाओ जो हमारे दिखाए को बदल सकती है, और बताओ कि उसके लिए हम घड़ी को कहाँ जगाते हैं।”"
+ },
+ "fa24ba7c402c": {
+  "en": "Step 1: Count what you have",
+  "t": "चरण 1: जो है उसे गिनें"
+ },
+ "fbf9b15fb424": {
+  "en": "Four traps",
+  "t": "चार जाल"
+ }
+}

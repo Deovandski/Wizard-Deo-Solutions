@@ -1,0 +1,190 @@
+{
+ "093f1be4d19a": {
+  "en": "<strong>Option C: Decide for each picture.</strong> The device gets the ones that loop cleanly. The app draws the rest. A small check decides, so that nobody has to remember the rule.",
+  "t": "<strong>Opzione C: decidi per ogni immagine.</strong> Al dispositivo vanno quelle che si ripetono in modo pulito. Il resto lo disegna l’app. Decide un piccolo controllo, così nessuno deve ricordarsi la regola."
+ },
+ "17bed1a66c29": {
+  "en": "It holds on real hardware. In a log from my Framework Laptop 16, one panel showed a sliding text that it scrolled by itself, and the app sent it 2 commands a minute, 8 bytes in total. The other panel showed snow, which the app has to draw, and got 474 to 480 commands.",
+  "t": "Vale anche su hardware vero. In un log del mio Framework Laptop 16, un pannello mostrava un testo scorrevole che faceva scorrere da solo, e l’app gli ha mandato 2 comandi al minuto, 8 byte in tutto. L’altro pannello mostrava la neve, che deve disegnare l’app, e ha ricevuto da 474 a 480 comandi."
+ },
+ "222bbb069912": {
+  "en": "Three LED panels side by side. In the first, diagonal stripes jump sideways at the join. In the second, the last two rungs of a ladder are too close together. In the third, the ladder continues evenly across the join.",
+  "t": "Tre pannelli LED affiancati. Nel primo, delle strisce diagonali saltano di lato alla giuntura. Nel secondo, gli ultimi due pioli di una scala sono troppo vicini. Nel terzo, la scala continua in modo regolare attraverso la giuntura."
+ },
+ "22dd73f6c670": {
+  "en": "A wave is made with a sine, and a sine comes with rounding. On paper, the wave one round later is the same. In the computer, it is almost the same:",
+  "t": "Un’onda si fa con un seno, e un seno porta con sé gli arrotondamenti. Sulla carta, l’onda un giro dopo è la stessa. Nel computer, è quasi la stessa:"
+ },
+ "2307eba2858d": {
+  "en": "Two animations of that app, a wave and the helix, moved from the app to the panel in <a href=\"../push-ai-written-code-to-be-fast/\">its performance pass</a>. The helix ran for a minute on both versions, with simulated panels:",
+  "t": "Due animazioni di quell’app, un’onda e l’elica, sono passate dall’app al pannello durante <a href=\"../push-ai-written-code-to-be-fast/\">la sua revisione delle prestazioni</a>. L’elica ha girato per un minuto in tutte e due le versioni, con pannelli simulati:"
+ },
+ "235db29a944b": {
+  "en": "You can’t see these differences. They matter because a test that compares two pictures fails on them. You may then make the test less strict, and it stops catching real seams. Wrap the row number before you calculate with it, and both pictures are equal to the last digit.",
+  "t": "Queste differenze non si vedono. Contano perché un test che confronta due immagini fallisce per colpa loro. Potresti allora rendere il test meno severo, e smette di scoprire le giunture vere. Riporta il numero di riga dentro il giro prima di usarlo nei calcoli, e le due immagini sono uguali fino all’ultima cifra."
+ },
+ "26dc13d7d7ab": {
+  "en": "<strong>Before:</strong> 9,600 commands, and 627 milliseconds of processor time.",
+  "t": "<strong>Prima:</strong> 9.600 comandi, e 627 millisecondi di tempo di processore."
+ },
+ "278a67c5e4ca": {
+  "en": "The example is the LED panel of the Framework Laptop 16. It is 9 lights wide and 34 high. Its <a href=\"https://github.com/FrameworkComputer/inputmodule-rs\">firmware</a>, the program inside the panel, is open source. That makes the first step possible.",
+  "t": "L’esempio è il pannello LED del Framework Laptop 16. È largo 9 luci e alto 34. Il suo <a href=\"https://github.com/FrameworkComputer/inputmodule-rs\">firmware</a>, il programma dentro il pannello, è open source. Questo rende possibile il primo passo."
+ },
+ "2e03d6783c11": {
+  "en": "<strong>It doesn’t work with effects.</strong> A filter over the picture, or one picture across both panels, needs the app to draw every step.",
+  "t": "<strong>Non funziona con gli effetti.</strong> Un filtro sopra l’immagine, o un’unica immagine su tutti e due i pannelli, richiede che l’app disegni ogni passo."
+ },
+ "31e5d22e1ca5": {
+  "en": "Step 2: Do the arithmetic",
+  "t": "Passo 2: fai i conti"
+ },
+ "33173b0ca81d": {
+  "en": "Those four commands only keep the two panels from falling asleep.",
+  "t": "Quei quattro comandi servono solo a non far addormentare i due pannelli."
+ },
+ "3911f2f8685a": {
+  "en": "What does each command cost?",
+  "t": "Quanto costa ogni comando?"
+ },
+ "3da894f4dc3f": {
+  "en": "What does it do while it is busy?",
+  "t": "Che cosa fa mentre è occupato?"
+ },
+ "509a565de647": {
+  "en": "Sometimes you don’t have to give up, because a small change to the picture is enough. Think of a ladder with a rung every 4 rows. The last gap comes out too short. Space the rungs 4, 4, 4 and 5 rows apart, and the ladder repeats every 17 rows:",
+  "t": "A volte non devi rinunciare, perché basta un piccolo cambiamento all’immagine. Pensa a una scala con un piolo ogni 4 righe. L’ultimo spazio viene troppo corto. Distanzia i pioli di 4, 4, 4 e 5 righe, e la scala si ripete ogni 17 righe:"
+ },
+ "517bc6b9315d": {
+  "en": "In <a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager\">Deo’s LED Matrix Manager</a>, this test found both problems above: the uneven rungs of a helix, and the rounding in four animations. Its <a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager/blob/main/docs/proposals/ANIMATION-TEXT-CRT.md\">design document</a> tells the story.",
+  "t": "In <a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager\">Deo’s LED Matrix Manager</a>, questo test ha trovato entrambi i problemi di sopra: i pioli irregolari di un’elica, e gli arrotondamenti in quattro animazioni. Il suo <a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager/blob/main/docs/proposals/ANIMATION-TEXT-CRT.md\">documento di progettazione</a> racconta la storia."
+ },
+ "5bcb95c6ac53": {
+  "en": "<strong>After:</strong> 4 commands, and 8 milliseconds.",
+  "t": "<strong>Dopo:</strong> 4 comandi, e 8 millisecondi."
+ },
+ "5bd396016538": {
+  "en": "The picture has 34 rows, and row 34 is row 0 again. A pattern only passes that point without a jump if it repeats a whole number of times in 34 rows. So the pattern has to repeat every 1, 2, 17 or 34 rows, because these are the only numbers that divide 34.",
+  "t": "L’immagine ha 34 righe, e la riga 34 è di nuovo la riga 0. Un motivo passa quel punto senza saltare solo se si ripete un numero intero di volte in 34 righe. Quindi il motivo deve ripetersi ogni 1, 2, 17 o 34 righe, perché sono gli unici numeri che dividono 34."
+ },
+ "69aefdfd96d0": {
+  "en": "Send the picture once, let the hardware move it, and do the math that hides the join.",
+  "t": "Manda l’immagine una volta, lascia che la muova l’hardware e fai i conti che nascondono la giuntura."
+ },
+ "729390a744bd": {
+  "en": "Step 1: Find out what the device really does",
+  "t": "Passo 1: scopri che cosa fa davvero il dispositivo"
+ },
+ "7c25b7bd9e81": {
+  "en": "Step 3: Bend the pattern until it fits",
+  "t": "Passo 3: piega il motivo finché non ci sta"
+ },
+ "83075c235576": {
+  "en": "Stripes that repeat every 4 rows can’t work. After eight stripes there are 2 rows left over.",
+  "t": "Delle strisce che si ripetono ogni 4 righe non possono funzionare. Dopo otto strisce avanzano 2 righe."
+ },
+ "886b8d156a42": {
+  "en": "What can the device do without us?",
+  "t": "Che cosa può fare il dispositivo senza di noi?"
+ },
+ "897e0b6885fd": {
+  "en": "What it saved",
+  "t": "Che cosa ha fatto risparmiare"
+ },
+ "8e9ac9b2da41": {
+  "en": "Make the check part of your drawing tool, so that people see the seam while they draw.",
+  "t": "Metti il controllo nel tuo strumento di disegno, così le persone vedono la giuntura mentre disegnano."
+ },
+ "92232f072b69": {
+  "en": "A command list says “scroll current pattern”. The source code says how: at every step, each column is rotated down by one, and the light that falls off the bottom comes back at the top.",
+  "t": "Un elenco di comandi dice “scroll current pattern”. Il codice sorgente dice come: a ogni passo, ogni colonna ruota di uno verso il basso, e la luce che cade dal fondo torna in cima."
+ },
+ "9403081bd8ee": {
+  "en": "<strong>Option B: Hand everything to the device.</strong> It costs nothing, and it only looks right for some pictures. The others get a visible seam.",
+  "t": "<strong>Opzione B: affida tutto al dispositivo.</strong> Non costa niente, e viene bene solo per alcune immagini. Le altre hanno una giuntura visibile."
+ },
+ "97446a78f4a1": {
+  "en": "Show it in the interface. A line such as “Runs on the module” tells people which choice is the light one.",
+  "t": "Mostralo nell’interfaccia. Una riga come “Gira sul modulo” dice alle persone qual è la scelta leggera."
+ },
+ "99f529c1ce85": {
+  "en": "You want stripes to run down a small LED panel. The obvious way is to work out a new picture eight times a second and send each one. It looks good, and your app is now busy for as long as the stripes run.",
+  "t": "Vuoi che delle strisce scendano lungo un piccolo pannello LED. Il modo ovvio è calcolare una nuova immagine otto volte al secondo e mandarle tutte. L’effetto è bello, e ora la tua app è occupata finché scorrono le strisce."
+ },
+ "9d34f14fcded": {
+  "en": "<strong>Option A: Send every picture.</strong> The app draws and sends them all. It works for any animation, and it costs time on the computer and on the cable.",
+  "t": "<strong>Opzione A: manda ogni immagine.</strong> L’app le disegna e le manda tutte. Funziona per qualsiasi animazione, e costa tempo sul computer e sul cavo."
+ },
+ "a3f7706a8f2f": {
+  "en": "The checkerboard repeats every 2 rows, so the device can have it. The wave is one round long, so it fits too. The stripes stay with the app.",
+  "t": "La scacchiera si ripete ogni 2 righe, quindi può andare al dispositivo. L’onda è lunga un giro, quindi va bene anche lei. Le strisce restano all’app."
+ },
+ "aaa713e4d6b1": {
+  "en": "The bar marks the join. In the first line, two rungs come almost together there. In the second, nothing gives the join away, and hardly anybody will notice that one gap in four is a row longer.",
+  "t": "La barra segna la giuntura. Nella prima riga, lì due pioli quasi si toccano. Nella seconda, niente tradisce la giuntura, e quasi nessuno noterà che uno spazio su quattro è più lungo di una riga."
+ },
+ "aae3300e3bec": {
+  "en": "For this panel, a picture in pure black and white takes one command. A picture with shades of gray takes ten. Scrolling takes one command to start, and then none at all.",
+  "t": "Per questo pannello, un’immagine in puro bianco e nero richiede un comando. Un’immagine con sfumature di grigio ne richiede dieci. Lo scorrimento richiede un comando per partire, e poi nessuno."
+ },
+ "ae8fa3343e6c": {
+  "en": "This is a good job for an AI assistant. Ask it to read the firmware and to answer three questions, with the line that proves each answer:",
+  "t": "È un buon lavoro per un assistente IA. Chiedigli di leggere il firmware e di rispondere a tre domande, con la riga che dimostra ogni risposta:"
+ },
+ "aefb93420397": {
+  "en": "Save this as <code>seam.py</code>. It compares each row with the row that is one full round later:",
+  "t": "Salva questo come <code>seam.py</code>. Confronta ogni riga con la riga che si trova un giro completo più avanti:"
+ },
+ "af2d0a85313c": {
+  "en": "Look for the same chance elsewhere. A browser can animate with CSS instead of a script, and a database can add up a column instead of sending you every row.",
+  "t": "Cerca la stessa occasione altrove. Un browser può animare con il CSS invece che con uno script, e un database può sommare una colonna invece di mandarti ogni riga."
+ },
+ "b517874dbd40": {
+  "en": "Then you read the documentation of the panel and find a command called “Animate”. The device can move the picture by itself. You send one picture, and your program goes to sleep. There is only one problem: once in every round, the stripes jump.",
+  "t": "Poi leggi la documentazione del pannello e trovi un comando chiamato “Animate”. Il dispositivo può muovere l’immagine da solo. Mandi un’immagine, e il tuo programma va a dormire. C’è solo un problema: una volta a ogni giro, le strisce saltano."
+ },
+ "b658ba1f233b": {
+  "en": "The fastest code in this app is the code that doesn’t run. Finding it took two things: reading what the hardware can do, and noticing that 34 can’t be divided by 4. Both were written down in a design proposal before any animation was built, so there was a clear rule to build and to test.",
+  "t": "Il codice più veloce di questa app è quello che non viene eseguito. Per trovarlo sono servite due cose: leggere che cosa sa fare l’hardware, e accorgersi che 34 non si può dividere per 4. Erano scritte entrambe in una proposta di progettazione prima che fosse creata qualsiasi animazione, quindi c’era una regola chiara da costruire e da provare."
+ },
+ "b75570c57f3a": {
+  "en": "Step 5: Let a test keep the rule",
+  "t": "Passo 5: lascia che un test custodisca la regola"
+ },
+ "cfbb0d57f873": {
+  "en": "<strong>It isn’t free for the device.</strong> The panel still does the work. That saves time on your computer. How much power it saves was not measured.",
+  "t": "<strong>Per il dispositivo non è gratis.</strong> Il lavoro lo fa comunque il pannello. Questo fa risparmiare tempo sul tuo computer. Quanta energia faccia risparmiare non è stato misurato."
+ },
+ "db3693ebdef3": {
+  "en": "<strong>It only goes one way.</strong> This panel scrolls down. The same helix in reverse is drawn by the app.",
+  "t": "<strong>Va in una sola direzione.</strong> Questo pannello scorre verso il basso. La stessa elica al contrario la disegna l’app."
+ },
+ "df262bc9f1a5": {
+  "en": "This is the step where a person helps most. A program can tell you that a pattern doesn’t fit. Whether a ladder with uneven rungs still looks right is up to your eyes.",
+  "t": "È il passo in cui una persona aiuta di più. Un programma può dirti che un motivo non ci sta. Se una scala con i pioli irregolari sia ancora bella, lo decidono i tuoi occhi."
+ },
+ "e507e89a0ea3": {
+  "en": "If your software does work that another part of the system could do better, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you find the right place for it.",
+  "t": "Se il tuo software fa un lavoro che un’altra parte del sistema potrebbe fare meglio, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> può aiutarti a trovargli il posto giusto."
+ },
+ "f49bb934dbbd": {
+  "en": "When the Device Can Do It for You: Building a Loop Without a Seam · Blog",
+  "t": "Quando il dispositivo può farlo per te: creare un ciclo senza giunture · Blog"
+ },
+ "f51e13dde68b": {
+  "en": "Step 4: Watch out for rounding",
+  "t": "Passo 4: attenzione agli arrotondamenti"
+ },
+ "fef69394259b": {
+  "en": "This article shows how to find work that the device can do, and how to make a picture that loops without that jump. The math fits in ten lines of Python.",
+  "t": "Questo articolo mostra come trovare il lavoro che può fare il dispositivo, e come creare un’immagine che si ripete senza quel salto. I conti stanno in dieci righe di Python."
+ },
+ "ff1b3b7c2952": {
+  "en": "<strong>You lose control.</strong> The app no longer knows which row is on top. To change the picture, it stops the scrolling, sends the new one and starts again.",
+  "t": "<strong>Perdi il controllo.</strong> L’app non sa più quale riga è in cima. Per cambiare immagine, ferma lo scorrimento, manda quella nuova e ricomincia."
+ },
+ "ffc832f48e3b": {
+  "en": "Write one test that goes through all animations. It plays each one for a full round and compares the last picture with the first. New animations are covered from the day they are added.",
+  "t": "Scrivi un test che passa per tutte le animazioni. Riproduce ognuna per un giro completo e confronta l’ultima immagine con la prima. Le animazioni nuove sono coperte dal giorno in cui vengono aggiunte."
+ }
+}

@@ -1,0 +1,170 @@
+{
+ "02974c6f430c": {
+  "en": "Step 1: The worker",
+  "t": "الخطوة 1: الـ worker"
+ },
+ "0485f9d1618c": {
+  "en": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Add-WebAppInstall\">Add-WebAppInstall</a> is the longer version, with a settings file, shortcuts, several languages, a page that says you are offline, and a dry run.",
+  "t": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Add-WebAppInstall\">Add-WebAppInstall</a> هو النسخة الأطول، وفيه ملف إعدادات واختصارات وعدة لغات وصفحة تقول إنك غير متصل وتشغيل تجريبي."
+ },
+ "20fc0a9f73c1": {
+  "en": "This is the part that most people get wrong, because it looks fine on their own phone. Here is a logo with a frame around it, so that you can see what gets lost:",
+  "t": "هذا هو الجزء الذي يخطئ فيه معظم الناس، لأنه يبدو جيدًا على هواتفهم. إليك شعارًا حوله إطار، لترى ما الذي يضيع:"
+ },
+ "2f990df0b6e0": {
+  "en": "If you are thinking about an app for your customers or your team, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you find out whether your website can already be one.",
+  "t": "إذا كنت تفكّر في تطبيق لعملائك أو لفريقك، فيمكن لـ <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> مساعدتك في معرفة هل يستطيع موقعك أن يكون تطبيقًا منذ الآن."
+ },
+ "375714bc7c6a": {
+  "en": "Run it on the finished site, after every build:",
+  "t": "شغّله على الموقع المكتمل، بعد كل بناء:"
+ },
+ "47795d65b0b4": {
+  "en": "For Chrome, the <a href=\"https://web.dev/articles/install-criteria\">list</a> is short: a secure address, a name, a start page, a way to display it, and icons of 192 and 512 pixels. Chrome <a href=\"https://developer.chrome.com/blog/update-install-criteria\">no longer needs a worker</a> to install a site from its menu. You still want one, because without it your app shows an error page as soon as the signal is gone.",
+  "t": "بالنسبة إلى Chrome، <a href=\"https://web.dev/articles/install-criteria\">القائمة</a> قصيرة: عنوان آمن، واسم، وصفحة بداية، وطريقة عرض، وأيقونات بمقاس 192 و512 بكسل. ولم يعد Chrome <a href=\"https://developer.chrome.com/blog/update-install-criteria\">يحتاج إلى worker</a> لتثبيت موقع من قائمته. ومع ذلك تريد واحدًا، لأن تطبيقك من دونه يعرض صفحة خطأ حالما تنقطع الإشارة."
+ },
+ "4ff2d6cefbbc": {
+  "en": "Your customers use your website every day. They open the browser, type two letters, pick the address and wait. In the elevator, they get a dinosaur. Somebody suggests an app, and you think about two stores, two reviews and two codebases for pages that already work.",
+  "t": "يستخدم عملاؤك موقعك كل يوم. يفتحون المتصفح، ويكتبون حرفين، ويختارون العنوان، وينتظرون. وفي المصعد يحصلون على ديناصور. يقترح أحدهم تطبيقًا، فتفكّر في متجرين ومراجعتين وقاعدتي شيفرة لصفحات تعمل بالفعل."
+ },
+ "53d3f2757bdd": {
+  "en": "When a Bookmark Isn't Enough: Making a Website Installable · Blog",
+  "t": "عندما لا تكفي إشارة مرجعية: جعل موقع ويب قابلًا للتثبيت · المدونة"
+ },
+ "53f1d5014038": {
+  "en": "Save this as <code>worker.js</code>. It decides what the browser does when a page is requested.",
+  "t": "احفظ هذا باسم <code>worker.js</code>. وهو يقرر ما يفعله المتصفح عندما تُطلب صفحة."
+ },
+ "5784d808a661": {
+  "en": "What browsers ask for",
+  "t": "ما تطلبه المتصفحات"
+ },
+ "5a13bcad51e9": {
+  "en": "Save this next to it as <code>make_installable.py</code>, and change the names and colors at the top.",
+  "t": "احفظ هذا بجانبه باسم <code>make_installable.py</code>، وغيّر الأسماء والألوان في أعلاه."
+ },
+ "5d4244a337cc": {
+  "en": "<strong>The Apple icon.</strong> iPhones round the corners and don’t like transparency, so it gets a background too.",
+  "t": "<strong>أيقونة Apple.</strong> تدوّر هواتف iPhone الزوايا ولا تحب الشفافية، فتحصل هي أيضًا على خلفية."
+ },
+ "6aa75183d1fe": {
+  "en": "<strong>Option C: An installable website.</strong> The browser needs a small file that describes the app, and icons in the right sizes. A second file, the worker, makes it work offline. This is what we build.",
+  "t": "<strong>الخيار ج: موقع قابل للتثبيت.</strong> يحتاج المتصفح إلى ملف صغير يصف التطبيق، وأيقونات بالأحجام الصحيحة. وملف ثانٍ، هو الـ worker، يجعله يعمل دون اتصال. وهذا ما سنبنيه."
+ },
+ "73dba94e4c8d": {
+  "en": "Many business apps are a website with an icon. If that is what your customers need, you can build it from the pages that you already have. If they turn out to need more, you will know what, and you haven’t paid for a store app to find out.",
+  "t": "كثير من تطبيقات الأعمال موقع ويب بأيقونة. فإذا كان هذا ما يحتاج إليه عملاؤك، أمكنك بناؤه من الصفحات التي لديك بالفعل. وإذا تبيّن أنهم يحتاجون إلى أكثر، فستعرف ما هو، ولن تكون قد دفعت ثمن تطبيق متجر لتكتشف ذلك."
+ },
+ "752181eb392e": {
+  "en": "Do the fourth line yourself before you publish. In Chrome, open the developer tools, go to <strong>Application</strong>, <strong>Service workers</strong>, tick <strong>Offline</strong> and reload.",
+  "t": "نفّذ السطر الرابع بنفسك قبل أن تنشر. في Chrome، افتح أدوات المطورين، وانتقل إلى <strong>Application</strong> ثم <strong>Service workers</strong>، وضع علامة على <strong>Offline</strong>، وأعد التحميل."
+ },
+ "7ac0714cad04": {
+  "en": "Add <code>shortcuts</code> to the manifest, so that a long press on the icon opens your most used page.",
+  "t": "أضف <code>shortcuts</code> إلى ملف التعريف، ليفتح الضغط المطوّل على الأيقونة أكثر صفحاتك استخدامًا."
+ },
+ "7feb70272eb5": {
+  "en": "<strong>The plain logo on Android.</strong> The phone may cut every icon into a circle, and your logo loses its edges.",
+  "t": "<strong>الشعار العادي على Android.</strong> قد يقصّ الهاتف كل أيقونة على شكل دائرة، فيفقد شعارك حوافه."
+ },
+ "842686f74e31": {
+  "en": "It saves pages as people open them, along with their styles, scripts and fonts. It leaves pictures out, so it doesn’t fill anybody’s phone.",
+  "t": "يحفظ الصفحات كلما فتحها الناس، مع أنماطها وسكربتاتها وخطوطها. ويترك الصور، فلا يملأ هاتف أحد."
+ },
+ "907d2902a0b8": {
+  "en": "The order is the important decision. Many examples answer from the saved copy first, because it is fast. Then your visitors get last week’s prices, and you can’t reach their phones to fix it. This worker asks your server first. It uses the saved copy when there is no signal, or when no answer comes within four seconds.",
+  "t": "الترتيب هو القرار المهم. تجيب أمثلة كثيرة من النسخة المحفوظة أولًا، لأنها سريعة. فيحصل زوارك على أسعار الأسبوع الماضي، ولا تستطيع الوصول إلى هواتفهم لإصلاح ذلك. أما هذا الـ worker فيسأل خادمك أولًا. ويستخدم النسخة المحفوظة عندما لا توجد إشارة، أو عندما لا يصل جواب خلال أربع ثوانٍ."
+ },
+ "956a833bfc60": {
+  "en": "<strong>It doesn’t send notifications.</strong> That needs a server and permission from each person.",
+  "t": "<strong>لا يرسل إشعارات.</strong> فذلك يحتاج إلى خادم وإذن من كل شخص."
+ },
+ "98b85273bd1a": {
+  "en": "Step 3: Look at the icons",
+  "t": "الخطوة 3: انظر إلى الأيقونات"
+ },
+ "9a3f2e7b69ba": {
+  "en": "There is a step in between. A website can be installed from the browser. It gets its own icon and its own window, and it can open without a signal. This article shows how to add that to a finished static site with two short files.",
+  "t": "هناك خطوة وسطى. يمكن تثبيت موقع ويب من المتصفح. فيحصل على أيقونته ونافذته الخاصتين، ويمكن أن يُفتح دون إشارة. يوضّح هذا المقال كيف تضيف ذلك إلى موقع ثابت مكتمل بملفين قصيرين."
+ },
+ "a17fdcca6400": {
+  "en": "An icon on the home screen, a window of its own, and pages that open without a signal.",
+  "t": "أيقونة على الشاشة الرئيسية، ونافذة خاصة، وصفحات تُفتح دون إشارة."
+ },
+ "a6f2918b7350": {
+  "en": "<strong>It doesn’t put you in a store.</strong> Nobody finds you there, and nobody reviews you either.",
+  "t": "<strong>لا يضعك في متجر.</strong> لا يجدك أحد هناك، ولا يقيّمك أحد هناك أيضًا."
+ },
+ "a7a3a5925f78": {
+  "en": "Publish a new version and check what a returning visitor gets. <a href=\"../rehearse-a-deploy-before-visitors-see-it/\">Rehearsing a deploy</a> does that automatically.",
+  "t": "انشر إصدارًا جديدًا وتحقق مما يحصل عليه زائر عائد. <a href=\"../rehearse-a-deploy-before-visitors-see-it/\">التدرّب على النشر</a> يفعل ذلك تلقائيًا."
+ },
+ "a95b476872a9": {
+  "en": "<strong>Know how to take it back.</strong> A worker stays on people’s devices. To get rid of it, publish a worker that deletes its saved copies and unregisters itself. Deleting the file isn’t a plan.",
+  "t": "<strong>اعرف كيف تتراجع.</strong> يبقى الـ worker على أجهزة الناس. وللتخلص منه، انشر worker يحذف نسخه المحفوظة ويلغي تسجيل نفسه. أما حذف الملف فليس خطة."
+ },
+ "adaf5e252101": {
+  "en": "<strong>The plain logo</strong>, for browsers and desktops.",
+  "t": "<strong>الشعار العادي</strong>، للمتصفحات والحواسيب."
+ },
+ "b49b2aba2da2": {
+  "en": "<strong>Option A: A bookmark on the home screen.</strong> It costs nothing, and any website can do it. You get an icon, and often a blurry one. Nothing works offline.",
+  "t": "<strong>الخيار أ: إشارة مرجعية على الشاشة الرئيسية.</strong> لا تكلّف شيئًا، وأي موقع يستطيع ذلك. تحصل على أيقونة، وكثيرًا ما تكون ضبابية. ولا يعمل شيء دون اتصال."
+ },
+ "bb01a629b3c5": {
+  "en": "Step 2: The rest",
+  "t": "الخطوة 2: الباقي"
+ },
+ "bc7c14c02b91": {
+  "en": "<strong>The maskable icon.</strong> The logo takes up 72 percent of the width and has a background, so that a circle cuts away only the background.",
+  "t": "<strong>الأيقونة القابلة للقص.</strong> يشغل الشعار 72 بالمئة من العرض وله خلفية، فلا تقتطع الدائرة إلا الخلفية."
+ },
+ "bcf713095cb2": {
+  "en": "Show an install button on your own page. Mine is a <a href=\"https://github.com/Deovandski/Deovandski/tree/main/src/components/reusable\">part that you can copy</a>.",
+  "t": "أظهِر زر تثبيت على صفحتك. زري أنا <a href=\"https://github.com/Deovandski/Deovandski/tree/main/src/components/reusable\">جزء يمكنك نسخه</a>."
+ },
+ "c8124fb50630": {
+  "en": "<strong>iPhones have no install button.</strong> People use <strong>Share</strong> and then <strong>Add to Home Screen</strong>, and most don’t know that. A short note on your site helps.",
+  "t": "<strong>لا يوجد زر تثبيت في iPhone.</strong> يستخدم الناس <strong>مشاركة</strong> ثم <strong>إضافة إلى الشاشة الرئيسية</strong>، ومعظمهم لا يعرف ذلك. وتفيد ملاحظة قصيرة على موقعك."
+ },
+ "cb5035121746": {
+  "en": "<strong>Say what you save.</strong> The worker keeps pages on the visitor’s device. That belongs in your privacy policy, even though nothing is sent to you.",
+  "t": "<strong>قل ما الذي تحفظه.</strong> يحتفظ الـ worker بصفحات على جهاز الزائر. ومكان ذلك سياسة الخصوصية، وإن لم يُرسل إليك شيء."
+ },
+ "cf1cff0efd49": {
+  "en": "Testing it",
+  "t": "اختباره"
+ },
+ "d08dfed2e757": {
+  "en": "Four icons of a loaf of bread with a square frame. The first is the plain logo. In the second, a circle cuts off most of the frame. In the third, a smaller logo on a cream background fits inside the circle. The fourth is on a cream square with round corners",
+  "t": "أربع أيقونات لرغيف خبز بإطار مربع. الأولى هي الشعار العادي. وفي الثانية تقتطع دائرة معظم الإطار. وفي الثالثة يتسع شعار أصغر على خلفية كريمية داخل الدائرة. والرابعة على مربع كريمي بزوايا مستديرة"
+ },
+ "d30a48cb588d": {
+  "en": "<strong>It wasn’t installed on a phone for this article.</strong> The browser found nothing in the way, and the offline part was tested. Install it on your own phone before you tell your customers.",
+  "t": "<strong>لم يُثبَّت على هاتف من أجل هذا المقال.</strong> لم يجد المتصفح أي عائق، واختُبر جزء العمل دون اتصال. ثبّته على هاتفك قبل أن تخبر عملاءك."
+ },
+ "dce83d017d5c": {
+  "en": "<strong>Option B: A store app.</strong> You need one if you want to be found in a store, or if you use parts of the phone that a browser can’t reach. For everything else, it is a lot of work for the same pages.",
+  "t": "<strong>الخيار ب: تطبيق متجر.</strong> تحتاج إليه إذا أردت أن يجدك الناس في متجر، أو إذا كنت تستخدم أجزاء من الهاتف لا يصل إليها المتصفح. وفي ما عدا ذلك، هو عمل كثير من أجل الصفحات نفسها."
+ },
+ "e74242bbfe10": {
+  "en": "<strong>Leave out private pages.</strong> If your site has pages behind a login, don’t let the worker save them. On a shared computer, the next person could open them.",
+  "t": "<strong>اترك الصفحات الخاصة.</strong> إذا كانت في موقعك صفحات خلف تسجيل دخول، فلا تدع الـ worker يحفظها. فعلى حاسوب مشترك، قد يفتحها الشخص التالي."
+ },
+ "ef0e96c4b212": {
+  "en": "You need Python with Pillow (<code>pip install pillow</code>), your finished site in a folder, and a square logo of 512 pixels or more.",
+  "t": "تحتاج إلى Python مع Pillow (<code>pip install pillow</code>)، وموقعك المكتمل في مجلد، وشعار مربع بمقاس 512 بكسل أو أكثر."
+ },
+ "ef20849e1553": {
+  "en": "The test ran in Chromium, against a small bakery site with two pages:",
+  "t": "أُجري الاختبار في Chromium على موقع مخبز صغير من صفحتين:"
+ },
+ "f3db822d159d": {
+  "en": "Before you publish",
+  "t": "قبل أن تنشر"
+ },
+ "f571840e74dc": {
+  "en": "<strong>Never change the <code>id</code>.</strong> It is how a browser recognizes your app. With a new one, people who have installed it are left with the old app and are offered a second one.",
+  "t": "<strong>لا تغيّر <code>id</code> أبدًا.</strong> فبه يتعرّف المتصفح على تطبيقك. وإذا وضعت واحدًا جديدًا، بقي التطبيق القديم لدى من ثبّتوه وعُرض عليهم تطبيق ثانٍ."
+ }
+}

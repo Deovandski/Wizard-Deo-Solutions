@@ -1,0 +1,150 @@
+{
+ "01b35c0005cd": {
+  "en": "<strong>It stops at table 32.</strong> Embedded resources, generic types and nested classes are described in the tables after it.",
+  "t": "<strong>Nó dừng ở bảng 32.</strong> Tài nguyên nhúng, kiểu generic và lớp lồng nhau được mô tả trong các bảng sau đó."
+ },
+ "078479e22a1d": {
+  "en": "My <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/New-DataverseSolution\">New-DataverseSolution</a> script uses the same approach to register plug-ins, so the solution always matches the DLL. <a href=\"../build-a-dataverse-solution-from-one-json-file/\">Building a Dataverse solution from one JSON file</a> shows the rest of it.",
+  "t": "Script <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/New-DataverseSolution\">New-DataverseSolution</a> của tôi dùng cùng cách này để đăng ký plug-in, nên solution luôn khớp với DLL. <a href=\"../build-a-dataverse-solution-from-one-json-file/\">Tạo một solution Dataverse từ một tệp JSON</a> trình bày phần còn lại."
+ },
+ "0bab29360851": {
+  "en": "The DLL knows all of this already. This article shows how to read it with plain Python, with no packages and no .NET on the machine. It is the nerdy way, and it shows what is really inside a file that most of us only ever copy around.",
+  "t": "DLL đã biết sẵn mọi thứ đó. Bài viết này chỉ cách đọc nó bằng Python thường, không cần gói nào và không cần .NET trên máy. Đây là cách làm kiểu mọt máy tính, và nó cho thấy bên trong một tệp mà hầu hết chúng ta chỉ chép qua chép lại thật sự có gì."
+ },
+ "0d045554c097": {
+  "en": "<strong>Option A: Ask .NET.</strong> <code>AssemblyName.GetAssemblyName</code> gives you the name, version and token in one line. For the classes, Microsoft has <a href=\"https://learn.microsoft.com/dotnet/standard/assembly/inspect-contents-using-metadataloadcontext\">MetadataLoadContext</a>, which examines types without running any code from the DLL. You have to point it to the DLLs that yours depends on. If .NET is installed, start here.",
+  "t": "<strong>Phương án A: Hỏi .NET.</strong> <code>AssemblyName.GetAssemblyName</code> cho bạn tên, phiên bản và token trong một dòng. Với các lớp, Microsoft có <a href=\"https://learn.microsoft.com/dotnet/standard/assembly/inspect-contents-using-metadataloadcontext\">MetadataLoadContext</a>, thứ xem xét các kiểu mà không chạy bất kỳ đoạn mã nào từ DLL. Bạn phải chỉ cho nó các DLL mà DLL của bạn phụ thuộc. Nếu đã cài .NET, hãy bắt đầu từ đây."
+ },
+ "12127249354a": {
+  "en": "Change <code>WANTED</code> to another interface to list the parts of any program that uses plug-ins.",
+  "t": "Đổi <code>WANTED</code> thành một giao diện khác để liệt kê các bộ phận của bất kỳ chương trình nào dùng plug-in."
+ },
+ "128d48b21d97": {
+  "en": "The .NET part starts with the letters <code>BSJB</code> and a short list of streams. We need three of them: <code>#~</code> has the tables, <code>#Strings</code> has the names, and <code>#Blob</code> has everything else, including the public key.",
+  "t": "Phần .NET bắt đầu bằng các chữ <code>BSJB</code> và một danh sách ngắn các luồng. Ta cần ba luồng: <code>#~</code> có các bảng, <code>#Strings</code> có các tên, và <code>#Blob</code> có mọi thứ còn lại, kể cả khóa công khai."
+ },
+ "1658f76ca8ad": {
+  "en": "Step 4: Work out the widths",
+  "t": "Bước 4: Tính các độ rộng"
+ },
+ "16cec6235aa9": {
+  "en": "The test project has two real plug-ins, an abstract base class, an internal class and a helper with no plug-in in it:",
+  "t": "Dự án thử có hai plug-in thật, một lớp cơ sở trừu tượng, một lớp nội bộ và một lớp trợ giúp không chứa plug-in nào:"
+ },
+ "1b37212289ee": {
+  "en": "Step 3: Describe the tables",
+  "t": "Bước 3: Mô tả các bảng"
+ },
+ "262b311e99d2": {
+  "en": "When You Can't Run .NET: Reading a DLL in Pure Python · Blog",
+  "t": "Khi bạn không chạy được .NET: Đọc một DLL bằng Python thuần · Blog"
+ },
+ "27c8094fc596": {
+  "en": "Step 6: Find the plug-in classes",
+  "t": "Bước 6: Tìm các lớp plug-in"
+ },
+ "2c40d69a4cb1": {
+  "en": "If your builds depend on numbers that somebody has to remember to change, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you find them and let the build read them instead.",
+  "t": "Nếu các bản build của bạn phụ thuộc vào những con số mà ai đó phải nhớ để đổi, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> có thể giúp bạn tìm ra chúng và để build tự đọc."
+ },
+ "461802f40233": {
+  "en": "<strong>It trusts the file.</strong> A damaged DLL ends in a Python error. That is fine for your own builds. For files from strangers, use a tested library.",
+  "t": "<strong>Nó tin tệp.</strong> Một DLL hỏng sẽ kết thúc bằng lỗi Python. Với các bản build của chính bạn thì không sao. Với tệp từ người lạ, hãy dùng một thư viện đã được kiểm thử."
+ },
+ "50f557771234": {
+  "en": "This is the surprise. A .NET DLL contains a small relational database. There is a table of types, a table of methods, a table of which type implements which interface, and rows point to rows in other tables.",
+  "t": "Đây là điều bất ngờ. Một DLL .NET chứa một cơ sở dữ liệu quan hệ nhỏ. Có một bảng kiểu, một bảng phương thức, một bảng cho biết kiểu nào triển khai giao diện nào, và các hàng trỏ đến hàng trong bảng khác."
+ },
+ "6188a238a853": {
+  "en": "The <code>offset</code> function matters more than it looks. The file gives every location as an address in memory, after Windows has loaded it. We read the file from disk, where the parts sit closer together, so each address has to be translated.",
+  "t": "Hàm <code>offset</code> quan trọng hơn vẻ ngoài của nó. Tệp cho mọi vị trí dưới dạng một địa chỉ trong bộ nhớ, sau khi Windows đã nạp nó. Ta đọc tệp từ đĩa, nơi các phần nằm sát nhau hơn, nên địa chỉ nào cũng phải được quy đổi."
+ },
+ "62c349c581bf": {
+  "en": "Some columns can point to several tables. Those use their lowest bits to say which table, which leaves fewer bits for the row number, and they grow to four bytes sooner.",
+  "t": "Một số cột có thể trỏ đến nhiều bảng. Chúng dùng các bit thấp nhất để cho biết bảng nào, nên còn ít bit hơn cho số hàng, và chúng tăng lên bốn byte sớm hơn."
+ },
+ "6a5930924978": {
+  "en": "Follow the parents by row number and not by name. The first version of this sample used names, and it ran in circles on four large DLLs. A nested class is stored without the name of its outer class, so two classes can look the same.",
+  "t": "Hãy lần theo lớp cha bằng số hàng chứ không bằng tên. Phiên bản đầu của mẫu này dùng tên, và nó chạy vòng quanh mãi trên bốn DLL lớn. Một lớp lồng bên trong được lưu mà không có tên lớp bên ngoài, nên hai lớp có thể trông giống nhau."
+ },
+ "724e57f3321b": {
+  "en": "Step 5: Read the name, version and token",
+  "t": "Bước 5: Đọc tên, phiên bản và token"
+ },
+ "73e5e3f5ee59": {
+  "en": "Trying it",
+  "t": "Dùng thử"
+ },
+ "79ef87486b15": {
+  "en": "The format saves space where it can. A row number takes two bytes in a small DLL, and four bytes when the table it points to has 65,536 rows or more. The heaps work the same way, so the widths are different from one DLL to the next.",
+  "t": "Định dạng này tiết kiệm chỗ ở nơi nào có thể. Số hàng chiếm hai byte trong một DLL nhỏ, và bốn byte khi bảng mà nó trỏ đến có từ 65.536 hàng trở lên. Các heap cũng hoạt động như vậy, nên độ rộng khác nhau giữa các DLL."
+ },
+ "7ac988df8354": {
+  "en": "You will rarely need to read a DLL by hand. The idea behind it is useful every week, though: when a file already knows something, read it from the file. A version number that people copy into a second place will be wrong one day.",
+  "t": "Hiếm khi bạn phải đọc DLL bằng tay. Nhưng ý tưởng đằng sau thì tuần nào cũng có ích: khi một tệp đã biết sẵn điều gì, hãy đọc từ chính tệp đó. Một số phiên bản mà người ta chép sang chỗ thứ hai rồi sẽ có ngày sai."
+ },
+ "8af62179ea32": {
+  "en": "A .NET DLL is an ordinary Windows file first. It starts with the letters <code>MZ</code>, says where its real header is, and that header has a list of 16 folders. Entry 14, counting from zero, belongs to .NET. If it is empty, you have a native DLL.",
+  "t": "Một DLL .NET trước hết là một tệp Windows bình thường. Nó bắt đầu bằng các chữ <code>MZ</code>, cho biết phần đầu thật nằm ở đâu, và phần đầu đó có một danh sách 16 thư mục. Mục 14, đếm từ không, thuộc về .NET. Nếu nó trống, bạn đang có một DLL gốc."
+ },
+ "8d77f6d3c247": {
+  "en": "The name, the version, the signature and the classes are all in the file, if you know where to look.",
+  "t": "Tên, phiên bản, chữ ký và các lớp đều nằm trong tệp, nếu bạn biết phải nhìn vào đâu."
+ },
+ "9151176b5592": {
+  "en": "The public key token isn’t in the DLL’s own row. The full public key is there, and the token is made from it: the last eight bytes of its SHA-1 hash, in reverse order.",
+  "t": "Token khóa công khai không nằm trong hàng của chính DLL. Ở đó có khóa công khai đầy đủ, và token được tạo ra từ nó: tám byte cuối của mã băm SHA-1, theo thứ tự ngược."
+ },
+ "933a745697a8": {
+  "en": "<strong>Option B: A Python package.</strong> <a href=\"https://pypi.org/project/dnfile/\">dnfile</a> reads .NET files and does much more than this article. If your script may have dependencies, it is the sensible choice.",
+  "t": "<strong>Phương án B: Một gói Python.</strong> <a href=\"https://pypi.org/project/dnfile/\">dnfile</a> đọc tệp .NET và làm được nhiều hơn bài viết này rất nhiều. Nếu script của bạn được phép có phụ thuộc, đó là lựa chọn hợp lý."
+ },
+ "9b435f7e962e": {
+  "en": "Step 1: Find the .NET part of the file",
+  "t": "Bước 1: Tìm phần .NET của tệp"
+ },
+ "afdc4bf6acd9": {
+  "en": "You have a DLL with Dataverse plug-ins, and a script that packages it. The package needs the exact version of the DLL, its public key token and the full name of every plug-in class. You could type them into a settings file. Then somebody raises the version to 1.5, forgets the settings file, and the package describes a DLL that no longer exists.",
+  "t": "Bạn có một DLL chứa các plug-in Dataverse, và một script đóng gói nó. Gói cần đúng phiên bản của DLL, token khóa công khai của nó và tên đầy đủ của mọi lớp plug-in. Bạn có thể gõ chúng vào một tệp cài đặt. Rồi ai đó nâng phiên bản lên 1.5, quên tệp cài đặt, và gói mô tả một DLL không còn tồn tại."
+ },
+ "b7518024ebd3": {
+  "en": "One DLL proves little, so the same script ran on every DLL of a .NET 10 installation and its packages, and the first line was compared with the answer from .NET itself. Of 4,574 files, 4,537 gave the same name, version and token. Both refused the other 37, because those have no .NET inside.",
+  "t": "Một DLL chứng minh được ít, nên chính script đó đã chạy trên mọi DLL của một bản cài .NET 10 và các gói của nó, rồi dòng đầu được so với câu trả lời của chính .NET. Trong 4.574 tệp, 4.537 tệp cho cùng tên, phiên bản và token. Cả hai đều từ chối 37 tệp còn lại, vì bên trong chúng không có .NET."
+ },
+ "b913ae6f344c": {
+  "en": "<code>CloseProject</code> gets its interface from the base class, and the script found it. The abstract class, the internal class and the helper are left out, as they should be.",
+  "t": "<code>CloseProject</code> nhận giao diện từ lớp cơ sở, và script đã tìm ra nó. Lớp trừu tượng, lớp nội bộ và lớp trợ giúp bị bỏ ra ngoài, đúng như phải thế."
+ },
+ "c1b4f528639f": {
+  "en": "<strong>It sees only one file.</strong> If your base class is in another DLL, the script can’t follow it there, and it won’t list the class. Read that DLL as well, or list such classes by hand.",
+  "t": "<strong>Nó chỉ thấy một tệp.</strong> Nếu lớp cơ sở của bạn nằm trong DLL khác, script không lần theo đến đó được, và nó sẽ không liệt kê lớp ấy. Hãy đọc cả DLL kia, hoặc liệt kê những lớp như vậy bằng tay."
+ },
+ "c3d3035e9b1f": {
+  "en": "A plug-in is a public class that implements <code>IPlugin</code>. Many projects have one base class that does this, and every real plug-in extends the base class. So the script has to follow the parents too.",
+  "t": "Plug-in là một lớp công khai triển khai <code>IPlugin</code>. Nhiều dự án có một lớp cơ sở làm việc này, và mọi plug-in thật đều kế thừa lớp cơ sở đó. Vì vậy script cũng phải lần theo các lớp cha."
+ },
+ "ca99adf0f2be": {
+  "en": "The six blocks below go into one file, <code>read_dll.py</code>, in this order.",
+  "t": "Sáu khối dưới đây nằm trong một tệp, <code>read_dll.py</code>, theo đúng thứ tự này."
+ },
+ "e8eb7a742a90": {
+  "en": "The tables sit one after the other, with no list of where each one begins. The one that has the DLL’s name and version is number 32. To find it, you have to know how wide a row is in each table before it.",
+  "t": "Các bảng nằm nối tiếp nhau, không có danh sách nào cho biết từng bảng bắt đầu ở đâu. Bảng có tên và phiên bản của DLL là bảng số 32. Để tìm được nó, bạn phải biết một hàng rộng bao nhiêu trong mỗi bảng đứng trước."
+ },
+ "f671896f392e": {
+  "en": "Compare the version in the DLL with the version in your release notes, and stop the build when they differ.",
+  "t": "So phiên bản trong DLL với phiên bản trong ghi chú phát hành, và dừng build khi chúng khác nhau."
+ },
+ "fcd741231675": {
+  "en": "<strong>It doesn’t check the signature.</strong> It reads the key that the file claims to have. It doesn’t prove that the file was signed with it, or that nobody changed the file later.",
+  "t": "<strong>Nó không kiểm tra chữ ký.</strong> Nó đọc khóa mà tệp tự nhận là có. Nó không chứng minh tệp đã được ký bằng khóa đó, hay không ai sửa tệp về sau."
+ },
+ "fd79b903ea63": {
+  "en": "<strong>Option C: Read the bytes.</strong> The format is a public standard, <a href=\"https://ecma-international.org/publications-and-standards/standards/ecma-335/\">ECMA-335</a>, and we need only a small part of it. It makes sense for a script that people copy to a server and run as it is, and that is why my own script does it.",
+  "t": "<strong>Phương án C: Đọc các byte.</strong> Định dạng này là một tiêu chuẩn công khai, <a href=\"https://ecma-international.org/publications-and-standards/standards/ecma-335/\">ECMA-335</a>, và ta chỉ cần một phần nhỏ của nó. Cách này hợp với một script mà người ta chép lên máy chủ rồi chạy ngay, và đó là lý do script của chính tôi làm vậy."
+ },
+ "ff97136118a6": {
+  "en": "Step 2: Find the streams",
+  "t": "Bước 2: Tìm các luồng dữ liệu"
+ }
+}

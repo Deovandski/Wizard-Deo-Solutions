@@ -1,0 +1,154 @@
+{
+ "00f2af413758": {
+  "en": "Why the build fails",
+  "t": "Perché la build fallisce"
+ },
+ "0cbda7b8febf": {
+  "en": "<strong>Option C: Check the bytes and convert.</strong> It works for any photo from anybody. You can run it before every build, so the next one never gets that far.",
+  "t": "<strong>Opzione C: controlla i byte e converti.</strong> Funziona con qualsiasi foto di chiunque. Puoi eseguirlo prima di ogni build, così la prossima non arriva mai così lontano."
+ },
+ "0d468f5e759c": {
+  "en": "<strong>It ignores Live Photos.</strong> The moving part is a separate video, and it stays behind.",
+  "t": "<strong>Ignora le Live Photo.</strong> La parte che si muove è un video separato, e resta indietro."
+ },
+ "0e39e089d25c": {
+  "en": "When a .jpg Isn't a JPEG: Catching iPhone Photos Before They Break Your Build · Blog",
+  "t": "Quando un .jpg non è un JPEG: scoprire le foto di iPhone prima che rompano la tua build · Blog"
+ },
+ "148d053c70cd": {
+  "en": "It ends with an error code when it finds something, so it also works as a check in your build. A file it doesn’t recognize counts as wrong too. That catches the web page that somebody saved as <code>logo.png</code>.",
+  "t": "Finisce con un codice di errore quando trova qualcosa, quindi funziona anche come controllo nella tua build. Anche un file che non riconosce conta come sbagliato. Così scopre la pagina web che qualcuno ha salvato come <code>logo.png</code>."
+ },
+ "16b0ef001dc5": {
+  "en": "<strong>It ran on test files here.</strong> The samples in this article used HEIC files that were made on a computer, with a rotated photo among them. Try it on a copy of your own photos first.",
+  "t": "<strong>Qui è stato eseguito su file di prova.</strong> Gli esempi di questo articolo usano file HEIC creati su un computer, tra cui una foto ruotata. Provalo prima su una copia delle tue foto."
+ },
+ "22ed05d398a4": {
+  "en": "If your website or app stumbles over the files that people send you, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you check them at the door.",
+  "t": "Se il tuo sito web o la tua app inciampa nei file che le persone ti mandano, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> può aiutarti a controllarli all’ingresso."
+ },
+ "29133bfd0bfd": {
+  "en": "Almost every picture format starts with a few fixed bytes. These are the first twelve of a real JPEG and of a HEIC file that is named <code>.jpg</code>:",
+  "t": "Quasi ogni formato di immagine comincia con alcuni byte fissi. Questi sono i primi dodici di un vero JPEG e di un file HEIC che si chiama <code>.jpg</code>:"
+ },
+ "3e327a4d54aa": {
+  "en": "<strong>It writes to a second file first.</strong> If the conversion fails halfway, the original is still whole. The swap at the end is a single step.",
+  "t": "<strong>Scrive prima in un secondo file.</strong> Se la conversione fallisce a metà, l’originale è ancora intero. Lo scambio finale è un passaggio unico."
+ },
+ "3ee501e94174": {
+  "en": "A photo that was only named <code>.jpg</code> is replaced by a real one with the same name, so your pages don’t change. A <code>.heic</code> file keeps its original, and gets a <code>.jpg</code> next to it.",
+  "t": "Una foto che si chiamava soltanto <code>.jpg</code> viene sostituita da una vera con lo stesso nome, quindi le tue pagine non cambiano. Un file <code>.heic</code> conserva l’originale e riceve un <code>.jpg</code> accanto."
+ },
+ "4cf2e3949dd6": {
+  "en": "A JPEG always starts with <code>ff d8 ff</code>. In the second file, the bytes from the fifth on spell <code>ftypheic</code>: a file type, and its name.",
+  "t": "Un JPEG comincia sempre con <code>ff d8 ff</code>. Nel secondo file, i byte dal quinto in poi formano <code>ftypheic</code>: un tipo di file, e il suo nome."
+ },
+ "549a1beeae84": {
+  "en": "Python’s picture library, Pillow, can’t read HEIC by itself. A second package adds it:",
+  "t": "La libreria di immagini di Python, Pillow, da sola non sa leggere HEIC. Lo aggiunge un secondo pacchetto:"
+ },
+ "5c21607f8b2f": {
+  "en": "Converting replaces the original file, so commit your work first.",
+  "t": "La conversione sostituisce il file originale, quindi fai prima un commit del tuo lavoro."
+ },
+ "5fc4442b904c": {
+  "en": "Step 1: Ask the file what it is",
+  "t": "Passo 1: chiedi al file che cos’è"
+ },
+ "6a85975333f5": {
+  "en": "<strong>Option A: Change the phone.</strong> Under <strong>Settings</strong>, <strong>Camera</strong>, <strong>Formats</strong>, choose <strong>Most Compatible</strong>, and new photos are saved <a href=\"https://support.apple.com/en-us/116944\">as JPEG</a>. This is a good fix for one phone. It doesn’t help with old photos or with pictures from other people.",
+  "t": "<strong>Opzione A: cambia il telefono.</strong> In <strong>Impostazioni</strong>, <strong>Fotocamera</strong>, <strong>Formati</strong>, scegli <strong>Più compatibile</strong>, e le foto nuove vengono salvate <a href=\"https://support.apple.com/en-us/116944\">in JPEG</a>. È una buona soluzione per un telefono. Non aiuta con le foto vecchie o con le immagini di altre persone."
+ },
+ "6ea6ed0f4fb5": {
+  "en": "You add two travel photos to your website. Both are called <code>.jpg</code>, both open on your phone, and the build fails with a message about a missing decoder. You check the file names again. They are fine. The files aren’t JPEGs.",
+  "t": "Aggiungi due foto di viaggio al tuo sito web. Si chiamano entrambe <code>.jpg</code>, si aprono entrambe sul telefono, e la build fallisce con un messaggio su un decodificatore mancante. Ricontrolli i nomi dei file. Vanno bene. Sono i file a non essere JPEG."
+ },
+ "70f11aed63e2": {
+  "en": "The error said HEVC, the file said JPG, and both were telling part of the truth. Looking at the first bytes takes a moment, and it settles the argument. It is a good habit for any file that comes from outside.",
+  "t": "L’errore diceva HEVC, il file diceva JPG, e tutti e due dicevano una parte della verità. Guardare i primi byte richiede un attimo, e chiude la discussione. È una buona abitudine per ogni file che arriva da fuori."
+ },
+ "73e0de35fe68": {
+  "en": "Use the same check on a form where people upload files. The browser tells you a type, and that is often just the file name again.",
+  "t": "Usa lo stesso controllo in un modulo in cui le persone caricano file. Il browser ti dice un tipo, e spesso è solo di nuovo il nome del file."
+ },
+ "81ea797fab40": {
+  "en": "Save this as <code>what_is_it.py</code>. It needs only Python.",
+  "t": "Salva questo come <code>what_is_it.py</code>. Gli serve solo Python."
+ },
+ "862ffedab33f": {
+  "en": "<strong>It never overwrites a different photo.</strong> If <code>harbor.jpg</code> already exists next to <code>harbor.heic</code>, the script skips it and says so.",
+  "t": "<strong>Non sovrascrive mai un’altra foto.</strong> Se <code>harbor.jpg</code> esiste già accanto a <code>harbor.heic</code>, lo script lo salta e lo dice."
+ },
+ "99649427c191": {
+  "en": "<strong>It keeps the location.</strong> The JPEG has the same hidden details as the original, and on a phone those often include where the photo was taken. <a href=\"../remove-photo-locations-from-git-history/\">Remove the location</a> before you publish.",
+  "t": "<strong>Conserva la posizione.</strong> Il JPEG ha gli stessi dettagli nascosti dell’originale, e su un telefono spesso c’è anche dove è stata scattata la foto. <a href=\"../remove-photo-locations-from-git-history/\">Togli la posizione</a> prima di pubblicare."
+ },
+ "9e08f08ad516": {
+  "en": "Save this next to the first script as <code>convert.py</code>:",
+  "t": "Salva questo accanto al primo script come <code>convert.py</code>:"
+ },
+ "9e1f07bb1f99": {
+  "en": "Step 3: Run it at the right time",
+  "t": "Passo 3: eseguilo al momento giusto"
+ },
+ "9f7f2ed793dd": {
+  "en": "<strong>It loses a little quality.</strong> Every conversion to JPEG does. Quality 90 is hard to tell apart on a screen. Keep the original if it matters.",
+  "t": "<strong>Perde un po’ di qualità.</strong> Succede con ogni conversione in JPEG. A qualità 90 la differenza su uno schermo si nota a fatica. Conserva l’originale, se è importante."
+ },
+ "b3f00f533655": {
+  "en": "You can convert before every build, as my website does. For a team, it is better to check in the build and convert by hand. A build that changes files hides the problem, and a person should look at a converted photo once.",
+  "t": "Puoi convertire prima di ogni build, come fa il mio sito web. Per un team è meglio controllare nella build e convertire a mano. Una build che cambia i file nasconde il problema, e una persona dovrebbe guardare una volta ogni foto convertita."
+ },
+ "b74c33360fd0": {
+  "en": "A file name is a claim. The first twelve bytes are the evidence.",
+  "t": "Il nome di un file è un’affermazione. I primi dodici byte sono la prova."
+ },
+ "be9d1fda7936": {
+  "en": "Step 2: Convert the photos",
+  "t": "Passo 2: converti le foto"
+ },
+ "c0660ff7093c": {
+  "en": "Some iPhone photos arrive as HEIC files named .jpg, and website builds fail on them. Check the first bytes of every picture, and convert the wrong ones.",
+  "t": "Alcune foto di iPhone arrivano come file HEIC con nome .jpg, e la build dei siti web fallisce. Controlla i primi byte di ogni immagine e converti quelle sbagliate."
+ },
+ "c3e668e6a3aa": {
+  "en": "When a .jpg Isn't a JPEG: Catching iPhone Photos Before They Break Your Build",
+  "t": "Quando un .jpg non è un JPEG: scoprire le foto di iPhone prima che rompano la tua build"
+ },
+ "c47f5c2d42f3": {
+  "en": "<strong>Option B: Rename the file to .heic.</strong> Now the name is honest. The build still can’t read it, and most browsers can’t show it.",
+  "t": "<strong>Opzione B: rinomina il file in .heic.</strong> Ora il nome è onesto. La build continua a non leggerlo, e la maggior parte dei browser non può mostrarlo."
+ },
+ "d2df226f0b29": {
+  "en": "A HEIC photo is compressed with HEVC, and many tools leave out the part that reads it. This website uses an image library called sharp. In a test with a HEIC file named <code>.jpg</code>, it recognized the file, and then it gave up:",
+  "t": "Una foto HEIC è compressa con HEVC, e molti strumenti lasciano fuori la parte che lo legge. Questo sito web usa una libreria di immagini chiamata sharp. In un test con un file HEIC chiamato <code>.jpg</code>, ha riconosciuto il file e poi si è arresa:"
+ },
+ "d60520fbc9ca": {
+  "en": "Add PDF, SVG or video to the first script. Look up the first bytes of a format before you trust a guess.",
+  "t": "Aggiungi PDF, SVG o video al primo script. Cerca i primi byte di un formato prima di fidarti di un’ipotesi."
+ },
+ "d7cbdc208680": {
+  "en": "<strong>It makes bigger files, or smaller ones.</strong> HEIC usually needs less space than a JPEG of the same quality. If your site generator resizes your pictures, this doesn’t reach your visitors.",
+  "t": "<strong>Crea file più grandi, o più piccoli.</strong> Di solito HEIC occupa meno spazio di un JPEG della stessa qualità. Se il tuo generatore di siti ridimensiona le immagini, questo non arriva ai visitatori."
+ },
+ "dfd3c72743e7": {
+  "en": "Three details are there for a reason:",
+  "t": "Tre dettagli hanno un loro motivo:"
+ },
+ "e502434f5316": {
+  "en": "<strong>It doesn’t turn the picture.</strong> Phones save a photo sideways, with a note that says how to turn it. Here the library has already followed the note and reset it. Code that turns the photo again gets it wrong.",
+  "t": "<strong>Non gira l’immagine.</strong> I telefoni salvano la foto di lato, con una nota che dice come girarla. Qui la libreria ha già seguito la nota e l’ha azzerata. Un codice che gira di nuovo la foto sbaglia."
+ },
+ "f7b158902a7e": {
+  "en": "This happened to my own website. iPhones save photos in a format called HEIC, and somewhere between the phone and the repository, two of them had been given a <code>.jpg</code> name without being converted. This article shows how to find such files by their first bytes, and how to turn them into real JPEGs.",
+  "t": "È successo al mio stesso sito web. Gli iPhone salvano le foto in un formato chiamato HEIC e, da qualche parte tra il telefono e il repository, due di loro avevano ricevuto un nome <code>.jpg</code> senza essere convertite. Questo articolo mostra come trovare questi file dai loro primi byte, e come trasformarli in veri JPEG."
+ },
+ "f967bb2f134b": {
+  "en": "The message is honest and not much help, because nobody looking at <code>market.jpg</code> thinks of HEVC.",
+  "t": "Il messaggio è onesto e non aiuta molto, perché nessuno che guardi <code>market.jpg</code> pensa a HEVC."
+ },
+ "fa25b0a3764e": {
+  "en": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Convert-HeicPhotos\">Convert-HeicPhotos</a> is the longer version, with a dry run, a quality setting and an option to delete the originals.",
+  "t": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Convert-HeicPhotos\">Convert-HeicPhotos</a> è la versione lunga, con una simulazione, un’impostazione per la qualità e un’opzione per cancellare gli originali."
+ }
+}

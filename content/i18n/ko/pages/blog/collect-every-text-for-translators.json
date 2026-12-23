@@ -1,0 +1,174 @@
+{
+ "04125ff097dd": {
+  "en": "<strong>Option C: A script.</strong> It reads your scripts and your data files, and it runs in the build. It is worth it when much of the text is in data, or when nobody should have to remember the button.",
+  "t": "<strong>옵션 C: 스크립트.</strong> 스크립트와 데이터 파일을 읽고, 빌드 안에서 실행됩니다. 텍스트가 대부분 데이터에 있거나, 아무도 버튼을 기억하지 않아도 되게 하고 싶을 때 그만한 가치가 있습니다."
+ },
+ "04321e977670": {
+  "en": "<strong>One file for each language</strong>, such as <code>pt.po</code>, with the same texts and their translations. People, or an AI, fill them in.",
+  "t": "<strong>언어마다 파일 하나</strong>. 예를 들면 <code>pt.po</code>입니다. 같은 텍스트와 그 번역이 들어갑니다. 사람이나 AI가 채웁니다."
+ },
+ "0809625b39aa": {
+  "en": "The gettext tools do this part. <code>msgmerge</code> brings the new texts into each language and keeps what is already translated:",
+  "t": "이 부분은 gettext 도구가 합니다. <code>msgmerge</code>는 새 텍스트를 각 언어에 넣고, 이미 번역된 것은 그대로 둡니다."
+ },
+ "0e2a15ec4c9c": {
+  "en": "Translators can only work with what they can see. A script that finds the text answers their question every time, not only on the day they ask. The conflicts it avoids are a bonus.",
+  "t": "번역가는 볼 수 있는 것만 다룰 수 있습니다. 텍스트를 찾아 주는 스크립트는 그들이 물어본 날뿐 아니라 언제나 그 질문에 답합니다. 충돌을 피하는 것은 덤입니다."
+ },
+ "11ef6fe201c9": {
+  "en": "Text from your data goes through it as well, as <code>tr(fish.name)</code>. The script can’t see the name there, so you tell it which data file and field to read.",
+  "t": "데이터에서 오는 텍스트도 <code>tr(fish.name)</code>처럼 이 함수를 거칩니다. 스크립트는 거기서 이름을 볼 수 없으므로, 어느 데이터 파일의 어느 필드를 읽을지 알려 줍니다."
+ },
+ "165e234f49d5": {
+  "en": "The format",
+  "t": "형식"
+ },
+ "2151f95674c6": {
+  "en": "<strong>It doesn’t read scenes.</strong> Text that you typed into a label in the Godot editor isn’t found. Set it from a script, or use Godot’s own generator.",
+  "t": "<strong>장면은 읽지 않습니다.</strong> Godot 편집기에서 라벨에 입력한 텍스트는 찾지 못합니다. 스크립트에서 설정하거나 Godot의 자체 생성기를 쓰세요."
+ },
+ "25159bb8ebd1": {
+  "en": "Save this as <code>collect_text.py</code> next to your <code>game</code> folder. It needs only Python. <code>DATA</code> lists the data files, and the fields in them that players see.",
+  "t": "이것을 <code>collect_text.py</code>라는 이름으로 <code>game</code> 폴더 옆에 저장하세요. Python만 있으면 됩니다. <code>DATA</code>에는 데이터 파일과, 그 안에서 플레이어에게 보이는 필드를 적습니다."
+ },
+ "28036034f41f": {
+  "en": "<strong>It doesn’t know plurals.</strong> “1 pearl” and “2 pearls” need <code>tr_n()</code>, and some languages have more than two forms. The longer version below handles them.",
+  "t": "<strong>복수형을 모릅니다.</strong> “1 pearl”과 “2 pearls”에는 <code>tr_n()</code>이 필요하고, 형태가 두 가지보다 많은 언어도 있습니다. 아래의 긴 버전은 이를 처리합니다."
+ },
+ "377fbff73776": {
+  "en": "One file with every sentence, that changes only when a sentence does.",
+  "t": "모든 문장이 담긴 파일 하나. 문장이 바뀔 때만 파일도 바뀝니다."
+ },
+ "3f65b82b19b5": {
+  "en": "<strong>It is sorted by the English text.</strong> Sorted by script, two people who work on the same screen add their lines in the same place. Sorted by text, new lines land all over the file, and Git can merge them by itself. <a href=\"../build-a-merge-friendly-repo-for-ai-agents/\">Building a merge-friendly repository</a> has more of these.",
+  "t": "<strong>영어 텍스트 순으로 정렬됩니다.</strong> 스크립트 순으로 정렬하면, 같은 화면을 작업하는 두 사람이 같은 자리에 줄을 추가합니다. 텍스트 순이면 새 줄이 파일 곳곳에 흩어지고, Git이 스스로 병합할 수 있습니다. <a href=\"../build-a-merge-friendly-repo-for-ai-agents/\">병합하기 좋은 저장소 만들기</a>에 이런 방법이 더 있습니다."
+ },
+ "4849bedc46f5": {
+  "en": "“Buy” is used in two places and gets translated once. The comments tell the translator where a text comes from. “Only bites after dark” is much easier to translate when you know that it is about an eel.",
+  "t": "“Buy”는 두 곳에서 쓰이지만 한 번만 번역하면 됩니다. 주석은 텍스트가 어디에서 왔는지 번역가에게 알려 줍니다. “Only bites after dark”는 장어 이야기라는 걸 알면 번역하기가 훨씬 쉽습니다."
+ },
+ "4e5f99452a35": {
+  "en": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/New-GodotPot\">New-GodotPot</a> is the longer version, with plurals and with rules for data files on the command line. For websites, there is <a href=\"../translate-a-static-site-ahead-of-time/\">translating a static site ahead of time</a>.",
+  "t": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/New-GodotPot\">New-GodotPot</a>은 더 긴 버전으로, 복수형을 지원하고 데이터 파일 규칙을 명령줄에서 받습니다. 웹사이트라면 <a href=\"../translate-a-static-site-ahead-of-time/\">정적 사이트를 미리 번역하기</a>가 있습니다."
+ },
+ "5552c1d96210": {
+  "en": "<strong>There are no line numbers.</strong> Most tools write <code>scripts/shop.gd:42</code>. Add one line at the top of the script, and every number below it changes, along with the template. In my game, two open pull requests nearly always had a conflict in this file until the line numbers were removed.",
+  "t": "<strong>줄 번호가 없습니다.</strong> 대부분의 도구는 <code>scripts/shop.gd:42</code>처럼 씁니다. 스크립트 맨 위에 한 줄을 추가하면 그 아래 번호가 모두 바뀌고, 템플릿도 함께 바뀝니다. 제 게임에서는 줄 번호를 없애기 전까지, 열려 있는 풀 리퀘스트 두 개가 거의 항상 이 파일에서 충돌했습니다."
+ },
+ "5a2066f3d2d6": {
+  "en": "Step 2: Collect it",
+  "t": "2단계: 모으기"
+ },
+ "65176313d18e": {
+  "en": "When Translators Ask for the Text: Collecting Every String in Your Game · Blog",
+  "t": "번역가가 텍스트를 달라고 할 때: 게임의 모든 문자열 모으기 · 블로그"
+ },
+ "68bd317c36c3": {
+  "en": "<strong>It doesn’t judge.</strong> A correct file can hold a bad translation. Ask a player who speaks the language.",
+  "t": "<strong>평가하지 않습니다.</strong> 올바른 파일에도 나쁜 번역이 들어 있을 수 있습니다. 그 언어를 쓰는 플레이어에게 물어보세요."
+ },
+ "78cc9a41fbd9": {
+  "en": "Somebody offers to translate your game into Portuguese. All they need is the text. It is in forty scripts, in the list of fish, in the names of the towns, and in one message that only shows up when the bag is full. You copy what you can find into a spreadsheet. A week later you change three sentences, and the spreadsheet is wrong.",
+  "t": "누군가 당신의 게임을 포르투갈어로 번역해 주겠다고 합니다. 필요한 것은 텍스트뿐입니다. 그 텍스트는 스크립트 마흔 개, 물고기 목록, 마을 이름, 그리고 가방이 가득 찼을 때만 나오는 메시지 하나에 흩어져 있습니다. 찾을 수 있는 것을 스프레드시트에 복사합니다. 일주일 뒤 문장 세 개를 바꾸면, 스프레드시트는 틀린 것이 됩니다."
+ },
+ "7e348f623f86": {
+  "en": "Step 4: Let the build check it",
+  "t": "4단계: 빌드가 검사하게 하기"
+ },
+ "87c813eb9257": {
+  "en": "Step 3: Update the languages",
+  "t": "3단계: 언어 파일 업데이트하기"
+ },
+ "8e54c466f99b": {
+  "en": "<strong>Option A: A spreadsheet.</strong> Godot reads CSV files too. For a small game with two languages, this is enough.",
+  "t": "<strong>옵션 A: 스프레드시트.</strong> Godot은 CSV 파일도 읽습니다. 두 가지 언어를 쓰는 작은 게임이라면 이것으로 충분합니다."
+ },
+ "94e7b2fec9d2": {
+  "en": "In the second one, the finished sentence exists only while the game runs. No tool can find it in the code, and no translator can move the number to where their language needs it.",
+  "t": "두 번째 방식에서는 완성된 문장이 게임이 실행되는 동안에만 존재합니다. 어떤 도구도 코드에서 그 문장을 찾을 수 없고, 번역가는 자기 언어에 맞는 위치로 숫자를 옮길 수 없습니다."
+ },
+ "a2107ce9ada1": {
+  "en": "It kept the old translation as a suggestion and marked it <code>fuzzy</code>. Godot doesn’t show fuzzy texts, so the player sees English until somebody has looked at it.",
+  "t": "예전 번역을 제안으로 남기고 <code>fuzzy</code>로 표시했습니다. Godot은 fuzzy 텍스트를 보여 주지 않으므로, 누군가 확인할 때까지 플레이어에게는 영어가 보입니다."
+ },
+ "a75d37b6b79a": {
+  "en": "<strong>A template</strong>, <code>messages.pot</code>, with every English text and no translations. A script writes it.",
+  "t": "<strong>템플릿</strong>인 <code>messages.pot</code>. 영어 텍스트가 모두 들어 있고 번역은 없습니다. 스크립트가 만듭니다."
+ },
+ "aaea01866b3e": {
+  "en": "Use the same idea for an app. Change the pattern in <code>CALL</code> to the function that your code uses.",
+  "t": "같은 아이디어를 앱에도 쓰세요. <code>CALL</code>의 패턴을 여러분의 코드가 쓰는 함수로 바꾸면 됩니다."
+ },
+ "ae9042d2bdd0": {
+  "en": "In the test, “Fish market” became “The fish market” after it had been translated. This is what <code>msgmerge</code> made of it:",
+  "t": "테스트에서는 “Fish market”을 번역한 뒤에 “The fish market”으로 바꿨습니다. <code>msgmerge</code>는 이렇게 처리했습니다."
+ },
+ "af1205f2a6ee": {
+  "en": "<strong>It reads one line at a time.</strong> It doesn’t see a <code>tr()</code> call with its text on the next line.",
+  "t": "<strong>한 번에 한 줄씩 읽습니다.</strong> 텍스트가 다음 줄에 있는 <code>tr()</code> 호출은 보지 못합니다."
+ },
+ "b6c8ba53e73e": {
+  "en": "Keep a short list of names and how to write them in each language, and give it to every translator, human or AI.",
+  "t": "이름과 언어별 표기를 담은 짧은 목록을 만들어, 사람이든 AI든 모든 번역가에게 전하세요."
+ },
+ "c2678f20ffc5": {
+  "en": "Godot <a href=\"https://docs.godotengine.org/en/4.7/tutorials/i18n/localization_using_gettext.html\">reads <code>.po</code> files directly</a>. So do many other tools, and free editors such as Poedit.",
+  "t": "Godot은 <a href=\"https://docs.godotengine.org/en/4.7/tutorials/i18n/localization_using_gettext.html\"><code>.po</code> 파일을 바로 읽습니다</a>. 다른 많은 도구도 그렇고, Poedit 같은 무료 편집기도 있습니다."
+ },
+ "c540bba859c4": {
+  "en": "Two choices were made on purpose, and both were learned from real merge conflicts.",
+  "t": "두 가지는 일부러 그렇게 정했고, 둘 다 실제 병합 충돌에서 배운 것입니다."
+ },
+ "c85f69536807": {
+  "en": "<strong>Option B: Godot’s own generator.</strong> In the project settings, under <strong>Localization</strong>, <strong>Template Generation</strong>, you list your scenes and scripts and press <strong>Generate</strong>. It also finds text that you typed into a scene. Try this first. Somebody has to press the button, though, and text in your own data files needs a plugin.",
+  "t": "<strong>옵션 B: Godot의 자체 생성기.</strong> 프로젝트 설정의 <strong>Localization</strong>, <strong>Template Generation</strong>에서 장면과 스크립트를 목록에 넣고 <strong>Generate</strong>를 누릅니다. 장면에 직접 입력한 텍스트도 찾아 줍니다. 먼저 이것을 써 보세요. 다만 누군가 버튼을 눌러야 하고, 직접 만든 데이터 파일의 텍스트에는 플러그인이 필요합니다."
+ },
+ "d8849ec9e210": {
+  "en": "It finds the texts in the scripts and in the data, and it complains about the one that it can’t read:",
+  "t": "스크립트와 데이터에 있는 텍스트를 찾아내고, 읽지 못한 하나에 대해서는 불평합니다."
+ },
+ "d8e1d552f5dd": {
+  "en": "Step 1: Mark the text",
+  "t": "1단계: 텍스트에 표시하기"
+ },
+ "d93b50a17eaa": {
+  "en": "When Translators Ask for the Text: Collecting Every String in Your Game",
+  "t": "번역가가 텍스트를 달라고 할 때: 게임의 모든 문자열 모으기"
+ },
+ "e07172362968": {
+  "en": "There is also no creation date, so the same game always gives the same file.",
+  "t": "만든 날짜도 없으므로, 같은 게임에서는 항상 같은 파일이 나옵니다."
+ },
+ "e2cb45573741": {
+  "en": "If your app or game should speak more languages, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you get the text out of the code and keep it in order.",
+  "t": "앱이나 게임이 더 많은 언어를 말해야 한다면, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a>가 텍스트를 코드에서 꺼내 잘 정리하도록 도와드립니다."
+ },
+ "e8332f9785ee": {
+  "en": "In Godot, text that should be translated goes through <code>tr()</code>. Always give it a fixed text, and fill in names and numbers afterwards:",
+  "t": "Godot에서 번역할 텍스트는 <code>tr()</code>를 거칩니다. 항상 고정된 텍스트를 넘기고, 이름과 숫자는 나중에 채우세요."
+ },
+ "ec877078c037": {
+  "en": "<a href=\"https://www.gnu.org/software/gettext/\">gettext</a> is decades old and still everywhere. It has two kinds of files:",
+  "t": "<a href=\"https://www.gnu.org/software/gettext/\">gettext</a>는 수십 년 된 도구지만 지금도 어디에나 있습니다. 파일은 두 종류입니다."
+ },
+ "edfa0ee5ad55": {
+  "en": "Collect every translatable text from a Godot game's scripts and data files into one POT file, keep it in order, and let the build notice missing ones.",
+  "t": "Godot 게임의 스크립트와 데이터 파일에서 번역할 텍스트를 모두 POT 파일 하나로 모으고, 순서를 유지하고, 빠진 것은 빌드가 알아차리게 합니다."
+ },
+ "f67153e4bce3": {
+  "en": "This writes nothing. It ends with an error when the template is out of date, or when a text can’t be read. Now nobody can add a sentence and forget the translators.",
+  "t": "이 명령은 아무것도 쓰지 않습니다. 템플릿이 오래되었거나 읽을 수 없는 텍스트가 있으면 오류로 끝납니다. 이제 문장을 추가하고 번역가를 잊어버릴 수 있는 사람은 없습니다."
+ },
+ "f6eda94061ed": {
+  "en": "Why the file is so plain",
+  "t": "파일이 이렇게 단순한 이유"
+ },
+ "f79ed733aac1": {
+  "en": "This article shows how to let a script collect the text, in a format that translators and their tools already know. My fishing game does it this way, with about 3,500 texts and 14 languages.",
+  "t": "이 글에서는 번역가와 번역 도구가 이미 아는 형식으로 스크립트가 텍스트를 모으게 하는 방법을 소개합니다. 제 낚시 게임이 이 방식으로 약 3,500개의 텍스트와 14개 언어를 다룹니다."
+ },
+ "fd72ae9dbcab": {
+  "en": "This is part of the file:",
+  "t": "파일의 일부는 이렇습니다."
+ }
+}

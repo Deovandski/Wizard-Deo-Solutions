@@ -1,0 +1,134 @@
+{
+ "0be5148f1dc5": {
+  "en": "You load a list of project statuses into a new system. One of them has a typo, so you fix the file and load it again. Now every status is there twice. Half of your records point to the old ones, and nobody can tell which is which.",
+  "t": "Anda memuat daftar status proyek ke sistem baru. Salah satunya salah ketik, jadi Anda memperbaiki filenya dan memuatnya lagi. Sekarang setiap status ada dua kali. Separuh catatan Anda menunjuk ke yang lama, dan tidak ada yang bisa membedakan mana yang mana."
+ },
+ "17d289c4a767": {
+  "en": "The first file has three statuses. In the second file, somebody added “On hold” in the middle:",
+  "t": "File pertama punya tiga status. Di file kedua, seseorang menambahkan “On hold” di tengah:"
+ },
+ "19857a13cfb8": {
+  "en": "<strong>These IDs aren’t secret.</strong> Anybody who knows the namespace and the name can calculate the ID. Never use them for password resets or private links.",
+  "t": "<strong>ID ini tidak rahasia.</strong> Siapa pun yang tahu namespace dan namanya bisa menghitung ID-nya. Jangan pernah memakainya untuk pengaturan ulang kata sandi atau tautan pribadi."
+ },
+ "1a99638e56f3": {
+  "en": "When Every Import Creates Duplicates: Making IDs from Names · Blog",
+  "t": "Saat Setiap Impor Membuat Duplikat: Membuat ID dari Nama · Blog"
+ },
+ "1b7e27d4b102": {
+  "en": "<strong>Option C: Make the ID from the name.</strong> A standard kind of ID, version 5, is calculated from text. You can work it out on any computer without asking the system, and links between rows are easy, because you can calculate the other row’s ID too.",
+  "t": "<strong>Opsi C: Buat ID dari namanya.</strong> Sejenis ID standar, versi 5, dihitung dari teks. Anda bisa menghitungnya di komputer mana pun tanpa bertanya ke sistem, dan tautan antarbaris menjadi mudah, karena Anda bisa menghitung ID baris lainnya juga."
+ },
+ "20718da46618": {
+  "en": "<strong>It doesn’t adopt old rows.</strong> Rows that already have random IDs stay as they are. Start with a clean environment, or move the links over first.",
+  "t": "<strong>Ia tidak mengadopsi baris lama.</strong> Baris yang sudah punya ID acak tetap seperti adanya. Mulailah dengan lingkungan yang bersih, atau pindahkan tautannya lebih dulu."
+ },
+ "296a16ab24eb": {
+  "en": "<strong>Option B: Look up each row first.</strong> Search by name, update the row if it exists, and create it if it doesn’t. This works. It needs a connection to the system while you prepare the data, and every link between two rows needs another search.",
+  "t": "<strong>Opsi B: Cari dulu setiap baris.</strong> Cari menurut nama, perbarui barisnya jika ada, dan buat jika tidak ada. Ini berhasil. Ia butuh sambungan ke sistem selagi Anda menyiapkan data, dan setiap tautan antara dua baris butuh pencarian lagi."
+ },
+ "2c9225c7edbe": {
+  "en": "The namespace is a fixed ID that belongs to you. It keeps your “Active” apart from the “Active” of anybody else who uses the same method. Make your own once, with <code>python3 -c \"import uuid; print(uuid.uuid4())\"</code>, and never change it, because all your IDs change with it.",
+  "t": "Namespace adalah ID tetap milik Anda. Ia memisahkan “Active” milik Anda dari “Active” milik siapa pun yang memakai metode yang sama. Buat milik Anda sendiri sekali, dengan <code>python3 -c \"import uuid; print(uuid.uuid4())\"</code>, dan jangan pernah mengubahnya, karena semua ID Anda ikut berubah bersamanya."
+ },
+ "42dd07a53d9b": {
+  "en": "Doing it in another language",
+  "t": "Melakukannya di bahasa lain"
+ },
+ "4f56b40045c0": {
+  "en": "How you load the rows matters. The script’s data package carries the IDs. A CSV file loaded with <strong>Import from CSV</strong> doesn’t, so Dataverse gives each row a new random ID, and loading the file twice brings the duplicates back.",
+  "t": "Cara Anda memuat barisnya berpengaruh. Paket data dari skrip membawa ID-nya. File CSV yang dimuat dengan <strong>Import from CSV</strong> tidak, jadi Dataverse memberi setiap baris ID acak yang baru, dan memuat file itu dua kali membuat duplikatnya kembali."
+ },
+ "5774f839921b": {
+  "en": "<strong>Watch the separator.</strong> <code>stable_id(\"a/b\", \"c\")</code> and <code>stable_id(\"a\", \"b/c\")</code> give the same ID. If your names can contain a slash, use a separator that they can’t contain.",
+  "t": "<strong>Perhatikan pemisahnya.</strong> <code>stable_id(\"a/b\", \"c\")</code> dan <code>stable_id(\"a\", \"b/c\")</code> memberi ID yang sama. Jika nama Anda bisa mengandung garis miring, pakai pemisah yang tidak mungkin ada di dalamnya."
+ },
+ "581da07869d9": {
+  "en": "Save this as <code>ids.py</code>. Python has everything that it needs.",
+  "t": "Simpan ini sebagai <code>ids.py</code>. Python sudah punya semua yang dibutuhkannya."
+ },
+ "599633f85584": {
+  "en": "Step 2: Load with it",
+  "t": "Langkah 2: Memuat dengannya"
+ },
+ "7d1f5808d2f6": {
+  "en": "The cause is the ID. Each load gave every row a new random one, so the system had no way to know that it had seen “Active” before. This article shows how to make the ID from the name, so that loading a file again updates the rows that are already there.",
+  "t": "Penyebabnya adalah ID-nya. Setiap pemuatan memberi setiap baris ID acak yang baru, jadi sistem tidak punya cara untuk tahu bahwa ia pernah melihat “Active” sebelumnya. Artikel ini menunjukkan cara membuat ID dari namanya, supaya memuat file lagi memperbarui baris yang sudah ada."
+ },
+ "801ae2d6385c": {
+  "en": "Step 1: One function",
+  "t": "Langkah 1: Satu fungsi"
+ },
+ "836dd33a849d": {
+  "en": "<strong>A new name is a new thing.</strong> Rename “Active” to “In progress” and you get a second row, while the old one stays. If names change often, give each row a short code that never changes, and make the ID from the code.",
+  "t": "<strong>Nama baru adalah hal baru.</strong> Ganti nama “Active” menjadi “In progress” dan Anda mendapat baris kedua, sementara yang lama tetap ada. Jika nama sering berubah, beri setiap baris kode pendek yang tidak pernah berubah, dan buat ID dari kode itu."
+ },
+ "88cb7577680e": {
+  "en": "This example uses SQLite, so that you can run it as it is. It adds a row when the ID is new and updates the row when it isn’t.",
+  "t": "Contoh ini memakai SQLite, supaya Anda bisa menjalankannya apa adanya. Ia menambah baris ketika ID-nya baru dan memperbarui barisnya ketika tidak."
+ },
+ "8f73bda31301": {
+  "en": "<strong>Decide what counts as the same name.</strong> The function ignores capital letters and spaces at the ends. “On hold” and “On-hold” are still two names.",
+  "t": "<strong>Putuskan apa yang dianggap nama yang sama.</strong> Fungsinya mengabaikan huruf besar dan spasi di ujung. “On hold” dan “On-hold” tetap dua nama."
+ },
+ "96f216dd3efa": {
+  "en": "Print the IDs that a build would create, and compare the list with the previous build. A line that disappears is a renamed item that will leave an old copy behind.",
+  "t": "Cetak ID yang akan dibuat sebuah build, dan bandingkan daftarnya dengan build sebelumnya. Baris yang hilang adalah item yang berganti nama dan akan meninggalkan salinan lama."
+ },
+ "9af41a843a0c": {
+  "en": "My <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/New-DataverseSolution\">New-DataverseSolution</a> script makes all its IDs this way, for views, forms, security roles, flows and starting rows. In a test, two builds of its example gave rows with the same IDs both times, and that is what lets a second import update the first one. The test stopped at the finished files and didn’t import them into Dataverse, so try it in a development environment first.",
+  "t": "Skrip <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/New-DataverseSolution\">New-DataverseSolution</a> saya membuat semua ID-nya dengan cara ini, untuk tampilan, formulir, peran keamanan, alur, dan baris awal. Dalam pengujian, dua build dari contohnya memberi baris dengan ID yang sama setiap kali, dan itulah yang membuat impor kedua memperbarui impor pertama. Pengujiannya berhenti di file yang sudah jadi dan tidak mengimpornya ke Dataverse, jadi coba dulu di lingkungan pengembangan."
+ },
+ "a0c4b868e968": {
+  "en": "The first two are the same view, written with different capital letters. The third is a form with the same name, and the first word keeps it apart from the view. The last one has a new name, so it is a new thing.",
+  "t": "Dua yang pertama adalah tampilan yang sama, ditulis dengan huruf besar yang berbeda. Yang ketiga adalah formulir dengan nama yang sama, dan kata pertama memisahkannya dari tampilan. Yang terakhir punya nama baru, jadi itu hal yang baru."
+ },
+ "a9c555727986": {
+  "en": "Keep the namespace in the same file as the function, with a comment that says never to change it. An AI agent that tidies up your code should be told as well.",
+  "t": "Simpan namespace di file yang sama dengan fungsinya, dengan komentar agar jangan pernah diubah. Agen AI yang merapikan kode Anda juga perlu diberi tahu."
+ },
+ "b23b734d08b7": {
+  "en": "The same name gives the same ID, on every computer, every time.",
+  "t": "Nama yang sama memberi ID yang sama, di setiap komputer, setiap saat."
+ },
+ "b2c619f8549d": {
+  "en": "What to watch for",
+  "t": "Yang perlu diperhatikan"
+ },
+ "c1c3ce528ed8": {
+  "en": ".NET has one trap. It stores the first half of a GUID in a different byte order. Use <code>ToByteArray(bigEndian: true)</code> and the matching constructor, which need .NET 8 or newer. Without them you get an ID that looks right and matches nothing.",
+  "t": ".NET punya satu jebakan. Ia menyimpan paruh pertama GUID dengan urutan byte yang berbeda. Pakai <code>ToByteArray(bigEndian: true)</code> dan konstruktor yang sepadan, yang butuh .NET 8 atau lebih baru. Tanpa itu Anda mendapat ID yang terlihat benar dan tidak cocok dengan apa pun."
+ },
+ "c500ae09911e": {
+  "en": "Most duplicate data doesn’t come from careless people. It comes from an import that couldn’t recognize its own rows. If you make the ID from the name, you can run the same import as many times as you like, and that makes fixing a typo boring again.",
+  "t": "Kebanyakan data duplikat tidak datang dari orang yang ceroboh. Ia datang dari impor yang tidak bisa mengenali barisnya sendiri. Jika Anda membuat ID dari nama, Anda bisa menjalankan impor yang sama sesering yang Anda mau, dan itu membuat perbaikan salah ketik kembali membosankan."
+ },
+ "cacd8521a494": {
+  "en": "Step 3: Use it in Dataverse",
+  "t": "Langkah 3: Pakai di Dataverse"
+ },
+ "d2ff987a4d8d": {
+  "en": "There is one new row and no duplicates. “Done” moved to fourth place and kept its ID, so every record that points to it still does.",
+  "t": "Ada satu baris baru dan tidak ada duplikat. “Done” pindah ke tempat keempat dan mempertahankan ID-nya, jadi setiap catatan yang menunjuk ke sana tetap benar."
+ },
+ "e46ed6fe16d6": {
+  "en": "The method is a standard, <a href=\"https://www.rfc-editor.org/rfc/rfc9562\">RFC 9562</a>, so other languages give the same answer. The same ID came out of Python, Node and .NET in a test.",
+  "t": "Metode ini adalah standar, <a href=\"https://www.rfc-editor.org/rfc/rfc9562\">RFC 9562</a>, jadi bahasa lain memberi jawaban yang sama. Dalam pengujian, ID yang sama keluar dari Python, Node, dan .NET."
+ },
+ "e9fc3544750c": {
+  "en": "Option C fits data that belongs to the setup of a system: statuses, categories, countries, roles, templates and views.",
+  "t": "Opsi C cocok untuk data yang termasuk dalam penyiapan sebuah sistem: status, kategori, negara, peran, templat, dan tampilan."
+ },
+ "edf40503eb68": {
+  "en": "<strong>Option A: Random IDs.</strong> This is what you get when you do nothing. They are right for records that people create, such as orders, because two orders with the same text are still two orders.",
+  "t": "<strong>Opsi A: ID acak.</strong> Inilah yang Anda dapat bila tidak melakukan apa-apa. ID ini tepat untuk catatan yang dibuat orang, seperti pesanan, karena dua pesanan dengan teks yang sama tetaplah dua pesanan."
+ },
+ "f6250667f477": {
+  "en": "Dataverse lets you choose the ID of a record when you create it. Its <a href=\"https://learn.microsoft.com/en-us/power-apps/developer/data-platform/use-upsert-insert-update-record\">upsert</a> request does the same as the example above: it updates the record with that ID, or creates it when there is none.",
+  "t": "Dataverse mengizinkan Anda memilih ID sebuah catatan saat membuatnya. Permintaan <a href=\"https://learn.microsoft.com/en-us/power-apps/developer/data-platform/use-upsert-insert-update-record\">upsert</a>-nya melakukan hal yang sama seperti contoh di atas: memperbarui catatan dengan ID itu, atau membuatnya bila belum ada."
+ },
+ "f81094e81ea0": {
+  "en": "If your imports leave duplicates behind, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you find the cause and make them safe to run twice.",
+  "t": "Jika impor Anda meninggalkan duplikat, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> bisa membantu Anda menemukan penyebabnya dan membuatnya aman dijalankan dua kali."
+ }
+}

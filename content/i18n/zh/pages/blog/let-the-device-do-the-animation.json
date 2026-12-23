@@ -1,0 +1,190 @@
+{
+ "093f1be4d19a": {
+  "en": "<strong>Option C: Decide for each picture.</strong> The device gets the ones that loop cleanly. The app draws the rest. A small check decides, so that nobody has to remember the rule.",
+  "t": "<strong>方案 C：逐张图片决定。</strong>能干净循环的交给设备，其余的由应用绘制。由一个小检查来决定，所以没人需要记住规则。"
+ },
+ "17bed1a66c29": {
+  "en": "It holds on real hardware. In a log from my Framework Laptop 16, one panel showed a sliding text that it scrolled by itself, and the app sent it 2 commands a minute, 8 bytes in total. The other panel showed snow, which the app has to draw, and got 474 to 480 commands.",
+  "t": "在真实硬件上同样成立。在我的 Framework Laptop 16 的一份日志里，一块面板显示着由它自己滚动的文字，应用每分钟发给它 2 条命令，总共 8 个字节。另一块面板显示着必须由应用绘制的雪花，收到了 474 到 480 条命令。"
+ },
+ "222bbb069912": {
+  "en": "Three LED panels side by side. In the first, diagonal stripes jump sideways at the join. In the second, the last two rungs of a ladder are too close together. In the third, the ladder continues evenly across the join.",
+  "t": "并排的三块 LED 面板。第一块上，斜条纹在接缝处横向错位。第二块上，梯子的最后两根横档靠得太近。第三块上，梯子在接缝处均匀地延续。"
+ },
+ "22dd73f6c670": {
+  "en": "A wave is made with a sine, and a sine comes with rounding. On paper, the wave one round later is the same. In the computer, it is almost the same:",
+  "t": "波浪是用正弦做的，而正弦带有舍入误差。在纸上，一圈之后的波浪是一样的。在电脑里，只是几乎一样："
+ },
+ "2307eba2858d": {
+  "en": "Two animations of that app, a wave and the helix, moved from the app to the panel in <a href=\"../push-ai-written-code-to-be-fast/\">its performance pass</a>. The helix ran for a minute on both versions, with simulated panels:",
+  "t": "那个应用的两个动画，一个波浪和那个螺旋，在<a href=\"../push-ai-written-code-to-be-fast/\">它的性能优化</a>中从应用搬到了面板上。用模拟面板，螺旋在两个版本上各运行了一分钟："
+ },
+ "235db29a944b": {
+  "en": "You can’t see these differences. They matter because a test that compares two pictures fails on them. You may then make the test less strict, and it stops catching real seams. Wrap the row number before you calculate with it, and both pictures are equal to the last digit.",
+  "t": "你看不见这些差别。它们之所以重要，是因为比较两张图片的测试会因此失败。你可能就把测试放宽，结果它再也抓不到真正的接缝。先让行号绕回，再拿它做计算，两张图片就会连最后一位都相等。"
+ },
+ "26dc13d7d7ab": {
+  "en": "<strong>Before:</strong> 9,600 commands, and 627 milliseconds of processor time.",
+  "t": "<strong>之前：</strong>9,600 条命令，627 毫秒的处理器时间。"
+ },
+ "278a67c5e4ca": {
+  "en": "The example is the LED panel of the Framework Laptop 16. It is 9 lights wide and 34 high. Its <a href=\"https://github.com/FrameworkComputer/inputmodule-rs\">firmware</a>, the program inside the panel, is open source. That makes the first step possible.",
+  "t": "例子是 Framework Laptop 16 的 LED 面板。它宽 9 颗灯，高 34 颗。它的<a href=\"https://github.com/FrameworkComputer/inputmodule-rs\">固件</a>，也就是面板里的程序，是开源的。这让第一步成为可能。"
+ },
+ "2e03d6783c11": {
+  "en": "<strong>It doesn’t work with effects.</strong> A filter over the picture, or one picture across both panels, needs the app to draw every step.",
+  "t": "<strong>它不能和特效一起用。</strong>给图片加滤镜，或者让一张图片横跨两块面板，都需要应用绘制每一步。"
+ },
+ "31e5d22e1ca5": {
+  "en": "Step 2: Do the arithmetic",
+  "t": "第 2 步：做算术"
+ },
+ "33173b0ca81d": {
+  "en": "Those four commands only keep the two panels from falling asleep.",
+  "t": "这四条命令只是为了不让两块面板睡着。"
+ },
+ "3911f2f8685a": {
+  "en": "What does each command cost?",
+  "t": "每条命令的代价是多少？"
+ },
+ "3da894f4dc3f": {
+  "en": "What does it do while it is busy?",
+  "t": "它忙的时候会做什么？"
+ },
+ "509a565de647": {
+  "en": "Sometimes you don’t have to give up, because a small change to the picture is enough. Think of a ladder with a rung every 4 rows. The last gap comes out too short. Space the rungs 4, 4, 4 and 5 rows apart, and the ladder repeats every 17 rows:",
+  "t": "有时你不必放弃，因为对图片做一点小改动就够了。想象一架每 4 行有一根横档的梯子。最后一个间隔会太短。把横档的间隔改成 4、4、4 和 5 行，梯子就每 17 行重复一次："
+ },
+ "517bc6b9315d": {
+  "en": "In <a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager\">Deo’s LED Matrix Manager</a>, this test found both problems above: the uneven rungs of a helix, and the rounding in four animations. Its <a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager/blob/main/docs/proposals/ANIMATION-TEXT-CRT.md\">design document</a> tells the story.",
+  "t": "在 <a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager\">Deo’s LED Matrix Manager</a> 里，这个测试找出了上面的两个问题：螺旋不均匀的横档，以及四个动画里的舍入误差。它的<a href=\"https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager/blob/main/docs/proposals/ANIMATION-TEXT-CRT.md\">设计文档</a>讲述了来龙去脉。"
+ },
+ "5bcb95c6ac53": {
+  "en": "<strong>After:</strong> 4 commands, and 8 milliseconds.",
+  "t": "<strong>之后：</strong>4 条命令，8 毫秒。"
+ },
+ "5bd396016538": {
+  "en": "The picture has 34 rows, and row 34 is row 0 again. A pattern only passes that point without a jump if it repeats a whole number of times in 34 rows. So the pattern has to repeat every 1, 2, 17 or 34 rows, because these are the only numbers that divide 34.",
+  "t": "图片有 34 行，第 34 行又回到第 0 行。只有当图案在 34 行里重复整数次时，经过那个点才不会跳动。所以图案必须每 1、2、17 或 34 行重复一次，因为只有这几个数能整除 34。"
+ },
+ "69aefdfd96d0": {
+  "en": "Send the picture once, let the hardware move it, and do the math that hides the join.",
+  "t": "只发送一次图片，让硬件去移动它，再用一点数学把接缝藏起来。"
+ },
+ "729390a744bd": {
+  "en": "Step 1: Find out what the device really does",
+  "t": "第 1 步：弄清设备到底做了什么"
+ },
+ "7c25b7bd9e81": {
+  "en": "Step 3: Bend the pattern until it fits",
+  "t": "第 3 步：把图案掰到合适为止"
+ },
+ "83075c235576": {
+  "en": "Stripes that repeat every 4 rows can’t work. After eight stripes there are 2 rows left over.",
+  "t": "每 4 行重复一次的条纹行不通。八条之后还剩 2 行。"
+ },
+ "886b8d156a42": {
+  "en": "What can the device do without us?",
+  "t": "没有我们，设备能做什么？"
+ },
+ "897e0b6885fd": {
+  "en": "What it saved",
+  "t": "省下了什么"
+ },
+ "8e9ac9b2da41": {
+  "en": "Make the check part of your drawing tool, so that people see the seam while they draw.",
+  "t": "把这个检查做进你的绘图工具，让人在画的时候就看到接缝。"
+ },
+ "92232f072b69": {
+  "en": "A command list says “scroll current pattern”. The source code says how: at every step, each column is rotated down by one, and the light that falls off the bottom comes back at the top.",
+  "t": "命令列表上写着“scroll current pattern”。源代码说明了怎么做：每一步，每一列都向下轮转一格，从底部掉出去的灯会回到顶部。"
+ },
+ "9403081bd8ee": {
+  "en": "<strong>Option B: Hand everything to the device.</strong> It costs nothing, and it only looks right for some pictures. The others get a visible seam.",
+  "t": "<strong>方案 B：全部交给设备。</strong>它没有开销，但只有部分图片看起来是对的。其余的会出现明显的接缝。"
+ },
+ "97446a78f4a1": {
+  "en": "Show it in the interface. A line such as “Runs on the module” tells people which choice is the light one.",
+  "t": "在界面上显示出来。像“在模块上运行”这样一行字，能告诉大家哪个选项更轻。"
+ },
+ "99f529c1ce85": {
+  "en": "You want stripes to run down a small LED panel. The obvious way is to work out a new picture eight times a second and send each one. It looks good, and your app is now busy for as long as the stripes run.",
+  "t": "你想让条纹沿着一块小 LED 面板往下跑。最直接的办法，是每秒算出八张新图片，一张张发过去。效果不错，可只要条纹在跑，你的应用就一直在忙。"
+ },
+ "9d34f14fcded": {
+  "en": "<strong>Option A: Send every picture.</strong> The app draws and sends them all. It works for any animation, and it costs time on the computer and on the cable.",
+  "t": "<strong>方案 A：发送每一张图片。</strong>应用负责绘制并全部发送。它适用于任何动画，代价是电脑和数据线上的时间。"
+ },
+ "a3f7706a8f2f": {
+  "en": "The checkerboard repeats every 2 rows, so the device can have it. The wave is one round long, so it fits too. The stripes stay with the app.",
+  "t": "棋盘格每 2 行重复一次，可以交给设备。波浪正好一圈长，也合适。条纹留给应用。"
+ },
+ "aaa713e4d6b1": {
+  "en": "The bar marks the join. In the first line, two rungs come almost together there. In the second, nothing gives the join away, and hardly anybody will notice that one gap in four is a row longer.",
+  "t": "竖线标出接缝。第一行里，两根横档在那里几乎挨在一起。第二行里，没有任何东西暴露接缝，也几乎没有人会注意到每四个间隔里有一个长了一行。"
+ },
+ "aae3300e3bec": {
+  "en": "For this panel, a picture in pure black and white takes one command. A picture with shades of gray takes ten. Scrolling takes one command to start, and then none at all.",
+  "t": "对这块面板来说，纯黑白的图片只要一条命令。带灰阶的图片要十条。滚动只要一条命令来启动，之后就完全不需要了。"
+ },
+ "ae8fa3343e6c": {
+  "en": "This is a good job for an AI assistant. Ask it to read the firmware and to answer three questions, with the line that proves each answer:",
+  "t": "这很适合交给 AI 助手。请它阅读固件，回答三个问题，并给出证明每个答案的那一行："
+ },
+ "aefb93420397": {
+  "en": "Save this as <code>seam.py</code>. It compares each row with the row that is one full round later:",
+  "t": "把它保存为 <code>seam.py</code>。它把每一行和整整一圈之后的那一行作比较："
+ },
+ "af2d0a85313c": {
+  "en": "Look for the same chance elsewhere. A browser can animate with CSS instead of a script, and a database can add up a column instead of sending you every row.",
+  "t": "在别处也找找同样的机会。浏览器可以用 CSS 而不是脚本来做动画，数据库可以把一列加总，而不是把每一行都发给你。"
+ },
+ "b517874dbd40": {
+  "en": "Then you read the documentation of the panel and find a command called “Animate”. The device can move the picture by itself. You send one picture, and your program goes to sleep. There is only one problem: once in every round, the stripes jump.",
+  "t": "后来你读了面板的文档，发现一条叫“Animate”的命令。设备可以自己移动图片。你发送一张图片，程序就去睡觉。只有一个问题：每转一圈，条纹就跳一下。"
+ },
+ "b658ba1f233b": {
+  "en": "The fastest code in this app is the code that doesn’t run. Finding it took two things: reading what the hardware can do, and noticing that 34 can’t be divided by 4. Both were written down in a design proposal before any animation was built, so there was a clear rule to build and to test.",
+  "t": "这个应用里最快的代码，是没有运行的代码。找到它需要两件事：读懂硬件能做什么，以及注意到 34 不能被 4 整除。在制作任何动画之前，两者都写进了一份设计提案，所以有一条清楚的规则可以照着做、照着测。"
+ },
+ "b75570c57f3a": {
+  "en": "Step 5: Let a test keep the rule",
+  "t": "第 5 步：让测试守住规则"
+ },
+ "cfbb0d57f873": {
+  "en": "<strong>It isn’t free for the device.</strong> The panel still does the work. That saves time on your computer. How much power it saves was not measured.",
+  "t": "<strong>对设备来说并不是免费的。</strong>活还是面板在干。这省下的是你电脑上的时间。省了多少电，没有测量过。"
+ },
+ "db3693ebdef3": {
+  "en": "<strong>It only goes one way.</strong> This panel scrolls down. The same helix in reverse is drawn by the app.",
+  "t": "<strong>它只能朝一个方向。</strong>这块面板向下滚动。反方向的同一个螺旋由应用绘制。"
+ },
+ "df262bc9f1a5": {
+  "en": "This is the step where a person helps most. A program can tell you that a pattern doesn’t fit. Whether a ladder with uneven rungs still looks right is up to your eyes.",
+  "t": "这一步最需要人的帮助。程序能告诉你图案不合适。但横档不均匀的梯子看起来还对不对，要靠你的眼睛。"
+ },
+ "e507e89a0ea3": {
+  "en": "If your software does work that another part of the system could do better, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you find the right place for it.",
+  "t": "如果你的软件在做系统其他部分能做得更好的工作，<a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> 可以帮你给它找到合适的位置。"
+ },
+ "f49bb934dbbd": {
+  "en": "When the Device Can Do It for You: Building a Loop Without a Seam · Blog",
+  "t": "当设备能替你做时：制作没有接缝的循环 · 博客"
+ },
+ "f51e13dde68b": {
+  "en": "Step 4: Watch out for rounding",
+  "t": "第 4 步：当心舍入误差"
+ },
+ "fef69394259b": {
+  "en": "This article shows how to find work that the device can do, and how to make a picture that loops without that jump. The math fits in ten lines of Python.",
+  "t": "本文介绍如何找到设备能做的工作，以及如何做出循环时不会跳动的图片。这里的数学用十行 Python 就写得下。"
+ },
+ "ff1b3b7c2952": {
+  "en": "<strong>You lose control.</strong> The app no longer knows which row is on top. To change the picture, it stops the scrolling, sends the new one and starts again.",
+  "t": "<strong>你会失去控制。</strong>应用不再知道哪一行在最上面。要换图片，它得停下滚动，发送新图片，再重新开始。"
+ },
+ "ffc832f48e3b": {
+  "en": "Write one test that goes through all animations. It plays each one for a full round and compares the last picture with the first. New animations are covered from the day they are added.",
+  "t": "写一个遍历所有动画的测试。它把每个动画播放整整一圈，再比较最后一张和第一张图片。新动画从加入那天起就被覆盖。"
+ }
+}

@@ -1,0 +1,150 @@
+{
+ "01b35c0005cd": {
+  "en": "<strong>It stops at table 32.</strong> Embedded resources, generic types and nested classes are described in the tables after it.",
+  "t": "<strong>32번 테이블에서 멈춥니다.</strong> 포함된 리소스, 제네릭 타입, 중첩 클래스는 그 뒤의 테이블에 설명되어 있습니다."
+ },
+ "078479e22a1d": {
+  "en": "My <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/New-DataverseSolution\">New-DataverseSolution</a> script uses the same approach to register plug-ins, so the solution always matches the DLL. <a href=\"../build-a-dataverse-solution-from-one-json-file/\">Building a Dataverse solution from one JSON file</a> shows the rest of it.",
+  "t": "제 <a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/New-DataverseSolution\">New-DataverseSolution</a> 스크립트는 같은 방법으로 플러그인을 등록하므로, 솔루션이 항상 DLL과 맞습니다. 나머지는 <a href=\"../build-a-dataverse-solution-from-one-json-file/\">JSON 파일 하나로 Dataverse 솔루션 만들기</a>에 있습니다."
+ },
+ "0bab29360851": {
+  "en": "The DLL knows all of this already. This article shows how to read it with plain Python, with no packages and no .NET on the machine. It is the nerdy way, and it shows what is really inside a file that most of us only ever copy around.",
+  "t": "DLL은 이 모든 것을 이미 알고 있습니다. 이 글에서는 패키지도 .NET도 없는 컴퓨터에서 평범한 Python으로 읽는 방법을 소개합니다. 너드다운 방법이고, 대부분이 복사만 하고 다니는 파일 안에 실제로 무엇이 있는지 보여 줍니다."
+ },
+ "0d045554c097": {
+  "en": "<strong>Option A: Ask .NET.</strong> <code>AssemblyName.GetAssemblyName</code> gives you the name, version and token in one line. For the classes, Microsoft has <a href=\"https://learn.microsoft.com/dotnet/standard/assembly/inspect-contents-using-metadataloadcontext\">MetadataLoadContext</a>, which examines types without running any code from the DLL. You have to point it to the DLLs that yours depends on. If .NET is installed, start here.",
+  "t": "<strong>옵션 A: .NET에 묻기.</strong> <code>AssemblyName.GetAssemblyName</code>은 한 줄로 이름, 버전, 토큰을 줍니다. 클래스에 대해서는 Microsoft의 <a href=\"https://learn.microsoft.com/dotnet/standard/assembly/inspect-contents-using-metadataloadcontext\">MetadataLoadContext</a>가 있는데, DLL의 코드를 전혀 실행하지 않고 타입을 살펴봅니다. 여러분의 DLL이 의존하는 DLL이 어디 있는지 알려 주어야 합니다. .NET이 설치되어 있다면 여기서 시작하세요."
+ },
+ "12127249354a": {
+  "en": "Change <code>WANTED</code> to another interface to list the parts of any program that uses plug-ins.",
+  "t": "<code>WANTED</code>를 다른 인터페이스로 바꾸면, 플러그인을 쓰는 어떤 프로그램이든 그 부품 목록을 얻을 수 있습니다."
+ },
+ "128d48b21d97": {
+  "en": "The .NET part starts with the letters <code>BSJB</code> and a short list of streams. We need three of them: <code>#~</code> has the tables, <code>#Strings</code> has the names, and <code>#Blob</code> has everything else, including the public key.",
+  "t": ".NET 부분은 글자 <code>BSJB</code>와 짧은 스트림 목록으로 시작합니다. 그중 세 개가 필요합니다. <code>#~</code>에는 테이블이, <code>#Strings</code>에는 이름이, <code>#Blob</code>에는 공개 키를 포함한 나머지 전부가 있습니다."
+ },
+ "1658f76ca8ad": {
+  "en": "Step 4: Work out the widths",
+  "t": "4단계: 너비 계산하기"
+ },
+ "16cec6235aa9": {
+  "en": "The test project has two real plug-ins, an abstract base class, an internal class and a helper with no plug-in in it:",
+  "t": "테스트 프로젝트에는 진짜 플러그인 두 개, 추상 기본 클래스, 내부 클래스, 그리고 플러그인이 없는 도우미가 있습니다."
+ },
+ "1b37212289ee": {
+  "en": "Step 3: Describe the tables",
+  "t": "3단계: 테이블 설명하기"
+ },
+ "262b311e99d2": {
+  "en": "When You Can't Run .NET: Reading a DLL in Pure Python · Blog",
+  "t": ".NET을 실행할 수 없을 때: 순수 Python으로 DLL 읽기 · 블로그"
+ },
+ "27c8094fc596": {
+  "en": "Step 6: Find the plug-in classes",
+  "t": "6단계: 플러그인 클래스 찾기"
+ },
+ "2c40d69a4cb1": {
+  "en": "If your builds depend on numbers that somebody has to remember to change, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you find them and let the build read them instead.",
+  "t": "누군가 기억해서 바꿔야 하는 숫자에 빌드가 기대고 있다면, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a>가 그것을 찾아 빌드가 대신 읽게 하도록 도와드립니다."
+ },
+ "461802f40233": {
+  "en": "<strong>It trusts the file.</strong> A damaged DLL ends in a Python error. That is fine for your own builds. For files from strangers, use a tested library.",
+  "t": "<strong>파일을 믿습니다.</strong> 손상된 DLL은 Python 오류로 끝납니다. 자신의 빌드라면 괜찮습니다. 낯선 사람의 파일에는 검증된 라이브러리를 쓰세요."
+ },
+ "50f557771234": {
+  "en": "This is the surprise. A .NET DLL contains a small relational database. There is a table of types, a table of methods, a table of which type implements which interface, and rows point to rows in other tables.",
+  "t": "놀라운 부분입니다. .NET DLL 안에는 작은 관계형 데이터베이스가 있습니다. 타입 테이블, 메서드 테이블, 어떤 타입이 어떤 인터페이스를 구현하는지 담은 테이블이 있고, 행은 다른 테이블의 행을 가리킵니다."
+ },
+ "6188a238a853": {
+  "en": "The <code>offset</code> function matters more than it looks. The file gives every location as an address in memory, after Windows has loaded it. We read the file from disk, where the parts sit closer together, so each address has to be translated.",
+  "t": "<code>offset</code> 함수는 보기보다 중요합니다. 파일은 모든 위치를 Windows가 불러온 뒤의 메모리 주소로 알려 줍니다. 우리는 부분들이 더 촘촘히 붙어 있는 디스크에서 파일을 읽으므로, 주소마다 변환해야 합니다."
+ },
+ "62c349c581bf": {
+  "en": "Some columns can point to several tables. Those use their lowest bits to say which table, which leaves fewer bits for the row number, and they grow to four bytes sooner.",
+  "t": "여러 테이블을 가리킬 수 있는 열도 있습니다. 그런 열은 맨 아래 비트로 어느 테이블인지 나타내므로, 행 번호에 쓸 비트가 줄고 더 빨리 4바이트로 늘어납니다."
+ },
+ "6a5930924978": {
+  "en": "Follow the parents by row number and not by name. The first version of this sample used names, and it ran in circles on four large DLLs. A nested class is stored without the name of its outer class, so two classes can look the same.",
+  "t": "부모는 이름이 아니라 행 번호로 따라가세요. 이 예제의 첫 버전은 이름을 썼고, 큰 DLL 네 개에서 제자리를 맴돌았습니다. 중첩 클래스는 바깥 클래스의 이름 없이 저장되므로, 두 클래스가 똑같아 보일 수 있습니다."
+ },
+ "724e57f3321b": {
+  "en": "Step 5: Read the name, version and token",
+  "t": "5단계: 이름, 버전, 토큰 읽기"
+ },
+ "73e5e3f5ee59": {
+  "en": "Trying it",
+  "t": "써 보기"
+ },
+ "79ef87486b15": {
+  "en": "The format saves space where it can. A row number takes two bytes in a small DLL, and four bytes when the table it points to has 65,536 rows or more. The heaps work the same way, so the widths are different from one DLL to the next.",
+  "t": "이 형식은 아낄 수 있는 곳에서 공간을 아낍니다. 행 번호는 작은 DLL에서는 2바이트이고, 가리키는 테이블의 행이 65,536개 이상이면 4바이트입니다. 힙도 같은 방식이라, 너비는 DLL마다 다릅니다."
+ },
+ "7ac988df8354": {
+  "en": "You will rarely need to read a DLL by hand. The idea behind it is useful every week, though: when a file already knows something, read it from the file. A version number that people copy into a second place will be wrong one day.",
+  "t": "DLL을 손으로 읽을 일은 드뭅니다. 하지만 그 뒤의 생각은 매주 쓸모가 있습니다. 파일이 이미 아는 것은 파일에서 읽으세요. 사람이 두 번째 자리에 베껴 쓰는 버전 번호는 언젠가 틀립니다."
+ },
+ "8af62179ea32": {
+  "en": "A .NET DLL is an ordinary Windows file first. It starts with the letters <code>MZ</code>, says where its real header is, and that header has a list of 16 folders. Entry 14, counting from zero, belongs to .NET. If it is empty, you have a native DLL.",
+  "t": ".NET DLL은 우선 평범한 Windows 파일입니다. 글자 <code>MZ</code>로 시작하고, 진짜 헤더가 어디 있는지 알려 주며, 그 헤더에는 폴더 16개의 목록이 있습니다. 0부터 세어 14번 항목이 .NET의 것입니다. 비어 있으면 네이티브 DLL입니다."
+ },
+ "8d77f6d3c247": {
+  "en": "The name, the version, the signature and the classes are all in the file, if you know where to look.",
+  "t": "이름, 버전, 서명, 클래스가 모두 파일 안에 있습니다. 어디를 봐야 하는지만 안다면요."
+ },
+ "9151176b5592": {
+  "en": "The public key token isn’t in the DLL’s own row. The full public key is there, and the token is made from it: the last eight bytes of its SHA-1 hash, in reverse order.",
+  "t": "공개 키 토큰은 DLL 자신의 행에 없습니다. 거기에는 전체 공개 키가 있고, 토큰은 그것으로 만듭니다. SHA-1 해시의 마지막 8바이트를 거꾸로 늘어놓은 것입니다."
+ },
+ "933a745697a8": {
+  "en": "<strong>Option B: A Python package.</strong> <a href=\"https://pypi.org/project/dnfile/\">dnfile</a> reads .NET files and does much more than this article. If your script may have dependencies, it is the sensible choice.",
+  "t": "<strong>옵션 B: Python 패키지.</strong> <a href=\"https://pypi.org/project/dnfile/\">dnfile</a>은 .NET 파일을 읽고, 이 글보다 훨씬 많은 일을 합니다. 스크립트에 의존성이 있어도 된다면 합리적인 선택입니다."
+ },
+ "9b435f7e962e": {
+  "en": "Step 1: Find the .NET part of the file",
+  "t": "1단계: 파일에서 .NET 부분 찾기"
+ },
+ "afdc4bf6acd9": {
+  "en": "You have a DLL with Dataverse plug-ins, and a script that packages it. The package needs the exact version of the DLL, its public key token and the full name of every plug-in class. You could type them into a settings file. Then somebody raises the version to 1.5, forgets the settings file, and the package describes a DLL that no longer exists.",
+  "t": "Dataverse 플러그인이 든 DLL과, 그것을 패키지로 만드는 스크립트가 있습니다. 패키지에는 DLL의 정확한 버전, 공개 키 토큰, 모든 플러그인 클래스의 전체 이름이 필요합니다. 설정 파일에 손으로 적을 수도 있습니다. 그러다 누군가 버전을 1.5로 올리고 설정 파일을 잊으면, 패키지는 더는 존재하지 않는 DLL을 설명하게 됩니다."
+ },
+ "b7518024ebd3": {
+  "en": "One DLL proves little, so the same script ran on every DLL of a .NET 10 installation and its packages, and the first line was compared with the answer from .NET itself. Of 4,574 files, 4,537 gave the same name, version and token. Both refused the other 37, because those have no .NET inside.",
+  "t": "DLL 하나로는 증명이 거의 안 되므로, 같은 스크립트를 .NET 10 설치본과 그 패키지의 모든 DLL에 돌리고, 첫 줄을 .NET 자체의 답과 비교했습니다. 파일 4,574개 중 4,537개에서 이름, 버전, 토큰이 같았습니다. 나머지 37개는 안에 .NET이 없어서 둘 다 거부했습니다."
+ },
+ "b913ae6f344c": {
+  "en": "<code>CloseProject</code> gets its interface from the base class, and the script found it. The abstract class, the internal class and the helper are left out, as they should be.",
+  "t": "<code>CloseProject</code>는 인터페이스를 기본 클래스에서 물려받는데, 스크립트가 찾아냈습니다. 추상 클래스, 내부 클래스, 도우미는 마땅히 빠졌습니다."
+ },
+ "c1b4f528639f": {
+  "en": "<strong>It sees only one file.</strong> If your base class is in another DLL, the script can’t follow it there, and it won’t list the class. Read that DLL as well, or list such classes by hand.",
+  "t": "<strong>파일 하나만 봅니다.</strong> 기본 클래스가 다른 DLL에 있으면 스크립트는 거기까지 따라갈 수 없고, 그 클래스는 목록에 나오지 않습니다. 그 DLL도 읽거나, 그런 클래스는 손으로 적으세요."
+ },
+ "c3d3035e9b1f": {
+  "en": "A plug-in is a public class that implements <code>IPlugin</code>. Many projects have one base class that does this, and every real plug-in extends the base class. So the script has to follow the parents too.",
+  "t": "플러그인은 <code>IPlugin</code>을 구현하는 공개 클래스입니다. 많은 프로젝트에는 이 일을 하는 기본 클래스가 하나 있고, 진짜 플러그인은 모두 그것을 상속합니다. 그래서 스크립트는 부모도 따라가야 합니다."
+ },
+ "ca99adf0f2be": {
+  "en": "The six blocks below go into one file, <code>read_dll.py</code>, in this order.",
+  "t": "아래의 블록 여섯 개를 이 순서대로 한 파일 <code>read_dll.py</code>에 넣습니다."
+ },
+ "e8eb7a742a90": {
+  "en": "The tables sit one after the other, with no list of where each one begins. The one that has the DLL’s name and version is number 32. To find it, you have to know how wide a row is in each table before it.",
+  "t": "테이블은 차례로 늘어서 있고, 각각 어디서 시작하는지 알려 주는 목록은 없습니다. DLL의 이름과 버전이 있는 것은 32번 테이블입니다. 그것을 찾으려면 그 앞에 있는 모든 테이블의 행 너비를 알아야 합니다."
+ },
+ "f671896f392e": {
+  "en": "Compare the version in the DLL with the version in your release notes, and stop the build when they differ.",
+  "t": "DLL의 버전을 릴리스 노트의 버전과 비교하고, 다르면 빌드를 멈추세요."
+ },
+ "fcd741231675": {
+  "en": "<strong>It doesn’t check the signature.</strong> It reads the key that the file claims to have. It doesn’t prove that the file was signed with it, or that nobody changed the file later.",
+  "t": "<strong>서명을 확인하지 않습니다.</strong> 파일이 가졌다고 주장하는 키를 읽습니다. 파일이 그 키로 서명됐는지, 나중에 아무도 바꾸지 않았는지는 증명하지 않습니다."
+ },
+ "fd79b903ea63": {
+  "en": "<strong>Option C: Read the bytes.</strong> The format is a public standard, <a href=\"https://ecma-international.org/publications-and-standards/standards/ecma-335/\">ECMA-335</a>, and we need only a small part of it. It makes sense for a script that people copy to a server and run as it is, and that is why my own script does it.",
+  "t": "<strong>옵션 C: 바이트 읽기.</strong> 형식은 공개 표준인 <a href=\"https://ecma-international.org/publications-and-standards/standards/ecma-335/\">ECMA-335</a>이고, 우리에게는 그 작은 일부만 필요합니다. 서버에 복사해서 그대로 실행하는 스크립트라면 말이 되고, 제 스크립트가 이렇게 하는 것도 그래서입니다."
+ },
+ "ff97136118a6": {
+  "en": "Step 2: Find the streams",
+  "t": "2단계: 스트림 찾기"
+ }
+}

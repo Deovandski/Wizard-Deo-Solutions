@@ -1,0 +1,170 @@
+{
+ "02974c6f430c": {
+  "en": "Step 1: The worker",
+  "t": "Langkah 1: Worker"
+ },
+ "0485f9d1618c": {
+  "en": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Add-WebAppInstall\">Add-WebAppInstall</a> is the longer version, with a settings file, shortcuts, several languages, a page that says you are offline, and a dry run.",
+  "t": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Add-WebAppInstall\">Add-WebAppInstall</a> adalah versi yang lebih panjang, dengan file pengaturan, pintasan, beberapa bahasa, halaman yang memberi tahu bahwa Anda sedang offline, dan uji coba tanpa perubahan."
+ },
+ "20fc0a9f73c1": {
+  "en": "This is the part that most people get wrong, because it looks fine on their own phone. Here is a logo with a frame around it, so that you can see what gets lost:",
+  "t": "Inilah bagian yang salah dikerjakan kebanyakan orang, karena di ponsel mereka sendiri terlihat baik-baik saja. Ini sebuah logo dengan bingkai di sekelilingnya, supaya Anda bisa melihat apa yang hilang:"
+ },
+ "2f990df0b6e0": {
+  "en": "If you are thinking about an app for your customers or your team, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you find out whether your website can already be one.",
+  "t": "Jika Anda memikirkan aplikasi untuk pelanggan atau tim Anda, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> bisa membantu Anda mencari tahu apakah situs web Anda sudah bisa menjadi aplikasi."
+ },
+ "375714bc7c6a": {
+  "en": "Run it on the finished site, after every build:",
+  "t": "Jalankan pada situs yang sudah jadi, setelah setiap build:"
+ },
+ "47795d65b0b4": {
+  "en": "For Chrome, the <a href=\"https://web.dev/articles/install-criteria\">list</a> is short: a secure address, a name, a start page, a way to display it, and icons of 192 and 512 pixels. Chrome <a href=\"https://developer.chrome.com/blog/update-install-criteria\">no longer needs a worker</a> to install a site from its menu. You still want one, because without it your app shows an error page as soon as the signal is gone.",
+  "t": "Untuk Chrome, <a href=\"https://web.dev/articles/install-criteria\">daftarnya</a> pendek: alamat yang aman, nama, halaman awal, cara menampilkannya, dan ikon 192 dan 512 piksel. Chrome <a href=\"https://developer.chrome.com/blog/update-install-criteria\">tidak lagi butuh worker</a> untuk memasang situs dari menunya. Anda tetap menginginkannya, karena tanpa itu aplikasi Anda menampilkan halaman galat begitu sinyalnya hilang."
+ },
+ "4ff2d6cefbbc": {
+  "en": "Your customers use your website every day. They open the browser, type two letters, pick the address and wait. In the elevator, they get a dinosaur. Somebody suggests an app, and you think about two stores, two reviews and two codebases for pages that already work.",
+  "t": "Pelanggan Anda memakai situs web Anda setiap hari. Mereka membuka browser, mengetik dua huruf, memilih alamatnya, dan menunggu. Di dalam lift, mereka mendapat dinosaurus. Seseorang mengusulkan aplikasi, dan Anda memikirkan dua toko, dua peninjauan, dan dua basis kode untuk halaman yang sudah berfungsi."
+ },
+ "53d3f2757bdd": {
+  "en": "When a Bookmark Isn't Enough: Making a Website Installable · Blog",
+  "t": "Saat Markah Tidak Cukup: Membuat Situs Web Bisa Dipasang · Blog"
+ },
+ "53f1d5014038": {
+  "en": "Save this as <code>worker.js</code>. It decides what the browser does when a page is requested.",
+  "t": "Simpan ini sebagai <code>worker.js</code>. Ia memutuskan apa yang dilakukan browser ketika sebuah halaman diminta."
+ },
+ "5784d808a661": {
+  "en": "What browsers ask for",
+  "t": "Apa yang diminta browser"
+ },
+ "5a13bcad51e9": {
+  "en": "Save this next to it as <code>make_installable.py</code>, and change the names and colors at the top.",
+  "t": "Simpan ini di sebelahnya sebagai <code>make_installable.py</code>, dan ubah nama serta warna di bagian atas."
+ },
+ "5d4244a337cc": {
+  "en": "<strong>The Apple icon.</strong> iPhones round the corners and don’t like transparency, so it gets a background too.",
+  "t": "<strong>Ikon Apple.</strong> iPhone membulatkan sudutnya dan tidak menyukai transparansi, jadi ikon ini juga diberi latar."
+ },
+ "6aa75183d1fe": {
+  "en": "<strong>Option C: An installable website.</strong> The browser needs a small file that describes the app, and icons in the right sizes. A second file, the worker, makes it work offline. This is what we build.",
+  "t": "<strong>Opsi C: Situs web yang bisa dipasang.</strong> Browser butuh file kecil yang menggambarkan aplikasinya, dan ikon dalam ukuran yang tepat. File kedua, worker, membuatnya berfungsi saat offline. Inilah yang kita bangun."
+ },
+ "73dba94e4c8d": {
+  "en": "Many business apps are a website with an icon. If that is what your customers need, you can build it from the pages that you already have. If they turn out to need more, you will know what, and you haven’t paid for a store app to find out.",
+  "t": "Banyak aplikasi bisnis adalah situs web dengan ikon. Jika itu yang dibutuhkan pelanggan Anda, Anda bisa membangunnya dari halaman yang sudah ada. Jika ternyata mereka butuh lebih, Anda akan tahu apa, dan Anda tidak perlu membayar aplikasi toko untuk mengetahuinya."
+ },
+ "752181eb392e": {
+  "en": "Do the fourth line yourself before you publish. In Chrome, open the developer tools, go to <strong>Application</strong>, <strong>Service workers</strong>, tick <strong>Offline</strong> and reload.",
+  "t": "Lakukan sendiri baris keempat sebelum Anda menerbitkan. Di Chrome, buka alat pengembang, masuk ke <strong>Application</strong>, <strong>Service workers</strong>, centang <strong>Offline</strong>, lalu muat ulang."
+ },
+ "7ac0714cad04": {
+  "en": "Add <code>shortcuts</code> to the manifest, so that a long press on the icon opens your most used page.",
+  "t": "Tambahkan <code>shortcuts</code> ke manifesnya, supaya tekanan lama pada ikon membuka halaman yang paling sering dipakai."
+ },
+ "7feb70272eb5": {
+  "en": "<strong>The plain logo on Android.</strong> The phone may cut every icon into a circle, and your logo loses its edges.",
+  "t": "<strong>Logo polos di Android.</strong> Ponsel boleh memotong setiap ikon menjadi lingkaran, dan logo Anda kehilangan tepinya."
+ },
+ "842686f74e31": {
+  "en": "It saves pages as people open them, along with their styles, scripts and fonts. It leaves pictures out, so it doesn’t fill anybody’s phone.",
+  "t": "Ia menyimpan halaman ketika orang membukanya, beserta gaya, skrip, dan fonnya. Ia tidak menyertakan gambar, jadi tidak memenuhi ponsel siapa pun."
+ },
+ "907d2902a0b8": {
+  "en": "The order is the important decision. Many examples answer from the saved copy first, because it is fast. Then your visitors get last week’s prices, and you can’t reach their phones to fix it. This worker asks your server first. It uses the saved copy when there is no signal, or when no answer comes within four seconds.",
+  "t": "Urutannya adalah keputusan yang penting. Banyak contoh menjawab dari salinan tersimpan lebih dulu, karena itu cepat. Akibatnya pengunjung Anda mendapat harga minggu lalu, dan Anda tidak bisa menjangkau ponsel mereka untuk memperbaikinya. Worker ini bertanya ke server Anda lebih dulu. Ia memakai salinan tersimpan ketika tidak ada sinyal, atau ketika tidak ada jawaban dalam empat detik."
+ },
+ "956a833bfc60": {
+  "en": "<strong>It doesn’t send notifications.</strong> That needs a server and permission from each person.",
+  "t": "<strong>Ia tidak mengirim notifikasi.</strong> Itu butuh server dan izin dari setiap orang."
+ },
+ "98b85273bd1a": {
+  "en": "Step 3: Look at the icons",
+  "t": "Langkah 3: Lihat ikonnya"
+ },
+ "9a3f2e7b69ba": {
+  "en": "There is a step in between. A website can be installed from the browser. It gets its own icon and its own window, and it can open without a signal. This article shows how to add that to a finished static site with two short files.",
+  "t": "Ada langkah di antaranya. Situs web bisa dipasang dari browser. Ia mendapat ikon sendiri dan jendela sendiri, dan bisa terbuka tanpa sinyal. Artikel ini menunjukkan cara menambahkannya ke situs statis yang sudah jadi dengan dua file pendek."
+ },
+ "a17fdcca6400": {
+  "en": "An icon on the home screen, a window of its own, and pages that open without a signal.",
+  "t": "Ikon di layar utama, jendela sendiri, dan halaman yang terbuka tanpa sinyal."
+ },
+ "a6f2918b7350": {
+  "en": "<strong>It doesn’t put you in a store.</strong> Nobody finds you there, and nobody reviews you either.",
+  "t": "<strong>Ia tidak memasukkan Anda ke toko aplikasi.</strong> Tidak ada yang menemukan Anda di sana, dan tidak ada juga yang mengulas Anda."
+ },
+ "a7a3a5925f78": {
+  "en": "Publish a new version and check what a returning visitor gets. <a href=\"../rehearse-a-deploy-before-visitors-see-it/\">Rehearsing a deploy</a> does that automatically.",
+  "t": "Terbitkan versi baru dan periksa apa yang didapat pengunjung yang kembali. <a href=\"../rehearse-a-deploy-before-visitors-see-it/\">Melatih sebuah deploy</a> melakukannya secara otomatis."
+ },
+ "a95b476872a9": {
+  "en": "<strong>Know how to take it back.</strong> A worker stays on people’s devices. To get rid of it, publish a worker that deletes its saved copies and unregisters itself. Deleting the file isn’t a plan.",
+  "t": "<strong>Ketahui cara menariknya kembali.</strong> Worker menetap di perangkat orang. Untuk menyingkirkannya, terbitkan worker yang menghapus salinan tersimpannya dan membatalkan pendaftarannya sendiri. Menghapus filenya bukanlah rencana."
+ },
+ "adaf5e252101": {
+  "en": "<strong>The plain logo</strong>, for browsers and desktops.",
+  "t": "<strong>Logo polos</strong>, untuk browser dan desktop."
+ },
+ "b49b2aba2da2": {
+  "en": "<strong>Option A: A bookmark on the home screen.</strong> It costs nothing, and any website can do it. You get an icon, and often a blurry one. Nothing works offline.",
+  "t": "<strong>Opsi A: Markah di layar utama.</strong> Tidak ada biayanya, dan situs web mana pun bisa. Anda mendapat ikon, dan sering kali yang buram. Tidak ada yang berfungsi saat offline."
+ },
+ "bb01a629b3c5": {
+  "en": "Step 2: The rest",
+  "t": "Langkah 2: Sisanya"
+ },
+ "bc7c14c02b91": {
+  "en": "<strong>The maskable icon.</strong> The logo takes up 72 percent of the width and has a background, so that a circle cuts away only the background.",
+  "t": "<strong>Ikon yang bisa dipotong.</strong> Logonya memakai 72 persen dari lebarnya dan punya latar, jadi lingkaran hanya memotong latarnya."
+ },
+ "bcf713095cb2": {
+  "en": "Show an install button on your own page. Mine is a <a href=\"https://github.com/Deovandski/Deovandski/tree/main/src/components/reusable\">part that you can copy</a>.",
+  "t": "Tampilkan tombol pasang di halaman Anda sendiri. Punya saya adalah <a href=\"https://github.com/Deovandski/Deovandski/tree/main/src/components/reusable\">bagian yang bisa Anda salin</a>."
+ },
+ "c8124fb50630": {
+  "en": "<strong>iPhones have no install button.</strong> People use <strong>Share</strong> and then <strong>Add to Home Screen</strong>, and most don’t know that. A short note on your site helps.",
+  "t": "<strong>iPhone tidak punya tombol pasang.</strong> Orang memakai <strong>Bagikan</strong> lalu <strong>Tambah ke Layar Utama</strong>, dan kebanyakan tidak tahu itu. Catatan singkat di situs Anda membantu."
+ },
+ "cb5035121746": {
+  "en": "<strong>Say what you save.</strong> The worker keeps pages on the visitor’s device. That belongs in your privacy policy, even though nothing is sent to you.",
+  "t": "<strong>Sebutkan apa yang Anda simpan.</strong> Worker menyimpan halaman di perangkat pengunjung. Itu harus ada di kebijakan privasi Anda, meskipun tidak ada yang dikirim kepada Anda."
+ },
+ "cf1cff0efd49": {
+  "en": "Testing it",
+  "t": "Mengujinya"
+ },
+ "d08dfed2e757": {
+  "en": "Four icons of a loaf of bread with a square frame. The first is the plain logo. In the second, a circle cuts off most of the frame. In the third, a smaller logo on a cream background fits inside the circle. The fourth is on a cream square with round corners",
+  "t": "Empat ikon roti dengan bingkai persegi. Yang pertama adalah logo polos. Pada yang kedua, sebuah lingkaran memotong sebagian besar bingkainya. Pada yang ketiga, logo yang lebih kecil dengan latar krem muat di dalam lingkaran. Yang keempat ada di atas persegi krem bersudut membulat"
+ },
+ "d30a48cb588d": {
+  "en": "<strong>It wasn’t installed on a phone for this article.</strong> The browser found nothing in the way, and the offline part was tested. Install it on your own phone before you tell your customers.",
+  "t": "<strong>Untuk artikel ini, ia tidak dipasang di ponsel.</strong> Browser tidak menemukan halangan apa pun, dan bagian offline-nya sudah diuji. Pasang di ponsel Anda sendiri sebelum memberi tahu pelanggan."
+ },
+ "dce83d017d5c": {
+  "en": "<strong>Option B: A store app.</strong> You need one if you want to be found in a store, or if you use parts of the phone that a browser can’t reach. For everything else, it is a lot of work for the same pages.",
+  "t": "<strong>Opsi B: Aplikasi toko.</strong> Anda butuh ini jika ingin ditemukan di toko aplikasi, atau jika memakai bagian ponsel yang tidak bisa dijangkau browser. Untuk selebihnya, ini banyak pekerjaan demi halaman yang sama."
+ },
+ "e74242bbfe10": {
+  "en": "<strong>Leave out private pages.</strong> If your site has pages behind a login, don’t let the worker save them. On a shared computer, the next person could open them.",
+  "t": "<strong>Jangan sertakan halaman pribadi.</strong> Jika situs Anda punya halaman di balik login, jangan biarkan worker menyimpannya. Di komputer bersama, orang berikutnya bisa membukanya."
+ },
+ "ef0e96c4b212": {
+  "en": "You need Python with Pillow (<code>pip install pillow</code>), your finished site in a folder, and a square logo of 512 pixels or more.",
+  "t": "Anda butuh Python dengan Pillow (<code>pip install pillow</code>), situs Anda yang sudah jadi di dalam folder, dan logo persegi berukuran 512 piksel atau lebih."
+ },
+ "ef20849e1553": {
+  "en": "The test ran in Chromium, against a small bakery site with two pages:",
+  "t": "Pengujiannya berjalan di Chromium, pada situs toko roti kecil dengan dua halaman:"
+ },
+ "f3db822d159d": {
+  "en": "Before you publish",
+  "t": "Sebelum Anda menerbitkan"
+ },
+ "f571840e74dc": {
+  "en": "<strong>Never change the <code>id</code>.</strong> It is how a browser recognizes your app. With a new one, people who have installed it are left with the old app and are offered a second one.",
+  "t": "<strong>Jangan pernah mengubah <code>id</code>.</strong> Dari situlah browser mengenali aplikasi Anda. Dengan yang baru, orang yang sudah memasangnya tertinggal dengan aplikasi lama dan ditawari yang kedua."
+ }
+}

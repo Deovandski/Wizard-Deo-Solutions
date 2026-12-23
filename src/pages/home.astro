@@ -1,0 +1,16 @@
+---
+// /home was the home page's address on the Squarespace site. Search results and old links still use it, so this sends
+// them to the home page. Not a page of its own: no layout, no translation, left out of search engines and the sitemap.
+import { SITE_NAME, url } from '../lib/site';
+---
+<!doctype html>
+<html lang="en" translate="no">
+<head>
+  <meta charset="utf-8">
+  <title>{SITE_NAME}</title>
+  <meta http-equiv="refresh" content={`0;url=${url()}`}>
+  <meta name="robots" content="noindex">
+  <link rel="canonical" href={new URL(url(), Astro.site).href}>
+</head>
+<body><a href={url()}>{SITE_NAME}</a></body>
+</html>

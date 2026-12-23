@@ -2,7 +2,7 @@
 
 ## The website
 
-The website at https://deovandski.github.io/Wizard-Deo-Solutions/ has no cookies, no analytics and no ads. Everything on it runs in your browser; nothing you type is sent anywhere. The site is hosted on GitHub Pages, so [GitHub](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement) sees your IP address when it sends you the page.
+The website at https://www.wizarddeosolutions.com/ has no cookies, no analytics and no ads. Everything on it runs in your browser; nothing you type is sent anywhere. The site is hosted on GitHub Pages, so [GitHub](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement) sees your IP address when it sends you the page.
 
 The Settings menu (the gear, top right) saves your Language and Text size choices in your browser's local storage, under the key `Wizard-Deo-Solutions-site`, so they are remembered next time. They never leave your device; clearing the site's data removes them.
 

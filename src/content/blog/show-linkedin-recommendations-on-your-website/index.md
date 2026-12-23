@@ -18,7 +18,7 @@ This article shows how to bring them to your website from LinkedIn's own export,
 
 **Option C: The export that LinkedIn gives you.** You can ask LinkedIn for a copy of your data. One of its files has your recommendations, word for word.
 
-The recommendations on [my own website](https://deovandski.github.io/Wizard-Deo-Solutions/) come from Option C. One of them arrived after the export, so it was typed in from the page, and the import knows not to show it twice later.
+The recommendations on [my own website](https://www.wizarddeosolutions.com/) come from Option C. One of them arrived after the export, so it was typed in from the page, and the import knows not to show it twice later.
 
 ## Before you start: what is in that file
 

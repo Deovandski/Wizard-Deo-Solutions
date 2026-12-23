@@ -18,7 +18,7 @@ This article shows how to build one page that collects those answers. Your visit
 
 **Option C: A debug page.** It shows what the browser is willing to say, and the visitor decides whether to send it to you. It is a good fit for a company website, an internal tool or a small app.
 
-Several of my websites have one, at `/debug/`. On [this site](https://deovandski.github.io/Wizard-Deo-Solutions/debug/) it looks like an old terminal, because I enjoy those. The version below is plain, and it does the same job.
+Several of my websites have one, at `/debug/`. On [this site](https://www.wizarddeosolutions.com/debug/) it looks like an old terminal, because I enjoy those. The version below is plain, and it does the same job.
 
 ## Building it
 

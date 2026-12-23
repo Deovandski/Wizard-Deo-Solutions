@@ -3,7 +3,7 @@ title: "When Your Privacy Policy Stops Being True: Checking It on Every Build"
 subtitle: "A list of the outside sites you agreed to, and a build that fails when a new one appears."
 description: "Keep your website's privacy policy honest. List the outside sites you agreed to and let the build fail when a page contacts a new one."
 date: 2026-12-22
-topics: [rules, vibe-coding, agensi]
+topics: [websites, rules, agensi]
 ---
 
 Your privacy policy says that your website shares nothing with anyone. It was true on the day you wrote it. Since then somebody added a nicer font, a visitor counter and a video, and each of them contacts another company when a page opens. Nobody lied. Nobody checked either.

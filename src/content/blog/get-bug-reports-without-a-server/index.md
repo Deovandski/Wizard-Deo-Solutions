@@ -3,7 +3,7 @@ title: "When Users Can't Tell You What Broke: Getting Bug Reports Without a Serv
 subtitle: "A filled-in form, a crash that is noticed next time, and one false alarm."
 description: "Add a Report button that opens a GitHub issue with version, browser and last errors filled in, and notice a crash on the next visit. No server, no tracking."
 date: 2026-12-23
-topics: [ai, vibe-coding]
+topics: [testing]
 ---
 
 A customer writes: "your app doesn't work". You ask which version, which browser, and what they pressed. They answer two days later that it works now.

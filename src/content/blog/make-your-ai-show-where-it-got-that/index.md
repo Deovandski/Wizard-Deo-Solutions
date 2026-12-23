@@ -3,7 +3,7 @@ title: "When AI Research Sounds Right: Making It Show Where It Got That"
 subtitle: "Found, remembered or guessed, and what you take from it."
 description: "Turn AI research into decisions you can defend: mark every claim as found, remembered or guessed, and end each row with what you take from it. With a check."
 date: 2026-12-23
-topics: [ai, rules]
+topics: [prompt-engineering, rules]
 ---
 
 You want online bookings for your salon, and you ask an AI assistant how other salons do it. You get a page of good advice. "Reminders cut missed bookings by a third." You repeat that number to your business partner, who asks where it comes from.

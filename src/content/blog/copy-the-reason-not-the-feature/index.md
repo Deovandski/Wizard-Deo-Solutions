@@ -3,7 +3,7 @@ title: "When You Want It \"Like That Other App\": Copying the Reason, Not the Fe
 subtitle: "What it does, what it solves, and what you take."
 description: "\"Make it like that app\" gets you a copy of the surface. How to have an AI agent find out what a feature solves, then build your own answer and credit the idea."
 date: 2026-12-23
-topics: [ai, vibe-coding]
+topics: [prompt-engineering]
 ---
 
 You love how your bank's app shows your spending, and you tell an AI agent: "make our order page like that". You get rounded cards and a colored ring. Your customers wanted to know when their package arrives, and the ring doesn't say.

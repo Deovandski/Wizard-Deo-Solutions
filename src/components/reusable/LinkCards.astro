@@ -48,6 +48,9 @@ const { items, wide = false, class: className } = Astro.props;
   a:focus-visible { outline: 3px solid var(--lcards-text, #fff); outline-offset: 5px; }
   b { grid-area: b; font: 700 calc(clamp(20px, 4.6cqi, 28px) * var(--_s))/1.15 var(--lcards-font, inherit); overflow-wrap: break-word; }
   i { grid-area: i; align-self: start; min-width: 1.2em; padding: 3px 9px; border-radius: 999px; background: var(--_a); color: var(--_on); font-style: normal; font-weight: 700; font-size: calc(15px * var(--_s)); line-height: 1.4; text-align: center; }
+  /* The title's first line stops before the number; the next ones go under it, so a long word fits a narrow card. */
+  b:has(+ i) { grid-area: b-start / b-start / b-end / i-end; }
+  b:has(+ i)::before { content: ''; float: inline-end; width: calc(46px * var(--_s)); height: 1em; }
   a:hover i { background: var(--_on); color: var(--_a); }
   span { grid-area: s; }
   .lcards--wide b { font-size: calc(clamp(20px, 4cqi, 24px) * var(--_s)); }
@@ -62,6 +65,7 @@ const { items, wide = false, class: className } = Astro.props;
     .lcards:not(.lcards--pics) a { gap: 6px; padding: 12px 12px 14px; }
     .lcards:not(.lcards--pics) b { font-size: calc(18px * var(--_s)); }
     .lcards:not(.lcards--pics) i { padding: 2px 7px; font-size: calc(13px * var(--_s)); }
+    .lcards:not(.lcards--pics) b:has(+ i)::before { width: calc(32px * var(--_s)); }
     .lcards:not(.lcards--pics) span { font-size: calc(15px * var(--_s)); line-height: 1.35; }
     .lcards--pics a { grid-template: "p b i" auto "p s s" 1fr / 42% minmax(0, 1fr) auto; gap: 0; padding: 0; } /* the picture beside the words, so more cards show at once */
     .lcards--pics img { height: 100%; min-height: 116px; margin: 0; object-fit: cover; object-position: 60% 50%; }

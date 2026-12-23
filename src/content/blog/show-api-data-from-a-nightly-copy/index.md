@@ -3,7 +3,7 @@ title: "When Every Visitor Calls the API: Building a Nightly Copy"
 subtitle: "Ask once a night, save the answer, and let every visitor read the same file."
 description: "Stop spending API calls on every page view. A nightly GitHub Actions job saves a small copy, and a button still fetches live data."
 date: 2026-12-22
-topics: [vibe-coding]
+topics: [websites]
 ---
 
 Your page shows the latest releases of the tools you support, straight from GitHub. It worked while you were testing. Then a customer opened it from an office where forty people share one internet connection, and the list was empty. GitHub allows [60 calls an hour](https://docs.github.com/en/rest/using-the-rest-api/rate-limits-for-the-rest-api) without a key, and the office had used them up.

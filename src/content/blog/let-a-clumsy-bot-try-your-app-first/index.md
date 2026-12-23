@@ -3,7 +3,7 @@ title: "When You Are Too Good at Your Own App: Letting a Clumsy Bot Try It First
 subtitle: "One dial for skill, one for difficulty, and a table that shows the problem."
 description: "A test bot that plays perfectly finds little. Give it slow hands and typos, run it a thousand times, and see where real people will fail. Python included."
 date: 2026-12-23
-topics: [ai, vibe-coding]
+topics: [testing]
 ---
 
 Your website sends a login code by email. The code is valid for 30 seconds, because that is safer. You try it, and it works. You have the mail open on a second screen, and you type fast.

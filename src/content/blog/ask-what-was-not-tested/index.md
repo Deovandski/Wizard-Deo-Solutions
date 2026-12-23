@@ -3,7 +3,7 @@ title: "When Your AI Says \"All Tests Pass\": Asking What It Didn't Check"
 subtitle: "The most useful line in a summary is the one about what is missing."
 description: "Have your AI agent end every change with what it didn't test, then collect those lines from GitHub into one list. Includes the rule and a short script."
 date: 2026-12-23
-topics: [ai, vibe-coding, rules]
+topics: [prompt-engineering, testing, rules]
 ---
 
 An AI agent changes the checkout on your website and reports: "Done. All tests pass." You publish it. On an iPhone, the Pay button is behind the keyboard.

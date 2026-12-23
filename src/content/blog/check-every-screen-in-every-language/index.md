@@ -3,7 +3,7 @@ title: "When German Doesn't Fit the Button: Checking Every Screen in Every Langu
 subtitle: "A script that opens each page and finds text that is cut off."
 description: "Translated text is longer, and it breaks layouts you never look at. A Playwright script opens every page in every language and lists the text that doesn't fit."
 date: 2026-12-23
-topics: [ai, vibe-coding]
+topics: [testing, websites]
 ---
 
 Your website is in English, and it looks good. Now AI can translate it into fourteen languages in an evening, so you do that. A week later, a customer in Portugal sends a screenshot. Half of a button is outside of the screen, and the word on the next one ends in the middle.

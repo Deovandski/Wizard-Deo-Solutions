@@ -3,7 +3,7 @@ title: "When You Leave Blogger: Turning the Export into Markdown"
 subtitle: "Take your posts, pages and pictures with you, and find out what gets lost before you close the door."
 description: "Turn a Blogger export into Markdown files with a short Python script that also lists the drafts, embeds and old links that need your attention."
 date: 2026-12-22
-topics: [vibe-coding]
+topics: [websites]
 ---
 
 Your company blog has been on Blogger for ten years. You are building a new website, and the old posts should come along. You ask Google for a backup and get an archive with a file called `feed.atom`. You open it, and it is one enormous block of text with your posts somewhere inside.

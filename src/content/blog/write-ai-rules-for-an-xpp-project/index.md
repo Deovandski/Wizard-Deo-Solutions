@@ -3,7 +3,7 @@ title: "When AI Doesn't Know Your X++ Project: Writing a Rules File for Finance 
 subtitle: "One text file that gives your AI assistant the conventions a new developer would learn in their first month."
 description: "Write a rules file for AI assistants in a Dynamics 365 Finance & Operations project, with Chain of Command, naming, data access and build rules to copy."
 date: 2026-12-22
-topics: [fo, rules, ai]
+topics: [prompt-engineering, fo, rules]
 ---
 
 You ask an AI assistant to add a check to a sales order. The code comes back in seconds, and it reads well. Then you look closer. The extension class has no prefix, the message is typed straight into the code, and a field name does not exist. A new developer on your team would have asked about these. The assistant did not ask, because nothing told it that your project has rules.

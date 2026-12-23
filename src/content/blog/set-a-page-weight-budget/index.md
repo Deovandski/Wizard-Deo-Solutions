@@ -3,7 +3,7 @@ title: "When Your Website Gets Slower Every Month: Setting a Page Weight Budget"
 subtitle: "Measure what each page costs a visitor, and hear about it before they do."
 description: "Pages grow a little with every change. See how to measure HTML, CSS, scripts and pictures on every build, and how one home page went from 278 KB to 17 KB."
 date: 2026-12-22
-topics: [vibe-coding, agensi]
+topics: [websites, agensi]
 ---
 
 Nobody decides to build a slow website. Someone adds a map to one page, then a chart, then a gallery. Each change looks fine on a fast office computer. A year later, a visitor on a phone waits six seconds for your opening hours.

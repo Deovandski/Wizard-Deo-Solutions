@@ -3,7 +3,7 @@ title: "When a NuGet Package Does Too Much: Calling Windows Directly from C#"
 subtitle: "Three calls to Windows can replace a library, as long as you know what you are taking on."
 description: "Replace a NuGet package with a few direct Windows calls in C#. A real example with volume and serial ports, the measured difference, and when to keep the package."
 date: 2026-12-22
-topics: [ai, vibe-coding, rules]
+topics: [rules, vibe-coding]
 ---
 
 Your app needs one number, the volume of the speakers. You ask an AI assistant, and it adds a package. The code is four lines long and it works. You now ship an audio library that can record, mix and convert sound, and you will follow its updates for as long as your app exists.

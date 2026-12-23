@@ -3,7 +3,7 @@ title: "When Your App Only Understands a Finger: Adding a Keyboard Without a Rew
 subtitle: "One door for every press, and 40 games that never noticed."
 description: "Teach a touch-only app the keyboard and a game controller by sending every press through one function. A seat map in JavaScript, tested with four kinds of input."
 date: 2026-12-23
-topics: [ai, vibe-coding]
+topics: [vibe-coding]
 ---
 
 Your theater sells tickets on a website, and people pick their seat on a map. It works with a mouse, and it works on a phone. Then somebody writes that they can't use a mouse, and that the map ignores their keyboard.

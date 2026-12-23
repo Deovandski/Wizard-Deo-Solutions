@@ -3,7 +3,7 @@ title: "When the Power Goes Out While You Save: Writing Files That Survive"
 subtitle: "A program was stopped 100 times. This is what was left of its file."
 description: "A crash in the middle of saving can leave an empty file. Write to a second file, then swap the names, and keep one backup. Python code with a test that proves it."
 date: 2026-12-23
-topics: [ai, vibe-coding]
+topics: [vibe-coding]
 ---
 
 A small shop keeps its open orders in one file. The program saves it after each change, and that has worked for two years. Then somebody trips over the cable at the wrong moment. The program starts again, and the list is empty.

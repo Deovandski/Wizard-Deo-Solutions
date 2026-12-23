@@ -3,7 +3,7 @@ title: "When a Test Fails for No Reason: Giving Every Test Its Own Dice"
 subtitle: "Why a new test can break an old one, and how to stop it."
 description: "Tests with random numbers fail at random, and one shared seed makes it stranger. Give each test its own dice, made from its name. Runnable Python example."
 date: 2026-12-23
-topics: [ai, vibe-coding]
+topics: [testing]
 ---
 
 You add a small test for the newsletter page. The build turns red, and the test that fails is for the search. You haven't touched the search. You run it again, and it fails again. You take your newsletter test out, and the search is fine.

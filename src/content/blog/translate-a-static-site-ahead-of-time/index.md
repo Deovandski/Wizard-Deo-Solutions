@@ -3,7 +3,7 @@ title: "When Translation Plugins Aren't Enough: Translating a Static Site Ahead 
 subtitle: "Translate each sentence once, keep it in your repository, and never pay for it twice."
 description: "Translate a static website with an AI, keep every translation in your repository, and redo only the sentences that changed. With a short script to copy."
 date: 2026-12-22
-topics: [ai, agensi]
+topics: [ai, websites, agensi]
 ---
 
 Your website is in English, and a good share of your visitors would rather read something else. You add a translation widget. Now every visit waits for it, the wording changes from one day to the next, and nobody at your company can fix the sentence that calls your product a vegetable.

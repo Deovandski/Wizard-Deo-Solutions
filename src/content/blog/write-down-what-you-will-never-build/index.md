@@ -3,7 +3,7 @@ title: "When Every Good Idea Comes Back: Writing Down What You Will Never Build"
 subtitle: "A short list of things you said no to, and why."
 description: "Keep a list of what your product will never do, with the reason in your own words, so that neither your team nor your AI agent suggests it again next month."
 date: 2026-12-23
-topics: [ai, rules]
+topics: [prompt-engineering, rules]
 ---
 
 You ask an AI agent for ideas to bring customers back to your app. It suggests points, daily rewards, streaks and a notification every evening. You say no, because you hate apps that do that. Next month you start a new session and ask again. Points, daily rewards, streaks, and a notification every evening.

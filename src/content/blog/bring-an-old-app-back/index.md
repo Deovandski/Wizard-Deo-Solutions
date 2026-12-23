@@ -3,7 +3,7 @@ title: "When Nothing Can Run Your Old App: Bringing a 2014 Project Back"
 subtitle: "Keep the original, port it as it was, and only then make it better."
 description: "How three apps from 2013 to 2016 came back in the browser with AI doing the porting, and the order of work that keeps an old program honest."
 date: 2026-12-22
-topics: [ai, vibe-coding]
+topics: [vibe-coding]
 ---
 
 Somewhere in your company there is a program that everybody relied on ten years ago. The source code is in a zip file. The tools that built it are gone, the phone or the computer it ran on is in a drawer, and the person who understood it has moved on. Now somebody needs it again.

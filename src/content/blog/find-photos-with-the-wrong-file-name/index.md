@@ -3,7 +3,7 @@ title: "When a .jpg Isn't a JPEG: Catching iPhone Photos Before They Break Your 
 subtitle: "A file name is a claim. The first twelve bytes are the evidence."
 description: "Some iPhone photos arrive as HEIC files named .jpg, and website builds fail on them. Check the first bytes of every picture, and convert the wrong ones."
 date: 2026-12-23
-topics: [vibe-coding]
+topics: [websites]
 ---
 
 You add two travel photos to your website. Both are called `.jpg`, both open on your phone, and the build fails with a message about a missing decoder. You check the file names again. They are fine. The files aren't JPEGs.

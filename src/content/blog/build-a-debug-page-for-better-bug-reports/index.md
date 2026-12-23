@@ -3,7 +3,7 @@ title: "When \"It Doesn't Work\" Is the Whole Bug Report: Building a Debug Page"
 subtitle: "One page that collects the answers you would otherwise ask for in five emails."
 description: "Build a small debug page that shows the version, the browser and what is blocked, with a Copy button and nothing sent behind your visitor's back."
 date: 2026-12-22
-topics: [vibe-coding]
+topics: [testing]
 ---
 
 "The site doesn't work." You ask which browser they use. They say Google. You ask whether they see the new version. They don't know, and there is no reason why they should. Three days and five emails later, it turns out that their browser blocks storage.

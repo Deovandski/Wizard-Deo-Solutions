@@ -3,7 +3,7 @@ title: "When a Bookmark Isn't Enough: Making a Website Installable"
 subtitle: "An icon on the home screen, a window of its own, and pages that open without a signal."
 description: "Turn a finished static website into an app people can install. Two short files add the manifest, the icons and offline pages, tested in a real browser."
 date: 2026-12-23
-topics: [vibe-coding]
+topics: [websites]
 ---
 
 Your customers use your website every day. They open the browser, type two letters, pick the address and wait. In the elevator, they get a dinosaur. Somebody suggests an app, and you think about two stores, two reviews and two codebases for pages that already work.

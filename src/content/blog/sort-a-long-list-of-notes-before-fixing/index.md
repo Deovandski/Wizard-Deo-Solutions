@@ -3,7 +3,7 @@ title: "When One Message Has Nineteen Problems: Sorting Before Fixing"
 subtitle: "Bugs, changes, proposals and homework are four different things."
 description: "You tried your app and wrote down everything at once. Have your AI agent check, sort and group the list before it fixes anything. With the prompt to do it."
 date: 2026-12-23
-topics: [ai, vibe-coding]
+topics: [prompt-engineering]
 ---
 
 You spend an evening with your new booking system and write down everything that you notice. It becomes one long message. A button doesn't work. A page needs a picture. The calendar "jumps around too much". You should really write that welcome text yourself. And could the prices be shown differently?

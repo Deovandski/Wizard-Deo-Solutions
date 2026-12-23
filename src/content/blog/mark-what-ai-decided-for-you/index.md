@@ -3,7 +3,7 @@ title: "When the Old Spec Has Gaps: Marking What AI Decided for You"
 subtitle: "An AI will fill every hole in your notes. Make it tell you where the holes were."
 description: "Give every decision in a design document a source, mark the ones an AI made, and let a small script list them so you can review those first."
 date: 2026-12-22
-topics: [ai, rules, vibe-coding]
+topics: [prompt-engineering, rules]
 ---
 
 You hand an AI assistant the notes for an old project and ask it to finish the job. A day later it works. Customers can cancel up to 24 hours before a booking, which sounds sensible, so nobody questions it. Your notes never said 24 hours. The AI needed a number, so it picked one, and now it looks exactly like something you decided.

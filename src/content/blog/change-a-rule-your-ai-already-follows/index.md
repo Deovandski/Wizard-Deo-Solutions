@@ -3,7 +3,7 @@ title: "When You Change Your Mind: Updating a Rule Your AI Already Follows"
 subtitle: "Replace the rule, find its copies, and keep the reason for both."
 description: "An AI agent keeps following last month's rule until you replace it everywhere. How to write a rule that can be changed, and how to find every copy of it."
 date: 2026-12-23
-topics: [ai, rules]
+topics: [prompt-engineering, rules]
 ---
 
 Your shop used to ship for free from $50. You told your AI agent so, and it wrote that into its rules. In November you raise the limit to $75 and tell the agent in the chat. It changes the cart.

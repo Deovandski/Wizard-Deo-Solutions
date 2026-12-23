@@ -3,7 +3,7 @@ title: "When Your Product Has Too Many Features: Sorting Them with One Question"
 subtitle: "Find the sentence that your product has to pass."
 description: "One question can sort a crowded product. How \"does a fish do anything in it?\" moved ten minigames out of a fishing game, and how to find yours."
 date: 2026-12-23
-topics: [ai, vibe-coding]
+topics: [vibe-coding]
 ---
 
 Your booking app started with a calendar. Now it also has invoices, a chat, a newsletter tool and a page with statistics. Each one was a good idea on its own day. New customers open the app and ask what it is for.

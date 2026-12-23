@@ -3,7 +3,7 @@ title: "When You Want the Numbers but Not the Private Data: Building Safe Export
 subtitle: "Write down what each export keeps and what it never keeps, and let the build check it."
 description: "Turn a private export into numbers you can publish. Keep one list of what each export keeps, and fail the build when a file holds anything else."
 date: 2026-12-22
-topics: [rules, vibe-coding, ai]
+topics: [rules, vibe-coding]
 ---
 
 You want a chart of your busiest months on the website. The shop system has an Export button, and the file it gives you has every order, with the customer's name, email and city. The chart needs two numbers for each month. The quickest way to build it is to put the whole file next to the page, and that is how private data ends up in a public repository.

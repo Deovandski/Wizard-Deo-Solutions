@@ -3,7 +3,7 @@ title: "When \"Make It Better\" Gets You the Wrong Thing: Asking AI for Options 
 subtitle: "Three options, one picture each, and a recommendation."
 description: "Ask an AI agent for a proposal with options, pictures and a recommendation before it builds. The prompt to copy, and why the recommended option often loses."
 date: 2026-12-23
-topics: [ai, vibe-coding]
+topics: [prompt-engineering]
 ---
 
 You tell an AI agent that your checkout page is confusing and that it should make it better. An hour later you have a new checkout page. It is well made, and it isn't what you had in mind.

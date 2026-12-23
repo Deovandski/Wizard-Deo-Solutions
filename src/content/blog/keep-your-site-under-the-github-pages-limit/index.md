@@ -3,7 +3,7 @@ title: "When Your Website Is Too Big to Deploy: Finding the Photos Nobody Sees"
 subtitle: "How a 1.25 GB website became 180 MB without removing a single photo from its pages."
 description: "Get an Astro website under the 1 GB GitHub Pages limit. Find the original photos your build copies by accident, remove them, and check the size on every build."
 date: 2026-12-22
-topics: [vibe-coding]
+topics: [websites]
 ---
 
 You add photos to your website for months and everything works. Then one day the deploy fails because the site is too big. That makes no sense to you, because your pages only show small copies of those photos, and they load quickly.

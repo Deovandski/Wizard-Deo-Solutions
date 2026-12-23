@@ -28,6 +28,8 @@ The pull requests of my open source game, [Sinoi the Fisherman](https://github.c
 - "**Not checked:** no native speaker has read these." ([#1042](https://github.com/Deovandski/Sinoi-the-fisherman/pull/1042), a batch of translations)
 - "The CPU never jerks the rod, so it can't tell us whether the strain is fair on a phone. That's the thing to feel for here." ([#1034](https://github.com/Deovandski/Sinoi-the-fisherman/pull/1034), a new minigame)
 
+The first one paid off within hours. I played it that evening with a real controller, and after catching a fish, [the buttons "Keep" and "Throw back" didn't answer](https://github.com/Deovandski/Sinoi-the-fisherman/issues/1056). There was a test for that card, and it passed. In the test, the card was on an empty screen. In the game, there was a finished minigame behind it, still listening to the controller.
+
 The third one is the best of them. It says what wasn't tested, why the test can't see it, and what I should pay attention to when I play. That is one line, and it tells me how to spend my time.
 
 ## Building it

@@ -156,7 +156,9 @@ Two animations of that app, a wave and the helix, moved from the app to the pane
 - **Before:** 9,600 commands, and 627 milliseconds of processor time.
 - **After:** 4 commands, and 8 milliseconds.
 
-Those four commands only keep the panel from falling asleep.
+Those four commands only keep the two panels from falling asleep.
+
+It holds on real hardware. In a log from my Framework Laptop 16, one panel showed a sliding text that it scrolled by itself, and the app sent it 2 commands a minute, 8 bytes in total. The other panel showed snow, which the app has to draw, and got 474 to 480 commands.
 
 ## What this does not do
 
@@ -173,6 +175,6 @@ Those four commands only keep the panel from falling asleep.
 
 ## Final Thoughts
 
-The fastest code in this app is the code that doesn't run. Finding it took two things that no prompt asks for by itself: reading what the hardware can do, and noticing that 34 can't be divided by 4. After that, the AI had a clear rule to build and to test.
+The fastest code in this app is the code that doesn't run. Finding it took two things: reading what the hardware can do, and noticing that 34 can't be divided by 4. Both were written down in a design proposal before any animation was built, so there was a clear rule to build and to test.
 
 If your software does work that another part of the system could do better, [Wizard Deo Solutions](https://www.wizarddeosolutions.com/) can help you find the right place for it.

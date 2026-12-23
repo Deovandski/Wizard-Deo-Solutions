@@ -117,7 +117,7 @@ The CPU column is the share of all cores together. The last column counts one mi
 
 Snow was set to 8 steps a second, and 480 a minute is exactly that. The old clock would have ticked 1,200 times. With the lid closed, there was no wake-up of the clock and nothing on the USB cable.
 
-**Say which memory you mean.** My target was less than 60 MB for the app itself with the window closed, and the log shows 52 to 53 MB. The total was 101 to 104 MB, because Windows also counts what the app can share with other programs. The requirements document only says "working set", which is the total, so an AI that reads it would check the wrong number. Write down the exact measure next to the limit.
+**Say which memory you mean.** My target was less than 60 MB for the app itself with the window closed, and the log shows 52 to 53 MB. The total was 101 to 104 MB, because Windows also counts what the app can share with other programs. The requirements document only said "working set", which is the total, so an AI that read it would have checked the wrong number. [The corrected line](https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager/pull/5) names the exact measure. Do that for every limit you write down.
 
 The goal was an app that you don't notice in the background. Today, the Task Manager shows 9.3 MB for the published version, in the tray with the laptop docked. That is a different version, and the Task Manager may count memory in another way than the log, so don't subtract one number from the other.
 

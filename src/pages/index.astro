@@ -32,9 +32,9 @@ const posts = published(await getCollection('blog'));
 const topics = TOPIC_IDS
   .map((id) => ({ href: url(`blog/topic/${id}/`), title: TOPICS[id].label, text: TOPICS[id].about, count: postCount(posts, id) }))
   .filter((t) => t.count > 0);
-/** Above the topics (Deovandski, 2026-12-23): the prompt engineering course. */
+/** Under Courses, above the topics (Deovandski, 2026-12-23): the prompt engineering course. */
 const course = { href: url('prompt-course/'), title: COURSE.title, text: COURSE.card };
-/** Under the line, below the topics (Deovandski, 2026-12-23): Tech Specs and GitHub moved here from the header menu. */
+/** Under Other, below the topics (Deovandski, 2026-12-23): Tech Specs and GitHub moved here from the header menu. */
 const moreReading = [
   { href: url('tech-specs/'), title: 'Tech Specs', text: TECH_SPECS_LINE },
   { href: REPO_URL, title: 'GitHub', text: GITHUB_LINE },
@@ -52,7 +52,7 @@ const nodes = [
   { href: '#philosophy', label: 'Our philosophy', hint: `How we work, at $${RATE}/hour` },
   ...(hasLinkedIn ? [{ href: '#linkedin', label: 'Recommendations', hint: 'From LinkedIn' }] : []),
   { href: '#ceo', label: 'CEO & Founder', hint: 'Meet Deo' },
-  { href: '#blog', label: 'Blog', hint: 'Pick a topic' },
+  { href: '#blog', label: 'Blog/Courses', hint: 'Sharing our knowledge!' },
   { href: '#games', label: 'Minigames', hint: 'Pick one and play', play: true },
   { href: '#contact', label: 'Let’s Talk', hint: 'We’ll get back ASAP!' },
 ];
@@ -102,10 +102,13 @@ const nodes = [
     </section>
 
     <section id="blog">
+      <h2>Courses</h2>
+      <LinkCards items={[course]} wide />
+      <hr />
       <h2>Blog</h2>
-      <LinkCards items={[course]} wide class="course-card" />
       <LinkCards items={topics} />
       <hr />
+      <h2>Other</h2>
       <LinkCards items={moreReading} wide />
     </section>
 
@@ -161,8 +164,7 @@ const nodes = [
   .links { display: grid; grid-template-columns: repeat(2, minmax(0, 340px)); gap: 14px; margin-top: 18px; } /* the photos' two columns, so each button sits centered under one */
   .btn { padding: 15px 26px; }
   .btn:hover { background: #fff; }
-  #blog :global(.course-card) { margin-bottom: 16px; }
-  hr { margin: 14px 0; border: 0; border-top: 1px solid #ffffff80; }
+  hr { margin: 24px 0; border: 0; border-top: 1px solid #ffffff80; }
   #address { margin: 32px 0 6px; font-size: calc(20px * var(--scale)); }
   address { font-style: normal; }
   address span { display: block; }

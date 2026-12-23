@@ -7,10 +7,12 @@ export const COURSE = {
   description: 'A free course on talking to AI, in three levels: say it clearly, work in rounds, and run a crew of agents. Built on published research and real prompts, with a quiz in every lesson and a certificate at the end.',
   /** The picture a shared link to the course shows, and the one Deovandski posts on LinkedIn: tools/course-card.html, `npm run link-preview -- course`. */
   shareCard: { src: 'prompt-engineering-course.jpg', alt: 'Free Prompt Engineering Course. Screaming at AI doesn\'t work. Here is what does.' },
-  /** The course's card in the home page's Blog part. */
+  /** The course's card in the home page's Blog/Courses part. */
   card: 'Free: short lessons, quizzes and a certificate at the end!',
-  /** On the course page, and under every lesson that shows one of his messages (a ```deo box). His idea, 2026-12-23. */
-  typedNotice: 'My brain runs faster than my mouth or my fingers, and the AI has to take that into account too. In the lessons, the boxes with a blue edge are my messages, word for word, typos included.',
+  /** Behind the (!) next to the title, on the course page and on every lesson that shows one of his messages (a ```deo box). His idea and words, 2026-12-23. */
+  typedNotice: 'Deo\'s brain runs faster than his mouth or his fingers, and the AI has to take that into account too. In the lessons, the boxes with a blue edge are his messages, word for word, typos included.',
+  /** The (!) button's name for screen readers. */
+  typedNoticeLabel: 'About Deo\'s messages',
 };
 
 /** The three levels, in order. */

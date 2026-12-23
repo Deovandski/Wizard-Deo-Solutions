@@ -5,6 +5,7 @@ import { getCollection } from 'astro:content';
 import { getImage } from 'astro:assets';
 import Base from '../../layouts/Base.astro';
 import Certificate from '../../components/reusable/Certificate.astro';
+import NoteBadge from '../../components/reusable/NoteBadge.astro';
 import { COURSE, LEVELS, LEVEL_IDS, inOrder, minutes } from '../../lib/course';
 import { COMPANY, SITE_NAME, url } from '../../lib/site';
 import cat from '../../assets/home/wizard-cat.webp';
@@ -18,7 +19,7 @@ const picture = await getImage({ src: cat, width: 480 });
 <Base title={COURSE.title} section={SITE_NAME} description={COURSE.description} image={COURSE.shareCard}>
   <div class="page prose post course" data-plan>
     <p class="crumbs"><a href={url('blog/topic/prompt-engineering/')}>Prompt Engineering</a></p>
-    <h1>{COURSE.title}</h1>
+    <NoteBadge note={COURSE.typedNotice} label={COURSE.typedNoticeLabel}><h1>{COURSE.title}</h1></NoteBadge>
     <p class="post-subtitle">Screaming at AI doesn't work. Here is what does.</p>
     <p><span translate="no">{lessons.length}</span> short lessons, about <span translate="no">{total}</span> minutes of reading in all. Each one makes one claim, shows the research and a real example, and ends with a quiz. Pass every quiz, and you get a certificate. Free, and no account.</p>
 
@@ -60,7 +61,6 @@ const picture = await getImage({ src: cat, width: 480 });
     <h2>Where the evidence comes from</h2>
     <p>The research is published work, and every lesson links to it. Some of it is a company's advice about its own product, or a study that is small or old. The lesson says so.</p>
     <p>The examples are my own messages to AI. They show a practice at work. One person's chats can't prove that it works for everybody, so they never count as research here.</p>
-    <p class="typed-notice">{COURSE.typedNotice}</p>
   </div>
 </Base>
 <script>

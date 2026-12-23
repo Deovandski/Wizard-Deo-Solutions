@@ -1,6 +1,7 @@
 <!doctype html>
 <!-- The picture shown when a link to the site is shared: LINK_PREVIEW in src/lib/site.ts, 1200 x 630. It is the home page's
-     circuit map drawn as a poster: the cat, the trades from SITE_DESCRIPTION on the chips, and the minigames' bugs.
+     circuit map drawn as a poster: the cat, the trades from SITE_DESCRIPTION and the blog on the chips, and Bug storm's bugs.
+     "Vibe code fixer!" is the highlight and the last chip is Technical Blogs (Deovandski, 2026-12-23).
      To change it, edit this page, then run `npm run link-preview` (tools/link-preview.ts), which takes the picture. -->
 <html lang="en">
   <meta charset="utf-8">
@@ -8,17 +9,16 @@
   <style>
     @font-face { font-family: 'Sansita'; font-weight: 700; src: url('../src/assets/fonts/sansita-latin-700-normal.woff2') format('woff2'); }
     * { box-sizing: border-box; margin: 0; }
-    body { position: relative; width: 1200px; height: 630px; overflow: hidden; background: #030a1c; color: #fff; font: 700 42px/1 'Sansita', sans-serif; }
+    body { position: relative; width: 1200px; height: 630px; overflow: hidden; background: #030a1c; color: #fff; font: 700 40px/1 'Sansita', sans-serif; }
     canvas, .cat { position: absolute; }
     canvas { inset: 0; width: 1200px; height: 630px; }
     .disc { position: absolute; left: 372px; top: 32px; width: 456px; height: 456px; border-radius: 50%; background: radial-gradient(circle at 42% 46%, #3b8fe0, #14458f 48%, #0a1f4d 76%); box-shadow: 0 0 0 5px #35d3ea, 0 0 34px 8px #35d3eaaa, 0 0 110px 30px #1f8fff88; }
     .cat { left: 383px; top: 12px; width: 428px; filter: drop-shadow(0 6px 14px #0009); }
-    .chip { position: absolute; display: grid; place-items: center; width: 268px; height: 84px; border-radius: 18px; background: linear-gradient(#123a86, #0a1f4d); box-shadow: 0 0 0 3px #35d3ea, 0 0 22px #35d3ea77; white-space: nowrap; }
-    .chip:nth-of-type(odd) { left: 34px; } .chip:nth-of-type(even) { right: 34px; }
-    .play { background: #35d3ea; color: #04202c; box-shadow: 0 0 0 3px #fff, 0 0 26px #35d3eacc; }
-    .plate { position: absolute; left: 50%; top: 402px; transform: translateX(-50%); padding: 14px 40px 20px; border-radius: 30px; background: linear-gradient(#0e2f70, #071a42); box-shadow: 0 0 0 5px #35d3ea, 0 0 40px 6px #35d3ea99, 0 16px 40px #000a; text-align: center; white-space: nowrap; }
-    h1 { font-size: 112px; line-height: .98; letter-spacing: -.01em; text-shadow: 0 0 26px #35d3eacc; }
-    .plate p { margin-top: 8px; color: #35d3ea; font-size: 44px; }
+    .chip { position: absolute; display: grid; place-items: center; width: 296px; height: 84px; border-radius: 18px; background: linear-gradient(#123a86, #0a1f4d); box-shadow: 0 0 0 3px #35d3ea, 0 0 22px #35d3ea77; white-space: nowrap; }
+    .chip:nth-of-type(odd) { left: 22px; } .chip:nth-of-type(even) { right: 22px; }
+    .plate { position: absolute; left: 50%; top: 402px; transform: translateX(-50%); padding: 14px 40px 20px; border-radius: 30px; background: linear-gradient(#7df0ff, #35d3ea 45%, #1fb4dc); color: #04142e; box-shadow: 0 0 0 5px #fff, 0 0 60px 14px #35d3eacc, 0 16px 40px #000a; text-align: center; white-space: nowrap; }
+    h1 { font-size: 112px; line-height: .98; letter-spacing: -.01em; }
+    .plate p { margin-top: 8px; color: #0b3478; font-size: 44px; }
   </style>
   <body>
     <canvas id="back" width="1200" height="630"></canvas>
@@ -28,7 +28,7 @@
       <div class="chip" style="top: 138px">C#</div>
       <div class="chip" style="top: 138px">PHP</div>
       <div class="chip" style="top: 250px">Architecture</div>
-      <div class="chip play" style="top: 250px">Minigames</div>
+      <div class="chip" style="top: 250px">Technical Blogs</div>
     </main>
     <div class="disc"></div>
     <img class="cat" src="../src/assets/home/wizard-cat.webp" alt="">
@@ -64,9 +64,9 @@
       }
       for (const side of [-1, 1]) for (const [chip, disc] of [[68, 150], [180, 190], [292, 262]]) {
         const at = (away) => 600 + side * away;
-        const trace = [[at(170), disc], [at(248), disc], [at(276), chip], [at(300), chip]];
+        const trace = [[at(170), disc], [at(240), disc], [at(268), chip], [at(300), chip]];
         line(back, trace, 7, '#35d3ea', 22); line(back, trace, 2.5, '#eaffff');
-        dot(back, at(262), (disc + chip) / 2, 8, '#fff', 26);
+        dot(back, at(254), (disc + chip) / 2, 8, '#fff', 26);
       }
 
       // ---- in front of him: the spell from his staff, and the bugs it is for ----

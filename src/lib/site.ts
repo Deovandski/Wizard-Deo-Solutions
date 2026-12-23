@@ -34,6 +34,8 @@ export const COMPANY = {
   legalName: 'Wizard Deo Solutions, LLC',
   address: ['Wizard Deo Solutions PMB: 17646240', '3523 45th St. S', 'Suite 100', 'Fargo, ND 58104'],
   email: 'Deovandski@wizarddeosolutions.com',
+  /** The F&O posts Deovandski wrote while he worked at Stoneridge Software. They are Stoneridge's: link, don't copy. */
+  stoneridgeBlogs: 'https://stoneridgesoftware.com/author/deovandskis/',
   linkedin: 'https://www.linkedin.com/in/deovandski',
   blog: 'https://deovandski.com/',
   /** The contact form stays on Squarespace: this opens it on the current site. When wizarddeosolutions.com moves to

@@ -19,6 +19,7 @@ Copy one into another repo as is.
 | [BugsVsWizard.astro](BugsVsWizard.astro) | A lane defense minigame: bugs march on five servers, the wizard cat throws spells, and the bugs you squash earn guardrails to put on the lanes. Five short waves; mouse, touch or keyboard. The game's code, in `bugs-vs-wizard/`, downloads only once it is on screen. New here. | Bugs vs. Wizard |
 | [CircuitMap.astro](CircuitMap.astro) | A page's parts as chips on a circuit board around a round picture, wired to it with light pulses. A chip opens its part on a card, so the page never gets long: the traces fold into one line with every chip on it, and the card slides in (from the side, or from the bottom on phones). The open part is in the address, and ×, Esc and the browser's Back close it. Without JavaScript the parts follow one after the other. New here (the wiring idea is HeroCarousel's, Deovandski/Deovandski). | The home page |
 | [CircuitSky.astro](CircuitSky.astro) | A still night sky with stars and circuit traces behind the whole page, after the logo's background. Drawn once per size. New here. | The home page, the minigames |
+| [LinkCards.astro](LinkCards.astro) | A grid of cards where the whole card is one link: a title and a line, with an optional picture or number. Columns by width, no script. New here. | The home page: the blog's topics and the minigames |
 | [HourCost.astro](HourCost.astro) | A slider for how many hours, and what they cost at a rate. New here. | Services, on the home page |
 | [SlopFixer.astro](SlopFixer.astro) | A minigame: zap the broken pieces of an AI-looking page to bring the tidy one back, before the AI helper breaks them again. Three rounds against the clock; mouse, touch or keyboard. New here. | Nowhere now (Fix the slop, until 2026-12-22) |
 
@@ -225,6 +226,6 @@ import QuoteCards from './reusable/QuoteCards.astro';
 The words, names and dates are `translate="no"`: they stay as their author wrote them. Theme with `--quote-bg`,
 `--quote-border`, `--quote-text`, `--quote-muted`, `--quote-accent` and `--quote-min` (the narrowest card, `19rem`).
 
-## BugStorm, BugsVsWizard, CircuitMap, CircuitSky, HourCost and SlopFixer
+## BugStorm, BugsVsWizard, CircuitMap, CircuitSky, HourCost, LinkCards and SlopFixer
 
 The comment at the top of each file has a usage example, every prop and slot, and its theming variables.

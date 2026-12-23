@@ -4,7 +4,7 @@
 
 The website of [Wizard Deo Solutions](https://www.wizarddeosolutions.com/), Deovandski's software company: Dynamics 365 F&O, C#, React.js, PHP and solution architecture.
 
-It is being moved here from Squarespace. The **contact form** and **invoicing** stay on Squarespace, and this site links to the form.
+It is being moved here from Squarespace. The **contact form** and **invoicing** stay on Squarespace, and this site links to the form and to the login.
 
 ## How it is built
 

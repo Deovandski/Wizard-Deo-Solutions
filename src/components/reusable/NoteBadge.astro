@@ -1,0 +1,62 @@
+---
+/**
+ * A title with a round (!) after it. The (!) opens a short note under the title: on hover with a mouse, on a press,
+ * or with Enter or Space. A press keeps it open; Esc, a press outside or a second press closes it. Without JavaScript
+ * it opens on hover and on focus. The note is always in the page, so it is translated and found by search.
+ *
+ *   <NoteBadge note="Prices are from 2026." label="About the prices"><h1>Prices</h1></NoteBadge>
+ *
+ *   note   the words
+ *   label  the button's name for screen readers, since it only shows "!"
+ *   class  an extra class
+ *   (slot) the title
+ *
+ * Theme it with --note-accent, --note-on-accent, --note-surface (keep it solid), --note-text and --note-scale.
+ */
+interface Props { note: string; label: string; class?: string }
+const { note, label, class: extra } = Astro.props;
+---
+<div class:list={['note-badge', extra]}>
+  <slot />
+  <div class="note-badge__spot">
+    <button type="button" aria-expanded="false" aria-label={label}><span aria-hidden="true" translate="no">!</span></button>
+    <div class="note-badge__pop"><p>{note}</p></div>
+  </div>
+</div>
+
+<style>
+  .note-badge { --_s: var(--note-scale, 1); position: relative; display: flex; align-items: flex-end; gap: 14px; }
+  .note-badge > :global(:first-child) { flex: 0 1 auto; min-width: 0; }
+  .note-badge__spot { flex: none; padding-bottom: calc(6px * var(--_s)); }
+  button {
+    position: relative; display: grid; place-items: center; width: calc(28px * var(--_s)); height: calc(28px * var(--_s)); padding: 0;
+    border: 0; border-radius: 50%; background: var(--note-accent, #8eb6dc); color: var(--note-on-accent, #000);
+    font: 800 calc(18px * var(--_s))/1 system-ui, sans-serif; cursor: pointer;
+  }
+  button::before { content: ''; position: absolute; inset: -8px; border-radius: 50%; } /* a finger's width around it */
+  button:hover, button[aria-expanded="true"] { box-shadow: 0 0 0 4px color-mix(in srgb, var(--note-accent, #8eb6dc) 35%, transparent); }
+  /* As wide as the title's row, so it is under the (!) wherever that lands. The gap is padding: the mouse can cross it. */
+  .note-badge__pop { position: absolute; z-index: 5; inset-inline: 0; top: 100%; padding-top: 6px; visibility: hidden; opacity: 0; transform: translateY(-6px); transition: opacity .16s, transform .16s, visibility .16s; }
+  .note-badge__pop p {
+    margin: 0; padding: 14px 20px; border: 1px solid var(--note-accent, #8eb6dc); border-radius: 12px; background: var(--note-surface, #101c29);
+    color: var(--note-text, #fff); font-size: calc(17px * var(--_s)); line-height: 1.5; box-shadow: 0 14px 34px #000a;
+  }
+  button[aria-expanded="true"] + .note-badge__pop, .note-badge:not([data-ready]) .note-badge__spot:is(:hover, :focus-within) .note-badge__pop { visibility: visible; opacity: 1; transform: none; }
+  @media (prefers-reduced-motion: reduce) { .note-badge__pop { transition: none; transform: none; } }
+</style>
+
+<script>
+  for (const root of document.querySelectorAll<HTMLElement>('.note-badge')) {
+    const spot = root.querySelector<HTMLElement>('.note-badge__spot')!, button = spot.querySelector('button')!;
+    let kept = false, over = false; // kept: opened by a press. over: the mouse is on it.
+    const show = () => button.setAttribute('aria-expanded', String(kept || over));
+    const close = () => { kept = over = false; show(); };
+    root.dataset.ready = '';
+    button.addEventListener('click', () => { if (kept) close(); else { kept = true; show(); } });
+    spot.addEventListener('pointerenter', (e) => { if (e.pointerType === 'mouse') { over = true; show(); } });
+    spot.addEventListener('pointerleave', () => { over = false; show(); });
+    spot.addEventListener('focusout', (e) => { if (e.relatedTarget && !spot.contains(e.relatedTarget as Node)) close(); });
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') close(); });
+    document.addEventListener('pointerdown', (e) => { if (!spot.contains(e.target as Node)) close(); });
+  }
+</script>

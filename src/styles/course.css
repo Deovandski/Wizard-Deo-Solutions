@@ -28,12 +28,16 @@ html[dir="rtl"] .lessons label { margin: -9px -10px 0 0; }
 /* Deovandski's own messages (```deo in a lesson): a code box, exactly as typed. Long lines wrap instead of scrolling. */
 .course pre[data-language="deo"] { border-inline-start: 4px solid var(--accent); white-space: pre-wrap; }
 .course pre[data-language="deo"] code { overflow-wrap: anywhere; }
-.typed-notice { padding: 14px 20px; border: 1px solid var(--rule); border-radius: 12px; }
-article.course .typed-notice { margin: 44px 0 0; color: var(--ink-soft); font-size: calc(16px * var(--scale)); }
+/* The (!) next to the title (NoteBadge): what those boxes are. */
+.course .note-badge { --note-accent: var(--accent); --note-on-accent: var(--night); --note-surface: #101c29; --note-text: var(--ink); --note-scale: var(--scale); max-width: 44rem; margin: 0 0 14px; }
+.course .note-badge h1 { margin: 0; }
 /* Break between words, not inside them: the tables have short words in narrow columns. */
 .course th, .course td { overflow-wrap: break-word; }
 /* On Arabic pages, a numbered list still in English has its numbers on the left: leave room on both sides (blog.css does it for bullets). */
 html[dir="rtl"] .course ol { padding-inline: 28px; }
+
+/* A lesson's card (LinkCards): a link worth a look, before the quiz. */
+.course .lesson-card { --lcards-accent: var(--accent); --lcards-on-accent: var(--night); --lcards-bg: #101c29; --lcards-font: var(--display); --lcards-scale: var(--scale); max-width: 44rem; margin: 32px 0 0; padding: 0; }
 
 .read-next { margin: 44px 0 0; padding: 4px 22px 12px; border: 1px solid var(--rule); border-radius: 12px; }
 .course .read-next h2 { margin: 14px 0 8px; font-size: calc(20px * var(--scale)); }

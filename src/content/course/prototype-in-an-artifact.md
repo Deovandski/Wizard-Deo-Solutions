@@ -4,6 +4,10 @@ description: "Ask for three versions that you can click, not three descriptions.
 level: "202"
 lesson: 1
 readNext: [offer-three-options-with-pictures]
+card:
+  href: "https://claude.ai/u/deovandski"
+  title: "Browse my artifacts"
+  text: "My Claude profile has the three landing pages from this lesson, both minigames, and more prototypes to click through."
 quiz:
   - q: "How should three prototype versions differ?"
     right: "In the idea"

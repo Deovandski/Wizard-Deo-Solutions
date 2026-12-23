@@ -3,7 +3,7 @@ title: "When Excel Is the Real Source: Building Web Pages from a Workbook"
 subtitle: "Stop copying cells into a website. Let the build read the file."
 description: "Build a web page straight from an Excel workbook with a short Python script, so a price changed in the file is the price on the website."
 date: 2026-12-22
-topics: [vibe-coding]
+topics: [websites]
 ---
 
 Somebody on your team keeps the price list in Excel. They know that file well, and it is always right. The website has the same prices, typed in by hand, and it is right on most days. When a customer points at the wrong price, nobody can say which copy was missed.

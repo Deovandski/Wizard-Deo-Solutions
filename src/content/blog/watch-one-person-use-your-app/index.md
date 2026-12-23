@@ -3,7 +3,7 @@ title: "When You Know Your App Too Well: Watching One Person Use It"
 subtitle: "What they do, what they say, and what you make of it."
 description: "One person trying your app for ten minutes finds what your tests can't. What to ask, what to write down, and how to turn it into work for an AI agent."
 date: 2026-12-23
-topics: [ai, vibe-coding]
+topics: [testing]
 ---
 
 Your app has been tested. You have pressed every button a hundred times, and your AI agent has written 200 checks that all pass. Then a friend tries it. They look at the first screen for ten seconds, press the logo, and ask whether it's broken.

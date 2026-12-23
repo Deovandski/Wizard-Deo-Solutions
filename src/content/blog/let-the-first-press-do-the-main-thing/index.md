@@ -3,7 +3,7 @@ title: "When the First Press Lands on Cancel: Four Questions for Every Screen"
 subtitle: "What did they come for, how do they leave, what else is here, what is this?"
 description: "Four questions that make any screen easier to use, with a script that counts how many key presses it takes to reach the button people came for. For any website."
 date: 2026-12-23
-topics: [ai, vibe-coding]
+topics: [vibe-coding]
 ---
 
 Somebody in accounting pays forty invoices a day in your system. They don't use the mouse, because the keyboard is faster. On each invoice, they press Tab seven times to reach the button that says "Pay". The fourth stop is "Cancel", and twice a week they press Enter too early.

@@ -3,7 +3,7 @@ title: "When You Can't Test Without the Hardware: Building a Fake Device in C#"
 subtitle: "Put a small interface between your code and the cable, and pull the plug in a test."
 description: "Test C# code that talks to a serial device without owning the device. Use an interface, a fake port and a fake clock to rehearse unplugged cables."
 date: 2026-12-22
-topics: [vibe-coding, ai]
+topics: [testing]
 ---
 
 Your app reads the weight from a shipping scale. It works on your desk. In the warehouse somebody pulls the cable, another program grabs the port, or the scale prints an error, and the app shows the last weight as if it were the current one. You can't rehearse any of that, because the only scale is in the warehouse.

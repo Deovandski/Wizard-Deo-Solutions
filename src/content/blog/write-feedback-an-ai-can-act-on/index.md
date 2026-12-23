@@ -3,7 +3,7 @@ title: "When \"It Feels Off\" Is All You Have: Writing Feedback an AI Can Act On
 subtitle: "One line per problem, what you saw, and a number when you have one."
 description: "Turn a few minutes of trying your app into notes an AI agent can build from: one line per item, what you saw, a number, and a verdict. With real examples."
 date: 2026-12-23
-topics: [ai, vibe-coding]
+topics: [prompt-engineering]
 ---
 
 Your AI agent finishes a new booking form, and you try it on your phone. Something is off. You write "the form feels slow and a bit confusing, can you improve it?" and the agent rewrites half of the page.

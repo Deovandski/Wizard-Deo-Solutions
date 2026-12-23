@@ -3,7 +3,7 @@ title: "When the Pictures Come Last: Letting Final Art Replace the Placeholder"
 subtitle: "Two folders with the same names, and nobody has to touch the code."
 description: "Build with placeholder pictures today, and let your designer's files take over the moment they arrive. Two folders, one function and a check, in Python."
 date: 2026-12-23
-topics: [ai, vibe-coding]
+topics: [vibe-coding]
 ---
 
 Your new online shop is ready, except for the pictures. The photographer comes next month. Until then, there are gray boxes with "photo here", and somebody has written `placeholder_final2.png` in eleven places in the code.

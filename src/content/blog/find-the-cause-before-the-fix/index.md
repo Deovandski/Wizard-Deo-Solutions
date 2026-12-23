@@ -3,7 +3,7 @@ title: "When Your AI Fixes the Wrong Thing Quickly: Finding the Cause First"
 subtitle: "A guess, a measurement, and a list of what it isn't."
 description: "Stop an AI agent from fixing its first guess. Ask for a measurement, the cause, what it isn't, and a before and after. With a small Python timer to copy."
 date: 2026-12-23
-topics: [ai, vibe-coding]
+topics: [prompt-engineering]
 ---
 
 Your order page freezes for a moment, once in a while. You ask an AI agent to fix it. It reads the code, says that there is too much on the page, and removes half of the pictures. The page looks worse, and it still freezes.

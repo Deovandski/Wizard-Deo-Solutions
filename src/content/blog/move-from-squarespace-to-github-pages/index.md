@@ -3,7 +3,7 @@ title: "When Every Site Feels the Same: Moving Our Public Site from Squarespace 
 subtitle: "Keep the back office, own the front door."
 description: "How we moved a company website from Squarespace to GitHub Pages, kept invoices and payments on Squarespace, and fixed the three things that broke on the way."
 date: 2026-12-23
-topics: [vibe-coding]
+topics: [websites]
 ---
 
 You open your company's website next to three others in your industry. A big headline, a picture on the right, a list that folds open, a contact form. Swap the logos, and nobody would notice. Your website isn't bad. It's just forgettable.

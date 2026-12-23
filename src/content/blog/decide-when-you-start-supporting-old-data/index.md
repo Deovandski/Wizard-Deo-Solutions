@@ -3,7 +3,7 @@ title: "When Test Data Outlives the Test: Deciding When to Support Old Versions"
 subtitle: "Until that day, start fresh and say so. After it, never again."
 description: "Supporting every old file from day one is slow, and never supporting them loses customers. Pick the day, write it down, and handle five cases. Python included."
 date: 2026-12-23
-topics: [ai, vibe-coding]
+topics: [vibe-coding]
 ---
 
 You are building an app for your five best customers to try. In week two, the address becomes three fields instead of one. The customers already have data, so somebody writes code that turns the old kind into the new kind. In week three, it changes again.

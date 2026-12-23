@@ -3,7 +3,7 @@ title: "When Five Seconds Isn't Enough: Accessibility Settings in One Place"
 subtitle: "One small file for all of the waiting times, and a check that nothing goes around it."
 description: "Let people ask for more time, without touching every screen. One file with all the waiting times, one function that reads it, and a check for the build."
 date: 2026-12-23
-topics: [ai, vibe-coding]
+topics: [vibe-coding]
 ---
 
 A message appears at the bottom of your page: "Your order was changed. Undo?" After five seconds, it's gone.

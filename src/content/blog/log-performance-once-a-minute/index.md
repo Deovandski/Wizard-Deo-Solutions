@@ -3,7 +3,7 @@ title: "When \"It Feels Slow\" Isn't a Bug Report: Building a Log with One Line 
 subtitle: "Give your AI numbers from the real computer, not a feeling."
 description: "One CSV line a minute shows what your app costs and what it was doing. Working C# to write the log, and Python to check it against a budget."
 date: 2026-12-23
-topics: [ai, vibe-coding]
+topics: [vibe-coding]
 ---
 
 You leave your new app running for an afternoon, and the laptop gets warm. You tell your AI assistant that the app feels heavy. It reads the code, finds five things that could be the reason, and changes all of them.

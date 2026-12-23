@@ -3,7 +3,7 @@ title: "When Progress Is Hard to Show: Building a History Page from Git"
 subtitle: "Let the project count its own work, and keep the numbers of finished versions as they were."
 description: "Turn your Git history into a public page with the dates, changes and size of each version, using two short scripts and one file you write yourself."
 date: 2026-12-22
-topics: [vibe-coding]
+topics: [websites]
 ---
 
 Your client asks what happened in the last three months. You know that it was a lot. You open the list of changes, and it says "fix", "fix again" and "update packages". The work is all there, and none of it is visible.

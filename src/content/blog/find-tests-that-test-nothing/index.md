@@ -3,7 +3,7 @@ title: "When All Tests Pass and the App Is Broken: Finding Tests That Test Nothi
 subtitle: "Break your code on purpose, and see who notices."
 description: "Green tests can hide a broken app. A short Python script breaks your code one line at a time and lists every change that your tests don't notice."
 date: 2026-12-23
-topics: [ai, vibe-coding]
+topics: [testing]
 ---
 
 Your AI agent wrote the shopping cart and 40 tests for it. All of them pass, after every change, for weeks. Then a customer writes that the discount code does nothing.

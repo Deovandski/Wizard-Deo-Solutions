@@ -3,7 +3,7 @@ title: "When the AI Did What You Said and Not What You Meant: Correcting It in O
 subtitle: "Point at an exact version, quote the words, and name what must stay."
 description: "How to correct an AI agent that misread you: name the exact version, quote the sentence, and say what must stay. With a rule that catches misreadings early."
 date: 2026-12-23
-topics: [ai, vibe-coding]
+topics: [prompt-engineering]
 ---
 
 You ask an AI agent to use last month's price list on the website. It does the work and says that it's done. The prices are wrong. You write "still wrong, use the old ones", and it changes them to different wrong prices.

@@ -3,7 +3,7 @@ title: "When a Bug Takes Three Weeks to Reach: Preparing the Moments You Need to
 subtitle: "Build the situation in code, and be there in one click."
 description: "Some screens only appear after weeks of use. Build those moments in code, check them on every change, and open them with one click. Python example included."
 date: 2026-12-23
-topics: [ai, vibe-coding]
+topics: [testing]
 ---
 
 Your subscription service sends an email three days before a renewal, and it stops the account after three failed payments. Does the page for a stopped account look right? To see it, you would have to sign up, and then wait for a month with a card that doesn't work.

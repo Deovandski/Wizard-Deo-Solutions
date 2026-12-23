@@ -3,7 +3,7 @@ title: "When AI Assistants Can't Read Your Website: Building Markdown Copies and
 subtitle: "What stops ChatGPT and Claude from reading a page, and how to give them a clean copy."
 description: "What stops ChatGPT and Claude from reading a page, and how to publish a clean Markdown copy of every page along with an llms.txt file."
 date: 2026-12-22
-topics: [ai, agensi]
+topics: [ai, websites, agensi]
 ---
 
 You ask an AI assistant about your own business. It says it cannot open your website, or it describes services you stopped offering two years ago. Your customers are asking the same question and getting the same answer.

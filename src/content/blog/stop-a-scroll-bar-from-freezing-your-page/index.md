@@ -3,7 +3,7 @@ title: "When a Scroll Bar Freezes Your Page: Finding a Layout That Chases Itself
 subtitle: "Two parts that answer each other, sixty times a second."
 description: "A layout that reacts to its own size can flicker or freeze: the scroll bar appears, the text shrinks, the bar goes. A page to try it on, and three ways out."
 date: 2026-12-23
-topics: [vibe-coding]
+topics: [websites]
 ---
 
 A customer sends you a video. The list on your page is shaking. It gets wider, then narrower, then wider again, as fast as the screen can draw it. On your computer it's perfectly still.

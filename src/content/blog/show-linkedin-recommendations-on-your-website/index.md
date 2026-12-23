@@ -3,7 +3,7 @@ title: "When Your Best Reviews Are Stuck on LinkedIn: Showing Them on Your Site"
 subtitle: "Use the export that LinkedIn gives you, pick by hand, and keep the private parts private."
 description: "Bring your LinkedIn recommendations to your own website with a short Python script that opens one file of the export and publishes only your picks."
 date: 2026-12-22
-topics: [vibe-coding, rules]
+topics: [websites, rules]
 ---
 
 People you worked with have written kind, specific things about you on LinkedIn. A visitor to your website will never see them, because they are at the bottom of a profile on another website, behind a sign-in. You could copy and paste them. Then you get a new one, and somebody has to remember to do it again.

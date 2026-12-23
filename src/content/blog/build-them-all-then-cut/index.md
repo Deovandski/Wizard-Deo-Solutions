@@ -3,7 +3,7 @@ title: "When You Can't Decide Between Ideas: Building Them All, Then Cutting"
 subtitle: "Cheap prototypes, one test page, and a reason for every cut."
 description: "When building costs hours instead of weeks, try every idea and cut the ones that don't work. How 24 minigame ideas became 12, and how to do it safely."
 date: 2026-12-23
-topics: [ai, vibe-coding]
+topics: [vibe-coding]
 ---
 
 You have six ideas for how customers could pick a delivery time. You meet, you discuss them, and you pick two. They are the two that were described best. The other four go into a document, and nobody opens it again.

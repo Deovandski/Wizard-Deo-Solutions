@@ -3,7 +3,7 @@ title: "When the Clever Optimization Makes It Slower: Closing an Experiment with
 subtitle: "Measure the noise, keep the result, and delete the branch."
 description: "How to test a performance idea fairly, tell a real gain from noise, and record a failed attempt so nobody, person or AI, spends another day on it."
 date: 2026-12-23
-topics: [ai, vibe-coding]
+topics: [vibe-coding]
 ---
 
 Your AI agent has an idea for making your shop faster: it should remember prices that it has already worked out, instead of calculating them again. It sounds obvious. The agent builds it, the tests pass, and it reports that performance is improved.

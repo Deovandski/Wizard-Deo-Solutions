@@ -3,7 +3,7 @@ title: "When the Same Button Exists in Five Websites: Building Parts You Can Cop
 subtitle: "Make each part stand on its own, and find out which copies have fallen behind."
 description: "How to build website parts that survive being copied between projects, with an Astro example and a script that shows which copies are out of date."
 date: 2026-12-22
-topics: [vibe-coding, rules]
+topics: [websites, rules]
 ---
 
 You ask an AI agent for a photo viewer in your new website. It builds a good one. You already had a good one, in the website from last spring, with the fix for the iPhone that took an evening to find. Now you have two photo viewers, and only one of them has the fix.

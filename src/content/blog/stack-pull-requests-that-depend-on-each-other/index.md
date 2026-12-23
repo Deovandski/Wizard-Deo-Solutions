@@ -3,7 +3,7 @@ title: "When One Change Needs Another That Isn't Merged Yet: Stacking Pull Reque
 subtitle: "Small reviews in a fixed order, and the two ways it goes wrong."
 description: "Let an AI agent keep building on changes you haven't reviewed: stack the pull requests, say which goes first, and avoid the two mistakes that lose work."
 date: 2026-12-23
-topics: [ai, vibe-coding]
+topics: [vibe-coding]
 ---
 
 Your AI agent finishes a price list for your website in the morning. You are busy until the evening. The checkout page needs that price list, so the agent has a choice: wait for you, or put both into one large change.

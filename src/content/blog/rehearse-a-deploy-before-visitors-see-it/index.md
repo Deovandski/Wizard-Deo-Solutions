@@ -3,7 +3,7 @@ title: "When Your Website Shows Yesterday's Version: Building a Deploy Rehearsal
 subtitle: "Prove that returning visitors get the new version, before they tell you that they don't."
 description: "Browsers and offline workers can keep serving old files after a deploy. A short script rehearses a deploy in a real browser and tells you."
 date: 2026-12-22
-topics: [vibe-coding, rules]
+topics: [testing, websites, rules]
 ---
 
 You fixed the price, deployed the site and checked it yourself. An hour later a customer sends a screenshot with the old price. You ask them to refresh. It works for them, and you have learned nothing about the next hundred visitors.

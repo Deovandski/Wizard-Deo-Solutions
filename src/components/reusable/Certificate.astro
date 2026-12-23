@@ -1,0 +1,148 @@
+---
+/**
+ * Certificate: a certificate of completion as a picture. Type a name, watch it appear, save it as a PNG. Drawn in the
+ * browser on a canvas: the name isn't saved or sent anywhere. New here (nothing like it in the other repos).
+ *
+ *   <Certificate done="A Course" detail="15 lessons and 15 quizzes" issuer="A Company" site="example.com" image={cat.src} date="2026-12-23" />
+ *
+ * Props:
+ *   done      (required) what was finished: the big line under the name.
+ *   detail    a smaller line under it.
+ *   issuer    (required) who gives it. site: their address, under it.
+ *   image     address of a square picture for the top, downloaded only when the certificate is on screen.
+ *   date      YYYY-MM-DD, written in the page's language. A script can set `data-date` later.
+ *   fileName  the picture's name (default "certificate.png").
+ *   text      replace any of its words: title, given, finished, label, hint, save.
+ *   class     extra class.
+ *
+ * It draws itself the first time it is on screen, so it can wait inside something hidden. Every word is in the page, so
+ * translations reach it; the canvas has the same words for screen readers. Several per page work.
+ * Theming: --cert-bg (#030a1c), --cert-accent (#35d3ea), --cert-on-accent (#04202c), --cert-text (#fff), --cert-muted
+ * (#b9c4ce), --cert-line (#2b3742), --cert-title-font and --cert-font (inherit).
+ */
+interface Props {
+  done: string; detail?: string; issuer: string; site?: string; image?: string; date?: string; fileName?: string;
+  text?: Partial<typeof words>; class?: string;
+}
+const words = {
+  title: 'Certificate of Completion',
+  given: 'This certificate goes to',
+  finished: 'who finished the',
+  label: 'Your name',
+  hint: 'It goes on the picture and nowhere else: not saved, not sent.',
+  save: 'Save the picture',
+};
+const { done, detail = '', issuer, site = '', image, date, fileName = 'certificate.png', text = {}, class: className } = Astro.props;
+const w = { ...words, ...text };
+---
+<div class:list={['certificate', className]} data-image={image} data-date={date} data-file={fileName}>
+  <div hidden>
+    <span data-w="title">{w.title}</span><span data-w="given">{w.given}</span><span data-w="finished">{w.finished}</span>
+    <span data-w="done">{done}</span><span data-w="detail">{detail}</span>
+    <span data-w="issuer" translate="no">{issuer}</span><span data-w="site" translate="no">{site}</span>
+  </div>
+  <label class="certificate__name"><b>{w.label}</b> <input type="text" maxlength="60" autocomplete="name" spellcheck="false" /> <small>{w.hint}</small></label>
+  <canvas width="1600" height="1130" role="img" data-no-zoom></canvas>
+  <button type="button" disabled>{w.save}</button>
+</div>
+
+<style>
+  .certificate { display: grid; gap: 16px; justify-items: start; }
+  .certificate__name { display: grid; gap: 4px; width: 100%; max-width: 26rem; }
+  input { box-sizing: border-box; width: 100%; min-height: 46px; padding: 8px 14px; border: 1px solid var(--cert-line, #2b3742); border-radius: 10px; background: var(--cert-bg, #030a1c); color: var(--cert-text, #fff); font: inherit; }
+  small { color: var(--cert-muted, #b9c4ce); }
+  canvas { display: block; width: 100%; height: auto; border-radius: 12px; }
+  button { min-height: 44px; padding: 10px 24px; border: 0; border-radius: 999px; background: var(--cert-accent, #35d3ea); color: var(--cert-on-accent, #04202c); font: inherit; font-weight: 700; cursor: pointer; }
+  button:disabled { opacity: .5; cursor: default; }
+  :is(button, input):focus-visible { outline: 3px solid var(--cert-accent, #35d3ea); outline-offset: 3px; }
+</style>
+
+<script>
+  document.querySelectorAll<HTMLElement>('.certificate').forEach((root) => {
+    const canvas = root.querySelector('canvas')!, c = canvas.getContext('2d'), input = root.querySelector('input')!, save = root.querySelector('button')!;
+    if (!c) return;
+    const W = canvas.width, H = canvas.height;
+    const word = (k: string) => root.querySelector(`[data-w="${k}"]`)?.textContent?.trim() ?? '';
+    let picture: HTMLImageElement | undefined;
+
+    function draw(): void {
+      if (!c) return;
+      const css = getComputedStyle(root), v = (name: string, fallback: string) => css.getPropertyValue(name).trim() || fallback;
+      const accent = v('--cert-accent', '#35d3ea'), ink = v('--cert-text', '#fff'), muted = v('--cert-muted', '#b9c4ce');
+      const font = v('--cert-font', css.fontFamily), titleFont = v('--cert-title-font', font);
+      c.fillStyle = v('--cert-bg', '#030a1c');
+      c.fillRect(0, 0, W, H);
+
+      // Circuit traces run in from both sides, mirrored, and end in a dot.
+      c.strokeStyle = c.fillStyle = accent;
+      c.globalAlpha = 0.4;
+      c.lineWidth = 3;
+      for (const [y, x, up] of [[170, 210, 60], [250, 150, 20], [330, 190, -20], [800, 190, 20], [880, 150, -20], [960, 230, -60]]) {
+        for (const at of [(n: number) => n, (n: number) => W - n]) {
+          c.beginPath();
+          c.moveTo(at(40), y); c.lineTo(at(x - 60), y); c.lineTo(at(x), y + up); c.lineTo(at(x + 70), y + up);
+          c.stroke();
+          c.beginPath(); c.arc(at(x + 78), y + up, 8, 0, Math.PI * 2); c.fill();
+        }
+      }
+      c.globalAlpha = 1;
+      c.lineWidth = 6;
+      c.strokeRect(40, 40, W - 80, H - 80);
+
+      c.textAlign = 'center';
+      c.direction = css.direction === 'rtl' ? 'rtl' : 'ltr';
+      /** One centred line, made smaller when it's wider than the space between the traces. */
+      const line = (text: string, y: number, size: number, color: string, family = font, weight = 400) => {
+        if (!text) return;
+        const room = W - 440;
+        c.font = `${weight} ${size}px ${family}`;
+        const wide = c.measureText(text).width;
+        if (wide > room) c.font = `${weight} ${Math.floor((size * room) / wide)}px ${family}`;
+        c.fillStyle = color;
+        c.fillText(text, W / 2, y);
+      };
+      if (picture) c.drawImage(picture, W / 2 - 120, 70, 240, 240);
+      const name = input.value.trim(), [y, m, d] = (root.dataset.date ?? '').split('-').map(Number);
+      const day = y && m && d ? new Intl.DateTimeFormat(document.documentElement.lang || 'en', { dateStyle: 'long' }).format(new Date(y, m - 1, d)) : '';
+      line(word('title'), 405, 84, accent, titleFont, 700);
+      line(word('given'), 485, 34, muted);
+      line(name || '…', 590, 80, ink, titleFont, 700);
+      c.strokeStyle = accent; c.lineWidth = 2;
+      c.beginPath(); c.moveTo(W / 2 - 420, 625); c.lineTo(W / 2 + 420, 625); c.stroke();
+      line(word('finished'), 690, 34, muted);
+      line(word('done'), 770, 60, ink, titleFont, 700);
+      line(word('detail'), 828, 32, muted);
+      line(day, 905, 34, ink);
+      line(word('issuer'), 985, 38, accent, titleFont, 700);
+      line(word('site'), 1030, 28, muted);
+      canvas.setAttribute('aria-label', [word('title'), word('given'), name, word('finished'), word('done'), word('detail'), day, word('issuer')].filter(Boolean).join(' · '));
+      save.disabled = !name;
+    }
+
+    input.addEventListener('input', draw);
+    save.addEventListener('click', () => canvas.toBlob((blob) => {
+      if (!blob) return;
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = root.dataset.file || 'certificate.png';
+      a.click();
+      setTimeout(() => URL.revokeObjectURL(a.href), 10_000);
+    }, 'image/png'));
+
+    new IntersectionObserver(async ([entry], seen) => {
+      if (!entry.isIntersecting) return;
+      seen.disconnect();
+      draw();
+      // The fonts and the picture arrive a moment later: draw once more with them.
+      const css = getComputedStyle(root), family = css.getPropertyValue('--cert-title-font').trim() || css.fontFamily;
+      const fonts = document.fonts.load(`700 40px ${family}`).catch(() => []);
+      if (root.dataset.image) {
+        const img = document.createElement('img');
+        img.src = root.dataset.image;
+        await img.decode().then(() => { picture = img; }, () => { /* no picture: the certificate works without it */ });
+      }
+      await fonts;
+      draw();
+    }).observe(root);
+  });
+</script>

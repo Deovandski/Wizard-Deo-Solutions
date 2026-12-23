@@ -4,33 +4,50 @@ description: "If a rule can't have exceptions, writing IMPORTANT in front of it 
 level: "303"
 lesson: 2
 readNext: [back-your-ai-rules-with-build-checks]
+quiz:
+  - q: "A written rule keeps being ignored. What helps the most?"
+    right: "A script that stops the work when the rule is broken"
+    wrong:
+      - "IMPORTANT in front of it"
+      - "The same rule in three places"
+    why: "The agent can't forget a check that it doesn't run itself."
+  - q: "What do you do with a brand new check?"
+    right: "Break the rule on purpose, and see it fail"
+    wrong:
+      - "Trust it when it passes"
+      - "Wait until somebody breaks the rule"
+    why: "A check that has never failed may not be checking anything."
+  - q: "Which of these can't become a script?"
+    right: "\"Write clearly\""
+    wrong:
+      - "\"No picture carries a location\""
+      - "\"Every text uses a size from the list\""
+    why: "There is no script for good taste. A person has to look."
 ---
 
-The rule was ignored once, so you wrote IMPORTANT in front of it. It was ignored again, so now it says CRITICAL, in capitals, twice. This is screaming at AI, only in a file.
+The rule was ignored, so you wrote IMPORTANT in front of it. It was ignored again, so now it says CRITICAL, twice. That's screaming at AI, only in a file.
 
 ## What the research says
 
-[Claude Code's guide](https://code.claude.com/docs/en/best-practices.md) is clear about it, and it comes from the people who make the tool. If Claude keeps ignoring a line, "adding IMPORTANT probably won't fix it". Either the file is too long, or the rule belongs in a hook.
+The people who make the tool are clear about it. If Claude keeps ignoring a line, says [Claude Code's guide](https://code.claude.com/docs/en/best-practices.md), "adding IMPORTANT probably won't fix it". Shorten the file, or use a hook.
 
-A hook is a small script that the tool runs by itself at a fixed moment, for example before it saves a file. The agent can't forget it, because the agent isn't the one who runs it. The guide puts it like this: no matter how strongly you word a rule, following it "is still Claude's call".
+A hook is a small script that the tool runs by itself, for example before it saves a file. The agent can't forget it, because the agent doesn't run it. However strongly you word a rule, following it "is still Claude's call".
 
 ## Real examples
 
-Phones write the place where a photo was taken into the photo. I don't want that on my websites. That is a rule in this website's [rules file](https://github.com/Deovandski/Wizard-Deo-Solutions/blob/main/CLAUDE.md), and it isn't in capitals. It doesn't need to be. A script looks at every picture, and the website isn't published while one of them still carries a location.
+**Photos without a location.** Phones write the place into every photo, and I don't want that on my websites. The rule in this website's [rules file](https://github.com/Deovandski/Wizard-Deo-Solutions/blob/main/CLAUDE.md) isn't in capitals. A script looks at every picture, and nothing is published while one carries a location. The rule explains why. The script makes sure.
 
-The rule explains why. The script makes sure. If an agent forgets, it gets an error with the name of the file, and it can fix that without me.
-
-Another one started with a small annoyance. A new text on my personal website was bigger than the same kind of text on other pages. I asked for more than the fix:
+**One size for the same kind of text.** On my personal website, a new text was too big. I asked for more than the fix:
 
 ```deo
 Fix that, and also do a scan for other text that is also not matching the format, and put up a rule to prevent that from happening again
 ```
 
-The scan found four other tabs with the same mistake. [The rule came with a script](https://github.com/Deovandski/Deovandski/pull/614) that stops the build when one of these texts gets another size.
+The scan found four more. [The rule came with a script](https://github.com/Deovandski/Deovandski/pull/614) that stops the build when it happens again.
 
 ## How to do it
 
-Go through your rules, and ask what happens if one is broken on a bad day:
+What happens if the rule is broken on a bad day?
 
 | If it breaks | Then |
 |---|---|
@@ -38,7 +55,7 @@ Go through your rules, and ask what happens if one is broken on a bad day:
 | Costs you an hour | Add a test or a build check |
 | Can't be undone, or gets private data out | Block it: a hook, or no permission at all |
 
-Agents are good at writing these checks. You can ask for one like this:
+The agent can write the check for you:
 
 ```text
 Rule: no picture in this project may carry a location.
@@ -50,8 +67,8 @@ Don't skip the last line. A check that has never failed may not be checking anyt
 
 ## Where it stops
 
-You can't write a script for good taste. "Write clearly" stays a written rule, and a person has to look.
+There is no script for good taste. "Write clearly" stays a written rule, and a person has to look.
 
 ## Try it
 
-Search your rules for words in capitals. Pick the one that has been broken before, and turn it into a check.
+Search your rules for words in capitals. Pick one that has been broken before, and turn it into a check.

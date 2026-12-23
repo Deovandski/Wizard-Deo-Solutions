@@ -36,6 +36,14 @@ const course = defineCollection({
     lesson: z.number().int().positive(),
     /** Blog posts to read next, by folder name. A name that doesn't exist stops the build. */
     readNext: z.array(reference('blog')).default([]),
+    /** The quiz under the lesson: three questions, answered by the lesson's own text. The build mixes the answers (quizOf in src/lib/course.ts). */
+    quiz: z.array(z.strictObject({
+      q: z.string(),
+      right: z.string(),
+      wrong: z.array(z.string()).min(2).max(3),
+      /** Shown under a right answer. */
+      why: z.string(),
+    })).length(3),
   }),
 });
 

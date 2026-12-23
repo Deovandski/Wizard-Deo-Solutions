@@ -1,36 +1,68 @@
 ---
+// The course's plan: every lesson with a checkbox, its reading time and whether its quiz is passed, and the certificate
+// once all quizzes are (Deovandski, 2026-12-23). src/scripts/course.ts fills it in from what this browser remembers.
 import { getCollection } from 'astro:content';
+import { getImage } from 'astro:assets';
 import Base from '../../layouts/Base.astro';
-import { COURSE, LEVELS, LEVEL_IDS, inOrder } from '../../lib/course';
-import { SITE_NAME, url } from '../../lib/site';
+import Certificate from '../../components/reusable/Certificate.astro';
+import { COURSE, LEVELS, LEVEL_IDS, inOrder, minutes } from '../../lib/course';
+import { COMPANY, SITE_NAME, url } from '../../lib/site';
+import cat from '../../assets/home/wizard-cat.webp';
 import '../../styles/blog.css';
 import '../../styles/course.css';
 
 const lessons = inOrder(await getCollection('course'));
+const total = lessons.reduce((sum, l) => sum + minutes(l), 0);
+const picture = await getImage({ src: cat, width: 480 });
 ---
-<Base title={COURSE.title} section={SITE_NAME} description={COURSE.description}>
-  <div class="page prose post course">
+<Base title={COURSE.title} section={SITE_NAME} description={COURSE.description} image={COURSE.shareCard}>
+  <div class="page prose post course" data-plan>
     <p class="crumbs"><a href={url('blog/topic/prompt-engineering/')}>Prompt Engineering</a></p>
     <h1>{COURSE.title}</h1>
     <p class="post-subtitle">Screaming at AI doesn't work. Here is what does.</p>
-    <p>Each lesson makes one claim and takes about five minutes. You get the research behind it, a real example and one exercise. Start at 101, or jump to the level that fits you.</p>
-    <p class="typed-notice">{COURSE.typedNotice}</p>
+    <p><span translate="no">{lessons.length}</span> short lessons, about <span translate="no">{total}</span> minutes of reading in all. Each one makes one claim, shows the research and a real example, and ends with a quiz. Pass every quiz, and you get a certificate. Free, and no account.</p>
+
+    <div class="course-progress" data-llms-skip>
+      <p id="course-count"><b data-count translate="no">0</b> of <span translate="no">{lessons.length}</span> quizzes passed</p>
+      <progress max={lessons.length} value="0" aria-labelledby="course-count"></progress>
+      <a class="btn" data-go href={url(`prompt-course/${lessons[0].id}/`)}><span data-say="start">Start the course</span><span data-say="next" hidden>Next lesson</span><span data-say="done" hidden>Get your certificate</span></a>
+    </div>
+
     {LEVEL_IDS.map((level) => (
       <section aria-labelledby={`level-${level}`}>
         <h2 id={`level-${level}`}><span class="level-n" translate="no">{level}</span> <span>{LEVELS[level].name}</span></h2>
         <p>{LEVELS[level].about}</p>
-        <ol class="lessons">
+        <ul class="lessons">
           {lessons.filter((l) => l.data.level === level).map((l) => (
-            <li>
-              <a href={url(`prompt-course/${l.id}/`)}>{l.data.title}</a>
-              <span>{l.data.description}</span>
+            <li data-lesson={l.id}>
+              <label><input type="checkbox" disabled autocomplete="off" aria-labelledby={`course-done t-${l.id}`} /></label>
+              <div>
+                <a id={`t-${l.id}`} href={url(`prompt-course/${l.id}/`)}>{l.data.title}</a>
+                <p>{l.data.description}</p>
+                <p class="lesson-facts"><span><span translate="no">{minutes(l)}</span> min read</span> <b data-passed hidden>Quiz passed</b></p>
+              </div>
             </li>
           ))}
-        </ol>
+        </ul>
       </section>
     ))}
+    <p class="lesson-hint" data-llms-skip>Passing a quiz ticks the lesson off. You can tick it by hand, too. Your progress stays in this browser.</p>
+    <span id="course-done" hidden>Done:</span>
+
+    <h2 id="certificate">Your certificate</h2>
+    <p data-locked>Pass all <span translate="no">{lessons.length}</span> quizzes, and it appears here. You can try a quiz as often as you like.</p>
+    <div data-certificate hidden>
+      <p>You did it! Type your name, and save the picture.</p>
+      <Certificate done={COURSE.title} detail={`${lessons.length} lessons and ${lessons.length} quizzes`} issuer={COMPANY.legalName} site={`${new URL(Astro.site!).hostname}/prompt-course`} image={picture.src} fileName="prompt-engineering-course-certificate.png" />
+      <p class="lesson-hint">It says that you finished this course. It isn't an accredited certification, and nobody checked who took the quizzes.</p>
+    </div>
+
     <h2>Where the evidence comes from</h2>
     <p>The research is published work, and every lesson links to it. Some of it is a company's advice about its own product, or a study that is small or old. The lesson says so.</p>
-    <p>The examples are my own messages to AI, typos and swearing included. They show a practice at work. One person's chats can't prove that it works for everybody, so the examples never count as research here.</p>
+    <p>The examples are my own messages to AI. They show a practice at work. One person's chats can't prove that it works for everybody, so they never count as research here.</p>
+    <p class="typed-notice">{COURSE.typedNotice}</p>
   </div>
 </Base>
+<script>
+  import '../../scripts/course.ts';
+</script>

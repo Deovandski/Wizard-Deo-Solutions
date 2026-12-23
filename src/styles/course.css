@@ -2,10 +2,26 @@
 .level-n { display: inline-block; padding: 1px 12px; border-radius: 999px; background: var(--accent); color: var(--night); font-size: .8em; font-weight: 700; }
 .course section { padding: 0; }
 .course h2 .level-n { margin-inline-end: 6px; }
-.lessons { margin: 16px 0 0; padding-inline-start: 1.6em; }
-.lessons li { margin: 0 0 16px; padding-inline-start: 4px; }
+/* The plan: a row per lesson, with its checkbox. */
+.post .lessons { list-style: none; margin: 16px 0 0; padding: 0; }
+.lessons li { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 4px; padding: 12px 0; border-top: 1px solid var(--rule); }
+.lessons label { display: grid; place-items: center; width: 44px; height: 44px; margin: -9px 0 0 -10px; cursor: pointer; } /* a finger's width around the box */
+html[dir="rtl"] .lessons label { margin: -9px -10px 0 0; }
+.lessons input { width: 22px; height: 22px; margin: 0; accent-color: var(--accent); cursor: pointer; }
 .lessons a { font-weight: 700; }
-.lessons li > span { display: block; color: var(--ink-soft); font-size: calc(16px * var(--scale)); line-height: 1.5; }
+.prose .lessons p { margin: 2px 0 0; color: var(--ink-soft); font-size: calc(16px * var(--scale)); line-height: 1.5; }
+.prose .lessons .lesson-facts { display: flex; flex-wrap: wrap; gap: 0 14px; font-size: calc(14px * var(--scale)); }
+.lesson-facts b, .lesson-passed { color: var(--good); }
+.lesson-facts b::before, .lesson-passed::before { content: '✓ '; }
+.prose .lesson-hint { color: var(--ink-soft); font-size: calc(16px * var(--scale)); }
+.course { --good: #7ee0a1; --quiz-good: var(--good); --quiz-accent: var(--accent); --quiz-on-accent: var(--night); --quiz-line: var(--rule);
+  --cert-accent: var(--band); --cert-title-font: var(--display); --cert-font: var(--sans); --cert-line: var(--rule); --cert-muted: var(--ink-soft); }
+.course-progress { display: grid; justify-items: start; gap: 10px; margin: 24px 0 0; padding: 18px 20px 20px; border: 1px solid var(--accent); border-radius: 12px; }
+.course-progress p { margin: 0; }
+.course-progress progress { width: 100%; height: 12px; accent-color: var(--accent); }
+.course-progress .btn { margin-top: 6px; padding: 14px 26px; }
+.lesson-quiz { margin: 44px 0 0; }
+.lesson-quiz > p { margin: 18px 0 0; }
 
 .lesson-place { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; margin: 0 0 10px; font-size: calc(16px * var(--scale)); }
 .prose .lesson-n { color: var(--ink-soft); }

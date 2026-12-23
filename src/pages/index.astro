@@ -14,6 +14,7 @@ import FastTab from '../components/reusable/FastTab.astro';
 import HourCost from '../components/reusable/HourCost.astro';
 import LinkCards from '../components/reusable/LinkCards.astro';
 import { HEADLINE, FOUNDER_STORY, GITHUB_LINE, PHILOSOPHY, RATE, RATE_STEP, STONERIDGE_LINE, TECH_SPECS_LINE } from '../lib/home';
+import { COURSE } from '../lib/course';
 import { postCount, published, TOPICS, TOPIC_IDS } from '../lib/blog';
 import { COMPANY, REPO_URL, SITE_DESCRIPTION, SITE_NAME, url } from '../lib/site';
 import cat from '../assets/home/wizard-cat.webp';
@@ -31,6 +32,8 @@ const posts = published(await getCollection('blog'));
 const topics = TOPIC_IDS
   .map((id) => ({ href: url(`blog/topic/${id}/`), title: TOPICS[id].label, text: TOPICS[id].about, count: postCount(posts, id) }))
   .filter((t) => t.count > 0);
+/** Above the topics (Deovandski, 2026-12-23): the prompt engineering course. */
+const course = { href: url('prompt-course/'), title: COURSE.title, text: COURSE.card };
 /** Under the line, below the topics (Deovandski, 2026-12-23): Tech Specs and GitHub moved here from the header menu. */
 const moreReading = [
   { href: url('tech-specs/'), title: 'Tech Specs', text: TECH_SPECS_LINE },
@@ -100,6 +103,7 @@ const nodes = [
 
     <section id="blog">
       <h2>Blog</h2>
+      <LinkCards items={[course]} wide class="course-card" />
       <LinkCards items={topics} />
       <hr />
       <LinkCards items={moreReading} wide />
@@ -157,6 +161,7 @@ const nodes = [
   .links { display: grid; grid-template-columns: repeat(2, minmax(0, 340px)); gap: 14px; margin-top: 18px; } /* the photos' two columns, so each button sits centered under one */
   .btn { padding: 15px 26px; }
   .btn:hover { background: #fff; }
+  #blog :global(.course-card) { margin-bottom: 16px; }
   hr { margin: 14px 0; border: 0; border-top: 1px solid #ffffff80; }
   #address { margin: 32px 0 6px; font-size: calc(20px * var(--scale)); }
   address { font-style: normal; }

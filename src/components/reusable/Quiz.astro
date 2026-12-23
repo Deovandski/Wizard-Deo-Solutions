@@ -1,0 +1,100 @@
+---
+/**
+ * Quiz: a few multiple-choice questions on one card. Pick an answer for each, press the button, and it says which ones
+ * are right, and why. Wrong ones can be tried again, as often as you like. New here: PhotoQuiz (Deovandski/Deovandski)
+ * and HusbandOutWorld's quiz card are games that draw random rounds; this one is a short check under a text.
+ *
+ *   <Quiz id="my-quiz" questions={[{ q: 'Two and two?', options: ['Three', 'Four'], right: 1, why: 'Count them.' }]} />
+ *
+ * Props:
+ *   id         (required) unique on the page; also names its radio buttons.
+ *   questions  (required) [{ q, options, right, why }]: `right` is the place of the right option, from 0. The answers are
+ *              in the page's source, so use it for learning and not for exams.
+ *   text       replace any of its words: check, right, wrong, missing, passed.
+ *   class      extra class.
+ *
+ * Fires a bubbling `quiz:pass` (detail: { id }) once every answer is right. It saves and sends nothing: the page decides.
+ * Radio buttons in fieldsets, so the keyboard and screen readers work by themselves; results are read out. Without
+ * JavaScript the button stays hidden. Every word is in the page, so translations reach it. Several per page work.
+ * Theming: --quiz-accent (#35d3ea), --quiz-on-accent (#04202c), --quiz-line (#2b3742), --quiz-good (#7ee0a1),
+ * --quiz-bad (#ffb59e), --quiz-muted (inherit).
+ */
+interface Props {
+  id: string;
+  questions: { q: string; options: string[]; right: number; why: string }[];
+  text?: Partial<typeof words>;
+  class?: string;
+}
+const words = {
+  check: 'Check my answers',
+  right: 'Right!',
+  wrong: 'Not this one. Try again.',
+  missing: 'Pick an answer first.',
+  passed: 'All right!',
+};
+const { id, questions, text = {}, class: className } = Astro.props;
+const w = { ...words, ...text };
+---
+<form class:list={['quiz', className]} id={id} data-quiz novalidate>
+  {questions.map(({ q, options, right, why }, i) => (
+    <fieldset data-right={right}>
+      <legend>{q}</legend>
+      {options.map((option, n) => (
+        <label><input type="radio" name={`${id}-${i}`} value={n} /> <span>{option}</span></label>
+      ))}
+      <p class="quiz__said" aria-live="polite">
+        <span data-say="right" hidden><b>{w.right}</b> <span>{why}</span></span>
+        <b data-say="wrong" hidden>{w.wrong}</b>
+        <b data-say="missing" hidden>{w.missing}</b>
+      </p>
+    </fieldset>
+  ))}
+  <p class="quiz__end"><button type="submit" hidden>{w.check}</button> <b class="quiz__passed" role="status"><span hidden>{w.passed}</span></b></p>
+</form>
+
+<style>
+  .quiz { --_a: var(--quiz-accent, #35d3ea); --_line: var(--quiz-line, #2b3742); display: grid; gap: 26px; }
+  fieldset { min-width: 0; margin: 0; padding: 0; border: 0; }
+  legend { margin: 0 0 10px; padding: 0; font-weight: 700; }
+  label { display: flex; align-items: flex-start; gap: 12px; margin: 0 0 8px; padding: 11px 14px; border: 1px solid var(--_line); border-radius: 10px; cursor: pointer; }
+  label:hover { background: color-mix(in srgb, var(--_a) 12%, transparent); }
+  label:has(:checked) { border-color: var(--_a); box-shadow: 0 0 0 1px var(--_a); }
+  label:has(:focus-visible) { outline: 3px solid var(--_a); outline-offset: 2px; }
+  input { flex: none; width: 18px; height: 18px; margin: .18em 0 0; accent-color: var(--_a); cursor: pointer; }
+  input:focus-visible { outline: none; }
+  .quiz__said { margin: 0; color: var(--quiz-muted, inherit); }
+  .quiz__said b { color: var(--quiz-bad, #ffb59e); }
+  [data-say='right'] b, .quiz__passed { color: var(--quiz-good, #7ee0a1); }
+  .quiz__end { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; margin: 0; }
+  button { min-height: 44px; padding: 10px 24px; border: 0; border-radius: 999px; background: var(--_a); color: var(--quiz-on-accent, #04202c); font: inherit; font-weight: 700; cursor: pointer; }
+  button:focus-visible { outline: 3px solid var(--_a); outline-offset: 3px; }
+</style>
+
+<script>
+  document.querySelectorAll<HTMLFormElement>('[data-quiz]').forEach((quiz) => {
+    const sets = [...quiz.querySelectorAll('fieldset')], button = quiz.querySelector('button')!;
+    const passed = quiz.querySelector<HTMLElement>('.quiz__passed span')!;
+    const say = (set: Element, what: string) =>
+      set.querySelectorAll<HTMLElement>('[data-say]').forEach((el) => { el.hidden = el.dataset.say !== what; });
+    const picked = (set: Element) => set.querySelector<HTMLInputElement>('input:checked');
+    // A changed answer isn't checked yet, so what was said about the old one goes away.
+    quiz.addEventListener('change', (e) => {
+      const set = (e.target as Element).closest('fieldset');
+      if (set) say(set, '');
+      passed.hidden = true;
+    });
+    quiz.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const results = sets.map((set) => {
+        const answer = picked(set), result = !answer ? 'missing' : answer.value === set.dataset.right ? 'right' : 'wrong';
+        say(set, result);
+        return result;
+      });
+      const first = results.findIndex((r) => r !== 'right');
+      passed.hidden = first >= 0;
+      if (first >= 0) (picked(sets[first]) ?? sets[first].querySelector('input'))?.focus();
+      else quiz.dispatchEvent(new CustomEvent('quiz:pass', { bubbles: true, detail: { id: quiz.id } }));
+    });
+    button.hidden = false;
+  });
+</script>

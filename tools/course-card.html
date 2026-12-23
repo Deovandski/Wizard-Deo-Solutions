@@ -1,0 +1,63 @@
+<!doctype html>
+<!-- The picture for the free prompt engineering course: COURSE.shareCard in src/lib/course.ts, 1200 x 630. A shared link to
+     the course shows it, and Deovandski posts it on LinkedIn (his ask, 2026-12-23). The style is tools/link-preview.html's.
+     To change it, edit this page, then run `npm run link-preview -- course` (tools/link-preview.ts), which takes the picture. -->
+<html lang="en">
+  <meta charset="utf-8">
+  <title>Course card</title>
+  <style>
+    @font-face { font-family: 'Sansita'; font-weight: 700; src: url('../src/assets/fonts/sansita-latin-700-normal.woff2') format('woff2'); }
+    * { box-sizing: border-box; margin: 0; }
+    body { position: relative; width: 1200px; height: 630px; overflow: hidden; background: #030a1c; color: #fff; font: 700 30px/1.1 'Sansita', sans-serif; }
+    canvas { position: absolute; inset: 0; }
+    .disc { position: absolute; left: 748px; top: 92px; width: 420px; height: 420px; border-radius: 50%; background: radial-gradient(circle at 42% 46%, #3b8fe0, #14458f 48%, #0a1f4d 76%); box-shadow: 0 0 0 5px #35d3ea, 0 0 34px 8px #35d3eaaa, 0 0 110px 30px #1f8fff88; }
+    .cat { position: absolute; left: 758px; top: 74px; width: 396px; filter: drop-shadow(0 6px 14px #0009); }
+    main { position: absolute; left: 48px; top: 30px; width: 690px; }
+    .free { display: inline-block; padding: 7px 24px 10px; border-radius: 999px; background: linear-gradient(#7df0ff, #35d3ea 45%, #1fb4dc); color: #04142e; font-size: 34px; box-shadow: 0 0 0 4px #fff, 0 0 40px 8px #35d3eaaa; }
+    h1 { margin-top: 16px; font-size: 86px; line-height: .93; letter-spacing: -.01em; text-shadow: 0 4px 18px #000b; }
+    .hook { margin-top: 16px; color: #7df0ff; font-size: 40px; line-height: 1.12; text-shadow: 0 2px 10px #000c; }
+    .levels { position: absolute; left: 48px; right: 48px; bottom: 84px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .levels div { display: flex; align-items: center; gap: 14px; height: 74px; padding: 0 18px; border-radius: 18px; background: linear-gradient(#123a86, #0a1f4d); box-shadow: 0 0 0 3px #35d3ea, 0 0 22px #35d3ea77; font-size: 28px; white-space: nowrap; }
+    .levels b { color: #35d3ea; font-size: 38px; }
+    .foot { position: absolute; left: 48px; right: 48px; bottom: 26px; display: flex; justify-content: space-between; font-size: 30px; text-shadow: 0 2px 8px #000; }
+    .foot span:last-child { color: #7df0ff; }
+    .shout { position: absolute; left: 902px; top: 20px; padding: 14px 24px 18px; border-radius: 22px; background: #d92b2b; font-size: 34px; transform: rotate(5deg); box-shadow: 0 0 0 3px #ff9a8a, 0 10px 26px #000a; }
+    .shout::before { content: ''; position: absolute; left: -6px; right: -6px; top: 50%; height: 5px; border-radius: 4px; background: #ffffffd9; transform: rotate(-5deg); }
+  </style>
+  <body>
+    <canvas id="back" width="1200" height="630"></canvas>
+    <div class="disc"></div>
+    <img class="cat" src="../src/assets/home/wizard-cat.webp" alt="">
+    <div class="shout">JUST FIX IT!!!</div>
+    <main>
+      <span class="free">Free</span>
+      <h1>Prompt Engineering Course</h1>
+      <p class="hook">Screaming at AI doesn't work.<br>Here is what does.</p>
+    </main>
+    <div class="levels">
+      <div><b>101</b> Say it clearly</div>
+      <div><b>202</b> Work in rounds</div>
+      <div><b>303</b> Run a crew of agents</div>
+    </div>
+    <p class="foot"><span>15 short lessons, quizzes and a certificate</span><span>wizarddeosolutions.com</span></p>
+    <script type="module">
+      // The night sky and the board behind it all, after tools/link-preview.html. The same "random" numbers every time, so
+      // the same page always gives the same picture.
+      const back = document.getElementById('back').getContext('2d');
+      let seed = 11;
+      const random = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+      const dot = (a, b, r, color) => { back.fillStyle = color; back.beginPath(); back.arc(a, b, r, 0, 7); back.fill(); };
+      const glow = back.createRadialGradient(958, 302, 60, 900, 320, 900);
+      glow.addColorStop(0, '#1c6fce'); glow.addColorStop(.36, '#0b3478'); glow.addColorStop(1, '#030a1c');
+      back.fillStyle = glow; back.fillRect(0, 0, 1200, 630);
+      for (let i = 0; i < 240; i++) dot(random() * 1200, random() * 630, random() ** 3 * 2.2 + .5, `rgb(207 226 255 / ${.2 + random() * .6})`);
+      back.lineWidth = 2.5; back.lineJoin = 'round';
+      for (let i = 0; i < 18; i++) {
+        const off = (i - 9) * 24, turn = 740 - random() * 150, rise = Math.abs(off), end = turn - rise - 80 - random() * 330;
+        back.strokeStyle = '#4fd4e42e'; back.beginPath();
+        [[958, 302 + off], [turn, 302 + off], [turn - rise, 302 + off * 2], [end, 302 + off * 2]].forEach(([a, b]) => back.lineTo(a, b));
+        back.stroke(); dot(end, 302 + off * 2, 5, '#4fd4e466');
+      }
+    </script>
+  </body>
+</html>

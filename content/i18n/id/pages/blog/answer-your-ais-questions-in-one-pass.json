@@ -1,0 +1,158 @@
+{
+ "03071b7d579f": {
+  "en": "Anything that other questions depend on. If you change your mind about “email or text message”, questions 4 and 5 change too.",
+  "t": "Apa pun yang menjadi sandaran pertanyaan lain. Kalau Anda berubah pikiran soal “email atau pesan teks”, pertanyaan 4 dan 5 ikut berubah."
+ },
+ "0d2a0b49ae79": {
+  "en": "Dump all those questions into tickets so that I can go through them in one pass and reply then all and tell you to review.",
+  "t": "Tumpahkan semua pertanyaan itu ke tiket supaya saya bisa membacanya sekali jalan, menjawab semuanya, lalu menyuruhmu meninjaunya."
+ },
+ "1eafd9db5ddc": {
+  "en": "When Your AI Keeps Stopping to Ask: Answering Every Question in One Pass · Blog",
+  "t": "Saat AI Anda Terus Berhenti untuk Bertanya: Menjawab Semua Pertanyaan Sekaligus · Blog"
+ },
+ "25e0a196779a": {
+  "en": "<strong>It doesn’t find the question nobody asked.</strong> If the agent never thought about time zones, the list won’t mention them. Reading <a href=\"../mark-what-ai-decided-for-you/\">what the AI decided for you</a> helps with that.",
+  "t": "<strong>Cara ini tidak menemukan pertanyaan yang tidak diajukan siapa pun.</strong> Kalau agen tidak pernah memikirkan zona waktu, daftarnya tidak akan menyebutnya. Membaca <a href=\"../mark-what-ai-decided-for-you/\">apa yang diputuskan AI untuk Anda</a> bisa membantu di sini."
+ },
+ "2e90c34ae937": {
+  "en": "Step 4: Keep the table",
+  "t": "Langkah 4: Simpan tabelnya"
+ },
+ "350346f37ea1": {
+  "en": "The opposite is worse. The agent asks nothing, picks five answers without telling you, and you find out from a customer.",
+  "t": "Kebalikannya lebih buruk. Agen tidak bertanya apa-apa, memilih lima jawaban tanpa memberi tahu Anda, dan Anda baru tahu dari seorang pelanggan."
+ },
+ "35d4b7b2379e": {
+  "en": "The fourth line matters most. A default is safe because it can be changed tomorrow. Deleting records, sending an email to everybody or paying for a service can’t be.",
+  "t": "Baris keempat paling penting. Sebuah default itu aman karena besok bisa diubah. Menghapus data, mengirim email ke semua orang, atau membayar sebuah layanan tidak bisa."
+ },
+ "3fa273388b4f": {
+  "en": "Put this in your rules file (<code>CLAUDE.md</code>, <code>AGENTS.md</code>, or whatever your tool reads):",
+  "t": "Taruh ini di file aturan Anda (<code>CLAUDE.md</code>, <code>AGENTS.md</code>, atau file apa pun yang dibaca alat Anda):"
+ },
+ "3fd23c935123": {
+  "en": "My open source game, <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a>, is built with AI agents. One day three features had open questions at the same time. I asked for this:",
+  "t": "Gim open source saya, <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a>, dibuat bersama agen AI. Suatu hari, tiga fitur punya pertanyaan terbuka pada saat yang sama. Saya meminta ini:"
+ },
+ "46d89d490782": {
+  "en": "In my game, the agent’s reply had two parts: which pull request holds each answer, and a list called “Defaults I took where there was no answer”. That second list is the one to read twice.",
+  "t": "Di gim saya, balasan agen terdiri dari dua bagian: pull request mana yang memuat setiap jawaban, dan daftar berjudul “Default yang saya pakai saat tidak ada jawaban”. Daftar kedua itulah yang perlu dibaca dua kali."
+ },
+ "4c594a4c53a5": {
+  "en": "Run it with <code>python decisions.py questions.md answers.txt</code>:",
+  "t": "Jalankan dengan <code>python decisions.py questions.md answers.txt</code>:"
+ },
+ "55460fac2650": {
+  "en": "The script doesn’t treat a plain “yes” as agreement. Question 5 shows why: the default is “no”, so “yes” would change it. The table keeps your word as you wrote it, and a person or the agent reads it.",
+  "t": "Skrip ini tidak menganggap “yes” saja sebagai persetujuan. Pertanyaan 5 menunjukkan alasannya: default-nya “no”, jadi “yes” akan mengubahnya. Tabel menyimpan kata-kata Anda persis seperti yang Anda tulis, lalu seseorang atau agen membacanya."
+ },
+ "599a39ae295c": {
+  "en": "Anything where the default would be expensive to undo.",
+  "t": "Apa pun yang default-nya akan mahal untuk dibatalkan."
+ },
+ "62ff35a996df": {
+  "en": "One sentence in that ticket is the reason why it worked: “Merging these doesn’t wait on the answers: the defaults are already built, and answers become follow-up changes.”",
+  "t": "Satu kalimat di tiket itu adalah alasan mengapa cara ini berhasil: “Merge semua ini tidak perlu menunggu jawaban: default-nya sudah dibuat, dan jawaban akan menjadi perubahan susulan.”"
+ },
+ "63acacc6ed07": {
+  "en": "Let an AI agent collect its questions in one numbered list, give each a default, and build on the defaults. You answer in a few words, when it suits you.",
+  "t": "Biarkan agen AI mengumpulkan pertanyaannya dalam satu daftar bernomor, memberi setiap pertanyaan jawaban default, lalu melanjutkan kerja dengan default itu. Anda menjawab dengan beberapa kata, kapan pun Anda sempat."
+ },
+ "646393109e5d": {
+  "en": "Write as little as you like, in <code>answers.txt</code> or in a chat message:",
+  "t": "Tulis sesingkat yang Anda mau, di <code>answers.txt</code> atau di pesan obrolan:"
+ },
+ "65f8600c5319": {
+  "en": "If a question has no default, send it back. An agent that can’t suggest an answer has usually not looked into the problem yet.",
+  "t": "Kalau sebuah pertanyaan tidak punya default, kembalikan. Agen yang tidak bisa mengusulkan jawaban biasanya belum menyelidiki masalahnya."
+ },
+ "6cac4aa4fb01": {
+  "en": "<strong>Option B: Tell the agent never to ask.</strong> It works without you, and it decides without you. That is fine for a color, and not for what a customer pays.",
+  "t": "<strong>Opsi B: Suruh agen untuk tidak pernah bertanya.</strong> Ia bekerja tanpa Anda, dan memutuskan tanpa Anda. Untuk sebuah warna itu tidak masalah, tetapi tidak untuk harga yang dibayar pelanggan."
+ },
+ "70c6f08cb6f1": {
+  "en": "<strong>Option C: One numbered list, with defaults.</strong> The agent guesses, builds on the guess, and asks you to check it. You answer once, in any order, and you skip whatever you agree with.",
+  "t": "<strong>Opsi C: Satu daftar bernomor, dengan default.</strong> Agen menebak, melanjutkan kerja dengan tebakan itu, dan meminta Anda memeriksanya. Anda menjawab sekali, dalam urutan apa pun, dan melewati apa yang Anda setujui."
+ },
+ "791f54ac6a74": {
+  "en": "My answers were short. Some were real decisions, such as “make it 3 pearls for kingdom routes, 5 everything else”. Others were “as is”, “aight” and “nah”. Some questions I skipped.",
+  "t": "Jawaban saya pendek-pendek. Beberapa memang keputusan sungguhan, seperti “jadikan 3 mutiara untuk rute kerajaan, 5 untuk yang lain”. Yang lain hanya “biarkan”, “oke” dan “nggak usah”. Beberapa pertanyaan saya lewati."
+ },
+ "82feee4263a6": {
+  "en": "<strong>A default is still a guess.</strong> Building on it is cheap for one day and expensive after a month. Answer within a day or two.",
+  "t": "<strong>Default tetaplah tebakan.</strong> Melanjutkan kerja di atasnya murah selama sehari dan mahal setelah sebulan. Jawablah dalam satu atau dua hari."
+ },
+ "8a83ab156c68": {
+  "en": "<strong>Long lists get tired answers.</strong> My longest list had nine questions. If yours grows past that, ask the agent to put the ones that matter most on top.",
+  "t": "<strong>Daftar panjang mendapat jawaban yang lelah.</strong> Daftar terpanjang saya berisi sembilan pertanyaan. Kalau daftar Anda lebih dari itu, minta agen menaruh yang paling penting di atas."
+ },
+ "8b9e1f9341b5": {
+  "en": "Step 2: Read a list like this one",
+  "t": "Langkah 2: Baca daftar seperti ini"
+ },
+ "9bc50c82add0": {
+  "en": "You ask an AI agent to add booking reminders to your website. After a minute it stops: when should the reminder go out? You answer. Two minutes later it asks whether you want email or text messages. You answer again. By the fifth question, you have spent the evening next to the computer, and you could have made the change yourself.",
+  "t": "Anda meminta agen AI menambahkan pengingat pemesanan ke situs web Anda. Semenit kemudian ia berhenti: kapan pengingatnya harus dikirim? Anda menjawab. Dua menit kemudian ia bertanya apakah Anda mau email atau pesan teks. Anda menjawab lagi. Pada pertanyaan kelima, Anda sudah menghabiskan malam di samping komputer, padahal Anda bisa saja mengerjakan perubahan itu sendiri."
+ },
+ "9d2cb9983c11": {
+  "en": "Some questions shouldn’t wait for the evening. Ask your agent to put these on top, on their own:",
+  "t": "Ada pertanyaan yang sebaiknya tidak menunggu sampai malam. Minta agen Anda menaruhnya di paling atas, terpisah:"
+ },
+ "a6a5b4be1015": {
+  "en": "<strong>Fare:</strong> still 5 pearls a circle, paid up front. Should a long trip be cheaper per circle, now that it costs days too? <em>Default: as is.</em>",
+  "t": "<strong>Ongkos:</strong> tetap 5 mutiara per lingkaran, dibayar di muka. Apakah perjalanan jauh sebaiknya lebih murah per lingkaran, karena sekarang juga menghabiskan hari? <em>Default: biarkan seperti sekarang.</em>"
+ },
+ "a7693a813d82": {
+  "en": "When Your AI Keeps Stopping to Ask: Answering Every Question in One Pass",
+  "t": "Saat AI Anda Terus Berhenti untuk Bertanya: Menjawab Semua Pertanyaan Sekaligus"
+ },
+ "b991a564f644": {
+  "en": "If you want AI agents that move forward without deciding your business for you, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you set up the rules.",
+  "t": "Kalau Anda ingin agen AI yang terus maju tanpa mengambil keputusan bisnis untuk Anda, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> dapat membantu Anda menyusun aturannya."
+ },
+ "bb4eb499db1f": {
+  "en": "<strong>Option A: Answer as they come.</strong> Each answer is fresh and exact. You are also stuck at the keyboard, because the work stops whenever you leave.",
+  "t": "<strong>Opsi A: Jawab satu per satu saat muncul.</strong> Setiap jawaban segar dan tepat. Anda juga terpaku di depan keyboard, karena pekerjaan berhenti setiap kali Anda pergi."
+ },
+ "ce17d2a93da4": {
+  "en": "<a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/259\">The ticket</a> that came back pointed to three lists, with 25 numbered questions between them. Each one ended with its default. Here is one, about how much travel should cost in the game:",
+  "t": "<a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/259\">Tiket</a> yang datang menunjuk ke tiga daftar, dengan total 25 pertanyaan bernomor. Masing-masing diakhiri dengan default-nya. Ini salah satunya, tentang berapa biaya perjalanan di dalam gim:"
+ },
+ "d375809084d2": {
+  "en": "This article shows a third way: the agent writes all of its questions down at once, each with the answer that it will use if you say nothing. Then it keeps working.",
+  "t": "Artikel ini menunjukkan cara ketiga: agen menuliskan semua pertanyaannya sekaligus, masing-masing dengan jawaban yang akan dipakainya kalau Anda tidak berkata apa-apa. Lalu ia terus bekerja."
+ },
+ "e2ad57db1122": {
+  "en": "An agent that asks good questions is worth more than one that never asks. The trouble is only the timing. With one list and a default for each question, your agent keeps its pace and you keep the decisions, even when your whole answer is “nah”.",
+  "t": "Agen yang mengajukan pertanyaan bagus lebih berharga daripada agen yang tidak pernah bertanya. Masalahnya hanya soal waktu. Dengan satu daftar dan satu default untuk setiap pertanyaan, agen Anda tetap melaju dan Anda tetap memegang keputusan, bahkan ketika seluruh jawaban Anda hanyalah “nggak usah”."
+ },
+ "e3f3a8cb8778": {
+  "en": "When to answer right away",
+  "t": "Kapan harus langsung menjawab"
+ },
+ "e66ac4b283c9": {
+  "en": "Numbered questions, a default for each, and no waiting.",
+  "t": "Pertanyaan bernomor, satu default untuk masing-masing, dan tanpa menunggu."
+ },
+ "ecc6c6fcbb3a": {
+  "en": "Step 1: Give the agent the rule",
+  "t": "Langkah 1: Beri agen aturannya"
+ },
+ "f445304cbc11": {
+  "en": "This is what a good list looks like for the reminders. Save it as <code>questions.md</code>:",
+  "t": "Beginilah daftar yang baik untuk pengingat itu. Simpan sebagai <code>questions.md</code>:"
+ },
+ "fdaa6bb66db5": {
+  "en": "Step 3: Answer by number",
+  "t": "Langkah 3: Jawab dengan nomor"
+ },
+ "fdd131ad1f5f": {
+  "en": "Anything about what you promise to a customer, such as prices, deadlines and privacy.",
+  "t": "Apa pun yang menyangkut janji Anda kepada pelanggan, seperti harga, tenggat, dan privasi."
+ },
+ "ff8c28ccbd7a": {
+  "en": "The risk of this method is the question that you skipped by accident. After a week, nobody remembers whether question 3 was your decision or a guess. So the last step is a table that keeps the two apart. An agent can write it, or this script can. Save it as <code>decisions.py</code>:",
+  "t": "Risiko cara ini adalah pertanyaan yang tidak sengaja Anda lewati. Setelah seminggu, tidak ada yang ingat apakah pertanyaan 3 adalah keputusan Anda atau tebakan. Maka langkah terakhirnya adalah tabel yang memisahkan keduanya. Agen bisa menulisnya, atau skrip ini juga bisa. Simpan sebagai <code>decisions.py</code>:"
+ }
+}

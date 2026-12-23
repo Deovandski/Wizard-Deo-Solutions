@@ -1,0 +1,150 @@
+{
+ "02c07eeea665": {
+  "en": "Stacked pull requests are the way out. This article shows how they work, what to write in them, and the two mistakes that can lose work without an error message.",
+  "t": "एक के ऊपर एक रखी (स्टैक की हुई) पुल रिक्वेस्ट इससे निकलने का रास्ता हैं। यह लेख दिखाता है कि वे कैसे काम करती हैं, उनमें क्या लिखें, और वे दो गलतियाँ जिनसे बिना किसी एरर संदेश के काम खो सकता है।"
+ },
+ "0364cedcadb9": {
+  "en": "If your team’s changes pile up behind each other, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you set up a flow that fits how you work.",
+  "t": "अगर आपकी टीम के बदलाव एक-दूसरे के पीछे जमा होते जाते हैं, तो <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> आपके काम के ढंग से मेल खाता प्रवाह बनाने में आपकी मदद कर सकता है।"
+ },
+ "0eafe998faf6": {
+  "en": "Small reviews in a fixed order, and the two ways it goes wrong.",
+  "t": "तय क्रम में छोटी समीक्षाएँ, और दो तरीके जिनसे यह बिगड़ता है।"
+ },
+ "12ed755248f5": {
+  "en": "The second branch contains the first one. That is all a stack is.",
+  "t": "दूसरी ब्रांच में पहली शामिल है। स्टैक बस इतना ही है।"
+ },
+ "1b7b40989d9b": {
+  "en": "Step 4: Never add to a merged branch",
+  "t": "चरण 4: मर्ज हो चुकी ब्रांच में कभी कुछ मत जोड़िए"
+ },
+ "3c271d6802d7": {
+  "en": "<strong>Option C: Stack them.</strong> The second change starts from the first one’s branch. Each gets its own review, and you merge them in order.",
+  "t": "<strong>विकल्प C: उन्हें स्टैक करना।</strong> दूसरा बदलाव पहले की ब्रांच से शुरू होता है। हर एक की अपनी समीक्षा होती है, और आप उन्हें क्रम से मर्ज करते हैं।"
+ },
+ "3d30f0c34ab4": {
+  "en": "With a normal merge commit, git knows that the first change is in <code>main</code>, and there is nothing to do. With “Squash and merge”, GitHub writes <em>one new commit</em> that contains the same changes. Git doesn’t know that it’s the same work. The checkout branch still carries the old commits:",
+  "t": "सामान्य मर्ज कमिट में git को पता होता है कि पहला बदलाव <code>main</code> में है, और कुछ करना नहीं पड़ता। “Squash and merge” में GitHub <em>एक नया कमिट</em> लिखता है जिसमें वही बदलाव होते हैं। git को नहीं पता कि यह वही काम है। चेकआउट वाली ब्रांच अब भी पुराने कमिट ढो रही है:"
+ },
+ "4661a51dfe0b": {
+  "en": "An AI agent can build faster than you can review. Stacking accepts that, and keeps every review small enough to be a real one. The price is some care about the order, and a rule about branches that are already merged.",
+  "t": "AI एजेंट आपकी समीक्षा से तेज़ बना सकता है। स्टैक करना इसे मान लेता है, और हर समीक्षा को इतना छोटा रखता है कि वह सच्ची समीक्षा हो। कीमत है क्रम को लेकर थोड़ी सावधानी, और मर्ज हो चुकी ब्रांच के बारे में एक नियम।"
+ },
+ "56d118d89fe3": {
+  "en": "The fourth line keeps stacks short. In a stack of three, a problem in the first one holds up all three. My agents sometimes write the opposite too, and I like reading it: “It can merge in any order.”",
+  "t": "चौथी पंक्ति स्टैक को छोटा रखती है। तीन के स्टैक में पहली की समस्या तीनों को रोक देती है। मेरे एजेंट कभी-कभी उलटा भी लिखते हैं, और मुझे यह पढ़ना अच्छा लगता है: “इसे किसी भी क्रम में मर्ज किया जा सकता है।”"
+ },
+ "6fe8d2ff74fe": {
+  "en": "How to review a stack",
+  "t": "स्टैक की समीक्षा कैसे करें"
+ },
+ "7111ff6ad969": {
+  "en": "<strong>Long stacks grow old.</strong> A row of eight worked for me because they came out of one review and went in together. A stack that waits for two weeks is a lot of rebasing.",
+  "t": "<strong>लंबे स्टैक बूढ़े हो जाते हैं।</strong> आठ की कतार मेरे लिए इसलिए चली कि वे एक ही समीक्षा से निकलीं और साथ में मर्ज हुईं। दो हफ़्ते इंतज़ार करने वाला स्टैक यानी बहुत सारा rebase।"
+ },
+ "7b5538c5ff6f": {
+  "en": "The longest row had eight: six new minigames, then a cleanup, then some polish. <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/1031\">The first one</a> starts with “First of eight stacked PRs” and asks to “merge them in order”. Each new minigame has its own page with its own picture and its own numbers, and I could read them one at a time.",
+  "t": "सबसे लंबी कतार में आठ थीं: छह नए मिनीगेम, फिर एक सफ़ाई, फिर कुछ चमकाना। <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/1031\">पहली</a> “आठ स्टैक की हुई PR में से पहली” से शुरू होती है और “उन्हें क्रम से मर्ज करने” को कहती है। हर नए मिनीगेम का अपना पेज है, अपनी तस्वीर और अपने आँकड़ों के साथ, और मैं उन्हें एक-एक करके पढ़ सका।"
+ },
+ "835f9855030b": {
+  "en": "<strong>Look at the diff against its parent.</strong> On GitHub, set the base of the second pull request to the first one’s branch. You then see only the new part. If you do this, check that the base is <code>main</code> again before you merge.",
+  "t": "<strong>diff को उसकी मूल ब्रांच से मिलाकर देखिए।</strong> GitHub पर दूसरी पुल रिक्वेस्ट का बेस पहली की ब्रांच रखिए। तब आपको सिर्फ़ नया हिस्सा दिखता है। ऐसा करें, तो मर्ज से पहले जाँचिए कि बेस फिर से <code>main</code> है।"
+ },
+ "85b9b0b4bbd6": {
+  "en": "<strong>Option B: Wait for each review.</strong> Every change is small and clean. The agent stands still whenever you do.",
+  "t": "<strong>विकल्प B: हर समीक्षा का इंतज़ार करना।</strong> हर बदलाव छोटा और साफ़ होता है। जब आप रुकते हैं, एजेंट भी रुक जाता है।"
+ },
+ "8e9ec745972a": {
+  "en": "Read the command as “take what <code>checkout-page</code> has on top of <code>prices</code>, and put it on top of <code>main</code>”. The branch then has to be pushed with <code>git push --force-with-lease</code>. Only do that on a branch that nobody else works on.",
+  "t": "इस कमांड को ऐसे पढ़िए: “<code>prices</code> के ऊपर <code>checkout-page</code> में जो कुछ है वह लो, और उसे <code>main</code> के ऊपर रखो”। फिर ब्रांच को <code>git push --force-with-lease</code> से पुश करना पड़ता है। यह सिर्फ़ उस ब्रांच पर कीजिए जिस पर और कोई काम नहीं कर रहा।"
+ },
+ "9380c1f33023": {
+  "en": "Your AI agent finishes a price list for your website in the morning. You are busy until the evening. The checkout page needs that price list, so the agent has a choice: wait for you, or put both into one large change.",
+  "t": "आपका AI एजेंट सुबह आपकी वेबसाइट के लिए दाम सूची पूरी कर देता है। आप शाम तक व्यस्त हैं। चेकआउट पेज को वही दाम सूची चाहिए, तो एजेंट के पास चुनाव है: आपका इंतज़ार करे, या दोनों को एक बड़े बदलाव में डाल दे।"
+ },
+ "99a418cbe79b": {
+  "en": "This is the second trap, and it’s worse, because nothing fails. You merge a pull request. A minute later the agent pushes one more fix to the same branch. The push works, the agent reports success, and the fix never reaches <code>main</code>.",
+  "t": "यह दूसरा जाल है, और इससे बुरा है, क्योंकि कुछ फ़ेल नहीं होता। आप एक पुल रिक्वेस्ट मर्ज करते हैं। एक मिनट बाद एजेंट उसी ब्रांच पर एक और सुधार पुश करता है। पुश हो जाता है, एजेंट सफलता बताता है, और सुधार कभी <code>main</code> तक नहीं पहुँचता।"
+ },
+ "a653353123d6": {
+  "en": "<strong>Option A: One big pull request.</strong> There is no order to think about. You review everything at once, or, more likely, you skim it.",
+  "t": "<strong>विकल्प A: एक बड़ी पुल रिक्वेस्ट।</strong> क्रम के बारे में सोचना नहीं पड़ता। आप सब कुछ एक साथ देखते हैं, या ज़्यादा संभावना है कि सरसरी नज़र डालते हैं।"
+ },
+ "a6b2d768ef9e": {
+  "en": "<strong>It doesn’t make a bad order good.</strong> If you can’t say what the second change needs from the first, they shouldn’t be stacked.",
+  "t": "<strong>यह बुरे क्रम को अच्छा नहीं बनाता।</strong> अगर आप नहीं बता सकते कि दूसरे बदलाव को पहले से क्या चाहिए, तो उन्हें स्टैक नहीं करना चाहिए।"
+ },
+ "a73a7a408e18": {
+  "en": "This is the first trap. It depends on how you merge.",
+  "t": "यह पहला जाल है। यह इस पर निर्भर है कि आप मर्ज कैसे करते हैं।"
+ },
+ "aa29d7a233f6": {
+  "en": "<strong>Merge #1031 first:</strong> this branch is stacked on it, so its diff shrinks to just this change once that one is in.",
+  "t": "<strong>पहले #1031 मर्ज करें:</strong> यह ब्रांच उसके ऊपर रखी है, इसलिए उसके मर्ज होते ही इसका diff सिर्फ़ इस बदलाव तक सिमट जाता है।"
+ },
+ "ad66e3142cdd": {
+  "en": "<strong>It doesn’t prevent conflicts.</strong> Two changes in the same lines still meet. <a href=\"../build-a-merge-friendly-repo-for-ai-agents/\">A repository that is laid out for it</a> has fewer of those.",
+  "t": "<strong>यह टकराव नहीं रोकता।</strong> एक ही पंक्तियों के दो बदलाव फिर भी भिड़ते हैं। <a href=\"../build-a-merge-friendly-repo-for-ai-agents/\">इसी के लिए सजाई गई रिपॉज़िटरी</a> में ऐसा कम होता है।"
+ },
+ "b002c9826231": {
+  "en": "Whoever merges needs to know the order before anything else. Put this in your rules file:",
+  "t": "मर्ज करने वाले को सबसे पहले क्रम पता होना चाहिए। इसे अपनी नियमों की फ़ाइल में रखिए:"
+ },
+ "b0ab0dcd0dfc": {
+  "en": "When One Change Needs Another That Isn't Merged Yet: Stacking Pull Requests · Blog",
+  "t": "जब एक बदलाव को दूसरा चाहिए जो अभी मर्ज नहीं हुआ: पुल रिक्वेस्ट को एक के ऊपर एक रखना · ब्लॉग"
+ },
+ "b6fa82670c19": {
+  "en": "Step 3: Move the second branch after the first is merged",
+  "t": "चरण 3: पहली के मर्ज होने के बाद दूसरी ब्रांच को खिसकाइए"
+ },
+ "b9d53ccbe955": {
+  "en": "Waiting wastes a day. A large change is hard to review, and if you don’t like the checkout page, you can’t take the price list alone.",
+  "t": "इंतज़ार में एक दिन जाता है। बड़े बदलाव की समीक्षा मुश्किल है, और अगर आपको चेकआउट पेज पसंद न आए, तो आप अकेली दाम सूची नहीं ले सकते।"
+ },
+ "bd9d50af50f3": {
+  "en": "Step 1: Start the second branch from the first",
+  "t": "चरण 1: दूसरी ब्रांच पहली से शुरू कीजिए"
+ },
+ "c5f0a1121318": {
+  "en": "Before any push to a branch with a pull request, ask GitHub whether it is still open:",
+  "t": "पुल रिक्वेस्ट वाली किसी भी ब्रांच पर पुश करने से पहले GitHub से पूछिए कि वह अब भी खुली है या नहीं:"
+ },
+ "c7312d03a8bd": {
+  "en": "Two of those three are in <code>main</code> already, under another name. Left like this, they can show up as conflicts in lines that nobody touched twice. Move only the last part over:",
+  "t": "उन तीन में से दो पहले से <code>main</code> में हैं, दूसरे नाम से। ऐसे छोड़ दें, तो वे उन पंक्तियों में टकराव बनकर दिख सकते हैं जिन्हें किसी ने दो बार छुआ ही नहीं। सिर्फ़ आखिरी हिस्सा खिसकाइए:"
+ },
+ "c811b9be3e6a": {
+  "en": "I pushed it to #294 after you had already merged that PR, so it never reached main.",
+  "t": "मैंने इसे #294 पर तब पुश किया जब आप वह PR पहले ही मर्ज कर चुके थे, इसलिए यह main तक कभी पहुँचा ही नहीं।"
+ },
+ "ce6aeb7fb48b": {
+  "en": "<strong>Start at the bottom.</strong> If the first one is wrong, stop there. The ones above it will change.",
+  "t": "<strong>सबसे नीचे से शुरू कीजिए।</strong> अगर पहली गलत है, तो वहीं रुकिए। उसके ऊपर वाली बदलेंगी।"
+ },
+ "d04cc4978d32": {
+  "en": "If the answer is <code>true</code>, start a new branch from <code>main</code> and bring the commit with you:",
+  "t": "अगर जवाब <code>true</code> हो, तो <code>main</code> से नई ब्रांच शुरू कीजिए और कमिट साथ ले आइए:"
+ },
+ "dc7daa264459": {
+  "en": "<strong>Merge from the bottom, one at a time,</strong> and let the checks run in between.",
+  "t": "<strong>नीचे से, एक-एक करके मर्ज कीजिए,</strong> और बीच में जाँचें चलने दीजिए।"
+ },
+ "dfe5a68893f1": {
+  "en": "It happened in my game. A pop-up froze the game, the agent fixed it, and the fix was gone. The next pull request <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/296\">explains why</a>:",
+  "t": "मेरे गेम में यह हुआ। एक पॉप-अप ने गेम जमा दिया, एजेंट ने उसे ठीक किया, और सुधार गायब था। अगली पुल रिक्वेस्ट <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/296\">बताती है कि क्यों</a>:"
+ },
+ "e580a2eb6de0": {
+  "en": "My open source game, <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a>, had 534 pull requests when I counted, and 134 of them say that they build on another one. Many start with a line like this:",
+  "t": "जब मैंने गिना, तो मेरे ओपन सोर्स गेम, <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a>, में 534 पुल रिक्वेस्ट थीं, और उनमें से 134 कहती हैं कि वे किसी और पर टिकी हैं। बहुत-सी ऐसी पंक्ति से शुरू होती हैं:"
+ },
+ "f772a5e0fdab": {
+  "en": "Step 2: Say it in the first line",
+  "t": "चरण 2: इसे पहली पंक्ति में कहिए"
+ },
+ "feaa4a3a0f12": {
+  "en": "And if you are the one who merges, tell the agent. “Merged #294” is enough.",
+  "t": "और अगर मर्ज करने वाले आप हैं, तो एजेंट को बता दीजिए। “#294 मर्ज कर दिया” काफ़ी है।"
+ }
+}

@@ -1,0 +1,126 @@
+{
+ "00578699199d": {
+  "en": "<strong>For plain CSS animations.</strong> The browser runs those by itself, and <a href=\"../let-the-device-do-the-animation/\">often without your code</a>.",
+  "t": "<strong>सादे CSS ऐनिमेशन के लिए।</strong> उन्हें ब्राउज़र खुद चलाता है, और <a href=\"../let-the-device-do-the-animation/\">अक्सर आपके कोड के बिना</a>।"
+ },
+ "0fa6006f66f5": {
+  "en": "In my open source game, <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a>, the notes of a rhythm minigame sometimes jumped ahead. The biggest freezes could be removed at the source. For any that were left, I asked: “maybe we should cap it to the frame rate? And choose either 30, 60 or 120 based on the phone resources?”",
+  "t": "मेरे ओपन सोर्स गेम, <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a>, में एक रिदम मिनीगेम के सुर कभी-कभी आगे कूद जाते थे। सबसे बड़े अटकाव जड़ से हटाए जा सके। जो बचे, उनके लिए मैंने पूछा: “शायद हमें इसे फ़्रेम रेट से बाँध देना चाहिए? और फ़ोन की क्षमता के हिसाब से 30, 60 या 120 चुनना चाहिए?”"
+ },
+ "11175fed3206": {
+  "en": "If you have ten animations, don’t add this to ten files. Find the one place that all of them get their time from. If there is no such place, that is the change to ask for first:",
+  "t": "अगर आपके पास दस ऐनिमेशन हैं, तो इसे दस फ़ाइलों में मत जोड़िए। वह एक जगह ढूँढिए जहाँ से सब अपना समय लेते हैं। अगर ऐसी जगह नहीं है, तो सबसे पहले वही बदलाव माँगिए:"
+ },
+ "114382f0652c": {
+  "en": "The first line is the usual case. The computer was gone for 80 milliseconds, and the boxes moved as if it had been 33.",
+  "t": "पहली पंक्ति आम मामला है। कंप्यूटर 80 मिलीसेकंड गायब रहा, और डिब्बे ऐसे चले जैसे 33 बीते हों।"
+ },
+ "193c47b879ad": {
+  "en": "<strong>Option A: Move a fixed step per picture.</strong> Nothing ever jumps. On a screen that draws 120 pictures a second, though, everything moves twice as fast as on one with 60.",
+  "t": "<strong>विकल्प A: हर तस्वीर पर एक तय क़दम बढ़ना।</strong> कुछ कभी नहीं कूदता। पर सेकंड में 120 तस्वीरें बनाने वाली स्क्रीन पर सब कुछ 60 वाली से दोगुना तेज़ चलता है।"
+ },
+ "29165c74d1a9": {
+  "en": "Save this as <code>try.mjs</code> and run <code>node try.mjs</code>:",
+  "t": "इसे <code>try.mjs</code> नाम से सहेजें और <code>node try.mjs</code> चलाएँ:"
+ },
+ "35df51654912": {
+  "en": "<strong>Option C: Move by the time that has passed, up to a limit.</strong> Normal pictures are untouched. A freeze moves things a little, not all the way.",
+  "t": "<strong>विकल्प C: बीते समय के हिसाब से बढ़ना, एक सीमा तक।</strong> सामान्य तस्वीरों पर असर नहीं पड़ता। जमने पर चीज़ें थोड़ी खिसकती हैं, पूरी दूरी नहीं।"
+ },
+ "3a85d7e2679f": {
+  "en": "Save this as <code>clock.js</code>:",
+  "t": "इसे <code>clock.js</code> नाम से सहेजें:"
+ },
+ "43978340663f": {
+  "en": "The hard part of option C is the limit. If you choose 33 milliseconds, a cheap phone that always needs 50 will run in slow motion forever.",
+  "t": "विकल्प C का मुश्किल हिस्सा सीमा है। अगर आप 33 मिलीसेकंड चुनें, तो हमेशा 50 लेने वाला सस्ता फ़ोन हमेशा स्लो मोशन में चलेगा।"
+ },
+ "43eabfd05c06": {
+  "en": "If your app behaves on your desk and nowhere else, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you find out what it does out there.",
+  "t": "अगर आपका ऐप आपकी मेज़ पर ठीक रहता है और कहीं और नहीं, तो <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> यह पता करने में आपकी मदद कर सकता है कि वह बाहर क्या करता है।"
+ },
+ "4a4f8b0f5b86": {
+  "en": "“It jumped” is hard to believe when it never happens on your computer. Your computer is probably fast, and it wasn’t doing anything else. Build for the moment when it is busy, and decide what should wait and what shouldn’t.",
+  "t": "“वह कूद गया” पर यक़ीन करना मुश्किल है जब आपके कंप्यूटर पर ऐसा कभी न हो। आपका कंप्यूटर शायद तेज़ है, और वह और कुछ कर नहीं रहा था। उस पल के लिए बनाइए जब वह व्यस्त हो, और तय कीजिए कि किसे रुकना चाहिए और किसे नहीं।"
+ },
+ "5c78cf785aef": {
+  "en": "The third line is the important one. A phone that always draws 30 pictures a second gets a higher limit by itself, so its normal pictures pass untouched.",
+  "t": "तीसरी पंक्ति ज़रूरी है। हमेशा सेकंड में 30 तस्वीरें बनाने वाले फ़ोन को अपने आप ऊँची सीमा मिलती है, इसलिए उसकी सामान्य तस्वीरें बिना असर के निकल जाती हैं।"
+ },
+ "6a2e9f1bf023": {
+  "en": "Step 4: Put it in one place",
+  "t": "चरण 4: इसे एक जगह रखिए"
+ },
+ "6ecc0bb1d3fd": {
+  "en": "When not to use it",
+  "t": "इसे कब इस्तेमाल न करें"
+ },
+ "70d77ce97323": {
+  "en": "When One Slow Moment Makes Everything Jump: Giving Your Animation a Steadier Clock · Blog",
+  "t": "जब एक धीमा पल सब कुछ उछाल दे: अपने ऐनिमेशन को ज़्यादा स्थिर घड़ी देना · ब्लॉग"
+ },
+ "728662e8ae94": {
+  "en": "It remembers how long the last 31 pictures took, puts those in order, and takes the one in the middle. That is the <em>median</em>, and it is the reason why this works. With an average, one long freeze would raise the limit for the next one. The one in the middle doesn’t care about a few strange values.",
+  "t": "वह याद रखती है कि पिछली 31 तस्वीरों में कितना समय लगा, उन्हें क्रम में रखती है, और बीच वाली लेती है। यही <em>माध्यिका</em> है, और इसी वजह से यह काम करता है। औसत में एक लंबा अटकाव अगले के लिए सीमा बढ़ा देता। बीच वाली को कुछ अजीब मानों से फ़र्क नहीं पड़ता।"
+ },
+ "80d1b3d57628": {
+  "en": "The agent looked up how others do it. Game engines do have such a limit, but a very high one, because it is there to protect them from a much bigger problem. A freeze of 80 milliseconds goes straight through, and 80 milliseconds is enough to miss a note.",
+  "t": "एजेंट ने देखा कि दूसरे यह कैसे करते हैं। गेम इंजन में ऐसी सीमा सच में होती है, पर बहुत ऊँची, क्योंकि वह उन्हें कहीं बड़ी समस्या से बचाने के लिए है। 80 मिलीसेकंड का अटकाव सीधा निकल जाता है, और एक सुर चूकने के लिए 80 मिलीसेकंड काफ़ी हैं।"
+ },
+ "86b4b47aabf8": {
+  "en": "Thirty lines that turn a jump into a short pause.",
+  "t": "तीस पंक्तियाँ जो छलाँग को छोटे ठहराव में बदल देती हैं।"
+ },
+ "8ac758f64b66": {
+  "en": "<strong>Option B: Move by the time that has passed.</strong> This is what most tutorials teach, and the speed is right on every screen. After a freeze, all of the lost time arrives at once.",
+  "t": "<strong>विकल्प B: बीते समय के हिसाब से बढ़ना।</strong> ज़्यादातर ट्यूटोरियल यही सिखाते हैं, और रफ़्तार हर स्क्रीन पर सही रहती है। जमने के बाद खोया हुआ सारा समय एक साथ आ जाता है।"
+ },
+ "8c4a7e3cb539": {
+  "en": "<strong>When several people see the same thing.</strong> Two players in one race need the same time, so a freeze has to be made up somewhere.",
+  "t": "<strong>जब कई लोग एक ही चीज़ देखें।</strong> एक दौड़ के दो खिलाड़ियों को एक ही समय चाहिए, इसलिए अटकाव की भरपाई कहीं न कहीं करनी होगी।"
+ },
+ "94d588e4b932": {
+  "en": "<a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/450\">The answer</a> was a limit that the device sets for itself: <strong>at most twice the time of a normal picture on this device.</strong> One clock does that for all of the minigames, so none of them had to be changed.",
+  "t": "<a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/450\">जवाब</a> था ऐसी सीमा जो डिवाइस खुद अपने लिए तय करे: <strong>इस डिवाइस पर सामान्य तस्वीर के समय का ज़्यादा से ज़्यादा दोगुना।</strong> सारे मिनीगेम के लिए यह एक घड़ी करती है, इसलिए उनमें से किसी को बदलना नहीं पड़ा।"
+ },
+ "9c9d09ffaede": {
+  "en": "It also doesn’t remove the freeze. Look for the reason first. This is for the ones that you can’t prevent, because somebody’s virus scanner has just started.",
+  "t": "यह अटकाव को हटाती भी नहीं। पहले वजह ढूँढिए। यह उनके लिए है जिन्हें आप रोक नहीं सकते, क्योंकि किसी का वायरस स्कैनर अभी-अभी चालू हुआ है।"
+ },
+ "9eb69bdaf818": {
+  "en": "The two fixed numbers are guard rails. The limit is never under 1/30 of a second, so that a fast screen may miss a picture without any effect. It is never over a tenth of a second, however slow the device is.",
+  "t": "दोनों तय संख्याएँ बचाव की रेलिंग हैं। सीमा कभी सेकंड के 1/30 से नीचे नहीं जाती, ताकि तेज़ स्क्रीन बिना असर के एक तस्वीर चूक सके। वह कभी सेकंड के दसवें हिस्से से ऊपर नहीं जाती, डिवाइस कितना भी धीमा हो।"
+ },
+ "9ed5bb1eac99": {
+  "en": "The computer was busy for a moment. When it came back, the app looked at the clock, saw that time had passed, and moved every box to where it should be by now. The math was correct. The person never had a chance.",
+  "t": "कंप्यूटर एक पल के लिए व्यस्त था। लौटने पर ऐप ने घड़ी देखी, पाया कि समय बीत चुका है, और हर डिब्बे को वहाँ पहुँचा दिया जहाँ उसे अब तक होना चाहिए था। हिसाब सही था। उस इंसान को मौका ही नहीं मिला।"
+ },
+ "a03a82a11541": {
+  "en": "<strong>When there’s music.</strong> If things have to match a song, follow the song’s position. The song doesn’t wait, so a steadier clock would slowly drift away from it.",
+  "t": "<strong>जब संगीत हो।</strong> अगर चीज़ों को गाने से मेल खाना है, तो गाने की स्थिति का पीछा कीजिए। गाना इंतज़ार नहीं करता, इसलिए ज़्यादा स्थिर घड़ी धीरे-धीरे उससे दूर खिसक जाएगी।"
+ },
+ "a9ac8f1b7fd6": {
+  "en": "There are two clocks here, and that is on purpose. If the minute also slowed down during a freeze, a slow computer would give people more time. In the game, a test checks exactly that: a freeze of 250 milliseconds moves the fish by one small step, and the round’s timer by the full 250.",
+  "t": "यहाँ दो घड़ियाँ हैं, और यह जान-बूझकर है। अगर अटकाव में मिनट भी धीमा होता, तो धीमा कंप्यूटर लोगों को ज़्यादा समय दे देता। गेम में एक टेस्ट ठीक यही जाँचता है: 250 मिलीसेकंड का अटकाव मछली को एक छोटा क़दम हिलाता है, और दौर के टाइमर को पूरे 250।"
+ },
+ "b94305aea89a": {
+  "en": "This article shows how to build a clock that slows down for such a moment, without giving anybody extra time.",
+  "t": "यह लेख दिखाता है कि ऐसी घड़ी कैसे बनाएँ जो ऐसे पल में धीमी हो जाए, किसी को अतिरिक्त समय दिए बिना।"
+ },
+ "c6d1deae3dc2": {
+  "en": "Step 3: Use it for what moves, and not for what counts",
+  "t": "चरण 3: इसे उसके लिए इस्तेमाल कीजिए जो चलता है, उसके लिए नहीं जो गिना जाता है"
+ },
+ "d27f5ca147cb": {
+  "en": "Step 1: The clock",
+  "t": "चरण 1: घड़ी"
+ },
+ "dcd6f9ed0cd9": {
+  "en": "Your warehouse training app shows boxes on a moving belt, and the trainee taps the ones that are damaged. For most people it works well. Then somebody says that a box “teleported” past them, and that they lost a point for it.",
+  "t": "आपके गोदाम का ट्रेनिंग ऐप चलती बेल्ट पर डिब्बे दिखाता है, और सीखने वाला खराब डिब्बों पर टैप करता है। ज़्यादातर लोगों के लिए यह ठीक चलता है। फिर कोई कहता है कि एक डिब्बा “टेलीपोर्ट” होकर उसके आगे निकल गया, और उसका एक अंक कट गया।"
+ },
+ "f75993db4fa9": {
+  "en": "Step 2: See what it does",
+  "t": "चरण 2: देखिए वह क्या करती है"
+ }
+}

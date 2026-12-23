@@ -1,0 +1,166 @@
+{
+ "0358ec4bb3bf": {
+  "en": "Teach a touch-only app the keyboard and a game controller by sending every press through one function. A seat map in JavaScript, tested with four kinds of input.",
+  "t": "علّم تطبيقًا يعمل باللمس فقط لوحةَ المفاتيح وجهاز التحكم بإرسال كل ضغطة عبر دالة واحدة. خريطة مقاعد بـ JavaScript، مُختبَرة بأربعة أنواع من الإدخال."
+ },
+ "06c001e839fc": {
+  "en": "It wasn’t, because <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/520\">none of those games looks at the screen itself</a>. They only know “a finger is down at this spot”. The computer player that tests them had already been using the same door. So a controller became <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/524\">two virtual fingers</a>: each stick moves one, and a button puts it down. No minigame was changed for it.",
+  "t": "لم يكن كذلك، لأن <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/520\">أيًّا من تلك الألعاب لا تنظر إلى الشاشة نفسها</a>. فهي لا تعرف إلا «هناك إصبع على هذه النقطة». وكان اللاعب الحاسوبي الذي يختبرها يستخدم الباب نفسه من قبل. فأصبح جهاز التحكم <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/524\">إصبعين افتراضيين</a>: تحرك كل عصا إصبعًا، ويضعه زر على الشاشة. ولم تتغير أي لعبة مصغّرة من أجل ذلك."
+ },
+ "0d8d0f72e6b9": {
+  "en": "Games out of 40",
+  "t": "عدد الألعاب من 40"
+ },
+ "12ea01dc9d80": {
+  "en": "This is the promise, so test exactly that. Here, <a href=\"https://playwright.dev/\">Playwright</a> picks the same seat in four ways, with a pretend controller for the last one:",
+  "t": "هذا هو الوعد، فاختبر هذا بالضبط. هنا يختار <a href=\"https://playwright.dev/\">Playwright</a> المقعد نفسه بأربع طرق، بجهاز تحكم وهمي في الأخيرة:"
+ },
+ "14272ce96272": {
+  "en": "A map of 48 seats in 6 rows. Seat B3 is green, and an orange ring, the cursor, is on the seat below and to the right of it. Under the map it says “Seat B3”",
+  "t": "خريطة من 48 مقعدًا في 6 صفوف. المقعد B3 أخضر، وعلى المقعد الواقع أسفله إلى اليمين حلقة برتقالية هي المؤشر. وتحت الخريطة مكتوب “Seat B3”"
+ },
+ "16864d0ff395": {
+  "en": "Step 1: The page",
+  "t": "الخطوة 1: الصفحة"
+ },
+ "1836b2f83641": {
+  "en": "<strong>It doesn’t make everything pleasant.</strong> Forty seats with arrow keys are fine. Four thousand are not, and there you want a search box or a list.",
+  "t": "<strong>لا يجعل كل شيء مريحًا.</strong> أربعون مقعدًا بمفاتيح الأسهم أمر مقبول. أما أربعة آلاف فلا، وهناك تريد مربع بحث أو قائمة."
+ },
+ "207737d284d0": {
+  "en": "This article shows how to avoid the second version. The trick is that the map never learns what a keyboard is.",
+  "t": "توضح هذه المقالة كيف تتجنب النسخة الثانية. والحيلة أن الخريطة لا تعرف أبدًا ما هي لوحة المفاتيح."
+ },
+ "2347475963e6": {
+  "en": "Fine with a faster cursor",
+  "t": "جيدة بمؤشر أسرع"
+ },
+ "2bccb0584dc4": {
+  "en": "The next feature will want to go around it. Somebody adds a double click directly to the map, and the keyboard is left out again. One rule prevents it:",
+  "t": "ستريد الميزة التالية أن تلتف حوله. يضيف أحدهم نقرًا مزدوجًا إلى الخريطة مباشرة، فتُستبعد لوحة المفاتيح من جديد. وقاعدة واحدة تمنع ذلك:"
+ },
+ "2db2d617b053": {
+  "en": "Supporting another device sounds like building the app again. It’s much less if the app never knew about devices in the first place. Before you add the keyboard, ask your agent where the presses come in, and make that one place.",
+  "t": "يبدو دعم جهاز آخر كأنه بناء التطبيق من جديد. لكنه أقل بكثير إن لم يكن التطبيق يعرف شيئًا عن الأجهزة أصلًا. قبل أن تضيف لوحة المفاتيح، اسأل وكيلك من أين تدخل الضغطات، واجعله مكانًا واحدًا."
+ },
+ "372e3cf970e3": {
+  "en": "What went wrong in the game",
+  "t": "ما الذي ساء في اللعبة"
+ },
+ "3d72995a8830": {
+  "en": "When Your App Only Understands a Finger: Adding a Keyboard Without a Rewrite · Blog",
+  "t": "عندما لا يفهم تطبيقك إلا الإصبع: إضافة لوحة المفاتيح دون إعادة الكتابة · المدونة"
+ },
+ "4a06dfe51229": {
+  "en": "Then the agent measured how well that works, with a test player that has to steer a cursor to where a finger would simply land:",
+  "t": "ثم قاس الوكيل مدى نجاح ذلك، بلاعب اختبار عليه أن يوجّه مؤشرًا إلى حيث كان الإصبع سيهبط ببساطة:"
+ },
+ "4e0094f9a285": {
+  "en": "<strong>The first idea for the mouse was wrong.</strong> A mouse is one finger, and some games need two. First, the computer got one half of the screen and the player got the other. Then came a game with two targets side by side in the middle. Now the computer plays whichever finger is farther away from the mouse.",
+  "t": "<strong>كانت الفكرة الأولى للفأرة خاطئة.</strong> الفأرة إصبع واحد، وبعض الألعاب يحتاج إلى إصبعين. في البداية حصل الحاسوب على نصف الشاشة واللاعب على النصف الآخر. ثم جاءت لعبة بهدفين جنبًا إلى جنب في الوسط. والآن يلعب الحاسوب بالإصبع الأبعد عن الفأرة أيًّا كان."
+ },
+ "5062d438739a": {
+  "en": "<strong>Option B: Build a separate version.</strong> A plain list of seats, for example. For some people that is the better tool, and it’s worth having. It doesn’t help somebody who wants to see where the seat is.",
+  "t": "<strong>الخيار ب: أن تبني نسخة منفصلة.</strong> قائمة مقاعد بسيطة مثلًا. هي لبعض الناس الأداة الأفضل، وتستحق أن تكون لديك. لكنها لا تساعد من يريد أن يرى أين يقع المقعد."
+ },
+ "5b8b8b57074e": {
+  "en": "Step 3: Test that all of them end up at the same seat",
+  "t": "الخطوة 3: اختبر أن الجميع ينتهي إلى المقعد نفسه"
+ },
+ "5e0843801a5d": {
+  "en": "<strong>A game had looked through the keyhole.</strong> Two of the minigames <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/1052\">only listened to finger number 0</a>. A real finger usually has that number, and the controller’s didn’t, so those two couldn’t be won. A new test now plays every game with another number.",
+  "t": "<strong>لعبة نظرت من ثقب المفتاح.</strong> كانت اثنتان من الألعاب المصغّرة <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/1052\">تستمعان إلى الإصبع رقم 0 فقط</a>. للإصبع الحقيقي هذا الرقم عادة، ولم يكن لإصبع جهاز التحكم، فلم يكن الفوز بهما ممكنًا. والآن يلعب اختبار جديد كل لعبة برقم آخر."
+ },
+ "69eff9dd0ca4": {
+  "en": "My open source game, <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a>, was made for fingers. It had 40 small games when I asked for controllers and keyboards too. That sounds like 40 pieces of work.",
+  "t": "صُنعت لعبتي مفتوحة المصدر، <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a>، للأصابع. وكانت فيها 40 لعبة صغيرة حين طلبت دعم أجهزة التحكم ولوحات المفاتيح أيضًا. يبدو ذلك 40 قطعة من العمل."
+ },
+ "6d381d59536c": {
+  "en": "The browser helps with part 2. A <code>pointerdown</code> event comes from a mouse, a finger or a pen, so one line covers all three.",
+  "t": "يساعد المتصفح في الجزء 2. يأتي حدث <code>pointerdown</code> من فأرة أو إصبع أو قلم، فيغطي سطر واحد الثلاثة كلها."
+ },
+ "7123a15dceb6": {
+  "en": "Step 4: Protect the door",
+  "t": "الخطوة 4: احمِ الباب"
+ },
+ "75a0531e63cf": {
+  "en": "If a part of your website only works for some of your customers, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you open it for the others.",
+  "t": "إن كان جزء من موقعك يعمل لبعض عملائك فقط، فيمكن لـ <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> مساعدتك على فتحه للآخرين."
+ },
+ "848a8d6a6f19": {
+  "en": "<strong>Ask somebody who uses it.</strong> The tests press keys. They don’t know what it’s like to depend on them.",
+  "t": "<strong>اسأل من يستخدمه.</strong> تضغط الاختبارات المفاتيح. ولا تعرف كيف يكون الاعتماد عليها."
+ },
+ "8bd901ee85c0": {
+  "en": "A module needs a small web server, so run <code>python -m http.server</code> in the folder, and open the address that it shows.",
+  "t": "تحتاج الوحدة البرمجية إلى خادم ويب صغير، فشغّل <code>python -m http.server</code> في المجلد، وافتح العنوان الذي يعرضه."
+ },
+ "9a3f6f58151d": {
+  "en": "One door for every press, and 40 games that never noticed.",
+  "t": "باب واحد لكل ضغطة، و40 لعبة لم تلاحظ شيئًا."
+ },
+ "a0e80995d06d": {
+  "en": "<code>tabindex=\"0\"</code> lets people reach the map with the Tab key. The line under it is read aloud by screen readers whenever it changes.",
+  "t": "يتيح <code>tabindex=\"0\"</code> للناس الوصول إلى الخريطة بمفتاح Tab. وتقرأ قارئات الشاشة السطر الذي تحتها بصوت عالٍ كلما تغيّر."
+ },
+ "a15490a74fe9": {
+  "en": "Step 2: The door, and three translators",
+  "t": "الخطوة 2: الباب وثلاثة مترجمين"
+ },
+ "a6913ceba822": {
+  "en": "You ask what it would take. The map’s code is full of mouse positions, so the first answer is a second version of the map, for the keyboard. From then on, every change has to be made twice.",
+  "t": "تسأل عما يتطلبه ذلك. شيفرة الخريطة مليئة بمواضع الفأرة، فالإجابة الأولى نسخة ثانية من الخريطة للوحة المفاتيح. ومنذ ذلك الحين يجب إجراء كل تغيير مرتين."
+ },
+ "b052babc722c": {
+  "en": "Fine right away",
+  "t": "جيدة فورًا"
+ },
+ "b3ad9b552260": {
+  "en": "<strong>Option C: One door.</strong> The app has a single function for “somebody pressed here”. Each device gets a small translator that calls it.",
+  "t": "<strong>الخيار ج: باب واحد.</strong> في التطبيق دالة واحدة تعني «ضغط أحدهم هنا». ويحصل كل جهاز على مترجم صغير يستدعيها."
+ },
+ "c72840fb33e6": {
+  "en": "<strong>Option A: Handle each device where it’s needed.</strong> The map has code for the mouse, and next to it code for the keyboard, and later code for touch. They slowly begin to behave differently.",
+  "t": "<strong>الخيار أ: أن تعالج كل جهاز حيث تحتاج إليه.</strong> في الخريطة شيفرة للفأرة، وبجوارها شيفرة للوحة المفاتيح، ولاحقًا شيفرة للمس. وتبدأ ببطء تتصرف بشكل مختلف."
+ },
+ "cba5f0da7cc4": {
+  "en": "Save this as <code>seats.js</code> next to it:",
+  "t": "احفظ هذا باسم <code>seats.js</code> بجوارها:"
+ },
+ "cbb7c082940d": {
+  "en": "One door doesn’t make you perfect. Two things are worth knowing:",
+  "t": "الباب الواحد لا يجعلك كاملًا. وهناك أمران يستحقان المعرفة:"
+ },
+ "d0a982f6fa7c": {
+  "en": "When Your App Only Understands a Finger: Adding a Keyboard Without a Rewrite",
+  "t": "عندما لا يفهم تطبيقك إلا الإصبع: إضافة لوحة المفاتيح دون إعادة الكتابة"
+ },
+ "d36dcf516a3f": {
+  "en": "The six have targets that pop up anywhere. A finger is there at once, and a cursor has to travel. So one door gave me most of the work for free, and a short, honest list of the rest.",
+  "t": "في الست أهداف تظهر في أي مكان. الإصبع يصل فورًا، أما المؤشر فعليه أن يسافر. فأعطاني الباب الواحد معظم العمل مجانًا، وقائمة قصيرة صادقة بالباقي."
+ },
+ "d3b313b26851": {
+  "en": "Look at part 1. <code>press</code> gets a point and finds the seat. It doesn’t know who called.",
+  "t": "انظر إلى الجزء 1. تتلقى <code>press</code> نقطة وتعثر على المقعد. ولا تعرف من استدعاها."
+ },
+ "d5aad14491b6": {
+  "en": "Parts 3 and 4 share a cursor. The arrow keys move it by one seat, and the stick moves it smoothly. Both end in the same <code>press</code>:",
+  "t": "يتشارك الجزآن 3 و4 مؤشرًا. تحركه مفاتيح الأسهم مقعدًا واحدًا، وتحركه العصا بسلاسة. وينتهي كلاهما في <code>press</code> نفسها:"
+ },
+ "eb4d982bbcad": {
+  "en": "Need their own idea for a controller",
+  "t": "تحتاج إلى فكرة خاصة بجهاز التحكم"
+ },
+ "edd51aa51984": {
+  "en": "The keyboard’s part is short: press Tab, then right, right, down and space. Ask your agent for the other three.",
+  "t": "جزء لوحة المفاتيح قصير: اضغط Tab، ثم يمين، يمين، أسفل، ومسافة. واطلب من وكيلك الثلاثة الأخرى."
+ },
+ "f29e65c4c4b8": {
+  "en": "<strong>It doesn’t replace the browser’s own buttons.</strong> A normal button already works with every device. Use this only for things that you draw yourself, such as maps, boards and charts.",
+  "t": "<strong>لا يحل محل أزرار المتصفح نفسه.</strong> يعمل الزر العادي مع كل جهاز بالفعل. استخدم هذا للأشياء التي ترسمها بنفسك فقط، مثل الخرائط والألواح والمخططات."
+ },
+ "fc200737ce88": {
+  "en": "Your theater sells tickets on a website, and people pick their seat on a map. It works with a mouse, and it works on a phone. Then somebody writes that they can’t use a mouse, and that the map ignores their keyboard.",
+  "t": "يبيع مسرحك التذاكر على موقع، ويختار الناس مقعدهم على خريطة. تعمل بالفأرة، وتعمل على الهاتف. ثم يكتب أحدهم أنه لا يستطيع استخدام الفأرة، وأن الخريطة تتجاهل لوحة مفاتيحه."
+ }
+}

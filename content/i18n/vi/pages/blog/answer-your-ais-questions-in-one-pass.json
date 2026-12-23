@@ -1,0 +1,158 @@
+{
+ "03071b7d579f": {
+  "en": "Anything that other questions depend on. If you change your mind about “email or text message”, questions 4 and 5 change too.",
+  "t": "Bất cứ điều gì mà các câu hỏi khác phụ thuộc vào. Nếu bạn đổi ý về “email hay tin nhắn”, câu 4 và câu 5 cũng đổi theo."
+ },
+ "0d2a0b49ae79": {
+  "en": "Dump all those questions into tickets so that I can go through them in one pass and reply then all and tell you to review.",
+  "t": "Đổ hết mấy câu hỏi đó vào ticket để tôi xem qua trong một lượt, trả lời tất cả rồi bảo bạn xem lại."
+ },
+ "1eafd9db5ddc": {
+  "en": "When Your AI Keeps Stopping to Ask: Answering Every Question in One Pass · Blog",
+  "t": "Khi AI của bạn cứ dừng lại để hỏi: Trả lời mọi câu hỏi trong một lượt · Blog"
+ },
+ "25e0a196779a": {
+  "en": "<strong>It doesn’t find the question nobody asked.</strong> If the agent never thought about time zones, the list won’t mention them. Reading <a href=\"../mark-what-ai-decided-for-you/\">what the AI decided for you</a> helps with that.",
+  "t": "<strong>Nó không tìm ra câu hỏi mà không ai đặt.</strong> Nếu tác nhân chưa từng nghĩ đến múi giờ, danh sách sẽ không nhắc đến. Đọc <a href=\"../mark-what-ai-decided-for-you/\">những gì AI đã quyết định thay bạn</a> sẽ giúp được phần này."
+ },
+ "2e90c34ae937": {
+  "en": "Step 4: Keep the table",
+  "t": "Bước 4: Giữ lại bảng"
+ },
+ "350346f37ea1": {
+  "en": "The opposite is worse. The agent asks nothing, picks five answers without telling you, and you find out from a customer.",
+  "t": "Trường hợp ngược lại còn tệ hơn. Tác nhân không hỏi gì, tự chọn năm câu trả lời mà không nói với bạn, và bạn biết được chuyện đó từ một khách hàng."
+ },
+ "35d4b7b2379e": {
+  "en": "The fourth line matters most. A default is safe because it can be changed tomorrow. Deleting records, sending an email to everybody or paying for a service can’t be.",
+  "t": "Dòng thứ tư là quan trọng nhất. Một mặc định an toàn vì ngày mai có thể đổi lại. Xóa bản ghi, gửi email cho mọi người hay trả tiền cho một dịch vụ thì không đổi lại được."
+ },
+ "3fa273388b4f": {
+  "en": "Put this in your rules file (<code>CLAUDE.md</code>, <code>AGENTS.md</code>, or whatever your tool reads):",
+  "t": "Đặt đoạn này vào tệp quy tắc của bạn (<code>CLAUDE.md</code>, <code>AGENTS.md</code>, hoặc bất cứ tệp nào công cụ của bạn đọc):"
+ },
+ "3fd23c935123": {
+  "en": "My open source game, <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a>, is built with AI agents. One day three features had open questions at the same time. I asked for this:",
+  "t": "Trò chơi mã nguồn mở của tôi, <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a>, được làm cùng các tác nhân AI. Một ngày nọ, ba tính năng có câu hỏi còn bỏ ngỏ cùng một lúc. Tôi đã yêu cầu thế này:"
+ },
+ "46d89d490782": {
+  "en": "In my game, the agent’s reply had two parts: which pull request holds each answer, and a list called “Defaults I took where there was no answer”. That second list is the one to read twice.",
+  "t": "Trong trò chơi của tôi, câu trả lời của tác nhân có hai phần: pull request nào chứa câu trả lời nào, và một danh sách tên là “Các mặc định tôi đã dùng khi không có câu trả lời”. Danh sách thứ hai mới là thứ nên đọc hai lần."
+ },
+ "4c594a4c53a5": {
+  "en": "Run it with <code>python decisions.py questions.md answers.txt</code>:",
+  "t": "Chạy nó bằng <code>python decisions.py questions.md answers.txt</code>:"
+ },
+ "55460fac2650": {
+  "en": "The script doesn’t treat a plain “yes” as agreement. Question 5 shows why: the default is “no”, so “yes” would change it. The table keeps your word as you wrote it, and a person or the agent reads it.",
+  "t": "Script không coi một chữ “yes” đơn thuần là đồng ý. Câu 5 cho thấy vì sao: mặc định là “no”, nên “yes” sẽ thay đổi nó. Bảng giữ nguyên lời bạn viết, và một người hoặc tác nhân sẽ đọc."
+ },
+ "599a39ae295c": {
+  "en": "Anything where the default would be expensive to undo.",
+  "t": "Bất cứ điều gì mà mặc định sẽ tốn kém nếu phải làm lại."
+ },
+ "62ff35a996df": {
+  "en": "One sentence in that ticket is the reason why it worked: “Merging these doesn’t wait on the answers: the defaults are already built, and answers become follow-up changes.”",
+  "t": "Một câu trong ticket đó là lý do khiến cách này hiệu quả: “Việc merge những thứ này không phải chờ câu trả lời: các mặc định đã được làm xong, còn câu trả lời sẽ thành những thay đổi tiếp theo.”"
+ },
+ "63acacc6ed07": {
+  "en": "Let an AI agent collect its questions in one numbered list, give each a default, and build on the defaults. You answer in a few words, when it suits you.",
+  "t": "Hãy để tác nhân AI gom các câu hỏi vào một danh sách đánh số, cho mỗi câu một phương án mặc định, rồi làm tiếp dựa trên đó. Bạn trả lời bằng vài từ, lúc nào tiện cho bạn."
+ },
+ "646393109e5d": {
+  "en": "Write as little as you like, in <code>answers.txt</code> or in a chat message:",
+  "t": "Viết ngắn tùy ý, trong <code>answers.txt</code> hoặc trong một tin nhắn trò chuyện:"
+ },
+ "65f8600c5319": {
+  "en": "If a question has no default, send it back. An agent that can’t suggest an answer has usually not looked into the problem yet.",
+  "t": "Nếu một câu hỏi không có mặc định, hãy trả nó lại. Tác nhân không gợi ý nổi một câu trả lời thì thường là chưa tìm hiểu vấn đề."
+ },
+ "6cac4aa4fb01": {
+  "en": "<strong>Option B: Tell the agent never to ask.</strong> It works without you, and it decides without you. That is fine for a color, and not for what a customer pays.",
+  "t": "<strong>Phương án B: Bảo tác nhân đừng bao giờ hỏi.</strong> Nó làm việc không cần bạn, và cũng quyết định không cần bạn. Với một màu sắc thì ổn, với số tiền khách hàng phải trả thì không."
+ },
+ "70c6f08cb6f1": {
+  "en": "<strong>Option C: One numbered list, with defaults.</strong> The agent guesses, builds on the guess, and asks you to check it. You answer once, in any order, and you skip whatever you agree with.",
+  "t": "<strong>Phương án C: Một danh sách đánh số, có mặc định.</strong> Tác nhân đoán, làm tiếp dựa trên phỏng đoán, và nhờ bạn kiểm tra. Bạn trả lời một lần, theo thứ tự nào cũng được, và bỏ qua những gì bạn đồng ý."
+ },
+ "791f54ac6a74": {
+  "en": "My answers were short. Some were real decisions, such as “make it 3 pearls for kingdom routes, 5 everything else”. Others were “as is”, “aight” and “nah”. Some questions I skipped.",
+  "t": "Các câu trả lời của tôi đều ngắn. Vài câu là quyết định thật sự, chẳng hạn “tuyến trong vương quốc thì 3 viên ngọc trai, còn lại 5”. Những câu khác là “giữ nguyên”, “ok” và “thôi”. Vài câu hỏi tôi bỏ qua."
+ },
+ "82feee4263a6": {
+  "en": "<strong>A default is still a guess.</strong> Building on it is cheap for one day and expensive after a month. Answer within a day or two.",
+  "t": "<strong>Mặc định vẫn là một phỏng đoán.</strong> Làm tiếp dựa trên nó thì rẻ trong một ngày và đắt sau một tháng. Hãy trả lời trong vòng một hai ngày."
+ },
+ "8a83ab156c68": {
+  "en": "<strong>Long lists get tired answers.</strong> My longest list had nine questions. If yours grows past that, ask the agent to put the ones that matter most on top.",
+  "t": "<strong>Danh sách dài sẽ nhận những câu trả lời mệt mỏi.</strong> Danh sách dài nhất của tôi có chín câu hỏi. Nếu của bạn dài hơn thế, hãy bảo tác nhân đặt những câu quan trọng nhất lên đầu."
+ },
+ "8b9e1f9341b5": {
+  "en": "Step 2: Read a list like this one",
+  "t": "Bước 2: Đọc một danh sách như thế này"
+ },
+ "9bc50c82add0": {
+  "en": "You ask an AI agent to add booking reminders to your website. After a minute it stops: when should the reminder go out? You answer. Two minutes later it asks whether you want email or text messages. You answer again. By the fifth question, you have spent the evening next to the computer, and you could have made the change yourself.",
+  "t": "Bạn nhờ một tác nhân AI thêm lời nhắc lịch hẹn vào trang web. Sau một phút nó dừng lại: lời nhắc nên gửi lúc nào? Bạn trả lời. Hai phút sau nó hỏi bạn muốn email hay tin nhắn. Bạn lại trả lời. Đến câu hỏi thứ năm, bạn đã ngồi cả buổi tối bên máy tính, và đáng lẽ bạn đã có thể tự làm thay đổi đó."
+ },
+ "9d2cb9983c11": {
+  "en": "Some questions shouldn’t wait for the evening. Ask your agent to put these on top, on their own:",
+  "t": "Có những câu hỏi không nên đợi đến tối. Hãy bảo tác nhân đặt chúng lên đầu, tách riêng ra:"
+ },
+ "a6a5b4be1015": {
+  "en": "<strong>Fare:</strong> still 5 pearls a circle, paid up front. Should a long trip be cheaper per circle, now that it costs days too? <em>Default: as is.</em>",
+  "t": "<strong>Giá vé:</strong> vẫn là 5 viên ngọc trai mỗi vòng, trả trước. Chuyến đi dài có nên rẻ hơn tính theo mỗi vòng không, khi giờ đây nó còn tốn cả ngày? <em>Mặc định: giữ nguyên.</em>"
+ },
+ "a7693a813d82": {
+  "en": "When Your AI Keeps Stopping to Ask: Answering Every Question in One Pass",
+  "t": "Khi AI của bạn cứ dừng lại để hỏi: Trả lời mọi câu hỏi trong một lượt"
+ },
+ "b991a564f644": {
+  "en": "If you want AI agents that move forward without deciding your business for you, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you set up the rules.",
+  "t": "Nếu bạn muốn có những tác nhân AI vẫn tiến lên mà không quyết định công việc kinh doanh thay bạn, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> có thể giúp bạn thiết lập các quy tắc."
+ },
+ "bb4eb499db1f": {
+  "en": "<strong>Option A: Answer as they come.</strong> Each answer is fresh and exact. You are also stuck at the keyboard, because the work stops whenever you leave.",
+  "t": "<strong>Phương án A: Trả lời từng câu khi nó đến.</strong> Mỗi câu trả lời đều mới và chính xác. Bạn cũng bị kẹt bên bàn phím, vì công việc dừng lại mỗi khi bạn rời đi."
+ },
+ "ce17d2a93da4": {
+  "en": "<a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/259\">The ticket</a> that came back pointed to three lists, with 25 numbered questions between them. Each one ended with its default. Here is one, about how much travel should cost in the game:",
+  "t": "<a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/259\">Ticket</a> nhận được dẫn đến ba danh sách, tổng cộng 25 câu hỏi được đánh số. Mỗi câu kết thúc bằng mặc định của nó. Đây là một câu, về việc đi lại trong trò chơi nên tốn bao nhiêu:"
+ },
+ "d375809084d2": {
+  "en": "This article shows a third way: the agent writes all of its questions down at once, each with the answer that it will use if you say nothing. Then it keeps working.",
+  "t": "Bài viết này chỉ ra cách thứ ba: tác nhân viết ra tất cả câu hỏi cùng một lúc, mỗi câu kèm câu trả lời mà nó sẽ dùng nếu bạn không nói gì. Rồi nó làm việc tiếp."
+ },
+ "e2ad57db1122": {
+  "en": "An agent that asks good questions is worth more than one that never asks. The trouble is only the timing. With one list and a default for each question, your agent keeps its pace and you keep the decisions, even when your whole answer is “nah”.",
+  "t": "Một tác nhân biết đặt câu hỏi hay đáng giá hơn một tác nhân không bao giờ hỏi. Vấn đề chỉ là thời điểm. Với một danh sách và một mặc định cho mỗi câu, tác nhân giữ được nhịp của nó còn bạn giữ quyền quyết định, kể cả khi toàn bộ câu trả lời của bạn là “thôi”."
+ },
+ "e3f3a8cb8778": {
+  "en": "When to answer right away",
+  "t": "Khi nào nên trả lời ngay"
+ },
+ "e66ac4b283c9": {
+  "en": "Numbered questions, a default for each, and no waiting.",
+  "t": "Câu hỏi được đánh số, mỗi câu có một mặc định, và không phải chờ đợi."
+ },
+ "ecc6c6fcbb3a": {
+  "en": "Step 1: Give the agent the rule",
+  "t": "Bước 1: Đưa quy tắc cho tác nhân"
+ },
+ "f445304cbc11": {
+  "en": "This is what a good list looks like for the reminders. Save it as <code>questions.md</code>:",
+  "t": "Đây là một danh sách tốt cho phần lời nhắc. Lưu nó với tên <code>questions.md</code>:"
+ },
+ "fdaa6bb66db5": {
+  "en": "Step 3: Answer by number",
+  "t": "Bước 3: Trả lời theo số"
+ },
+ "fdd131ad1f5f": {
+  "en": "Anything about what you promise to a customer, such as prices, deadlines and privacy.",
+  "t": "Bất cứ điều gì liên quan đến lời hứa với khách hàng, như giá cả, thời hạn và quyền riêng tư."
+ },
+ "ff8c28ccbd7a": {
+  "en": "The risk of this method is the question that you skipped by accident. After a week, nobody remembers whether question 3 was your decision or a guess. So the last step is a table that keeps the two apart. An agent can write it, or this script can. Save it as <code>decisions.py</code>:",
+  "t": "Rủi ro của cách này là câu hỏi mà bạn vô tình bỏ qua. Sau một tuần, chẳng ai nhớ câu 3 là quyết định của bạn hay là một phỏng đoán. Vì vậy bước cuối cùng là một bảng tách riêng hai thứ đó. Tác nhân có thể viết bảng này, hoặc script sau cũng làm được. Lưu nó với tên <code>decisions.py</code>:"
+ }
+}

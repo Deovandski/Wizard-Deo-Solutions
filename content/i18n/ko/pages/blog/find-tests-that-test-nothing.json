@@ -1,0 +1,158 @@
+{
+ "00c400b546ac": {
+  "en": "It makes one small change, runs the tests, puts the line back, and goes on to the next one. Commit your work before you run it, so that git can bring the file back if something interrupts the script.",
+  "t": "작은 변경을 하나 하고, 테스트를 돌리고, 줄을 되돌리고, 다음으로 넘어갑니다. 실행하기 전에 작업을 커밋하세요. 무언가가 스크립트를 중단시켜도 git이 파일을 되살릴 수 있습니다."
+ },
+ "07c76e1e83e1": {
+  "en": "When All Tests Pass and the App Is Broken: Finding Tests That Test Nothing · Blog",
+  "t": "모든 테스트가 통과하는데 앱은 망가져 있을 때: 아무것도 테스트하지 않는 테스트 찾기 · 블로그"
+ },
+ "1531274cb088": {
+  "en": "Save this as <code>break_it.py</code> in the same folder:",
+  "t": "같은 폴더에 <code>break_it.py</code>로 저장하세요."
+ },
+ "1f625c82e80d": {
+  "en": "When All Tests Pass and the App Is Broken: Finding Tests That Test Nothing",
+  "t": "모든 테스트가 통과하는데 앱은 망가져 있을 때: 아무것도 테스트하지 않는 테스트 찾기"
+ },
+ "1f7d807f31e3": {
+  "en": "<strong>The missing edge.</strong> Shipping is tested for 20 and 200. The rule changes at 75, and nobody asks about 75.",
+  "t": "<strong>빠진 경계.</strong> 배송비는 20과 200으로 테스트합니다. 규칙은 75에서 바뀌는데, 75를 묻는 사람은 없습니다."
+ },
+ "21f728fd0182": {
+  "en": "<strong>The weak question.</strong> <code>assertTrue(to_pay(20))</code> accepts every amount except zero.",
+  "t": "<strong>약한 질문.</strong> <code>assertTrue(to_pay(20))</code>은 0이 아닌 모든 금액을 받아들입니다."
+ },
+ "28d7b578fcf3": {
+  "en": "There are three tests now instead of four. Run the script again:",
+  "t": "이제 테스트는 네 개가 아니라 세 개입니다. 스크립트를 다시 돌리세요."
+ },
+ "2b6ccaafef8b": {
+  "en": "The first line is the cheapest version of this whole article. A test that you have seen fail works. My game’s pull requests now say it in a sentence, such as “Without the fix, the new test fails all three checks. With it, it passes.”",
+  "t": "첫 줄은 이 글 전체의 가장 값싼 버전입니다. 실패하는 것을 본 적 있는 테스트는 작동합니다. 제 게임의 풀 리퀘스트는 이제 한 문장으로 말합니다. “수정 없이는 새 테스트의 확인 세 가지가 모두 실패합니다. 수정하면 통과합니다.”"
+ },
+ "2d130f743af3": {
+  "en": "Step 3: Read the list",
+  "t": "3단계: 목록 읽기"
+ },
+ "2f26bd922a83": {
+  "en": "<strong>It gets slow.</strong> Every change runs all of the tests. Use it on the files where a mistake costs money.",
+  "t": "<strong>느려집니다.</strong> 변경마다 모든 테스트를 돌립니다. 실수가 돈이 되는 파일에 쓰세요."
+ },
+ "32985033e6f6": {
+  "en": "<strong>The script knows six kinds of mistakes.</strong> Bigger tools know many more. For Python, look at <a href=\"https://pypi.org/project/mutmut/\">mutmut</a>, and for JavaScript at <a href=\"https://stryker-mutator.io/\">Stryker</a>. The word to search for is “mutation testing”.",
+  "t": "<strong>스크립트가 아는 실수는 여섯 종류입니다.</strong> 더 큰 도구는 훨씬 많이 압니다. Python이라면 <a href=\"https://pypi.org/project/mutmut/\">mutmut</a>, JavaScript라면 <a href=\"https://stryker-mutator.io/\">Stryker</a>를 보세요. 검색할 말은 “뮤테이션 테스트”입니다."
+ },
+ "47887e285b43": {
+  "en": "<strong>Option A: Read all of the tests.</strong> You will find some. After the twentieth, they all look right.",
+  "t": "<strong>옵션 A: 테스트를 모두 읽기.</strong> 몇 개는 찾습니다. 스무 번째를 넘기면 다 맞아 보입니다."
+ },
+ "488864e799dd": {
+  "en": "This is <code>cart.py</code>:",
+  "t": "이것이 <code>cart.py</code>입니다."
+ },
+ "4c57e7e78983": {
+  "en": "Six of seven changes went unnoticed. You could have turned the total into a subtraction, and all of the tests would have passed. Each miss has one of three typical reasons:",
+  "t": "변경 일곱 개 중 여섯 개를 아무도 알아채지 못했습니다. 합계를 뺄셈으로 바꿔도 테스트는 모두 통과했을 것입니다. 놓친 것마다 흔한 세 가지 이유 중 하나가 있습니다."
+ },
+ "53ebe1563584": {
+  "en": "One more place to look",
+  "t": "한 군데 더 볼 곳"
+ },
+ "580298b1a5b1": {
+  "en": "<strong>It can’t find code that is missing.</strong> If nobody thought about expired discount codes, there is no line to break.",
+  "t": "<strong>없는 코드는 찾지 못합니다.</strong> 만료된 할인 코드를 아무도 생각하지 않았다면 망가뜨릴 줄이 없습니다."
+ },
+ "684d7b7417ed": {
+  "en": "You look at the test for discounts. It is there, it is green, and it goes through a list of cases. The list is empty.",
+  "t": "할인 테스트를 봅니다. 있고, 초록색이고, 사례 목록을 하나씩 훑습니다. 그 목록은 비어 있습니다."
+ },
+ "6f36fef3847d": {
+  "en": "Look at the comment about the cache. Python keeps a compiled copy of each file, and if a change has the same length and happens within the same second, it can use the old copy. The first version of this script did exactly that. It reported a line as missed although a test covers it. A tool that looks for broken tests had tested nothing.",
+  "t": "캐시에 대한 주석을 보세요. Python은 파일마다 컴파일한 사본을 두는데, 변경의 길이가 같고 같은 1초 안에 일어나면 옛 사본을 쓸 수 있습니다. 이 스크립트의 첫 버전이 바로 그랬습니다. 테스트가 확인하는 줄을 놓쳤다고 보고했습니다. 망가진 테스트를 찾는 도구가 아무것도 테스트하지 않은 것입니다."
+ },
+ "703666347a50": {
+  "en": "Green tests can hide a broken app. A short Python script breaks your code one line at a time and lists every change that your tests don't notice.",
+  "t": "초록색 테스트 뒤에 망가진 앱이 숨어 있을 수 있습니다. 짧은 Python 스크립트가 코드를 한 줄씩 망가뜨려 보고, 테스트가 알아채지 못한 변경을 모두 나열합니다."
+ },
+ "7e54c1bb0928": {
+  "en": "AI agents write tests quickly, and it is easy to feel safe behind 40 green lines. Break one line and see what happens. If nobody complains, you know what to do next.",
+  "t": "AI 에이전트는 테스트를 빨리 쓰고, 초록 줄 40개 뒤에 있으면 안전하다고 느끼기 쉽습니다. 한 줄을 망가뜨리고 무슨 일이 생기는지 보세요. 아무도 불평하지 않으면 다음에 할 일을 아는 것입니다."
+ },
+ "85f0dd22c711": {
+  "en": "Step 1: A cart with suspicious tests",
+  "t": "1단계: 수상한 테스트가 달린 장바구니"
+ },
+ "89584acce5e9": {
+  "en": "And this is <code>test_cart.py</code>. It has four tests, with good names:",
+  "t": "그리고 이것이 <code>test_cart.py</code>입니다. 이름이 그럴듯한 테스트가 네 개 있습니다."
+ },
+ "8a1b263e087d": {
+  "en": "<strong>Some misses don’t matter.</strong> If a change makes no difference to anybody, you don’t need a test for it.",
+  "t": "<strong>놓쳐도 상관없는 것도 있습니다.</strong> 변경이 누구에게도 차이를 만들지 않는다면 테스트가 필요 없습니다."
+ },
+ "953f39809b75": {
+  "en": "Step 4: Ask better questions",
+  "t": "4단계: 더 나은 질문 하기"
+ },
+ "95b8f8200414": {
+  "en": "<strong>The empty list.</strong> <code>test_discount</code> loops over no cases, so it checks nothing.",
+  "t": "<strong>빈 목록.</strong> <code>test_discount</code>는 사례가 없는 목록을 도니 아무것도 확인하지 않습니다."
+ },
+ "9f4376425650": {
+  "en": "<strong>The game in which you couldn’t fish.</strong> A small effect was added: the picture shakes when the main character is restless. One line had the wrong object in it. After that, when a fish bit, nothing happened. It is a fishing game, and for four days nobody could catch a fish. Every test passed. They checked the minigames one by one, but <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/868\">no test ever had a fish bite</a> on a real fishing trip and then looked whether a minigame started. An agent found it while it was taking screenshots.",
+  "t": "<strong>낚시를 할 수 없는 게임.</strong> 작은 효과가 추가되었습니다. 주인공이 안절부절못하면 화면이 흔들립니다. 한 줄에 엉뚱한 객체가 들어 있었습니다. 그 뒤로는 물고기가 물어도 아무 일도 일어나지 않았습니다. 낚시 게임인데, 나흘 동안 아무도 물고기를 잡을 수 없었습니다. 모든 테스트가 통과했습니다. 미니게임을 하나하나 확인했지만, <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/868\">실제 낚시 여행에서 물고기가 물게 한</a> 다음 미니게임이 시작되는지 본 테스트는 하나도 없었습니다. 스크린샷을 찍던 에이전트가 찾아냈습니다."
+ },
+ "a4e2619d850f": {
+  "en": "A passing test tells you that nothing failed. It doesn’t tell you that anything was checked. This article shows how to find out, with a script that breaks your code on purpose.",
+  "t": "통과한 테스트는 아무것도 실패하지 않았다고 말해 줍니다. 무언가를 확인했다고 말해 주지는 않습니다. 이 글은 일부러 코드를 망가뜨리는 스크립트로 그것을 알아내는 방법을 보여 줍니다."
+ },
+ "b6db3c85d973": {
+  "en": "Step 5: Give your agent the rule",
+  "t": "5단계: 에이전트에게 규칙 주기"
+ },
+ "be00b8b95df2": {
+  "en": "<code>python -m unittest</code> says “Ran 4 tests” and “OK”.",
+  "t": "<code>python -m unittest</code>는 “Ran 4 tests”와 “OK”라고 말합니다."
+ },
+ "c29ba7e91645": {
+  "en": "Break your code on purpose, and see who notices.",
+  "t": "일부러 코드를 망가뜨리고, 누가 알아채는지 보기."
+ },
+ "c3326ed3115c": {
+  "en": "<strong>Option B: Measure the coverage.</strong> A coverage tool shows which lines ran during the tests. A line can run without anybody looking at the result.",
+  "t": "<strong>옵션 B: 커버리지 재기.</strong> 커버리지 도구는 테스트 중에 어떤 줄이 실행되었는지 보여 줍니다. 줄은 아무도 결과를 보지 않아도 실행될 수 있습니다."
+ },
+ "c53a17d804a4": {
+  "en": "The last line would have caught my fishing bug. Start a trip, wait for a bite, and check that a minigame is running.",
+  "t": "마지막 줄이 있었다면 제 낚시 버그를 잡았을 것입니다. 여행을 시작하고, 물기를 기다리고, 미니게임이 돌고 있는지 확인하는 것입니다."
+ },
+ "c8fb2dabc63e": {
+  "en": "If you have inherited code with a lot of tests and little trust in them, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you find out which ones are awake.",
+  "t": "테스트는 많은데 믿음은 적은 코드를 물려받았다면, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a>가 어떤 테스트가 깨어 있는지 알아내도록 도와드립니다."
+ },
+ "c9fedb4e339e": {
+  "en": "<strong>Option C: Break the code and see whether a test complains.</strong> If you turn “+” into “-” and everything is still green, nobody is watching that line.",
+  "t": "<strong>옵션 C: 코드를 망가뜨리고 테스트가 불평하는지 보기.</strong> “+”를 “-”로 바꿨는데 모두 초록색이라면, 그 줄은 아무도 지켜보지 않습니다."
+ },
+ "cce054b9a804": {
+  "en": "<strong>The test that skipped its first screen.</strong> One test opens every screen of the game and prints “SMOKE OK” if nothing breaks. It started a moment too early, so the first screen failed to open and was skipped, on every single run. The test <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/130\">still printed SMOKE OK</a>.",
+  "t": "<strong>첫 화면을 건너뛴 테스트.</strong> 게임의 모든 화면을 열어 보고 아무것도 깨지지 않으면 “SMOKE OK”를 출력하는 테스트가 있습니다. 조금 너무 일찍 시작해서 첫 화면이 열리지 않았고, 매번 건너뛰었습니다. 그래도 테스트는 <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/130\">여전히 SMOKE OK를 출력했습니다</a>."
+ },
+ "cebc5708c39e": {
+  "en": "It happened twice in my open source game, <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a>.",
+  "t": "제 오픈 소스 게임 <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a>에서 두 번 있었던 일입니다."
+ },
+ "da0a7a899c5c": {
+  "en": "Step 2: Break it, one line at a time",
+  "t": "2단계: 한 줄씩 망가뜨리기"
+ },
+ "e463ca00a3a1": {
+  "en": "Your AI agent wrote the shopping cart and 40 tests for it. All of them pass, after every change, for weeks. Then a customer writes that the discount code does nothing.",
+  "t": "AI 에이전트가 장바구니와 그 테스트 40개를 썼습니다. 몇 주 동안, 변경할 때마다 모두 통과합니다. 그러다 고객이 할인 코드가 아무 일도 하지 않는다고 씁니다."
+ },
+ "f51925714bd4": {
+  "en": "A test can also pass while the program complains. In my game, two tests printed errors to the log and ended with “OK” all the same. The build now <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/637\">reads the log too</a>, and it stops when it finds an error in there, even if every test passed.",
+  "t": "프로그램이 불평하는데도 테스트는 통과할 수 있습니다. 제 게임에서는 테스트 두 개가 로그에 오류를 출력하고도 “OK”로 끝났습니다. 이제 빌드는 <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/637\">로그도 읽고</a>, 거기서 오류를 찾으면 모든 테스트가 통과했더라도 멈춥니다."
+ }
+}

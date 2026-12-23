@@ -1,0 +1,142 @@
+{
+ "01a0c4502d36": {
+  "en": "<strong>Not everything is one to one.</strong> If the designer wants two pictures where you planned one, that is a conversation and a change in the code.",
+  "t": "<strong>सब कुछ एक के बदले एक नहीं होता।</strong> अगर डिज़ाइनर वहाँ दो तस्वीरें चाहे जहाँ आपने एक सोची थी, तो यह एक बातचीत है और कोड में बदलाव।"
+ },
+ "058c513037e5": {
+  "en": "Step 1: Two folders",
+  "t": "चरण 1: दो फ़ोल्डर"
+ },
+ "0aa012917ce1": {
+  "en": "<strong>Option B: Replace them in the code when they come.</strong> Each delivery is a task for a developer, and nobody knows what’s still missing.",
+  "t": "<strong>विकल्प B: आने पर उन्हें कोड में बदलना।</strong> हर खेप एक डेवलपर का काम है, और किसी को नहीं पता कि अभी क्या बाकी है।"
+ },
+ "0e7c1093c24e": {
+  "en": "They shouldn’t need a developer, and they don’t need to know Git by heart. Write one page with the steps. If they use an AI assistant, write a page for that as well. The important lines are the limits:",
+  "t": "उन्हें डेवलपर की ज़रूरत नहीं पड़नी चाहिए, और Git रटने की भी नहीं। चरणों वाला एक पेज लिखिए। अगर वे AI असिस्टेंट इस्तेमाल करते हैं, तो उसके लिए भी एक पेज लिखिए। ज़रूरी पंक्तियाँ सीमाओं वाली हैं:"
+ },
+ "1d8801c9392e": {
+  "en": "<strong>Option A: Wait for the pictures.</strong> Nothing has to be replaced. Nothing can be tried either.",
+  "t": "<strong>विकल्प A: तस्वीरों का इंतज़ार करना।</strong> कुछ बदलना नहीं पड़ता। कुछ आज़माया भी नहीं जा सकता।"
+ },
+ "1fd50264bd50": {
+  "en": "The third line is there because assistants like to help. A resized drawing looks fine to them and wrong to the person who drew it.",
+  "t": "तीसरी पंक्ति इसलिए है कि असिस्टेंट को मदद करना पसंद है। आकार बदली हुई ड्रॉइंग उन्हें ठीक लगती है और बनाने वाले को गलत।"
+ },
+ "3d0258201d78": {
+  "en": "Your new online shop is ready, except for the pictures. The photographer comes next month. Until then, there are gray boxes with “photo here”, and somebody has written <code>placeholder_final2.png</code> in eleven places in the code.",
+  "t": "आपकी नई ऑनलाइन दुकान तैयार है, बस तस्वीरें नहीं हैं। फ़ोटोग्राफ़र अगले महीने आएगा। तब तक “फ़ोटो यहाँ” लिखे धूसर बॉक्स हैं, और किसी ने कोड में ग्यारह जगह <code>placeholder_final2.png</code> लिख दिया है।"
+ },
+ "472451bde0ba": {
+  "en": "When the photos arrive, they come in three deliveries. They have other names and other sizes. A developer spends two days on replacing them, one by one. A gray box stays on the page for terms and conditions until a customer finds it.",
+  "t": "फ़ोटो आती हैं तो तीन खेप में। उनके नाम अलग हैं और आकार भी। एक डेवलपर दो दिन उन्हें एक-एक करके बदलने में लगाता है। नियम और शर्तों वाले पेज पर एक धूसर बॉक्स तब तक रहता है जब तक किसी ग्राहक को नहीं मिलता।"
+ },
+ "4c0570d7de3b": {
+  "en": "This article shows how to prepare for that day, so that a delivered picture appears by itself.",
+  "t": "यह लेख दिखाता है कि उस दिन की तैयारी कैसे करें, ताकि आई हुई तस्वीर अपने आप दिखने लगे।"
+ },
+ "57de489737ad": {
+  "en": "Files that come from people have typing mistakes in their names, and sizes that are almost right. Save this as <code>check_art.py</code>:",
+  "t": "लोगों से आई फ़ाइलों के नामों में टाइपिंग की गलतियाँ होती हैं, और आकार लगभग सही होते हैं। इसे <code>check_art.py</code> नाम से सहेजें:"
+ },
+ "5cf0ddd2265f": {
+  "en": "Two folders with the same names, and nobody has to touch the code.",
+  "t": "एक जैसे नामों वाले दो फ़ोल्डर, और किसी को कोड नहीं छूना पड़ता।"
+ },
+ "60434602635e": {
+  "en": "<strong>The status shows itself.</strong> As soon as a file arrives, the game’s list of pictures says “Illustrator WIP”. It says “done” only when I have approved it.",
+  "t": "<strong>स्थिति खुद दिखती है।</strong> फ़ाइल आते ही गेम की तस्वीरों की सूची कहती है “Illustrator WIP”। वह “done” तभी कहती है जब मैंने उसे मंज़ूर कर दिया हो।"
+ },
+ "60f082dc5532": {
+  "en": "My open source game, <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a>, runs on placeholder art, and an illustrator is going to replace it over time. I didn’t want the two of us to wait for each other, so I asked for a way of working: a folder for the illustrator, a pull request for each delivery, and",
+  "t": "मेरा ओपन सोर्स गेम, <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a>, प्लेसहोल्डर आर्ट पर चलता है, और एक इलस्ट्रेटर उसे धीरे-धीरे बदलने वाला है। मैं नहीं चाहता था कि हम दोनों एक-दूसरे का इंतज़ार करें, इसलिए मैंने काम करने का एक तरीका माँगा: इलस्ट्रेटर के लिए एक फ़ोल्डर, हर खेप के लिए एक पुल रिक्वेस्ट, और"
+ },
+ "65aef558ec20": {
+  "en": "Step 3: Check the delivery",
+  "t": "चरण 3: खेप जाँचिए"
+ },
+ "786d18a29990": {
+  "en": "From a game standpoint when compiling prefer the Illustrator version if it exists over the placeholder",
+  "t": "गेम के नज़रिए से, कंपाइल करते समय इलस्ट्रेटर वाला रूप मौजूद हो तो प्लेसहोल्डर की जगह उसे चुनो"
+ },
+ "8670248952ac": {
+  "en": "The two placeholder lines are your list of what’s still missing. Nobody has to keep it up to date.",
+  "t": "दोनों placeholder पंक्तियाँ आपकी सूची हैं कि अभी क्या बाकी है। किसी को उसे ताज़ा रखने की ज़रूरत नहीं।"
+ },
+ "872c54ddca7a": {
+  "en": "This is a delivery of three pictures:",
+  "t": "यह तीन तस्वीरों की एक खेप है:"
+ },
+ "8af1485ae5ea": {
+  "en": "Every place in your app that shows a picture asks this function:",
+  "t": "आपके ऐप की हर वह जगह जो तस्वीर दिखाती है, इसी फ़ंक्शन से पूछती है:"
+ },
+ "8d50560d1dca": {
+  "en": "This only works if there are no exceptions, so let your agent do the boring part:",
+  "t": "यह तभी चलता है जब कोई अपवाद न हो, तो बोरिंग हिस्सा अपने एजेंट को करने दीजिए:"
+ },
+ "9cdf0e5f58d3": {
+  "en": "So far, the folder is empty, and the game runs all the same. That’s the point.",
+  "t": "अब तक फ़ोल्डर खाली है, और गेम फिर भी चलता है। यही तो बात है।"
+ },
+ "9d04fafc69de": {
+  "en": "Placeholders aren’t embarrassing. They’re a promise about size and place, and the final art only has to keep it. Agree on the names on the first day, and the last picture can arrive on the evening before the launch without anybody calling a developer.",
+  "t": "प्लेसहोल्डर शर्म की बात नहीं हैं। वे आकार और जगह का एक वादा हैं, और अंतिम आर्ट को बस उसे निभाना है। पहले दिन नामों पर सहमत हो जाइए, और आखिरी तस्वीर लॉन्च से पहले की शाम को भी आ सकती है, बिना किसी के डेवलपर को बुलाए।"
+ },
+ "9edb1977a483": {
+  "en": "<strong>Option C: Two folders with the same names.</strong> The app looks in the final folder first. If the picture isn’t there yet, it takes the placeholder. A delivery is only files.",
+  "t": "<strong>विकल्प C: एक जैसे नामों वाले दो फ़ोल्डर।</strong> ऐप पहले अंतिम फ़ोल्डर में देखता है। अगर तस्वीर अभी वहाँ नहीं है, तो वह प्लेसहोल्डर लेता है। खेप बस फ़ाइलें हैं।"
+ },
+ "a0c2060841b6": {
+  "en": "<strong>Same path, same name.</strong> <code>placeholder/characters/sinoi.png</code> becomes <code>illustrations/characters/sinoi.png</code>. There is no list to maintain.",
+  "t": "<strong>वही पथ, वही नाम।</strong> <code>placeholder/characters/sinoi.png</code> बन जाता है <code>illustrations/characters/sinoi.png</code>। सँभालने के लिए कोई सूची नहीं है।"
+ },
+ "bf655499ea7f": {
+  "en": "<strong>The original is never touched.</strong> If a size is wrong, the tools report it. They don’t “fix” the art.",
+  "t": "<strong>मूल को कभी छुआ नहीं जाता।</strong> आकार गलत हो, तो टूल उसकी रिपोर्ट करते हैं। वे आर्ट को “ठीक” नहीं करते।"
+ },
+ "bfaf5ac9595e": {
+  "en": "Step 4: Let designers deliver on their own",
+  "t": "चरण 4: डिज़ाइनर को खुद खेप देने दीजिए"
+ },
+ "c36304e5e920": {
+  "en": "<strong>It checks sizes, and not taste.</strong> Somebody has to look at each picture on the page, at least once.",
+  "t": "<strong>यह आकार जाँचता है, पसंद नहीं।</strong> किसी को पेज पर हर तस्वीर कम से कम एक बार देखनी होगी।"
+ },
+ "c585865949f3": {
+  "en": "When the Pictures Come Last: Letting Final Art Replace the Placeholder · Blog",
+  "t": "जब तस्वीरें सबसे आख़िर में आएँ: असली आर्ट को प्लेसहोल्डर की जगह लेने देना · ब्लॉग"
+ },
+ "cf3d274be061": {
+  "en": "<strong>PNG only.</strong> For photos in JPEG or WebP, use a library such as Pillow to read the size.",
+  "t": "<strong>सिर्फ़ PNG।</strong> JPEG या WebP फ़ोटो का आकार पढ़ने के लिए Pillow जैसी लाइब्रेरी इस्तेमाल कीजिए।"
+ },
+ "d00829d5b764": {
+  "en": "If your project is waiting for somebody else’s files, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you keep going until they come.",
+  "t": "अगर आपका प्रोजेक्ट किसी और की फ़ाइलों का इंतज़ार कर रहा है, तो उनके आने तक आगे बढ़ते रहने में <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> आपकी मदद कर सकता है।"
+ },
+ "d330c12f5527": {
+  "en": "The soup is fine, and it’s already in the shop. The header has the wrong shape and would have pushed the page down. “Bread-v2.png” doesn’t replace anything, because nothing has that name. Without the check, the designer would believe that the bread was delivered, and you would believe that it wasn’t.",
+  "t": "सूप ठीक है, और पहले से दुकान में है। हेडर का आकार गलत है और वह पेज को नीचे धकेल देता। “Bread-v2.png” किसी की जगह नहीं लेती, क्योंकि उस नाम का कुछ है ही नहीं। जाँच न होती, तो डिज़ाइनर मानता कि ब्रेड दे दी गई, और आप मानते कि नहीं दी गई।"
+ },
+ "da193bd88cda": {
+  "en": "<strong>Browsers keep old pictures.</strong> A new version with the same name may not show up at once. Many build tools solve this by adding a code to the file name.",
+  "t": "<strong>ब्राउज़र पुरानी तस्वीरें रखते हैं।</strong> उसी नाम का नया रूप शायद तुरंत न दिखे। कई बिल्ड टूल फ़ाइल के नाम में एक कोड जोड़कर यह हल करते हैं।"
+ },
+ "e78de6757963": {
+  "en": "Make the placeholders in the right size from the beginning. They are your order to the designer: this many pictures, with these names, this large. An AI agent can create them with the size written on each.",
+  "t": "प्लेसहोल्डर शुरू से सही आकार में बनाइए। वे डिज़ाइनर को आपका ऑर्डर हैं: इतनी तस्वीरें, इन नामों से, इतनी बड़ी। AI एजेंट उन्हें बना सकता है और हर एक पर आकार लिख सकता है।"
+ },
+ "f28453c8ae8a": {
+  "en": "<strong>Half a delivery can’t break anything.</strong> An animation is two files, a picture and a description. The new one counts only if both are there.",
+  "t": "<strong>आधी खेप कुछ नहीं तोड़ सकती।</strong> ऐनिमेशन दो फ़ाइलें है, एक तस्वीर और एक विवरण। नई वाली तभी गिनी जाती है जब दोनों हों।"
+ },
+ "f4194b3570bb": {
+  "en": "<a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/438\">What came out</a> has a few details that I’d use anywhere:",
+  "t": "<a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/438\">जो निकला</a>, उसमें कुछ बारीकियाँ हैं जिन्हें मैं कहीं भी इस्तेमाल करूँगा:"
+ },
+ "f7ccf5c0b71a": {
+  "en": "Save this as <code>art.py</code>:",
+  "t": "इसे <code>art.py</code> नाम से सहेजें:"
+ }
+}

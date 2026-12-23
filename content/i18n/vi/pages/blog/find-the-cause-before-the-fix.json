@@ -1,0 +1,194 @@
+{
+ "03453c3b8852": {
+  "en": "Step 2: Ask for a report with five parts",
+  "t": "Bước 2: Yêu cầu một báo cáo gồm năm phần"
+ },
+ "176297feb126": {
+  "en": "The last three words did the work. The agent let a computer player run the minigame and wrote down how long every frame took. A normal frame took about 12 ms. One frame took 75 to 93 ms, and it was always the same one: the moment the word “Perfect” appeared for the first time.",
+  "t": "Mấy từ cuối cùng đã làm nên chuyện. Tác nhân để một người chơi máy chạy trò chơi nhỏ đó và ghi lại mỗi khung hình mất bao lâu. Một khung hình bình thường mất khoảng 12 ms. Có một khung hình mất từ 75 đến 93 ms, và lần nào cũng là khung đó: khoảnh khắc chữ “Perfect” xuất hiện lần đầu tiên."
+ },
+ "1c0395fea3c2": {
+  "en": "Beat Notes",
+  "t": "Beat Notes"
+ },
+ "1c85c5ee0861": {
+  "en": "23.8 ms",
+  "t": "23,8 ms"
+ },
+ "1f79ebba800c": {
+  "en": "If the second table looked like the first one, the cause would have been something else, and you would know it right away.",
+  "t": "Nếu bảng thứ hai trông giống bảng đầu, nguyên nhân sẽ là thứ khác, và bạn biết điều đó ngay."
+ },
+ "235596143df3": {
+  "en": "When Your AI Fixes the Wrong Thing Quickly: Finding the Cause First · Blog",
+  "t": "Khi AI của bạn nhanh chóng sửa sai chỗ: Tìm nguyên nhân trước · Blog"
+ },
+ "250755764105": {
+  "en": "25.7 ms",
+  "t": "25,7 ms"
+ },
+ "344ba9aeccc0": {
+  "en": "86.1 ms",
+  "t": "86,1 ms"
+ },
+ "35adf05ca99c": {
+  "en": "When it can’t be reproduced",
+  "t": "Khi không tái hiện được"
+ },
+ "35aee86cb1c6": {
+  "en": "191.8 ms",
+  "t": "191,8 ms"
+ },
+ "39024ea1c60f": {
+  "en": "The fix was to draw one of each, out of sight, before the minigame starts. <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/448\">The numbers</a>:",
+  "t": "Cách sửa là vẽ mỗi loại một cái, ở ngoài tầm nhìn, trước khi trò chơi nhỏ bắt đầu. <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/448\">Các con số</a>:"
+ },
+ "3b587fc99335": {
+  "en": "If your software has a problem that was “fixed” three times already, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you find out what it is.",
+  "t": "Nếu phần mềm của bạn có một vấn đề đã được “sửa” đến ba lần, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> có thể giúp bạn tìm ra nó là gì."
+ },
+ "4af762b93869": {
+  "en": "Step 3: Measure what is slow, and which time it was slow",
+  "t": "Bước 3: Đo cái gì chậm, và nó chậm vào lần nào"
+ },
+ "5e8f3ad8c256": {
+  "en": "An average hides a freeze. One slow order in 400 changes the average by almost nothing. So look at the slowest run, and at <em>when</em> it happened.",
+  "t": "Số trung bình che giấu những lần đứng khựng. Một đơn hàng chậm trong 400 đơn gần như không làm số trung bình thay đổi. Nên hãy nhìn vào lần chạy chậm nhất, và <em>khi nào</em> nó xảy ra."
+ },
+ "6a9349e2a317": {
+  "en": "24.4 ms",
+  "t": "24,4 ms"
+ },
+ "73b1767d4253": {
+  "en": "Slowest frame before",
+  "t": "Khung hình chậm nhất trước đó"
+ },
+ "77521afa8a38": {
+  "en": "When Your AI Fixes the Wrong Thing Quickly: Finding the Cause First",
+  "t": "Khi AI của bạn nhanh chóng sửa sai chỗ: Tìm nguyên nhân trước"
+ },
+ "77b54d30f626": {
+  "en": "And this as <code>orders.py</code>. It prints 400 orders, and every 50th one needs a shipping label:",
+  "t": "Và đoạn này với tên <code>orders.py</code>. Nó in 400 đơn hàng, và cứ đơn thứ 50 thì cần một nhãn giao hàng:"
+ },
+ "78471e2eebfc": {
+  "en": "Sometimes the agent can’t make it happen. My phone showed a spike when I tapped the home screen, and on the agent’s computer there was none. <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/587\">It said so</a>: “I couldn’t make a tap spike on a computer.”",
+  "t": "Đôi khi tác nhân không làm cho nó xảy ra được. Điện thoại của tôi hiện một đỉnh nhọn khi tôi chạm vào màn hình chính, còn trên máy tính của tác nhân thì không. <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/587\">Nó đã nói ra</a>: “Tôi không làm cho một lần chạm tạo ra đỉnh nhọn trên máy tính được.”"
+ },
+ "786442503da2": {
+  "en": "Then it improved the tool instead of guessing. The game has a small graph of its speed, and each bar in it is now split in three colors: the game’s own work, the drawing, and everything else. The pull request ends with “Next time a tap spikes, a screenshot of the graph will tell us which.”",
+  "t": "Rồi nó cải thiện công cụ thay vì đoán. Trò chơi có một biểu đồ nhỏ về tốc độ của nó, và giờ mỗi cột trong đó được chia thành ba màu: phần việc của chính trò chơi, phần vẽ, và mọi thứ còn lại. Pull request kết thúc bằng “Lần tới khi một lần chạm tạo ra đỉnh nhọn, ảnh chụp biểu đồ sẽ cho chúng ta biết là phần nào.”"
+ },
+ "7fd481cedff5": {
+  "en": "Put this in your rules file:",
+  "t": "Đặt đoạn này vào tệp quy tắc của bạn:"
+ },
+ "84c2724312d5": {
+  "en": "The agent was fast, and its idea was reasonable. Nobody checked whether it was true.",
+  "t": "Tác nhân làm nhanh, và ý tưởng của nó cũng hợp lý. Chẳng ai kiểm tra xem nó có đúng không."
+ },
+ "85b37aacf3cf": {
+  "en": "I noticed that sometimes it “skips” ahead like it’s hitching. I think too much stuff happening on screen? Do some research.",
+  "t": "Tôi để ý thấy đôi khi nó “nhảy” tới trước như bị khựng. Chắc là quá nhiều thứ diễn ra trên màn hình? Nghiên cứu thử đi."
+ },
+ "8968f55ab9f0": {
+  "en": "An AI agent can write a wrong fix as quickly as a right one, and both come with a confident summary. Asking for the cause takes a few more minutes. You get a fix that you can check, and a list of ideas that nobody has to try again.",
+  "t": "Một tác nhân AI viết một cách sửa sai cũng nhanh như một cách sửa đúng, và cả hai đều đi kèm một bản tóm tắt đầy tự tin. Hỏi nguyên nhân mất thêm vài phút. Bạn nhận được một cách sửa kiểm tra được, và một danh sách những ý tưởng mà không ai phải thử lại."
+ },
+ "8aa92142c240": {
+  "en": "<strong>“First time” is only one kind of slow.</strong> Memory that fills up, a busy network and a slow disk show different patterns. The habit is the same: which one, and when?",
+  "t": "<strong>“Lần đầu tiên” chỉ là một kiểu chậm.</strong> Bộ nhớ đầy dần, mạng bận và ổ đĩa chậm cho thấy những kiểu khác nhau. Thói quen thì vẫn vậy: cái nào, và khi nào?"
+ },
+ "90b86052389a": {
+  "en": "In my open source game, <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a>, a rhythm minigame sometimes jumped ahead. <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/447\">My report</a> came with a guess:",
+  "t": "Trong trò chơi mã nguồn mở của tôi, <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a>, một trò chơi nhỏ về nhịp điệu đôi khi bị nhảy tới trước. <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/447\">Báo cáo của tôi</a> đi kèm một phỏng đoán:"
+ },
+ "915fa56d32f1": {
+  "en": "Stop an AI agent from fixing its first guess. Ask for a measurement, the cause, what it isn't, and a before and after. With a small Python timer to copy.",
+  "t": "Ngăn tác nhân AI sửa theo phỏng đoán đầu tiên. Hãy yêu cầu một phép đo, nguyên nhân, những gì không phải nguyên nhân, và số liệu trước và sau. Kèm một bộ đo thời gian Python nhỏ để sao chép."
+ },
+ "91951f17baf5": {
+  "en": "<strong>Not every bug needs this.</strong> For a spelling mistake, skip the report.",
+  "t": "<strong>Không phải lỗi nào cũng cần thế này.</strong> Với một lỗi chính tả, hãy bỏ qua báo cáo."
+ },
+ "91fb9c14b50e": {
+  "en": "Your order page freezes for a moment, once in a while. You ask an AI agent to fix it. It reads the code, says that there is too much on the page, and removes half of the pictures. The page looks worse, and it still freezes.",
+  "t": "Trang đơn hàng của bạn thỉnh thoảng lại đứng khựng một lúc. Bạn nhờ một tác nhân AI sửa. Nó đọc mã, nói rằng trang có quá nhiều thứ, và bỏ đi một nửa số hình. Trang trông xấu hơn, và vẫn đứng khựng."
+ },
+ "93a396062c7b": {
+  "en": "Run <code>python orders.py</code>:",
+  "t": "Chạy <code>python orders.py</code>:"
+ },
+ "96c95f6a313a": {
+  "en": "Step 1: Send the guess as a guess",
+  "t": "Bước 1: Gửi phỏng đoán với tư cách một phỏng đoán"
+ },
+ "9a888c46d4d5": {
+  "en": "<strong>Option B: Debug it yourself.</strong> You learn the most this way. It also takes the longest, and you may not know the code.",
+  "t": "<strong>Phương án B: Tự mình gỡ lỗi.</strong> Bạn học được nhiều nhất bằng cách này. Nó cũng lâu nhất, và có thể bạn không rành phần mã đó."
+ },
+ "a82ca825a13e": {
+  "en": "If the agent had believed me, it would have removed things from the screen. The minigame would have less in it, and it would still skip.",
+  "t": "Nếu tác nhân tin tôi, nó đã bỏ bớt đồ trên màn hình. Trò chơi nhỏ sẽ có ít thứ hơn, và vẫn cứ nhảy."
+ },
+ "bbcbcd000a13": {
+  "en": "Your idea about the cause is useful, and you should send it. Say that it’s a guess, because an agent tends to agree with you:",
+  "t": "Ý kiến của bạn về nguyên nhân có ích, và bạn nên gửi nó. Hãy nói rõ đó là phỏng đoán, vì tác nhân có xu hướng đồng ý với bạn:"
+ },
+ "bffb939134a8": {
+  "en": "Part 3 is the one that people leave out. It stops the next person, or the next AI, from trying the same wrong idea again. In my ticket it says that the sounds load in under half a millisecond and that “too much on screen” isn’t the problem.",
+  "t": "Phần 3 là phần mà mọi người hay bỏ qua. Nó ngăn người tiếp theo, hoặc AI tiếp theo, thử lại đúng ý tưởng sai đó. Trong ticket của tôi, phần đó ghi rằng âm thanh tải xong trong chưa đầy nửa mili giây, và “quá nhiều thứ trên màn hình” không phải là vấn đề."
+ },
+ "c676d9b10045": {
+  "en": "Save this as <code>slowest.py</code>:",
+  "t": "Lưu đoạn này với tên <code>slowest.py</code>:"
+ },
+ "c79c2f74cbcd": {
+  "en": "Step 4: Fix it, and run the same measurement",
+  "t": "Bước 4: Sửa, rồi chạy lại đúng phép đo đó"
+ },
+ "cdeb693cedf8": {
+  "en": "This article shows how to ask for the cause before the fix, what a good answer looks like, and a small tool that finds one common cause of a freeze.",
+  "t": "Bài viết này chỉ cách hỏi nguyên nhân trước khi sửa, một câu trả lời tốt trông ra sao, và một công cụ nhỏ tìm ra một nguyên nhân phổ biến của việc đứng khựng."
+ },
+ "de02ea3d4d65": {
+  "en": "That is a good result. If you can’t find the cause today, make sure that the next time it happens leaves a trace.",
+  "t": "Đó là một kết quả tốt. Nếu hôm nay bạn không tìm ra nguyên nhân, hãy bảo đảm rằng lần xảy ra tiếp theo sẽ để lại dấu vết."
+ },
+ "dffdadf975c5": {
+  "en": "A guess, a measurement, and a list of what it isn't.",
+  "t": "Một phỏng đoán, một phép đo, và một danh sách những gì không phải nguyên nhân."
+ },
+ "e6e97e768baa": {
+  "en": "Slowest frame after",
+  "t": "Khung hình chậm nhất sau đó"
+ },
+ "e9095156dae8": {
+  "en": "My guess was wrong. The graphics card had to prepare itself the first time each kind of thing was drawn, and that happened in the middle of play. The amount of things on the screen made no difference.",
+  "t": "Phỏng đoán của tôi sai. Card đồ họa phải tự chuẩn bị vào lần đầu tiên mỗi loại vật thể được vẽ, và điều đó xảy ra ngay giữa lúc chơi. Số lượng thứ trên màn hình chẳng tạo ra khác biệt nào."
+ },
+ "e914c1222ae5": {
+  "en": "<strong>A measurement is only true for that computer.</strong> My numbers came from a machine without a graphics card. The pull request says that it was still worth a look on a phone.",
+  "t": "<strong>Một phép đo chỉ đúng với máy tính đó.</strong> Các con số của tôi đến từ một máy không có card đồ họa. Pull request có nói rằng vẫn nên xem thử trên điện thoại."
+ },
+ "e9c555f32cff": {
+  "en": "<strong>Option C: Make it prove the cause first.</strong> The agent measures, says what it found and what it ruled out, and changes the code after that. You can follow the reasoning, even if you can’t read the code.",
+  "t": "<strong>Phương án C: Bắt nó chứng minh nguyên nhân trước.</strong> Tác nhân đo, nói nó đã tìm thấy gì và đã loại trừ gì, rồi sau đó mới sửa mã. Bạn theo được lập luận, kể cả khi bạn không đọc được mã."
+ },
+ "e9cae9bb5948": {
+  "en": "<strong>Option A: Let it fix its first idea.</strong> When the bug is a typo, this is the quickest way. When it isn’t, you get changes that you didn’t need, and the bug stays.",
+  "t": "<strong>Phương án A: Để nó sửa theo ý tưởng đầu tiên.</strong> Khi lỗi chỉ là gõ nhầm, đây là cách nhanh nhất. Khi không phải, bạn nhận được những thay đổi không cần thiết, còn lỗi thì vẫn ở đó."
+ },
+ "ed5f918639ae": {
+  "en": "The fix is the same as in my game. Do the slow thing once, before anybody waits for it. One line above the loop is enough:",
+  "t": "Cách sửa giống như trong trò chơi của tôi. Làm việc chậm một lần, trước khi có ai phải chờ nó. Một dòng phía trên vòng lặp là đủ:"
+ },
+ "f0dbc647ba04": {
+  "en": "78.9 ms",
+  "t": "78,9 ms"
+ },
+ "fe61ddad062f": {
+  "en": "Labels aren’t slow. The <em>first</em> label is slow, by more than 200 times, because Python loads a part that it didn’t need until then. “Labels are slow, use fewer of them” would have been the wrong fix, and it would have sounded right.",
+  "t": "Nhãn không chậm. Nhãn <em>đầu tiên</em> mới chậm, hơn 200 lần, vì Python tải một phần mà đến lúc đó nó mới cần. “Nhãn thì chậm, hãy dùng ít đi” sẽ là cách sửa sai, mà nghe lại rất đúng."
+ }
+}

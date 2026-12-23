@@ -1,0 +1,142 @@
+{
+ "042559481547": {
+  "en": "There is probably more than one place in your code that saves something:",
+  "t": "コードの中で何かを保存している場所は、おそらく 1 か所ではありません。"
+ },
+ "17b2d695ffca": {
+  "en": "The old orders weren’t deleted by a bug. The program did what most programs do. It emptied the file, and then began to write the new content. For a short moment on every save, the only copy of your orders is half a file.",
+  "t": "古い注文を消したのはバグではありません。プログラムは、たいていのプログラムと同じことをしました。ファイルを空にしてから、新しい中身を書き始めたのです。保存のたびにほんの短い間、たった 1 つしかない注文の写しは、書きかけのファイルになります。"
+ },
+ "18401ddbd341": {
+  "en": "Step 2: A program that saves all the time",
+  "t": "ステップ 2：ずっと保存し続けるプログラム"
+ },
+ "1c0b3d3a09de": {
+  "en": "<strong>Two programs at once need more.</strong> If two of them write the same file, use a database.",
+  "t": "<strong>2 つのプログラムが同時なら、もっと必要です。</strong>同じファイルに 2 つが書くなら、データベースを使いましょう。"
+ },
+ "22b054f25aa8": {
+  "en": "A small shop keeps its open orders in one file. The program saves it after each change, and that has worked for two years. Then somebody trips over the cable at the wrong moment. The program starts again, and the list is empty.",
+  "t": "小さな店が、進行中の注文を 1 つのファイルに入れています。プログラムは変更のたびに保存し、2 年間うまくいっていました。そこへ、誰かが間の悪い瞬間にケーブルにつまずきます。プログラムがまた起動すると、リストは空です。"
+ },
+ "239a6945abd7": {
+  "en": "Step 1: Save and read",
+  "t": "ステップ 1：保存と読み込み"
+ },
+ "2bf8d8851d37": {
+  "en": "The new content goes into <code>orders.json.tmp</code>. If the power goes out now, the real file hasn’t been touched.",
+  "t": "新しい中身は <code>orders.json.tmp</code> に入ります。ここで停電しても、本物のファイルはまだ触られていません。"
+ },
+ "37a77ed6bb7e": {
+  "en": "The same review measured how long saving takes. After 10,000 fish, it was 69 milliseconds each time, because every fish was written again. A slow save is also a dangerous one, since there is more time for something to go wrong. The game now keeps the newest 1,000 fish in full, and only daily totals for the older ones.",
+  "t": "同じ見直しで、保存にかかる時間も測りました。魚 10,000 匹の後では毎回 69 ミリ秒。すべての魚を毎回書き直していたからです。遅い保存は、危ない保存でもあります。何かが起きる時間が長くなるからです。今のゲームは、新しい 1,000 匹だけを完全に残し、古いものは日ごとの合計だけにしています。"
+ },
+ "3d8d939bd537": {
+  "en": "When the Power Goes Out While You Save: Writing Files That Survive · Blog",
+  "t": "保存の途中で停電したとき：生き残るファイルの書き方 · ブログ"
+ },
+ "3e0b4433a8ee": {
+  "en": "The old file becomes the backup.",
+  "t": "古いファイルがバックアップになります。"
+ },
+ "421c14fe9861": {
+  "en": "This article shows how to save in a way that always leaves a complete file behind, and how to prove it.",
+  "t": "この記事では、いつも完全なファイルが残る保存の仕方と、それを証明する方法を紹介します。"
+ },
+ "422980648950": {
+  "en": "<strong>Option B: Use a database.</strong> SQLite is a single file, needs no server, and has solved this problem. If you store many things and search through them, use it.",
+  "t": "<strong>選択肢 B：データベースを使う。</strong>SQLite は 1 つのファイルで、サーバーも要らず、この問題を解決済みです。たくさんのものを保存して検索するなら、これを使いましょう。"
+ },
+ "53c8c5e66c42": {
+  "en": "The first number looks terrible because this program never stops saving, so it is nearly always hit in the middle of it. Yours saves for a fraction of a second now and then. The chance is much smaller, but what you lose is the same.",
+  "t": "1 つ目の数字がひどく見えるのは、このプログラムが保存を決してやめず、ほとんどいつも途中で止められるからです。あなたのプログラムが保存するのは、ときどき、ほんの一瞬です。確率はずっと小さく、それでも失うものは同じです。"
+ },
+ "719f41901fdf": {
+  "en": "<a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/637\">The change</a> did three things: write to a second file first, keep the save from before, and open that one when the newest can’t be read.",
+  "t": "<a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/637\">変更</a>がしたことは 3 つ。まず 2 つ目のファイルに書く、1 つ前のセーブを残す、いちばん新しいものが読めなければそれを開く。"
+ },
+ "76161f247e8d": {
+  "en": "A program was stopped 100 times. This is what was left of its file.",
+  "t": "プログラムを 100 回止めました。そのファイルに残ったものがこれです。"
+ },
+ "775ee44ac5d2": {
+  "en": "Step 4: Ask your agent about every file",
+  "t": "ステップ 4：すべてのファイルについてエージェントに聞く"
+ },
+ "77d544aac899": {
+  "en": "The second question saves work. A cache or a report can be built again, so it doesn’t need any of this.",
+  "t": "2 つ目の質問で手間が減ります。キャッシュや報告書は作り直せるので、こうしたことは一切要りません。"
+ },
+ "8e9f54d00b67": {
+  "en": "My open source game, <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a>, saves everything in one file. An agent reviewed the whole project, and <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/636\">the first point on its list of fixes</a> was this one. Phones close apps whenever they like, and a damaged file meant a new game.",
+  "t": "私のオープンソースのゲーム <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a> は、すべてを 1 つのファイルに保存します。エージェントがプロジェクト全体を見直し、<a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/636\">直すもののリストの 1 番目</a>がこれでした。スマートフォンは好きなときにアプリを閉じ、ファイルが壊れれば最初からやり直しだったのです。"
+ },
+ "95f6e2cc5d37": {
+  "en": "Save this as <code>safe.py</code>:",
+  "t": "これを <code>safe.py</code> として保存します。"
+ },
+ "961e0f01b17f": {
+  "en": "<strong>It isn’t a backup.</strong> Both files are on the same disk. When that dies, they’re both gone.",
+  "t": "<strong>これはバックアップではありません。</strong>2 つのファイルは同じディスクにあります。それが壊れれば、両方なくなります。"
+ },
+ "a9b0f076f2b8": {
+  "en": "Between steps 3 and 4, there is no file with the real name for a tiny moment. That is why <code>read_safely</code> also looks for the backup when the file is missing, and not only when it’s damaged.",
+  "t": "3 と 4 の間に、本物の名前のファイルがない、ごく短い瞬間があります。だから <code>read_safely</code> は、壊れているときだけでなく、ファイルがないときにもバックアップを探します。"
+ },
+ "a9ec68f6a308": {
+  "en": "A damaged file is kept under another name. You may want to look at it, or get something out of it.",
+  "t": "壊れたファイルは、別の名前で残されます。見てみたいかもしれないし、何かを取り出したいかもしれません。"
+ },
+ "aaef46239625": {
+  "en": "Losing a file this way is rare, and it happens to somebody who did nothing wrong. Twenty lines prevent it. Look for the one file in your project that nobody could create again, and start there.",
+  "t": "こうしてファイルを失うのはまれで、何も悪いことをしていない人に起きます。20 行で防げます。プロジェクトの中で、誰にも作り直せない 1 つのファイルを探し、そこから始めましょう。"
+ },
+ "ad2eeadce267": {
+  "en": "<strong>The backup is one save old.</strong> You can lose the last change, but not the last two years.",
+  "t": "<strong>控えは保存 1 回分古いものです。</strong>最後の変更は失うかもしれませんが、この 2 年は失いません。"
+ },
+ "adca0ff4905f": {
+  "en": "The new file gets the real name. <a href=\"https://docs.python.org/3/library/os.html#os.replace\">Renaming happens in one piece</a>, so there is never half a file with that name.",
+  "t": "新しいファイルが本物の名前をもらいます。<a href=\"https://docs.python.org/3/library/os.html#os.replace\">名前の変更は一度で完了する</a>ので、書きかけのファイルがその名前を持つことは決してありません。"
+ },
+ "ae6a931822f5": {
+  "en": "<strong>Option A: Open the file and write.</strong> It’s what every tutorial shows, and what an AI agent usually writes unless you ask for more. It works until the wrong moment.",
+  "t": "<strong>選択肢 A：ファイルを開いて書く。</strong>どの入門記事もこう教え、AI エージェントも、頼まなければたいていこう書きます。間の悪い瞬間までは、うまくいきます。"
+ },
+ "b03343a1737d": {
+  "en": "<code>fsync</code> waits until it is really on the disk. Without it, the computer may say “done” while the content is still in memory.",
+  "t": "<code>fsync</code> は、本当にディスクに書かれるまで待ちます。これがないと、中身がまだメモリにあるのに、パソコンは「完了」と言うかもしれません。"
+ },
+ "b6aff5507cc8": {
+  "en": "The order of the steps is everything:",
+  "t": "順番がすべてです。"
+ },
+ "b929ade0ac21": {
+  "en": "If your business depends on a file like that, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you keep it whole.",
+  "t": "商売がそんなファイルに支えられているなら、<a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> がそれを無事に保つお手伝いをします。"
+ },
+ "cd98374b3f13": {
+  "en": "<strong>Stopping a program isn’t the same as a power cut.</strong> This test covers the first. For the second, <code>fsync</code> is the important line, and nobody has cut the power here to check it.",
+  "t": "<strong>プログラムを止めるのと停電は同じではありません。</strong>このテストが扱うのは前者です。後者で大事なのは <code>fsync</code> の行で、それを確かめるために電源を切った人は、ここにはいません。"
+ },
+ "d195dfb6bf16": {
+  "en": "This one starts the writer, stops it at a random moment without a warning, and looks at what’s left. Save it as <code>pull_the_plug.py</code>:",
+  "t": "これは書き手を起動し、でたらめな瞬間に予告なしに止め、何が残ったかを見ます。<code>pull_the_plug.py</code> として保存します。"
+ },
+ "e1250e864a7a": {
+  "en": "Step 3: Pull the plug",
+  "t": "ステップ 3：プラグを抜く"
+ },
+ "e3d50135c617": {
+  "en": "<strong>It doesn’t help against wrong content.</strong> If your program saves an empty list on purpose, the empty list is saved very safely. After the next save, the backup is empty too.",
+  "t": "<strong>間違った中身には効きません。</strong>プログラムがわざと空のリストを保存すれば、空のリストがとても安全に保存されます。次の保存の後は、控えも空です。"
+ },
+ "e42d881ac1be": {
+  "en": "<strong>Option C: Write a new file, then swap the names.</strong> For one file with settings, a saved game or a short list, that is enough. It’s about twenty lines.",
+  "t": "<strong>選択肢 C：新しいファイルに書いてから、名前を入れ替える。</strong>設定、セーブデータ、短いリストが入ったファイル 1 つなら、これで十分です。20 行ほどです。"
+ },
+ "f229e2815a54": {
+  "en": "Now we want proof. This program does nothing but save. Its first argument says how. Save it as <code>writer.py</code>:",
+  "t": "さて、証拠がほしいところです。このプログラムは保存しかしません。最初の引数で、やり方を選びます。<code>writer.py</code> として保存します。"
+ }
+}

@@ -1,0 +1,142 @@
+{
+ "042559481547": {
+  "en": "There is probably more than one place in your code that saves something:",
+  "t": "你的代码里保存东西的地方，很可能不止一处："
+ },
+ "17b2d695ffca": {
+  "en": "The old orders weren’t deleted by a bug. The program did what most programs do. It emptied the file, and then began to write the new content. For a short moment on every save, the only copy of your orders is half a file.",
+  "t": "旧订单不是被 bug 删掉的。程序做的是多数程序都会做的事：清空文件，然后开始写新内容。每次保存都有那么一瞬间，你的订单的唯一一份副本只有半个文件。"
+ },
+ "18401ddbd341": {
+  "en": "Step 2: A program that saves all the time",
+  "t": "第 2 步：一个一直在保存的程序"
+ },
+ "1c0b3d3a09de": {
+  "en": "<strong>Two programs at once need more.</strong> If two of them write the same file, use a database.",
+  "t": "<strong>两个程序同时写，还需要更多。</strong>如果有两个程序写同一个文件，请用数据库。"
+ },
+ "22b054f25aa8": {
+  "en": "A small shop keeps its open orders in one file. The program saves it after each change, and that has worked for two years. Then somebody trips over the cable at the wrong moment. The program starts again, and the list is empty.",
+  "t": "一家小店把未完成的订单放在一个文件里。程序每次改动后都保存它，两年来一直没事。然后有人在不巧的时刻绊到了电源线。程序重新启动，列表是空的。"
+ },
+ "239a6945abd7": {
+  "en": "Step 1: Save and read",
+  "t": "第 1 步：保存和读取"
+ },
+ "2bf8d8851d37": {
+  "en": "The new content goes into <code>orders.json.tmp</code>. If the power goes out now, the real file hasn’t been touched.",
+  "t": "新内容写进 <code>orders.json.tmp</code>。如果这时停电，真正的文件还没被动过。"
+ },
+ "37a77ed6bb7e": {
+  "en": "The same review measured how long saving takes. After 10,000 fish, it was 69 milliseconds each time, because every fish was written again. A slow save is also a dangerous one, since there is more time for something to go wrong. The game now keeps the newest 1,000 fish in full, and only daily totals for the older ones.",
+  "t": "同一次审查还测量了保存要多久。钓了 10,000 条鱼之后，每次要 69 毫秒，因为每条鱼都要重写一遍。慢的保存也是危险的保存，因为出事的时间更长。现在游戏只完整保留最新的 1,000 条鱼，更早的只留每天的总数。"
+ },
+ "3d8d939bd537": {
+  "en": "When the Power Goes Out While You Save: Writing Files That Survive · Blog",
+  "t": "当保存到一半停电时：写出能挺过来的文件 · 博客"
+ },
+ "3e0b4433a8ee": {
+  "en": "The old file becomes the backup.",
+  "t": "旧文件成为备份。"
+ },
+ "421c14fe9861": {
+  "en": "This article shows how to save in a way that always leaves a complete file behind, and how to prove it.",
+  "t": "这篇文章讲怎样保存才能始终留下一个完整的文件，以及怎样证明这一点。"
+ },
+ "422980648950": {
+  "en": "<strong>Option B: Use a database.</strong> SQLite is a single file, needs no server, and has solved this problem. If you store many things and search through them, use it.",
+  "t": "<strong>方案 B：用数据库。</strong>SQLite 只是一个文件，不需要服务器，而且已经解决了这个问题。如果你要存很多东西并在其中搜索，就用它。"
+ },
+ "53c8c5e66c42": {
+  "en": "The first number looks terrible because this program never stops saving, so it is nearly always hit in the middle of it. Yours saves for a fraction of a second now and then. The chance is much smaller, but what you lose is the same.",
+  "t": "第一个数字看起来很可怕，因为这个程序从不停止保存，所以几乎每次都正好打在中间。你的程序只是偶尔保存零点几秒。概率小得多，但丢的东西是一样的。"
+ },
+ "719f41901fdf": {
+  "en": "<a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/637\">The change</a> did three things: write to a second file first, keep the save from before, and open that one when the newest can’t be read.",
+  "t": "<a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/637\">那次改动</a>做了三件事：先写到第二个文件，保留上一次的存档，最新的读不了时就打开上一次的。"
+ },
+ "76161f247e8d": {
+  "en": "A program was stopped 100 times. This is what was left of its file.",
+  "t": "一个程序被停掉 100 次。它的文件剩下了这些。"
+ },
+ "775ee44ac5d2": {
+  "en": "Step 4: Ask your agent about every file",
+  "t": "第 4 步：就每个文件问问你的智能体"
+ },
+ "77d544aac899": {
+  "en": "The second question saves work. A cache or a report can be built again, so it doesn’t need any of this.",
+  "t": "第二个问题能省下工作。缓存或报表可以重新生成，所以完全不需要这些。"
+ },
+ "8e9f54d00b67": {
+  "en": "My open source game, <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a>, saves everything in one file. An agent reviewed the whole project, and <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/636\">the first point on its list of fixes</a> was this one. Phones close apps whenever they like, and a damaged file meant a new game.",
+  "t": "我的开源游戏 <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a> 把一切都存在一个文件里。一个智能体审查了整个项目，<a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/636\">它的修复清单上的第一条</a>就是这个。手机想什么时候关掉应用就什么时候关，而文件一损坏就意味着重新开局。"
+ },
+ "95f6e2cc5d37": {
+  "en": "Save this as <code>safe.py</code>:",
+  "t": "把这个存为 <code>safe.py</code>："
+ },
+ "961e0f01b17f": {
+  "en": "<strong>It isn’t a backup.</strong> Both files are on the same disk. When that dies, they’re both gone.",
+  "t": "<strong>它不是备份。</strong>两个文件在同一块磁盘上。磁盘一坏，两个都没了。"
+ },
+ "a9b0f076f2b8": {
+  "en": "Between steps 3 and 4, there is no file with the real name for a tiny moment. That is why <code>read_safely</code> also looks for the backup when the file is missing, and not only when it’s damaged.",
+  "t": "在第 3 步和第 4 步之间，有极短的一瞬间，没有文件叫真正的名字。所以 <code>read_safely</code> 在文件不存在时也会去找备份，而不只是在文件损坏时。"
+ },
+ "a9ec68f6a308": {
+  "en": "A damaged file is kept under another name. You may want to look at it, or get something out of it.",
+  "t": "损坏的文件会用另一个名字保留下来。你可能想看看它，或者从里面救出点什么。"
+ },
+ "aaef46239625": {
+  "en": "Losing a file this way is rare, and it happens to somebody who did nothing wrong. Twenty lines prevent it. Look for the one file in your project that nobody could create again, and start there.",
+  "t": "这样丢掉一个文件很少见，而且总是发生在什么都没做错的人身上。二十行就能防止。找找项目里哪个文件是谁也没法重新做出来的，就从那里开始。"
+ },
+ "ad2eeadce267": {
+  "en": "<strong>The backup is one save old.</strong> You can lose the last change, but not the last two years.",
+  "t": "<strong>备份比最新的晚一次保存。</strong>你可能丢掉最后一次改动，但不会丢掉过去两年。"
+ },
+ "adca0ff4905f": {
+  "en": "The new file gets the real name. <a href=\"https://docs.python.org/3/library/os.html#os.replace\">Renaming happens in one piece</a>, so there is never half a file with that name.",
+  "t": "新文件得到真正的名字。<a href=\"https://docs.python.org/3/library/os.html#os.replace\">改名是一步完成的</a>，所以永远不会有半个文件顶着那个名字。"
+ },
+ "ae6a931822f5": {
+  "en": "<strong>Option A: Open the file and write.</strong> It’s what every tutorial shows, and what an AI agent usually writes unless you ask for more. It works until the wrong moment.",
+  "t": "<strong>方案 A：打开文件，写入。</strong>每个教程都这么教，AI 智能体通常也这么写，除非你要求更多。它一直管用，直到那个不巧的时刻。"
+ },
+ "b03343a1737d": {
+  "en": "<code>fsync</code> waits until it is really on the disk. Without it, the computer may say “done” while the content is still in memory.",
+  "t": "<code>fsync</code> 会一直等到内容真的写进磁盘。没有它，电脑可能说“完成”，而内容其实还在内存里。"
+ },
+ "b6aff5507cc8": {
+  "en": "The order of the steps is everything:",
+  "t": "步骤的顺序就是一切："
+ },
+ "b929ade0ac21": {
+  "en": "If your business depends on a file like that, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you keep it whole.",
+  "t": "如果你的生意靠着这样一个文件，<a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> 可以帮你让它保持完整。"
+ },
+ "cd98374b3f13": {
+  "en": "<strong>Stopping a program isn’t the same as a power cut.</strong> This test covers the first. For the second, <code>fsync</code> is the important line, and nobody has cut the power here to check it.",
+  "t": "<strong>停掉程序和停电不是一回事。</strong>这个测试管的是前者。对后者来说，关键的是 <code>fsync</code> 那一行，而这里没有人真的断过电来检查它。"
+ },
+ "d195dfb6bf16": {
+  "en": "This one starts the writer, stops it at a random moment without a warning, and looks at what’s left. Save it as <code>pull_the_plug.py</code>:",
+  "t": "这个脚本启动写入程序，在随机的时刻毫无预警地停掉它，然后看看剩下什么。存为 <code>pull_the_plug.py</code>："
+ },
+ "e1250e864a7a": {
+  "en": "Step 3: Pull the plug",
+  "t": "第 3 步：拔掉插头"
+ },
+ "e3d50135c617": {
+  "en": "<strong>It doesn’t help against wrong content.</strong> If your program saves an empty list on purpose, the empty list is saved very safely. After the next save, the backup is empty too.",
+  "t": "<strong>它挡不住错误的内容。</strong>如果你的程序故意保存一个空列表，这个空列表会被非常安全地保存。再保存一次，备份也空了。"
+ },
+ "e42d881ac1be": {
+  "en": "<strong>Option C: Write a new file, then swap the names.</strong> For one file with settings, a saved game or a short list, that is enough. It’s about twenty lines.",
+  "t": "<strong>方案 C：写一个新文件，再交换名字。</strong>对一个存设置、存档或短列表的文件来说，这就够了。大约二十行。"
+ },
+ "f229e2815a54": {
+  "en": "Now we want proof. This program does nothing but save. Its first argument says how. Save it as <code>writer.py</code>:",
+  "t": "现在我们要证据。这个程序除了保存什么都不做。它的第一个参数说明用哪种方式。存为 <code>writer.py</code>："
+ }
+}

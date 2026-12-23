@@ -1,0 +1,170 @@
+{
+ "07c31a5ebf37": {
+  "en": "If your builds are red on some days and nobody knows why, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you make them boring again.",
+  "t": "어떤 날은 빌드가 빨갛고 아무도 이유를 모른다면, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a>가 다시 지루한 빌드로 만들도록 도와드립니다."
+ },
+ "1080a3afd888": {
+  "en": "<strong>Order.</strong> Run the tests backwards once. If something fails, two of them are connected.",
+  "t": "<strong>순서.</strong> 테스트를 한 번 거꾸로 돌려 보세요. 무언가 실패하면 그중 둘이 이어져 있는 것입니다."
+ },
+ "178145fc556d": {
+  "en": "With one shared seed, adding a game shifted every later game’s run, and Knot Tying’s then failed. That’s why #925 put Fake Lips last; now order doesn’t matter.",
+  "t": "시드 하나를 함께 쓰니, 게임을 추가할 때마다 그 뒤 모든 게임의 실행이 밀렸고 그래서 Knot Tying이 실패했습니다. 그래서 #925는 Fake Lips를 맨 뒤에 두었습니다. 이제 순서는 상관없습니다."
+ },
+ "1b0ee812277e": {
+  "en": "Why a new test can break an old one, and how to stop it.",
+  "t": "새 테스트가 옛 테스트를 깨뜨리는 이유와 막는 법."
+ },
+ "1e7e4a1ec4d5": {
+  "en": "<strong>The app is wrong.</strong> The random order found a case that you didn’t think of. Keep that seed as its own test, so that the case is checked forever.",
+  "t": "<strong>앱이 틀렸다.</strong> 무작위 순서가 당신이 생각하지 못한 경우를 찾았습니다. 그 시드를 별도의 테스트로 남겨 두면 그 경우를 영원히 확인합니다."
+ },
+ "25a42b38124a": {
+  "en": "A test suite is only useful if you believe it. Every red build that means nothing teaches your team, and your AI, to ignore the next one. Give each test its own dice, and find out why the last one failed before you press “run again”.",
+  "t": "테스트는 믿을 때만 쓸모가 있습니다. 아무 의미 없는 빨간 빌드는 매번 팀과 AI에게 다음 것을 무시하라고 가르칩니다. 테스트마다 자기 주사위를 주고, “다시 실행”을 누르기 전에 지난번에 왜 실패했는지 알아내세요."
+ },
+ "26eae7f6f556": {
+  "en": "Tests with random numbers fail at random, and one shared seed makes it stranger. Give each test its own dice, made from its name. Runnable Python example.",
+  "t": "난수를 쓰는 테스트는 멋대로 실패하고, 시드 하나를 함께 쓰면 더 이상해집니다. 테스트마다 이름으로 만든 자기 주사위를 주세요. 실행할 수 있는 Python 예제."
+ },
+ "3b4265ed4a0d": {
+  "en": "The last line is there because it works so well. Some seed is always green.",
+  "t": "마지막 줄은 너무 잘 통하는 방법이라서 있습니다. 어떤 시드는 늘 초록색입니다."
+ },
+ "3fbec631e30c": {
+  "en": "<strong>One seed is one path.</strong> A repeatable test always takes the same way through your app. If you want to explore, run it at night with many seeds, and print the one that fails.",
+  "t": "<strong>시드 하나는 길 하나입니다.</strong> 되풀이할 수 있는 테스트는 늘 같은 길로 앱을 지나갑니다. 탐험하고 싶다면 밤에 여러 시드로 돌리고, 실패한 것을 출력하세요."
+ },
+ "4034daee98b8": {
+  "en": "<strong>Option B: Remove everything random from the tests.</strong> That’s a good idea wherever it works. Some tests need surprises, for example when they press buttons in a random order to see what breaks.",
+  "t": "<strong>옵션 B: 테스트에서 무작위를 모두 없애기.</strong> 통하는 곳이라면 어디서든 좋은 생각입니다. 하지만 무엇이 깨지는지 보려고 버튼을 무작위 순서로 누르는 테스트처럼, 놀라움이 필요한 테스트도 있습니다."
+ },
+ "45a7d99e1fd7": {
+  "en": "My game had one of the second kind. A test starts a fishing trip, waits for a bite, and checks that a minigame starts. It failed once in a while. The bite was random, and <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/872\">some fish are too heavy for the first rod</a>. The line snaps, and no minigame starts. That is how the game should work, so the test was corrected: after a snapped line, it lets another fish bite.",
+  "t": "제 게임에는 두 번째 종류가 하나 있었습니다. 낚시 여행을 시작하고, 물기를 기다리고, 미니게임이 시작되는지 확인하는 테스트입니다. 가끔 실패했습니다. 무는 것은 무작위였고, <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/872\">첫 낚싯대로는 너무 무거운 물고기도 있습니다</a>. 줄이 끊어지고 미니게임은 시작되지 않습니다. 게임은 그래야 맞으니 테스트를 고쳤습니다. 줄이 끊어지면 다른 물고기가 물게 합니다."
+ },
+ "48653abd7032": {
+  "en": "Step 4: Tell your agent",
+  "t": "4단계: 에이전트에게 말하기"
+ },
+ "4da45c4cabea": {
+  "en": "Now add the newsletter test in front, with <code>python shared.py --new</code>:",
+  "t": "이제 <code>python shared.py --new</code>로 맨 앞에 뉴스레터 테스트를 추가합니다."
+ },
+ "53d25ac4b565": {
+  "en": "Step 1: See the problem",
+  "t": "1단계: 문제 보기"
+ },
+ "5cbfafba7c6a": {
+  "en": "<strong>The clock.</strong> It fails at midnight, on the 31st, or in another time zone. Give the test a fixed date.",
+  "t": "<strong>시계.</strong> 자정에, 31일에, 다른 시간대에서 실패합니다. 테스트에 고정된 날짜를 주세요."
+ },
+ "682c22d21a67": {
+  "en": "You add a small test for the newsletter page. The build turns red, and the test that fails is for the search. You haven’t touched the search. You run it again, and it fails again. You take your newsletter test out, and the search is fine.",
+  "t": "뉴스레터 페이지에 작은 테스트를 추가합니다. 빌드가 빨개지고, 실패한 테스트는 검색 테스트입니다. 검색은 건드리지 않았습니다. 다시 돌려도 또 실패합니다. 뉴스레터 테스트를 빼면 검색은 멀쩡합니다."
+ },
+ "693c325af7ce": {
+  "en": "<strong>The test is wrong.</strong> It expects something that isn’t always true.",
+  "t": "<strong>테스트가 틀렸다.</strong> 늘 참은 아닌 것을 기대합니다."
+ },
+ "6b02d400393a": {
+  "en": "<strong>Waiting.</strong> It expects an answer within a second, on a busy machine. Wait for the thing itself, not for a number of seconds.",
+  "t": "<strong>기다림.</strong> 바쁜 컴퓨터에서 1초 안에 답을 기대합니다. 몇 초가 아니라 그 일 자체를 기다리세요."
+ },
+ "736828efc556": {
+  "en": "<strong>Option A: Run it again until it’s green.</strong> Everybody has done it. After a few weeks, nobody looks at a red build anymore, and that is when a real bug gets in.",
+  "t": "<strong>옵션 A: 초록색이 될 때까지 다시 돌리기.</strong> 누구나 해 봤습니다. 몇 주 뒤면 아무도 빨간 빌드를 보지 않고, 진짜 버그는 그때 들어옵니다."
+ },
+ "7ac75be9cf2f": {
+  "en": "A random test that fails has found something. There are two kinds, and they need different fixes:",
+  "t": "무작위 테스트가 실패했다면 무언가를 찾은 것입니다. 두 종류가 있고, 고치는 법이 다릅니다."
+ },
+ "7cdb7b2701b2": {
+  "en": "My open source game, <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a>, tests its minigames by poking them at random. All of the minigames shared one set of dice. When a new one was added in the middle of the list, a different one started to fail, a minigame about tying knots that nobody had changed. The first workaround was to put the new one last. Then <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/926\">the cause was fixed</a>:",
+  "t": "제 오픈 소스 게임 <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a>은 미니게임을 무작위로 찔러 보며 테스트합니다. 모든 미니게임이 주사위 한 벌을 함께 썼습니다. 목록 가운데에 새 게임이 들어가자 다른 게임이 실패하기 시작했습니다. 아무도 바꾸지 않은, 매듭 묶기 미니게임이었습니다. 첫 임시방편은 새 게임을 맨 뒤에 놓는 것이었습니다. 그다음 <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/926\">원인을 고쳤습니다</a>."
+ },
+ "8214e4b9ccd3": {
+  "en": "<strong>It isn’t for secrets.</strong> Passwords and login codes need real randomness. Never use a seed there.",
+  "t": "<strong>비밀을 위한 것이 아닙니다.</strong> 비밀번호와 로그인 코드에는 진짜 무작위가 필요합니다. 거기에 시드를 쓰면 안 됩니다."
+ },
+ "833096d8957b": {
+  "en": "Random numbers are one reason. These look the same from the outside:",
+  "t": "난수는 이유 하나입니다. 다음 것들은 겉에서는 똑같아 보입니다."
+ },
+ "921da172d8d1": {
+  "en": "<strong>Leftovers.</strong> One test leaves a file or a customer behind, and the next one stumbles over it. One of my tests read the real saved game of the computer that it ran on.",
+  "t": "<strong>찌꺼기.</strong> 한 테스트가 파일이나 고객을 남기고, 다음 테스트가 거기에 걸려 넘어집니다. 제 테스트 하나는 그것이 돌던 컴퓨터의 진짜 저장 파일을 읽었습니다."
+ },
+ "964d6e8ca787": {
+  "en": "<code>zlib.crc32</code> turns a name into a number, and it’s the same number on every computer. Don’t use Python’s own <code>hash()</code> for this. For text, it gives a different number each time that Python starts.",
+  "t": "<code>zlib.crc32</code>는 이름을 숫자로 바꾸고, 어느 컴퓨터에서나 같은 숫자입니다. 이 일에 Python 자체의 <code>hash()</code>는 쓰지 마세요. 글자에 대해서는 Python을 시작할 때마다 다른 숫자를 줍니다."
+ },
+ "9b930d5cfabc": {
+  "en": "Other reasons for a test that fails sometimes",
+  "t": "테스트가 가끔 실패하는 다른 이유"
+ },
+ "a2e85737cfe8": {
+  "en": "It would have been easy to write “run it three times, one pass is enough”. That hides the first kind as well. The better fix says <em>why</em> a second try is fair.",
+  "t": "“세 번 돌려서 한 번 통과하면 충분”이라고 쓰는 것은 쉬웠을 것입니다. 그러면 첫 번째 종류도 숨겨집니다. 더 나은 수정은 두 번째 시도가 <em>왜</em> 공정한지 말합니다."
+ },
+ "a38e297f776d": {
+  "en": "Step 2: One set of dice for each test",
+  "t": "2단계: 테스트마다 주사위 한 벌"
+ },
+ "b05a2a183516": {
+  "en": "A computer doesn’t really throw dice. It works through a long list of numbers that looks random. The <em>seed</em> decides where it starts, so the same seed always gives the same list. That sounds like the solution, and many people stop there.",
+  "t": "컴퓨터는 정말로 주사위를 던지지 않습니다. 무작위처럼 보이는 긴 숫자 목록을 따라갈 뿐입니다. 어디서 시작할지는 <em>시드</em>가 정하니, 같은 시드는 늘 같은 목록을 줍니다. 그것이 해결처럼 들리고, 많은 사람이 거기서 멈춥니다."
+ },
+ "b2e8fee0c542": {
+  "en": "When a Test Fails for No Reason: Giving Every Test Its Own Dice · Blog",
+  "t": "테스트가 이유 없이 실패할 때: 테스트마다 자기 주사위 주기 · 블로그"
+ },
+ "b3743e46671c": {
+  "en": "The three old tests have the same results in both runs. You can add tests, sort them, or run only one of them, and nothing else moves.",
+  "t": "옛 테스트 세 개는 두 실행에서 결과가 같습니다. 테스트를 추가하고, 정렬하고, 하나만 돌려도 다른 것은 움직이지 않습니다."
+ },
+ "b7f840fa405f": {
+  "en": "<strong>Option C: Keep the dice, and make them repeatable, one set for each test.</strong> The same test always gets the same numbers, whoever runs before it.",
+  "t": "<strong>옵션 C: 주사위는 두되, 테스트마다 한 벌씩, 되풀이할 수 있게 하기.</strong> 앞에서 누가 돌든 같은 테스트는 늘 같은 숫자를 받습니다."
+ },
+ "b87c0c115422": {
+  "en": "Without the new test, and with it:",
+  "t": "새 테스트가 없을 때와 있을 때입니다."
+ },
+ "b9be7bb919c5": {
+  "en": "The test is repeatable, and it still depends on its neighbors.",
+  "t": "테스트는 되풀이할 수 있지만 여전히 이웃에 달려 있습니다."
+ },
+ "bc324262297d": {
+  "en": "An AI agent will gladly “fix” the search for you now. There is nothing wrong with it.",
+  "t": "이제 AI 에이전트는 기꺼이 검색을 “고쳐” 줄 것입니다. 검색에는 아무 문제가 없습니다."
+ },
+ "c1c4c59e07d7": {
+  "en": "This article explains how that can happen, and how to give each test its own luck, so that a red build means something again.",
+  "t": "이 글은 어떻게 그런 일이 생기는지, 그리고 테스트마다 자기 운을 주어 빨간 빌드가 다시 의미를 갖게 하는 법을 설명합니다."
+ },
+ "da056a2a44ce": {
+  "en": "When a Test Fails for No Reason: Giving Every Test Its Own Dice",
+  "t": "테스트가 이유 없이 실패할 때: 테스트마다 자기 주사위 주기"
+ },
+ "da8dd84f16c5": {
+  "en": "Step 3: When a test fails now, believe it",
+  "t": "3단계: 이제 테스트가 실패하면 믿기"
+ },
+ "dbc15e737803": {
+  "en": "Make the seed from the test’s own name. Only two things change:",
+  "t": "테스트 자신의 이름으로 시드를 만드세요. 두 군데만 바뀝니다."
+ },
+ "f4a1b174280d": {
+  "en": "The newsletter took the first 20 numbers. The calendar got the ones that used to belong to the invoice, and so on down the line. The search is now looking at numbers that no test had seen before, and it fails.",
+  "t": "뉴스레터가 처음 20개를 가져갔습니다. 달력은 원래 청구서 것이던 숫자를 받았고, 그 뒤도 줄줄이 그렇습니다. 검색은 이제 어떤 테스트도 본 적 없는 숫자를 보고 있고, 실패합니다."
+ },
+ "f90c28c120b7": {
+  "en": "Save this as <code>shared.py</code>. Each “test” here is a stand-in: it takes 20 random numbers, and it needs enough good ones.",
+  "t": "이것을 <code>shared.py</code>로 저장하세요. 여기의 “테스트”는 모두 대역입니다. 난수 20개를 가져가고, 그중 좋은 숫자가 충분해야 합니다."
+ },
+ "fc15aa781048": {
+  "en": "Run <code>python shared.py</code> as often as you like. It always prints this:",
+  "t": "<code>python shared.py</code>를 원하는 만큼 실행하세요. 늘 이렇게 출력합니다."
+ }
+}

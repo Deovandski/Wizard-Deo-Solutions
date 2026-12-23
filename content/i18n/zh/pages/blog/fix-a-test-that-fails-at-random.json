@@ -1,0 +1,170 @@
+{
+ "07c31a5ebf37": {
+  "en": "If your builds are red on some days and nobody knows why, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you make them boring again.",
+  "t": "如果你的构建有些日子会变红，又没有人知道为什么，<a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> 可以帮你让它们重新变得平淡无奇。"
+ },
+ "1080a3afd888": {
+  "en": "<strong>Order.</strong> Run the tests backwards once. If something fails, two of them are connected.",
+  "t": "<strong>顺序。</strong>把测试倒着跑一次。如果有东西失败，说明其中两个互相关联。"
+ },
+ "178145fc556d": {
+  "en": "With one shared seed, adding a game shifted every later game’s run, and Knot Tying’s then failed. That’s why #925 put Fake Lips last; now order doesn’t matter.",
+  "t": "共用一个种子时，加入一个游戏会让后面每个游戏的运行都错位，于是 Knot Tying 失败了。所以 #925 把 Fake Lips 放在最后；现在顺序不再重要。"
+ },
+ "1b0ee812277e": {
+  "en": "Why a new test can break an old one, and how to stop it.",
+  "t": "为什么新测试会弄坏旧测试，以及怎样阻止。"
+ },
+ "1e7e4a1ec4d5": {
+  "en": "<strong>The app is wrong.</strong> The random order found a case that you didn’t think of. Keep that seed as its own test, so that the case is checked forever.",
+  "t": "<strong>应用错了。</strong>随机的顺序找到了你没想到的情况。把那个种子保留为单独的测试，让这种情况永远被检查。"
+ },
+ "25a42b38124a": {
+  "en": "A test suite is only useful if you believe it. Every red build that means nothing teaches your team, and your AI, to ignore the next one. Give each test its own dice, and find out why the last one failed before you press “run again”.",
+  "t": "只有当你相信测试，它才有用。每一次毫无意义的红色构建，都在教你的团队和你的 AI 忽略下一次。给每个测试自己的骰子，并在按下“重新运行”之前，弄清上一次为什么失败。"
+ },
+ "26eae7f6f556": {
+  "en": "Tests with random numbers fail at random, and one shared seed makes it stranger. Give each test its own dice, made from its name. Runnable Python example.",
+  "t": "用随机数的测试会随机失败，而共用一个种子会让事情更离奇。给每个测试配上自己的骰子，由它的名字生成。附可运行的 Python 示例。"
+ },
+ "3b4265ed4a0d": {
+  "en": "The last line is there because it works so well. Some seed is always green.",
+  "t": "写上最后一行，是因为那一招太好用了。总有某个种子是绿的。"
+ },
+ "3fbec631e30c": {
+  "en": "<strong>One seed is one path.</strong> A repeatable test always takes the same way through your app. If you want to explore, run it at night with many seeds, and print the one that fails.",
+  "t": "<strong>一个种子就是一条路。</strong>可重复的测试总是走同一条路穿过你的应用。想探索的话，夜里用许多种子运行，并打印出失败的那个。"
+ },
+ "4034daee98b8": {
+  "en": "<strong>Option B: Remove everything random from the tests.</strong> That’s a good idea wherever it works. Some tests need surprises, for example when they press buttons in a random order to see what breaks.",
+  "t": "<strong>方案 B：去掉测试里所有随机的东西。</strong>凡是行得通的地方，这都是好主意。但有些测试需要意外，比如随机按按钮，看什么会坏。"
+ },
+ "45a7d99e1fd7": {
+  "en": "My game had one of the second kind. A test starts a fishing trip, waits for a bite, and checks that a minigame starts. It failed once in a while. The bite was random, and <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/872\">some fish are too heavy for the first rod</a>. The line snaps, and no minigame starts. That is how the game should work, so the test was corrected: after a snapped line, it lets another fish bite.",
+  "t": "我的游戏里就有一个第二种。有个测试会开始一次出海，等鱼咬钩，再检查小游戏有没有开始。它偶尔会失败。咬钩是随机的，而<a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/872\">有些鱼对第一根鱼竿来说太重了</a>。线断了，小游戏就不会开始。游戏本来就该这样，所以改的是测试：线断之后，让另一条鱼来咬。"
+ },
+ "48653abd7032": {
+  "en": "Step 4: Tell your agent",
+  "t": "第 4 步：告诉你的智能体"
+ },
+ "4da45c4cabea": {
+  "en": "Now add the newsletter test in front, with <code>python shared.py --new</code>:",
+  "t": "现在用 <code>python shared.py --new</code> 把订阅邮件的测试加到最前面："
+ },
+ "53d25ac4b565": {
+  "en": "Step 1: See the problem",
+  "t": "第 1 步：看到问题"
+ },
+ "5cbfafba7c6a": {
+  "en": "<strong>The clock.</strong> It fails at midnight, on the 31st, or in another time zone. Give the test a fixed date.",
+  "t": "<strong>时钟。</strong>它在午夜、31 号，或另一个时区失败。给测试一个固定的日期。"
+ },
+ "682c22d21a67": {
+  "en": "You add a small test for the newsletter page. The build turns red, and the test that fails is for the search. You haven’t touched the search. You run it again, and it fails again. You take your newsletter test out, and the search is fine.",
+  "t": "你给订阅邮件页面加了一个小测试。构建变红了，失败的却是搜索的测试。你根本没碰过搜索。你再跑一遍，它又失败了。你把订阅邮件的测试拿掉，搜索就好了。"
+ },
+ "693c325af7ce": {
+  "en": "<strong>The test is wrong.</strong> It expects something that isn’t always true.",
+  "t": "<strong>测试错了。</strong>它期待的事情并不总是成立。"
+ },
+ "6b02d400393a": {
+  "en": "<strong>Waiting.</strong> It expects an answer within a second, on a busy machine. Wait for the thing itself, not for a number of seconds.",
+  "t": "<strong>等待。</strong>它期待一秒之内有回应，而机器正忙。要等事情本身发生，不要等固定的秒数。"
+ },
+ "736828efc556": {
+  "en": "<strong>Option A: Run it again until it’s green.</strong> Everybody has done it. After a few weeks, nobody looks at a red build anymore, and that is when a real bug gets in.",
+  "t": "<strong>方案 A：一直重跑到变绿。</strong>谁都干过。几周之后，再也没有人看红色的构建，真正的 bug 就在那时溜了进来。"
+ },
+ "7ac75be9cf2f": {
+  "en": "A random test that fails has found something. There are two kinds, and they need different fixes:",
+  "t": "随机测试失败，说明它发现了什么。有两种情况，修法不同："
+ },
+ "7cdb7b2701b2": {
+  "en": "My open source game, <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a>, tests its minigames by poking them at random. All of the minigames shared one set of dice. When a new one was added in the middle of the list, a different one started to fail, a minigame about tying knots that nobody had changed. The first workaround was to put the new one last. Then <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/926\">the cause was fixed</a>:",
+  "t": "我的开源游戏 <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a> 用随机乱点的方式测试小游戏。所有小游戏共用一套骰子。当一个新游戏加到清单中间时，另一个开始失败，那是一个打绳结的小游戏，没有人改过它。最初的变通办法是把新的放在最后。然后<a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/926\">原因被修好了</a>："
+ },
+ "8214e4b9ccd3": {
+  "en": "<strong>It isn’t for secrets.</strong> Passwords and login codes need real randomness. Never use a seed there.",
+  "t": "<strong>它不能用于机密。</strong>密码和登录码需要真正的随机。那里绝不能用种子。"
+ },
+ "833096d8957b": {
+  "en": "Random numbers are one reason. These look the same from the outside:",
+  "t": "随机数是一个原因。下面这些从外面看也一样："
+ },
+ "921da172d8d1": {
+  "en": "<strong>Leftovers.</strong> One test leaves a file or a customer behind, and the next one stumbles over it. One of my tests read the real saved game of the computer that it ran on.",
+  "t": "<strong>残留。</strong>一个测试留下了文件或客户，下一个被它绊倒。我有个测试读到了所在电脑上真正的游戏存档。"
+ },
+ "964d6e8ca787": {
+  "en": "<code>zlib.crc32</code> turns a name into a number, and it’s the same number on every computer. Don’t use Python’s own <code>hash()</code> for this. For text, it gives a different number each time that Python starts.",
+  "t": "<code>zlib.crc32</code> 把名字变成数字，而且在每台电脑上都是同一个数字。不要用 Python 自带的 <code>hash()</code>。对文字来说，每次启动 Python 它给出的数字都不同。"
+ },
+ "9b930d5cfabc": {
+  "en": "Other reasons for a test that fails sometimes",
+  "t": "测试时好时坏的其他原因"
+ },
+ "a2e85737cfe8": {
+  "en": "It would have been easy to write “run it three times, one pass is enough”. That hides the first kind as well. The better fix says <em>why</em> a second try is fair.",
+  "t": "写成“跑三次，通过一次就行”本来很容易。那样会把第一种情况也藏起来。更好的修法会说明<em>为什么</em>再试一次是合理的。"
+ },
+ "a38e297f776d": {
+  "en": "Step 2: One set of dice for each test",
+  "t": "第 2 步：每个测试一套骰子"
+ },
+ "b05a2a183516": {
+  "en": "A computer doesn’t really throw dice. It works through a long list of numbers that looks random. The <em>seed</em> decides where it starts, so the same seed always gives the same list. That sounds like the solution, and many people stop there.",
+  "t": "电脑并不真的掷骰子。它沿着一长串看起来随机的数字往下走。<em>种子</em>决定从哪里开始，所以同样的种子总是给出同样的一串。听起来问题解决了，很多人也就到此为止。"
+ },
+ "b2e8fee0c542": {
+  "en": "When a Test Fails for No Reason: Giving Every Test Its Own Dice · Blog",
+  "t": "当测试无缘无故失败：给每个测试自己的骰子 · 博客"
+ },
+ "b3743e46671c": {
+  "en": "The three old tests have the same results in both runs. You can add tests, sort them, or run only one of them, and nothing else moves.",
+  "t": "三个旧测试在两次运行中的结果相同。你可以增加测试、重新排序，或只运行其中一个，其他的都不会动。"
+ },
+ "b7f840fa405f": {
+  "en": "<strong>Option C: Keep the dice, and make them repeatable, one set for each test.</strong> The same test always gets the same numbers, whoever runs before it.",
+  "t": "<strong>方案 C：保留骰子，让它们可以重复，每个测试一套。</strong>不管谁在前面运行，同一个测试总是拿到同样的数字。"
+ },
+ "b87c0c115422": {
+  "en": "Without the new test, and with it:",
+  "t": "不带新测试，和带上新测试："
+ },
+ "b9be7bb919c5": {
+  "en": "The test is repeatable, and it still depends on its neighbors.",
+  "t": "测试是可重复的，却仍然取决于它的邻居。"
+ },
+ "bc324262297d": {
+  "en": "An AI agent will gladly “fix” the search for you now. There is nothing wrong with it.",
+  "t": "AI 智能体现在会很乐意帮你“修”搜索。可搜索什么毛病也没有。"
+ },
+ "c1c4c59e07d7": {
+  "en": "This article explains how that can happen, and how to give each test its own luck, so that a red build means something again.",
+  "t": "本文解释这是怎么发生的，以及怎样让每个测试有自己的运气，使红色的构建重新有意义。"
+ },
+ "da056a2a44ce": {
+  "en": "When a Test Fails for No Reason: Giving Every Test Its Own Dice",
+  "t": "当测试无缘无故失败：给每个测试自己的骰子"
+ },
+ "da8dd84f16c5": {
+  "en": "Step 3: When a test fails now, believe it",
+  "t": "第 3 步：现在测试失败时，就相信它"
+ },
+ "dbc15e737803": {
+  "en": "Make the seed from the test’s own name. Only two things change:",
+  "t": "用测试自己的名字生成种子。只有两处改变："
+ },
+ "f4a1b174280d": {
+  "en": "The newsletter took the first 20 numbers. The calendar got the ones that used to belong to the invoice, and so on down the line. The search is now looking at numbers that no test had seen before, and it fails.",
+  "t": "订阅邮件拿走了前 20 个数字。日历拿到的是原本属于发票的那些，依此类推。搜索现在看到的，是没有任何测试见过的数字，于是失败了。"
+ },
+ "f90c28c120b7": {
+  "en": "Save this as <code>shared.py</code>. Each “test” here is a stand-in: it takes 20 random numbers, and it needs enough good ones.",
+  "t": "把它保存为 <code>shared.py</code>。这里的每个“测试”都是替身：它取 20 个随机数，其中要有足够多的好数字。"
+ },
+ "fc15aa781048": {
+  "en": "Run <code>python shared.py</code> as often as you like. It always prints this:",
+  "t": "<code>python shared.py</code> 随便你运行多少次。它总是打印这个："
+ }
+}

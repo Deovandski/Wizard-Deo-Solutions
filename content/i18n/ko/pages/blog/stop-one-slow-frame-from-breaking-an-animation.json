@@ -1,0 +1,126 @@
+{
+ "00578699199d": {
+  "en": "<strong>For plain CSS animations.</strong> The browser runs those by itself, and <a href=\"../let-the-device-do-the-animation/\">often without your code</a>.",
+  "t": "<strong>단순한 CSS 애니메이션.</strong> 브라우저가 스스로 돌리고, <a href=\"../let-the-device-do-the-animation/\">당신의 코드 없이 도는 경우도 많습니다</a>."
+ },
+ "0fa6006f66f5": {
+  "en": "In my open source game, <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a>, the notes of a rhythm minigame sometimes jumped ahead. The biggest freezes could be removed at the source. For any that were left, I asked: “maybe we should cap it to the frame rate? And choose either 30, 60 or 120 based on the phone resources?”",
+  "t": "제 오픈 소스 게임 <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a>에서는 리듬 미니게임의 음표가 가끔 앞으로 튀었습니다. 가장 큰 멈춤은 뿌리에서 없앨 수 있었습니다. 남은 것에 대해 저는 물었습니다. “프레임 속도에 맞춰 한도를 두면 어떨까? 휴대폰 성능에 따라 30, 60, 120 중에서 고르는 거지?”"
+ },
+ "11175fed3206": {
+  "en": "If you have ten animations, don’t add this to ten files. Find the one place that all of them get their time from. If there is no such place, that is the change to ask for first:",
+  "t": "애니메이션이 열 개라면 파일 열 개에 이것을 추가하지 마세요. 모두가 시간을 받는 한 곳을 찾으세요. 그런 곳이 없다면 먼저 부탁할 변경은 그것입니다."
+ },
+ "114382f0652c": {
+  "en": "The first line is the usual case. The computer was gone for 80 milliseconds, and the boxes moved as if it had been 33.",
+  "t": "첫 줄이 보통의 경우입니다. 컴퓨터가 80밀리초 동안 자리를 비웠고, 상자는 33이었던 것처럼 움직였습니다."
+ },
+ "193c47b879ad": {
+  "en": "<strong>Option A: Move a fixed step per picture.</strong> Nothing ever jumps. On a screen that draws 120 pictures a second, though, everything moves twice as fast as on one with 60.",
+  "t": "<strong>옵션 A: 프레임마다 정해진 만큼 움직이기.</strong> 아무것도 튀지 않습니다. 하지만 1초에 120프레임을 그리는 화면에서는 60인 화면보다 모든 것이 두 배 빠르게 움직입니다."
+ },
+ "29165c74d1a9": {
+  "en": "Save this as <code>try.mjs</code> and run <code>node try.mjs</code>:",
+  "t": "<code>try.mjs</code>로 저장하고 <code>node try.mjs</code>를 실행하세요."
+ },
+ "35df51654912": {
+  "en": "<strong>Option C: Move by the time that has passed, up to a limit.</strong> Normal pictures are untouched. A freeze moves things a little, not all the way.",
+  "t": "<strong>옵션 C: 지난 시간만큼, 한도까지만 움직이기.</strong> 보통 프레임은 그대로입니다. 멈춤은 조금만 움직이게 하고, 끝까지 옮기지 않습니다."
+ },
+ "3a85d7e2679f": {
+  "en": "Save this as <code>clock.js</code>:",
+  "t": "<code>clock.js</code>로 저장하세요."
+ },
+ "43978340663f": {
+  "en": "The hard part of option C is the limit. If you choose 33 milliseconds, a cheap phone that always needs 50 will run in slow motion forever.",
+  "t": "옵션 C에서 어려운 것은 한도입니다. 33밀리초를 고르면, 늘 50이 필요한 싼 휴대폰은 영원히 슬로 모션으로 돕니다."
+ },
+ "43eabfd05c06": {
+  "en": "If your app behaves on your desk and nowhere else, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you find out what it does out there.",
+  "t": "앱이 당신의 책상에서만 얌전하다면, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a>가 바깥에서 무엇을 하는지 알아내도록 도와드립니다."
+ },
+ "4a4f8b0f5b86": {
+  "en": "“It jumped” is hard to believe when it never happens on your computer. Your computer is probably fast, and it wasn’t doing anything else. Build for the moment when it is busy, and decide what should wait and what shouldn’t.",
+  "t": "당신의 컴퓨터에서는 절대 일어나지 않으면 “튀었다”는 믿기 어렵습니다. 당신의 컴퓨터는 아마 빠르고 다른 일을 하지 않고 있었을 것입니다. 바쁜 순간을 위해 만들고, 무엇이 기다려야 하고 무엇이 기다리면 안 되는지 정하세요."
+ },
+ "5c78cf785aef": {
+  "en": "The third line is the important one. A phone that always draws 30 pictures a second gets a higher limit by itself, so its normal pictures pass untouched.",
+  "t": "중요한 것은 세 번째 줄입니다. 늘 1초에 30프레임을 그리는 휴대폰은 저절로 더 높은 한도를 얻으니, 보통 프레임이 그대로 통과합니다."
+ },
+ "6a2e9f1bf023": {
+  "en": "Step 4: Put it in one place",
+  "t": "4단계: 한 곳에 두기"
+ },
+ "6ecc0bb1d3fd": {
+  "en": "When not to use it",
+  "t": "쓰지 말아야 할 때"
+ },
+ "70d77ce97323": {
+  "en": "When One Slow Moment Makes Everything Jump: Giving Your Animation a Steadier Clock · Blog",
+  "t": "느린 한순간이 모든 것을 튀게 할 때: 애니메이션에 더 차분한 시계 주기 · 블로그"
+ },
+ "728662e8ae94": {
+  "en": "It remembers how long the last 31 pictures took, puts those in order, and takes the one in the middle. That is the <em>median</em>, and it is the reason why this works. With an average, one long freeze would raise the limit for the next one. The one in the middle doesn’t care about a few strange values.",
+  "t": "최근 31프레임이 얼마나 걸렸는지 기억하고, 순서대로 놓고, 가운데 것을 가져옵니다. 그것이 <em>중앙값</em>이고, 이것이 통하는 이유입니다. 평균이라면 긴 멈춤 하나가 다음의 한도를 올립니다. 가운데 것은 이상한 값 몇 개에 신경 쓰지 않습니다."
+ },
+ "80d1b3d57628": {
+  "en": "The agent looked up how others do it. Game engines do have such a limit, but a very high one, because it is there to protect them from a much bigger problem. A freeze of 80 milliseconds goes straight through, and 80 milliseconds is enough to miss a note.",
+  "t": "에이전트는 다른 곳에서 어떻게 하는지 찾아봤습니다. 게임 엔진에는 그런 한도가 있지만 아주 높습니다. 훨씬 큰 문제에서 지켜 주려고 있는 것이기 때문입니다. 80밀리초의 멈춤은 그대로 통과하고, 80밀리초면 음표 하나를 놓치기에 충분합니다."
+ },
+ "86b4b47aabf8": {
+  "en": "Thirty lines that turn a jump into a short pause.",
+  "t": "튀는 것을 짧은 멈춤으로 바꾸는 서른 줄."
+ },
+ "8ac758f64b66": {
+  "en": "<strong>Option B: Move by the time that has passed.</strong> This is what most tutorials teach, and the speed is right on every screen. After a freeze, all of the lost time arrives at once.",
+  "t": "<strong>옵션 B: 지난 시간만큼 움직이기.</strong> 대부분의 튜토리얼이 가르치는 것이고, 속도는 어느 화면에서나 맞습니다. 멈춘 뒤에는 잃은 시간이 한꺼번에 밀려옵니다."
+ },
+ "8c4a7e3cb539": {
+  "en": "<strong>When several people see the same thing.</strong> Two players in one race need the same time, so a freeze has to be made up somewhere.",
+  "t": "<strong>여러 사람이 같은 것을 볼 때.</strong> 한 경주의 두 플레이어에게는 같은 시간이 필요하니, 멈춘 만큼은 어딘가에서 메워야 합니다."
+ },
+ "94d588e4b932": {
+  "en": "<a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/450\">The answer</a> was a limit that the device sets for itself: <strong>at most twice the time of a normal picture on this device.</strong> One clock does that for all of the minigames, so none of them had to be changed.",
+  "t": "<a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/450\">답</a>은 기기가 스스로 정하는 한도였습니다. <strong>이 기기에서 보통 프레임 시간의 많아야 두 배.</strong> 시계 하나가 모든 미니게임을 위해 그것을 하니, 아무것도 바꿀 필요가 없었습니다."
+ },
+ "9c9d09ffaede": {
+  "en": "It also doesn’t remove the freeze. Look for the reason first. This is for the ones that you can’t prevent, because somebody’s virus scanner has just started.",
+  "t": "멈춤을 없애지도 않습니다. 먼저 이유를 찾으세요. 이것은 막을 수 없는 것을 위한 것입니다. 누군가의 바이러스 검사 프로그램이 막 시작했을 때처럼요."
+ },
+ "9eb69bdaf818": {
+  "en": "The two fixed numbers are guard rails. The limit is never under 1/30 of a second, so that a fast screen may miss a picture without any effect. It is never over a tenth of a second, however slow the device is.",
+  "t": "고정된 숫자 두 개는 난간입니다. 한도는 1/30초 아래로 절대 내려가지 않으니, 빠른 화면이 프레임 하나를 놓쳐도 아무 영향이 없습니다. 기기가 아무리 느려도 10분의 1초를 절대 넘지 않습니다."
+ },
+ "9ed5bb1eac99": {
+  "en": "The computer was busy for a moment. When it came back, the app looked at the clock, saw that time had passed, and moved every box to where it should be by now. The math was correct. The person never had a chance.",
+  "t": "컴퓨터가 잠깐 바빴습니다. 돌아왔을 때 앱은 시계를 보고, 시간이 지난 것을 알고, 모든 상자를 지금 있어야 할 자리로 옮겼습니다. 계산은 맞았습니다. 그 사람에게는 기회가 없었습니다."
+ },
+ "a03a82a11541": {
+  "en": "<strong>When there’s music.</strong> If things have to match a song, follow the song’s position. The song doesn’t wait, so a steadier clock would slowly drift away from it.",
+  "t": "<strong>음악이 있을 때.</strong> 노래에 맞아야 한다면 노래의 위치를 따르세요. 노래는 기다리지 않으니, 더 차분한 시계는 천천히 어긋날 것입니다."
+ },
+ "a9ac8f1b7fd6": {
+  "en": "There are two clocks here, and that is on purpose. If the minute also slowed down during a freeze, a slow computer would give people more time. In the game, a test checks exactly that: a freeze of 250 milliseconds moves the fish by one small step, and the round’s timer by the full 250.",
+  "t": "여기에는 시계가 둘 있고, 일부러 그런 것입니다. 멈추는 동안 제한 시간 1분도 느려진다면, 느린 컴퓨터가 사람들에게 시간을 더 주게 됩니다. 게임에서는 테스트가 바로 그것을 확인합니다. 250밀리초의 멈춤은 물고기를 작은 한 걸음만 움직이고, 판의 타이머는 250 그대로 움직입니다."
+ },
+ "b94305aea89a": {
+  "en": "This article shows how to build a clock that slows down for such a moment, without giving anybody extra time.",
+  "t": "이 글은 그런 순간에 느려지면서도 누구에게도 시간을 더 주지 않는 시계를 만드는 법을 보여 줍니다."
+ },
+ "c6d1deae3dc2": {
+  "en": "Step 3: Use it for what moves, and not for what counts",
+  "t": "3단계: 움직이는 것에 쓰고, 세는 것에는 쓰지 않기"
+ },
+ "d27f5ca147cb": {
+  "en": "Step 1: The clock",
+  "t": "1단계: 시계"
+ },
+ "dcd6f9ed0cd9": {
+  "en": "Your warehouse training app shows boxes on a moving belt, and the trainee taps the ones that are damaged. For most people it works well. Then somebody says that a box “teleported” past them, and that they lost a point for it.",
+  "t": "창고 교육 앱이 움직이는 벨트 위의 상자를 보여 주고, 교육생은 손상된 것을 탭합니다. 대부분에게는 잘 됩니다. 그러다 누군가 상자가 “순간 이동”해 지나갔고, 그 때문에 점수를 잃었다고 말합니다."
+ },
+ "f75993db4fa9": {
+  "en": "Step 2: See what it does",
+  "t": "2단계: 무엇을 하는지 보기"
+ }
+}

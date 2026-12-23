@@ -1,0 +1,146 @@
+{
+ "025584fc7395": {
+  "en": "Run it again tomorrow, or on another computer, and you get the same two lines.",
+  "t": "明日もう一度実行しても、別のパソコンで実行しても、同じ 2 行が出ます。"
+ },
+ "0586877b68af": {
+  "en": "The same dice solve a more expensive problem. You have a new checkout, and you want to try it with a few customers first. Add this to the file:",
+  "t": "同じサイコロで、もっとお金に関わる問題も解けます。新しいチェックアウトがあり、まず何人かのお客さんで試したいとします。これをファイルに足します。"
+ },
+ "0638b87efe50": {
+  "en": "Pick a random daily offer that survives a reload, or show a new feature to 10% of customers and always the same ones. A few lines of Python and no database.",
+  "t": "再読み込みしても変わらない日替わりのおすすめを選んだり、新機能を 10% のお客さんに、いつも同じ人たちに見せたり。Python 数行で、データベースは要りません。"
+ },
+ "0aabd76af8c8": {
+  "en": "Step 3: Show something new to 10% of your customers",
+  "t": "ステップ 3：10% のお客さんに新しいものを見せる"
+ },
+ "26208f3e13ea": {
+  "en": "Don’t use Python’s own <code>hash()</code> for this. For text, it gives different numbers every time that you start Python.",
+  "t": "Python 自身の <code>hash()</code> は使わないでください。文字に対しては、Python を起動するたびに違う数字を返します。"
+ },
+ "27c05c8df3cc": {
+  "en": "<strong>It repeats itself.</strong> Look at Austin: chicken twice in a row. Real dice do that as well, but people don’t believe it. If you don’t want repeats, shuffle the list once per week with the same trick, and go through it in order.",
+  "t": "<strong>繰り返すことがあります。</strong>オースティンを見てください。チキンが 2 日続いています。本物のサイコロでもそうなりますが、人は信じません。繰り返したくないなら、同じやり方で週に一度リストを混ぜ、順番に使いましょう。"
+ },
+ "2aab1b4d6b86": {
+  "en": "<strong>Option A: Roll each time.</strong> One line of code. Every reload is a new roll, and customers learn to reload until they like the result.",
+  "t": "<strong>選択肢 A：毎回振る。</strong>コードは 1 行。再読み込みのたびに振り直され、お客さんは気に入る結果が出るまで読み込み直すことを覚えます。"
+ },
+ "2b5f059ee6c8": {
+  "en": "You could store today’s soup in a database, with a job that picks a new one at midnight. This article shows a simpler way: dice that always fall the same way for the same day.",
+  "t": "今日のスープをデータベースに入れ、真夜中に新しいものを選ぶ処理を動かすこともできます。この記事では、もっと簡単な方法を紹介します。同じ日にはいつも同じ目が出るサイコロです。"
+ },
+ "3885a701d432": {
+  "en": "<strong>Everybody can know tomorrow’s result.</strong> Whoever reads your code can work it out. That’s fine for soup. Never use this for prizes, passwords, or anything with money in it.",
+  "t": "<strong>明日の結果は誰でも知ることができます。</strong>コードを読む人なら計算できます。スープなら構いません。賞品、パスワード、お金に関わるものには決して使わないでください。"
+ },
+ "3e6c4b474464": {
+  "en": "Where to be careful",
+  "t": "気を付けるところ"
+ },
+ "3f9769c29598": {
+  "en": "If your systems sometimes give two answers to the same question, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you get back to one.",
+  "t": "同じ質問に、システムがときどき 2 つの答えを返すなら、<a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> が 1 つに戻すお手伝いをします。"
+ },
+ "43ef514f90eb": {
+  "en": "<strong>Changing the list changes the past.</strong> When you add a fifth soup, most days get a different one, including last Tuesday. If the history matters, store it.",
+  "t": "<strong>リストを変えると、過去も変わります。</strong>5 つ目のスープを足すと、先週の火曜を含むほとんどの日が別のスープになります。履歴が大事なら、保存しましょう。"
+ },
+ "444e4734c3e1": {
+  "en": "So when you start a new game, day 12 has the same weather as before. You know what’s coming, and you can choose differently. A technical detail became part of the story.",
+  "t": "だから新しいゲームを始めても、12 日目の天気は前と同じです。何が来るか知っていて、違う選び方ができます。技術的な細部が、物語の一部になりました。"
+ },
+ "4c6309527f74": {
+  "en": "Step 2: The soup of the day",
+  "t": "ステップ 2：今日のスープ"
+ },
+ "54b93d9d5095": {
+  "en": "<strong>Option C: Work the roll out from the date.</strong> The same date always gives the same number, on every server and on every phone. There is nothing to store.",
+  "t": "<strong>選択肢 C：日付から目を計算する。</strong>同じ日付からは、どのサーバーでもどのスマートフォンでも、いつも同じ数字が出ます。保存するものは何もありません。"
+ },
+ "555c3c407b11": {
+  "en": "And add a test that calls it twice and compares. In my game, the test for the loan sharks fails if somebody puts the normal random function back.",
+  "t": "それから、2 回呼び出して比べるテストを加えます。私のゲームでは、誰かがふつうの乱数の関数に戻すと、高利貸しのテストが失敗します。"
+ },
+ "64dbea34dcbd": {
+  "en": "“Random” can mean two things. Sometimes you want a surprise for each person, and sometimes one surprise for all of them. Ask which one it is before you or your agent writes the line, because both look the same until two customers compare their screens.",
+  "t": "「ランダム」には 2 つの意味があります。1 人ずつに違う驚きがほしいときと、全員に 1 つの驚きがほしいときです。あなたやエージェントがその行を書く前に、どちらなのかを聞きましょう。2 人のお客さんが画面を見比べるまで、両方とも同じに見えるからです。"
+ },
+ "6bf398d4a622": {
+  "en": "When Random Should Be the Same for Everybody: Rolling Dice From the Date",
+  "t": "「ランダム」が全員同じであってほしいとき：日付からサイコロを振る"
+ },
+ "78055540506e": {
+  "en": "My open source game, <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a>, has weather, market prices and events on the road. They are random, but they come from the day and the place. If you don’t like today’s prices, closing the game and opening it again won’t help you.",
+  "t": "私のオープンソースのゲーム <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a> には、天気、市場の値段、道中の出来事があります。ランダムですが、日と場所から決まります。今日の値段が気に入らなくても、ゲームを閉じて開き直すだけでは変わりません。"
+ },
+ "7cb71cb7c737": {
+  "en": "When an AI agent needs something random, it uses the normal random function, and in most projects that is right. If yours works like this, say so in the rules file:",
+  "t": "AI エージェントは、ランダムなものが必要になるとふつうの乱数の関数を使い、ほとんどのプロジェクトではそれが正解です。あなたのプロジェクトがこの方式なら、ルールのファイルにそう書きましょう。"
+ },
+ "83a40ba4c780": {
+  "en": "A code review found one roll that didn’t follow this: whether the loan sharks come tonight. I decided to turn the habit <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/636\">into a rule</a>:",
+  "t": "コードレビューで、これに従っていないものが 1 つ見つかりました。今夜、高利貸しが来るかどうかです。私はこの習慣を<a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/636\">ルールにする</a>ことにしました。"
+ },
+ "9159670783ac": {
+  "en": "The first part of the name, <code>\"soup\"</code>, says what the roll is for. Always include that. Without it, the soup and the dessert would use the same number, and pumpkin soup would come with the same dessert every time.",
+  "t": "名前の最初の部分 <code>\"soup\"</code> は、何のために振るのかを示します。必ず入れてください。ないと、スープとデザートが同じ数字を使い、かぼちゃのスープには毎回同じデザートが付いてきます。"
+ },
+ "98169e0ae883": {
+  "en": "Nobody jumps between the old checkout and the new one, because a customer’s number never changes. When you go from 10% to 30%, the first group stays in, and others are added.",
+  "t": "古いチェックアウトと新しいチェックアウトの間を行き来する人はいません。お客さんの数字は決して変わらないからです。10% から 30% に上げても、最初の人たちは残り、ほかの人が加わります。"
+ },
+ "9b8dd9eba5fe": {
+  "en": "Daily offers, fair tests and slow roll-outs, without storing anything.",
+  "t": "日替わりのおすすめ、公平なテスト、少しずつの公開を、何も保存せずに。"
+ },
+ "a36ca11a085b": {
+  "en": "When Random Should Be the Same for Everybody: Rolling Dice From the Date · Blog",
+  "t": "「ランダム」が全員同じであってほしいとき：日付からサイコロを振る · ブログ"
+ },
+ "a97b9fcddbaa": {
+  "en": "Step 1: Dice with a name",
+  "t": "ステップ 1：名前付きのサイコロ"
+ },
+ "b645406bba2c": {
+  "en": "Save this as <code>shop.py</code>:",
+  "t": "これを <code>shop.py</code> として保存します。"
+ },
+ "bd36d54f4252": {
+  "en": "The website picks a random soup each time that somebody looks. What you wanted was one surprise per day, and the same one for everybody.",
+  "t": "ウェブサイトは、誰かが見るたびにスープをランダムに選んでいます。ほしかったのは、1 日に 1 つの驚きで、しかも全員に同じものでした。"
+ },
+ "bed15be763b7": {
+  "en": "Your lunch place has a “surprise soup of the day” on its website. A customer sees pumpkin and tells a colleague. The colleague opens the page and sees lentil. The first one reloads and now it’s tomato.",
+  "t": "あなたのランチの店は、ウェブサイトに「今日のびっくりスープ」を出しています。お客さんがかぼちゃを見て、同僚に教えます。同僚がページを開くと、レンズ豆です。最初の人が再読み込みすると、今度はトマトです。"
+ },
+ "c7297e18b037": {
+  "en": "It isn’t exactly 1,000 customers. Dice are like that.",
+  "t": "ぴったり 1,000 人にはなりません。サイコロとはそういうものです。"
+ },
+ "db24f00c7b65": {
+  "en": "Not everything follows the date. Which fish bites, and how big it is, stays really random. The rule says which is which: <strong>what the world decides comes from the day and the place. What you do in the moment doesn’t.</strong>",
+  "t": "すべてが日付に従うわけではありません。どの魚が食い付くか、どれくらい大きいかは、本当にランダムなままです。どちらがどちらかは、ルールに書いてあります。<strong>世界が決めることは、日と場所から来る。その瞬間にあなたがすることは、そうではない。</strong>"
+ },
+ "e253295aae22": {
+  "en": "Let’s solidify the concept of same rolls in every game. Gives an interesting concept of ‘redoing the past’ rather than starting fresh.",
+  "t": "どのゲームでも同じ目が出る、という考え方をしっかり決めよう。まっさらから始めるんじゃなくて、「過去をやり直す」っていう面白さが出る。"
+ },
+ "f583c246d38c": {
+  "en": "<strong>Option B: Roll once, and store it.</strong> It’s correct. You now have a database, a job at midnight, and a question about what happens when the job doesn’t run.",
+  "t": "<strong>選択肢 B：一度振って、保存する。</strong>正しい方法です。これであなたには、データベースと、真夜中の処理と、その処理が動かなかったらどうなるかという疑問ができました。"
+ },
+ "f5a17569e061": {
+  "en": "<strong>“Today” depends on where you are.</strong> At 11 pm in Fargo, it’s already tomorrow in Lisbon. Decide which clock counts, and use that one.",
+  "t": "<strong>「今日」は、いる場所によります。</strong>ファーゴの夜 11 時、リスボンではもう明日です。どの時計で数えるかを決め、それを使いましょう。"
+ },
+ "fb6c98fd870b": {
+  "en": "A <em>hash</em> turns any text into a very large number. The same text always gives the same number, and a tiny change in the text gives a completely different one. We squeeze that number between 0 and 1, which is what normal dice functions give you.",
+  "t": "<em>ハッシュ</em>は、どんな文字もとても大きな数字に変えます。同じ文字からはいつも同じ数字が出て、文字が少し変わるだけでまったく違う数字になります。その数字を 0 から 1 の間に押し込みます。ふつうのサイコロの関数がくれるのも、それです。"
+ },
+ "fda4ef2d8deb": {
+  "en": "Save this as <code>dice.py</code>:",
+  "t": "これを <code>dice.py</code> として保存します。"
+ }
+}

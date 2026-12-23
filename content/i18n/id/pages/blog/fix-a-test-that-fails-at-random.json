@@ -1,0 +1,170 @@
+{
+ "07c31a5ebf37": {
+  "en": "If your builds are red on some days and nobody knows why, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you make them boring again.",
+  "t": "Kalau build Anda merah pada hari-hari tertentu dan tidak ada yang tahu sebabnya, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> dapat membantu Anda membuatnya membosankan lagi."
+ },
+ "1080a3afd888": {
+  "en": "<strong>Order.</strong> Run the tests backwards once. If something fails, two of them are connected.",
+  "t": "<strong>Urutan.</strong> Jalankan pengujiannya sekali dengan urutan terbalik. Kalau ada yang gagal, dua di antaranya saling terhubung."
+ },
+ "178145fc556d": {
+  "en": "With one shared seed, adding a game shifted every later game’s run, and Knot Tying’s then failed. That’s why #925 put Fake Lips last; now order doesn’t matter.",
+  "t": "Dengan satu seed bersama, menambahkan satu gim menggeser jalannya setiap gim setelahnya, dan Knot Tying jadi gagal. Itulah sebabnya #925 menaruh Fake Lips di urutan terakhir; sekarang urutannya tidak penting."
+ },
+ "1b0ee812277e": {
+  "en": "Why a new test can break an old one, and how to stop it.",
+  "t": "Mengapa pengujian baru bisa merusak yang lama, dan cara menghentikannya."
+ },
+ "1e7e4a1ec4d5": {
+  "en": "<strong>The app is wrong.</strong> The random order found a case that you didn’t think of. Keep that seed as its own test, so that the case is checked forever.",
+  "t": "<strong>Aplikasinya yang salah.</strong> Urutan acak itu menemukan kasus yang tidak terpikirkan oleh Anda. Simpan seed itu sebagai pengujian tersendiri, supaya kasusnya diperiksa selamanya."
+ },
+ "25a42b38124a": {
+  "en": "A test suite is only useful if you believe it. Every red build that means nothing teaches your team, and your AI, to ignore the next one. Give each test its own dice, and find out why the last one failed before you press “run again”.",
+  "t": "Kumpulan pengujian hanya berguna kalau Anda memercayainya. Setiap build merah yang tidak berarti mengajari tim Anda, dan AI Anda, untuk mengabaikan yang berikutnya. Beri setiap pengujian dadunya sendiri, dan cari tahu mengapa yang terakhir gagal sebelum Anda menekan “jalankan lagi”."
+ },
+ "26eae7f6f556": {
+  "en": "Tests with random numbers fail at random, and one shared seed makes it stranger. Give each test its own dice, made from its name. Runnable Python example.",
+  "t": "Pengujian dengan angka acak gagal secara acak, dan satu seed bersama membuatnya makin aneh. Beri setiap pengujian dadunya sendiri, yang dibuat dari namanya. Dengan contoh Python yang bisa dijalankan."
+ },
+ "3b4265ed4a0d": {
+  "en": "The last line is there because it works so well. Some seed is always green.",
+  "t": "Baris terakhir ada di situ karena triknya terlalu ampuh. Selalu ada seed yang hijau."
+ },
+ "3fbec631e30c": {
+  "en": "<strong>One seed is one path.</strong> A repeatable test always takes the same way through your app. If you want to explore, run it at night with many seeds, and print the one that fails.",
+  "t": "<strong>Satu seed adalah satu jalur.</strong> Pengujian yang bisa diulang selalu mengambil jalan yang sama di aplikasi Anda. Kalau Anda ingin menjelajah, jalankan di malam hari dengan banyak seed, dan tampilkan yang gagal."
+ },
+ "4034daee98b8": {
+  "en": "<strong>Option B: Remove everything random from the tests.</strong> That’s a good idea wherever it works. Some tests need surprises, for example when they press buttons in a random order to see what breaks.",
+  "t": "<strong>Opsi B: Buang semua yang acak dari pengujian.</strong> Itu ide bagus di mana pun bisa diterapkan. Ada pengujian yang butuh kejutan, misalnya ketika menekan tombol dalam urutan acak untuk melihat apa yang rusak."
+ },
+ "45a7d99e1fd7": {
+  "en": "My game had one of the second kind. A test starts a fishing trip, waits for a bite, and checks that a minigame starts. It failed once in a while. The bite was random, and <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/872\">some fish are too heavy for the first rod</a>. The line snaps, and no minigame starts. That is how the game should work, so the test was corrected: after a snapped line, it lets another fish bite.",
+  "t": "Gim saya punya satu dari jenis kedua. Sebuah pengujian memulai perjalanan memancing, menunggu gigitan, dan memeriksa apakah gim mini dimulai. Sesekali pengujian itu gagal. Gigitannya acak, dan <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/872\">ada ikan yang terlalu berat untuk joran pertama</a>. Senarnya putus, dan tidak ada gim mini yang dimulai. Memang begitulah seharusnya gim itu bekerja, jadi pengujiannya yang dikoreksi: setelah senar putus, ia membiarkan ikan lain menggigit."
+ },
+ "48653abd7032": {
+  "en": "Step 4: Tell your agent",
+  "t": "Langkah 4: Beri tahu agen Anda"
+ },
+ "4da45c4cabea": {
+  "en": "Now add the newsletter test in front, with <code>python shared.py --new</code>:",
+  "t": "Sekarang tambahkan pengujian buletin di depan, dengan <code>python shared.py --new</code>:"
+ },
+ "53d25ac4b565": {
+  "en": "Step 1: See the problem",
+  "t": "Langkah 1: Lihat masalahnya"
+ },
+ "5cbfafba7c6a": {
+  "en": "<strong>The clock.</strong> It fails at midnight, on the 31st, or in another time zone. Give the test a fixed date.",
+  "t": "<strong>Jam.</strong> Gagal pada tengah malam, pada tanggal 31, atau di zona waktu lain. Beri pengujiannya tanggal yang tetap."
+ },
+ "682c22d21a67": {
+  "en": "You add a small test for the newsletter page. The build turns red, and the test that fails is for the search. You haven’t touched the search. You run it again, and it fails again. You take your newsletter test out, and the search is fine.",
+  "t": "Anda menambahkan pengujian kecil untuk halaman buletin. Build-nya menjadi merah, dan pengujian yang gagal adalah untuk pencarian. Anda tidak menyentuh pencarian. Anda menjalankannya lagi, dan gagal lagi. Anda mengeluarkan pengujian buletin Anda, dan pencariannya baik-baik saja."
+ },
+ "693c325af7ce": {
+  "en": "<strong>The test is wrong.</strong> It expects something that isn’t always true.",
+  "t": "<strong>Pengujiannya yang salah.</strong> Ia mengharapkan sesuatu yang tidak selalu benar."
+ },
+ "6b02d400393a": {
+  "en": "<strong>Waiting.</strong> It expects an answer within a second, on a busy machine. Wait for the thing itself, not for a number of seconds.",
+  "t": "<strong>Menunggu.</strong> Pengujian mengharapkan jawaban dalam satu detik, di mesin yang sibuk. Tunggu hal itu sendiri, bukan sekian detik."
+ },
+ "736828efc556": {
+  "en": "<strong>Option A: Run it again until it’s green.</strong> Everybody has done it. After a few weeks, nobody looks at a red build anymore, and that is when a real bug gets in.",
+  "t": "<strong>Opsi A: Jalankan lagi sampai hijau.</strong> Semua orang pernah melakukannya. Setelah beberapa minggu, tidak ada lagi yang melihat build merah, dan saat itulah bug sungguhan masuk."
+ },
+ "7ac75be9cf2f": {
+  "en": "A random test that fails has found something. There are two kinds, and they need different fixes:",
+  "t": "Pengujian acak yang gagal telah menemukan sesuatu. Ada dua jenis, dan keduanya butuh perbaikan yang berbeda:"
+ },
+ "7cdb7b2701b2": {
+  "en": "My open source game, <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a>, tests its minigames by poking them at random. All of the minigames shared one set of dice. When a new one was added in the middle of the list, a different one started to fail, a minigame about tying knots that nobody had changed. The first workaround was to put the new one last. Then <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/926\">the cause was fixed</a>:",
+  "t": "Gim open source saya, <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a>, menguji gim mininya dengan menyodoknya secara acak. Semua gim mini berbagi satu set dadu. Ketika yang baru ditambahkan di tengah daftar, yang lain mulai gagal, sebuah gim mini tentang mengikat simpul yang tidak diubah siapa pun. Jalan pintas pertama adalah menaruh yang baru di urutan terakhir. Lalu <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/926\">penyebabnya diperbaiki</a>:"
+ },
+ "8214e4b9ccd3": {
+  "en": "<strong>It isn’t for secrets.</strong> Passwords and login codes need real randomness. Never use a seed there.",
+  "t": "<strong>Ini bukan untuk rahasia.</strong> Kata sandi dan kode masuk butuh keacakan sungguhan. Jangan pernah memakai seed di sana."
+ },
+ "833096d8957b": {
+  "en": "Random numbers are one reason. These look the same from the outside:",
+  "t": "Angka acak adalah salah satu alasan. Yang berikut ini terlihat sama dari luar:"
+ },
+ "921da172d8d1": {
+  "en": "<strong>Leftovers.</strong> One test leaves a file or a customer behind, and the next one stumbles over it. One of my tests read the real saved game of the computer that it ran on.",
+  "t": "<strong>Sisa.</strong> Satu pengujian meninggalkan file atau pelanggan, dan yang berikutnya tersandung karenanya. Salah satu pengujian saya membaca simpanan permainan sungguhan di komputer tempatnya berjalan."
+ },
+ "964d6e8ca787": {
+  "en": "<code>zlib.crc32</code> turns a name into a number, and it’s the same number on every computer. Don’t use Python’s own <code>hash()</code> for this. For text, it gives a different number each time that Python starts.",
+  "t": "<code>zlib.crc32</code> mengubah nama menjadi angka, dan angkanya sama di setiap komputer. Jangan pakai <code>hash()</code> bawaan Python untuk ini. Untuk teks, fungsi itu memberi angka berbeda setiap kali Python dimulai."
+ },
+ "9b930d5cfabc": {
+  "en": "Other reasons for a test that fails sometimes",
+  "t": "Alasan lain mengapa pengujian kadang gagal"
+ },
+ "a2e85737cfe8": {
+  "en": "It would have been easy to write “run it three times, one pass is enough”. That hides the first kind as well. The better fix says <em>why</em> a second try is fair.",
+  "t": "Gampang saja menulis “jalankan tiga kali, lulus sekali sudah cukup”. Itu juga menyembunyikan jenis pertama. Perbaikan yang lebih baik mengatakan <em>mengapa</em> percobaan kedua itu adil."
+ },
+ "a38e297f776d": {
+  "en": "Step 2: One set of dice for each test",
+  "t": "Langkah 2: Satu set dadu untuk setiap pengujian"
+ },
+ "b05a2a183516": {
+  "en": "A computer doesn’t really throw dice. It works through a long list of numbers that looks random. The <em>seed</em> decides where it starts, so the same seed always gives the same list. That sounds like the solution, and many people stop there.",
+  "t": "Komputer tidak benar-benar melempar dadu. Ia menelusuri daftar panjang angka yang tampak acak. <em>Seed</em> menentukan dari mana ia mulai, jadi seed yang sama selalu memberi daftar yang sama. Kedengarannya seperti solusinya, dan banyak orang berhenti di situ."
+ },
+ "b2e8fee0c542": {
+  "en": "When a Test Fails for No Reason: Giving Every Test Its Own Dice · Blog",
+  "t": "Saat Pengujian Gagal Tanpa Alasan: Memberi Setiap Pengujian Dadunya Sendiri · Blog"
+ },
+ "b3743e46671c": {
+  "en": "The three old tests have the same results in both runs. You can add tests, sort them, or run only one of them, and nothing else moves.",
+  "t": "Ketiga pengujian lama mendapat hasil yang sama di kedua putaran. Anda bisa menambah pengujian, mengurutkannya, atau hanya menjalankan salah satunya, dan tidak ada yang lain yang bergeser."
+ },
+ "b7f840fa405f": {
+  "en": "<strong>Option C: Keep the dice, and make them repeatable, one set for each test.</strong> The same test always gets the same numbers, whoever runs before it.",
+  "t": "<strong>Opsi C: Pertahankan dadunya, dan buat bisa diulang, satu set untuk setiap pengujian.</strong> Pengujian yang sama selalu mendapat angka yang sama, siapa pun yang berjalan sebelumnya."
+ },
+ "b87c0c115422": {
+  "en": "Without the new test, and with it:",
+  "t": "Tanpa pengujian baru, dan dengannya:"
+ },
+ "b9be7bb919c5": {
+  "en": "The test is repeatable, and it still depends on its neighbors.",
+  "t": "Pengujiannya bisa diulang, tetapi tetap bergantung pada tetangganya."
+ },
+ "bc324262297d": {
+  "en": "An AI agent will gladly “fix” the search for you now. There is nothing wrong with it.",
+  "t": "Sekarang agen AI akan dengan senang hati “memperbaiki” pencarian itu untuk Anda. Padahal tidak ada yang salah dengannya."
+ },
+ "c1c4c59e07d7": {
+  "en": "This article explains how that can happen, and how to give each test its own luck, so that a red build means something again.",
+  "t": "Artikel ini menjelaskan bagaimana hal itu bisa terjadi, dan cara memberi setiap pengujian keberuntungannya sendiri, supaya build yang merah kembali ada artinya."
+ },
+ "da056a2a44ce": {
+  "en": "When a Test Fails for No Reason: Giving Every Test Its Own Dice",
+  "t": "Saat Pengujian Gagal Tanpa Alasan: Memberi Setiap Pengujian Dadunya Sendiri"
+ },
+ "da8dd84f16c5": {
+  "en": "Step 3: When a test fails now, believe it",
+  "t": "Langkah 3: Kalau sekarang sebuah pengujian gagal, percayalah"
+ },
+ "dbc15e737803": {
+  "en": "Make the seed from the test’s own name. Only two things change:",
+  "t": "Buat seed dari nama pengujian itu sendiri. Hanya dua hal yang berubah:"
+ },
+ "f4a1b174280d": {
+  "en": "The newsletter took the first 20 numbers. The calendar got the ones that used to belong to the invoice, and so on down the line. The search is now looking at numbers that no test had seen before, and it fails.",
+  "t": "Buletin mengambil 20 angka pertama. Kalender mendapat angka yang tadinya milik faktur, dan begitu seterusnya. Pencarian kini melihat angka yang belum pernah dilihat pengujian mana pun, dan ia gagal."
+ },
+ "f90c28c120b7": {
+  "en": "Save this as <code>shared.py</code>. Each “test” here is a stand-in: it takes 20 random numbers, and it needs enough good ones.",
+  "t": "Simpan ini sebagai <code>shared.py</code>. Setiap “pengujian” di sini hanyalah pengganti: ia mengambil 20 angka acak, dan butuh cukup banyak angka yang bagus."
+ },
+ "fc15aa781048": {
+  "en": "Run <code>python shared.py</code> as often as you like. It always prints this:",
+  "t": "Jalankan <code>python shared.py</code> sesering yang Anda mau. Hasilnya selalu ini:"
+ }
+}

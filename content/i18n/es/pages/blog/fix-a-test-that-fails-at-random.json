@@ -1,0 +1,170 @@
+{
+ "07c31a5ebf37": {
+  "en": "If your builds are red on some days and nobody knows why, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you make them boring again.",
+  "t": "Si tus builds salen en rojo algunos días y nadie sabe por qué, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> puede ayudarte a que vuelvan a ser aburridos."
+ },
+ "1080a3afd888": {
+  "en": "<strong>Order.</strong> Run the tests backwards once. If something fails, two of them are connected.",
+  "t": "<strong>El orden.</strong> Ejecuta las pruebas al revés una vez. Si algo falla, dos de ellas están conectadas."
+ },
+ "178145fc556d": {
+  "en": "With one shared seed, adding a game shifted every later game’s run, and Knot Tying’s then failed. That’s why #925 put Fake Lips last; now order doesn’t matter.",
+  "t": "Con una semilla compartida, añadir un juego desplazaba la ejecución de todos los posteriores, y la de Knot Tying fallaba. Por eso el #925 puso Fake Lips al final; ahora el orden no importa."
+ },
+ "1b0ee812277e": {
+  "en": "Why a new test can break an old one, and how to stop it.",
+  "t": "Por qué una prueba nueva puede romper una antigua, y cómo evitarlo."
+ },
+ "1e7e4a1ec4d5": {
+  "en": "<strong>The app is wrong.</strong> The random order found a case that you didn’t think of. Keep that seed as its own test, so that the case is checked forever.",
+  "t": "<strong>La aplicación está mal.</strong> El orden aleatorio encontró un caso en el que no pensaste. Conserva esa semilla como prueba propia, para que el caso se compruebe siempre."
+ },
+ "25a42b38124a": {
+  "en": "A test suite is only useful if you believe it. Every red build that means nothing teaches your team, and your AI, to ignore the next one. Give each test its own dice, and find out why the last one failed before you press “run again”.",
+  "t": "Un conjunto de pruebas solo es útil si te lo crees. Cada build en rojo que no significa nada enseña a tu equipo, y a tu IA, a ignorar el siguiente. Da a cada prueba sus propios dados y averigua por qué falló la última antes de pulsar «ejecutar de nuevo»."
+ },
+ "26eae7f6f556": {
+  "en": "Tests with random numbers fail at random, and one shared seed makes it stranger. Give each test its own dice, made from its name. Runnable Python example.",
+  "t": "Las pruebas con números aleatorios fallan al azar, y una semilla compartida lo hace aún más raro. Da a cada prueba sus propios dados, hechos con su nombre. Ejemplo en Python que funciona."
+ },
+ "3b4265ed4a0d": {
+  "en": "The last line is there because it works so well. Some seed is always green.",
+  "t": "La última línea está ahí porque funciona demasiado bien. Siempre hay alguna semilla en verde."
+ },
+ "3fbec631e30c": {
+  "en": "<strong>One seed is one path.</strong> A repeatable test always takes the same way through your app. If you want to explore, run it at night with many seeds, and print the one that fails.",
+  "t": "<strong>Una semilla es un camino.</strong> Una prueba repetible recorre siempre tu aplicación de la misma forma. Si quieres explorar, ejecútala por la noche con muchas semillas e imprime la que falle."
+ },
+ "4034daee98b8": {
+  "en": "<strong>Option B: Remove everything random from the tests.</strong> That’s a good idea wherever it works. Some tests need surprises, for example when they press buttons in a random order to see what breaks.",
+  "t": "<strong>Opción B: quitar todo lo aleatorio de las pruebas.</strong> Es buena idea siempre que funcione. Algunas pruebas necesitan sorpresas, por ejemplo cuando pulsan botones en orden aleatorio para ver qué se rompe."
+ },
+ "45a7d99e1fd7": {
+  "en": "My game had one of the second kind. A test starts a fishing trip, waits for a bite, and checks that a minigame starts. It failed once in a while. The bite was random, and <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/872\">some fish are too heavy for the first rod</a>. The line snaps, and no minigame starts. That is how the game should work, so the test was corrected: after a snapped line, it lets another fish bite.",
+  "t": "Mi juego tenía una del segundo tipo. Una prueba empieza una salida de pesca, espera a que piquen y comprueba que empieza un minijuego. Fallaba de vez en cuando. La picada era aleatoria, y <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/872\">algunos peces pesan demasiado para la primera caña</a>. El sedal se rompe y no empieza ningún minijuego. Así debe funcionar el juego, de modo que se corrigió la prueba: tras un sedal roto, deja que pique otro pez."
+ },
+ "48653abd7032": {
+  "en": "Step 4: Tell your agent",
+  "t": "Paso 4: díselo a tu agente"
+ },
+ "4da45c4cabea": {
+  "en": "Now add the newsletter test in front, with <code>python shared.py --new</code>:",
+  "t": "Ahora añade la prueba del boletín delante, con <code>python shared.py --new</code>:"
+ },
+ "53d25ac4b565": {
+  "en": "Step 1: See the problem",
+  "t": "Paso 1: mira el problema"
+ },
+ "5cbfafba7c6a": {
+  "en": "<strong>The clock.</strong> It fails at midnight, on the 31st, or in another time zone. Give the test a fixed date.",
+  "t": "<strong>El reloj.</strong> Falla a medianoche, el día 31 o en otra zona horaria. Dale a la prueba una fecha fija."
+ },
+ "682c22d21a67": {
+  "en": "You add a small test for the newsletter page. The build turns red, and the test that fails is for the search. You haven’t touched the search. You run it again, and it fails again. You take your newsletter test out, and the search is fine.",
+  "t": "Añades una pequeña prueba para la página del boletín. El build se pone rojo, y la prueba que falla es la del buscador. No has tocado el buscador. La ejecutas otra vez, y vuelve a fallar. Quitas la prueba del boletín, y el buscador está bien."
+ },
+ "693c325af7ce": {
+  "en": "<strong>The test is wrong.</strong> It expects something that isn’t always true.",
+  "t": "<strong>La prueba está mal.</strong> Espera algo que no siempre es cierto."
+ },
+ "6b02d400393a": {
+  "en": "<strong>Waiting.</strong> It expects an answer within a second, on a busy machine. Wait for the thing itself, not for a number of seconds.",
+  "t": "<strong>La espera.</strong> Espera una respuesta en un segundo, en una máquina ocupada. Espera a la cosa en sí, no a un número de segundos."
+ },
+ "736828efc556": {
+  "en": "<strong>Option A: Run it again until it’s green.</strong> Everybody has done it. After a few weeks, nobody looks at a red build anymore, and that is when a real bug gets in.",
+  "t": "<strong>Opción A: volver a ejecutarlo hasta que esté en verde.</strong> Todo el mundo lo ha hecho. A las pocas semanas ya nadie mira un build en rojo, y es entonces cuando se cuela un error de verdad."
+ },
+ "7ac75be9cf2f": {
+  "en": "A random test that fails has found something. There are two kinds, and they need different fixes:",
+  "t": "Una prueba aleatoria que falla ha encontrado algo. Hay dos tipos, y necesitan arreglos distintos:"
+ },
+ "7cdb7b2701b2": {
+  "en": "My open source game, <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a>, tests its minigames by poking them at random. All of the minigames shared one set of dice. When a new one was added in the middle of the list, a different one started to fail, a minigame about tying knots that nobody had changed. The first workaround was to put the new one last. Then <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/926\">the cause was fixed</a>:",
+  "t": "Mi juego de código abierto, <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a>, prueba sus minijuegos toqueteándolos al azar. Todos compartían un mismo juego de dados. Cuando se añadió uno nuevo en mitad de la lista, empezó a fallar otro distinto, un minijuego de hacer nudos que nadie había cambiado. El primer apaño fue poner el nuevo al final. Después <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/926\">se arregló la causa</a>:"
+ },
+ "8214e4b9ccd3": {
+  "en": "<strong>It isn’t for secrets.</strong> Passwords and login codes need real randomness. Never use a seed there.",
+  "t": "<strong>No es para secretos.</strong> Las contraseñas y los códigos de acceso necesitan azar de verdad. Nunca uses una semilla ahí."
+ },
+ "833096d8957b": {
+  "en": "Random numbers are one reason. These look the same from the outside:",
+  "t": "Los números aleatorios son un motivo. Estos se ven igual desde fuera:"
+ },
+ "921da172d8d1": {
+  "en": "<strong>Leftovers.</strong> One test leaves a file or a customer behind, and the next one stumbles over it. One of my tests read the real saved game of the computer that it ran on.",
+  "t": "<strong>Los restos.</strong> Una prueba deja atrás un archivo o un cliente, y la siguiente tropieza con él. Una de mis pruebas leía la partida guardada real del ordenador en el que se ejecutaba."
+ },
+ "964d6e8ca787": {
+  "en": "<code>zlib.crc32</code> turns a name into a number, and it’s the same number on every computer. Don’t use Python’s own <code>hash()</code> for this. For text, it gives a different number each time that Python starts.",
+  "t": "<code>zlib.crc32</code> convierte un nombre en un número, y es el mismo número en cualquier ordenador. No uses para esto el <code>hash()</code> del propio Python. Para texto, da un número distinto cada vez que arranca Python."
+ },
+ "9b930d5cfabc": {
+  "en": "Other reasons for a test that fails sometimes",
+  "t": "Otros motivos por los que una prueba falla a veces"
+ },
+ "a2e85737cfe8": {
+  "en": "It would have been easy to write “run it three times, one pass is enough”. That hides the first kind as well. The better fix says <em>why</em> a second try is fair.",
+  "t": "Habría sido fácil escribir «ejecútala tres veces, con que pase una basta». Eso esconde también el primer tipo. El arreglo mejor dice <em>por qué</em> es justo un segundo intento."
+ },
+ "a38e297f776d": {
+  "en": "Step 2: One set of dice for each test",
+  "t": "Paso 2: un juego de dados para cada prueba"
+ },
+ "b05a2a183516": {
+  "en": "A computer doesn’t really throw dice. It works through a long list of numbers that looks random. The <em>seed</em> decides where it starts, so the same seed always gives the same list. That sounds like the solution, and many people stop there.",
+  "t": "Un ordenador no tira dados de verdad. Recorre una larga lista de números que parece aleatoria. La <em>semilla</em> decide dónde empieza, así que la misma semilla da siempre la misma lista. Eso suena a solución, y mucha gente se queda ahí."
+ },
+ "b2e8fee0c542": {
+  "en": "When a Test Fails for No Reason: Giving Every Test Its Own Dice · Blog",
+  "t": "Cuando una prueba falla sin motivo: dar a cada prueba sus propios dados · Blog"
+ },
+ "b3743e46671c": {
+  "en": "The three old tests have the same results in both runs. You can add tests, sort them, or run only one of them, and nothing else moves.",
+  "t": "Las tres pruebas antiguas tienen los mismos resultados en ambas ejecuciones. Puedes añadir pruebas, ordenarlas o ejecutar solo una, y nada más se mueve."
+ },
+ "b7f840fa405f": {
+  "en": "<strong>Option C: Keep the dice, and make them repeatable, one set for each test.</strong> The same test always gets the same numbers, whoever runs before it.",
+  "t": "<strong>Opción C: conservar los dados y hacerlos repetibles, un juego para cada prueba.</strong> La misma prueba recibe siempre los mismos números, sin importar quién se ejecute antes."
+ },
+ "b87c0c115422": {
+  "en": "Without the new test, and with it:",
+  "t": "Sin la prueba nueva, y con ella:"
+ },
+ "b9be7bb919c5": {
+  "en": "The test is repeatable, and it still depends on its neighbors.",
+  "t": "La prueba es repetible, y aun así depende de sus vecinas."
+ },
+ "bc324262297d": {
+  "en": "An AI agent will gladly “fix” the search for you now. There is nothing wrong with it.",
+  "t": "Un agente de IA te «arreglará» encantado el buscador ahora mismo. No le pasa nada."
+ },
+ "c1c4c59e07d7": {
+  "en": "This article explains how that can happen, and how to give each test its own luck, so that a red build means something again.",
+  "t": "Este artículo explica cómo puede ocurrir eso y cómo dar a cada prueba su propia suerte, para que un build en rojo vuelva a significar algo."
+ },
+ "da056a2a44ce": {
+  "en": "When a Test Fails for No Reason: Giving Every Test Its Own Dice",
+  "t": "Cuando una prueba falla sin motivo: dar a cada prueba sus propios dados"
+ },
+ "da8dd84f16c5": {
+  "en": "Step 3: When a test fails now, believe it",
+  "t": "Paso 3: cuando una prueba falle ahora, créela"
+ },
+ "dbc15e737803": {
+  "en": "Make the seed from the test’s own name. Only two things change:",
+  "t": "Haz la semilla con el propio nombre de la prueba. Solo cambian dos cosas:"
+ },
+ "f4a1b174280d": {
+  "en": "The newsletter took the first 20 numbers. The calendar got the ones that used to belong to the invoice, and so on down the line. The search is now looking at numbers that no test had seen before, and it fails.",
+  "t": "El boletín se llevó los primeros 20 números. El calendario recibió los que antes eran de la factura, y así sucesivamente. El buscador mira ahora números que ninguna prueba había visto antes, y falla."
+ },
+ "f90c28c120b7": {
+  "en": "Save this as <code>shared.py</code>. Each “test” here is a stand-in: it takes 20 random numbers, and it needs enough good ones.",
+  "t": "Guarda esto como <code>shared.py</code>. Cada «prueba» es aquí un sustituto: toma 20 números aleatorios y necesita que haya bastantes buenos."
+ },
+ "fc15aa781048": {
+  "en": "Run <code>python shared.py</code> as often as you like. It always prints this:",
+  "t": "Ejecuta <code>python shared.py</code> tantas veces como quieras. Siempre imprime esto:"
+ }
+}

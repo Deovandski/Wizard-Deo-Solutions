@@ -1,0 +1,174 @@
+{
+ "030fe777b934": {
+  "en": "The format of a saved game has changed dozens of times since then. Files would have broken the first time.",
+  "t": "从那以后，存档格式已经改过几十次。如果是文件，第一次就坏了。"
+ },
+ "071f706154b6": {
+  "en": "Your AI agent needs them even more",
+  "t": "你的 AI 智能体更需要它们"
+ },
+ "0cdc6efbecdb": {
+  "en": "Now somebody decides that “renews soon” starts two days before the renewal, not three. The check says so:",
+  "t": "现在有人决定，“即将续订”改为续订前两天开始，而不是三天。检查会这样说："
+ },
+ "0d4fee43a726": {
+  "en": "<strong>Option B: Keep a copy of a real customer.</strong> It is realistic. It also has a real person’s data in it, and it stops working when your database changes.",
+  "t": "<strong>方案 B：保留一份真实客户的副本。</strong>它很真实。里面也有真人的数据，而且数据库一改它就不能用了。"
+ },
+ "0f713df0a55b": {
+  "en": "<strong>Option A: Change the clock, or the database, by hand.</strong> It works once. You forget one field, and then you are testing a situation that can’t exist.",
+  "t": "<strong>方案 A：手动改时钟，或改数据库。</strong>能用一次。漏掉一个字段，你测试的就是一个不可能存在的情境。"
+ },
+ "1225758d323e": {
+  "en": "The good ending of my open source game, <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a>, comes on day 3,333. Nobody can play that long to check a button. There are also loan sharks, who act only if you owe them money for a certain number of days.",
+  "t": "我的开源游戏 <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a> 的好结局出现在第 3,333 天。没有人能为了检查一个按钮玩那么久。还有放高利贷的，只有当你欠他们的钱满一定天数，他们才会行动。"
+ },
+ "1555e018ff10": {
+  "en": "Step 5: Add one for every sad moment",
+  "t": "第 5 步：给每个糟糕的时刻也加一个"
+ },
+ "15de2d8269cc": {
+  "en": "The debug menu of the game. Under Story, it has buttons for each scene, such as Intro, Game over and Good ending. Under Ready-made saves, it has buttons such as 3 days before the good ending, Before the sharks’ threat, Tons of money and Tons of debt",
+  "t": "游戏的调试菜单。“故事”下面是每个场景的按钮，比如开场、游戏结束和好结局。“现成存档”下面的按钮有好结局前 3 天、高利贷威胁之前、钱多得很和债多得很"
+ },
+ "19bce41907bd": {
+  "en": "Either the moment is out of date, or the change broke the reminder. In both cases, you want to know today.",
+  "t": "要么这个时刻过时了，要么改动弄坏了提醒。两种情况，你都想今天就知道。"
+ },
+ "2571d302caaf": {
+  "en": "Save this as <code>moments.py</code>:",
+  "t": "把它保存为 <code>moments.py</code>："
+ },
+ "2830d166303a": {
+  "en": "The “Back” button matters. In my game, loading one of these keeps a copy of your own saved game, and “Restore my save” brings it back. Otherwise people are afraid to press anything.",
+  "t": "“返回”按钮很重要。在我的游戏里，载入其中一个时会保留你自己存档的副本，“恢复我的存档”能把它找回来。否则人们什么都不敢按。"
+ },
+ "2c7a3597d914": {
+  "en": "<strong>It only holds what you thought of.</strong> When a customer reports a situation that isn’t on the list, add it.",
+  "t": "<strong>它只包含你想到的。</strong>当客户报告了清单上没有的情况，就加进去。"
+ },
+ "3e6951e33752": {
+  "en": "the first visit, with nothing in any list",
+  "t": "第一次访问，所有列表都是空的"
+ },
+ "4bc2b15e19a0": {
+  "en": "the name with 60 letters, and the name with two",
+  "t": "有 60 个字母的名字，和只有两个字母的名字"
+ },
+ "51cbe72a19b4": {
+  "en": "<strong>Option C: Write a small function for each moment.</strong> It starts with a brand-new customer and changes only what the moment needs. It is created fresh every time, so it can’t get old.",
+  "t": "<strong>方案 C：给每个时刻写一个小函数。</strong>它从一个全新的客户开始，只改动那个时刻需要的东西。每次都重新创建，所以不会过时。"
+ },
+ "537b181c6472": {
+  "en": "the customer with 3,650 orders",
+  "t": "有 3,650 个订单的客户"
+ },
+ "55065fbc5ba2": {
+  "en": "Build the situation in code, and be there in one click.",
+  "t": "用代码造出那个情境，一键到达。"
+ },
+ "5acef34072bf": {
+  "en": "Every function starts with <code>new_customer</code>. When you add a field to the customer next month, all of the moments have it too. The line in quotes says what the moment is for, and we use it as the label in a moment.",
+  "t": "每个函数都从 <code>new_customer</code> 开始。下个月你给客户加一个字段，所有时刻也都会有。引号里的那行说明这个时刻的用途，稍后我们用它作标签。"
+ },
+ "5bdebf441239": {
+  "en": "I asked for “pre-made save files tied to a few days before major circumstances and endings”, plus “a save with tons of money, and another with tons of debt”. <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/324\">This is what I got</a>, as a list of buttons in the game’s debug menu:",
+  "t": "我要求“预先做好的存档，停在重大事件和结局的前几天”，外加“一个钱多得不得了的存档，和一个债多得不得了的”。<a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/324\">这就是我得到的</a>，游戏调试菜单里的一排按钮："
+ },
+ "619dd097c59e": {
+  "en": "<code>stopped</code> is built on <code>card_failed_twice</code>. That is how it happens in real life, so it can’t skip a step.",
+  "t": "<code>stopped</code> 建立在 <code>card_failed_twice</code> 之上。现实中就是这样发生的，所以它不可能跳过某一步。"
+ },
+ "63dee24d3522": {
+  "en": "This is a very small subscription service. Save it as <code>shop.py</code>:",
+  "t": "这是一个非常小的订阅服务。把它保存为 <code>shop.py</code>："
+ },
+ "64e5f320742c": {
+  "en": "Then add a line to your rules file: “A new screen that only shows up in a special situation gets a moment for it, in the same change.” In my game, <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/blob/main/CLAUDE.md\">this is a rule</a> too: a new story scene gets its debug button, and a new big moment gets its save.",
+  "t": "然后在规则文件里加一行：“只在特殊情况下出现的新画面，要在同一次改动里为它加一个时刻。”在我的游戏里，<a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/blob/main/CLAUDE.md\">这也是一条规则</a>：新的剧情场景要有调试按钮，新的重大时刻要有存档。"
+ },
+ "7e2a959157b1": {
+  "en": "One detail in the description is the reason why this still works today:",
+  "t": "说明里有一个细节，正是它到今天还能用的原因："
+ },
+ "904d36166635": {
+  "en": "This article shows how to build such moments in code, so that you or your AI agent can open them whenever you like.",
+  "t": "本文介绍怎样用代码造出这样的时刻，让你或你的 AI 智能体随时都能打开。"
+ },
+ "9f1457fa21c7": {
+  "en": "So nobody looks at it. The people who do see that page are customers whose card failed, on a day when they are already annoyed.",
+  "t": "所以没有人去看。真正看到那个页面的，是刷卡失败的客户，而那天他们本来就心烦。"
+ },
+ "9fc2d9119aab": {
+  "en": "<strong>They’re built in code from a fresh game</strong>, not stored as files, so they never go stale when the save format changes.",
+  "t": "<strong>它们是用代码从新游戏造出来的</strong>，不是存成文件，所以存档格式改变时永远不会过时。"
+ },
+ "abdd4f423c72": {
+  "en": "Step 2: One function for each moment",
+  "t": "第 2 步：每个时刻一个函数"
+ },
+ "af247a7828ed": {
+  "en": "Step 4: Put them behind buttons",
+  "t": "第 4 步：放到按钮后面"
+ },
+ "afefab73caaf": {
+  "en": "<strong>Keep it away from live data.</strong> A button that creates customers doesn’t belong on your live system.",
+  "t": "<strong>让它远离真实数据。</strong>会创建客户的按钮，不该出现在你的线上系统里。"
+ },
+ "b0713209c009": {
+  "en": "It is natural to prepare the nice ones. The others are more important:",
+  "t": "人们自然会先准备那些好的。另外这些更重要："
+ },
+ "b3c68542b789": {
+  "en": "Step 1: The thing that you test",
+  "t": "第 1 步：你要测试的东西"
+ },
+ "b4f36d771d66": {
+  "en": "A list in code helps developers. A list of buttons helps everybody. Ask your agent for a page that only exists on your test system:",
+  "t": "代码里的清单能帮到开发者。一排按钮能帮到所有人。让你的智能体做一个只存在于测试系统上的页面："
+ },
+ "b55d3a37849b": {
+  "en": "If there are corners of your software that nobody has seen in years, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you open the door.",
+  "t": "如果你的软件里有多年没人看过的角落，<a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> 可以帮你打开那扇门。"
+ },
+ "b96caa9ac275": {
+  "en": "When a Bug Takes Three Weeks to Reach: Preparing the Moments You Need to Test · Blog",
+  "t": "当一个 bug 要三周才能遇到：准备好你需要测试的时刻 · 博客"
+ },
+ "bf9d4aca31f6": {
+  "en": "Step 3: Check that each one is what it says",
+  "t": "第 3 步：检查每个时刻名副其实"
+ },
+ "c57826f0aaee": {
+  "en": "Your subscription service sends an email three days before a renewal, and it stops the account after three failed payments. Does the page for a stopped account look right? To see it, you would have to sign up, and then wait for a month with a card that doesn’t work.",
+  "t": "你的订阅服务会在续订前三天发一封邮件，扣款失败三次后停用账号。停用账号的页面看起来对吗？要看到它，你得注册，然后用一张刷不了的卡等上一个月。"
+ },
+ "cadac6abbd76": {
+  "en": "the account that was cancelled yesterday, and the one that comes back",
+  "t": "昨天取消的账号，以及又回来的账号"
+ },
+ "cba77b517ce8": {
+  "en": "Notice that most of them are <em>a few days before</em> something. You want to see the step into the moment, and the screen after it.",
+  "t": "请注意，其中大多数都停在某件事的<em>前几天</em>。你想看到的是走进那个时刻的一步，以及之后的画面。"
+ },
+ "cd332189cd0c": {
+  "en": "the card that fails, once and three times",
+  "t": "刷卡失败，一次和三次"
+ },
+ "e5b7dd466d81": {
+  "en": "<strong>It can’t replace the real path once.</strong> Before a release, somebody should go through a real renewal with a real test card. The moment shows you the page, and not whether customers ever reach it.",
+  "t": "<strong>它不能代替走一次真实的路。</strong>发布之前，应该有人用一张真正的测试卡走完一次真正的续订。现成的时刻让你看到页面，却看不出客户到底能不能走到那里。"
+ },
+ "ea8ce6d13ad3": {
+  "en": "You might remember how to get to that page. An agent starts every session without a memory of it. With a moment, it opens the page, takes a screenshot, and sees what it changed. Without one, it reads the code and tells you that it “should work”.",
+  "t": "你也许记得怎样走到那个页面。智能体每次会话开始时都没有这段记忆。有了现成的时刻，它打开页面，截个图，看到自己改了什么。没有的话，它读读代码，然后告诉你“应该能用”。"
+ },
+ "f44ccf7b1421": {
+  "en": "The screens that nobody can reach are the ones that nobody has checked. Pick the one that you are least sure about, write ten lines that take you there, and have a look. You may be the first person to see it.",
+  "t": "没有人到得了的画面，就是没有人检查过的画面。挑出你最没把握的那个，写十行代码带自己过去，看一看。你也许是第一个看到它的人。"
+ },
+ "f77c38a80daa": {
+  "en": "A ready-made moment that is slightly wrong is worse than none, because you will trust it. Each function also returns the status that it expects. Save this as <code>check_moments.py</code>, and run it with your tests:",
+  "t": "稍有偏差的现成时刻，比没有更糟，因为你会相信它。每个函数也会返回它预期的状态。把它保存为 <code>check_moments.py</code>，和测试一起运行："
+ }
+}

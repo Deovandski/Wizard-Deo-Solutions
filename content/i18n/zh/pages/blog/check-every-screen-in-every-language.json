@@ -1,0 +1,214 @@
+{
+ "03b79223bea8": {
+  "en": "<code>white-space: nowrap</code> on a button",
+  "t": "按钮上用了 <code>white-space: nowrap</code>"
+ },
+ "0587fccef02c": {
+  "en": "Step 5: Make it part of the build",
+  "t": "第 5 步：把它放进构建"
+ },
+ "06fe9f6f2fe1": {
+  "en": "<strong>Option B: Take screenshots of everything and look at them.</strong> You see every problem. You do it once.",
+  "t": "<strong>方案 B：把所有画面截图，然后逐张看。</strong>每个问题你都看得到。但你只会做一次。"
+ },
+ "08f0c0cf5188": {
+  "en": "Malay",
+  "t": "马来语"
+ },
+ "08f98583c1ff": {
+  "en": "Cause",
+  "t": "原因"
+ },
+ "092107907b4e": {
+  "en": "One wide row can push the entire page. In the game, three buttons for borrowing money didn’t fit side by side in Portuguese. They made the column wider, and then every paragraph on that screen ran off the edge at the same point. It looked like ten problems, and it was one.",
+  "t": "一行太宽，就能撑开整个页面。在游戏里，借钱的三个按钮用葡萄牙语时并排放不下。它们把那一列撑宽了，于是画面上每一段文字都在同一个位置越过边缘。看起来像十个问题，其实只有一个。"
+ },
+ "0b8c7355e9ac": {
+  "en": "The script ends with an error when it finds something, so a build can stop there. If all languages take too long, run the longest ones on every change and the rest at night. Find out which are the longest for <em>your</em> text. For my game, they were Malay, Portuguese and Italian.",
+  "t": "脚本发现问题时会以错误结束，构建就能停在那里。如果跑完所有语言太久，就每次改动跑最长的几种，其余的夜里跑。要弄清楚对<em>你的</em>文字来说，哪几种最长。对我的游戏来说，是马来语、葡萄牙语和意大利语。"
+ },
+ "0e135496b797": {
+  "en": "Let the row wrap: <code>flex-wrap: wrap</code>",
+  "t": "让这一行可以换行：<code>flex-wrap: wrap</code>"
+ },
+ "0ebd29f04ca8": {
+  "en": "It then looks for two things. <strong>Off screen</strong> means that the letters pass the edge of the page. <strong>Cut off</strong> means that some box around them hides what doesn’t fit, which includes text that ends in “…”.",
+  "t": "然后它找两种情况。<strong>跑出屏幕</strong>是指字母越过了页面边缘。<strong>被截断</strong>是指它们外面的某个方框把放不下的部分藏了起来，也包括以“…”结尾的文字。"
+ },
+ "10a793b9df1a": {
+  "en": "You don’t read Portuguese, and you never opened that page on a phone. Fifteen languages times twenty pages is 300 screens, and nobody looks at those after every change.",
+  "t": "你不懂葡萄牙语，也从没在手机上打开过那个页面。十五种语言乘以二十个页面，就是 300 个画面，没有人会在每次改动后都看一遍。"
+ },
+ "11e5dc159650": {
+  "en": "Translated text is longer, and it breaks layouts you never look at. A Playwright script opens every page in every language and lists the text that doesn't fit.",
+  "t": "翻译后的文字更长，会弄坏你从来不看的版面。一个 Playwright 脚本会用每种语言打开每个页面，列出放不下的文字。"
+ },
+ "149d29568ae1": {
+  "en": "<strong>Option A: Leave room.</strong> “Text is about 30% longer in other languages” is common advice. It’s a good start, and single words don’t care about averages. “Reminders” becomes “Erinnerungen”.",
+  "t": "<strong>方案 A：预留空间。</strong>“其他语言的文字大约长 30%”是常见的建议。这是个不错的开始，但单个词可不管什么平均值。“Reminders”会变成“Erinnerungen”。"
+ },
+ "17b2b9549af5": {
+  "en": "Step 1: Get Playwright",
+  "t": "第 1 步：准备 Playwright"
+ },
+ "18774fa50bab": {
+  "en": "Step 2: Measure the letters, not the boxes",
+  "t": "第 2 步：量字母，别量方框"
+ },
+ "1f38b8357d46": {
+  "en": "I ran it on this website too: 15 languages and four pages, at 360 pixels wide. It found one thing. In Japanese and Arabic, the menu button had no room for the word “Menu” and ended in “…”. The other 13 languages were fine.",
+  "t": "我也在这个网站上跑了一遍：15 种语言、四个页面，宽 360 像素。它找到了一个问题。在日语和阿拉伯语里，菜单按钮放不下“菜单”这个词，末尾变成了“…”。其他 13 种语言都没问题。"
+ },
+ "23882c575954": {
+  "en": "Portuguese",
+  "t": "葡萄牙语"
+ },
+ "38efb4bc769e": {
+  "en": "<strong>One width isn’t every width.</strong> Run it at 360 pixels first. Then add larger text, because some people set their phone that way.",
+  "t": "<strong>一个宽度不代表所有宽度。</strong>先在 360 像素下运行。然后加上大号文字，因为有些人的手机就是那样设置的。"
+ },
+ "485b57adcc80": {
+  "en": "Italian",
+  "t": "意大利语"
+ },
+ "4b64c4aa041d": {
+  "en": "A script that opens each page and finds text that is cut off.",
+  "t": "一个脚本，打开每个页面，找出被截断的文字。"
+ },
+ "53059407ed3e": {
+  "en": "Chinese, Korean, Arabic, Hindi, Thai",
+  "t": "中文、韩语、阿拉伯语、印地语、泰语"
+ },
+ "649df08a448e": {
+  "en": "English",
+  "t": "英语"
+ },
+ "6702d0ae40f5": {
+  "en": "Never on a button, a title or a price",
+  "t": "绝不要用在按钮、标题或价格上"
+ },
+ "6a5a845f2534": {
+  "en": "Let the words wrap, and the button grow taller",
+  "t": "让文字换行，让按钮变高"
+ },
+ "6a5afed8176e": {
+  "en": "Buttons in a fixed row",
+  "t": "按钮排在固定的一行里"
+ },
+ "6fc14218eee9": {
+  "en": "“…” at the end",
+  "t": "末尾出现“…”"
+ },
+ "7021d296b424": {
+  "en": "<code>min-width</code> instead of <code>width</code>",
+  "t": "用 <code>min-width</code> 代替 <code>width</code>"
+ },
+ "718a1d007979": {
+  "en": "This is a small page with three buttons and a tile, in English and in German:",
+  "t": "这是一个小页面，有三个按钮和一个方块，分别是英语和德语："
+ },
+ "80361c320c68": {
+  "en": "When German Doesn't Fit the Button: Checking Every Screen in Every Language",
+  "t": "当德语塞不进按钮：用每种语言检查每个画面"
+ },
+ "80abf617f853": {
+  "en": "<a href=\"https://playwright.dev/\">Playwright</a> controls a real browser from a script. You need Node.js:",
+  "t": "<a href=\"https://playwright.dev/\">Playwright</a> 用脚本控制真正的浏览器。你需要 Node.js："
+ },
+ "822bda652d6a": {
+  "en": "Your website is in English, and it looks good. Now AI can translate it into fourteen languages in an evening, so you do that. A week later, a customer in Portugal sends a screenshot. Half of a button is outside of the screen, and the word on the next one ends in the middle.",
+  "t": "你的网站是英文的，看起来很好。现在 AI 一个晚上就能把它翻译成十四种语言，于是你照做了。一周后，葡萄牙的一位客户发来截图。一个按钮有一半在屏幕外面，下一个按钮上的词断在了中间。"
+ },
+ "825d619636b3": {
+  "en": "<strong>Option C: Let the browser measure.</strong> It knows exactly where each word is and where the edge is. The check takes seconds, and it can stop a build.",
+  "t": "<strong>方案 C：让浏览器来量。</strong>它清楚每个词在哪里、边缘在哪里。检查只要几秒，还能让构建停下来。"
+ },
+ "84367eec306c": {
+  "en": "<strong>It doesn’t open your menus.</strong> Pop-ups, error messages and the cart with 12 things in it need a step that opens them first.",
+  "t": "<strong>它不会打开你的菜单。</strong>弹窗、错误消息、装着 12 件商品的购物车，都需要先有一个步骤把它们打开。"
+ },
+ "8e6b86dce8c4": {
+  "en": "Problems",
+  "t": "问题数"
+ },
+ "90f4fdc016db": {
+  "en": "My open source game, <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a>, is in 15 languages. It had the 30% rule. Then came screenshots from two phones, in Portuguese, with words cut in half. An agent <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/346\">measured every piece of text</a> on all 31 screens. These are some of the results:",
+  "t": "我的开源游戏 <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a> 有 15 种语言。它原来就有那条 30% 的规则。后来从两部手机上来了截图，是葡萄牙语的，词被切成两半。一个智能体在全部 31 个画面上<a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/346\">量了每一段文字</a>。下面是部分结果："
+ },
+ "91f04bae8c53": {
+  "en": "A fixed width on something with text in it",
+  "t": "有文字的东西用了固定宽度"
+ },
+ "9239c22d1d1c": {
+  "en": "Japanese",
+  "t": "日语"
+ },
+ "92cb7adce139": {
+  "en": "Translating a website has become cheap. Looking at it in every language hasn’t, so let the browser do it. Copy the script, run it on your three most important pages, and see which language has been waiting to be noticed.",
+  "t": "翻译网站已经很便宜。用每种语言去看它却没有，所以交给浏览器来做。复制脚本，在你最重要的三个页面上运行，看看是哪种语言一直在等着被注意到。"
+ },
+ "99a423164819": {
+  "en": "Fix",
+  "t": "修法"
+ },
+ "9a2dcbdd3be2": {
+  "en": "<strong>It doesn’t see words on top of each other.</strong> My game’s test got that later, as <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/707\">a check of its own</a>: two texts whose letters cover each other. It found three places that nobody had reported.",
+  "t": "<strong>它看不出文字互相重叠。</strong>我游戏里的测试后来加上了，作为<a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/707\">单独的一项检查</a>：两段文字的字母互相盖住。它找到了三处没有人报告过的地方。"
+ },
+ "9d1134246242": {
+  "en": "The first idea is often to ask for a shorter translation. That fixes one word in one language. In my game, almost all of the problems had one of these causes:",
+  "t": "人们首先想到的，往往是要一个更短的译文。那只能修好一种语言里的一个词。在我的游戏里，几乎所有问题都出自下面这些原因："
+ },
+ "a5a02c5f18f8": {
+  "en": "German, the language that everybody warns you about, had fewer problems than seven other languages. The rule was replaced with <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/352\">a test</a> that runs on every change.",
+  "t": "人人都提醒你要小心的德语，问题比另外七种语言还少。那条规则换成了<a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/352\">一个测试</a>，每次改动都会运行。"
+ },
+ "b166b7d6a805": {
+  "en": "A script can. This article shows how to build one that opens every page in every language and complains when text doesn’t fit.",
+  "t": "脚本可以。本文介绍怎样写一个脚本，用每种语言打开每个页面，文字放不下时就报告。"
+ },
+ "b9ebb82f118a": {
+  "en": "If your product speaks more languages than your team does, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you check all of them.",
+  "t": "如果你的产品会说的语言比你的团队多，<a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> 可以帮你把它们都检查一遍。"
+ },
+ "c63cf320d4e0": {
+  "en": "“Jetzt bezahlen” means “Pay now”. It was the third button in the row, and in German there is no room left for it. The English page has no problems, so you would never have seen it.",
+  "t": "“Jetzt bezahlen”的意思是“立即付款”。它是这一行的第三个按钮，在德语里已经没有位置了。英语页面没有问题，所以你永远不会发现。"
+ },
+ "d02c02aeec4d": {
+  "en": "And tell your agent:",
+  "t": "再告诉你的智能体："
+ },
+ "d08a6924bee4": {
+  "en": "A box is often wider than the words in it. A check that compares boxes reports problems that nobody can see. That is why the script puts a <em>range</em> around the letters and asks the browser where those are.",
+  "t": "方框往往比里面的字宽。比较方框的检查，会报告谁也看不见的问题。所以脚本给字母套上一个<em>范围</em>（range），再问浏览器这些字母在哪里。"
+ },
+ "da91388c72d3": {
+  "en": "German",
+  "t": "德语"
+ },
+ "e2709d8ac2cb": {
+  "en": "Text that is only there for screen readers is hidden in a box of one pixel. The script skips it.",
+  "t": "只给屏幕阅读器用的文字，藏在一个一像素的方框里。脚本会跳过它。"
+ },
+ "e3637460fe41": {
+  "en": "The addresses in the script follow a common pattern, with <code>/de/prices/</code> for German and <code>/prices/</code> for English. If yours look different, change the line with <code>page.goto</code>.",
+  "t": "脚本里的地址按常见的方式组织，德语用 <code>/de/prices/</code>，英语用 <code>/prices/</code>。如果你的不一样，就改带 <code>page.goto</code> 的那一行。"
+ },
+ "e9063d7928ff": {
+  "en": "When German Doesn't Fit the Button: Checking Every Screen in Every Language · Blog",
+  "t": "当德语塞不进按钮：用每种语言检查每个画面 · 博客"
+ },
+ "fb7053b03665": {
+  "en": "Save this as <code>fit.js</code>:",
+  "t": "把它保存为 <code>fit.js</code>："
+ },
+ "ff7db6280b10": {
+  "en": "Step 4: Fix the cause, not the word",
+  "t": "第 4 步：修原因，别改那个词"
+ },
+ "ffca88d9764b": {
+  "en": "<strong>It doesn’t read.</strong> A translation can fit perfectly and be wrong. Only somebody who speaks the language can tell you.",
+  "t": "<strong>它不会阅读。</strong>译文可以刚好放得下，却是错的。只有懂那种语言的人才能告诉你。"
+ }
+}

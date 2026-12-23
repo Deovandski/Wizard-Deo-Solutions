@@ -1,0 +1,166 @@
+{
+ "0358ec4bb3bf": {
+  "en": "Teach a touch-only app the keyboard and a game controller by sending every press through one function. A seat map in JavaScript, tested with four kinds of input.",
+  "t": "터치만 아는 앱에 키보드와 게임 컨트롤러를 가르치세요. 모든 누름을 함수 하나로 보내면 됩니다. JavaScript 좌석표를 네 가지 입력으로 테스트합니다."
+ },
+ "06c001e839fc": {
+  "en": "It wasn’t, because <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/520\">none of those games looks at the screen itself</a>. They only know “a finger is down at this spot”. The computer player that tests them had already been using the same door. So a controller became <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/524\">two virtual fingers</a>: each stick moves one, and a button puts it down. No minigame was changed for it.",
+  "t": "그렇지 않았습니다. <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/520\">그 게임들 중 아무것도 스스로 화면을 보지 않기</a> 때문입니다. “이 자리에 손가락이 눌려 있다”만 압니다. 그것을 테스트하는 컴퓨터 플레이어는 이미 같은 문을 쓰고 있었습니다. 그래서 컨트롤러는 <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/524\">가상 손가락 두 개</a>가 되었습니다. 스틱마다 하나를 움직이고, 버튼이 그것을 누릅니다. 이 때문에 바뀐 미니게임은 하나도 없습니다."
+ },
+ "0d8d0f72e6b9": {
+  "en": "Games out of 40",
+  "t": "40개 중 게임 수"
+ },
+ "12ea01dc9d80": {
+  "en": "This is the promise, so test exactly that. Here, <a href=\"https://playwright.dev/\">Playwright</a> picks the same seat in four ways, with a pretend controller for the last one:",
+  "t": "약속이 이것이니 바로 이것을 테스트하세요. 여기서는 <a href=\"https://playwright.dev/\">Playwright</a>가 네 가지 방법으로 같은 자리를 고르고, 마지막은 가짜 컨트롤러로 합니다."
+ },
+ "14272ce96272": {
+  "en": "A map of 48 seats in 6 rows. Seat B3 is green, and an orange ring, the cursor, is on the seat below and to the right of it. Under the map it says “Seat B3”",
+  "t": "6줄에 좌석 48개가 있는 좌석표. B3 자리는 초록색이고, 커서인 주황색 고리가 그 오른쪽 아래 자리에 있다. 표 아래에 “Seat B3”라고 적혀 있다"
+ },
+ "16864d0ff395": {
+  "en": "Step 1: The page",
+  "t": "1단계: 페이지"
+ },
+ "1836b2f83641": {
+  "en": "<strong>It doesn’t make everything pleasant.</strong> Forty seats with arrow keys are fine. Four thousand are not, and there you want a search box or a list.",
+  "t": "<strong>모든 것이 쾌적해지지는 않습니다.</strong> 화살표 키로 마흔 자리는 괜찮습니다. 4천 자리는 아니고, 거기에는 검색창이나 목록이 필요합니다."
+ },
+ "207737d284d0": {
+  "en": "This article shows how to avoid the second version. The trick is that the map never learns what a keyboard is.",
+  "t": "이 글은 두 번째 버전을 피하는 법을 보여 줍니다. 요령은 좌석표가 키보드가 무엇인지 절대 모르게 하는 것입니다."
+ },
+ "2347475963e6": {
+  "en": "Fine with a faster cursor",
+  "t": "커서가 빠르면 괜찮음"
+ },
+ "2bccb0584dc4": {
+  "en": "The next feature will want to go around it. Somebody adds a double click directly to the map, and the keyboard is left out again. One rule prevents it:",
+  "t": "다음 기능은 문을 돌아가고 싶어 합니다. 누군가 좌석표에 더블 클릭을 직접 추가하면 키보드는 또 빠집니다. 규칙 하나가 막아 줍니다."
+ },
+ "2db2d617b053": {
+  "en": "Supporting another device sounds like building the app again. It’s much less if the app never knew about devices in the first place. Before you add the keyboard, ask your agent where the presses come in, and make that one place.",
+  "t": "다른 기기를 지원하는 일은 앱을 다시 만드는 것처럼 들립니다. 앱이 애초에 기기를 몰랐다면 훨씬 적습니다. 키보드를 추가하기 전에 누름이 어디로 들어오는지 에이전트에게 묻고, 그곳을 한 곳으로 만드세요."
+ },
+ "372e3cf970e3": {
+  "en": "What went wrong in the game",
+  "t": "게임에서 잘못된 것"
+ },
+ "3d72995a8830": {
+  "en": "When Your App Only Understands a Finger: Adding a Keyboard Without a Rewrite · Blog",
+  "t": "앱이 손가락만 이해할 때: 다시 쓰지 않고 키보드 추가하기 · 블로그"
+ },
+ "4a06dfe51229": {
+  "en": "Then the agent measured how well that works, with a test player that has to steer a cursor to where a finger would simply land:",
+  "t": "그다음 에이전트는 얼마나 잘 되는지 쟀습니다. 손가락이라면 그냥 닿을 곳까지 커서를 몰고 가야 하는 테스트 플레이어로요."
+ },
+ "4e0094f9a285": {
+  "en": "<strong>The first idea for the mouse was wrong.</strong> A mouse is one finger, and some games need two. First, the computer got one half of the screen and the player got the other. Then came a game with two targets side by side in the middle. Now the computer plays whichever finger is farther away from the mouse.",
+  "t": "<strong>마우스에 대한 첫 생각은 틀렸다.</strong> 마우스는 손가락 하나인데 어떤 게임은 둘이 필요합니다. 처음에는 컴퓨터가 화면 절반을, 플레이어가 나머지 절반을 맡았습니다. 그러다 한가운데에 표적 두 개가 나란히 있는 게임이 왔습니다. 이제 컴퓨터는 마우스에서 더 먼 손가락을 맡습니다."
+ },
+ "5062d438739a": {
+  "en": "<strong>Option B: Build a separate version.</strong> A plain list of seats, for example. For some people that is the better tool, and it’s worth having. It doesn’t help somebody who wants to see where the seat is.",
+  "t": "<strong>옵션 B: 별도 버전 만들기.</strong> 예를 들면 단순한 좌석 목록입니다. 어떤 사람에게는 그것이 더 나은 도구이고, 둘 가치가 있습니다. 하지만 자리가 어디인지 보고 싶은 사람에게는 도움이 되지 않습니다."
+ },
+ "5b8b8b57074e": {
+  "en": "Step 3: Test that all of them end up at the same seat",
+  "t": "3단계: 모두 같은 자리에 닿는지 테스트하기"
+ },
+ "5e0843801a5d": {
+  "en": "<strong>A game had looked through the keyhole.</strong> Two of the minigames <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/1052\">only listened to finger number 0</a>. A real finger usually has that number, and the controller’s didn’t, so those two couldn’t be won. A new test now plays every game with another number.",
+  "t": "<strong>열쇠 구멍으로 들여다본 게임이 있었다.</strong> 미니게임 둘은 <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/1052\">0번 손가락만 들었습니다</a>. 진짜 손가락은 대개 그 번호이고 컨트롤러의 손가락은 아니어서, 그 둘은 이길 수 없었습니다. 이제 새 테스트가 모든 게임을 다른 번호로 플레이합니다."
+ },
+ "69eff9dd0ca4": {
+  "en": "My open source game, <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a>, was made for fingers. It had 40 small games when I asked for controllers and keyboards too. That sounds like 40 pieces of work.",
+  "t": "제 오픈 소스 게임 <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a>은 손가락을 위해 만들었습니다. 컨트롤러와 키보드도 부탁했을 때 작은 게임이 40개 있었습니다. 일거리 40개처럼 들립니다."
+ },
+ "6d381d59536c": {
+  "en": "The browser helps with part 2. A <code>pointerdown</code> event comes from a mouse, a finger or a pen, so one line covers all three.",
+  "t": "2번 부분은 브라우저가 돕습니다. <code>pointerdown</code> 이벤트는 마우스, 손가락, 펜 어디서든 오니, 한 줄이 셋을 다 맡습니다."
+ },
+ "7123a15dceb6": {
+  "en": "Step 4: Protect the door",
+  "t": "4단계: 문 지키기"
+ },
+ "75a0531e63cf": {
+  "en": "If a part of your website only works for some of your customers, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you open it for the others.",
+  "t": "웹사이트의 일부가 일부 고객에게만 된다면, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a>가 다른 고객에게도 열도록 도와드립니다."
+ },
+ "848a8d6a6f19": {
+  "en": "<strong>Ask somebody who uses it.</strong> The tests press keys. They don’t know what it’s like to depend on them.",
+  "t": "<strong>쓰는 사람에게 물으세요.</strong> 테스트는 키를 누릅니다. 거기에 의지하는 것이 어떤 것인지는 모릅니다."
+ },
+ "8bd901ee85c0": {
+  "en": "A module needs a small web server, so run <code>python -m http.server</code> in the folder, and open the address that it shows.",
+  "t": "모듈에는 작은 웹 서버가 필요하니, 폴더에서 <code>python -m http.server</code>를 실행하고 표시되는 주소를 여세요."
+ },
+ "9a3f6f58151d": {
+  "en": "One door for every press, and 40 games that never noticed.",
+  "t": "모든 누름이 지나는 문 하나, 그리고 전혀 눈치채지 못한 게임 40개."
+ },
+ "a0e80995d06d": {
+  "en": "<code>tabindex=\"0\"</code> lets people reach the map with the Tab key. The line under it is read aloud by screen readers whenever it changes.",
+  "t": "<code>tabindex=\"0\"</code>이 있으면 Tab 키로 좌석표에 갈 수 있습니다. 그 아래 줄은 바뀔 때마다 화면 읽기 프로그램이 소리 내어 읽습니다."
+ },
+ "a15490a74fe9": {
+  "en": "Step 2: The door, and three translators",
+  "t": "2단계: 문과 통역사 셋"
+ },
+ "a6913ceba822": {
+  "en": "You ask what it would take. The map’s code is full of mouse positions, so the first answer is a second version of the map, for the keyboard. From then on, every change has to be made twice.",
+  "t": "무엇이 필요한지 묻습니다. 좌석표의 코드는 마우스 위치로 가득하니, 첫 답은 키보드용으로 두 번째 버전을 만드는 것입니다. 그때부터 모든 변경을 두 번 해야 합니다."
+ },
+ "b052babc722c": {
+  "en": "Fine right away",
+  "t": "바로 괜찮음"
+ },
+ "b3ad9b552260": {
+  "en": "<strong>Option C: One door.</strong> The app has a single function for “somebody pressed here”. Each device gets a small translator that calls it.",
+  "t": "<strong>옵션 C: 문 하나.</strong> 앱에는 “누군가 여기를 눌렀다”를 위한 함수가 하나만 있습니다. 기기마다 그것을 부르는 작은 통역사를 얻습니다."
+ },
+ "c72840fb33e6": {
+  "en": "<strong>Option A: Handle each device where it’s needed.</strong> The map has code for the mouse, and next to it code for the keyboard, and later code for touch. They slowly begin to behave differently.",
+  "t": "<strong>옵션 A: 필요한 곳에서 기기마다 처리하기.</strong> 좌석표에 마우스 코드가 있고, 그 옆에 키보드 코드, 나중에 터치 코드가 있습니다. 천천히 서로 다르게 움직이기 시작합니다."
+ },
+ "cba5f0da7cc4": {
+  "en": "Save this as <code>seats.js</code> next to it:",
+  "t": "옆에 <code>seats.js</code>로 저장하세요."
+ },
+ "cbb7c082940d": {
+  "en": "One door doesn’t make you perfect. Two things are worth knowing:",
+  "t": "문 하나가 당신을 완벽하게 만들지는 않습니다. 알아 둘 것이 두 가지 있습니다."
+ },
+ "d0a982f6fa7c": {
+  "en": "When Your App Only Understands a Finger: Adding a Keyboard Without a Rewrite",
+  "t": "앱이 손가락만 이해할 때: 다시 쓰지 않고 키보드 추가하기"
+ },
+ "d36dcf516a3f": {
+  "en": "The six have targets that pop up anywhere. A finger is there at once, and a cursor has to travel. So one door gave me most of the work for free, and a short, honest list of the rest.",
+  "t": "그 여섯 개는 표적이 아무 데서나 튀어나옵니다. 손가락은 바로 거기 있고, 커서는 움직여 가야 합니다. 그러니 문 하나가 일의 대부분을 공짜로 주었고, 나머지는 짧고 정직한 목록으로 남았습니다."
+ },
+ "d3b313b26851": {
+  "en": "Look at part 1. <code>press</code> gets a point and finds the seat. It doesn’t know who called.",
+  "t": "1번 부분을 보세요. <code>press</code>는 점을 받아 자리를 찾습니다. 누가 불렀는지는 모릅니다."
+ },
+ "d5aad14491b6": {
+  "en": "Parts 3 and 4 share a cursor. The arrow keys move it by one seat, and the stick moves it smoothly. Both end in the same <code>press</code>:",
+  "t": "3번과 4번은 커서 하나를 함께 씁니다. 화살표 키는 한 자리씩, 스틱은 부드럽게 움직입니다. 둘 다 같은 <code>press</code>로 끝납니다."
+ },
+ "eb4d982bbcad": {
+  "en": "Need their own idea for a controller",
+  "t": "컨트롤러용 아이디어가 따로 필요함"
+ },
+ "edd51aa51984": {
+  "en": "The keyboard’s part is short: press Tab, then right, right, down and space. Ask your agent for the other three.",
+  "t": "키보드 부분은 짧습니다. Tab, 그다음 오른쪽, 오른쪽, 아래, 스페이스. 나머지 셋은 에이전트에게 부탁하세요."
+ },
+ "f29e65c4c4b8": {
+  "en": "<strong>It doesn’t replace the browser’s own buttons.</strong> A normal button already works with every device. Use this only for things that you draw yourself, such as maps, boards and charts.",
+  "t": "<strong>브라우저 자체의 버튼을 대신하지 않습니다.</strong> 보통 버튼은 이미 모든 기기에서 됩니다. 지도, 게임판, 차트처럼 직접 그리는 것에만 쓰세요."
+ },
+ "fc200737ce88": {
+  "en": "Your theater sells tickets on a website, and people pick their seat on a map. It works with a mouse, and it works on a phone. Then somebody writes that they can’t use a mouse, and that the map ignores their keyboard.",
+  "t": "당신의 극장은 웹사이트에서 표를 팔고, 사람들은 좌석표에서 자리를 고릅니다. 마우스로도 되고 휴대폰에서도 됩니다. 그러다 누군가 마우스를 쓸 수 없는데 좌석표가 키보드에 반응하지 않는다고 씁니다."
+ }
+}

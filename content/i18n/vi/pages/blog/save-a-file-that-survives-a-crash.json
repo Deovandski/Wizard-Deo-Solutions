@@ -1,0 +1,142 @@
+{
+ "042559481547": {
+  "en": "There is probably more than one place in your code that saves something:",
+  "t": "Có lẽ trong mã của bạn có hơn một chỗ lưu thứ gì đó:"
+ },
+ "17b2d695ffca": {
+  "en": "The old orders weren’t deleted by a bug. The program did what most programs do. It emptied the file, and then began to write the new content. For a short moment on every save, the only copy of your orders is half a file.",
+  "t": "Các đơn hàng cũ không bị một lỗi nào xóa. Chương trình đã làm điều mà hầu hết các chương trình đều làm. Nó làm trống tệp, rồi bắt đầu ghi nội dung mới. Trong một khoảnh khắc ngắn ở mỗi lần lưu, bản duy nhất của các đơn hàng của bạn là nửa tệp."
+ },
+ "18401ddbd341": {
+  "en": "Step 2: A program that saves all the time",
+  "t": "Bước 2: Một chương trình lúc nào cũng lưu"
+ },
+ "1c0b3d3a09de": {
+  "en": "<strong>Two programs at once need more.</strong> If two of them write the same file, use a database.",
+  "t": "<strong>Hai chương trình cùng lúc thì cần nhiều hơn.</strong> Nếu hai chương trình ghi vào cùng một tệp, hãy dùng cơ sở dữ liệu."
+ },
+ "22b054f25aa8": {
+  "en": "A small shop keeps its open orders in one file. The program saves it after each change, and that has worked for two years. Then somebody trips over the cable at the wrong moment. The program starts again, and the list is empty.",
+  "t": "Một cửa hàng nhỏ giữ các đơn hàng đang mở trong một tệp. Chương trình lưu nó sau mỗi thay đổi, và điều đó đã chạy tốt suốt hai năm. Rồi có người vấp phải dây điện không đúng lúc. Chương trình khởi động lại, và danh sách trống trơn."
+ },
+ "239a6945abd7": {
+  "en": "Step 1: Save and read",
+  "t": "Bước 1: Lưu và đọc"
+ },
+ "2bf8d8851d37": {
+  "en": "The new content goes into <code>orders.json.tmp</code>. If the power goes out now, the real file hasn’t been touched.",
+  "t": "Nội dung mới đi vào <code>orders.json.tmp</code>. Nếu mất điện lúc này, tệp thật vẫn chưa bị đụng đến."
+ },
+ "37a77ed6bb7e": {
+  "en": "The same review measured how long saving takes. After 10,000 fish, it was 69 milliseconds each time, because every fish was written again. A slow save is also a dangerous one, since there is more time for something to go wrong. The game now keeps the newest 1,000 fish in full, and only daily totals for the older ones.",
+  "t": "Cũng lần xem xét đó đã đo xem việc lưu mất bao lâu. Sau 10.000 con cá, mỗi lần mất 69 mili giây, vì con cá nào cũng được ghi lại. Lưu chậm cũng là lưu nguy hiểm, vì có nhiều thời gian hơn để điều gì đó trục trặc. Giờ trò chơi giữ đầy đủ 1.000 con cá mới nhất, và chỉ giữ tổng theo ngày cho những con cũ hơn."
+ },
+ "3d8d939bd537": {
+  "en": "When the Power Goes Out While You Save: Writing Files That Survive · Blog",
+  "t": "Khi mất điện giữa lúc bạn đang lưu: Ghi những tệp biết sống sót · Blog"
+ },
+ "3e0b4433a8ee": {
+  "en": "The old file becomes the backup.",
+  "t": "Tệp cũ trở thành bản dự phòng."
+ },
+ "421c14fe9861": {
+  "en": "This article shows how to save in a way that always leaves a complete file behind, and how to prove it.",
+  "t": "Bài viết này chỉ cách lưu sao cho luôn để lại một tệp trọn vẹn, và cách chứng minh điều đó."
+ },
+ "422980648950": {
+  "en": "<strong>Option B: Use a database.</strong> SQLite is a single file, needs no server, and has solved this problem. If you store many things and search through them, use it.",
+  "t": "<strong>Phương án B: Dùng cơ sở dữ liệu.</strong> SQLite là một tệp duy nhất, không cần máy chủ, và đã giải quyết vấn đề này. Nếu bạn lưu nhiều thứ và tìm kiếm trong đó, hãy dùng nó."
+ },
+ "53c8c5e66c42": {
+  "en": "The first number looks terrible because this program never stops saving, so it is nearly always hit in the middle of it. Yours saves for a fraction of a second now and then. The chance is much smaller, but what you lose is the same.",
+  "t": "Con số đầu tiên trông thật kinh khủng vì chương trình này không bao giờ ngừng lưu, nên gần như lần nào nó cũng bị dừng ngay giữa chừng. Chương trình của bạn thỉnh thoảng chỉ lưu trong một phần nhỏ của giây. Khả năng xảy ra thấp hơn nhiều, nhưng thứ bạn mất thì vẫn như vậy."
+ },
+ "719f41901fdf": {
+  "en": "<a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/637\">The change</a> did three things: write to a second file first, keep the save from before, and open that one when the newest can’t be read.",
+  "t": "<a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/637\">Thay đổi này</a> làm ba việc: ghi vào một tệp thứ hai trước, giữ lại bản lưu trước đó, và mở bản ấy khi không đọc được bản mới nhất."
+ },
+ "76161f247e8d": {
+  "en": "A program was stopped 100 times. This is what was left of its file.",
+  "t": "Một chương trình bị dừng 100 lần. Đây là những gì còn lại trong tệp của nó."
+ },
+ "775ee44ac5d2": {
+  "en": "Step 4: Ask your agent about every file",
+  "t": "Bước 4: Hỏi tác nhân của bạn về từng tệp"
+ },
+ "77d544aac899": {
+  "en": "The second question saves work. A cache or a report can be built again, so it doesn’t need any of this.",
+  "t": "Câu thứ hai giúp tiết kiệm công sức. Bộ nhớ đệm hay báo cáo có thể tạo lại được, nên không cần những thứ này."
+ },
+ "8e9f54d00b67": {
+  "en": "My open source game, <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a>, saves everything in one file. An agent reviewed the whole project, and <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/636\">the first point on its list of fixes</a> was this one. Phones close apps whenever they like, and a damaged file meant a new game.",
+  "t": "Trò chơi mã nguồn mở của tôi, <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a>, lưu mọi thứ trong một tệp. Một tác nhân đã xem xét cả dự án, và <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/636\">điểm đầu tiên trong danh sách cần sửa của nó</a> chính là điều này. Điện thoại đóng ứng dụng bất cứ lúc nào chúng muốn, và một tệp hỏng đồng nghĩa với một trò chơi mới."
+ },
+ "95f6e2cc5d37": {
+  "en": "Save this as <code>safe.py</code>:",
+  "t": "Lưu đoạn này với tên <code>safe.py</code>:"
+ },
+ "961e0f01b17f": {
+  "en": "<strong>It isn’t a backup.</strong> Both files are on the same disk. When that dies, they’re both gone.",
+  "t": "<strong>Nó không phải là bản sao lưu.</strong> Cả hai tệp nằm trên cùng một ổ đĩa. Khi ổ đĩa đó hỏng, cả hai đều mất."
+ },
+ "a9b0f076f2b8": {
+  "en": "Between steps 3 and 4, there is no file with the real name for a tiny moment. That is why <code>read_safely</code> also looks for the backup when the file is missing, and not only when it’s damaged.",
+  "t": "Giữa bước 3 và bước 4, trong một khoảnh khắc rất nhỏ không có tệp nào mang tên thật. Vì vậy <code>read_safely</code> cũng tìm bản dự phòng khi tệp không có, chứ không chỉ khi nó bị hỏng."
+ },
+ "a9ec68f6a308": {
+  "en": "A damaged file is kept under another name. You may want to look at it, or get something out of it.",
+  "t": "Một tệp hỏng được giữ lại dưới một cái tên khác. Có thể bạn sẽ muốn xem nó, hoặc lấy lại gì đó từ nó."
+ },
+ "aaef46239625": {
+  "en": "Losing a file this way is rare, and it happens to somebody who did nothing wrong. Twenty lines prevent it. Look for the one file in your project that nobody could create again, and start there.",
+  "t": "Mất một tệp theo cách này rất hiếm, và nó xảy ra với người không làm gì sai cả. Hai mươi dòng ngăn được điều đó. Hãy tìm trong dự án của bạn cái tệp duy nhất mà không ai có thể tạo lại, và bắt đầu từ đó."
+ },
+ "ad2eeadce267": {
+  "en": "<strong>The backup is one save old.</strong> You can lose the last change, but not the last two years.",
+  "t": "<strong>Bản dự phòng cũ hơn một lần lưu.</strong> Bạn có thể mất thay đổi cuối cùng, nhưng không mất hai năm vừa qua."
+ },
+ "adca0ff4905f": {
+  "en": "The new file gets the real name. <a href=\"https://docs.python.org/3/library/os.html#os.replace\">Renaming happens in one piece</a>, so there is never half a file with that name.",
+  "t": "Tệp mới nhận cái tên thật. <a href=\"https://docs.python.org/3/library/os.html#os.replace\">Việc đổi tên diễn ra trọn vẹn trong một lần</a>, nên không bao giờ có nửa tệp mang cái tên đó."
+ },
+ "ae6a931822f5": {
+  "en": "<strong>Option A: Open the file and write.</strong> It’s what every tutorial shows, and what an AI agent usually writes unless you ask for more. It works until the wrong moment.",
+  "t": "<strong>Phương án A: Mở tệp và ghi.</strong> Đó là điều mọi bài hướng dẫn đều chỉ, và là điều tác nhân AI thường viết nếu bạn không yêu cầu hơn. Nó chạy tốt cho đến khoảnh khắc không may."
+ },
+ "b03343a1737d": {
+  "en": "<code>fsync</code> waits until it is really on the disk. Without it, the computer may say “done” while the content is still in memory.",
+  "t": "<code>fsync</code> chờ cho đến khi nội dung thật sự nằm trên đĩa. Không có nó, máy tính có thể nói “xong” trong khi nội dung vẫn còn trong bộ nhớ."
+ },
+ "b6aff5507cc8": {
+  "en": "The order of the steps is everything:",
+  "t": "Thứ tự các bước là tất cả:"
+ },
+ "b929ade0ac21": {
+  "en": "If your business depends on a file like that, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you keep it whole.",
+  "t": "Nếu công việc kinh doanh của bạn phụ thuộc vào một tệp như vậy, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> có thể giúp bạn giữ nó nguyên vẹn."
+ },
+ "cd98374b3f13": {
+  "en": "<strong>Stopping a program isn’t the same as a power cut.</strong> This test covers the first. For the second, <code>fsync</code> is the important line, and nobody has cut the power here to check it.",
+  "t": "<strong>Dừng một chương trình không giống như mất điện.</strong> Test này bao gồm trường hợp thứ nhất. Với trường hợp thứ hai, <code>fsync</code> là dòng quan trọng, và ở đây chưa ai cắt điện để kiểm tra điều đó."
+ },
+ "d195dfb6bf16": {
+  "en": "This one starts the writer, stops it at a random moment without a warning, and looks at what’s left. Save it as <code>pull_the_plug.py</code>:",
+  "t": "Chương trình này khởi động bộ ghi, dừng nó ở một thời điểm ngẫu nhiên mà không báo trước, rồi xem còn lại gì. Lưu nó với tên <code>pull_the_plug.py</code>:"
+ },
+ "e1250e864a7a": {
+  "en": "Step 3: Pull the plug",
+  "t": "Bước 3: Rút phích cắm"
+ },
+ "e3d50135c617": {
+  "en": "<strong>It doesn’t help against wrong content.</strong> If your program saves an empty list on purpose, the empty list is saved very safely. After the next save, the backup is empty too.",
+  "t": "<strong>Nó không giúp được khi nội dung sai.</strong> Nếu chương trình của bạn cố ý lưu một danh sách trống, danh sách trống đó được lưu rất an toàn. Sau lần lưu tiếp theo, bản dự phòng cũng trống."
+ },
+ "e42d881ac1be": {
+  "en": "<strong>Option C: Write a new file, then swap the names.</strong> For one file with settings, a saved game or a short list, that is enough. It’s about twenty lines.",
+  "t": "<strong>Phương án C: Ghi một tệp mới, rồi tráo tên.</strong> Với một tệp thiết lập, một bản lưu trò chơi hay một danh sách ngắn, như vậy là đủ. Nó dài chừng hai mươi dòng."
+ },
+ "f229e2815a54": {
+  "en": "Now we want proof. This program does nothing but save. Its first argument says how. Save it as <code>writer.py</code>:",
+  "t": "Giờ chúng ta muốn có bằng chứng. Chương trình này không làm gì khác ngoài việc lưu. Đối số đầu tiên cho biết lưu bằng cách nào. Lưu nó với tên <code>writer.py</code>:"
+ }
+}

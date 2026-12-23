@@ -1,0 +1,158 @@
+{
+ "03071b7d579f": {
+  "en": "Anything that other questions depend on. If you change your mind about “email or text message”, questions 4 and 5 change too.",
+  "t": "其他问题要依赖它的。如果你在“邮件还是短信”上改了主意，第 4 题和第 5 题也会跟着变。"
+ },
+ "0d2a0b49ae79": {
+  "en": "Dump all those questions into tickets so that I can go through them in one pass and reply then all and tell you to review.",
+  "t": "把这些问题全部倒进工单里，这样我可以一次看完、一次回复，然后叫你去查看。"
+ },
+ "1eafd9db5ddc": {
+  "en": "When Your AI Keeps Stopping to Ask: Answering Every Question in One Pass · Blog",
+  "t": "当你的 AI 不停地停下来提问：一次回答所有问题 · 博客"
+ },
+ "25e0a196779a": {
+  "en": "<strong>It doesn’t find the question nobody asked.</strong> If the agent never thought about time zones, the list won’t mention them. Reading <a href=\"../mark-what-ai-decided-for-you/\">what the AI decided for you</a> helps with that.",
+  "t": "<strong>它找不到没有人问的问题。</strong>如果智能体从来没想到时区，清单里就不会提到。读一读<a href=\"../mark-what-ai-decided-for-you/\">AI 替你做了哪些决定</a>会有帮助。"
+ },
+ "2e90c34ae937": {
+  "en": "Step 4: Keep the table",
+  "t": "第 4 步：把表格留下来"
+ },
+ "350346f37ea1": {
+  "en": "The opposite is worse. The agent asks nothing, picks five answers without telling you, and you find out from a customer.",
+  "t": "反过来更糟。智能体什么都不问，替你选了五个答案却不告诉你，最后你从客户那里才知道。"
+ },
+ "35d4b7b2379e": {
+  "en": "The fourth line matters most. A default is safe because it can be changed tomorrow. Deleting records, sending an email to everybody or paying for a service can’t be.",
+  "t": "第四行最重要。默认答案之所以安全，是因为明天还能改。删除记录、给所有人发邮件、为某项服务付款，这些都改不回来。"
+ },
+ "3fa273388b4f": {
+  "en": "Put this in your rules file (<code>CLAUDE.md</code>, <code>AGENTS.md</code>, or whatever your tool reads):",
+  "t": "把这段放进你的规则文件（<code>CLAUDE.md</code>、<code>AGENTS.md</code>，或者你的工具读取的任何文件）："
+ },
+ "3fd23c935123": {
+  "en": "My open source game, <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a>, is built with AI agents. One day three features had open questions at the same time. I asked for this:",
+  "t": "我的开源游戏 <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a> 是和 AI 智能体一起做的。有一天，三个功能同时有悬而未决的问题。我这样要求："
+ },
+ "46d89d490782": {
+  "en": "In my game, the agent’s reply had two parts: which pull request holds each answer, and a list called “Defaults I took where there was no answer”. That second list is the one to read twice.",
+  "t": "在我的游戏里，智能体的回复分两部分：每个回答落在哪个拉取请求里，以及一份叫“没有得到回答、由我采用默认值的问题”的清单。第二份清单值得读两遍。"
+ },
+ "4c594a4c53a5": {
+  "en": "Run it with <code>python decisions.py questions.md answers.txt</code>:",
+  "t": "用 <code>python decisions.py questions.md answers.txt</code> 运行："
+ },
+ "55460fac2650": {
+  "en": "The script doesn’t treat a plain “yes” as agreement. Question 5 shows why: the default is “no”, so “yes” would change it. The table keeps your word as you wrote it, and a person or the agent reads it.",
+  "t": "脚本不会把单独一个“yes”当作同意。第 5 题说明了原因：默认答案是“no”，所以“yes”会改变它。表格原样保留你写的话，由人或智能体来读。"
+ },
+ "599a39ae295c": {
+  "en": "Anything where the default would be expensive to undo.",
+  "t": "默认答案一旦采用，要撤销代价很高的。"
+ },
+ "62ff35a996df": {
+  "en": "One sentence in that ticket is the reason why it worked: “Merging these doesn’t wait on the answers: the defaults are already built, and answers become follow-up changes.”",
+  "t": "那张工单里有一句话，正是它行得通的原因：“合并这些不用等回答：默认方案已经做好了，回答会变成后续改动。”"
+ },
+ "63acacc6ed07": {
+  "en": "Let an AI agent collect its questions in one numbered list, give each a default, and build on the defaults. You answer in a few words, when it suits you.",
+  "t": "让 AI 智能体把问题集中成一份编号清单，每个问题都带默认答案，并先按默认答案往下做。你在方便的时候，用几个字回答就行。"
+ },
+ "646393109e5d": {
+  "en": "Write as little as you like, in <code>answers.txt</code> or in a chat message:",
+  "t": "想写多少就写多少，写在 <code>answers.txt</code> 里或聊天消息里都行："
+ },
+ "65f8600c5319": {
+  "en": "If a question has no default, send it back. An agent that can’t suggest an answer has usually not looked into the problem yet.",
+  "t": "如果某个问题没有默认答案，就退回去。提不出答案的智能体，通常还没有认真研究过问题。"
+ },
+ "6cac4aa4fb01": {
+  "en": "<strong>Option B: Tell the agent never to ask.</strong> It works without you, and it decides without you. That is fine for a color, and not for what a customer pays.",
+  "t": "<strong>方案 B：告诉智能体永远别问。</strong>它不需要你就能工作，也会不经过你就做决定。选个颜色没问题，决定客户付多少钱就不行。"
+ },
+ "70c6f08cb6f1": {
+  "en": "<strong>Option C: One numbered list, with defaults.</strong> The agent guesses, builds on the guess, and asks you to check it. You answer once, in any order, and you skip whatever you agree with.",
+  "t": "<strong>方案 C：一份编号清单，带默认答案。</strong>智能体先猜，按猜测往下做，再请你核对。你只回答一次，顺序随意，同意的就跳过。"
+ },
+ "791f54ac6a74": {
+  "en": "My answers were short. Some were real decisions, such as “make it 3 pearls for kingdom routes, 5 everything else”. Others were “as is”, “aight” and “nah”. Some questions I skipped.",
+  "t": "我的回答很短。有些是真正的决定，比如“王国航线改成 3 颗珍珠，其他都是 5 颗”。另一些只是“照旧”“行吧”和“不要”。有些问题我直接跳过了。"
+ },
+ "82feee4263a6": {
+  "en": "<strong>A default is still a guess.</strong> Building on it is cheap for one day and expensive after a month. Answer within a day or two.",
+  "t": "<strong>默认答案仍然是猜测。</strong>在它上面做一天，代价很小；做一个月，代价就大了。一两天之内就回答。"
+ },
+ "8a83ab156c68": {
+  "en": "<strong>Long lists get tired answers.</strong> My longest list had nine questions. If yours grows past that, ask the agent to put the ones that matter most on top.",
+  "t": "<strong>清单太长，回答就会敷衍。</strong>我最长的一份清单有九个问题。如果你的超过这个数，就让智能体把最重要的放在最上面。"
+ },
+ "8b9e1f9341b5": {
+  "en": "Step 2: Read a list like this one",
+  "t": "第 2 步：读一份这样的清单"
+ },
+ "9bc50c82add0": {
+  "en": "You ask an AI agent to add booking reminders to your website. After a minute it stops: when should the reminder go out? You answer. Two minutes later it asks whether you want email or text messages. You answer again. By the fifth question, you have spent the evening next to the computer, and you could have made the change yourself.",
+  "t": "你让 AI 智能体给网站加上预约提醒。一分钟后它停下来问：提醒该在什么时候发出？你回答了。两分钟后它问你要电子邮件还是短信。你又回答了。到第五个问题时，你整个晚上都守在电脑旁，这个改动你自己动手也早就做完了。"
+ },
+ "9d2cb9983c11": {
+  "en": "Some questions shouldn’t wait for the evening. Ask your agent to put these on top, on their own:",
+  "t": "有些问题不该等到晚上。让你的智能体把下面这些单独放在最上面："
+ },
+ "a6a5b4be1015": {
+  "en": "<strong>Fare:</strong> still 5 pearls a circle, paid up front. Should a long trip be cheaper per circle, now that it costs days too? <em>Default: as is.</em>",
+  "t": "<strong>船费：</strong>仍然是每圈 5 颗珍珠，预先付清。现在旅行还要花掉天数，长途的每圈价格要不要便宜一些？<em>默认：照旧。</em>"
+ },
+ "a7693a813d82": {
+  "en": "When Your AI Keeps Stopping to Ask: Answering Every Question in One Pass",
+  "t": "当你的 AI 不停地停下来提问：一次回答所有问题"
+ },
+ "b991a564f644": {
+  "en": "If you want AI agents that move forward without deciding your business for you, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you set up the rules.",
+  "t": "如果你想要能自己往前走、又不会替你决定生意的 AI 智能体，<a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> 可以帮你定好规则。"
+ },
+ "bb4eb499db1f": {
+  "en": "<strong>Option A: Answer as they come.</strong> Each answer is fresh and exact. You are also stuck at the keyboard, because the work stops whenever you leave.",
+  "t": "<strong>方案 A：来一个答一个。</strong>每个回答都新鲜而准确。但你也被困在键盘前，因为你一离开，工作就停了。"
+ },
+ "ce17d2a93da4": {
+  "en": "<a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/259\">The ticket</a> that came back pointed to three lists, with 25 numbered questions between them. Each one ended with its default. Here is one, about how much travel should cost in the game:",
+  "t": "回来的<a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/259\">那张工单</a>指向三份清单，一共 25 个编号问题。每个问题最后都写着默认答案。下面是其中一个，问的是游戏里旅行该花多少钱："
+ },
+ "d375809084d2": {
+  "en": "This article shows a third way: the agent writes all of its questions down at once, each with the answer that it will use if you say nothing. Then it keeps working.",
+  "t": "本文介绍第三种做法：智能体一次写下所有问题，每个都附上“如果你什么都不说，它就会采用”的答案。然后它继续干活。"
+ },
+ "e2ad57db1122": {
+  "en": "An agent that asks good questions is worth more than one that never asks. The trouble is only the timing. With one list and a default for each question, your agent keeps its pace and you keep the decisions, even when your whole answer is “nah”.",
+  "t": "会提好问题的智能体，比从不提问的更有价值。麻烦只在于时机。有了一份清单，每个问题都带默认答案，你的智能体保持节奏，决定权留在你手里，哪怕你的全部回答只是一句“不要”。"
+ },
+ "e3f3a8cb8778": {
+  "en": "When to answer right away",
+  "t": "什么时候要马上回答"
+ },
+ "e66ac4b283c9": {
+  "en": "Numbered questions, a default for each, and no waiting.",
+  "t": "编号的问题，每个都有默认答案，不用等待。"
+ },
+ "ecc6c6fcbb3a": {
+  "en": "Step 1: Give the agent the rule",
+  "t": "第 1 步：把规则交给智能体"
+ },
+ "f445304cbc11": {
+  "en": "This is what a good list looks like for the reminders. Save it as <code>questions.md</code>:",
+  "t": "针对提醒功能，一份好清单是这个样子。把它保存为 <code>questions.md</code>："
+ },
+ "fdaa6bb66db5": {
+  "en": "Step 3: Answer by number",
+  "t": "第 3 步：按编号回答"
+ },
+ "fdd131ad1f5f": {
+  "en": "Anything about what you promise to a customer, such as prices, deadlines and privacy.",
+  "t": "涉及你对客户承诺的，比如价格、期限和隐私。"
+ },
+ "ff8c28ccbd7a": {
+  "en": "The risk of this method is the question that you skipped by accident. After a week, nobody remembers whether question 3 was your decision or a guess. So the last step is a table that keeps the two apart. An agent can write it, or this script can. Save it as <code>decisions.py</code>:",
+  "t": "这种方法的风险，在于你不小心跳过的那个问题。一周之后，没有人记得第 3 题是你的决定还是一个猜测。所以最后一步是一张把两者分开的表格。可以让智能体写，也可以用这个脚本。把它保存为 <code>decisions.py</code>："
+ }
+}

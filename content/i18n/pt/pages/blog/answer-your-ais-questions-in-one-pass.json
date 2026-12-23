@@ -1,0 +1,158 @@
+{
+ "03071b7d579f": {
+  "en": "Anything that other questions depend on. If you change your mind about “email or text message”, questions 4 and 5 change too.",
+  "t": "Tudo de que outras perguntas dependem. Se você mudar de ideia sobre “e-mail ou mensagem de texto”, as perguntas 4 e 5 também mudam."
+ },
+ "0d2a0b49ae79": {
+  "en": "Dump all those questions into tickets so that I can go through them in one pass and reply then all and tell you to review.",
+  "t": "Joga todas essas perguntas em tickets para eu passar por elas de uma vez, responder tudo e mandar você revisar."
+ },
+ "1eafd9db5ddc": {
+  "en": "When Your AI Keeps Stopping to Ask: Answering Every Question in One Pass · Blog",
+  "t": "Quando a sua IA vive parando para perguntar: responder a todas as perguntas de uma vez · Blog"
+ },
+ "25e0a196779a": {
+  "en": "<strong>It doesn’t find the question nobody asked.</strong> If the agent never thought about time zones, the list won’t mention them. Reading <a href=\"../mark-what-ai-decided-for-you/\">what the AI decided for you</a> helps with that.",
+  "t": "<strong>Não encontra a pergunta que ninguém fez.</strong> Se o agente nunca pensou em fusos horários, a lista não vai mencioná-los. Ler <a href=\"../mark-what-ai-decided-for-you/\">o que a IA decidiu por você</a> ajuda nisso."
+ },
+ "2e90c34ae937": {
+  "en": "Step 4: Keep the table",
+  "t": "Passo 4: guarde a tabela"
+ },
+ "350346f37ea1": {
+  "en": "The opposite is worse. The agent asks nothing, picks five answers without telling you, and you find out from a customer.",
+  "t": "O contrário é pior. O agente não pergunta nada, escolhe cinco respostas sem avisar, e você descobre por um cliente."
+ },
+ "35d4b7b2379e": {
+  "en": "The fourth line matters most. A default is safe because it can be changed tomorrow. Deleting records, sending an email to everybody or paying for a service can’t be.",
+  "t": "A quarta linha é a que mais importa. Um padrão é seguro porque pode ser mudado amanhã. Apagar registros, enviar um e-mail para todo mundo ou pagar por um serviço, não."
+ },
+ "3fa273388b4f": {
+  "en": "Put this in your rules file (<code>CLAUDE.md</code>, <code>AGENTS.md</code>, or whatever your tool reads):",
+  "t": "Coloque isto no seu arquivo de regras (<code>CLAUDE.md</code>, <code>AGENTS.md</code> ou o que a sua ferramenta ler):"
+ },
+ "3fd23c935123": {
+  "en": "My open source game, <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a>, is built with AI agents. One day three features had open questions at the same time. I asked for this:",
+  "t": "Meu jogo de código aberto, <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a>, é feito com agentes de IA. Um dia, três recursos tinham perguntas em aberto ao mesmo tempo. Pedi isto:"
+ },
+ "46d89d490782": {
+  "en": "In my game, the agent’s reply had two parts: which pull request holds each answer, and a list called “Defaults I took where there was no answer”. That second list is the one to read twice.",
+  "t": "No meu jogo, a resposta do agente tinha duas partes: qual pull request contém cada resposta e uma lista chamada “Padrões que adotei onde não houve resposta”. Essa segunda lista é a que vale ler duas vezes."
+ },
+ "4c594a4c53a5": {
+  "en": "Run it with <code>python decisions.py questions.md answers.txt</code>:",
+  "t": "Rode com <code>python decisions.py questions.md answers.txt</code>:"
+ },
+ "55460fac2650": {
+  "en": "The script doesn’t treat a plain “yes” as agreement. Question 5 shows why: the default is “no”, so “yes” would change it. The table keeps your word as you wrote it, and a person or the agent reads it.",
+  "t": "O script não trata um simples “yes” como concordância. A pergunta 5 mostra o motivo: o padrão é “no”, então “yes” mudaria isso. A tabela guarda a sua palavra como você escreveu, e uma pessoa ou o agente a lê."
+ },
+ "599a39ae295c": {
+  "en": "Anything where the default would be expensive to undo.",
+  "t": "Tudo em que seria caro desfazer o padrão."
+ },
+ "62ff35a996df": {
+  "en": "One sentence in that ticket is the reason why it worked: “Merging these doesn’t wait on the answers: the defaults are already built, and answers become follow-up changes.”",
+  "t": "Uma frase naquele ticket é o motivo de ter dado certo: “Mesclar isto não depende das respostas: os padrões já estão construídos, e as respostas viram mudanças posteriores.”"
+ },
+ "63acacc6ed07": {
+  "en": "Let an AI agent collect its questions in one numbered list, give each a default, and build on the defaults. You answer in a few words, when it suits you.",
+  "t": "Deixe um agente de IA reunir as perguntas em uma lista numerada, dar um padrão a cada uma e construir com base nos padrões. Você responde em poucas palavras, quando for melhor para você."
+ },
+ "646393109e5d": {
+  "en": "Write as little as you like, in <code>answers.txt</code> or in a chat message:",
+  "t": "Escreva tão pouco quanto quiser, em <code>answers.txt</code> ou em uma mensagem no chat:"
+ },
+ "65f8600c5319": {
+  "en": "If a question has no default, send it back. An agent that can’t suggest an answer has usually not looked into the problem yet.",
+  "t": "Se uma pergunta não tem padrão, devolva. Um agente que não consegue sugerir uma resposta geralmente ainda não examinou o problema."
+ },
+ "6cac4aa4fb01": {
+  "en": "<strong>Option B: Tell the agent never to ask.</strong> It works without you, and it decides without you. That is fine for a color, and not for what a customer pays.",
+  "t": "<strong>Opção B: mandar o agente nunca perguntar.</strong> Ele trabalha sem você e decide sem você. Tudo bem para uma cor, mas não para o que um cliente paga."
+ },
+ "70c6f08cb6f1": {
+  "en": "<strong>Option C: One numbered list, with defaults.</strong> The agent guesses, builds on the guess, and asks you to check it. You answer once, in any order, and you skip whatever you agree with.",
+  "t": "<strong>Opção C: uma lista numerada, com padrões.</strong> O agente supõe, constrói com base na suposição e pede que você confira. Você responde uma vez, em qualquer ordem, e pula aquilo com que concorda."
+ },
+ "791f54ac6a74": {
+  "en": "My answers were short. Some were real decisions, such as “make it 3 pearls for kingdom routes, 5 everything else”. Others were “as is”, “aight” and “nah”. Some questions I skipped.",
+  "t": "Minhas respostas foram curtas. Algumas eram decisões de verdade, como “faz 3 pérolas para as rotas do reino, 5 para todo o resto”. Outras eram “como está”, “beleza” e “não”. Algumas perguntas eu pulei."
+ },
+ "82feee4263a6": {
+  "en": "<strong>A default is still a guess.</strong> Building on it is cheap for one day and expensive after a month. Answer within a day or two.",
+  "t": "<strong>Um padrão ainda é uma suposição.</strong> Construir em cima dele é barato por um dia e caro depois de um mês. Responda em um ou dois dias."
+ },
+ "8a83ab156c68": {
+  "en": "<strong>Long lists get tired answers.</strong> My longest list had nine questions. If yours grows past that, ask the agent to put the ones that matter most on top.",
+  "t": "<strong>Listas longas recebem respostas cansadas.</strong> Minha lista mais longa tinha nove perguntas. Se a sua passar disso, peça ao agente que ponha as mais importantes no topo."
+ },
+ "8b9e1f9341b5": {
+  "en": "Step 2: Read a list like this one",
+  "t": "Passo 2: leia uma lista como esta"
+ },
+ "9bc50c82add0": {
+  "en": "You ask an AI agent to add booking reminders to your website. After a minute it stops: when should the reminder go out? You answer. Two minutes later it asks whether you want email or text messages. You answer again. By the fifth question, you have spent the evening next to the computer, and you could have made the change yourself.",
+  "t": "Você pede a um agente de IA que adicione lembretes de reserva ao seu site. Depois de um minuto, ele para: quando o lembrete deve ser enviado? Você responde. Dois minutos depois, ele pergunta se você quer e-mail ou mensagem de texto. Você responde de novo. Na quinta pergunta, você já passou a noite ao lado do computador e poderia ter feito a mudança por conta própria."
+ },
+ "9d2cb9983c11": {
+  "en": "Some questions shouldn’t wait for the evening. Ask your agent to put these on top, on their own:",
+  "t": "Algumas perguntas não devem esperar até a noite. Peça ao seu agente que coloque estas no topo, separadas:"
+ },
+ "a6a5b4be1015": {
+  "en": "<strong>Fare:</strong> still 5 pearls a circle, paid up front. Should a long trip be cheaper per circle, now that it costs days too? <em>Default: as is.</em>",
+  "t": "<strong>Tarifa:</strong> ainda 5 pérolas por círculo, pagas adiantado. Uma viagem longa deveria sair mais barata por círculo, agora que também custa dias? <em>Padrão: como está.</em>"
+ },
+ "a7693a813d82": {
+  "en": "When Your AI Keeps Stopping to Ask: Answering Every Question in One Pass",
+  "t": "Quando a sua IA vive parando para perguntar: responder a todas as perguntas de uma vez"
+ },
+ "b991a564f644": {
+  "en": "If you want AI agents that move forward without deciding your business for you, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you set up the rules.",
+  "t": "Se você quer agentes de IA que avancem sem decidir o seu negócio por você, a <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> pode ajudar a montar as regras."
+ },
+ "bb4eb499db1f": {
+  "en": "<strong>Option A: Answer as they come.</strong> Each answer is fresh and exact. You are also stuck at the keyboard, because the work stops whenever you leave.",
+  "t": "<strong>Opção A: responder conforme chegam.</strong> Cada resposta é fresca e exata. Você também fica preso ao teclado, porque o trabalho para sempre que você sai."
+ },
+ "ce17d2a93da4": {
+  "en": "<a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/259\">The ticket</a> that came back pointed to three lists, with 25 numbered questions between them. Each one ended with its default. Here is one, about how much travel should cost in the game:",
+  "t": "<a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/259\">O ticket</a> que voltou apontava para três listas, com 25 perguntas numeradas no total. Cada uma terminava com o seu padrão. Aqui está uma, sobre quanto a viagem deveria custar no jogo:"
+ },
+ "d375809084d2": {
+  "en": "This article shows a third way: the agent writes all of its questions down at once, each with the answer that it will use if you say nothing. Then it keeps working.",
+  "t": "Este artigo mostra um terceiro caminho: o agente escreve todas as perguntas de uma vez, cada uma com a resposta que vai usar se você não disser nada. E continua trabalhando."
+ },
+ "e2ad57db1122": {
+  "en": "An agent that asks good questions is worth more than one that never asks. The trouble is only the timing. With one list and a default for each question, your agent keeps its pace and you keep the decisions, even when your whole answer is “nah”.",
+  "t": "Um agente que faz boas perguntas vale mais do que um que nunca pergunta. O problema é só o momento. Com uma lista e um padrão para cada pergunta, o seu agente mantém o ritmo e você mantém as decisões, mesmo quando a sua resposta inteira é “não”."
+ },
+ "e3f3a8cb8778": {
+  "en": "When to answer right away",
+  "t": "Quando responder na hora"
+ },
+ "e66ac4b283c9": {
+  "en": "Numbered questions, a default for each, and no waiting.",
+  "t": "Perguntas numeradas, um padrão para cada uma e nada de espera."
+ },
+ "ecc6c6fcbb3a": {
+  "en": "Step 1: Give the agent the rule",
+  "t": "Passo 1: dê a regra ao agente"
+ },
+ "f445304cbc11": {
+  "en": "This is what a good list looks like for the reminders. Save it as <code>questions.md</code>:",
+  "t": "É assim que uma boa lista fica para os lembretes. Salve como <code>questions.md</code>:"
+ },
+ "fdaa6bb66db5": {
+  "en": "Step 3: Answer by number",
+  "t": "Passo 3: responda pelo número"
+ },
+ "fdd131ad1f5f": {
+  "en": "Anything about what you promise to a customer, such as prices, deadlines and privacy.",
+  "t": "Tudo o que você promete a um cliente, como preços, prazos e privacidade."
+ },
+ "ff8c28ccbd7a": {
+  "en": "The risk of this method is the question that you skipped by accident. After a week, nobody remembers whether question 3 was your decision or a guess. So the last step is a table that keeps the two apart. An agent can write it, or this script can. Save it as <code>decisions.py</code>:",
+  "t": "O risco deste método é a pergunta que você pulou sem querer. Depois de uma semana, ninguém lembra se a pergunta 3 foi decisão sua ou suposição. Então o último passo é uma tabela que separa as duas coisas. Um agente pode escrevê-la, ou este script pode. Salve como <code>decisions.py</code>:"
+ }
+}

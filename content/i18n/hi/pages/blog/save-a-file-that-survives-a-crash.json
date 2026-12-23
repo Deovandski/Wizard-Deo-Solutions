@@ -1,0 +1,142 @@
+{
+ "042559481547": {
+  "en": "There is probably more than one place in your code that saves something:",
+  "t": "शायद आपके कोड में एक से ज़्यादा जगहें कुछ सहेजती हैं:"
+ },
+ "17b2d695ffca": {
+  "en": "The old orders weren’t deleted by a bug. The program did what most programs do. It emptied the file, and then began to write the new content. For a short moment on every save, the only copy of your orders is half a file.",
+  "t": "पुराने ऑर्डर किसी बग ने नहीं मिटाए। प्रोग्राम ने वही किया जो ज़्यादातर प्रोग्राम करते हैं। उसने फ़ाइल खाली की, और फिर नई सामग्री लिखनी शुरू की। हर बार सहेजते समय एक छोटे पल के लिए आपके ऑर्डर की इकलौती कॉपी आधी फ़ाइल होती है।"
+ },
+ "18401ddbd341": {
+  "en": "Step 2: A program that saves all the time",
+  "t": "चरण 2: ऐसा प्रोग्राम जो लगातार सहेजता है"
+ },
+ "1c0b3d3a09de": {
+  "en": "<strong>Two programs at once need more.</strong> If two of them write the same file, use a database.",
+  "t": "<strong>एक साथ दो प्रोग्राम को इससे ज़्यादा चाहिए।</strong> अगर दो प्रोग्राम एक ही फ़ाइल लिखते हैं, तो डेटाबेस इस्तेमाल कीजिए।"
+ },
+ "22b054f25aa8": {
+  "en": "A small shop keeps its open orders in one file. The program saves it after each change, and that has worked for two years. Then somebody trips over the cable at the wrong moment. The program starts again, and the list is empty.",
+  "t": "एक छोटी दुकान अपने खुले ऑर्डर एक फ़ाइल में रखती है। प्रोग्राम हर बदलाव के बाद उसे सहेजता है, और दो साल से यह चल रहा है। फिर गलत पल पर कोई तार से टकरा जाता है। प्रोग्राम फिर शुरू होता है, और सूची खाली है।"
+ },
+ "239a6945abd7": {
+  "en": "Step 1: Save and read",
+  "t": "चरण 1: सहेजना और पढ़ना"
+ },
+ "2bf8d8851d37": {
+  "en": "The new content goes into <code>orders.json.tmp</code>. If the power goes out now, the real file hasn’t been touched.",
+  "t": "नई सामग्री <code>orders.json.tmp</code> में जाती है। अगर अभी बिजली चली जाए, तो असली फ़ाइल को छुआ नहीं गया।"
+ },
+ "37a77ed6bb7e": {
+  "en": "The same review measured how long saving takes. After 10,000 fish, it was 69 milliseconds each time, because every fish was written again. A slow save is also a dangerous one, since there is more time for something to go wrong. The game now keeps the newest 1,000 fish in full, and only daily totals for the older ones.",
+  "t": "उसी समीक्षा ने मापा कि सहेजने में कितना समय लगता है। 10,000 मछलियों के बाद हर बार 69 मिलीसेकंड लगते थे, क्योंकि हर मछली फिर से लिखी जाती थी। धीमा सहेजना ख़तरनाक भी है, क्योंकि कुछ बिगड़ने के लिए ज़्यादा समय मिलता है। गेम अब सबसे नई 1,000 मछलियाँ पूरी रखता है, और पुरानी के लिए सिर्फ़ दिन का कुल।"
+ },
+ "3d8d939bd537": {
+  "en": "When the Power Goes Out While You Save: Writing Files That Survive · Blog",
+  "t": "जब सहेजते समय बिजली चली जाए: ऐसी फ़ाइलें लिखना जो बच जाएँ · ब्लॉग"
+ },
+ "3e0b4433a8ee": {
+  "en": "The old file becomes the backup.",
+  "t": "पुरानी फ़ाइल बैकअप बन जाती है।"
+ },
+ "421c14fe9861": {
+  "en": "This article shows how to save in a way that always leaves a complete file behind, and how to prove it.",
+  "t": "यह लेख दिखाता है कि ऐसे कैसे सहेजें कि पीछे हमेशा पूरी फ़ाइल रहे, और इसे कैसे साबित करें।"
+ },
+ "422980648950": {
+  "en": "<strong>Option B: Use a database.</strong> SQLite is a single file, needs no server, and has solved this problem. If you store many things and search through them, use it.",
+  "t": "<strong>विकल्प B: डेटाबेस इस्तेमाल करना।</strong> SQLite एक ही फ़ाइल है, उसे सर्वर नहीं चाहिए, और उसने यह समस्या हल कर रखी है। अगर आप बहुत-सी चीज़ें रखते और उनमें खोजते हैं, तो वही इस्तेमाल कीजिए।"
+ },
+ "53c8c5e66c42": {
+  "en": "The first number looks terrible because this program never stops saving, so it is nearly always hit in the middle of it. Yours saves for a fraction of a second now and then. The chance is much smaller, but what you lose is the same.",
+  "t": "पहली संख्या भयानक लगती है क्योंकि यह प्रोग्राम कभी सहेजना बंद नहीं करता, इसलिए लगभग हमेशा बीच में पकड़ा जाता है। आपका कभी-कभार सेकंड के एक छोटे हिस्से के लिए सहेजता है। संभावना बहुत कम है, पर जो खोता है वह वही है।"
+ },
+ "719f41901fdf": {
+  "en": "<a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/637\">The change</a> did three things: write to a second file first, keep the save from before, and open that one when the newest can’t be read.",
+  "t": "<a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/637\">बदलाव</a> ने तीन काम किए: पहले दूसरी फ़ाइल में लिखना, पिछली सेव रखना, और सबसे नई न पढ़ी जा सके तो उसे खोलना।"
+ },
+ "76161f247e8d": {
+  "en": "A program was stopped 100 times. This is what was left of its file.",
+  "t": "एक प्रोग्राम को 100 बार रोका गया। उसकी फ़ाइल का यह बचा।"
+ },
+ "775ee44ac5d2": {
+  "en": "Step 4: Ask your agent about every file",
+  "t": "चरण 4: अपने एजेंट से हर फ़ाइल के बारे में पूछिए"
+ },
+ "77d544aac899": {
+  "en": "The second question saves work. A cache or a report can be built again, so it doesn’t need any of this.",
+  "t": "दूसरा सवाल काम बचाता है। कैश या रिपोर्ट फिर से बनाई जा सकती है, इसलिए उसे इनमें से कुछ नहीं चाहिए।"
+ },
+ "8e9f54d00b67": {
+  "en": "My open source game, <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a>, saves everything in one file. An agent reviewed the whole project, and <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/636\">the first point on its list of fixes</a> was this one. Phones close apps whenever they like, and a damaged file meant a new game.",
+  "t": "मेरा ओपन सोर्स गेम, <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a>, सब कुछ एक फ़ाइल में सहेजता है। एक एजेंट ने पूरे प्रोजेक्ट की समीक्षा की, और <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/636\">सुधारों की उसकी सूची का पहला बिंदु</a> यही था। फ़ोन जब चाहें ऐप बंद कर देते हैं, और खराब फ़ाइल का मतलब था नया गेम।"
+ },
+ "95f6e2cc5d37": {
+  "en": "Save this as <code>safe.py</code>:",
+  "t": "इसे <code>safe.py</code> नाम से सहेजें:"
+ },
+ "961e0f01b17f": {
+  "en": "<strong>It isn’t a backup.</strong> Both files are on the same disk. When that dies, they’re both gone.",
+  "t": "<strong>यह असली बैकअप नहीं है।</strong> दोनों फ़ाइलें एक ही डिस्क पर हैं। वह मरे, तो दोनों गईं।"
+ },
+ "a9b0f076f2b8": {
+  "en": "Between steps 3 and 4, there is no file with the real name for a tiny moment. That is why <code>read_safely</code> also looks for the backup when the file is missing, and not only when it’s damaged.",
+  "t": "चरण 3 और 4 के बीच एक नन्हे पल के लिए असली नाम की कोई फ़ाइल नहीं होती। इसीलिए <code>read_safely</code> फ़ाइल न मिलने पर भी बैकअप ढूँढता है, सिर्फ़ खराब होने पर नहीं।"
+ },
+ "a9ec68f6a308": {
+  "en": "A damaged file is kept under another name. You may want to look at it, or get something out of it.",
+  "t": "खराब फ़ाइल दूसरे नाम से रखी जाती है। हो सकता है आप उसे देखना चाहें, या उसमें से कुछ निकालना।"
+ },
+ "aaef46239625": {
+  "en": "Losing a file this way is rare, and it happens to somebody who did nothing wrong. Twenty lines prevent it. Look for the one file in your project that nobody could create again, and start there.",
+  "t": "इस तरह फ़ाइल खोना दुर्लभ है, और उसके साथ होता है जिसने कुछ गलत नहीं किया। बीस पंक्तियाँ इसे रोक देती हैं। अपने प्रोजेक्ट की वह एक फ़ाइल ढूँढिए जिसे कोई दोबारा नहीं बना सकता, और वहीं से शुरू कीजिए।"
+ },
+ "ad2eeadce267": {
+  "en": "<strong>The backup is one save old.</strong> You can lose the last change, but not the last two years.",
+  "t": "<strong>बैकअप एक सेव पुराना है।</strong> आप आखिरी बदलाव खो सकते हैं, पर पिछले दो साल नहीं।"
+ },
+ "adca0ff4905f": {
+  "en": "The new file gets the real name. <a href=\"https://docs.python.org/3/library/os.html#os.replace\">Renaming happens in one piece</a>, so there is never half a file with that name.",
+  "t": "नई फ़ाइल को असली नाम मिलता है। <a href=\"https://docs.python.org/3/library/os.html#os.replace\">नाम बदलना एक ही बार में होता है</a>, इसलिए उस नाम की आधी फ़ाइल कभी नहीं होती।"
+ },
+ "ae6a931822f5": {
+  "en": "<strong>Option A: Open the file and write.</strong> It’s what every tutorial shows, and what an AI agent usually writes unless you ask for more. It works until the wrong moment.",
+  "t": "<strong>विकल्प A: फ़ाइल खोलकर लिखना।</strong> हर ट्यूटोरियल यही दिखाता है, और ज़्यादा न माँगें तो AI एजेंट भी आमतौर पर यही लिखता है। यह गलत पल आने तक चलता है।"
+ },
+ "b03343a1737d": {
+  "en": "<code>fsync</code> waits until it is really on the disk. Without it, the computer may say “done” while the content is still in memory.",
+  "t": "<code>fsync</code> तब तक रुकता है जब तक वह सच में डिस्क पर न पहुँच जाए। इसके बिना कंप्यूटर “हो गया” कह सकता है जबकि सामग्री अभी मेमोरी में हो।"
+ },
+ "b6aff5507cc8": {
+  "en": "The order of the steps is everything:",
+  "t": "चरणों का क्रम ही सब कुछ है:"
+ },
+ "b929ade0ac21": {
+  "en": "If your business depends on a file like that, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you keep it whole.",
+  "t": "अगर आपका कारोबार ऐसी किसी फ़ाइल पर टिका है, तो <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> उसे सही-सलामत रखने में आपकी मदद कर सकता है।"
+ },
+ "cd98374b3f13": {
+  "en": "<strong>Stopping a program isn’t the same as a power cut.</strong> This test covers the first. For the second, <code>fsync</code> is the important line, and nobody has cut the power here to check it.",
+  "t": "<strong>प्रोग्राम रोकना और बिजली जाना एक बात नहीं है।</strong> यह टेस्ट पहले को कवर करता है। दूसरे के लिए <code>fsync</code> ज़रूरी पंक्ति है, और यहाँ उसे जाँचने के लिए किसी ने बिजली नहीं काटी।"
+ },
+ "d195dfb6bf16": {
+  "en": "This one starts the writer, stops it at a random moment without a warning, and looks at what’s left. Save it as <code>pull_the_plug.py</code>:",
+  "t": "यह वाला लिखने वाले को शुरू करता है, बिना चेतावनी किसी रैंडम पल पर रोक देता है, और देखता है कि क्या बचा। इसे <code>pull_the_plug.py</code> नाम से सहेजें:"
+ },
+ "e1250e864a7a": {
+  "en": "Step 3: Pull the plug",
+  "t": "चरण 3: प्लग खींच दीजिए"
+ },
+ "e3d50135c617": {
+  "en": "<strong>It doesn’t help against wrong content.</strong> If your program saves an empty list on purpose, the empty list is saved very safely. After the next save, the backup is empty too.",
+  "t": "<strong>यह गलत सामग्री से नहीं बचाता।</strong> अगर आपका प्रोग्राम जान-बूझकर खाली सूची सहेजे, तो खाली सूची बहुत सुरक्षित ढंग से सहेजी जाती है। अगली सेव के बाद बैकअप भी खाली होता है।"
+ },
+ "e42d881ac1be": {
+  "en": "<strong>Option C: Write a new file, then swap the names.</strong> For one file with settings, a saved game or a short list, that is enough. It’s about twenty lines.",
+  "t": "<strong>विकल्प C: नई फ़ाइल लिखना, फिर नाम बदल देना।</strong> सेटिंग वाली एक फ़ाइल, सेव किए गेम या छोटी सूची के लिए यह काफ़ी है। यह लगभग बीस पंक्तियाँ हैं।"
+ },
+ "f229e2815a54": {
+  "en": "Now we want proof. This program does nothing but save. Its first argument says how. Save it as <code>writer.py</code>:",
+  "t": "अब हमें सबूत चाहिए। यह प्रोग्राम सहेजने के अलावा कुछ नहीं करता। उसका पहला आर्ग्युमेंट बताता है कि कैसे। इसे <code>writer.py</code> नाम से सहेजें:"
+ }
+}

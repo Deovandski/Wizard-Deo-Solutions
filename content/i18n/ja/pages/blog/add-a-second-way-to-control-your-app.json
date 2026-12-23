@@ -1,0 +1,166 @@
+{
+ "0358ec4bb3bf": {
+  "en": "Teach a touch-only app the keyboard and a game controller by sending every press through one function. A seat map in JavaScript, tested with four kinds of input.",
+  "t": "タッチ専用のアプリに、キーボードとゲームコントローラーを教えましょう。どの操作も 1 つの関数を通します。JavaScript の座席表を、4 種類の入力でテストします。"
+ },
+ "06c001e839fc": {
+  "en": "It wasn’t, because <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/520\">none of those games looks at the screen itself</a>. They only know “a finger is down at this spot”. The computer player that tests them had already been using the same door. So a controller became <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/524\">two virtual fingers</a>: each stick moves one, and a button puts it down. No minigame was changed for it.",
+  "t": "そうではありませんでした。<a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/520\">どのゲームも、自分では画面を見ていない</a>からです。知っているのは「この場所に指が置かれている」ことだけです。テスト用のコンピューターのプレイヤーは、前から同じ扉を使っていました。だからコントローラーは<a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/524\">2 本の仮想の指</a>になりました。スティック 1 本が指 1 本を動かし、ボタンでその指を下ろします。そのために変えたミニゲームは 1 つもありません。"
+ },
+ "0d8d0f72e6b9": {
+  "en": "Games out of 40",
+  "t": "40 個中のゲーム数"
+ },
+ "12ea01dc9d80": {
+  "en": "This is the promise, so test exactly that. Here, <a href=\"https://playwright.dev/\">Playwright</a> picks the same seat in four ways, with a pretend controller for the last one:",
+  "t": "それがここでの約束なので、まさにそれをテストします。<a href=\"https://playwright.dev/\">Playwright</a> が 4 通りの方法で同じ席を選びます。最後の 1 つは、見せかけのコントローラーです。"
+ },
+ "14272ce96272": {
+  "en": "A map of 48 seats in 6 rows. Seat B3 is green, and an orange ring, the cursor, is on the seat below and to the right of it. Under the map it says “Seat B3”",
+  "t": "6 列、48 席の座席表。B3 の席は緑で、オレンジ色の輪、つまりカーソルが、その右下の席にある。表の下に「Seat B3」と書いてある"
+ },
+ "16864d0ff395": {
+  "en": "Step 1: The page",
+  "t": "ステップ 1：ページ"
+ },
+ "1836b2f83641": {
+  "en": "<strong>It doesn’t make everything pleasant.</strong> Forty seats with arrow keys are fine. Four thousand are not, and there you want a search box or a list.",
+  "t": "<strong>何もかもが快適になるわけではありません。</strong>40 席なら矢印キーで十分です。4,000 席では無理で、そこには検索欄か一覧が必要です。"
+ },
+ "207737d284d0": {
+  "en": "This article shows how to avoid the second version. The trick is that the map never learns what a keyboard is.",
+  "t": "この記事では、2 つ目の版を作らずにすませる方法を紹介します。こつは、座席表にキーボードが何かを決して教えないことです。"
+ },
+ "2347475963e6": {
+  "en": "Fine with a faster cursor",
+  "t": "カーソルを速くすれば問題なし"
+ },
+ "2bccb0584dc4": {
+  "en": "The next feature will want to go around it. Somebody adds a double click directly to the map, and the keyboard is left out again. One rule prevents it:",
+  "t": "次の機能は、扉をよけて通りたがります。誰かが座席表に直接ダブルクリックを付けると、キーボードはまた置いてきぼりです。ルール 1 つで防げます。"
+ },
+ "2db2d617b053": {
+  "en": "Supporting another device sounds like building the app again. It’s much less if the app never knew about devices in the first place. Before you add the keyboard, ask your agent where the presses come in, and make that one place.",
+  "t": "別の機器への対応は、アプリをもう一度作ることのように聞こえます。アプリが初めから機器のことを知らなければ、ずっと少なくてすみます。キーボードを加える前に、操作がどこから入ってくるのかをエージェントに聞き、そこを 1 か所にまとめましょう。"
+ },
+ "372e3cf970e3": {
+  "en": "What went wrong in the game",
+  "t": "ゲームでうまくいかなかったこと"
+ },
+ "3d72995a8830": {
+  "en": "When Your App Only Understands a Finger: Adding a Keyboard Without a Rewrite · Blog",
+  "t": "アプリが指しか分からないとき：書き直さずにキーボードを加える · ブログ"
+ },
+ "4a06dfe51229": {
+  "en": "Then the agent measured how well that works, with a test player that has to steer a cursor to where a finger would simply land:",
+  "t": "それからエージェントは、どれくらいうまくいくかを測りました。指ならそのまま置ける場所へ、カーソルを動かしていかなければならないテスト用のプレイヤーを使いました。"
+ },
+ "4e0094f9a285": {
+  "en": "<strong>The first idea for the mouse was wrong.</strong> A mouse is one finger, and some games need two. First, the computer got one half of the screen and the player got the other. Then came a game with two targets side by side in the middle. Now the computer plays whichever finger is farther away from the mouse.",
+  "t": "<strong>マウスについての最初の考えは間違っていた。</strong>マウスは指 1 本で、2 本必要なゲームもあります。初めは、画面の半分をコンピューター、もう半分をプレイヤーが受け持ちました。そこへ、真ん中に的が 2 つ並ぶゲームが来ました。今は、マウスから遠いほうの指をコンピューターが動かします。"
+ },
+ "5062d438739a": {
+  "en": "<strong>Option B: Build a separate version.</strong> A plain list of seats, for example. For some people that is the better tool, and it’s worth having. It doesn’t help somebody who wants to see where the seat is.",
+  "t": "<strong>選択肢 B：別の版を作る。</strong>たとえば、ふつうの座席の一覧です。人によってはそちらのほうがよい道具で、用意する価値はあります。でも、席がどこにあるかを見たい人の助けにはなりません。"
+ },
+ "5b8b8b57074e": {
+  "en": "Step 3: Test that all of them end up at the same seat",
+  "t": "ステップ 3：どれも同じ席にたどり着くかをテストする"
+ },
+ "5e0843801a5d": {
+  "en": "<strong>A game had looked through the keyhole.</strong> Two of the minigames <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/1052\">only listened to finger number 0</a>. A real finger usually has that number, and the controller’s didn’t, so those two couldn’t be won. A new test now plays every game with another number.",
+  "t": "<strong>鍵穴からのぞいたゲームがあった。</strong>ミニゲームのうち 2 つは、<a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/1052\">0 番の指しか聞いていませんでした</a>。本物の指はたいていその番号で、コントローラーの指は違ったので、その 2 つは勝てませんでした。今は新しいテストが、別の番号ですべてのゲームを遊びます。"
+ },
+ "69eff9dd0ca4": {
+  "en": "My open source game, <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a>, was made for fingers. It had 40 small games when I asked for controllers and keyboards too. That sounds like 40 pieces of work.",
+  "t": "私のオープンソースのゲーム <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a> は、指のために作られました。コントローラーとキーボードも頼んだとき、小さなゲームが 40 個ありました。40 個分の仕事に聞こえます。"
+ },
+ "6d381d59536c": {
+  "en": "The browser helps with part 2. A <code>pointerdown</code> event comes from a mouse, a finger or a pen, so one line covers all three.",
+  "t": "2 番の部分はブラウザーが助けてくれます。<code>pointerdown</code> イベントはマウスからも指からもペンからも来るので、1 行で 3 つとも扱えます。"
+ },
+ "7123a15dceb6": {
+  "en": "Step 4: Protect the door",
+  "t": "ステップ 4：扉を守る"
+ },
+ "75a0531e63cf": {
+  "en": "If a part of your website only works for some of your customers, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you open it for the others.",
+  "t": "ウェブサイトの一部が一部のお客さんにしか使えないなら、<a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> がほかの人にも開くお手伝いをします。"
+ },
+ "848a8d6a6f19": {
+  "en": "<strong>Ask somebody who uses it.</strong> The tests press keys. They don’t know what it’s like to depend on them.",
+  "t": "<strong>使っている人に聞く。</strong>テストはキーを押します。それに頼って暮らすのがどういうことかは、知りません。"
+ },
+ "8bd901ee85c0": {
+  "en": "A module needs a small web server, so run <code>python -m http.server</code> in the folder, and open the address that it shows.",
+  "t": "モジュールには小さなウェブサーバーが必要なので、フォルダーで <code>python -m http.server</code> を実行し、表示されたアドレスを開きます。"
+ },
+ "9a3f6f58151d": {
+  "en": "One door for every press, and 40 games that never noticed.",
+  "t": "どの操作も通る 1 つの扉と、気付きもしなかった 40 個のゲーム。"
+ },
+ "a0e80995d06d": {
+  "en": "<code>tabindex=\"0\"</code> lets people reach the map with the Tab key. The line under it is read aloud by screen readers whenever it changes.",
+  "t": "<code>tabindex=\"0\"</code> があると、Tab キーで座席表に移れます。その下の行は、変わるたびにスクリーンリーダーが読み上げます。"
+ },
+ "a15490a74fe9": {
+  "en": "Step 2: The door, and three translators",
+  "t": "ステップ 2：扉と 3 人の通訳"
+ },
+ "a6913ceba822": {
+  "en": "You ask what it would take. The map’s code is full of mouse positions, so the first answer is a second version of the map, for the keyboard. From then on, every change has to be made twice.",
+  "t": "どれくらいかかるか聞いてみます。座席表のコードはマウスの位置だらけなので、最初の答えは、キーボード用にもう 1 つの版を作ることです。それからは、どの変更も 2 回ずつ必要になります。"
+ },
+ "b052babc722c": {
+  "en": "Fine right away",
+  "t": "すぐに問題なし"
+ },
+ "b3ad9b552260": {
+  "en": "<strong>Option C: One door.</strong> The app has a single function for “somebody pressed here”. Each device gets a small translator that calls it.",
+  "t": "<strong>選択肢 C：扉は 1 つ。</strong>アプリには「誰かがここを押した」という関数が 1 つだけあります。機器ごとに、それを呼び出す小さな通訳を付けます。"
+ },
+ "c72840fb33e6": {
+  "en": "<strong>Option A: Handle each device where it’s needed.</strong> The map has code for the mouse, and next to it code for the keyboard, and later code for touch. They slowly begin to behave differently.",
+  "t": "<strong>選択肢 A：必要な場所で機器ごとに扱う。</strong>座席表にはマウスのコードがあり、その隣にキーボードのコード、後でタッチのコードが並びます。少しずつ、動きが食い違い始めます。"
+ },
+ "cba5f0da7cc4": {
+  "en": "Save this as <code>seats.js</code> next to it:",
+  "t": "これを隣に <code>seats.js</code> として保存します。"
+ },
+ "cbb7c082940d": {
+  "en": "One door doesn’t make you perfect. Two things are worth knowing:",
+  "t": "扉が 1 つでも、完璧にはなりません。知っておくとよいことが 2 つあります。"
+ },
+ "d0a982f6fa7c": {
+  "en": "When Your App Only Understands a Finger: Adding a Keyboard Without a Rewrite",
+  "t": "アプリが指しか分からないとき：書き直さずにキーボードを加える"
+ },
+ "d36dcf516a3f": {
+  "en": "The six have targets that pop up anywhere. A finger is there at once, and a cursor has to travel. So one door gave me most of the work for free, and a short, honest list of the rest.",
+  "t": "その 6 個は、的がどこにでも突然現れます。指ならすぐ届きますが、カーソルは移動しなければなりません。つまり 1 つの扉で、仕事の大半がただで片付き、残りの短く正直なリストが手に入りました。"
+ },
+ "d3b313b26851": {
+  "en": "Look at part 1. <code>press</code> gets a point and finds the seat. It doesn’t know who called.",
+  "t": "1 番の部分を見てください。<code>press</code> は点を受け取り、席を見つけます。誰が呼んだかは知りません。"
+ },
+ "d5aad14491b6": {
+  "en": "Parts 3 and 4 share a cursor. The arrow keys move it by one seat, and the stick moves it smoothly. Both end in the same <code>press</code>:",
+  "t": "3 番と 4 番の部分は、1 つのカーソルを共有します。矢印キーは席 1 つ分ずつ、スティックはなめらかに動かします。どちらも最後は同じ <code>press</code> です。"
+ },
+ "eb4d982bbcad": {
+  "en": "Need their own idea for a controller",
+  "t": "コントローラー用に別の工夫が必要"
+ },
+ "edd51aa51984": {
+  "en": "The keyboard’s part is short: press Tab, then right, right, down and space. Ask your agent for the other three.",
+  "t": "キーボードの部分は短いものです。Tab を押し、右、右、下、スペース。ほかの 3 つはエージェントに頼みましょう。"
+ },
+ "f29e65c4c4b8": {
+  "en": "<strong>It doesn’t replace the browser’s own buttons.</strong> A normal button already works with every device. Use this only for things that you draw yourself, such as maps, boards and charts.",
+  "t": "<strong>ブラウザー自身のボタンの代わりにはなりません。</strong>ふつうのボタンは、もうどの機器でも動きます。地図、盤面、グラフなど、自分で描くものだけに使いましょう。"
+ },
+ "fc200737ce88": {
+  "en": "Your theater sells tickets on a website, and people pick their seat on a map. It works with a mouse, and it works on a phone. Then somebody writes that they can’t use a mouse, and that the map ignores their keyboard.",
+  "t": "あなたの劇場はウェブサイトでチケットを売り、お客さんは座席表から席を選びます。マウスでも動き、スマートフォンでも動きます。そこへ、マウスが使えない人から、座席表がキーボードに反応しないと連絡が来ます。"
+ }
+}

@@ -1,0 +1,150 @@
+{
+ "02c07eeea665": {
+  "en": "Stacked pull requests are the way out. This article shows how they work, what to write in them, and the two mistakes that can lose work without an error message.",
+  "t": "堆叠的拉取请求就是出路。本文介绍它们怎样运作、该在里面写什么，以及两个会在没有错误消息的情况下丢失工作的失误。"
+ },
+ "0364cedcadb9": {
+  "en": "If your team’s changes pile up behind each other, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you set up a flow that fits how you work.",
+  "t": "如果你团队的改动一个接一个地排着队，<a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> 可以帮你建立适合你们工作方式的流程。"
+ },
+ "0eafe998faf6": {
+  "en": "Small reviews in a fixed order, and the two ways it goes wrong.",
+  "t": "按固定顺序做小评审，以及出错的两种方式。"
+ },
+ "12ed755248f5": {
+  "en": "The second branch contains the first one. That is all a stack is.",
+  "t": "第二个分支包含第一个。所谓堆叠，就是这么回事。"
+ },
+ "1b7b40989d9b": {
+  "en": "Step 4: Never add to a merged branch",
+  "t": "第 4 步：绝不要往已合并的分支上添加"
+ },
+ "3c271d6802d7": {
+  "en": "<strong>Option C: Stack them.</strong> The second change starts from the first one’s branch. Each gets its own review, and you merge them in order.",
+  "t": "<strong>方案 C：把它们叠起来。</strong>第二个改动从第一个的分支开始。每个都有自己的评审，你按顺序合并。"
+ },
+ "3d30f0c34ab4": {
+  "en": "With a normal merge commit, git knows that the first change is in <code>main</code>, and there is nothing to do. With “Squash and merge”, GitHub writes <em>one new commit</em> that contains the same changes. Git doesn’t know that it’s the same work. The checkout branch still carries the old commits:",
+  "t": "用普通的合并提交，git 知道第一个改动已经在 <code>main</code> 里，什么都不用做。用“Squash and merge”时，GitHub 会写出<em>一个新的提交</em>，包含同样的改动。Git 不知道那是同一份工作。结账分支仍然带着旧的提交："
+ },
+ "4661a51dfe0b": {
+  "en": "An AI agent can build faster than you can review. Stacking accepts that, and keeps every review small enough to be a real one. The price is some care about the order, and a rule about branches that are already merged.",
+  "t": "AI 智能体做得比你评审得快。堆叠接受了这一点，并让每次评审小到足以认真去做。代价是要留心顺序，以及一条关于已合并分支的规则。"
+ },
+ "56d118d89fe3": {
+  "en": "The fourth line keeps stacks short. In a stack of three, a problem in the first one holds up all three. My agents sometimes write the opposite too, and I like reading it: “It can merge in any order.”",
+  "t": "第四行让堆叠保持短小。三层的堆叠里，第一个出了问题，三个都会被卡住。我的智能体有时也会写相反的话，我很乐意看到：“它可以按任意顺序合并。”"
+ },
+ "6fe8d2ff74fe": {
+  "en": "How to review a stack",
+  "t": "怎样评审一叠拉取请求"
+ },
+ "7111ff6ad969": {
+  "en": "<strong>Long stacks grow old.</strong> A row of eight worked for me because they came out of one review and went in together. A stack that waits for two weeks is a lot of rebasing.",
+  "t": "<strong>长的堆叠会变旧。</strong>一串八个对我管用，是因为它们出自同一次评审，又一起合并进去。等上两周的堆叠，意味着大量的变基。"
+ },
+ "7b5538c5ff6f": {
+  "en": "The longest row had eight: six new minigames, then a cleanup, then some polish. <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/1031\">The first one</a> starts with “First of eight stacked PRs” and asks to “merge them in order”. Each new minigame has its own page with its own picture and its own numbers, and I could read them one at a time.",
+  "t": "最长的一串有八个：六个新的小游戏，然后一次清理，再加一些打磨。<a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/1031\">第一个</a>开头写着“八个堆叠 PR 中的第一个”，并要求“按顺序合并”。每个新小游戏都有自己的页面、自己的图片和自己的数字，我可以一个一个地读。"
+ },
+ "835f9855030b": {
+  "en": "<strong>Look at the diff against its parent.</strong> On GitHub, set the base of the second pull request to the first one’s branch. You then see only the new part. If you do this, check that the base is <code>main</code> again before you merge.",
+  "t": "<strong>看它和父分支的差异。</strong>在 GitHub 上，把第二个拉取请求的 base 设为第一个的分支。这样你只看到新的部分。如果这么做，合并之前要确认 base 又变回了 <code>main</code>。"
+ },
+ "85b9b0b4bbd6": {
+  "en": "<strong>Option B: Wait for each review.</strong> Every change is small and clean. The agent stands still whenever you do.",
+  "t": "<strong>方案 B：每次都等评审。</strong>每个改动都小而干净。你停下时，智能体也停下。"
+ },
+ "8e9ec745972a": {
+  "en": "Read the command as “take what <code>checkout-page</code> has on top of <code>prices</code>, and put it on top of <code>main</code>”. The branch then has to be pushed with <code>git push --force-with-lease</code>. Only do that on a branch that nobody else works on.",
+  "t": "这条命令可以读作“把 <code>checkout-page</code> 在 <code>prices</code> 之上多出的部分，放到 <code>main</code> 之上”。然后要用 <code>git push --force-with-lease</code> 推送这个分支。只在没有别人使用的分支上这样做。"
+ },
+ "9380c1f33023": {
+  "en": "Your AI agent finishes a price list for your website in the morning. You are busy until the evening. The checkout page needs that price list, so the agent has a choice: wait for you, or put both into one large change.",
+  "t": "你的 AI 智能体早上做好了网站的价目表。你要忙到晚上。结账页面需要那份价目表，所以智能体面临选择：等你，或者把两件事放进一个大改动。"
+ },
+ "99a418cbe79b": {
+  "en": "This is the second trap, and it’s worse, because nothing fails. You merge a pull request. A minute later the agent pushes one more fix to the same branch. The push works, the agent reports success, and the fix never reaches <code>main</code>.",
+  "t": "这是第二个陷阱，而且更糟，因为什么都不会报错。你合并了一个拉取请求。一分钟后，智能体又往同一个分支推送了一个修复。推送成功，智能体报告成功，而修复永远到不了 <code>main</code>。"
+ },
+ "a653353123d6": {
+  "en": "<strong>Option A: One big pull request.</strong> There is no order to think about. You review everything at once, or, more likely, you skim it.",
+  "t": "<strong>方案 A：一个大的拉取请求。</strong>不用考虑顺序。你一次评审全部，或者更可能的是，草草扫一眼。"
+ },
+ "a6b2d768ef9e": {
+  "en": "<strong>It doesn’t make a bad order good.</strong> If you can’t say what the second change needs from the first, they shouldn’t be stacked.",
+  "t": "<strong>它不能把坏顺序变好。</strong>如果说不出第二个改动需要第一个的什么，它们就不该叠在一起。"
+ },
+ "a73a7a408e18": {
+  "en": "This is the first trap. It depends on how you merge.",
+  "t": "这是第一个陷阱。它取决于你怎样合并。"
+ },
+ "aa29d7a233f6": {
+  "en": "<strong>Merge #1031 first:</strong> this branch is stacked on it, so its diff shrinks to just this change once that one is in.",
+  "t": "<strong>请先合并 #1031：</strong>这个分支叠在它上面，所以等它合并之后，这里的差异就只剩这个改动。"
+ },
+ "ad66e3142cdd": {
+  "en": "<strong>It doesn’t prevent conflicts.</strong> Two changes in the same lines still meet. <a href=\"../build-a-merge-friendly-repo-for-ai-agents/\">A repository that is laid out for it</a> has fewer of those.",
+  "t": "<strong>它不能防止冲突。</strong>改到同样几行的两个改动仍然会撞上。<a href=\"../build-a-merge-friendly-repo-for-ai-agents/\">为此安排好结构的仓库</a>会少很多。"
+ },
+ "b002c9826231": {
+  "en": "Whoever merges needs to know the order before anything else. Put this in your rules file:",
+  "t": "合并的人首先需要知道的就是顺序。把这段写进规则文件："
+ },
+ "b0ab0dcd0dfc": {
+  "en": "When One Change Needs Another That Isn't Merged Yet: Stacking Pull Requests · Blog",
+  "t": "当一个改动需要另一个还没合并的改动：堆叠拉取请求 · 博客"
+ },
+ "b6fa82670c19": {
+  "en": "Step 3: Move the second branch after the first is merged",
+  "t": "第 3 步：第一个合并之后，移动第二个分支"
+ },
+ "b9d53ccbe955": {
+  "en": "Waiting wastes a day. A large change is hard to review, and if you don’t like the checkout page, you can’t take the price list alone.",
+  "t": "等待会浪费一天。大改动难以评审，而且如果你不喜欢结账页面，就没法只留下价目表。"
+ },
+ "bd9d50af50f3": {
+  "en": "Step 1: Start the second branch from the first",
+  "t": "第 1 步：从第一个分支开始第二个"
+ },
+ "c5f0a1121318": {
+  "en": "Before any push to a branch with a pull request, ask GitHub whether it is still open:",
+  "t": "在往带有拉取请求的分支推送之前，先问 GitHub 它是否还开着："
+ },
+ "c7312d03a8bd": {
+  "en": "Two of those three are in <code>main</code> already, under another name. Left like this, they can show up as conflicts in lines that nobody touched twice. Move only the last part over:",
+  "t": "这三个里有两个已经在 <code>main</code> 里了，只是换了名字。就这样放着，它们可能会在没有人改过两次的行上显示为冲突。只把最后一部分移过去："
+ },
+ "c811b9be3e6a": {
+  "en": "I pushed it to #294 after you had already merged that PR, so it never reached main.",
+  "t": "我是在你已经合并 #294 之后才推送上去的，所以它从未进入 main。"
+ },
+ "ce6aeb7fb48b": {
+  "en": "<strong>Start at the bottom.</strong> If the first one is wrong, stop there. The ones above it will change.",
+  "t": "<strong>从最底下开始。</strong>如果第一个有问题，就停在那里。上面的都会跟着变。"
+ },
+ "d04cc4978d32": {
+  "en": "If the answer is <code>true</code>, start a new branch from <code>main</code> and bring the commit with you:",
+  "t": "如果回答是 <code>true</code>，就从 <code>main</code> 开一个新分支，把那个提交带过去："
+ },
+ "dc7daa264459": {
+  "en": "<strong>Merge from the bottom, one at a time,</strong> and let the checks run in between.",
+  "t": "<strong>从底下开始，一次合并一个，</strong>并让检查在中间跑完。"
+ },
+ "dfe5a68893f1": {
+  "en": "It happened in my game. A pop-up froze the game, the agent fixed it, and the fix was gone. The next pull request <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/296\">explains why</a>:",
+  "t": "这在我的游戏里发生过。一个弹窗让游戏卡死，智能体修好了，修复却不见了。下一个拉取请求<a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/296\">解释了原因</a>："
+ },
+ "e580a2eb6de0": {
+  "en": "My open source game, <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a>, had 534 pull requests when I counted, and 134 of them say that they build on another one. Many start with a line like this:",
+  "t": "我数的时候，我的开源游戏 <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a> 有 534 个拉取请求，其中 134 个写明建立在另一个之上。许多都以这样一行开头："
+ },
+ "f772a5e0fdab": {
+  "en": "Step 2: Say it in the first line",
+  "t": "第 2 步：在第一行就说出来"
+ },
+ "feaa4a3a0f12": {
+  "en": "And if you are the one who merges, tell the agent. “Merged #294” is enough.",
+  "t": "如果合并的人是你，就告诉智能体一声。“已合并 #294”就够了。"
+ }
+}

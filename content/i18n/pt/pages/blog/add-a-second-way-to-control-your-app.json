@@ -1,0 +1,166 @@
+{
+ "0358ec4bb3bf": {
+  "en": "Teach a touch-only app the keyboard and a game controller by sending every press through one function. A seat map in JavaScript, tested with four kinds of input.",
+  "t": "Ensine teclado e controle a um app que só entende toque, passando cada pressão por uma única função. Um mapa de assentos em JavaScript, testado com quatro tipos de entrada."
+ },
+ "06c001e839fc": {
+  "en": "It wasn’t, because <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/520\">none of those games looks at the screen itself</a>. They only know “a finger is down at this spot”. The computer player that tests them had already been using the same door. So a controller became <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/524\">two virtual fingers</a>: each stick moves one, and a button puts it down. No minigame was changed for it.",
+  "t": "Não foram, porque <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/520\">nenhum desses jogos olha a tela por conta própria</a>. Eles só sabem que “há um dedo neste ponto”. O jogador do computador que os testa já usava a mesma porta. Então um controle virou <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/524\">dois dedos virtuais</a>: cada direcional move um, e um botão o abaixa. Nenhum minigame foi mudado por isso."
+ },
+ "0d8d0f72e6b9": {
+  "en": "Games out of 40",
+  "t": "Jogos de 40"
+ },
+ "12ea01dc9d80": {
+  "en": "This is the promise, so test exactly that. Here, <a href=\"https://playwright.dev/\">Playwright</a> picks the same seat in four ways, with a pretend controller for the last one:",
+  "t": "Essa é a promessa, então teste exatamente isso. Aqui, o <a href=\"https://playwright.dev/\">Playwright</a> escolhe o mesmo assento de quatro jeitos, com um controle de mentira no último:"
+ },
+ "14272ce96272": {
+  "en": "A map of 48 seats in 6 rows. Seat B3 is green, and an orange ring, the cursor, is on the seat below and to the right of it. Under the map it says “Seat B3”",
+  "t": "Um mapa de 48 assentos em 6 fileiras. O assento B3 está verde, e um anel laranja, o cursor, está no assento abaixo e à direita dele. Embaixo do mapa está escrito “Seat B3”"
+ },
+ "16864d0ff395": {
+  "en": "Step 1: The page",
+  "t": "Passo 1: a página"
+ },
+ "1836b2f83641": {
+  "en": "<strong>It doesn’t make everything pleasant.</strong> Forty seats with arrow keys are fine. Four thousand are not, and there you want a search box or a list.",
+  "t": "<strong>Não torna tudo agradável.</strong> Quarenta assentos com as setas, tudo bem. Quatro mil, não, e aí você quer uma caixa de busca ou uma lista."
+ },
+ "207737d284d0": {
+  "en": "This article shows how to avoid the second version. The trick is that the map never learns what a keyboard is.",
+  "t": "Este artigo mostra como evitar a segunda versão. O truque é que o mapa nunca fica sabendo o que é um teclado."
+ },
+ "2347475963e6": {
+  "en": "Fine with a faster cursor",
+  "t": "Bem com um cursor mais rápido"
+ },
+ "2bccb0584dc4": {
+  "en": "The next feature will want to go around it. Somebody adds a double click directly to the map, and the keyboard is left out again. One rule prevents it:",
+  "t": "O próximo recurso vai querer dar a volta por ela. Alguém adiciona um clique duplo direto no mapa, e o teclado fica de fora de novo. Uma regra evita isso:"
+ },
+ "2db2d617b053": {
+  "en": "Supporting another device sounds like building the app again. It’s much less if the app never knew about devices in the first place. Before you add the keyboard, ask your agent where the presses come in, and make that one place.",
+  "t": "Suportar outro dispositivo soa como construir o app de novo. É muito menos se o app nunca soube de dispositivos. Antes de adicionar o teclado, pergunte ao seu agente por onde as pressões entram e faça disso um lugar só."
+ },
+ "372e3cf970e3": {
+  "en": "What went wrong in the game",
+  "t": "O que deu errado no jogo"
+ },
+ "3d72995a8830": {
+  "en": "When Your App Only Understands a Finger: Adding a Keyboard Without a Rewrite · Blog",
+  "t": "Quando o seu app só entende um dedo: adicionar um teclado sem reescrever · Blog"
+ },
+ "4a06dfe51229": {
+  "en": "Then the agent measured how well that works, with a test player that has to steer a cursor to where a finger would simply land:",
+  "t": "Depois o agente mediu como isso funciona, com um jogador de teste que precisa conduzir um cursor até onde um dedo simplesmente pousaria:"
+ },
+ "4e0094f9a285": {
+  "en": "<strong>The first idea for the mouse was wrong.</strong> A mouse is one finger, and some games need two. First, the computer got one half of the screen and the player got the other. Then came a game with two targets side by side in the middle. Now the computer plays whichever finger is farther away from the mouse.",
+  "t": "<strong>A primeira ideia para o mouse estava errada.</strong> Um mouse é um dedo, e alguns jogos precisam de dois. Primeiro, o computador ficou com metade da tela e o jogador com a outra. Depois veio um jogo com dois alvos lado a lado no meio. Agora o computador cuida do dedo que estiver mais longe do mouse."
+ },
+ "5062d438739a": {
+  "en": "<strong>Option B: Build a separate version.</strong> A plain list of seats, for example. For some people that is the better tool, and it’s worth having. It doesn’t help somebody who wants to see where the seat is.",
+  "t": "<strong>Opção B: construir uma versão separada.</strong> Uma lista simples de assentos, por exemplo. Para algumas pessoas essa é a ferramenta melhor, e vale a pena ter. Não ajuda quem quer ver onde o assento fica."
+ },
+ "5b8b8b57074e": {
+  "en": "Step 3: Test that all of them end up at the same seat",
+  "t": "Passo 3: teste que todos acabam no mesmo assento"
+ },
+ "5e0843801a5d": {
+  "en": "<strong>A game had looked through the keyhole.</strong> Two of the minigames <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/1052\">only listened to finger number 0</a>. A real finger usually has that number, and the controller’s didn’t, so those two couldn’t be won. A new test now plays every game with another number.",
+  "t": "<strong>Um jogo tinha espiado pelo buraco da fechadura.</strong> Dois dos minigames <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/1052\">só ouviam o dedo número 0</a>. Um dedo de verdade geralmente tem esse número, e o do controle não tinha, então esses dois não podiam ser ganhos. Um teste novo agora joga todos os jogos com outro número."
+ },
+ "69eff9dd0ca4": {
+  "en": "My open source game, <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a>, was made for fingers. It had 40 small games when I asked for controllers and keyboards too. That sounds like 40 pieces of work.",
+  "t": "Meu jogo de código aberto, <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a>, foi feito para dedos. Tinha 40 joguinhos quando pedi também controles e teclados. Parecem 40 trabalhos."
+ },
+ "6d381d59536c": {
+  "en": "The browser helps with part 2. A <code>pointerdown</code> event comes from a mouse, a finger or a pen, so one line covers all three.",
+  "t": "O navegador ajuda com a parte 2. Um evento <code>pointerdown</code> vem de um mouse, de um dedo ou de uma caneta, então uma linha cobre os três."
+ },
+ "7123a15dceb6": {
+  "en": "Step 4: Protect the door",
+  "t": "Passo 4: proteja a porta"
+ },
+ "75a0531e63cf": {
+  "en": "If a part of your website only works for some of your customers, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you open it for the others.",
+  "t": "Se uma parte do seu site só funciona para alguns dos seus clientes, a <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> pode ajudar a abri-la para os outros."
+ },
+ "848a8d6a6f19": {
+  "en": "<strong>Ask somebody who uses it.</strong> The tests press keys. They don’t know what it’s like to depend on them.",
+  "t": "<strong>Pergunte a quem usa.</strong> Os testes apertam teclas. Não sabem como é depender delas."
+ },
+ "8bd901ee85c0": {
+  "en": "A module needs a small web server, so run <code>python -m http.server</code> in the folder, and open the address that it shows.",
+  "t": "Um módulo precisa de um pequeno servidor web, então rode <code>python -m http.server</code> na pasta e abra o endereço que ele mostrar."
+ },
+ "9a3f6f58151d": {
+  "en": "One door for every press, and 40 games that never noticed.",
+  "t": "Uma porta para cada pressão, e 40 jogos que nem perceberam."
+ },
+ "a0e80995d06d": {
+  "en": "<code>tabindex=\"0\"</code> lets people reach the map with the Tab key. The line under it is read aloud by screen readers whenever it changes.",
+  "t": "<code>tabindex=\"0\"</code> deixa as pessoas chegarem ao mapa com a tecla Tab. A linha embaixo dele é lida em voz alta pelos leitores de tela sempre que muda."
+ },
+ "a15490a74fe9": {
+  "en": "Step 2: The door, and three translators",
+  "t": "Passo 2: a porta e três tradutores"
+ },
+ "a6913ceba822": {
+  "en": "You ask what it would take. The map’s code is full of mouse positions, so the first answer is a second version of the map, for the keyboard. From then on, every change has to be made twice.",
+  "t": "Você pergunta o que seria preciso. O código do mapa está cheio de posições do mouse, então a primeira resposta é uma segunda versão do mapa, para o teclado. A partir daí, cada mudança tem de ser feita duas vezes."
+ },
+ "b052babc722c": {
+  "en": "Fine right away",
+  "t": "Bem logo de cara"
+ },
+ "b3ad9b552260": {
+  "en": "<strong>Option C: One door.</strong> The app has a single function for “somebody pressed here”. Each device gets a small translator that calls it.",
+  "t": "<strong>Opção C: uma porta.</strong> O app tem uma única função para “alguém apertou aqui”. Cada dispositivo ganha um pequeno tradutor que a chama."
+ },
+ "c72840fb33e6": {
+  "en": "<strong>Option A: Handle each device where it’s needed.</strong> The map has code for the mouse, and next to it code for the keyboard, and later code for touch. They slowly begin to behave differently.",
+  "t": "<strong>Opção A: tratar cada dispositivo onde for preciso.</strong> O mapa tem código para o mouse, ao lado código para o teclado e, mais tarde, código para o toque. Aos poucos eles começam a se comportar de jeitos diferentes."
+ },
+ "cba5f0da7cc4": {
+  "en": "Save this as <code>seats.js</code> next to it:",
+  "t": "Salve isto como <code>seats.js</code> ao lado dela:"
+ },
+ "cbb7c082940d": {
+  "en": "One door doesn’t make you perfect. Two things are worth knowing:",
+  "t": "Uma porta não torna você perfeito. Vale saber duas coisas:"
+ },
+ "d0a982f6fa7c": {
+  "en": "When Your App Only Understands a Finger: Adding a Keyboard Without a Rewrite",
+  "t": "Quando o seu app só entende um dedo: adicionar um teclado sem reescrever"
+ },
+ "d36dcf516a3f": {
+  "en": "The six have targets that pop up anywhere. A finger is there at once, and a cursor has to travel. So one door gave me most of the work for free, and a short, honest list of the rest.",
+  "t": "Os seis têm alvos que surgem em qualquer lugar. Um dedo chega na hora, e um cursor precisa viajar. Então uma porta me deu a maior parte do trabalho de graça, e uma lista curta e honesta do resto."
+ },
+ "d3b313b26851": {
+  "en": "Look at part 1. <code>press</code> gets a point and finds the seat. It doesn’t know who called.",
+  "t": "Olhe a parte 1. <code>press</code> recebe um ponto e acha o assento. Não sabe quem chamou."
+ },
+ "d5aad14491b6": {
+  "en": "Parts 3 and 4 share a cursor. The arrow keys move it by one seat, and the stick moves it smoothly. Both end in the same <code>press</code>:",
+  "t": "As partes 3 e 4 compartilham um cursor. As setas o movem um assento por vez, e o direcional o move suavemente. As duas terminam no mesmo <code>press</code>:"
+ },
+ "eb4d982bbcad": {
+  "en": "Need their own idea for a controller",
+  "t": "Precisam de uma ideia própria para o controle"
+ },
+ "edd51aa51984": {
+  "en": "The keyboard’s part is short: press Tab, then right, right, down and space. Ask your agent for the other three.",
+  "t": "A parte do teclado é curta: aperte Tab, depois direita, direita, para baixo e espaço. Peça as outras três ao seu agente."
+ },
+ "f29e65c4c4b8": {
+  "en": "<strong>It doesn’t replace the browser’s own buttons.</strong> A normal button already works with every device. Use this only for things that you draw yourself, such as maps, boards and charts.",
+  "t": "<strong>Não substitui os botões do próprio navegador.</strong> Um botão normal já funciona com qualquer dispositivo. Use isto só para o que você mesmo desenha, como mapas, tabuleiros e gráficos."
+ },
+ "fc200737ce88": {
+  "en": "Your theater sells tickets on a website, and people pick their seat on a map. It works with a mouse, and it works on a phone. Then somebody writes that they can’t use a mouse, and that the map ignores their keyboard.",
+  "t": "O seu teatro vende ingressos em um site, e as pessoas escolhem o assento em um mapa. Funciona com mouse e funciona no celular. Então alguém escreve que não consegue usar um mouse e que o mapa ignora o teclado."
+ }
+}

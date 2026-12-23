@@ -1,0 +1,142 @@
+{
+ "042559481547": {
+  "en": "There is probably more than one place in your code that saves something:",
+  "t": "Il y a probablement plus d’un endroit de votre code qui enregistre quelque chose :"
+ },
+ "17b2d695ffca": {
+  "en": "The old orders weren’t deleted by a bug. The program did what most programs do. It emptied the file, and then began to write the new content. For a short moment on every save, the only copy of your orders is half a file.",
+  "t": "Les anciennes commandes n’ont pas été supprimées par un bug. Le programme a fait ce que font la plupart des programmes. Il a vidé le fichier, puis commencé à écrire le nouveau contenu. Pendant un court instant à chaque enregistrement, l’unique copie de vos commandes est un demi-fichier."
+ },
+ "18401ddbd341": {
+  "en": "Step 2: A program that saves all the time",
+  "t": "Étape 2 : un programme qui enregistre sans arrêt"
+ },
+ "1c0b3d3a09de": {
+  "en": "<strong>Two programs at once need more.</strong> If two of them write the same file, use a database.",
+  "t": "<strong>Deux programmes à la fois demandent davantage.</strong> Si deux d’entre eux écrivent le même fichier, utilisez une base de données."
+ },
+ "22b054f25aa8": {
+  "en": "A small shop keeps its open orders in one file. The program saves it after each change, and that has worked for two years. Then somebody trips over the cable at the wrong moment. The program starts again, and the list is empty.",
+  "t": "Une petite boutique garde ses commandes en cours dans un fichier. Le programme l’enregistre après chaque modification, et cela a marché pendant deux ans. Puis quelqu’un trébuche sur le câble au mauvais moment. Le programme redémarre, et la liste est vide."
+ },
+ "239a6945abd7": {
+  "en": "Step 1: Save and read",
+  "t": "Étape 1 : enregistrer et lire"
+ },
+ "2bf8d8851d37": {
+  "en": "The new content goes into <code>orders.json.tmp</code>. If the power goes out now, the real file hasn’t been touched.",
+  "t": "Le nouveau contenu va dans <code>orders.json.tmp</code>. Si le courant est coupé maintenant, le vrai fichier n’a pas été touché."
+ },
+ "37a77ed6bb7e": {
+  "en": "The same review measured how long saving takes. After 10,000 fish, it was 69 milliseconds each time, because every fish was written again. A slow save is also a dangerous one, since there is more time for something to go wrong. The game now keeps the newest 1,000 fish in full, and only daily totals for the older ones.",
+  "t": "La même revue a mesuré la durée d’un enregistrement. Après 10 000 poissons, c’étaient 69 millisecondes à chaque fois, parce que chaque poisson était réécrit. Un enregistrement lent est aussi dangereux, puisqu’il laisse plus de temps à un incident. Le jeu garde maintenant en entier les 1 000 poissons les plus récents, et seulement des totaux quotidiens pour les plus anciens."
+ },
+ "3d8d939bd537": {
+  "en": "When the Power Goes Out While You Save: Writing Files That Survive · Blog",
+  "t": "Quand le courant est coupé pendant l’enregistrement : écrire des fichiers qui survivent · Blog"
+ },
+ "3e0b4433a8ee": {
+  "en": "The old file becomes the backup.",
+  "t": "L’ancien fichier devient la copie."
+ },
+ "421c14fe9861": {
+  "en": "This article shows how to save in a way that always leaves a complete file behind, and how to prove it.",
+  "t": "Cet article montre comment enregistrer de façon à toujours laisser un fichier complet, et comment le prouver."
+ },
+ "422980648950": {
+  "en": "<strong>Option B: Use a database.</strong> SQLite is a single file, needs no server, and has solved this problem. If you store many things and search through them, use it.",
+  "t": "<strong>Option B : utiliser une base de données.</strong> SQLite est un seul fichier, n’a pas besoin de serveur et a résolu ce problème. Si vous enregistrez beaucoup de choses et cherchez parmi elles, utilisez-la."
+ },
+ "53c8c5e66c42": {
+  "en": "The first number looks terrible because this program never stops saving, so it is nearly always hit in the middle of it. Yours saves for a fraction of a second now and then. The chance is much smaller, but what you lose is the same.",
+  "t": "Le premier chiffre paraît terrible parce que ce programme n’arrête jamais d’enregistrer, il est donc presque toujours frappé en plein milieu. Le vôtre enregistre pendant une fraction de seconde de temps en temps. Le risque est bien plus faible, mais ce que vous perdez est identique."
+ },
+ "719f41901fdf": {
+  "en": "<a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/637\">The change</a> did three things: write to a second file first, keep the save from before, and open that one when the newest can’t be read.",
+  "t": "<a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/637\">La modification</a> a fait trois choses : écrire d’abord dans un second fichier, garder la sauvegarde précédente, et ouvrir celle-ci quand la plus récente est illisible."
+ },
+ "76161f247e8d": {
+  "en": "A program was stopped 100 times. This is what was left of its file.",
+  "t": "Un programme a été arrêté 100 fois. Voici ce qu’il restait de son fichier."
+ },
+ "775ee44ac5d2": {
+  "en": "Step 4: Ask your agent about every file",
+  "t": "Étape 4 : interrogez votre agent sur chaque fichier"
+ },
+ "77d544aac899": {
+  "en": "The second question saves work. A cache or a report can be built again, so it doesn’t need any of this.",
+  "t": "La seconde question épargne du travail. Un cache ou un rapport peut être reconstruit, il n’a donc besoin de rien de tout cela."
+ },
+ "8e9f54d00b67": {
+  "en": "My open source game, <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a>, saves everything in one file. An agent reviewed the whole project, and <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/636\">the first point on its list of fixes</a> was this one. Phones close apps whenever they like, and a damaged file meant a new game.",
+  "t": "Mon jeu open source, <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a>, enregistre tout dans un fichier. Un agent a passé en revue tout le projet, et <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/636\">le premier point de sa liste de corrections</a> était celui-ci. Les téléphones ferment les applications quand ils veulent, et un fichier endommagé voulait dire une nouvelle partie."
+ },
+ "95f6e2cc5d37": {
+  "en": "Save this as <code>safe.py</code>:",
+  "t": "Enregistrez ceci sous <code>safe.py</code> :"
+ },
+ "961e0f01b17f": {
+  "en": "<strong>It isn’t a backup.</strong> Both files are on the same disk. When that dies, they’re both gone.",
+  "t": "<strong>Ce n’est pas une vraie sauvegarde.</strong> Les deux fichiers sont sur le même disque. Quand celui-ci meurt, les deux disparaissent."
+ },
+ "a9b0f076f2b8": {
+  "en": "Between steps 3 and 4, there is no file with the real name for a tiny moment. That is why <code>read_safely</code> also looks for the backup when the file is missing, and not only when it’s damaged.",
+  "t": "Entre les étapes 3 et 4, il n’y a pendant un minuscule instant aucun fichier portant le vrai nom. C’est pourquoi <code>read_safely</code> cherche aussi la copie quand le fichier manque, et pas seulement quand il est endommagé."
+ },
+ "a9ec68f6a308": {
+  "en": "A damaged file is kept under another name. You may want to look at it, or get something out of it.",
+  "t": "Un fichier endommagé est gardé sous un autre nom. Vous voudrez peut-être le regarder, ou en tirer quelque chose."
+ },
+ "aaef46239625": {
+  "en": "Losing a file this way is rare, and it happens to somebody who did nothing wrong. Twenty lines prevent it. Look for the one file in your project that nobody could create again, and start there.",
+  "t": "Perdre un fichier de cette façon est rare, et cela arrive à quelqu’un qui n’a rien fait de mal. Vingt lignes l’évitent. Cherchez dans votre projet le fichier que personne ne pourrait recréer, et commencez par là."
+ },
+ "ad2eeadce267": {
+  "en": "<strong>The backup is one save old.</strong> You can lose the last change, but not the last two years.",
+  "t": "<strong>La copie a un enregistrement de retard.</strong> Vous pouvez perdre la dernière modification, mais pas les deux dernières années."
+ },
+ "adca0ff4905f": {
+  "en": "The new file gets the real name. <a href=\"https://docs.python.org/3/library/os.html#os.replace\">Renaming happens in one piece</a>, so there is never half a file with that name.",
+  "t": "Le nouveau fichier reçoit le vrai nom. <a href=\"https://docs.python.org/3/library/os.html#os.replace\">Le renommage se fait d’un seul bloc</a>, il n’y a donc jamais de demi-fichier portant ce nom."
+ },
+ "ae6a931822f5": {
+  "en": "<strong>Option A: Open the file and write.</strong> It’s what every tutorial shows, and what an AI agent usually writes unless you ask for more. It works until the wrong moment.",
+  "t": "<strong>Option A : ouvrir le fichier et écrire.</strong> C’est ce que montrent tous les tutoriels, et ce qu’écrit en général un agent IA si vous n’en demandez pas plus. Cela marche jusqu’au mauvais moment."
+ },
+ "b03343a1737d": {
+  "en": "<code>fsync</code> waits until it is really on the disk. Without it, the computer may say “done” while the content is still in memory.",
+  "t": "<code>fsync</code> attend que ce soit vraiment sur le disque. Sans lui, l’ordinateur peut dire « terminé » alors que le contenu est encore en mémoire."
+ },
+ "b6aff5507cc8": {
+  "en": "The order of the steps is everything:",
+  "t": "L’ordre des étapes est tout :"
+ },
+ "b929ade0ac21": {
+  "en": "If your business depends on a file like that, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you keep it whole.",
+  "t": "Si votre activité dépend d’un tel fichier, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> peut vous aider à le garder entier."
+ },
+ "cd98374b3f13": {
+  "en": "<strong>Stopping a program isn’t the same as a power cut.</strong> This test covers the first. For the second, <code>fsync</code> is the important line, and nobody has cut the power here to check it.",
+  "t": "<strong>Arrêter un programme n’est pas la même chose qu’une coupure de courant.</strong> Ce test couvre le premier cas. Pour le second, <code>fsync</code> est la ligne importante, et personne n’a coupé le courant ici pour le vérifier."
+ },
+ "d195dfb6bf16": {
+  "en": "This one starts the writer, stops it at a random moment without a warning, and looks at what’s left. Save it as <code>pull_the_plug.py</code>:",
+  "t": "Celui-ci lance l’auteur, l’arrête à un moment aléatoire sans prévenir, et regarde ce qui reste. Enregistrez-le sous <code>pull_the_plug.py</code> :"
+ },
+ "e1250e864a7a": {
+  "en": "Step 3: Pull the plug",
+  "t": "Étape 3 : débranchez la prise"
+ },
+ "e3d50135c617": {
+  "en": "<strong>It doesn’t help against wrong content.</strong> If your program saves an empty list on purpose, the empty list is saved very safely. After the next save, the backup is empty too.",
+  "t": "<strong>Cela n’aide pas contre un mauvais contenu.</strong> Si votre programme enregistre exprès une liste vide, la liste vide est enregistrée très soigneusement. Après l’enregistrement suivant, la copie est vide aussi."
+ },
+ "e42d881ac1be": {
+  "en": "<strong>Option C: Write a new file, then swap the names.</strong> For one file with settings, a saved game or a short list, that is enough. It’s about twenty lines.",
+  "t": "<strong>Option C : écrire un nouveau fichier, puis échanger les noms.</strong> Pour un fichier de réglages, une sauvegarde de jeu ou une courte liste, cela suffit. C’est une vingtaine de lignes."
+ },
+ "f229e2815a54": {
+  "en": "Now we want proof. This program does nothing but save. Its first argument says how. Save it as <code>writer.py</code>:",
+  "t": "Il nous faut maintenant une preuve. Ce programme ne fait qu’enregistrer. Son premier argument dit comment. Enregistrez-le sous <code>writer.py</code> :"
+ }
+}

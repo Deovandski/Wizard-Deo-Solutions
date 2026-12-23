@@ -1,0 +1,126 @@
+{
+ "00578699199d": {
+  "en": "<strong>For plain CSS animations.</strong> The browser runs those by itself, and <a href=\"../let-the-device-do-the-animation/\">often without your code</a>.",
+  "t": "<strong>Untuk animasi CSS biasa.</strong> Penyemak imbas menjalankannya sendiri, dan <a href=\"../let-the-device-do-the-animation/\">selalunya tanpa kod anda</a>."
+ },
+ "0fa6006f66f5": {
+  "en": "In my open source game, <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a>, the notes of a rhythm minigame sometimes jumped ahead. The biggest freezes could be removed at the source. For any that were left, I asked: “maybe we should cap it to the frame rate? And choose either 30, 60 or 120 based on the phone resources?”",
+  "t": "Dalam permainan sumber terbuka saya, <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a>, not bagi satu permainan mini rentak kadangkala melompat ke hadapan. Sekatan yang paling besar boleh dibuang di puncanya. Bagi yang masih tinggal, saya bertanya: “mungkin kita patut hadkan ikut kadar bingkai? Dan pilih sama ada 30, 60 atau 120 berdasarkan sumber telefon?”"
+ },
+ "11175fed3206": {
+  "en": "If you have ten animations, don’t add this to ten files. Find the one place that all of them get their time from. If there is no such place, that is the change to ask for first:",
+  "t": "Jika anda ada sepuluh animasi, jangan tambah ini pada sepuluh fail. Cari satu tempat yang menjadi sumber masa bagi semuanya. Jika tiada tempat seperti itu, itulah perubahan yang perlu diminta dahulu:"
+ },
+ "114382f0652c": {
+  "en": "The first line is the usual case. The computer was gone for 80 milliseconds, and the boxes moved as if it had been 33.",
+  "t": "Baris pertama ialah kes yang biasa. Komputer itu hilang selama 80 milisaat, dan kotak bergerak seolah-olah hanya 33."
+ },
+ "193c47b879ad": {
+  "en": "<strong>Option A: Move a fixed step per picture.</strong> Nothing ever jumps. On a screen that draws 120 pictures a second, though, everything moves twice as fast as on one with 60.",
+  "t": "<strong>Pilihan A: Gerakkan satu langkah tetap bagi setiap gambar.</strong> Tiada apa yang melompat. Namun, pada skrin yang melukis 120 gambar sesaat, semuanya bergerak dua kali lebih pantas daripada pada skrin 60."
+ },
+ "29165c74d1a9": {
+  "en": "Save this as <code>try.mjs</code> and run <code>node try.mjs</code>:",
+  "t": "Simpan ini sebagai <code>try.mjs</code> dan jalankan <code>node try.mjs</code>:"
+ },
+ "35df51654912": {
+  "en": "<strong>Option C: Move by the time that has passed, up to a limit.</strong> Normal pictures are untouched. A freeze moves things a little, not all the way.",
+  "t": "<strong>Pilihan C: Gerakkan mengikut masa yang berlalu, sehingga satu had.</strong> Gambar biasa tidak disentuh. Apabila tersekat, benda bergerak sedikit, bukan sejauh sepenuhnya."
+ },
+ "3a85d7e2679f": {
+  "en": "Save this as <code>clock.js</code>:",
+  "t": "Simpan ini sebagai <code>clock.js</code>:"
+ },
+ "43978340663f": {
+  "en": "The hard part of option C is the limit. If you choose 33 milliseconds, a cheap phone that always needs 50 will run in slow motion forever.",
+  "t": "Bahagian sukar pilihan C ialah hadnya. Jika anda memilih 33 milisaat, telefon murah yang sentiasa memerlukan 50 akan berjalan dalam gerak perlahan selama-lamanya."
+ },
+ "43eabfd05c06": {
+  "en": "If your app behaves on your desk and nowhere else, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you find out what it does out there.",
+  "t": "Jika apl anda berkelakuan baik di meja anda dan tidak di tempat lain, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> boleh membantu anda mengetahui apa yang dibuatnya di luar sana."
+ },
+ "4a4f8b0f5b86": {
+  "en": "“It jumped” is hard to believe when it never happens on your computer. Your computer is probably fast, and it wasn’t doing anything else. Build for the moment when it is busy, and decide what should wait and what shouldn’t.",
+  "t": "“Ia melompat” sukar dipercayai apabila ia tidak pernah berlaku pada komputer anda. Komputer anda mungkin pantas, dan ia tidak membuat apa-apa lagi. Bina untuk saat ketika ia sibuk, dan putuskan apa yang patut menunggu dan apa yang tidak."
+ },
+ "5c78cf785aef": {
+  "en": "The third line is the important one. A phone that always draws 30 pictures a second gets a higher limit by itself, so its normal pictures pass untouched.",
+  "t": "Baris ketigalah yang penting. Telefon yang sentiasa melukis 30 gambar sesaat mendapat had yang lebih tinggi dengan sendirinya, jadi gambar biasanya lalu tanpa disentuh."
+ },
+ "6a2e9f1bf023": {
+  "en": "Step 4: Put it in one place",
+  "t": "Langkah 4: Letakkannya di satu tempat"
+ },
+ "6ecc0bb1d3fd": {
+  "en": "When not to use it",
+  "t": "Bila tidak patut menggunakannya"
+ },
+ "70d77ce97323": {
+  "en": "When One Slow Moment Makes Everything Jump: Giving Your Animation a Steadier Clock · Blog",
+  "t": "Apabila Satu Detik Perlahan Membuatkan Semuanya Melompat: Memberi Animasi Anda Jam yang Lebih Stabil · Blog"
+ },
+ "728662e8ae94": {
+  "en": "It remembers how long the last 31 pictures took, puts those in order, and takes the one in the middle. That is the <em>median</em>, and it is the reason why this works. With an average, one long freeze would raise the limit for the next one. The one in the middle doesn’t care about a few strange values.",
+  "t": "Ia mengingati berapa lama 31 gambar terakhir, menyusunnya, dan mengambil yang di tengah. Itulah <em>median</em>, dan itulah sebabnya cara ini berjaya. Dengan purata, satu sekatan yang panjang akan menaikkan had untuk yang seterusnya. Yang di tengah tidak kisah tentang beberapa nilai yang pelik."
+ },
+ "80d1b3d57628": {
+  "en": "The agent looked up how others do it. Game engines do have such a limit, but a very high one, because it is there to protect them from a much bigger problem. A freeze of 80 milliseconds goes straight through, and 80 milliseconds is enough to miss a note.",
+  "t": "Ejen mencari tahu bagaimana orang lain melakukannya. Enjin permainan memang ada had seperti itu, tetapi sangat tinggi, kerana ia ada untuk melindungi enjin daripada masalah yang jauh lebih besar. Sekatan 80 milisaat terus lepas, dan 80 milisaat sudah cukup untuk terlepas satu not."
+ },
+ "86b4b47aabf8": {
+  "en": "Thirty lines that turn a jump into a short pause.",
+  "t": "Tiga puluh baris yang mengubah lompatan menjadi jeda pendek."
+ },
+ "8ac758f64b66": {
+  "en": "<strong>Option B: Move by the time that has passed.</strong> This is what most tutorials teach, and the speed is right on every screen. After a freeze, all of the lost time arrives at once.",
+  "t": "<strong>Pilihan B: Gerakkan mengikut masa yang berlalu.</strong> Inilah yang diajar oleh kebanyakan tutorial, dan kelajuannya betul pada setiap skrin. Selepas tersekat, semua masa yang hilang tiba sekali gus."
+ },
+ "8c4a7e3cb539": {
+  "en": "<strong>When several people see the same thing.</strong> Two players in one race need the same time, so a freeze has to be made up somewhere.",
+  "t": "<strong>Apabila beberapa orang melihat perkara yang sama.</strong> Dua pemain dalam satu perlumbaan memerlukan masa yang sama, jadi sekatan perlu ditebus di mana-mana."
+ },
+ "94d588e4b932": {
+  "en": "<a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/450\">The answer</a> was a limit that the device sets for itself: <strong>at most twice the time of a normal picture on this device.</strong> One clock does that for all of the minigames, so none of them had to be changed.",
+  "t": "<a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/450\">Jawapannya</a> ialah had yang ditetapkan oleh peranti untuk dirinya sendiri: <strong>paling banyak dua kali masa satu gambar biasa pada peranti ini.</strong> Satu jam melakukannya untuk semua permainan mini, jadi tiada satu pun perlu diubah."
+ },
+ "9c9d09ffaede": {
+  "en": "It also doesn’t remove the freeze. Look for the reason first. This is for the ones that you can’t prevent, because somebody’s virus scanner has just started.",
+  "t": "Ia juga tidak membuang sekatan itu. Cari puncanya dahulu. Ini untuk yang tidak dapat anda cegah, kerana pengimbas virus seseorang baru sahaja bermula."
+ },
+ "9eb69bdaf818": {
+  "en": "The two fixed numbers are guard rails. The limit is never under 1/30 of a second, so that a fast screen may miss a picture without any effect. It is never over a tenth of a second, however slow the device is.",
+  "t": "Dua nombor tetap itu ialah pagar keselamatan. Hadnya tidak pernah di bawah 1/30 saat, supaya skrin yang pantas boleh terlepas satu gambar tanpa apa-apa kesan. Ia tidak pernah melebihi sepersepuluh saat, walau seperlahan mana pun peranti itu."
+ },
+ "9ed5bb1eac99": {
+  "en": "The computer was busy for a moment. When it came back, the app looked at the clock, saw that time had passed, and moved every box to where it should be by now. The math was correct. The person never had a chance.",
+  "t": "Komputer itu sibuk seketika. Apabila ia kembali, apl melihat jam, mendapati masa sudah berlalu, dan mengalihkan setiap kotak ke tempat ia sepatutnya berada ketika itu. Kiraannya betul. Orang itu tidak pernah ada peluang."
+ },
+ "a03a82a11541": {
+  "en": "<strong>When there’s music.</strong> If things have to match a song, follow the song’s position. The song doesn’t wait, so a steadier clock would slowly drift away from it.",
+  "t": "<strong>Apabila ada muzik.</strong> Jika benda perlu sepadan dengan lagu, ikut kedudukan lagu itu. Lagu tidak menunggu, jadi jam yang lebih stabil akan perlahan-lahan hanyut menjauhinya."
+ },
+ "a9ac8f1b7fd6": {
+  "en": "There are two clocks here, and that is on purpose. If the minute also slowed down during a freeze, a slow computer would give people more time. In the game, a test checks exactly that: a freeze of 250 milliseconds moves the fish by one small step, and the round’s timer by the full 250.",
+  "t": "Ada dua jam di sini, dan itu disengajakan. Jika minit itu juga menjadi perlahan semasa tersekat, komputer yang perlahan akan memberi orang lebih masa. Dalam permainan itu, satu ujian menyemak perkara itu dengan tepat: sekatan 250 milisaat menggerakkan ikan satu langkah kecil, dan pemasa pusingan sebanyak 250 penuh."
+ },
+ "b94305aea89a": {
+  "en": "This article shows how to build a clock that slows down for such a moment, without giving anybody extra time.",
+  "t": "Artikel ini menunjukkan cara membina jam yang menjadi perlahan pada saat begitu, tanpa memberi sesiapa masa tambahan."
+ },
+ "c6d1deae3dc2": {
+  "en": "Step 3: Use it for what moves, and not for what counts",
+  "t": "Langkah 3: Gunakannya untuk apa yang bergerak, dan bukan untuk apa yang dikira"
+ },
+ "d27f5ca147cb": {
+  "en": "Step 1: The clock",
+  "t": "Langkah 1: Jam itu"
+ },
+ "dcd6f9ed0cd9": {
+  "en": "Your warehouse training app shows boxes on a moving belt, and the trainee taps the ones that are damaged. For most people it works well. Then somebody says that a box “teleported” past them, and that they lost a point for it.",
+  "t": "Apl latihan gudang anda memaparkan kotak di atas tali sawat, dan pelatih mengetik kotak yang rosak. Bagi kebanyakan orang ia berfungsi dengan baik. Kemudian seseorang berkata bahawa satu kotak “berteleportasi” melepasinya, dan dia kehilangan satu mata kerananya."
+ },
+ "f75993db4fa9": {
+  "en": "Step 2: See what it does",
+  "t": "Langkah 2: Lihat apa yang dibuatnya"
+ }
+}

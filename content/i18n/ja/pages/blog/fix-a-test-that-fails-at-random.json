@@ -1,0 +1,170 @@
+{
+ "07c31a5ebf37": {
+  "en": "If your builds are red on some days and nobody knows why, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you make them boring again.",
+  "t": "ある日はビルドが赤くなり、その理由を誰も知らないなら、<a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> が、また退屈なビルドに戻すお手伝いをします。"
+ },
+ "1080a3afd888": {
+  "en": "<strong>Order.</strong> Run the tests backwards once. If something fails, two of them are connected.",
+  "t": "<strong>順番。</strong>テストを一度逆順に動かしてみましょう。何かが失敗したら、どれか 2 つがつながっています。"
+ },
+ "178145fc556d": {
+  "en": "With one shared seed, adding a game shifted every later game’s run, and Knot Tying’s then failed. That’s why #925 put Fake Lips last; now order doesn’t matter.",
+  "t": "シードを 1 つ共有していると、ゲームを足すたびに後ろの全部の実行がずれ、それで Knot Tying が失敗していました。だから #925 は Fake Lips を最後に置きました。今は順番を気にしなくて大丈夫です。"
+ },
+ "1b0ee812277e": {
+  "en": "Why a new test can break an old one, and how to stop it.",
+  "t": "新しいテストが古いテストを壊す理由と、止め方。"
+ },
+ "1e7e4a1ec4d5": {
+  "en": "<strong>The app is wrong.</strong> The random order found a case that you didn’t think of. Keep that seed as its own test, so that the case is checked forever.",
+  "t": "<strong>アプリが間違っている。</strong>でたらめな順番が、あなたの考えなかった場合を見つけました。そのシードを独立したテストとして残せば、その場合はずっと確かめられます。"
+ },
+ "25a42b38124a": {
+  "en": "A test suite is only useful if you believe it. Every red build that means nothing teaches your team, and your AI, to ignore the next one. Give each test its own dice, and find out why the last one failed before you press “run again”.",
+  "t": "テストは、信じられて初めて役に立ちます。意味のない赤いビルドは、次を無視することをチームと AI に教えます。テストごとに自分のサイコロを渡し、「もう一度実行」を押す前に、前回なぜ失敗したのかを突き止めましょう。"
+ },
+ "26eae7f6f556": {
+  "en": "Tests with random numbers fail at random, and one shared seed makes it stranger. Give each test its own dice, made from its name. Runnable Python example.",
+  "t": "乱数を使うテストは気まぐれに失敗し、1 つのシードを共有するともっと奇妙になります。テストごとに、名前から作った自分のサイコロを渡しましょう。動く Python の例付き。"
+ },
+ "3b4265ed4a0d": {
+  "en": "The last line is there because it works so well. Some seed is always green.",
+  "t": "最後の行があるのは、あの手がよく効いてしまうからです。どれかのシードは、必ず緑です。"
+ },
+ "3fbec631e30c": {
+  "en": "<strong>One seed is one path.</strong> A repeatable test always takes the same way through your app. If you want to explore, run it at night with many seeds, and print the one that fails.",
+  "t": "<strong>1 つのシードは 1 つの道です。</strong>繰り返せるテストは、いつも同じ道でアプリを通ります。探検したいなら、夜にたくさんのシードで動かし、失敗したものを出力しましょう。"
+ },
+ "4034daee98b8": {
+  "en": "<strong>Option B: Remove everything random from the tests.</strong> That’s a good idea wherever it works. Some tests need surprises, for example when they press buttons in a random order to see what breaks.",
+  "t": "<strong>選択肢 B：テストから偶然を全部なくす。</strong>できる場所では、どこでもよい考えです。でも、何が壊れるかを見るためにボタンをでたらめに押すような、驚きが必要なテストもあります。"
+ },
+ "45a7d99e1fd7": {
+  "en": "My game had one of the second kind. A test starts a fishing trip, waits for a bite, and checks that a minigame starts. It failed once in a while. The bite was random, and <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/872\">some fish are too heavy for the first rod</a>. The line snaps, and no minigame starts. That is how the game should work, so the test was corrected: after a snapped line, it lets another fish bite.",
+  "t": "私のゲームには 2 つ目の種類がありました。釣りの旅を始め、食い付くのを待ち、ミニゲームが始まるかを確かめるテストです。ときどき失敗しました。食い付きはでたらめで、<a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/872\">最初の竿には重すぎる魚もいます</a>。糸が切れ、ミニゲームは始まりません。ゲームとしてはそれが正しいので、直したのはテストです。糸が切れたら、別の魚に食い付かせます。"
+ },
+ "48653abd7032": {
+  "en": "Step 4: Tell your agent",
+  "t": "ステップ 4：エージェントに伝える"
+ },
+ "4da45c4cabea": {
+  "en": "Now add the newsletter test in front, with <code>python shared.py --new</code>:",
+  "t": "では <code>python shared.py --new</code> で、ニュースレターのテストを先頭に足します。"
+ },
+ "53d25ac4b565": {
+  "en": "Step 1: See the problem",
+  "t": "ステップ 1：問題を見る"
+ },
+ "5cbfafba7c6a": {
+  "en": "<strong>The clock.</strong> It fails at midnight, on the 31st, or in another time zone. Give the test a fixed date.",
+  "t": "<strong>時計。</strong>真夜中、31 日、別のタイムゾーンで失敗します。テストには固定の日付を渡しましょう。"
+ },
+ "682c22d21a67": {
+  "en": "You add a small test for the newsletter page. The build turns red, and the test that fails is for the search. You haven’t touched the search. You run it again, and it fails again. You take your newsletter test out, and the search is fine.",
+  "t": "ニュースレターのページに小さなテストを足します。ビルドが赤くなり、失敗したのは検索のテストです。検索には触れていません。もう一度動かしても、また失敗します。ニュースレターのテストを外すと、検索は大丈夫です。"
+ },
+ "693c325af7ce": {
+  "en": "<strong>The test is wrong.</strong> It expects something that isn’t always true.",
+  "t": "<strong>テストが間違っている。</strong>いつも成り立つとは限らないことを期待しています。"
+ },
+ "6b02d400393a": {
+  "en": "<strong>Waiting.</strong> It expects an answer within a second, on a busy machine. Wait for the thing itself, not for a number of seconds.",
+  "t": "<strong>待ち時間。</strong>忙しいマシンで、1 秒以内の返事を期待しています。秒数ではなく、そのもの自体を待ちましょう。"
+ },
+ "736828efc556": {
+  "en": "<strong>Option A: Run it again until it’s green.</strong> Everybody has done it. After a few weeks, nobody looks at a red build anymore, and that is when a real bug gets in.",
+  "t": "<strong>選択肢 A：緑になるまで動かし直す。</strong>誰もがやったことがあります。数週間もすると、赤いビルドを誰も見なくなり、本物のバグはそのとき入り込みます。"
+ },
+ "7ac75be9cf2f": {
+  "en": "A random test that fails has found something. There are two kinds, and they need different fixes:",
+  "t": "でたらめなテストが失敗したなら、何かを見つけたのです。2 種類あり、直し方が違います。"
+ },
+ "7cdb7b2701b2": {
+  "en": "My open source game, <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a>, tests its minigames by poking them at random. All of the minigames shared one set of dice. When a new one was added in the middle of the list, a different one started to fail, a minigame about tying knots that nobody had changed. The first workaround was to put the new one last. Then <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/926\">the cause was fixed</a>:",
+  "t": "私のオープンソースのゲーム <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a> は、ミニゲームをでたらめにつついてテストします。すべてのミニゲームが 1 組のサイコロを共有していました。リストの真ん中に新しいものが入ると、別のものが失敗し始めました。誰も変えていない、結び目を作るミニゲームです。最初の回避策は、新しいものを最後に置くことでした。それから<a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/926\">原因が直されました</a>。"
+ },
+ "8214e4b9ccd3": {
+  "en": "<strong>It isn’t for secrets.</strong> Passwords and login codes need real randomness. Never use a seed there.",
+  "t": "<strong>秘密のためのものではありません。</strong>パスワードやログインコードには、本物の乱数が必要です。そこでシードを使ってはいけません。"
+ },
+ "833096d8957b": {
+  "en": "Random numbers are one reason. These look the same from the outside:",
+  "t": "乱数は理由の 1 つです。次のものも、外からは同じに見えます。"
+ },
+ "921da172d8d1": {
+  "en": "<strong>Leftovers.</strong> One test leaves a file or a customer behind, and the next one stumbles over it. One of my tests read the real saved game of the computer that it ran on.",
+  "t": "<strong>残り物。</strong>あるテストがファイルや顧客を残し、次のテストがそれにつまずきます。私のテストの 1 つは、動いているパソコンの本物のセーブデータを読んでいました。"
+ },
+ "964d6e8ca787": {
+  "en": "<code>zlib.crc32</code> turns a name into a number, and it’s the same number on every computer. Don’t use Python’s own <code>hash()</code> for this. For text, it gives a different number each time that Python starts.",
+  "t": "<code>zlib.crc32</code> は名前を数字に変え、どのパソコンでも同じ数字になります。Python 自身の <code>hash()</code> は使わないでください。文字列では、Python を起動するたびに違う数字になります。"
+ },
+ "9b930d5cfabc": {
+  "en": "Other reasons for a test that fails sometimes",
+  "t": "テストがときどき失敗する、ほかの理由"
+ },
+ "a2e85737cfe8": {
+  "en": "It would have been easy to write “run it three times, one pass is enough”. That hides the first kind as well. The better fix says <em>why</em> a second try is fair.",
+  "t": "「3 回動かして 1 回通ればよし」と書くのは簡単だったでしょう。それでは 1 つ目の種類も隠れます。よい直し方は、なぜ 2 回目が公平なのか、その<em>理由</em>を言います。"
+ },
+ "a38e297f776d": {
+  "en": "Step 2: One set of dice for each test",
+  "t": "ステップ 2：テストごとに 1 組のサイコロ"
+ },
+ "b05a2a183516": {
+  "en": "A computer doesn’t really throw dice. It works through a long list of numbers that looks random. The <em>seed</em> decides where it starts, so the same seed always gives the same list. That sounds like the solution, and many people stop there.",
+  "t": "コンピューターは本当にサイコロを振るわけではありません。でたらめに見える長い数字のリストを進んでいるだけです。<em>シード</em>が始まりの場所を決めるので、同じシードからはいつも同じリストが出ます。それで解決に聞こえ、多くの人はそこで止まります。"
+ },
+ "b2e8fee0c542": {
+  "en": "When a Test Fails for No Reason: Giving Every Test Its Own Dice · Blog",
+  "t": "理由もなくテストが失敗するとき：テストごとに自分のサイコロを · ブログ"
+ },
+ "b3743e46671c": {
+  "en": "The three old tests have the same results in both runs. You can add tests, sort them, or run only one of them, and nothing else moves.",
+  "t": "古い 3 つのテストは、どちらの実行でも同じ結果です。テストを足しても、並べ替えても、1 つだけ動かしても、ほかは何も動きません。"
+ },
+ "b7f840fa405f": {
+  "en": "<strong>Option C: Keep the dice, and make them repeatable, one set for each test.</strong> The same test always gets the same numbers, whoever runs before it.",
+  "t": "<strong>選択肢 C：サイコロは残し、テストごとに 1 組、繰り返せるようにする。</strong>前に誰が動いても、同じテストはいつも同じ数字を受け取ります。"
+ },
+ "b87c0c115422": {
+  "en": "Without the new test, and with it:",
+  "t": "新しいテストなしと、ありです。"
+ },
+ "b9be7bb919c5": {
+  "en": "The test is repeatable, and it still depends on its neighbors.",
+  "t": "テストは繰り返せるのに、やはり隣に左右されています。"
+ },
+ "bc324262297d": {
+  "en": "An AI agent will gladly “fix” the search for you now. There is nothing wrong with it.",
+  "t": "AI エージェントは、喜んで検索を「直して」くれるでしょう。検索には何の問題もありません。"
+ },
+ "c1c4c59e07d7": {
+  "en": "This article explains how that can happen, and how to give each test its own luck, so that a red build means something again.",
+  "t": "この記事では、なぜそんなことが起きるのか、そしてテストごとに自分の運を持たせ、赤いビルドに再び意味を持たせる方法を説明します。"
+ },
+ "da056a2a44ce": {
+  "en": "When a Test Fails for No Reason: Giving Every Test Its Own Dice",
+  "t": "理由もなくテストが失敗するとき：テストごとに自分のサイコロを"
+ },
+ "da8dd84f16c5": {
+  "en": "Step 3: When a test fails now, believe it",
+  "t": "ステップ 3：これからテストが失敗したら、信じる"
+ },
+ "dbc15e737803": {
+  "en": "Make the seed from the test’s own name. Only two things change:",
+  "t": "シードをテスト自身の名前から作ります。変わるのは 2 か所だけです。"
+ },
+ "f4a1b174280d": {
+  "en": "The newsletter took the first 20 numbers. The calendar got the ones that used to belong to the invoice, and so on down the line. The search is now looking at numbers that no test had seen before, and it fails.",
+  "t": "ニュースレターが最初の 20 個を取りました。カレンダーは、請求書のものだった数字を受け取り、後ろも順にそうなります。検索は、どのテストも見たことのない数字を見ることになり、失敗します。"
+ },
+ "f90c28c120b7": {
+  "en": "Save this as <code>shared.py</code>. Each “test” here is a stand-in: it takes 20 random numbers, and it needs enough good ones.",
+  "t": "これを <code>shared.py</code> として保存します。ここでの「テスト」はどれも代役で、乱数を 20 個取り、そのうち十分な数がよい数字でなければなりません。"
+ },
+ "fc15aa781048": {
+  "en": "Run <code>python shared.py</code> as often as you like. It always prints this:",
+  "t": "<code>python shared.py</code> を好きなだけ実行してください。いつもこう出ます。"
+ }
+}

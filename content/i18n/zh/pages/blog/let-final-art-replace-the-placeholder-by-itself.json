@@ -1,0 +1,142 @@
+{
+ "01a0c4502d36": {
+  "en": "<strong>Not everything is one to one.</strong> If the designer wants two pictures where you planned one, that is a conversation and a change in the code.",
+  "t": "<strong>并不是样样都一一对应。</strong>如果你计划了一张，设计师想要两张，那就需要一次沟通，再改代码。"
+ },
+ "058c513037e5": {
+  "en": "Step 1: Two folders",
+  "t": "第 1 步：两个文件夹"
+ },
+ "0aa012917ce1": {
+  "en": "<strong>Option B: Replace them in the code when they come.</strong> Each delivery is a task for a developer, and nobody knows what’s still missing.",
+  "t": "<strong>方案 B：图片来了再在代码里换。</strong>每次交付都是开发者的一项任务，谁也不知道还缺什么。"
+ },
+ "0e7c1093c24e": {
+  "en": "They shouldn’t need a developer, and they don’t need to know Git by heart. Write one page with the steps. If they use an AI assistant, write a page for that as well. The important lines are the limits:",
+  "t": "他们不该需要开发者，也不需要把 Git 背得滚瓜烂熟。写一页步骤说明。如果他们用 AI 助手，也为它写一页。重要的是写明界限的那几行："
+ },
+ "1d8801c9392e": {
+  "en": "<strong>Option A: Wait for the pictures.</strong> Nothing has to be replaced. Nothing can be tried either.",
+  "t": "<strong>方案 A：等图片。</strong>没有东西需要替换。也没有东西可以试。"
+ },
+ "1fd50264bd50": {
+  "en": "The third line is there because assistants like to help. A resized drawing looks fine to them and wrong to the person who drew it.",
+  "t": "第三行在那里，是因为助手喜欢帮忙。一张被改了尺寸的画，在它们眼里没问题，在画它的人眼里却不对。"
+ },
+ "3d0258201d78": {
+  "en": "Your new online shop is ready, except for the pictures. The photographer comes next month. Until then, there are gray boxes with “photo here”, and somebody has written <code>placeholder_final2.png</code> in eleven places in the code.",
+  "t": "你的新网店准备好了，只差图片。摄影师下个月才来。在那之前，到处是写着“照片放这里”的灰框，而且有人在代码的十一个地方写了 <code>placeholder_final2.png</code>。"
+ },
+ "472451bde0ba": {
+  "en": "When the photos arrive, they come in three deliveries. They have other names and other sizes. A developer spends two days on replacing them, one by one. A gray box stays on the page for terms and conditions until a customer finds it.",
+  "t": "照片来了，分三批交付，名字不同，尺寸也不同。一位开发者花两天把它们一张张换上去。条款页面上还留着一个灰框，直到有客户发现。"
+ },
+ "4c0570d7de3b": {
+  "en": "This article shows how to prepare for that day, so that a delivered picture appears by itself.",
+  "t": "这篇文章讲怎样为那一天做准备，让交付的图片自己出现。"
+ },
+ "57de489737ad": {
+  "en": "Files that come from people have typing mistakes in their names, and sizes that are almost right. Save this as <code>check_art.py</code>:",
+  "t": "从人那里来的文件，名字会打错，尺寸会差一点点。把这个存为 <code>check_art.py</code>："
+ },
+ "5cf0ddd2265f": {
+  "en": "Two folders with the same names, and nobody has to touch the code.",
+  "t": "两个文件夹，名字相同，谁也不用碰代码。"
+ },
+ "60434602635e": {
+  "en": "<strong>The status shows itself.</strong> As soon as a file arrives, the game’s list of pictures says “Illustrator WIP”. It says “done” only when I have approved it.",
+  "t": "<strong>状态自己会显示。</strong>文件一到，游戏的图片清单就写“Illustrator WIP”。只有我认可之后，才写“done”。"
+ },
+ "60f082dc5532": {
+  "en": "My open source game, <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a>, runs on placeholder art, and an illustrator is going to replace it over time. I didn’t want the two of us to wait for each other, so I asked for a way of working: a folder for the illustrator, a pull request for each delivery, and",
+  "t": "我的开源游戏 <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a> 现在用的是占位美术，会有一位插画师慢慢把它换掉。我不想让我们俩互相等，所以提出了一种工作方式：给插画师一个文件夹，每次交付一个拉取请求，还有"
+ },
+ "65aef558ec20": {
+  "en": "Step 3: Check the delivery",
+  "t": "第 3 步：检查交付"
+ },
+ "786d18a29990": {
+  "en": "From a game standpoint when compiling prefer the Illustrator version if it exists over the placeholder",
+  "t": "从游戏的角度，编译时如果有插画师的版本，就优先用它，而不是占位图"
+ },
+ "8670248952ac": {
+  "en": "The two placeholder lines are your list of what’s still missing. Nobody has to keep it up to date.",
+  "t": "两行 placeholder 就是还缺什么的清单。不需要谁去维护它。"
+ },
+ "872c54ddca7a": {
+  "en": "This is a delivery of three pictures:",
+  "t": "这是一次交付，有三张图片："
+ },
+ "8af1485ae5ea": {
+  "en": "Every place in your app that shows a picture asks this function:",
+  "t": "应用里每个显示图片的地方，都问这个函数："
+ },
+ "8d50560d1dca": {
+  "en": "This only works if there are no exceptions, so let your agent do the boring part:",
+  "t": "只有没有例外时这才管用，所以把枯燥的部分交给你的智能体："
+ },
+ "9cdf0e5f58d3": {
+  "en": "So far, the folder is empty, and the game runs all the same. That’s the point.",
+  "t": "到目前为止，那个文件夹是空的，游戏照样运行。要的就是这个。"
+ },
+ "9d04fafc69de": {
+  "en": "Placeholders aren’t embarrassing. They’re a promise about size and place, and the final art only has to keep it. Agree on the names on the first day, and the last picture can arrive on the evening before the launch without anybody calling a developer.",
+  "t": "占位图并不丢脸。它们是对大小和位置的承诺，正式美术只需要兑现它。第一天就把名字定好，最后一张图可以在上线前一晚才到，谁也不用打电话叫开发者。"
+ },
+ "9edb1977a483": {
+  "en": "<strong>Option C: Two folders with the same names.</strong> The app looks in the final folder first. If the picture isn’t there yet, it takes the placeholder. A delivery is only files.",
+  "t": "<strong>方案 C：两个名字相同的文件夹。</strong>应用先看正式文件夹。图片还没到，就用占位图。一次交付只是一些文件。"
+ },
+ "a0c2060841b6": {
+  "en": "<strong>Same path, same name.</strong> <code>placeholder/characters/sinoi.png</code> becomes <code>illustrations/characters/sinoi.png</code>. There is no list to maintain.",
+  "t": "<strong>同样的路径，同样的名字。</strong><code>placeholder/characters/sinoi.png</code> 变成 <code>illustrations/characters/sinoi.png</code>。没有清单要维护。"
+ },
+ "bf655499ea7f": {
+  "en": "<strong>The original is never touched.</strong> If a size is wrong, the tools report it. They don’t “fix” the art.",
+  "t": "<strong>绝不碰原件。</strong>如果尺寸不对，工具会报告，而不会去“修正”美术。"
+ },
+ "bfaf5ac9595e": {
+  "en": "Step 4: Let designers deliver on their own",
+  "t": "第 4 步：让设计师自己交付"
+ },
+ "c36304e5e920": {
+  "en": "<strong>It checks sizes, and not taste.</strong> Somebody has to look at each picture on the page, at least once.",
+  "t": "<strong>它检查尺寸，不检查品味。</strong>每张图片在页面上，至少要有人看一次。"
+ },
+ "c585865949f3": {
+  "en": "When the Pictures Come Last: Letting Final Art Replace the Placeholder · Blog",
+  "t": "当图片最后才来时：让正式美术自动换掉占位图 · 博客"
+ },
+ "cf3d274be061": {
+  "en": "<strong>PNG only.</strong> For photos in JPEG or WebP, use a library such as Pillow to read the size.",
+  "t": "<strong>只支持 PNG。</strong>JPEG 或 WebP 照片，请用 Pillow 这样的库来读取尺寸。"
+ },
+ "d00829d5b764": {
+  "en": "If your project is waiting for somebody else’s files, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you keep going until they come.",
+  "t": "如果你的项目在等别人的文件，<a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> 可以帮你在它们到来之前继续前进。"
+ },
+ "d330c12f5527": {
+  "en": "The soup is fine, and it’s already in the shop. The header has the wrong shape and would have pushed the page down. “Bread-v2.png” doesn’t replace anything, because nothing has that name. Without the check, the designer would believe that the bread was delivered, and you would believe that it wasn’t.",
+  "t": "汤没问题，已经在店里了。页头图的形状不对，会把页面往下推。“Bread-v2.png”什么也没换掉，因为没有东西叫这个名字。没有这项检查，设计师会以为面包已经交付，而你会以为没有。"
+ },
+ "da193bd88cda": {
+  "en": "<strong>Browsers keep old pictures.</strong> A new version with the same name may not show up at once. Many build tools solve this by adding a code to the file name.",
+  "t": "<strong>浏览器会留着旧图片。</strong>名字相同的新版本，可能不会马上出现。许多构建工具的办法是在文件名里加一段代码。"
+ },
+ "e78de6757963": {
+  "en": "Make the placeholders in the right size from the beginning. They are your order to the designer: this many pictures, with these names, this large. An AI agent can create them with the size written on each.",
+  "t": "从一开始就把占位图做成正确的尺寸。它们就是你给设计师的订单：这么多张图，这些名字，这么大。AI 智能体可以生成它们，并在每张上写明尺寸。"
+ },
+ "f28453c8ae8a": {
+  "en": "<strong>Half a delivery can’t break anything.</strong> An animation is two files, a picture and a description. The new one counts only if both are there.",
+  "t": "<strong>交付一半不会弄坏任何东西。</strong>一个动画是两个文件，一张图和一份描述。两个都在，新的才算数。"
+ },
+ "f4194b3570bb": {
+  "en": "<a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/438\">What came out</a> has a few details that I’d use anywhere:",
+  "t": "<a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/438\">做出来的东西</a>有几个细节，我在哪里都会用："
+ },
+ "f7ccf5c0b71a": {
+  "en": "Save this as <code>art.py</code>:",
+  "t": "把这个存为 <code>art.py</code>："
+ }
+}

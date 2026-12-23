@@ -5,11 +5,10 @@ import { getCollection } from 'astro:content';
 import { getImage } from 'astro:assets';
 import Base from '../../layouts/Base.astro';
 import ContactCard from '../../components/ContactCard.astro';
-import CalloutCard from '../../components/reusable/CalloutCard.astro';
 import Certificate from '../../components/reusable/Certificate.astro';
 import LinkCards from '../../components/reusable/LinkCards.astro';
 import PopupCard from '../../components/reusable/PopupCard.astro';
-import { CARDS, COURSE, LEVELS, LEVEL_IDS, SKILL_CARD, inOrder, minutes } from '../../lib/course';
+import { CARDS, COURSE, LEVELS, LEVEL_IDS, inOrder, minutes } from '../../lib/course';
 import { COMPANY, SITE_NAME, url } from '../../lib/site';
 import cat from '../../assets/home/wizard-cat.webp';
 import '../../styles/blog.css';
@@ -68,7 +67,6 @@ const picture = await getImage({ src: cat, width: 480 });
     <p>The examples are my own messages to AI. They show a practice at work. One person's chats can't prove that it works for everybody, so they never count as research here.</p>
 
     <LinkCards items={[CARDS.artifacts, workWithMe]} wide class="lesson-card" />
-    <CalloutCard {...SKILL_CARD} class="skill-card" />
   </div>
   <PopupCard hash="contact" label={workWithMe.title}><ContactCard /></PopupCard>
 </Base>

@@ -1,0 +1,78 @@
+---
+/**
+ * A card that sends people to the Wizard Deo Solutions website: the wizard cat, what the company does and one button,
+ * inside a gradient border. No script. Made for Deovandski's other sites (his ask, 2026-12-23); this repo has the
+ * original. The design is the Agensi skill card's, from the Contact page of Deovandski/Deovandski (Deovandski#338).
+ *
+ *   <WizardDeoCard />
+ *   <WizardDeoCard href="https://www.wizarddeosolutions.com/#contact" action="Work with me" />
+ *
+ * To use it in another Astro repo, run this in the repo's folder. Run it again to get a newer version, and don't change
+ * the copy: change it here.
+ *
+ *   base=https://raw.githubusercontent.com/Deovandski/Wizard-Deo-Solutions/main/src/components/reusable
+ *   curl -fsSL --create-dirs -o src/components/reusable/WizardDeoCard.astro "$base/WizardDeoCard.astro"
+ *   curl -fsSL --create-dirs -o src/components/reusable/wizard-deo-card/cat.webp "$base/wizard-deo-card/cat.webp"
+ *
+ * Props, all optional:
+ *   title, text  Deovandski's own words, from this site's home page (HEADLINE in src/lib/home.ts: change both)
+ *   action       the button's words; it adds the arrow, which turns around on right-to-left pages
+ *   href         where the button goes: the home page
+ *   class        an extra class, for the margin
+ *
+ * Theme it from outside, all with fallbacks: --wds-from (#35d3ea) and --wds-to (#4d8ff0), the gradient; --wds-surface
+ * (#071a3d, keep it solid), --wds-on (#04202c, the button's words), --wds-text (#fff), --wds-muted (#c3d3e8),
+ * --wds-font (title and button) and --wds-scale (1).
+ */
+import { Image } from 'astro:assets';
+import cat from './wizard-deo-card/cat.webp';
+
+interface Props { title?: string; text?: string; action?: string; href?: string; class?: string }
+const {
+  title = 'Vibeslop fixer!',
+  text = 'From F&O to PHP and React.js, Deo is here to make it happen!',
+  action = 'Visit the website',
+  href = 'https://www.wizarddeosolutions.com/',
+  class: extra,
+} = Astro.props;
+---
+<aside class:list={['wds-card', extra]}>
+  <div class="in">
+    <p class="name" translate="no">Wizard Deo Solutions</p>
+    <p class="title">{title}</p>
+    <p class="text">{text}</p>
+    <a href={href}><span>{action}</span> <span class="arrow" aria-hidden="true" translate="no">→</span></a>
+    <Image class="cat" src={cat} alt="" width={180} densities={[1, 2]} data-no-zoom />
+  </div>
+</aside>
+
+<style>
+  .wds-card {
+    --_s: var(--wds-scale, 1); --_from: var(--wds-from, #35d3ea); --_g: linear-gradient(120deg, var(--_from), var(--wds-to, #4d8ff0)); --_bg: var(--wds-surface, #071a3d);
+    container-type: inline-size; box-sizing: border-box; border: 3px solid transparent; border-radius: 18px; overflow: hidden;
+    background: linear-gradient(var(--_bg), var(--_bg)) padding-box, var(--_g) border-box;
+  }
+  .in { position: relative; padding: 24px; padding-inline-end: 214px; }
+  .in p { max-width: none; }
+  .in .name { margin: 0 0 6px; color: var(--_from); font-size: calc(14px * var(--_s)); font-weight: 700; line-height: 1.4; letter-spacing: .08em; text-transform: uppercase; }
+  .in .title { margin: 0 0 8px; color: var(--wds-text, #fff); font: 700 calc(28px * var(--_s))/1.2 var(--wds-font, inherit); text-wrap: balance; }
+  .in .text { margin: 0 0 18px; color: var(--wds-muted, #c3d3e8); font-size: calc(17px * var(--_s)); line-height: 1.5; }
+  .in a {
+    display: inline-flex; align-items: center; gap: 8px; padding: 12px 22px; border-radius: 999px; background: var(--_g); color: var(--wds-on, #04202c);
+    font: 700 calc(18px * var(--_s))/1.3 var(--wds-font, inherit); text-decoration: none; transition: transform .15s, box-shadow .15s;
+  }
+  .in a:hover { transform: translateY(-2px); box-shadow: 0 6px 18px color-mix(in srgb, var(--_from) 40%, transparent); }
+  .in a:focus-visible { outline: 3px solid var(--wds-text, #fff); outline-offset: 4px; }
+  .in .cat { position: absolute; bottom: -10px; inset-inline-end: 18px; width: 180px; height: auto; max-width: none; margin: 0; border: 0; border-radius: 0; pointer-events: none; }
+  .in:dir(rtl) .arrow { transform: scaleX(-1); }
+  /* Narrow: a smaller cat beside the button, or under it when the button's words are too long for both. */
+  @container (max-width: 480px) {
+    .in { display: flex; flex-wrap: wrap; align-items: flex-end; padding: 20px 20px 0; }
+    .in p { flex: 0 0 100%; }
+    .in .title { font-size: calc(24px * var(--_s)); }
+    .in .text { margin-bottom: 22px; }
+    .in a { margin-bottom: 22px; padding: 12px 18px; font-size: calc(16px * var(--_s)); }
+    .in .cat { position: static; width: 104px; margin-block: -22px -6px; margin-inline: auto -12px; }
+  }
+  @media (prefers-reduced-motion: reduce) { .in a { transition: none; } .in a:hover { transform: none; } }
+</style>

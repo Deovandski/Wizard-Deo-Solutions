@@ -59,6 +59,20 @@ If you can't get rid of that flash or whatever is changing very quickly, put up 
 
 Half of the flash could be removed. The other half belongs to the game engine, so it got the fade. Without the plan B, I would have got a question or half a fix.
 
+**No place.** I wanted a badge on this course that explains my typos:
+
+```deo
+On the same pr, have a "(!)" notification badge that if the user clicks/hovers it expands
+```
+
+I never said where. The AI noticed, and [put it next to the title](https://github.com/Deovandski/Wizard-Deo-Solutions/pull/62) without asking me. I wanted it on the boxes with my messages:
+
+```deo
+Have the (!) on the top right of the boxes themselves, not on the heading.
+```
+
+One question would have saved a second round. So say where, and add: "If I left something out, ask me first."
+
 ## How to do it
 
 1. **Where:** the page, the button, the second paragraph.

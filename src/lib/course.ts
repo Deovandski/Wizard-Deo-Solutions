@@ -9,10 +9,25 @@ export const COURSE = {
   shareCard: { src: 'prompt-engineering-course.jpg', alt: 'Free Prompt Engineering Course. Screaming at AI doesn\'t work. Here is what does.' },
   /** The course's card in the home page's Blog/Courses part. */
   card: 'Free: short lessons, quizzes and a certificate at the end!',
-  /** Behind the (!) next to the title, on the course page and on every lesson that shows one of his messages (a ```deo box). His idea and words, 2026-12-23. */
+  /** Behind the (!) on the corner of every box with one of his messages (```deo in a lesson). His idea, words and place, 2026-12-23. */
   typedNotice: 'Deo\'s brain runs faster than his mouth or his fingers, and the AI has to take that into account too. In the lessons, the boxes with a blue edge are his messages, word for word, typos included.',
   /** The (!) button's name for screen readers. */
   typedNoticeLabel: 'About Deo\'s messages',
+};
+
+/** Cards that a lesson can show before its quiz (`card` at the top of its file) and the course page shows at the end. */
+export const CARDS = {
+  artifacts: { href: 'https://claude.ai/u/deovandski', title: 'Browse my artifacts', text: 'My Claude profile has the three landing pages I chose from for this website, both minigames, and more prototypes to click through.' },
+} as const;
+export const CARD_IDS = Object.keys(CARDS) as [keyof typeof CARDS, ...(keyof typeof CARDS)[]];
+
+/** The course page's last card. The words, and the card itself, are from the Contact page of deovandski.com. */
+export const SKILL_CARD = {
+  kicker: '🧙 For builders',
+  title: 'Want to build a website like this? Buy my skill!',
+  text: 'The playbook behind this site, packaged as a skill for Claude, on the Agensi marketplace.',
+  href: 'https://www.agensi.io/users/deovandski',
+  action: 'Get it on Agensi',
 };
 
 /** The three levels, in order. */

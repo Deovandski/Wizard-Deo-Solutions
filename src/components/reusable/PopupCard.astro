@@ -1,0 +1,52 @@
+---
+/**
+ * A card that pops up over the page when a link to its #name is pressed. The link keeps its own address, so without
+ * JavaScript, or in a new tab, it still goes somewhere useful. ×, Esc and a press outside close it, and the focus goes
+ * back to the link. New here (the Settings dialog on this site is a form; PhotoViewer shows pictures).
+ *
+ *   <a href="/#contact">Work with me</a>
+ *   <PopupCard hash="contact" label="Work with me">…</PopupCard>
+ *
+ *   hash    every link on the page whose address ends in #hash opens it
+ *   label   its name for screen readers
+ *   close   the × button's name ("Close")
+ *   class   an extra class
+ *   (slot)  what's on the card
+ *
+ * Theme it with --popup-surface, --popup-text and --popup-width.
+ */
+interface Props { hash: string; label: string; close?: string; class?: string }
+const { hash, label, close = 'Close', class: extra } = Astro.props;
+---
+<dialog class:list={['popup-card', extra]} data-popup={hash} aria-label={label}>
+  <div class="popup-card__in">
+    <form method="dialog"><button aria-label={close}><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" d="M6 6 18 18M18 6 6 18"/></svg></button></form>
+    <slot />
+  </div>
+</dialog>
+
+<style>
+  .popup-card { box-sizing: border-box; width: min(var(--popup-width, 34rem), calc(100vw - 32px)); max-height: calc(100dvh - 32px); margin: auto; padding: 0; overflow: auto; border: 0; border-radius: 18px; background: var(--popup-surface, #2257a6); color: var(--popup-text, #fff); }
+  .popup-card::backdrop { background: #000b; }
+  .popup-card[open] { animation: popup-card .2s ease-out; }
+  @keyframes popup-card { from { opacity: 0; transform: translateY(16px); } }
+  .popup-card__in { position: relative; container-type: inline-size; padding: 26px 28px 30px; }
+  form { position: absolute; top: 18px; inset-inline-end: 18px; }
+  .popup-card__in :global(:is(h1, h2)) { padding-inline-end: 56px; } /* the title stops before the × */
+  button { display: grid; place-items: center; width: 48px; height: 48px; padding: 0; border: 0; border-radius: 50%; background: var(--popup-text, #fff); color: var(--popup-surface, #2257a6); cursor: pointer; }
+  button:focus-visible { outline: 3px solid currentColor; outline-offset: -7px; }
+  @media (prefers-reduced-motion: reduce) { .popup-card[open] { animation: none; } }
+</style>
+
+<script>
+  for (const card of document.querySelectorAll<HTMLDialogElement>('dialog[data-popup]')) {
+    for (const link of document.querySelectorAll<HTMLAnchorElement>(`a[href$="#${CSS.escape(card.dataset.popup!)}"]`)) {
+      link.addEventListener('click', (e) => {
+        if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return; // a new tab or window
+        e.preventDefault();
+        card.showModal();
+      });
+    }
+    card.addEventListener('click', (e) => { if (e.target === card) card.close(); }); // the dark part around it
+  }
+</script>

@@ -35,7 +35,7 @@ Modeled on the questions in IBM's [AI Attribution Toolkit](https://www.research.
 | [src/assets/games/](src/assets/games) | Screenshots of the minigames. | Taken by the AI. The cat in them is the logo's. |
 | [src/assets/home/](src/assets/home) | The logo and photos on the Squarespace site, supplied by Deovandski. | Logo made smaller and converted from PNG to JPEG. The cat on the home page and in the minigames is cut out of the logo, not redrawn. The photos are unchanged. |
 | [public/icons/](public/icons) | The company logo. | Cropped to a square and converted to app icons. |
-| [public/link-preview.jpg](public/link-preview.jpg) | The cat from the company logo, the site's typefaces, and words from the site's description. | Laid out by the AI in HTML and CSS (`tools/link-preview.html`). |
+| [public/link-preview-vibe-code-fixer.jpg](public/link-preview-vibe-code-fixer.jpg) | The cat from the company logo, the site's typefaces, words from the site's description, and Deovandski's idea: the circuit map and "vibe code fixer". | Laid out by the AI in HTML and CSS, with the map, the bugs and the spell drawn in code (`tools/link-preview.html`). |
 | [content/i18n](content/i18n) | The website's English. | **Translated by the AI**, segment by segment. Name spellings in each `glossary.json` follow the author's rule (by sound, never translated) and match HusbandOutWorld's. |
 | [.github/](.github) | The workflows of Deovandski's other repositories. | Written by the AI. |
 | [README.md](README.md), [CLAUDE.md](CLAUDE.md), [docs/](docs), [PRIVACY.md](PRIVACY.md), [SECURITY.md](SECURITY.md), this page | Patterns from Deovandski's other repositories. | Written by the AI, from [Deovandski-repo-template](https://github.com/Deovandski/Deovandski-repo-template). |

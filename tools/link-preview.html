@@ -1,31 +1,98 @@
 <!doctype html>
-<!-- The picture shown when a link to the site is shared: public/link-preview.jpg, 1200 x 630 (LINK_PREVIEW in src/lib/site.ts).
-     To change it, edit this page, then save it as a picture with Chrome, from the repo folder after npm ci:
-       chrome --headless --hide-scrollbars --allow-file-access-from-files --window-size=1200,630 --screenshot=link-preview.png tools/link-preview.html
-       node -e "import('sharp').then(s=>s.default('link-preview.png').resize(1200,630).jpeg({quality:84,mozjpeg:true}).toFile('public/link-preview.jpg'))"
-     then delete link-preview.png. Keep it under 300 KB (WhatsApp skips bigger ones). Shared links keep the old picture for
-     a while: LinkedIn's Post Inspector (linkedin.com/post-inspector) fetches the new one. -->
+<!-- The picture shown when a link to the site is shared: LINK_PREVIEW in src/lib/site.ts, 1200 x 630. It is the home page's
+     circuit map drawn as a poster: the cat, the trades from SITE_DESCRIPTION and the blog on the chips, and Bug storm's bugs.
+     "Vibe code fixer!" is the highlight and the last chip is Technical Blogs (Deovandski, 2026-12-23).
+     To change it, edit this page, then run `npm run link-preview` (tools/link-preview.ts), which takes the picture. -->
 <html lang="en">
   <meta charset="utf-8">
   <title>Link preview</title>
   <style>
     @font-face { font-family: 'Sansita'; font-weight: 700; src: url('../src/assets/fonts/sansita-latin-700-normal.woff2') format('woff2'); }
-    @font-face { font-family: 'Nunito Sans'; font-weight: 400; src: url('../src/assets/fonts/nunito-sans-latin-400-normal.woff2') format('woff2'); }
     * { box-sizing: border-box; margin: 0; }
-    body {
-      width: 1200px; height: 630px; overflow: hidden; display: flex; align-items: center; gap: 64px; padding: 0 72px;
-      background: radial-gradient(circle at 26% 50%, #0d3f86, #061a40 48%, #000 100%); color: #fff;
-    }
-    .cat { position: relative; flex: none; width: 470px; height: 470px; border-radius: 50%; border: 5px solid #35d3ea; overflow: hidden; background: #0a2a5e; }
-    .cat img { position: absolute; left: 14px; top: 26px; width: 440px; }
-    h1 { font: 700 104px/1 'Sansita', sans-serif; letter-spacing: -.01em; }
-    p { margin-top: 30px; font: 400 34px/1.35 'Nunito Sans', sans-serif; color: #cfe3f5; }
+    body { position: relative; width: 1200px; height: 630px; overflow: hidden; background: #030a1c; color: #fff; font: 700 40px/1 'Sansita', sans-serif; }
+    canvas, .cat { position: absolute; }
+    canvas { inset: 0; width: 1200px; height: 630px; }
+    .disc { position: absolute; left: 372px; top: 32px; width: 456px; height: 456px; border-radius: 50%; background: radial-gradient(circle at 42% 46%, #3b8fe0, #14458f 48%, #0a1f4d 76%); box-shadow: 0 0 0 5px #35d3ea, 0 0 34px 8px #35d3eaaa, 0 0 110px 30px #1f8fff88; }
+    .cat { left: 383px; top: 12px; width: 428px; filter: drop-shadow(0 6px 14px #0009); }
+    .chip { position: absolute; display: grid; place-items: center; width: 296px; height: 84px; border-radius: 18px; background: linear-gradient(#123a86, #0a1f4d); box-shadow: 0 0 0 3px #35d3ea, 0 0 22px #35d3ea77; white-space: nowrap; }
+    .chip:nth-of-type(odd) { left: 22px; } .chip:nth-of-type(even) { right: 22px; }
+    .plate { position: absolute; left: 50%; top: 402px; transform: translateX(-50%); padding: 14px 40px 20px; border-radius: 30px; background: linear-gradient(#7df0ff, #35d3ea 45%, #1fb4dc); color: #04142e; box-shadow: 0 0 0 5px #fff, 0 0 60px 14px #35d3eacc, 0 16px 40px #000a; text-align: center; white-space: nowrap; }
+    h1 { font-size: 112px; line-height: .98; letter-spacing: -.01em; }
+    .plate p { margin-top: 8px; color: #0b3478; font-size: 44px; }
   </style>
   <body>
-    <div class="cat"><img src="../src/assets/home/wizard-cat.webp" alt=""></div>
-    <div>
-      <h1>Wizard Deo Solutions</h1>
-      <p>D365 F&amp;O, C#, React.js, PHP, and solution architecture</p>
+    <canvas id="back" width="1200" height="630"></canvas>
+    <main>
+      <div class="chip" style="top: 26px">D365 F&amp;O</div>
+      <div class="chip" style="top: 26px">React.js</div>
+      <div class="chip" style="top: 138px">C#</div>
+      <div class="chip" style="top: 138px">PHP</div>
+      <div class="chip" style="top: 250px">Architecture</div>
+      <div class="chip" style="top: 250px">Technical Blogs</div>
+    </main>
+    <div class="disc"></div>
+    <img class="cat" src="../src/assets/home/wizard-cat.webp" alt="">
+    <canvas id="front" width="1200" height="630"></canvas>
+    <div class="plate">
+      <h1>Vibe code fixer!</h1>
+      <p>Wizard Deo Solutions</p>
     </div>
+    <script type="module">
+      import { bugArt } from '../src/components/reusable/bug-storm/bugs.ts';
+      const pen = (id) => document.getElementById(id).getContext('2d');
+      // The same "random" numbers every time, so the same page always gives the same picture.
+      let seed = 7;
+      const random = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+      const line = (x, points, width, color, blur = 0) => {
+        x.save(); x.lineJoin = x.lineCap = 'round'; x.lineWidth = width; x.strokeStyle = color; x.shadowColor = '#35d3ea'; x.shadowBlur = blur;
+        x.beginPath(); points.forEach(([a, b]) => x.lineTo(a, b)); x.stroke(); x.restore();
+      };
+      const dot = (x, a, b, r, color, blur = 0) => {
+        x.save(); x.fillStyle = color; x.shadowColor = '#35d3ea'; x.shadowBlur = blur; x.beginPath(); x.arc(a, b, r, 0, 7); x.fill(); x.restore();
+      };
+
+      // ---- behind the cat: the night sky and the board, after CircuitSky, then a lit trace to every chip ----
+      const back = pen('back');
+      const glow = back.createRadialGradient(600, 270, 60, 600, 300, 720);
+      glow.addColorStop(0, '#1c6fce'); glow.addColorStop(.42, '#0b3478'); glow.addColorStop(1, '#030a1c');
+      back.fillStyle = glow; back.fillRect(0, 0, 1200, 630);
+      for (let i = 0; i < 260; i++) dot(back, random() * 1200, random() * 630, random() ** 3 * 2.4 + .6, `rgb(207 226 255 / ${.25 + random() * .7})`);
+      for (let i = 0; i < 26; i++) {
+        const side = i % 2 ? 1 : -1, off = (i - 13) * 21, turn = 600 + side * (210 + random() * 130), rise = Math.abs(off), end = turn + side * (rise + 60 + random() * 280);
+        line(back, [[600, 280 + off], [turn, 280 + off], [turn + side * rise, 280 + off * 2], [end, 280 + off * 2]], 2.5, '#4fd4e444');
+        dot(back, end, 280 + off * 2, 5, '#4fd4e499');
+      }
+      for (const side of [-1, 1]) for (const [chip, disc] of [[68, 150], [180, 190], [292, 262]]) {
+        const at = (away) => 600 + side * away;
+        const trace = [[at(170), disc], [at(240), disc], [at(268), chip], [at(300), chip]];
+        line(back, trace, 7, '#35d3ea', 22); line(back, trace, 2.5, '#eaffff');
+        dot(back, at(254), (disc + chip) / 2, 8, '#fff', 26);
+      }
+
+      // ---- in front of him: the spell from his staff, and the bugs it is for ----
+      const front = pen('front');
+      const bolt = (from, to, rough, width, steps) => {
+        const points = [from], long = Math.hypot(to[0] - from[0], to[1] - from[1]);
+        const nx = -(to[1] - from[1]) / long, ny = (to[0] - from[0]) / long;
+        for (let i = 1; i < steps; i++) { const push = (random() - .5) * rough; points.push([from[0] + (to[0] - from[0]) * i / steps + nx * push, from[1] + (to[1] - from[1]) * i / steps + ny * push]); }
+        points.push(to);
+        line(front, points, width * 2.4, '#35d3eaaa', 30); line(front, points, width, '#fff', 12);
+      };
+      const bug = (type, a, b, size, turn, hurt) => { front.save(); front.translate(a, b); front.rotate(turn); front.scale(size, size); bugArt[type](front, .2, hurt); front.restore(); };
+      const crystal = [412, 262], hit = [112, 500];
+      const flash = front.createRadialGradient(...hit, 6, ...hit, 105);
+      flash.addColorStop(0, '#fff'); flash.addColorStop(.3, '#7ff0ffcc'); flash.addColorStop(1, '#35d3ea00');
+      front.fillStyle = flash; front.fillRect(0, 380, 240, 250);
+      bug('beetle', ...hit, 1.55, -.6, true);
+      // Two legs, so the spell passes under the chips.
+      const bend = [336, 366];
+      for (const [end, rough, width] of [[[150, 468], 34, 5], [[134, 452], 44, 2.5]]) { bolt(crystal, bend, rough, width, 5); bolt(bend, end, rough, width, 6); }
+      const shine = front.createRadialGradient(...crystal, 4, ...crystal, 84);
+      shine.addColorStop(0, '#ffffffee'); shine.addColorStop(.25, '#8ff4ff99'); shine.addColorStop(1, '#35d3ea00');
+      front.fillStyle = shine; front.fillRect(320, 170, 190, 190);
+      bug('beetle', 1090, 486, 1.35, -2.5); bug('typo', 1050, 590, 1.5, -3.3); bug('typo', 60, 598, 1.3, -.4);
+
+      
+    </script>
   </body>
 </html>

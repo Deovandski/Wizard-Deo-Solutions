@@ -16,7 +16,7 @@ It is being moved here from Squarespace. The **contact form** and **invoicing** 
 - Blog posts are Markdown files in `src/content/blog/`.
 - The site is set up for 15 languages. Everything is translated except the blog posts, which are in English, and the recommendations, which stay as their authors wrote them ([CLAUDE.md](CLAUDE.md), "Translations").
 - Every build also writes `llms.txt`, a Markdown copy of each page and `sitemap.xml`.
-- A shared link shows `public/link-preview.jpg`. To change it, edit `tools/link-preview.html` and save it as its first lines say.
+- A shared link shows `public/link-preview-vibe-code-fixer.jpg`. To change it, edit `tools/link-preview.html` and run `npm run link-preview`.
 
 ## Commands
 

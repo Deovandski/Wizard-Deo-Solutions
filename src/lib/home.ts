@@ -51,7 +51,8 @@ export const FOUNDER_STORY: string[] = [
   'Today I’m a Senior Software Engineer and Dynamics 365 F&amp;O Architect, fully bilingual in English and Portuguese. Outside of technology, I’m the author of the <span translate="no">#HusbandOutWorld</span> light novels, a game maker, mentor, world traveler and cat dad.',
 ];
 
-/** The taglines of the two cards under the line in the Blog part (2026-12-23). Tech Specs is in Deovandski's words. The
- *  Stoneridge one is his, with the grammar fixed and made punchier at his ask. */
+/** The taglines of the cards under the line in the Blog part (2026-12-23). Tech Specs is in Deovandski's words. The
+ *  Stoneridge one is his, with the grammar fixed and made punchier at his ask. The GitHub one is Claude's. */
 export const TECH_SPECS_LINE = 'Explore the technical architecture of this very website!';
+export const GITHUB_LINE = 'Look under the hood! All the code behind this website is open source.';
 export const STONERIDGE_LINE = 'Where Deo was summoned into the F&O world, and went from “What’s X++?” to certified architect in 3 years and 9 months!';

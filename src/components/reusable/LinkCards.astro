@@ -9,7 +9,7 @@
  * Props:
  *   items  [{ href, title, text, image?, count? }]: image is an imported picture (decorative, because the title says what
  *          it is); count is how many things are behind the link.
- *   wide   for longer lines: one card per row on a narrow container, instead of two by two.
+ *   wide   for longer lines: smaller titles, and one card per row on a narrow container, instead of two by two.
  *   class  extra class.
  *
  * Columns by width, no script. Cards with a picture are wide, and on a narrow container the picture moves beside the
@@ -50,6 +50,7 @@ const { items, wide = false, class: className } = Astro.props;
   i { grid-area: i; align-self: start; min-width: 1.2em; padding: 3px 9px; border-radius: 999px; background: var(--_a); color: var(--_on); font-style: normal; font-weight: 700; font-size: calc(15px * var(--_s)); line-height: 1.4; text-align: center; }
   a:hover i { background: var(--_on); color: var(--_a); }
   span { grid-area: s; }
+  .lcards--wide b { font-size: calc(clamp(20px, 4cqi, 24px) * var(--_s)); }
   .lcards--pics a { grid-template: "p p" auto "b i" auto "s s" 1fr / minmax(0, 1fr) auto; gap: 2px 10px; padding: 0 0 14px; }
   .lcards--pics :is(b, span) { padding: 0 16px; }
   .lcards--pics i { margin-inline-end: 16px; }

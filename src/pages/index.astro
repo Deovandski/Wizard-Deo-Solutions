@@ -13,9 +13,9 @@ import { CERTIFICATIONS } from '../lib/certifications';
 import FastTab from '../components/reusable/FastTab.astro';
 import HourCost from '../components/reusable/HourCost.astro';
 import LinkCards from '../components/reusable/LinkCards.astro';
-import { HEADLINE, FOUNDER_STORY, PHILOSOPHY, RATE, RATE_STEP, STONERIDGE_LINE, TECH_SPECS_LINE } from '../lib/home';
+import { HEADLINE, FOUNDER_STORY, GITHUB_LINE, PHILOSOPHY, RATE, RATE_STEP, STONERIDGE_LINE, TECH_SPECS_LINE } from '../lib/home';
 import { postCount, published, TOPICS, TOPIC_IDS } from '../lib/blog';
-import { COMPANY, SITE_DESCRIPTION, SITE_NAME, url } from '../lib/site';
+import { COMPANY, REPO_URL, SITE_DESCRIPTION, SITE_NAME, url } from '../lib/site';
 import cat from '../assets/home/wizard-cat.webp';
 import atDesk from '../assets/home/deovandski-at-his-desk.jpg';
 import stoneHands from '../assets/home/deovandski-stone-hands.jpg';
@@ -31,9 +31,10 @@ const posts = published(await getCollection('blog'));
 const topics = TOPIC_IDS
   .map((id) => ({ href: url(`blog/topic/${id}/`), title: TOPICS[id].label, text: TOPICS[id].about, count: postCount(posts, id) }))
   .filter((t) => t.count > 0);
-/** Under the line, below the topics (Deovandski, 2026-12-23): Tech Specs moved here from the header menu. */
+/** Under the line, below the topics (Deovandski, 2026-12-23): Tech Specs and GitHub moved here from the header menu. */
 const moreReading = [
   { href: url('tech-specs/'), title: 'Tech Specs', text: TECH_SPECS_LINE },
+  { href: REPO_URL, title: 'GitHub', text: GITHUB_LINE },
   { href: COMPANY.stoneridgeBlogs, title: 'Stoneridge Software Blogs', text: STONERIDGE_LINE },
 ];
 const hasLinkedIn = (await getCollection('recommendations')).length + (await getCollection('linkedinPosts')).length > 0;
@@ -156,7 +157,7 @@ const nodes = [
   .links { display: grid; grid-template-columns: repeat(2, minmax(0, 340px)); gap: 14px; margin-top: 18px; } /* the photos' two columns, so each button sits centered under one */
   .btn { padding: 15px 26px; }
   .btn:hover { background: #fff; }
-  hr { margin: 24px 0; border: 0; border-top: 1px solid #ffffff80; }
+  hr { margin: 14px 0; border: 0; border-top: 1px solid #ffffff80; }
   #address { margin: 32px 0 6px; font-size: calc(20px * var(--scale)); }
   address { font-style: normal; }
   address span { display: block; }

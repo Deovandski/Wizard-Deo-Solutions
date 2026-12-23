@@ -10,8 +10,9 @@ export const SITE_NAME = 'Wizard Deo Solutions';
 /** One or two sentences: the home page's description for search engines and link previews, and the app's. */
 export const SITE_DESCRIPTION = 'Wizard Deo Solutions offers expert software development services including D365 F&O, C#, React.js, PHP, and solution architecture with a focus on long-term partnership and practical AI use.';
 /** What a shared link shows (LinkedIn, WhatsApp, Discord…): a 1200 × 630 picture in public/, made from
- *  tools/link-preview.html, and its description. */
-export const LINK_PREVIEW = { src: 'link-preview.jpg', alt: 'The Wizard Deo Solutions cat in a blue wizard hat, holding a crystal staff' };
+ *  tools/link-preview.html by `npm run link-preview`, and its description. A changed picture gets a new name, because
+ *  LinkedIn and others keep the picture they saved under the old one. */
+export const LINK_PREVIEW = { src: 'link-preview-vibe-code-fixer.jpg', alt: 'Vibe code fixer! The Wizard Deo Solutions cat zaps red bugs with a crystal staff, on a circuit map with D365 F&O, React.js, C#, PHP, Architecture and Minigames' };
 /** Browser bar and app colour: the icon's background. CSS can't import this, so --night in site.css repeats it. */
 export const THEME_COLOR = '#000000';
 /** localStorage key for Settings. Base.astro puts it on <html data-store>, where its inline script and

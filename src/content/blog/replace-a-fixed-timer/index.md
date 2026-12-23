@@ -201,13 +201,15 @@ There is one gain that you get for free. Microsoft's documentation [warns](https
 
 [Deo's LED Matrix Manager](https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager), a tray app that Claude wrote under my architecture, made this change in [its performance pass](../push-ai-written-code-to-be-fast/). It also changed the worker that talks to each LED panel. It used to wake up every second to look for work, and now it sleeps until something is sent, or until the next sign of life that the panel needs. In a comparison with simulated panels, showing a clock went from 6,479 thread wake-ups a minute to 29.
 
+The app's own log on my Framework Laptop 16 shows the same idea at work. With falling snow at 8 steps a second, its clock woke up 480 times a minute, which is exactly 8 a second. With the lid closed and the LEDs off, it didn't wake up at all.
+
 That app adds one more idea. Time only counts while its clock runs, so an animation that was paused continues where it stopped, and doesn't jump ahead.
 
 ## What this does not do
 
 - **It isn't exact to the millisecond.** The same documentation says that the timer follows the system clock, which moves in steps of about 15 milliseconds on older versions of Windows. For sound or fast games, you need another kind of timer.
 - **It doesn't help when you really poll.** If you wait for a file, a device or a message, use the event that the system offers for it. Only ask again and again when there is none.
-- **It wasn't measured on a battery.** The programs in this article ran on Linux, and they count wake-ups. How much time a laptop gains depends on everything else that runs on it.
+- **It wasn't measured on a battery.** The programs in this article ran on Linux, and they count wake-ups. The laptop's log counts them too, and it was only added after the change. How much time a laptop gains depends on everything else that runs on it.
 
 ## Further enhancements
 

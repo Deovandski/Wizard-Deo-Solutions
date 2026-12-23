@@ -168,10 +168,22 @@ The third point is the important one. An assistant that has to predict the resul
 
 ## What a real computer adds
 
-[Deo's LED Matrix Manager](https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager) got a log like this right after [its performance pass](../push-ai-written-code-to-be-fast/), behind a checkbox called "Debug mode". Real hardware also showed two things that no reading of the app's code would have told you:
+[Deo's LED Matrix Manager](https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager) got a log like this right after [its performance pass](../push-ai-written-code-to-be-fast/). I had asked Claude whether it could look into the running app: "Wondering if you are able to collect more data that way." It couldn't, so it offered other ways, and I picked the daily file.
+
+Then I asked for a switch: "Make it a checkbox for debug mode which then enables logging. I don't want to waste resources logging if there's no need." A log about waste shouldn't be one.
+
+This is what it showed on my Framework Laptop 16, with snow on one panel, sliding text on the other and the window closed:
+
+- **Processor:** 0.023 to 0.039% of all cores.
+- **Clock:** 480 wake-ups a minute, one for each picture of the snow.
+- **USB:** 474 to 480 commands to the first panel, and 2 to the second, which scrolls its text by itself.
+- **With the lid closed:** no wake-ups of the clock, and nothing sent.
+
+I also told Claude to wait: "Before you push I am going to start the program and activate debug." The logs caught three problems that the simulated panels had never shown:
 
 - **The device goes silent.** When an LED panel wakes up, it fades its lights in, and it listens to nothing until it is done. That takes 2 seconds at normal brightness and 5 at full. The app gave up after half a second, reported an error and connected again. [The fix](https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager/commit/3086977) was to wait longer, not to be faster.
-- **Low priority can mean never.** The timers for saving settings, looking for devices and writing the stats ran at background priority, to be polite. An animation in the open window could hold them off. [They now run](https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager/commit/b34d820) at normal priority.
+- **Low priority can mean never.** The timers for saving settings, looking for devices and writing the stats ran at background priority, to be polite. An animation in the open window could hold them off, and settings were not saved. [They now run](https://github.com/Deovandski/Deo-s-Framework16-LED-Matrix-Manager/commit/b34d820) at normal priority.
+- **Two devices can have the same name.** Both panels reported the same serial number, so left and right could trade places after a restart. The app now goes by the USB slot.
 
 The second one is a warning for your log as well. If it runs on the same queue as the work that it measures, it goes missing exactly when things get busy.
 
@@ -179,6 +191,7 @@ The second one is a warning for your log as well. If it runs on the same queue a
 
 - **It doesn't name the slow line.** It tells you when and in which state. Take a profiler from there.
 - **It hides short peaks.** A pause of half a second disappears in a minute. Log the longest pause as well if your users notice them.
+- **It has no "before" unless you start early.** The log of this app was added after the performance pass, so it can't show what the pass saved. It also ran in a debug build, which is not what users get.
 - **It costs a little itself.** In the test above, the clock with one wake-up a second used about 70 to 100 ms a minute, and part of that is the log.
 - **It isn't for your users' data.** Write what kind of thing is on the screen, never the text itself. Keep the file on their computer, and [say so in your privacy policy](../keep-your-privacy-policy-true-with-a-build-check/).
 

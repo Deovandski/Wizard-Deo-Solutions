@@ -4,9 +4,12 @@
 import { getCollection } from 'astro:content';
 import { getImage } from 'astro:assets';
 import Base from '../../layouts/Base.astro';
+import ContactCard from '../../components/ContactCard.astro';
+import CalloutCard from '../../components/reusable/CalloutCard.astro';
 import Certificate from '../../components/reusable/Certificate.astro';
-import NoteBadge from '../../components/reusable/NoteBadge.astro';
-import { COURSE, LEVELS, LEVEL_IDS, inOrder, minutes } from '../../lib/course';
+import LinkCards from '../../components/reusable/LinkCards.astro';
+import PopupCard from '../../components/reusable/PopupCard.astro';
+import { CARDS, COURSE, LEVELS, LEVEL_IDS, SKILL_CARD, inOrder, minutes } from '../../lib/course';
 import { COMPANY, SITE_NAME, url } from '../../lib/site';
 import cat from '../../assets/home/wizard-cat.webp';
 import '../../styles/blog.css';
@@ -14,12 +17,14 @@ import '../../styles/course.css';
 
 const lessons = inOrder(await getCollection('course'));
 const total = lessons.reduce((sum, l) => sum + minutes(l), 0);
+/** Opens the contact card over the page (Deovandski, 2026-12-23); without JavaScript, on the home page. */
+const workWithMe = { href: url('#contact'), title: 'Work with me', text: 'Got vibe slop to fix, or something to build? Let’s talk!' };
 const picture = await getImage({ src: cat, width: 480 });
 ---
 <Base title={COURSE.title} section={SITE_NAME} description={COURSE.description} image={COURSE.shareCard}>
   <div class="page prose post course" data-plan>
     <p class="crumbs"><a href={url('blog/topic/prompt-engineering/')}>Prompt Engineering</a></p>
-    <NoteBadge note={COURSE.typedNotice} label={COURSE.typedNoticeLabel}><h1>{COURSE.title}</h1></NoteBadge>
+    <h1>{COURSE.title}</h1>
     <p class="post-subtitle">Screaming at AI doesn't work. Here is what does.</p>
     <p><span translate="no">{lessons.length}</span> short lessons, about <span translate="no">{total}</span> minutes of reading in all. Each one makes one claim, shows the research and a real example, and ends with a quiz. Pass every quiz, and you get a certificate. Free, and no account.</p>
 
@@ -61,7 +66,11 @@ const picture = await getImage({ src: cat, width: 480 });
     <h2>Where the evidence comes from</h2>
     <p>The research is published work, and every lesson links to it. Some of it is a company's advice about its own product, or a study that is small or old. The lesson says so.</p>
     <p>The examples are my own messages to AI. They show a practice at work. One person's chats can't prove that it works for everybody, so they never count as research here.</p>
+
+    <LinkCards items={[CARDS.artifacts, workWithMe]} wide class="lesson-card" />
+    <CalloutCard {...SKILL_CARD} class="skill-card" />
   </div>
+  <PopupCard hash="contact" label={workWithMe.title}><ContactCard /></PopupCard>
 </Base>
 <script>
   import '../../scripts/course.ts';

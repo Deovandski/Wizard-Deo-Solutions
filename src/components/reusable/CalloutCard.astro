@@ -1,0 +1,43 @@
+---
+/**
+ * A card that asks for one thing: a small line on top, a big title, a sentence and one button, inside a gradient border.
+ * No script. From Deovandski/Deovandski's Contact page (the Agensi skill callout, Deovandski#338), made reusable.
+ *
+ *   <CalloutCard kicker="🧙 For builders" title="Buy my skill!" text="The playbook behind this site." href="https://…" action="Get it on Agensi" />
+ *
+ *   kicker  the small line on top (optional)
+ *   title, text, href
+ *   action  the button's words; it adds the arrow, which turns around on right-to-left pages
+ *   class   an extra class
+ *
+ * Theme it with --callout-from and --callout-to (the gradient), --callout-surface (keep it solid), --callout-on (the
+ * button's words), --callout-text, --callout-muted, --callout-font and --callout-scale.
+ */
+interface Props { kicker?: string; title: string; text: string; href: string; action: string; class?: string }
+const { kicker, title, text, href, action, class: extra } = Astro.props;
+---
+<aside class:list={['callout', extra]}>
+  {kicker && <p class="kicker">{kicker}</p>}
+  <p class="title">{title}</p>
+  <p class="text">{text}</p>
+  <a href={href}><span>{action}</span> <span class="arrow" aria-hidden="true" translate="no">→</span></a>
+</aside>
+
+<style>
+  .callout {
+    --_s: var(--callout-scale, 1); --_g: linear-gradient(120deg, var(--callout-from, #39c5bb), var(--callout-to, #e12885)); --_bg: var(--callout-surface, #0a0e1e);
+    padding: clamp(18px, 3vw, 28px); border: 3px solid transparent; border-radius: 18px;
+    background: linear-gradient(var(--_bg), var(--_bg)) padding-box, var(--_g) border-box;
+  }
+  .callout .kicker { margin: 0 0 6px; color: var(--callout-from, #39c5bb); font-size: calc(14px * var(--_s)); font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+  .callout .title { margin: 0 0 8px; color: var(--callout-text, #fff); font: 700 calc(clamp(21px, 3.2vw, 28px) * var(--_s))/1.2 var(--callout-font, inherit); text-wrap: balance; }
+  .callout .text { margin: 0 0 18px; color: var(--callout-muted, #b9c4ce); }
+  .callout a {
+    display: inline-flex; align-items: center; gap: 8px; padding: 12px 22px; border-radius: 999px; background: var(--_g); color: var(--callout-on, #0a0e1e);
+    font: 700 calc(18px * var(--_s))/1.3 var(--callout-font, inherit); text-decoration: none; transition: transform .15s, box-shadow .15s;
+  }
+  .callout a:hover { transform: translateY(-2px); box-shadow: 0 6px 18px #e1288559; }
+  .callout a:focus-visible { outline: 3px solid var(--callout-text, #fff); outline-offset: 4px; }
+  .callout:dir(rtl) .arrow { transform: scaleX(-1); }
+  @media (prefers-reduced-motion: reduce) { .callout a { transition: none; } .callout a:hover { transform: none; } }
+</style>

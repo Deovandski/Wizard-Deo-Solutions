@@ -1,0 +1,27 @@
+---
+// What the contact card says: the way to the contact form, and the company's address. The home page's Let's Talk part
+// and the card that pops up on the course page (Deovandski, 2026-12-23) both show this one.
+import { COMPANY } from '../lib/site';
+---
+<div class="contact-card">
+  <h2>Let's Talk 🧙</h2>
+  <p>We’ll get back ASAP!</p>
+  <a class="btn" href={COMPANY.contactForm}>Open the contact form</a>
+  <h3 id="address" translate="no">{COMPANY.legalName}</h3>
+  <address translate="no" dir="ltr">
+    {COMPANY.address.map((line) => <span>{line}</span>)}
+    <a href={`mailto:${COMPANY.email}`}>{COMPANY.email}</a>
+  </address>
+</div>
+
+<style>
+  .contact-card { --accent: var(--band); }
+  h2 { margin: 0 0 14px; color: #fff; font-size: calc(clamp(32px, 7cqi, 54px) * var(--scale)); line-height: 1.05; }
+  h3 { margin: 32px 0 6px; color: #fff; font-size: calc(20px * var(--scale)); }
+  p { margin: 0 0 12px; }
+  .btn { padding: 15px 26px; }
+  .btn:hover { background: #fff; }
+  address { font-style: normal; }
+  address span { display: block; }
+  address a { display: inline-block; margin-top: 10px; overflow-wrap: anywhere; }
+</style>

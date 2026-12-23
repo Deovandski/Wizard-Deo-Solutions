@@ -6,6 +6,7 @@ import { getCollection } from 'astro:content';
 import { Image } from 'astro:assets';
 import Base from '../layouts/Base.astro';
 import LinkedInSections from '../components/LinkedInSections.astro';
+import ContactCard from '../components/ContactCard.astro';
 import CircuitMap from '../components/reusable/CircuitMap.astro';
 import CircuitSky from '../components/reusable/CircuitSky.astro';
 import CredentialList from '../components/reusable/CredentialList.astro';
@@ -118,14 +119,7 @@ const nodes = [
     </section>
 
     <section id="contact">
-      <h2>Let's Talk 🧙</h2>
-      <p>We’ll get back ASAP!</p>
-      <a class="btn" href={COMPANY.contactForm}>Open the contact form</a>
-      <h3 id="address" translate="no">{COMPANY.legalName}</h3>
-      <address translate="no" dir="ltr">
-        {COMPANY.address.map((line) => <span>{line}</span>)}
-        <a href={`mailto:${COMPANY.email}`}>{COMPANY.email}</a>
-      </address>
+      <ContactCard />
     </section>
   </CircuitMap>
   </div>
@@ -165,8 +159,4 @@ const nodes = [
   .btn { padding: 15px 26px; }
   .btn:hover { background: #fff; }
   hr { margin: 24px 0; border: 0; border-top: 1px solid #ffffff80; }
-  #address { margin: 32px 0 6px; font-size: calc(20px * var(--scale)); }
-  address { font-style: normal; }
-  address span { display: block; }
-  address a { display: inline-block; margin-top: 10px; overflow-wrap: anywhere; }
 </style>

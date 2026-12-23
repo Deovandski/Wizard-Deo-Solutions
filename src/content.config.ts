@@ -4,7 +4,7 @@ import { defineCollection, reference } from 'astro:content';
 import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
 import { TOPIC_IDS } from './lib/blog';
-import { LEVEL_IDS } from './lib/course';
+import { CARD_IDS, LEVEL_IDS } from './lib/course';
 
 // One folder per post: src/content/blog/<address>/index.md, with the post's pictures next to it.
 const blog = defineCollection({
@@ -36,8 +36,8 @@ const course = defineCollection({
     lesson: z.number().int().positive(),
     /** Blog posts to read next, by folder name. A name that doesn't exist stops the build. */
     readNext: z.array(reference('blog')).default([]),
-    /** A link shown as a card between the lesson and its quiz. */
-    card: z.strictObject({ href: z.url({ protocol: /^https$/ }), title: z.string(), text: z.string() }).optional(),
+    /** A card between the lesson and its quiz: a key of CARDS in src/lib/course.ts. */
+    card: z.enum(CARD_IDS).optional(),
     /** The quiz under the lesson: three questions, answered by the lesson's own text. The build mixes the answers (quizOf in src/lib/course.ts). */
     quiz: z.array(z.strictObject({
       q: z.string(),

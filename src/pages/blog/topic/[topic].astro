@@ -5,6 +5,7 @@ import PostList from '../../../components/PostList.astro';
 import TopicLinks from '../../../components/TopicLinks.astro';
 import Base from '../../../layouts/Base.astro';
 import { TOPICS, TOPIC_IDS, published } from '../../../lib/blog';
+import { COURSE } from '../../../lib/course';
 import { url } from '../../../lib/site';
 import '../../../styles/blog.css';
 
@@ -23,6 +24,7 @@ const { label, about } = TOPICS[topic];
     <h1>{label}</h1>
     <p class="lede">{about}</p>
     <TopicLinks current={topic} />
+    {topic === 'prompt-engineering' && <p class="topic-course"><a href={url('prompt-course/')}>{COURSE.title}</a> <span>{COURSE.description}</span></p>}
     <PostList posts={posts} />
   </section>
 </Base>

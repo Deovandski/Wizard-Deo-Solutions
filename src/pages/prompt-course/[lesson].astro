@@ -1,0 +1,48 @@
+---
+import { getCollection, getEntries, render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import Quiz from '../../components/reusable/Quiz.astro';
+import { published } from '../../lib/blog';
+import { COURSE, LEVELS, inOrder, minutes, quizOf } from '../../lib/course';
+import { url } from '../../lib/site';
+import '../../styles/blog.css';
+import '../../styles/course.css';
+
+export async function getStaticPaths() {
+  const lessons = inOrder(await getCollection('course'));
+  return lessons.map((lesson, i) => ({ params: { lesson: lesson.id }, props: { lesson, previous: lessons[i - 1], next: lessons[i + 1], all: lessons.map((l) => l.id) } }));
+}
+const { lesson, previous, next, all } = Astro.props;
+const { title, description, level, lesson: number, readNext } = lesson.data;
+const { Content } = await render(lesson);
+const posts = published(await getEntries(readNext));
+---
+<Base title={title} section={COURSE.title} description={description} image={COURSE.shareCard}>
+  <article class="page prose post course" data-lesson-page={lesson.id} data-lessons={all.join(' ')}>
+    <p class="crumbs"><a href={url('prompt-course/')}>{COURSE.title}</a></p>
+    <p class="lesson-place"><span class="level-n" translate="no">{level}</span> <span>{LEVELS[level].name}</span> <span class="lesson-n">Lesson <span translate="no">{number}</span></span> <span class="lesson-n"><span translate="no">{minutes(lesson)}</span> min read</span> <b class="lesson-passed" data-quiz-passed hidden>Quiz passed</b></p>
+    <h1>{title}</h1>
+    <p class="post-subtitle">{description}</p>
+    <Content />
+    <section class="lesson-quiz" aria-labelledby="quiz-title" data-llms-skip>
+      <h2 id="quiz-title">Quick quiz</h2>
+      <Quiz id="quiz" questions={quizOf(lesson)} />
+      <p data-quiz-passed hidden>Quiz passed. This lesson is ticked off in <a href={url('prompt-course/')}>your plan</a>.</p>
+      <p data-quiz-last hidden>That was the last one! <a href={url('prompt-course/#certificate')}>Get your certificate</a></p>
+    </section>
+    {lesson.body?.includes('```deo') && <p class="typed-notice">{COURSE.typedNotice}</p>}
+    {posts.length > 0 && (
+      <aside class="read-next">
+        <h2>Read next</h2>
+        <ul>{posts.map((p) => <li><a href={url(`blog/${p.id}/`)}>{p.data.title}</a></li>)}</ul>
+      </aside>
+    )}
+    <nav class="lesson-nav" aria-label="Lessons">
+      {previous && <a href={url(`prompt-course/${previous.id}/`)} rel="prev"><span>Previous lesson</span><b>{previous.data.title}</b></a>}
+      {next && <a class="lesson-next" href={url(`prompt-course/${next.id}/`)} rel="next"><span>Next lesson</span><b>{next.data.title}</b></a>}
+    </nav>
+  </article>
+</Base>
+<script>
+  import '../../scripts/course.ts';
+</script>

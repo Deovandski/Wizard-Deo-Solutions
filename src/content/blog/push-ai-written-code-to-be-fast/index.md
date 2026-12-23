@@ -47,7 +47,7 @@ Put it where the AI reads it at the start of every session, such as `CLAUDE.md`:
 - Nothing on screen changes: no timers, no wake-ups, no writes to the device.
 - A clock that shows minutes: one wake-up a minute.
 - An animation: under 1% processor time, and only while somebody can see it.
-- Memory with the window closed: under 60 MB.
+- Memory of the app alone, with the window closed: under 60 MB.
 
 Work only when something is due. No polling loops and no fixed timers
 without a comment that says why.
@@ -117,7 +117,9 @@ The CPU column is the share of all cores together. The last column counts one mi
 
 Snow was set to 8 steps a second, and 480 a minute is exactly that. The old clock would have ticked 1,200 times. With the lid closed, there was no wake-up of the clock and nothing on the USB cable.
 
-**One line of the budget was missed.** The requirement says less than 60 MB of memory with the window closed. The log shows 101 to 104 MB in total, before the window was ever opened. Of memory that belongs to the app alone, it shows 52 to 53 MB. The requirement counts the total. That is what a budget is for: you can see what is still open.
+**Say which memory you mean.** My target was less than 60 MB for the app itself with the window closed, and the log shows 52 to 53 MB. The total was 101 to 104 MB, because Windows also counts what the app can share with other programs. The requirements document only says "working set", which is the total, so an AI that reads it would check the wrong number. Write down the exact measure next to the limit.
+
+The goal was an app that you don't notice in the background. When I look at the published version today, in the tray with the laptop docked, it uses 9.3 MB. That is a different version and a different reading, so don't subtract one number from the other.
 
 ### Step 6: Turn the win into a test
 

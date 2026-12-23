@@ -1,0 +1,142 @@
+{
+ "042559481547": {
+  "en": "There is probably more than one place in your code that saves something:",
+  "t": "هناك على الأرجح أكثر من مكان في شيفرتك يحفظ شيئًا:"
+ },
+ "17b2d695ffca": {
+  "en": "The old orders weren’t deleted by a bug. The program did what most programs do. It emptied the file, and then began to write the new content. For a short moment on every save, the only copy of your orders is half a file.",
+  "t": "لم يحذف خلل الطلبات القديمة. فعل البرنامج ما تفعله معظم البرامج. أفرغ الملف، ثم بدأ يكتب المحتوى الجديد. وللحظة قصيرة في كل حفظ تكون النسخة الوحيدة من طلباتك نصف ملف."
+ },
+ "18401ddbd341": {
+  "en": "Step 2: A program that saves all the time",
+  "t": "الخطوة 2: برنامج يحفظ طوال الوقت"
+ },
+ "1c0b3d3a09de": {
+  "en": "<strong>Two programs at once need more.</strong> If two of them write the same file, use a database.",
+  "t": "<strong>برنامجان في وقت واحد يحتاجان إلى أكثر.</strong> إن كان اثنان منها يكتبان الملف نفسه، فاستخدم قاعدة بيانات."
+ },
+ "22b054f25aa8": {
+  "en": "A small shop keeps its open orders in one file. The program saves it after each change, and that has worked for two years. Then somebody trips over the cable at the wrong moment. The program starts again, and the list is empty.",
+  "t": "يحتفظ متجر صغير بطلباته المفتوحة في ملف واحد. يحفظه البرنامج بعد كل تغيير، ونجح ذلك سنتين. ثم يتعثر أحدهم بالسلك في اللحظة الخطأ. يبدأ البرنامج من جديد، والقائمة فارغة."
+ },
+ "239a6945abd7": {
+  "en": "Step 1: Save and read",
+  "t": "الخطوة 1: الحفظ والقراءة"
+ },
+ "2bf8d8851d37": {
+  "en": "The new content goes into <code>orders.json.tmp</code>. If the power goes out now, the real file hasn’t been touched.",
+  "t": "يذهب المحتوى الجديد إلى <code>orders.json.tmp</code>. إن انقطعت الكهرباء الآن، فالملف الحقيقي لم يُمس."
+ },
+ "37a77ed6bb7e": {
+  "en": "The same review measured how long saving takes. After 10,000 fish, it was 69 milliseconds each time, because every fish was written again. A slow save is also a dangerous one, since there is more time for something to go wrong. The game now keeps the newest 1,000 fish in full, and only daily totals for the older ones.",
+  "t": "قاست المراجعة نفسها كم يستغرق الحفظ. بعد 10,000 سمكة كان 69 مللي ثانية في كل مرة، لأن كل سمكة كانت تُكتب من جديد. والحفظ البطيء خطر أيضًا، لأن هناك وقتًا أطول ليسوء شيء ما. تحتفظ اللعبة الآن بأحدث 1,000 سمكة كاملة، وبالمجاميع اليومية فقط للأقدم."
+ },
+ "3d8d939bd537": {
+  "en": "When the Power Goes Out While You Save: Writing Files That Survive · Blog",
+  "t": "عندما تنقطع الكهرباء وأنت تحفظ: كتابة ملفات تنجو · المدونة"
+ },
+ "3e0b4433a8ee": {
+  "en": "The old file becomes the backup.",
+  "t": "يصبح الملف القديم هو النسخة الاحتياطية."
+ },
+ "421c14fe9861": {
+  "en": "This article shows how to save in a way that always leaves a complete file behind, and how to prove it.",
+  "t": "توضح هذه المقالة كيف تحفظ بطريقة تترك وراءها ملفًا كاملًا دائمًا، وكيف تثبت ذلك."
+ },
+ "422980648950": {
+  "en": "<strong>Option B: Use a database.</strong> SQLite is a single file, needs no server, and has solved this problem. If you store many things and search through them, use it.",
+  "t": "<strong>الخيار ب: أن تستخدم قاعدة بيانات.</strong> SQLite ملف واحد، ولا يحتاج إلى خادم، وقد حل هذه المشكلة. إن كنت تخزّن أشياء كثيرة وتبحث فيها، فاستخدمه."
+ },
+ "53c8c5e66c42": {
+  "en": "The first number looks terrible because this program never stops saving, so it is nearly always hit in the middle of it. Yours saves for a fraction of a second now and then. The chance is much smaller, but what you lose is the same.",
+  "t": "يبدو الرقم الأول فظيعًا لأن هذا البرنامج لا يتوقف عن الحفظ، فيُصاب في منتصفه دائمًا تقريبًا. أما برنامجك فيحفظ جزءًا من الثانية بين حين وآخر. الاحتمال أقل بكثير، لكن ما تخسره هو نفسه."
+ },
+ "719f41901fdf": {
+  "en": "<a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/637\">The change</a> did three things: write to a second file first, keep the save from before, and open that one when the newest can’t be read.",
+  "t": "فعل <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/637\">التغيير</a> ثلاثة أشياء: يكتب إلى ملف ثانٍ أولًا، ويحتفظ بالحفظ السابق، ويفتح ذاك حين تتعذر قراءة الأحدث."
+ },
+ "76161f247e8d": {
+  "en": "A program was stopped 100 times. This is what was left of its file.",
+  "t": "أُوقف برنامج 100 مرة. هذا ما تبقى من ملفه."
+ },
+ "775ee44ac5d2": {
+  "en": "Step 4: Ask your agent about every file",
+  "t": "الخطوة 4: اسأل وكيلك عن كل ملف"
+ },
+ "77d544aac899": {
+  "en": "The second question saves work. A cache or a report can be built again, so it doesn’t need any of this.",
+  "t": "يوفر السؤال الثاني عملًا. يمكن إعادة بناء ذاكرة التخزين المؤقت أو التقرير، فلا يحتاجان إلى شيء من هذا."
+ },
+ "8e9f54d00b67": {
+  "en": "My open source game, <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a>, saves everything in one file. An agent reviewed the whole project, and <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/636\">the first point on its list of fixes</a> was this one. Phones close apps whenever they like, and a damaged file meant a new game.",
+  "t": "تحفظ لعبتي مفتوحة المصدر، <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a>، كل شيء في ملف واحد. راجع وكيل المشروع كله، وكانت <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/636\">النقطة الأولى في قائمة إصلاحاته</a> هي هذه. تغلق الهواتف التطبيقات متى شاءت، وكان الملف التالف يعني لعبة جديدة."
+ },
+ "95f6e2cc5d37": {
+  "en": "Save this as <code>safe.py</code>:",
+  "t": "احفظ هذا باسم <code>safe.py</code>:"
+ },
+ "961e0f01b17f": {
+  "en": "<strong>It isn’t a backup.</strong> Both files are on the same disk. When that dies, they’re both gone.",
+  "t": "<strong>ليست نسخة احتياطية حقيقية.</strong> كلا الملفين على القرص نفسه. وحين يموت القرص يضيعان معًا."
+ },
+ "a9b0f076f2b8": {
+  "en": "Between steps 3 and 4, there is no file with the real name for a tiny moment. That is why <code>read_safely</code> also looks for the backup when the file is missing, and not only when it’s damaged.",
+  "t": "بين الخطوتين 3 و4 لا يوجد ملف بالاسم الحقيقي للحظة ضئيلة. لهذا تبحث <code>read_safely</code> عن النسخة الاحتياطية أيضًا حين يكون الملف مفقودًا، لا حين يكون تالفًا فقط."
+ },
+ "a9ec68f6a308": {
+  "en": "A damaged file is kept under another name. You may want to look at it, or get something out of it.",
+  "t": "يُحتفظ بالملف التالف باسم آخر. فقد تريد أن تنظر إليه أو أن تستخرج منه شيئًا."
+ },
+ "aaef46239625": {
+  "en": "Losing a file this way is rare, and it happens to somebody who did nothing wrong. Twenty lines prevent it. Look for the one file in your project that nobody could create again, and start there.",
+  "t": "فقدان ملف بهذه الطريقة نادر، ويحدث لشخص لم يفعل شيئًا خاطئًا. وتمنعه عشرون سطرًا. ابحث عن الملف الوحيد في مشروعك الذي لا يستطيع أحد إنشاءه من جديد، وابدأ به."
+ },
+ "ad2eeadce267": {
+  "en": "<strong>The backup is one save old.</strong> You can lose the last change, but not the last two years.",
+  "t": "<strong>النسخة الاحتياطية أقدم بعملية حفظ واحدة.</strong> قد تفقد آخر تغيير، لكن لا آخر سنتين."
+ },
+ "adca0ff4905f": {
+  "en": "The new file gets the real name. <a href=\"https://docs.python.org/3/library/os.html#os.replace\">Renaming happens in one piece</a>, so there is never half a file with that name.",
+  "t": "يحصل الملف الجديد على الاسم الحقيقي. <a href=\"https://docs.python.org/3/library/os.html#os.replace\">تحدث إعادة التسمية دفعة واحدة</a>، فلا يوجد أبدًا نصف ملف بذلك الاسم."
+ },
+ "ae6a931822f5": {
+  "en": "<strong>Option A: Open the file and write.</strong> It’s what every tutorial shows, and what an AI agent usually writes unless you ask for more. It works until the wrong moment.",
+  "t": "<strong>الخيار أ: أن تفتح الملف وتكتب.</strong> هذا ما يعرضه كل درس تعليمي، وما يكتبه وكيل الذكاء الاصطناعي عادة ما لم تطلب أكثر. ينجح حتى اللحظة الخطأ."
+ },
+ "b03343a1737d": {
+  "en": "<code>fsync</code> waits until it is really on the disk. Without it, the computer may say “done” while the content is still in memory.",
+  "t": "تنتظر <code>fsync</code> حتى يصبح على القرص فعلًا. من دونها قد يقول الحاسوب «تم» والمحتوى ما زال في الذاكرة."
+ },
+ "b6aff5507cc8": {
+  "en": "The order of the steps is everything:",
+  "t": "ترتيب الخطوات هو كل شيء:"
+ },
+ "b929ade0ac21": {
+  "en": "If your business depends on a file like that, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you keep it whole.",
+  "t": "إن كان عملك يعتمد على ملف كهذا، فيمكن لـ <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> مساعدتك على إبقائه سليمًا."
+ },
+ "cd98374b3f13": {
+  "en": "<strong>Stopping a program isn’t the same as a power cut.</strong> This test covers the first. For the second, <code>fsync</code> is the important line, and nobody has cut the power here to check it.",
+  "t": "<strong>إيقاف برنامج ليس مثل انقطاع الكهرباء.</strong> يغطي هذا الاختبار الأول. أما للثاني فالسطر المهم هو <code>fsync</code>، ولم يقطع أحد الكهرباء هنا ليتحقق من ذلك."
+ },
+ "d195dfb6bf16": {
+  "en": "This one starts the writer, stops it at a random moment without a warning, and looks at what’s left. Save it as <code>pull_the_plug.py</code>:",
+  "t": "يشغّل هذا الكاتب، ويوقفه في لحظة عشوائية دون إنذار، وينظر إلى ما تبقى. احفظه باسم <code>pull_the_plug.py</code>:"
+ },
+ "e1250e864a7a": {
+  "en": "Step 3: Pull the plug",
+  "t": "الخطوة 3: انزع القابس"
+ },
+ "e3d50135c617": {
+  "en": "<strong>It doesn’t help against wrong content.</strong> If your program saves an empty list on purpose, the empty list is saved very safely. After the next save, the backup is empty too.",
+  "t": "<strong>لا تنفع ضد المحتوى الخاطئ.</strong> إن حفظ برنامجك قائمة فارغة عمدًا، حُفظت القائمة الفارغة بأمان شديد. وبعد الحفظ التالي تصبح النسخة الاحتياطية فارغة أيضًا."
+ },
+ "e42d881ac1be": {
+  "en": "<strong>Option C: Write a new file, then swap the names.</strong> For one file with settings, a saved game or a short list, that is enough. It’s about twenty lines.",
+  "t": "<strong>الخيار ج: أن تكتب ملفًا جديدًا ثم تبدّل الاسمين.</strong> لملف واحد فيه إعدادات أو لعبة محفوظة أو قائمة قصيرة، يكفي هذا. وهو نحو عشرين سطرًا."
+ },
+ "f229e2815a54": {
+  "en": "Now we want proof. This program does nothing but save. Its first argument says how. Save it as <code>writer.py</code>:",
+  "t": "نريد الآن دليلًا. لا يفعل هذا البرنامج شيئًا سوى الحفظ. ويقول وسيطه الأول كيف. احفظه باسم <code>writer.py</code>:"
+ }
+}

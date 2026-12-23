@@ -1,0 +1,194 @@
+{
+ "03453c3b8852": {
+  "en": "Step 2: Ask for a report with five parts",
+  "t": "2단계: 다섯 부분짜리 보고 요구하기"
+ },
+ "176297feb126": {
+  "en": "The last three words did the work. The agent let a computer player run the minigame and wrote down how long every frame took. A normal frame took about 12 ms. One frame took 75 to 93 ms, and it was always the same one: the moment the word “Perfect” appeared for the first time.",
+  "t": "일을 해낸 것은 마지막 몇 마디였습니다. 에이전트는 컴퓨터 플레이어에게 미니게임을 시키고 프레임마다 얼마나 걸렸는지 적었습니다. 보통 프레임은 12 ms쯤 걸렸습니다. 한 프레임만 75~93 ms가 걸렸고, 늘 같은 프레임이었습니다. “Perfect”라는 말이 처음 나타나는 순간입니다."
+ },
+ "1c0395fea3c2": {
+  "en": "Beat Notes",
+  "t": "Beat Notes"
+ },
+ "1c85c5ee0861": {
+  "en": "23.8 ms",
+  "t": "23.8 ms"
+ },
+ "1f79ebba800c": {
+  "en": "If the second table looked like the first one, the cause would have been something else, and you would know it right away.",
+  "t": "두 번째 표가 첫 번째와 같았다면 원인은 다른 것이고, 바로 알 수 있었을 것입니다."
+ },
+ "235596143df3": {
+  "en": "When Your AI Fixes the Wrong Thing Quickly: Finding the Cause First · Blog",
+  "t": "AI가 엉뚱한 것을 빨리 고칠 때: 원인부터 찾기 · 블로그"
+ },
+ "250755764105": {
+  "en": "25.7 ms",
+  "t": "25.7 ms"
+ },
+ "344ba9aeccc0": {
+  "en": "86.1 ms",
+  "t": "86.1 ms"
+ },
+ "35adf05ca99c": {
+  "en": "When it can’t be reproduced",
+  "t": "재현할 수 없을 때"
+ },
+ "35aee86cb1c6": {
+  "en": "191.8 ms",
+  "t": "191.8 ms"
+ },
+ "39024ea1c60f": {
+  "en": "The fix was to draw one of each, out of sight, before the minigame starts. <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/448\">The numbers</a>:",
+  "t": "해결은 미니게임이 시작되기 전에 보이지 않는 곳에서 종류마다 하나씩 그려 두는 것이었습니다. <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/448\">숫자</a>는 이렇습니다."
+ },
+ "3b587fc99335": {
+  "en": "If your software has a problem that was “fixed” three times already, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you find out what it is.",
+  "t": "소프트웨어에 이미 세 번 “고친” 문제가 있다면, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a>가 그 정체를 알아내도록 도와드립니다."
+ },
+ "4af762b93869": {
+  "en": "Step 3: Measure what is slow, and which time it was slow",
+  "t": "3단계: 무엇이 느린지, 그리고 몇 번째가 느렸는지 재기"
+ },
+ "5e8f3ad8c256": {
+  "en": "An average hides a freeze. One slow order in 400 changes the average by almost nothing. So look at the slowest run, and at <em>when</em> it happened.",
+  "t": "평균은 멈춤을 숨깁니다. 400개 중 느린 주문 하나는 평균을 거의 바꾸지 않습니다. 그러니 가장 느린 실행과 그것이 <em>언제</em> 일어났는지를 보세요."
+ },
+ "6a9349e2a317": {
+  "en": "24.4 ms",
+  "t": "24.4 ms"
+ },
+ "73b1767d4253": {
+  "en": "Slowest frame before",
+  "t": "수정 전 가장 느린 프레임"
+ },
+ "77521afa8a38": {
+  "en": "When Your AI Fixes the Wrong Thing Quickly: Finding the Cause First",
+  "t": "AI가 엉뚱한 것을 빨리 고칠 때: 원인부터 찾기"
+ },
+ "77b54d30f626": {
+  "en": "And this as <code>orders.py</code>. It prints 400 orders, and every 50th one needs a shipping label:",
+  "t": "그리고 이것을 <code>orders.py</code>로 저장하세요. 주문 400개를 출력하고, 50번째마다 배송 라벨이 필요합니다."
+ },
+ "78471e2eebfc": {
+  "en": "Sometimes the agent can’t make it happen. My phone showed a spike when I tapped the home screen, and on the agent’s computer there was none. <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/587\">It said so</a>: “I couldn’t make a tap spike on a computer.”",
+  "t": "에이전트가 일어나게 하지 못할 때도 있습니다. 제 휴대폰은 홈 화면을 탭하면 치솟는 막대를 보여 줬는데, 에이전트의 컴퓨터에서는 없었습니다. <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/587\">에이전트는 그렇게 말했습니다</a>. “컴퓨터에서는 탭으로 치솟게 할 수 없었습니다.”"
+ },
+ "786442503da2": {
+  "en": "Then it improved the tool instead of guessing. The game has a small graph of its speed, and each bar in it is now split in three colors: the game’s own work, the drawing, and everything else. The pull request ends with “Next time a tap spikes, a screenshot of the graph will tell us which.”",
+  "t": "그런 다음 추측하는 대신 도구를 개선했습니다. 게임에는 속도를 보여 주는 작은 그래프가 있고, 이제 막대마다 세 가지 색으로 나뉩니다. 게임 자체의 일, 그리기, 그리고 나머지 전부입니다. 풀 리퀘스트는 이렇게 끝납니다. “다음에 탭이 치솟으면, 그래프 스크린샷이 어느 쪽인지 말해 줄 것입니다.”"
+ },
+ "7fd481cedff5": {
+  "en": "Put this in your rules file:",
+  "t": "이것을 규칙 파일에 넣으세요."
+ },
+ "84c2724312d5": {
+  "en": "The agent was fast, and its idea was reasonable. Nobody checked whether it was true.",
+  "t": "에이전트는 빨랐고 생각도 그럴듯했습니다. 그것이 사실인지 아무도 확인하지 않았습니다."
+ },
+ "85b37aacf3cf": {
+  "en": "I noticed that sometimes it “skips” ahead like it’s hitching. I think too much stuff happening on screen? Do some research.",
+  "t": "가끔 버벅이는 것처럼 앞으로 “건너뛰는” 걸 봤어. 화면에서 너무 많은 일이 벌어져서 그런 것 같은데? 조사 좀 해 봐."
+ },
+ "8968f55ab9f0": {
+  "en": "An AI agent can write a wrong fix as quickly as a right one, and both come with a confident summary. Asking for the cause takes a few more minutes. You get a fix that you can check, and a list of ideas that nobody has to try again.",
+  "t": "AI 에이전트는 틀린 수정을 맞는 수정만큼 빨리 쓰고, 둘 다 자신만만한 요약이 붙습니다. 원인을 묻는 데는 몇 분이 더 듭니다. 확인할 수 있는 수정과, 아무도 다시 해 볼 필요 없는 생각의 목록을 얻습니다."
+ },
+ "8aa92142c240": {
+  "en": "<strong>“First time” is only one kind of slow.</strong> Memory that fills up, a busy network and a slow disk show different patterns. The habit is the same: which one, and when?",
+  "t": "<strong>“처음”은 느림의 한 종류일 뿐입니다.</strong> 차오르는 메모리, 바쁜 네트워크, 느린 디스크는 다른 모양을 보입니다. 습관은 같습니다. 어느 것이, 언제?"
+ },
+ "90b86052389a": {
+  "en": "In my open source game, <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a>, a rhythm minigame sometimes jumped ahead. <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/447\">My report</a> came with a guess:",
+  "t": "제 오픈 소스 게임 <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a>에서 리듬 미니게임이 가끔 앞으로 건너뛰었습니다. <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/447\">제 보고</a>에는 추측이 딸려 있었습니다."
+ },
+ "915fa56d32f1": {
+  "en": "Stop an AI agent from fixing its first guess. Ask for a measurement, the cause, what it isn't, and a before and after. With a small Python timer to copy.",
+  "t": "AI 에이전트가 첫 추측을 바로 고치지 못하게 하세요. 측정, 원인, 원인이 아닌 것, 전과 후를 요구하세요. 복사해 쓸 작은 Python 타이머 포함."
+ },
+ "91951f17baf5": {
+  "en": "<strong>Not every bug needs this.</strong> For a spelling mistake, skip the report.",
+  "t": "<strong>모든 버그에 필요하지는 않습니다.</strong> 맞춤법 실수라면 보고는 건너뛰세요."
+ },
+ "91fb9c14b50e": {
+  "en": "Your order page freezes for a moment, once in a while. You ask an AI agent to fix it. It reads the code, says that there is too much on the page, and removes half of the pictures. The page looks worse, and it still freezes.",
+  "t": "주문 페이지가 가끔 잠깐 멈춥니다. AI 에이전트에게 고쳐 달라고 합니다. 코드를 읽고, 페이지에 너무 많은 것이 있다며 사진 절반을 뺍니다. 페이지는 더 나빠 보이고, 여전히 멈춥니다."
+ },
+ "93a396062c7b": {
+  "en": "Run <code>python orders.py</code>:",
+  "t": "<code>python orders.py</code>를 실행하세요."
+ },
+ "96c95f6a313a": {
+  "en": "Step 1: Send the guess as a guess",
+  "t": "1단계: 추측은 추측이라고 보내기"
+ },
+ "9a888c46d4d5": {
+  "en": "<strong>Option B: Debug it yourself.</strong> You learn the most this way. It also takes the longest, and you may not know the code.",
+  "t": "<strong>옵션 B: 직접 디버그하기.</strong> 가장 많이 배웁니다. 가장 오래 걸리기도 하고, 코드를 모를 수도 있습니다."
+ },
+ "a82ca825a13e": {
+  "en": "If the agent had believed me, it would have removed things from the screen. The minigame would have less in it, and it would still skip.",
+  "t": "에이전트가 저를 믿었다면 화면에서 이것저것 뺐을 것입니다. 미니게임은 허전해지고 여전히 건너뛰었을 것입니다."
+ },
+ "bbcbcd000a13": {
+  "en": "Your idea about the cause is useful, and you should send it. Say that it’s a guess, because an agent tends to agree with you:",
+  "t": "원인에 대한 당신의 생각은 쓸모 있으니 보내야 합니다. 추측이라고 말하세요. 에이전트는 당신에게 동의하는 경향이 있기 때문입니다."
+ },
+ "bffb939134a8": {
+  "en": "Part 3 is the one that people leave out. It stops the next person, or the next AI, from trying the same wrong idea again. In my ticket it says that the sounds load in under half a millisecond and that “too much on screen” isn’t the problem.",
+  "t": "사람들이 빼먹는 것은 3번입니다. 다음 사람이나 다음 AI가 같은 틀린 생각을 다시 해 보지 않게 막아 줍니다. 제 티켓에는 소리가 0.5밀리초도 안 걸려 로드된다는 것과 “화면에 너무 많다”는 것이 문제가 아니라는 것이 적혀 있습니다."
+ },
+ "c676d9b10045": {
+  "en": "Save this as <code>slowest.py</code>:",
+  "t": "이것을 <code>slowest.py</code>로 저장하세요."
+ },
+ "c79c2f74cbcd": {
+  "en": "Step 4: Fix it, and run the same measurement",
+  "t": "4단계: 고치고, 같은 측정을 돌리기"
+ },
+ "cdeb693cedf8": {
+  "en": "This article shows how to ask for the cause before the fix, what a good answer looks like, and a small tool that finds one common cause of a freeze.",
+  "t": "이 글은 고치기 전에 원인을 묻는 법, 좋은 답이 어떤 모습인지, 그리고 멈춤의 흔한 원인 하나를 찾는 작은 도구를 보여 줍니다."
+ },
+ "de02ea3d4d65": {
+  "en": "That is a good result. If you can’t find the cause today, make sure that the next time it happens leaves a trace.",
+  "t": "좋은 결과입니다. 오늘 원인을 찾을 수 없다면, 다음에 일어날 때 흔적이 남게 하세요."
+ },
+ "dffdadf975c5": {
+  "en": "A guess, a measurement, and a list of what it isn't.",
+  "t": "추측 하나, 측정 하나, 그리고 원인이 아닌 것의 목록."
+ },
+ "e6e97e768baa": {
+  "en": "Slowest frame after",
+  "t": "수정 후 가장 느린 프레임"
+ },
+ "e9095156dae8": {
+  "en": "My guess was wrong. The graphics card had to prepare itself the first time each kind of thing was drawn, and that happened in the middle of play. The amount of things on the screen made no difference.",
+  "t": "제 추측은 틀렸습니다. 그래픽 카드는 어떤 종류의 것을 처음 그릴 때마다 준비를 해야 했고, 그 일이 플레이 도중에 일어났습니다. 화면에 있는 것의 양은 상관이 없었습니다."
+ },
+ "e914c1222ae5": {
+  "en": "<strong>A measurement is only true for that computer.</strong> My numbers came from a machine without a graphics card. The pull request says that it was still worth a look on a phone.",
+  "t": "<strong>측정은 그 컴퓨터에서만 사실입니다.</strong> 제 숫자는 그래픽 카드가 없는 컴퓨터에서 나왔습니다. 풀 리퀘스트에도 휴대폰에서 볼 가치가 여전히 있다고 적혀 있습니다."
+ },
+ "e9c555f32cff": {
+  "en": "<strong>Option C: Make it prove the cause first.</strong> The agent measures, says what it found and what it ruled out, and changes the code after that. You can follow the reasoning, even if you can’t read the code.",
+  "t": "<strong>옵션 C: 먼저 원인을 증명하게 하기.</strong> 에이전트가 재고, 무엇을 찾았고 무엇을 배제했는지 말한 다음 코드를 바꿉니다. 코드를 읽지 못해도 논리는 따라갈 수 있습니다."
+ },
+ "e9cae9bb5948": {
+  "en": "<strong>Option A: Let it fix its first idea.</strong> When the bug is a typo, this is the quickest way. When it isn’t, you get changes that you didn’t need, and the bug stays.",
+  "t": "<strong>옵션 A: 첫 생각대로 고치게 두기.</strong> 버그가 오타라면 가장 빠른 길입니다. 아니라면 필요 없는 변경이 생기고 버그는 남습니다."
+ },
+ "ed5f918639ae": {
+  "en": "The fix is the same as in my game. Do the slow thing once, before anybody waits for it. One line above the loop is enough:",
+  "t": "해결은 제 게임과 같습니다. 누군가 기다리기 전에 느린 일을 한 번 해 두세요. 반복문 위에 한 줄이면 충분합니다."
+ },
+ "f0dbc647ba04": {
+  "en": "78.9 ms",
+  "t": "78.9 ms"
+ },
+ "fe61ddad062f": {
+  "en": "Labels aren’t slow. The <em>first</em> label is slow, by more than 200 times, because Python loads a part that it didn’t need until then. “Labels are slow, use fewer of them” would have been the wrong fix, and it would have sounded right.",
+  "t": "라벨이 느린 것이 아닙니다. <em>첫</em> 라벨이 200배 넘게 느립니다. Python이 그때까지 필요 없던 부분을 로드하기 때문입니다. “라벨은 느리니 줄이자”는 틀린 수정이었을 것이고, 옳게 들렸을 것입니다."
+ }
+}

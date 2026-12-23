@@ -1,0 +1,166 @@
+{
+ "0358ec4bb3bf": {
+  "en": "Teach a touch-only app the keyboard and a game controller by sending every press through one function. A seat map in JavaScript, tested with four kinds of input.",
+  "t": "Ajari aplikasi yang hanya mengenal sentuhan untuk memahami keyboard dan controller dengan mengirim setiap tekanan lewat satu fungsi. Peta kursi dalam JavaScript, diuji dengan empat jenis masukan."
+ },
+ "06c001e839fc": {
+  "en": "It wasn’t, because <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/520\">none of those games looks at the screen itself</a>. They only know “a finger is down at this spot”. The computer player that tests them had already been using the same door. So a controller became <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/524\">two virtual fingers</a>: each stick moves one, and a button puts it down. No minigame was changed for it.",
+  "t": "Ternyata tidak, karena <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/520\">tidak satu pun gim itu melihat layar secara langsung</a>. Mereka hanya tahu “ada jari yang menempel di titik ini”. Pemain komputer yang mengujinya sudah memakai pintu yang sama. Maka controller menjadi <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/524\">dua jari virtual</a>: setiap stik menggerakkan satu, dan sebuah tombol menurunkannya. Tidak ada gim mini yang diubah untuk itu."
+ },
+ "0d8d0f72e6b9": {
+  "en": "Games out of 40",
+  "t": "Gim dari 40"
+ },
+ "12ea01dc9d80": {
+  "en": "This is the promise, so test exactly that. Here, <a href=\"https://playwright.dev/\">Playwright</a> picks the same seat in four ways, with a pretend controller for the last one:",
+  "t": "Itulah janjinya, jadi ujilah persis hal itu. Di sini, <a href=\"https://playwright.dev/\">Playwright</a> memilih kursi yang sama dengan empat cara, dengan controller pura-pura untuk yang terakhir:"
+ },
+ "14272ce96272": {
+  "en": "A map of 48 seats in 6 rows. Seat B3 is green, and an orange ring, the cursor, is on the seat below and to the right of it. Under the map it says “Seat B3”",
+  "t": "Peta berisi 48 kursi dalam 6 baris. Kursi B3 berwarna hijau, dan cincin oranye, yaitu kursornya, berada di kursi di kanan bawahnya. Di bawah peta tertulis “Seat B3”"
+ },
+ "16864d0ff395": {
+  "en": "Step 1: The page",
+  "t": "Langkah 1: Halamannya"
+ },
+ "1836b2f83641": {
+  "en": "<strong>It doesn’t make everything pleasant.</strong> Forty seats with arrow keys are fine. Four thousand are not, and there you want a search box or a list.",
+  "t": "<strong>Ini tidak membuat semuanya nyaman.</strong> Empat puluh kursi dengan tombol panah tidak masalah. Empat ribu bermasalah, dan di sana Anda butuh kotak pencarian atau daftar."
+ },
+ "207737d284d0": {
+  "en": "This article shows how to avoid the second version. The trick is that the map never learns what a keyboard is.",
+  "t": "Artikel ini menunjukkan cara menghindari versi kedua. Triknya, peta itu tidak pernah tahu apa itu keyboard."
+ },
+ "2347475963e6": {
+  "en": "Fine with a faster cursor",
+  "t": "Baik dengan kursor yang lebih cepat"
+ },
+ "2bccb0584dc4": {
+  "en": "The next feature will want to go around it. Somebody adds a double click directly to the map, and the keyboard is left out again. One rule prevents it:",
+  "t": "Fitur berikutnya akan ingin memutarinya. Seseorang menambahkan klik ganda langsung ke peta, dan keyboard tertinggal lagi. Satu aturan mencegahnya:"
+ },
+ "2db2d617b053": {
+  "en": "Supporting another device sounds like building the app again. It’s much less if the app never knew about devices in the first place. Before you add the keyboard, ask your agent where the presses come in, and make that one place.",
+  "t": "Mendukung perangkat lain terdengar seperti membuat aplikasinya dari awal lagi. Pekerjaannya jauh lebih sedikit kalau aplikasinya memang tidak pernah tahu soal perangkat. Sebelum Anda menambahkan keyboard, tanyakan kepada agen Anda dari mana tekanan itu masuk, dan jadikan satu tempat."
+ },
+ "372e3cf970e3": {
+  "en": "What went wrong in the game",
+  "t": "Apa yang salah di gim itu"
+ },
+ "3d72995a8830": {
+  "en": "When Your App Only Understands a Finger: Adding a Keyboard Without a Rewrite · Blog",
+  "t": "Saat Aplikasi Anda Hanya Mengerti Jari: Menambahkan Keyboard Tanpa Menulis Ulang · Blog"
+ },
+ "4a06dfe51229": {
+  "en": "Then the agent measured how well that works, with a test player that has to steer a cursor to where a finger would simply land:",
+  "t": "Lalu agen mengukur seberapa baik cara itu bekerja, dengan pemain uji yang harus mengarahkan kursor ke tempat yang tinggal disentuh oleh jari:"
+ },
+ "4e0094f9a285": {
+  "en": "<strong>The first idea for the mouse was wrong.</strong> A mouse is one finger, and some games need two. First, the computer got one half of the screen and the player got the other. Then came a game with two targets side by side in the middle. Now the computer plays whichever finger is farther away from the mouse.",
+  "t": "<strong>Ide pertama untuk mouse ternyata salah.</strong> Mouse adalah satu jari, dan beberapa gim butuh dua. Awalnya, komputer mendapat separuh layar dan pemain mendapat separuh lainnya. Lalu datang gim dengan dua sasaran berdampingan di tengah. Sekarang komputer memainkan jari mana pun yang lebih jauh dari mouse."
+ },
+ "5062d438739a": {
+  "en": "<strong>Option B: Build a separate version.</strong> A plain list of seats, for example. For some people that is the better tool, and it’s worth having. It doesn’t help somebody who wants to see where the seat is.",
+  "t": "<strong>Opsi B: Buat versi terpisah.</strong> Misalnya daftar kursi biasa. Bagi sebagian orang itu alat yang lebih baik, dan layak dimiliki. Itu tidak membantu orang yang ingin melihat di mana letak kursinya."
+ },
+ "5b8b8b57074e": {
+  "en": "Step 3: Test that all of them end up at the same seat",
+  "t": "Langkah 3: Uji bahwa semuanya berakhir di kursi yang sama"
+ },
+ "5e0843801a5d": {
+  "en": "<strong>A game had looked through the keyhole.</strong> Two of the minigames <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/1052\">only listened to finger number 0</a>. A real finger usually has that number, and the controller’s didn’t, so those two couldn’t be won. A new test now plays every game with another number.",
+  "t": "<strong>Ada gim yang mengintip lewat lubang kunci.</strong> Dua dari gim mininya <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/1052\">hanya mendengarkan jari nomor 0</a>. Jari sungguhan biasanya punya nomor itu, dan jari controller tidak, sehingga kedua gim itu tidak bisa dimenangkan. Kini sebuah pengujian baru memainkan setiap gim dengan nomor lain."
+ },
+ "69eff9dd0ca4": {
+  "en": "My open source game, <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a>, was made for fingers. It had 40 small games when I asked for controllers and keyboards too. That sounds like 40 pieces of work.",
+  "t": "Gim open source saya, <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a>, dibuat untuk jari. Isinya 40 gim kecil ketika saya meminta controller dan keyboard juga. Kedengarannya seperti 40 pekerjaan."
+ },
+ "6d381d59536c": {
+  "en": "The browser helps with part 2. A <code>pointerdown</code> event comes from a mouse, a finger or a pen, so one line covers all three.",
+  "t": "Browser membantu di bagian 2. Peristiwa <code>pointerdown</code> datang dari mouse, jari, atau pena, jadi satu baris mencakup ketiganya."
+ },
+ "7123a15dceb6": {
+  "en": "Step 4: Protect the door",
+  "t": "Langkah 4: Lindungi pintunya"
+ },
+ "75a0531e63cf": {
+  "en": "If a part of your website only works for some of your customers, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you open it for the others.",
+  "t": "Kalau ada bagian situs web Anda yang hanya berfungsi untuk sebagian pelanggan, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> dapat membantu Anda membukanya untuk yang lain."
+ },
+ "848a8d6a6f19": {
+  "en": "<strong>Ask somebody who uses it.</strong> The tests press keys. They don’t know what it’s like to depend on them.",
+  "t": "<strong>Tanyakan kepada orang yang memakainya.</strong> Pengujian menekan tombol. Pengujian tidak tahu rasanya bergantung pada tombol itu."
+ },
+ "8bd901ee85c0": {
+  "en": "A module needs a small web server, so run <code>python -m http.server</code> in the folder, and open the address that it shows.",
+  "t": "Sebuah modul butuh server web kecil, jadi jalankan <code>python -m http.server</code> di folder itu, dan buka alamat yang ditampilkannya."
+ },
+ "9a3f6f58151d": {
+  "en": "One door for every press, and 40 games that never noticed.",
+  "t": "Satu pintu untuk setiap tekanan, dan 40 gim yang tidak pernah menyadarinya."
+ },
+ "a0e80995d06d": {
+  "en": "<code>tabindex=\"0\"</code> lets people reach the map with the Tab key. The line under it is read aloud by screen readers whenever it changes.",
+  "t": "<code>tabindex=\"0\"</code> membuat orang bisa mencapai peta dengan tombol Tab. Baris di bawahnya dibacakan oleh pembaca layar setiap kali berubah."
+ },
+ "a15490a74fe9": {
+  "en": "Step 2: The door, and three translators",
+  "t": "Langkah 2: Pintunya, dan tiga penerjemah"
+ },
+ "a6913ceba822": {
+  "en": "You ask what it would take. The map’s code is full of mouse positions, so the first answer is a second version of the map, for the keyboard. From then on, every change has to be made twice.",
+  "t": "Anda bertanya apa yang dibutuhkan. Kode petanya penuh dengan posisi mouse, jadi jawaban pertamanya adalah versi kedua dari peta itu, untuk keyboard. Sejak saat itu, setiap perubahan harus dibuat dua kali."
+ },
+ "b052babc722c": {
+  "en": "Fine right away",
+  "t": "Langsung baik"
+ },
+ "b3ad9b552260": {
+  "en": "<strong>Option C: One door.</strong> The app has a single function for “somebody pressed here”. Each device gets a small translator that calls it.",
+  "t": "<strong>Opsi C: Satu pintu.</strong> Aplikasi punya satu fungsi untuk “ada yang menekan di sini”. Setiap perangkat mendapat penerjemah kecil yang memanggilnya."
+ },
+ "c72840fb33e6": {
+  "en": "<strong>Option A: Handle each device where it’s needed.</strong> The map has code for the mouse, and next to it code for the keyboard, and later code for touch. They slowly begin to behave differently.",
+  "t": "<strong>Opsi A: Tangani setiap perangkat di tempat yang membutuhkannya.</strong> Peta punya kode untuk mouse, di sebelahnya kode untuk keyboard, dan nanti kode untuk sentuhan. Perlahan-lahan perilakunya mulai berbeda."
+ },
+ "cba5f0da7cc4": {
+  "en": "Save this as <code>seats.js</code> next to it:",
+  "t": "Simpan ini sebagai <code>seats.js</code> di sebelahnya:"
+ },
+ "cbb7c082940d": {
+  "en": "One door doesn’t make you perfect. Two things are worth knowing:",
+  "t": "Satu pintu tidak membuat Anda sempurna. Dua hal layak diketahui:"
+ },
+ "d0a982f6fa7c": {
+  "en": "When Your App Only Understands a Finger: Adding a Keyboard Without a Rewrite",
+  "t": "Saat Aplikasi Anda Hanya Mengerti Jari: Menambahkan Keyboard Tanpa Menulis Ulang"
+ },
+ "d36dcf516a3f": {
+  "en": "The six have targets that pop up anywhere. A finger is there at once, and a cursor has to travel. So one door gave me most of the work for free, and a short, honest list of the rest.",
+  "t": "Keenam gim itu punya sasaran yang muncul di mana saja. Jari langsung sampai di sana, sedangkan kursor harus berjalan. Jadi satu pintu memberi saya sebagian besar pekerjaannya secara gratis, dan daftar sisanya yang pendek dan jujur."
+ },
+ "d3b313b26851": {
+  "en": "Look at part 1. <code>press</code> gets a point and finds the seat. It doesn’t know who called.",
+  "t": "Lihat bagian 1. <code>press</code> mendapat sebuah titik dan menemukan kursinya. Ia tidak tahu siapa yang memanggil."
+ },
+ "d5aad14491b6": {
+  "en": "Parts 3 and 4 share a cursor. The arrow keys move it by one seat, and the stick moves it smoothly. Both end in the same <code>press</code>:",
+  "t": "Bagian 3 dan 4 berbagi satu kursor. Tombol panah menggesernya satu kursi, dan stik menggerakkannya dengan halus. Keduanya berakhir di <code>press</code> yang sama:"
+ },
+ "eb4d982bbcad": {
+  "en": "Need their own idea for a controller",
+  "t": "Butuh ide sendiri untuk controller"
+ },
+ "edd51aa51984": {
+  "en": "The keyboard’s part is short: press Tab, then right, right, down and space. Ask your agent for the other three.",
+  "t": "Bagian keyboard-nya pendek: tekan Tab, lalu kanan, kanan, bawah, dan spasi. Mintalah tiga yang lain kepada agen Anda."
+ },
+ "f29e65c4c4b8": {
+  "en": "<strong>It doesn’t replace the browser’s own buttons.</strong> A normal button already works with every device. Use this only for things that you draw yourself, such as maps, boards and charts.",
+  "t": "<strong>Ini tidak menggantikan tombol bawaan browser.</strong> Tombol biasa sudah berfungsi dengan setiap perangkat. Pakailah ini hanya untuk hal yang Anda gambar sendiri, seperti peta, papan, dan grafik."
+ },
+ "fc200737ce88": {
+  "en": "Your theater sells tickets on a website, and people pick their seat on a map. It works with a mouse, and it works on a phone. Then somebody writes that they can’t use a mouse, and that the map ignores their keyboard.",
+  "t": "Teater Anda menjual tiket di situs web, dan orang memilih kursinya di sebuah peta. Peta itu berfungsi dengan mouse, dan berfungsi di ponsel. Lalu seseorang menulis bahwa ia tidak bisa memakai mouse, dan bahwa petanya mengabaikan keyboard-nya."
+ }
+}

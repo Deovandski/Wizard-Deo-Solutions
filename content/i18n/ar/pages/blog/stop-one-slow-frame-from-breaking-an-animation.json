@@ -1,0 +1,126 @@
+{
+ "00578699199d": {
+  "en": "<strong>For plain CSS animations.</strong> The browser runs those by itself, and <a href=\"../let-the-device-do-the-animation/\">often without your code</a>.",
+  "t": "<strong>لحركات CSS البسيطة.</strong> يشغّلها المتصفح بنفسه، و<a href=\"../let-the-device-do-the-animation/\">غالبًا من دون شيفرتك</a>."
+ },
+ "0fa6006f66f5": {
+  "en": "In my open source game, <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a>, the notes of a rhythm minigame sometimes jumped ahead. The biggest freezes could be removed at the source. For any that were left, I asked: “maybe we should cap it to the frame rate? And choose either 30, 60 or 120 based on the phone resources?”",
+  "t": "في لعبتي مفتوحة المصدر، <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a>، كانت نغمات لعبة إيقاع مصغّرة تقفز أحيانًا إلى الأمام. أمكن إزالة أكبر حالات التجمد من مصدرها. وعما تبقى سألت: «ربما ينبغي أن نربطه بمعدل الإطارات؟ ونختار 30 أو 60 أو 120 بحسب موارد الهاتف؟»"
+ },
+ "11175fed3206": {
+  "en": "If you have ten animations, don’t add this to ten files. Find the one place that all of them get their time from. If there is no such place, that is the change to ask for first:",
+  "t": "إن كانت لديك عشر حركات، فلا تضف هذا إلى عشرة ملفات. اعثر على المكان الواحد الذي تأخذ منه كلها وقتها. وإن لم يكن هناك مكان كهذا، فذلك هو التغيير الذي تطلبه أولًا:"
+ },
+ "114382f0652c": {
+  "en": "The first line is the usual case. The computer was gone for 80 milliseconds, and the boxes moved as if it had been 33.",
+  "t": "السطر الأول هو الحالة المعتادة. غاب الحاسوب 80 مللي ثانية، وتحركت الصناديق كأنها كانت 33."
+ },
+ "193c47b879ad": {
+  "en": "<strong>Option A: Move a fixed step per picture.</strong> Nothing ever jumps. On a screen that draws 120 pictures a second, though, everything moves twice as fast as on one with 60.",
+  "t": "<strong>الخيار أ: أن تتحرك خطوة ثابتة في كل صورة.</strong> لا يقفز شيء أبدًا. لكن على شاشة ترسم 120 صورة في الثانية يتحرك كل شيء بضعف سرعته على شاشة ترسم 60."
+ },
+ "29165c74d1a9": {
+  "en": "Save this as <code>try.mjs</code> and run <code>node try.mjs</code>:",
+  "t": "احفظ هذا باسم <code>try.mjs</code> وشغّل <code>node try.mjs</code>:"
+ },
+ "35df51654912": {
+  "en": "<strong>Option C: Move by the time that has passed, up to a limit.</strong> Normal pictures are untouched. A freeze moves things a little, not all the way.",
+  "t": "<strong>الخيار ج: أن تتحرك بمقدار الوقت المنقضي، حتى حد معين.</strong> لا تُمس الصور العادية. ويحرّك التجمد الأشياء قليلًا، لا الطريق كله."
+ },
+ "3a85d7e2679f": {
+  "en": "Save this as <code>clock.js</code>:",
+  "t": "احفظ هذا باسم <code>clock.js</code>:"
+ },
+ "43978340663f": {
+  "en": "The hard part of option C is the limit. If you choose 33 milliseconds, a cheap phone that always needs 50 will run in slow motion forever.",
+  "t": "الجزء الصعب في الخيار ج هو الحد. إن اخترت 33 مللي ثانية، فإن هاتفًا رخيصًا يحتاج دائمًا إلى 50 سيعمل بالحركة البطيئة إلى الأبد."
+ },
+ "43eabfd05c06": {
+  "en": "If your app behaves on your desk and nowhere else, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you find out what it does out there.",
+  "t": "إن كان تطبيقك حسن السلوك على مكتبك ولا يحسنه في أي مكان آخر، فيمكن لـ <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> مساعدتك على معرفة ما يفعله هناك في الخارج."
+ },
+ "4a4f8b0f5b86": {
+  "en": "“It jumped” is hard to believe when it never happens on your computer. Your computer is probably fast, and it wasn’t doing anything else. Build for the moment when it is busy, and decide what should wait and what shouldn’t.",
+  "t": "من الصعب تصديق «لقد قفز» حين لا يحدث ذلك على حاسوبك أبدًا. حاسوبك سريع على الأرجح، ولم يكن يفعل شيئًا آخر. ابنِ للحظة التي يكون فيها مشغولًا، وقرر ما الذي ينبغي أن ينتظر وما الذي لا ينبغي."
+ },
+ "5c78cf785aef": {
+  "en": "The third line is the important one. A phone that always draws 30 pictures a second gets a higher limit by itself, so its normal pictures pass untouched.",
+  "t": "السطر الثالث هو المهم. الهاتف الذي يرسم دائمًا 30 صورة في الثانية يحصل من تلقاء نفسه على حد أعلى، فتمر صوره العادية دون مساس."
+ },
+ "6a2e9f1bf023": {
+  "en": "Step 4: Put it in one place",
+  "t": "الخطوة 4: ضعها في مكان واحد"
+ },
+ "6ecc0bb1d3fd": {
+  "en": "When not to use it",
+  "t": "متى لا تستخدمها"
+ },
+ "70d77ce97323": {
+  "en": "When One Slow Moment Makes Everything Jump: Giving Your Animation a Steadier Clock · Blog",
+  "t": "عندما تجعل لحظة بطيئة واحدة كل شيء يقفز: أعطِ حركتك ساعة أكثر ثباتًا · المدونة"
+ },
+ "728662e8ae94": {
+  "en": "It remembers how long the last 31 pictures took, puts those in order, and takes the one in the middle. That is the <em>median</em>, and it is the reason why this works. With an average, one long freeze would raise the limit for the next one. The one in the middle doesn’t care about a few strange values.",
+  "t": "تتذكر كم استغرقت آخر 31 صورة، وترتبها، وتأخذ التي في الوسط. هذا هو <em>الوسيط</em>، وهو سبب نجاح ذلك. فمع المتوسط كان تجمد طويل واحد سيرفع الحد للتجمد التالي. أما القيمة التي في الوسط فلا تهتم ببضع قيم غريبة."
+ },
+ "80d1b3d57628": {
+  "en": "The agent looked up how others do it. Game engines do have such a limit, but a very high one, because it is there to protect them from a much bigger problem. A freeze of 80 milliseconds goes straight through, and 80 milliseconds is enough to miss a note.",
+  "t": "بحث الوكيل كيف يفعل الآخرون ذلك. في محركات الألعاب حد كهذا فعلًا، لكنه مرتفع جدًا، لأنه موجود ليحميها من مشكلة أكبر بكثير. يمر تجمد مدته 80 مللي ثانية مباشرة، و80 مللي ثانية تكفي لتفويت نغمة."
+ },
+ "86b4b47aabf8": {
+  "en": "Thirty lines that turn a jump into a short pause.",
+  "t": "ثلاثون سطرًا تحوّل القفزة إلى توقف قصير."
+ },
+ "8ac758f64b66": {
+  "en": "<strong>Option B: Move by the time that has passed.</strong> This is what most tutorials teach, and the speed is right on every screen. After a freeze, all of the lost time arrives at once.",
+  "t": "<strong>الخيار ب: أن تتحرك بمقدار الوقت المنقضي.</strong> هذا ما تعلّمه معظم الدروس، والسرعة صحيحة على كل شاشة. لكن بعد التجمد يصل كل الوقت الضائع دفعة واحدة."
+ },
+ "8c4a7e3cb539": {
+  "en": "<strong>When several people see the same thing.</strong> Two players in one race need the same time, so a freeze has to be made up somewhere.",
+  "t": "<strong>حين يرى عدة أشخاص الشيء نفسه.</strong> يحتاج لاعبان في سباق واحد إلى الوقت نفسه، فلا بد من تعويض التجمد في مكان ما."
+ },
+ "94d588e4b932": {
+  "en": "<a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/450\">The answer</a> was a limit that the device sets for itself: <strong>at most twice the time of a normal picture on this device.</strong> One clock does that for all of the minigames, so none of them had to be changed.",
+  "t": "كانت <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/450\">الإجابة</a> حدًا يضعه الجهاز لنفسه: <strong>ضعف وقت الصورة العادية على هذا الجهاز على الأكثر.</strong> تفعل ذلك ساعة واحدة لكل الألعاب المصغّرة، فلم يلزم تغيير أي منها."
+ },
+ "9c9d09ffaede": {
+  "en": "It also doesn’t remove the freeze. Look for the reason first. This is for the ones that you can’t prevent, because somebody’s virus scanner has just started.",
+  "t": "كما أنها لا تزيل التجمد. ابحث عن السبب أولًا. هذه للحالات التي لا تستطيع منعها، لأن برنامج فحص الفيروسات لدى أحدهم قد بدأ للتو."
+ },
+ "9eb69bdaf818": {
+  "en": "The two fixed numbers are guard rails. The limit is never under 1/30 of a second, so that a fast screen may miss a picture without any effect. It is never over a tenth of a second, however slow the device is.",
+  "t": "الرقمان الثابتان حواجز أمان. لا يقل الحد أبدًا عن 1/30 من الثانية، حتى يمكن لشاشة سريعة أن تفوّت صورة دون أي أثر. ولا يزيد أبدًا على عُشر ثانية، مهما كان الجهاز بطيئًا."
+ },
+ "9ed5bb1eac99": {
+  "en": "The computer was busy for a moment. When it came back, the app looked at the clock, saw that time had passed, and moved every box to where it should be by now. The math was correct. The person never had a chance.",
+  "t": "كان الحاسوب مشغولًا لحظة. وحين عاد، نظر التطبيق إلى الساعة، ورأى أن وقتًا قد مضى، فنقل كل صندوق إلى حيث ينبغي أن يكون الآن. كان الحساب صحيحًا. ولم تكن أمام الشخص أي فرصة."
+ },
+ "a03a82a11541": {
+  "en": "<strong>When there’s music.</strong> If things have to match a song, follow the song’s position. The song doesn’t wait, so a steadier clock would slowly drift away from it.",
+  "t": "<strong>حين تكون هناك موسيقى.</strong> إن كان يجب أن تطابق الأشياء أغنية، فاتبع موضع الأغنية. الأغنية لا تنتظر، فستنحرف الساعة الأكثر ثباتًا عنها ببطء."
+ },
+ "a9ac8f1b7fd6": {
+  "en": "There are two clocks here, and that is on purpose. If the minute also slowed down during a freeze, a slow computer would give people more time. In the game, a test checks exactly that: a freeze of 250 milliseconds moves the fish by one small step, and the round’s timer by the full 250.",
+  "t": "هنا ساعتان، وذلك مقصود. لو أبطأت الدقيقة أيضًا أثناء التجمد، لمنح الحاسوب البطيء الناس وقتًا أطول. وفي اللعبة يفحص اختبار ذلك بالضبط: يحرّك تجمد مدته 250 مللي ثانية السمكة خطوة صغيرة واحدة، ويحرّك مؤقت الجولة 250 كاملة."
+ },
+ "b94305aea89a": {
+  "en": "This article shows how to build a clock that slows down for such a moment, without giving anybody extra time.",
+  "t": "توضح هذه المقالة كيف تبني ساعة تبطئ في لحظة كهذه، دون أن تمنح أحدًا وقتًا إضافيًا."
+ },
+ "c6d1deae3dc2": {
+  "en": "Step 3: Use it for what moves, and not for what counts",
+  "t": "الخطوة 3: استخدمها لما يتحرك لا لما يُحسب"
+ },
+ "d27f5ca147cb": {
+  "en": "Step 1: The clock",
+  "t": "الخطوة 1: الساعة"
+ },
+ "dcd6f9ed0cd9": {
+  "en": "Your warehouse training app shows boxes on a moving belt, and the trainee taps the ones that are damaged. For most people it works well. Then somebody says that a box “teleported” past them, and that they lost a point for it.",
+  "t": "يعرض تطبيق التدريب في مستودعك صناديق على سير متحرك، وينقر المتدرب التالف منها. يعمل ذلك جيدًا مع معظم الناس. ثم يقول أحدهم إن صندوقًا «انتقل آنيًا» متجاوزًا إياه، وإنه خسر نقطة بسببه."
+ },
+ "f75993db4fa9": {
+  "en": "Step 2: See what it does",
+  "t": "الخطوة 2: شاهد ما تفعله"
+ }
+}

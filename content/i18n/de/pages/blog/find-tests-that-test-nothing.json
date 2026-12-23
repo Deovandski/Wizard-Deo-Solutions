@@ -1,0 +1,158 @@
+{
+ "00c400b546ac": {
+  "en": "It makes one small change, runs the tests, puts the line back, and goes on to the next one. Commit your work before you run it, so that git can bring the file back if something interrupts the script.",
+  "t": "Es macht eine kleine Änderung, lässt die Tests laufen, stellt die Zeile wieder her und geht zur nächsten über. Committe deine Arbeit, bevor du es ausführst, damit git die Datei zurückholen kann, falls etwas das Skript unterbricht."
+ },
+ "07c76e1e83e1": {
+  "en": "When All Tests Pass and the App Is Broken: Finding Tests That Test Nothing · Blog",
+  "t": "Wenn alle Tests bestanden sind und die App kaputt ist: Tests finden, die nichts testen · Blog"
+ },
+ "1531274cb088": {
+  "en": "Save this as <code>break_it.py</code> in the same folder:",
+  "t": "Speichere das als <code>break_it.py</code> im selben Ordner:"
+ },
+ "1f625c82e80d": {
+  "en": "When All Tests Pass and the App Is Broken: Finding Tests That Test Nothing",
+  "t": "Wenn alle Tests bestanden sind und die App kaputt ist: Tests finden, die nichts testen"
+ },
+ "1f7d807f31e3": {
+  "en": "<strong>The missing edge.</strong> Shipping is tested for 20 and 200. The rule changes at 75, and nobody asks about 75.",
+  "t": "<strong>Die fehlende Grenze.</strong> Der Versand ist für 20 und 200 getestet. Die Regel wechselt bei 75, und nach 75 fragt niemand."
+ },
+ "21f728fd0182": {
+  "en": "<strong>The weak question.</strong> <code>assertTrue(to_pay(20))</code> accepts every amount except zero.",
+  "t": "<strong>Die schwache Frage.</strong> <code>assertTrue(to_pay(20))</code> akzeptiert jeden Betrag außer null."
+ },
+ "28d7b578fcf3": {
+  "en": "There are three tests now instead of four. Run the script again:",
+  "t": "Jetzt gibt es drei Tests statt vier. Führe das Skript noch einmal aus:"
+ },
+ "2b6ccaafef8b": {
+  "en": "The first line is the cheapest version of this whole article. A test that you have seen fail works. My game’s pull requests now say it in a sentence, such as “Without the fix, the new test fails all three checks. With it, it passes.”",
+  "t": "Die erste Zeile ist die billigste Fassung dieses ganzen Artikels. Ein Test, den du scheitern gesehen hast, funktioniert. Die Pull Requests meines Spiels sagen das jetzt in einem Satz, etwa: „Ohne die Korrektur scheitert der neue Test an allen drei Prüfungen. Mit ihr ist er bestanden.“"
+ },
+ "2d130f743af3": {
+  "en": "Step 3: Read the list",
+  "t": "Schritt 3: Lies die Liste"
+ },
+ "2f26bd922a83": {
+  "en": "<strong>It gets slow.</strong> Every change runs all of the tests. Use it on the files where a mistake costs money.",
+  "t": "<strong>Es wird langsam.</strong> Jede Änderung lässt alle Tests laufen. Nimm es für die Dateien, in denen ein Fehler Geld kostet."
+ },
+ "32985033e6f6": {
+  "en": "<strong>The script knows six kinds of mistakes.</strong> Bigger tools know many more. For Python, look at <a href=\"https://pypi.org/project/mutmut/\">mutmut</a>, and for JavaScript at <a href=\"https://stryker-mutator.io/\">Stryker</a>. The word to search for is “mutation testing”.",
+  "t": "<strong>Das Skript kennt sechs Arten von Fehlern.</strong> Größere Werkzeuge kennen viel mehr. Sieh dir für Python <a href=\"https://pypi.org/project/mutmut/\">mutmut</a> an und für JavaScript <a href=\"https://stryker-mutator.io/\">Stryker</a>. Der Suchbegriff lautet „Mutation Testing“."
+ },
+ "47887e285b43": {
+  "en": "<strong>Option A: Read all of the tests.</strong> You will find some. After the twentieth, they all look right.",
+  "t": "<strong>Option A: Alle Tests lesen.</strong> Einige findest du. Nach dem zwanzigsten sehen alle richtig aus."
+ },
+ "488864e799dd": {
+  "en": "This is <code>cart.py</code>:",
+  "t": "Das ist <code>cart.py</code>:"
+ },
+ "4c57e7e78983": {
+  "en": "Six of seven changes went unnoticed. You could have turned the total into a subtraction, and all of the tests would have passed. Each miss has one of three typical reasons:",
+  "t": "Sechs von sieben Änderungen blieben unbemerkt. Du hättest aus der Summe eine Subtraktion machen können, und alle Tests wären bestanden. Jede Lücke hat einen von drei typischen Gründen:"
+ },
+ "53ebe1563584": {
+  "en": "One more place to look",
+  "t": "Noch eine Stelle zum Nachsehen"
+ },
+ "580298b1a5b1": {
+  "en": "<strong>It can’t find code that is missing.</strong> If nobody thought about expired discount codes, there is no line to break.",
+  "t": "<strong>Es findet keinen fehlenden Code.</strong> Wenn niemand an abgelaufene Rabattcodes gedacht hat, gibt es keine Zeile, die man kaputt machen könnte."
+ },
+ "684d7b7417ed": {
+  "en": "You look at the test for discounts. It is there, it is green, and it goes through a list of cases. The list is empty.",
+  "t": "Du siehst dir den Test für Rabatte an. Er ist da, er ist grün, und er geht eine Liste von Fällen durch. Die Liste ist leer."
+ },
+ "6f36fef3847d": {
+  "en": "Look at the comment about the cache. Python keeps a compiled copy of each file, and if a change has the same length and happens within the same second, it can use the old copy. The first version of this script did exactly that. It reported a line as missed although a test covers it. A tool that looks for broken tests had tested nothing.",
+  "t": "Sieh dir den Kommentar zum Cache an. Python behält eine kompilierte Kopie jeder Datei, und wenn eine Änderung gleich lang ist und in derselben Sekunde passiert, kann es die alte Kopie nehmen. Die erste Fassung dieses Skripts tat genau das. Sie meldete eine Zeile als unbemerkt, obwohl ein Test sie abdeckt. Ein Werkzeug, das nach kaputten Tests sucht, hatte nichts getestet."
+ },
+ "703666347a50": {
+  "en": "Green tests can hide a broken app. A short Python script breaks your code one line at a time and lists every change that your tests don't notice.",
+  "t": "Grüne Tests können eine kaputte App verstecken. Ein kurzes Python-Skript macht deinen Code Zeile für Zeile kaputt und listet jede Änderung auf, die deine Tests nicht bemerken."
+ },
+ "7e54c1bb0928": {
+  "en": "AI agents write tests quickly, and it is easy to feel safe behind 40 green lines. Break one line and see what happens. If nobody complains, you know what to do next.",
+  "t": "KI-Agenten schreiben Tests schnell, und hinter 40 grünen Zeilen fühlt man sich leicht sicher. Mach eine Zeile kaputt, und schau, was passiert. Beschwert sich niemand, weißt du, was als Nächstes zu tun ist."
+ },
+ "85f0dd22c711": {
+  "en": "Step 1: A cart with suspicious tests",
+  "t": "Schritt 1: Ein Warenkorb mit verdächtigen Tests"
+ },
+ "89584acce5e9": {
+  "en": "And this is <code>test_cart.py</code>. It has four tests, with good names:",
+  "t": "Und das ist <code>test_cart.py</code>. Darin stehen vier Tests mit guten Namen:"
+ },
+ "8a1b263e087d": {
+  "en": "<strong>Some misses don’t matter.</strong> If a change makes no difference to anybody, you don’t need a test for it.",
+  "t": "<strong>Manche Lücken sind egal.</strong> Macht eine Änderung für niemanden einen Unterschied, brauchst du keinen Test dafür."
+ },
+ "953f39809b75": {
+  "en": "Step 4: Ask better questions",
+  "t": "Schritt 4: Stell bessere Fragen"
+ },
+ "95b8f8200414": {
+  "en": "<strong>The empty list.</strong> <code>test_discount</code> loops over no cases, so it checks nothing.",
+  "t": "<strong>Die leere Liste.</strong> <code>test_discount</code> geht keine Fälle durch, prüft also nichts."
+ },
+ "9f4376425650": {
+  "en": "<strong>The game in which you couldn’t fish.</strong> A small effect was added: the picture shakes when the main character is restless. One line had the wrong object in it. After that, when a fish bit, nothing happened. It is a fishing game, and for four days nobody could catch a fish. Every test passed. They checked the minigames one by one, but <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/868\">no test ever had a fish bite</a> on a real fishing trip and then looked whether a minigame started. An agent found it while it was taking screenshots.",
+  "t": "<strong>Das Spiel, in dem man nicht angeln konnte.</strong> Ein kleiner Effekt kam hinzu: Das Bild wackelt, wenn die Hauptfigur unruhig ist. In einer Zeile stand das falsche Objekt. Wenn danach ein Fisch anbiss, passierte nichts. Es ist ein Angelspiel, und vier Tage lang konnte niemand einen Fisch fangen. Jeder Test war bestanden. Sie prüften die Minispiele einzeln, aber <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/868\">kein Test ließ je einen Fisch anbeißen</a>, auf einer echten Angeltour, und sah dann nach, ob ein Minispiel startet. Ein Agent fand es, während er Screenshots machte."
+ },
+ "a4e2619d850f": {
+  "en": "A passing test tells you that nothing failed. It doesn’t tell you that anything was checked. This article shows how to find out, with a script that breaks your code on purpose.",
+  "t": "Ein bestandener Test sagt dir, dass nichts fehlgeschlagen ist. Er sagt dir nicht, dass etwas geprüft wurde. Dieser Artikel zeigt, wie du es herausfindest, mit einem Skript, das deinen Code absichtlich kaputt macht."
+ },
+ "b6db3c85d973": {
+  "en": "Step 5: Give your agent the rule",
+  "t": "Schritt 5: Gib deinem Agenten die Regel"
+ },
+ "be00b8b95df2": {
+  "en": "<code>python -m unittest</code> says “Ran 4 tests” and “OK”.",
+  "t": "<code>python -m unittest</code> meldet „Ran 4 tests“ und „OK“."
+ },
+ "c29ba7e91645": {
+  "en": "Break your code on purpose, and see who notices.",
+  "t": "Mach deinen Code absichtlich kaputt, und schau, wer es merkt."
+ },
+ "c3326ed3115c": {
+  "en": "<strong>Option B: Measure the coverage.</strong> A coverage tool shows which lines ran during the tests. A line can run without anybody looking at the result.",
+  "t": "<strong>Option B: Die Abdeckung messen.</strong> Ein Coverage-Werkzeug zeigt, welche Zeilen während der Tests gelaufen sind. Eine Zeile kann laufen, ohne dass jemand das Ergebnis ansieht."
+ },
+ "c53a17d804a4": {
+  "en": "The last line would have caught my fishing bug. Start a trip, wait for a bite, and check that a minigame is running.",
+  "t": "Die letzte Zeile hätte meinen Angel-Bug gefangen. Starte eine Tour, warte auf einen Biss, und prüfe, ob ein Minispiel läuft."
+ },
+ "c8fb2dabc63e": {
+  "en": "If you have inherited code with a lot of tests and little trust in them, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you find out which ones are awake.",
+  "t": "Wenn du Code mit vielen Tests und wenig Vertrauen in sie geerbt hast, kann <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> dir helfen herauszufinden, welche davon wach sind."
+ },
+ "c9fedb4e339e": {
+  "en": "<strong>Option C: Break the code and see whether a test complains.</strong> If you turn “+” into “-” and everything is still green, nobody is watching that line.",
+  "t": "<strong>Option C: Den Code kaputt machen und sehen, ob sich ein Test beschwert.</strong> Wenn du aus „+“ ein „-“ machst und alles bleibt grün, passt niemand auf diese Zeile auf."
+ },
+ "cce054b9a804": {
+  "en": "<strong>The test that skipped its first screen.</strong> One test opens every screen of the game and prints “SMOKE OK” if nothing breaks. It started a moment too early, so the first screen failed to open and was skipped, on every single run. The test <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/130\">still printed SMOKE OK</a>.",
+  "t": "<strong>Der Test, der seinen ersten Bildschirm übersprang.</strong> Ein Test öffnet jeden Bildschirm des Spiels und gibt „SMOKE OK“ aus, wenn nichts kaputtgeht. Er startete einen Moment zu früh, sodass der erste Bildschirm sich nicht öffnete und übersprungen wurde, bei jedem einzelnen Lauf. Der Test <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/130\">gab trotzdem SMOKE OK aus</a>."
+ },
+ "cebc5708c39e": {
+  "en": "It happened twice in my open source game, <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a>.",
+  "t": "In meinem Open-Source-Spiel <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a> ist das zweimal passiert."
+ },
+ "da0a7a899c5c": {
+  "en": "Step 2: Break it, one line at a time",
+  "t": "Schritt 2: Mach ihn kaputt, Zeile für Zeile"
+ },
+ "e463ca00a3a1": {
+  "en": "Your AI agent wrote the shopping cart and 40 tests for it. All of them pass, after every change, for weeks. Then a customer writes that the discount code does nothing.",
+  "t": "Dein KI-Agent hat den Warenkorb geschrieben und 40 Tests dafür. Alle sind bestanden, nach jeder Änderung, wochenlang. Dann schreibt ein Kunde, dass der Rabattcode nichts bewirkt."
+ },
+ "f51925714bd4": {
+  "en": "A test can also pass while the program complains. In my game, two tests printed errors to the log and ended with “OK” all the same. The build now <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/637\">reads the log too</a>, and it stops when it finds an error in there, even if every test passed.",
+  "t": "Ein Test kann auch bestanden sein, während das Programm sich beschwert. In meinem Spiel schrieben zwei Tests Fehler ins Log und endeten trotzdem mit „OK“. Der Build <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/637\">liest jetzt auch das Log</a> und hält an, wenn er dort einen Fehler findet, selbst wenn jeder Test bestanden ist."
+ }
+}

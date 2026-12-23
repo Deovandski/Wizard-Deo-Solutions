@@ -1,0 +1,158 @@
+{
+ "03071b7d579f": {
+  "en": "Anything that other questions depend on. If you change your mind about “email or text message”, questions 4 and 5 change too.",
+  "t": "كل ما تعتمد عليه أسئلة أخرى. إن غيّرت رأيك في «البريد الإلكتروني أم الرسائل النصية»، تغيّر السؤالان 4 و5 أيضًا."
+ },
+ "0d2a0b49ae79": {
+  "en": "Dump all those questions into tickets so that I can go through them in one pass and reply then all and tell you to review.",
+  "t": "ضع كل هذه الأسئلة في تذاكر حتى أمرّ عليها في جولة واحدة وأجيب عنها كلها ثم أقول لك أن تراجعها."
+ },
+ "1eafd9db5ddc": {
+  "en": "When Your AI Keeps Stopping to Ask: Answering Every Question in One Pass · Blog",
+  "t": "عندما يتوقف ذكاؤك الاصطناعي باستمرار ليسأل: الإجابة عن كل الأسئلة في جولة واحدة · المدونة"
+ },
+ "25e0a196779a": {
+  "en": "<strong>It doesn’t find the question nobody asked.</strong> If the agent never thought about time zones, the list won’t mention them. Reading <a href=\"../mark-what-ai-decided-for-you/\">what the AI decided for you</a> helps with that.",
+  "t": "<strong>لا تعثر على السؤال الذي لم يطرحه أحد.</strong> إن لم يفكر الوكيل قط في المناطق الزمنية، فلن تذكرها القائمة. وتساعد في ذلك قراءة <a href=\"../mark-what-ai-decided-for-you/\">ما قرره الذكاء الاصطناعي نيابة عنك</a>."
+ },
+ "2e90c34ae937": {
+  "en": "Step 4: Keep the table",
+  "t": "الخطوة 4: احتفظ بالجدول"
+ },
+ "350346f37ea1": {
+  "en": "The opposite is worse. The agent asks nothing, picks five answers without telling you, and you find out from a customer.",
+  "t": "والعكس أسوأ. لا يسأل الوكيل شيئًا، ويختار خمس إجابات دون أن يخبرك، ثم تعرف ذلك من أحد العملاء."
+ },
+ "35d4b7b2379e": {
+  "en": "The fourth line matters most. A default is safe because it can be changed tomorrow. Deleting records, sending an email to everybody or paying for a service can’t be.",
+  "t": "السطر الرابع هو الأهم. الإجابة الافتراضية آمنة لأنها قابلة للتغيير غدًا. أما حذف السجلات أو إرسال بريد إلى الجميع أو الدفع مقابل خدمة فلا رجعة فيه."
+ },
+ "3fa273388b4f": {
+  "en": "Put this in your rules file (<code>CLAUDE.md</code>, <code>AGENTS.md</code>, or whatever your tool reads):",
+  "t": "ضع هذا في ملف القواعد (<code>CLAUDE.md</code> أو <code>AGENTS.md</code> أو أيًّا كان ما تقرؤه أداتك):"
+ },
+ "3fd23c935123": {
+  "en": "My open source game, <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a>, is built with AI agents. One day three features had open questions at the same time. I asked for this:",
+  "t": "لعبتي مفتوحة المصدر، <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a>، تُبنى بوكلاء ذكاء اصطناعي. ذات يوم كانت لدى ثلاث ميزات أسئلة مفتوحة في الوقت نفسه. فطلبت هذا:"
+ },
+ "46d89d490782": {
+  "en": "In my game, the agent’s reply had two parts: which pull request holds each answer, and a list called “Defaults I took where there was no answer”. That second list is the one to read twice.",
+  "t": "في لعبتي كان رد الوكيل من جزأين: أي طلب سحب يحمل كل إجابة، وقائمة عنوانها «إجابات افتراضية اعتمدتها حيث لم تكن هناك إجابة». تلك القائمة الثانية هي التي ينبغي أن تُقرأ مرتين."
+ },
+ "4c594a4c53a5": {
+  "en": "Run it with <code>python decisions.py questions.md answers.txt</code>:",
+  "t": "شغّله بالأمر <code>python decisions.py questions.md answers.txt</code>:"
+ },
+ "55460fac2650": {
+  "en": "The script doesn’t treat a plain “yes” as agreement. Question 5 shows why: the default is “no”, so “yes” would change it. The table keeps your word as you wrote it, and a person or the agent reads it.",
+  "t": "لا يعدّ السكربت كلمة “yes” المجردة موافقة. والسؤال 5 يبيّن السبب: الإجابة الافتراضية هي “no”، فكلمة “yes” ستغيّرها. يحتفظ الجدول بكلمتك كما كتبتها، ويقرؤها إنسان أو الوكيل."
+ },
+ "599a39ae295c": {
+  "en": "Anything where the default would be expensive to undo.",
+  "t": "كل ما يكون التراجع عن إجابته الافتراضية مكلفًا."
+ },
+ "62ff35a996df": {
+  "en": "One sentence in that ticket is the reason why it worked: “Merging these doesn’t wait on the answers: the defaults are already built, and answers become follow-up changes.”",
+  "t": "جملة واحدة في تلك التذكرة هي سبب نجاح الأمر: «دمج هذه لا ينتظر الإجابات: الإجابات الافتراضية مبنية بالفعل، وتتحول إجاباتك إلى تغييرات لاحقة.»"
+ },
+ "63acacc6ed07": {
+  "en": "Let an AI agent collect its questions in one numbered list, give each a default, and build on the defaults. You answer in a few words, when it suits you.",
+  "t": "دع وكيل الذكاء الاصطناعي يجمع أسئلته في قائمة واحدة مرقّمة، مع إجابة افتراضية لكل سؤال، ويبني على هذه الإجابات. تجيب أنت بكلمات قليلة وقتما يناسبك."
+ },
+ "646393109e5d": {
+  "en": "Write as little as you like, in <code>answers.txt</code> or in a chat message:",
+  "t": "اكتب أقل ما تشاء، في <code>answers.txt</code> أو في رسالة محادثة:"
+ },
+ "65f8600c5319": {
+  "en": "If a question has no default, send it back. An agent that can’t suggest an answer has usually not looked into the problem yet.",
+  "t": "إن لم تكن للسؤال إجابة افتراضية، فأعده. الوكيل الذي لا يستطيع أن يقترح إجابة لم ينظر في المشكلة بعد في الغالب."
+ },
+ "6cac4aa4fb01": {
+  "en": "<strong>Option B: Tell the agent never to ask.</strong> It works without you, and it decides without you. That is fine for a color, and not for what a customer pays.",
+  "t": "<strong>الخيار ب: أن تطلب من الوكيل ألا يسأل أبدًا.</strong> يعمل من دونك، ويقرر من دونك. لا بأس بذلك مع لون، لا مع ما يدفعه العميل."
+ },
+ "70c6f08cb6f1": {
+  "en": "<strong>Option C: One numbered list, with defaults.</strong> The agent guesses, builds on the guess, and asks you to check it. You answer once, in any order, and you skip whatever you agree with.",
+  "t": "<strong>الخيار ج: قائمة واحدة مرقّمة مع إجابات افتراضية.</strong> يخمّن الوكيل، ويبني على التخمين، ويطلب منك أن تتحقق منه. تجيب مرة واحدة، بأي ترتيب، وتتخطى ما توافق عليه."
+ },
+ "791f54ac6a74": {
+  "en": "My answers were short. Some were real decisions, such as “make it 3 pearls for kingdom routes, 5 everything else”. Others were “as is”, “aight” and “nah”. Some questions I skipped.",
+  "t": "كانت إجاباتي قصيرة. بعضها قرارات حقيقية، مثل «اجعلها 3 لآلئ لطرق المملكة، و5 لكل ما عداها». وبعضها الآخر كان «كما هي» و«تمام» و«لأ». وتخطيت بعض الأسئلة."
+ },
+ "82feee4263a6": {
+  "en": "<strong>A default is still a guess.</strong> Building on it is cheap for one day and expensive after a month. Answer within a day or two.",
+  "t": "<strong>الإجابة الافتراضية تبقى تخمينًا.</strong> البناء عليها رخيص ليوم واحد ومكلف بعد شهر. أجب خلال يوم أو يومين."
+ },
+ "8a83ab156c68": {
+  "en": "<strong>Long lists get tired answers.</strong> My longest list had nine questions. If yours grows past that, ask the agent to put the ones that matter most on top.",
+  "t": "<strong>القوائم الطويلة تحصل على إجابات متعبة.</strong> أطول قوائمي كانت فيها تسعة أسئلة. إن تجاوزت قائمتك ذلك، فاطلب من الوكيل أن يضع الأهم في الأعلى."
+ },
+ "8b9e1f9341b5": {
+  "en": "Step 2: Read a list like this one",
+  "t": "الخطوة 2: اقرأ قائمة كهذه"
+ },
+ "9bc50c82add0": {
+  "en": "You ask an AI agent to add booking reminders to your website. After a minute it stops: when should the reminder go out? You answer. Two minutes later it asks whether you want email or text messages. You answer again. By the fifth question, you have spent the evening next to the computer, and you could have made the change yourself.",
+  "t": "تطلب من وكيل ذكاء اصطناعي أن يضيف تذكيرات بالمواعيد إلى موقعك. بعد دقيقة يتوقف: متى يُرسَل التذكير؟ تجيب. وبعد دقيقتين يسأل هل تريد البريد الإلكتروني أم الرسائل النصية. تجيب مرة أخرى. وعند السؤال الخامس تكون قد قضيت المساء بجانب الحاسوب، وكان بإمكانك أن تجري التغيير بنفسك."
+ },
+ "9d2cb9983c11": {
+  "en": "Some questions shouldn’t wait for the evening. Ask your agent to put these on top, on their own:",
+  "t": "بعض الأسئلة لا ينبغي أن تنتظر المساء. اطلب من وكيلك أن يضع هذه في الأعلى وحدها:"
+ },
+ "a6a5b4be1015": {
+  "en": "<strong>Fare:</strong> still 5 pearls a circle, paid up front. Should a long trip be cheaper per circle, now that it costs days too? <em>Default: as is.</em>",
+  "t": "<strong>الأجرة:</strong> ما زالت 5 لآلئ لكل دائرة، تُدفع مقدمًا. هل ينبغي أن تكون الرحلة الطويلة أرخص لكل دائرة، بعد أن صارت تكلّف أيامًا أيضًا؟ <em>الافتراضي: كما هي.</em>"
+ },
+ "a7693a813d82": {
+  "en": "When Your AI Keeps Stopping to Ask: Answering Every Question in One Pass",
+  "t": "عندما يتوقف ذكاؤك الاصطناعي باستمرار ليسأل: الإجابة عن كل الأسئلة في جولة واحدة"
+ },
+ "b991a564f644": {
+  "en": "If you want AI agents that move forward without deciding your business for you, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you set up the rules.",
+  "t": "إن كنت تريد وكلاء ذكاء اصطناعي يتقدمون دون أن يقرروا شؤون عملك بدلًا منك، فيمكن لـ <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> مساعدتك على وضع القواعد."
+ },
+ "bb4eb499db1f": {
+  "en": "<strong>Option A: Answer as they come.</strong> Each answer is fresh and exact. You are also stuck at the keyboard, because the work stops whenever you leave.",
+  "t": "<strong>الخيار أ: أن تجيب عن الأسئلة حين تأتي.</strong> كل إجابة حاضرة ودقيقة. لكنك أيضًا عالق أمام لوحة المفاتيح، لأن العمل يتوقف كلما ابتعدت."
+ },
+ "ce17d2a93da4": {
+  "en": "<a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/259\">The ticket</a> that came back pointed to three lists, with 25 numbered questions between them. Each one ended with its default. Here is one, about how much travel should cost in the game:",
+  "t": "أشارت <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/259\">التذكرة</a> التي عادت إليّ إلى ثلاث قوائم فيها مجتمعةً 25 سؤالًا مرقّمًا. وانتهى كل سؤال بإجابته الافتراضية. هذا واحد منها، عن تكلفة السفر في اللعبة:"
+ },
+ "d375809084d2": {
+  "en": "This article shows a third way: the agent writes all of its questions down at once, each with the answer that it will use if you say nothing. Then it keeps working.",
+  "t": "تعرض هذه المقالة طريقة ثالثة: يكتب الوكيل كل أسئلته دفعة واحدة، ومع كل سؤال الإجابة التي سيستخدمها إن لم تقل شيئًا. ثم يواصل العمل."
+ },
+ "e2ad57db1122": {
+  "en": "An agent that asks good questions is worth more than one that never asks. The trouble is only the timing. With one list and a default for each question, your agent keeps its pace and you keep the decisions, even when your whole answer is “nah”.",
+  "t": "الوكيل الذي يطرح أسئلة جيدة أثمن من الذي لا يسأل أبدًا. المشكلة في التوقيت فقط. بقائمة واحدة وإجابة افتراضية لكل سؤال، يحافظ وكيلك على سرعته وتحتفظ أنت بالقرارات، حتى حين تكون إجابتك كلها «لأ»."
+ },
+ "e3f3a8cb8778": {
+  "en": "When to answer right away",
+  "t": "متى تجيب فورًا"
+ },
+ "e66ac4b283c9": {
+  "en": "Numbered questions, a default for each, and no waiting.",
+  "t": "أسئلة مرقّمة، وإجابة افتراضية لكل منها، وبلا انتظار."
+ },
+ "ecc6c6fcbb3a": {
+  "en": "Step 1: Give the agent the rule",
+  "t": "الخطوة 1: أعطِ الوكيل القاعدة"
+ },
+ "f445304cbc11": {
+  "en": "This is what a good list looks like for the reminders. Save it as <code>questions.md</code>:",
+  "t": "هكذا تبدو القائمة الجيدة للتذكيرات. احفظها باسم <code>questions.md</code>:"
+ },
+ "fdaa6bb66db5": {
+  "en": "Step 3: Answer by number",
+  "t": "الخطوة 3: أجب بالأرقام"
+ },
+ "fdd131ad1f5f": {
+  "en": "Anything about what you promise to a customer, such as prices, deadlines and privacy.",
+  "t": "كل ما يخص ما تعد به العميل، مثل الأسعار والمواعيد النهائية والخصوصية."
+ },
+ "ff8c28ccbd7a": {
+  "en": "The risk of this method is the question that you skipped by accident. After a week, nobody remembers whether question 3 was your decision or a guess. So the last step is a table that keeps the two apart. An agent can write it, or this script can. Save it as <code>decisions.py</code>:",
+  "t": "خطر هذه الطريقة هو السؤال الذي تخطيته سهوًا. بعد أسبوع لا يتذكر أحد هل كان السؤال 3 قرارك أم تخمينًا. لذلك فالخطوة الأخيرة جدول يفصل بين الاثنين. يمكن لوكيل أن يكتبه، أو لهذا السكربت. احفظه باسم <code>decisions.py</code>:"
+ }
+}

@@ -1,0 +1,150 @@
+{
+ "02c07eeea665": {
+  "en": "Stacked pull requests are the way out. This article shows how they work, what to write in them, and the two mistakes that can lose work without an error message.",
+  "t": "積み重ねたプルリクエストが抜け道です。この記事では、その仕組み、何を書くべきか、そしてエラーも出ずに作業が消える 2 つの間違いを紹介します。"
+ },
+ "0364cedcadb9": {
+  "en": "If your team’s changes pile up behind each other, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you set up a flow that fits how you work.",
+  "t": "チームの変更が次々に詰まっているなら、<a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> が、働き方に合う流れを整えるお手伝いをします。"
+ },
+ "0eafe998faf6": {
+  "en": "Small reviews in a fixed order, and the two ways it goes wrong.",
+  "t": "決まった順番の小さなレビューと、うまくいかなくなる 2 つの形。"
+ },
+ "12ed755248f5": {
+  "en": "The second branch contains the first one. That is all a stack is.",
+  "t": "2 つ目のブランチには 1 つ目が入っています。積み重ねとは、それだけのことです。"
+ },
+ "1b7b40989d9b": {
+  "en": "Step 4: Never add to a merged branch",
+  "t": "ステップ 4：マージ済みのブランチには決して足さない"
+ },
+ "3c271d6802d7": {
+  "en": "<strong>Option C: Stack them.</strong> The second change starts from the first one’s branch. Each gets its own review, and you merge them in order.",
+  "t": "<strong>選択肢 C：積み重ねる。</strong>2 つ目の変更は、1 つ目のブランチから始まります。それぞれが自分のレビューを受け、順番にマージします。"
+ },
+ "3d30f0c34ab4": {
+  "en": "With a normal merge commit, git knows that the first change is in <code>main</code>, and there is nothing to do. With “Squash and merge”, GitHub writes <em>one new commit</em> that contains the same changes. Git doesn’t know that it’s the same work. The checkout branch still carries the old commits:",
+  "t": "ふつうのマージコミットなら、git は 1 つ目の変更が <code>main</code> に入ったことを知っていて、することはありません。「Squash and merge」だと、GitHub は同じ変更を含む<em>新しいコミットを 1 つ</em>書きます。Git は、それが同じ作業だとは知りません。チェックアウトのブランチは、まだ古いコミットを抱えています。"
+ },
+ "4661a51dfe0b": {
+  "en": "An AI agent can build faster than you can review. Stacking accepts that, and keeps every review small enough to be a real one. The price is some care about the order, and a rule about branches that are already merged.",
+  "t": "AI エージェントは、あなたがレビューするより速く作れます。積み重ねはそれを受け入れ、どのレビューも本物になる小ささに保ちます。代価は、順番への少しの気配りと、マージ済みのブランチについてのルールです。"
+ },
+ "56d118d89fe3": {
+  "en": "The fourth line keeps stacks short. In a stack of three, a problem in the first one holds up all three. My agents sometimes write the opposite too, and I like reading it: “It can merge in any order.”",
+  "t": "4 行目が、積み重ねを短く保ちます。3 つ積むと、最初の 1 つの問題が 3 つとも止めてしまいます。エージェントが逆を書くこともあり、私はそれを読むのが好きです。「どの順番でもマージできます。」"
+ },
+ "6fe8d2ff74fe": {
+  "en": "How to review a stack",
+  "t": "積み重ねをレビューするには"
+ },
+ "7111ff6ad969": {
+  "en": "<strong>Long stacks grow old.</strong> A row of eight worked for me because they came out of one review and went in together. A stack that waits for two weeks is a lot of rebasing.",
+  "t": "<strong>長い積み重ねは古くなります。</strong>8 つの列がうまくいったのは、1 回のレビューから生まれ、一緒に入ったからです。2 週間待つ積み重ねは、リベースだらけになります。"
+ },
+ "7b5538c5ff6f": {
+  "en": "The longest row had eight: six new minigames, then a cleanup, then some polish. <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/1031\">The first one</a> starts with “First of eight stacked PRs” and asks to “merge them in order”. Each new minigame has its own page with its own picture and its own numbers, and I could read them one at a time.",
+  "t": "いちばん長い列は 8 つでした。新しいミニゲーム 6 つ、片付け、そして仕上げです。<a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/1031\">最初の 1 つ</a>は「8 つ積み重ねた PR の 1 つ目」で始まり、「順番にマージ」するよう求めています。新しいミニゲームにはそれぞれ自分のページ、自分の絵、自分の数字があり、1 つずつ読めました。"
+ },
+ "835f9855030b": {
+  "en": "<strong>Look at the diff against its parent.</strong> On GitHub, set the base of the second pull request to the first one’s branch. You then see only the new part. If you do this, check that the base is <code>main</code> again before you merge.",
+  "t": "<strong>親に対する差分を見る。</strong>GitHub で、2 つ目のプルリクエストのベースを 1 つ目のブランチにします。すると新しい部分だけが見えます。その場合、マージする前にベースが <code>main</code> に戻っているか確かめましょう。"
+ },
+ "85b9b0b4bbd6": {
+  "en": "<strong>Option B: Wait for each review.</strong> Every change is small and clean. The agent stands still whenever you do.",
+  "t": "<strong>選択肢 B：毎回レビューを待つ。</strong>どの変更も小さくきれいです。あなたが止まるたびに、エージェントも止まります。"
+ },
+ "8e9ec745972a": {
+  "en": "Read the command as “take what <code>checkout-page</code> has on top of <code>prices</code>, and put it on top of <code>main</code>”. The branch then has to be pushed with <code>git push --force-with-lease</code>. Only do that on a branch that nobody else works on.",
+  "t": "このコマンドは「<code>checkout-page</code> が <code>prices</code> の上に持っているものを取り、<code>main</code> の上に置く」と読みます。その後、ブランチは <code>git push --force-with-lease</code> でプッシュする必要があります。ほかの誰も作業していないブランチでだけ行いましょう。"
+ },
+ "9380c1f33023": {
+  "en": "Your AI agent finishes a price list for your website in the morning. You are busy until the evening. The checkout page needs that price list, so the agent has a choice: wait for you, or put both into one large change.",
+  "t": "AI エージェントが、朝にウェブサイトの価格表を仕上げます。あなたは夜まで忙しくしています。チェックアウトのページにはその価格表が必要なので、エージェントは選ばなければなりません。あなたを待つか、両方を 1 つの大きな変更に入れるか。"
+ },
+ "99a418cbe79b": {
+  "en": "This is the second trap, and it’s worse, because nothing fails. You merge a pull request. A minute later the agent pushes one more fix to the same branch. The push works, the agent reports success, and the fix never reaches <code>main</code>.",
+  "t": "これが 2 つ目のわなで、何も失敗しないのでもっと厄介です。あなたがプルリクエストをマージします。1 分後、エージェントが同じブランチにもう 1 つ修正をプッシュします。プッシュは成功し、エージェントは成功を報告し、修正は <code>main</code> に決して届きません。"
+ },
+ "a653353123d6": {
+  "en": "<strong>Option A: One big pull request.</strong> There is no order to think about. You review everything at once, or, more likely, you skim it.",
+  "t": "<strong>選択肢 A：大きなプルリクエスト 1 つ。</strong>順番を考えなくてすみます。全部を一度にレビューするか、もっとありそうなのは、流し読みします。"
+ },
+ "a6b2d768ef9e": {
+  "en": "<strong>It doesn’t make a bad order good.</strong> If you can’t say what the second change needs from the first, they shouldn’t be stacked.",
+  "t": "<strong>悪い順番がよくなるわけではありません。</strong>2 つ目の変更が 1 つ目の何を必要としているかを言えないなら、積むべきではありません。"
+ },
+ "a73a7a408e18": {
+  "en": "This is the first trap. It depends on how you merge.",
+  "t": "これが 1 つ目のわなです。どうマージするかによります。"
+ },
+ "aa29d7a233f6": {
+  "en": "<strong>Merge #1031 first:</strong> this branch is stacked on it, so its diff shrinks to just this change once that one is in.",
+  "t": "<strong>先に #1031 をマージしてください：</strong>このブランチはその上に積まれているので、それが入ると差分はこの変更だけに縮みます。"
+ },
+ "ad66e3142cdd": {
+  "en": "<strong>It doesn’t prevent conflicts.</strong> Two changes in the same lines still meet. <a href=\"../build-a-merge-friendly-repo-for-ai-agents/\">A repository that is laid out for it</a> has fewer of those.",
+  "t": "<strong>衝突は防げません。</strong>同じ行の 2 つの変更は、やはりぶつかります。<a href=\"../build-a-merge-friendly-repo-for-ai-agents/\">それを考えて組んだリポジトリ</a>なら、数は減ります。"
+ },
+ "b002c9826231": {
+  "en": "Whoever merges needs to know the order before anything else. Put this in your rules file:",
+  "t": "マージする人がまず知りたいのは順番です。これをルールのファイルに入れましょう。"
+ },
+ "b0ab0dcd0dfc": {
+  "en": "When One Change Needs Another That Isn't Merged Yet: Stacking Pull Requests · Blog",
+  "t": "まだマージされていない変更に、別の変更が必要なとき：プルリクエストを積み重ねる · ブログ"
+ },
+ "b6fa82670c19": {
+  "en": "Step 3: Move the second branch after the first is merged",
+  "t": "ステップ 3：1 つ目がマージされたら、2 つ目のブランチを動かす"
+ },
+ "b9d53ccbe955": {
+  "en": "Waiting wastes a day. A large change is hard to review, and if you don’t like the checkout page, you can’t take the price list alone.",
+  "t": "待てば 1 日が無駄になります。大きな変更はレビューしにくく、チェックアウトのページが気に入らなくても、価格表だけを受け取ることはできません。"
+ },
+ "bd9d50af50f3": {
+  "en": "Step 1: Start the second branch from the first",
+  "t": "ステップ 1：1 つ目から 2 つ目のブランチを始める"
+ },
+ "c5f0a1121318": {
+  "en": "Before any push to a branch with a pull request, ask GitHub whether it is still open:",
+  "t": "プルリクエストのあるブランチへプッシュする前に、まだ開いているかを GitHub に聞きます。"
+ },
+ "c7312d03a8bd": {
+  "en": "Two of those three are in <code>main</code> already, under another name. Left like this, they can show up as conflicts in lines that nobody touched twice. Move only the last part over:",
+  "t": "その 3 つのうち 2 つは、別の名前でもう <code>main</code> に入っています。このままにしておくと、誰も 2 度は触っていない行で衝突として現れることがあります。最後の部分だけを移しましょう。"
+ },
+ "c811b9be3e6a": {
+  "en": "I pushed it to #294 after you had already merged that PR, so it never reached main.",
+  "t": "その PR をあなたがマージした後に #294 へプッシュしてしまったので、main には届いていませんでした。"
+ },
+ "ce6aeb7fb48b": {
+  "en": "<strong>Start at the bottom.</strong> If the first one is wrong, stop there. The ones above it will change.",
+  "t": "<strong>いちばん下から始める。</strong>1 つ目が間違っていたら、そこで止まります。上のものは変わるからです。"
+ },
+ "d04cc4978d32": {
+  "en": "If the answer is <code>true</code>, start a new branch from <code>main</code> and bring the commit with you:",
+  "t": "答えが <code>true</code> なら、<code>main</code> から新しいブランチを始め、コミットを持っていきます。"
+ },
+ "dc7daa264459": {
+  "en": "<strong>Merge from the bottom, one at a time,</strong> and let the checks run in between.",
+  "t": "<strong>下から 1 つずつマージし、</strong>その間に確認を走らせます。"
+ },
+ "dfe5a68893f1": {
+  "en": "It happened in my game. A pop-up froze the game, the agent fixed it, and the fix was gone. The next pull request <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/296\">explains why</a>:",
+  "t": "私のゲームで起きました。ポップアップがゲームを固まらせ、エージェントが直し、その修正が消えていました。次のプルリクエストが<a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/296\">理由を説明しています</a>。"
+ },
+ "e580a2eb6de0": {
+  "en": "My open source game, <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a>, had 534 pull requests when I counted, and 134 of them say that they build on another one. Many start with a line like this:",
+  "t": "私のオープンソースのゲーム <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a> には、数えたとき 534 個のプルリクエストがあり、そのうち 134 個が、別のものの上に作られていると書いていました。多くはこんな行で始まります。"
+ },
+ "f772a5e0fdab": {
+  "en": "Step 2: Say it in the first line",
+  "t": "ステップ 2：最初の行で言う"
+ },
+ "feaa4a3a0f12": {
+  "en": "And if you are the one who merges, tell the agent. “Merged #294” is enough.",
+  "t": "そしてマージするのがあなたなら、エージェントに伝えましょう。「#294 をマージした」で十分です。"
+ }
+}

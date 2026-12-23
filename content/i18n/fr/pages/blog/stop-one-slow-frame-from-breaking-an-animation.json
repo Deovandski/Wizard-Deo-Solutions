@@ -1,0 +1,126 @@
+{
+ "00578699199d": {
+  "en": "<strong>For plain CSS animations.</strong> The browser runs those by itself, and <a href=\"../let-the-device-do-the-animation/\">often without your code</a>.",
+  "t": "<strong>Pour de simples animations CSS.</strong> Le navigateur les fait tourner lui-même, et <a href=\"../let-the-device-do-the-animation/\">souvent sans votre code</a>."
+ },
+ "0fa6006f66f5": {
+  "en": "In my open source game, <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a>, the notes of a rhythm minigame sometimes jumped ahead. The biggest freezes could be removed at the source. For any that were left, I asked: “maybe we should cap it to the frame rate? And choose either 30, 60 or 120 based on the phone resources?”",
+  "t": "Dans mon jeu open source, <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a>, les notes d’un mini-jeu de rythme sautaient parfois en avant. Les plus gros blocages ont pu être supprimés à la source. Pour ceux qui resteraient, j’ai demandé : « peut-être qu’on devrait plafonner au nombre d’images par seconde ? Et choisir 30, 60 ou 120 selon les ressources du téléphone ? »"
+ },
+ "11175fed3206": {
+  "en": "If you have ten animations, don’t add this to ten files. Find the one place that all of them get their time from. If there is no such place, that is the change to ask for first:",
+  "t": "Si vous avez dix animations, n’ajoutez pas ceci à dix fichiers. Trouvez l’unique endroit d’où toutes tiennent leur temps. S’il n’existe pas, c’est la première modification à demander :"
+ },
+ "114382f0652c": {
+  "en": "The first line is the usual case. The computer was gone for 80 milliseconds, and the boxes moved as if it had been 33.",
+  "t": "La première ligne est le cas habituel. L’ordinateur s’est absenté 80 millisecondes, et les cartons ont avancé comme s’il y en avait eu 33."
+ },
+ "193c47b879ad": {
+  "en": "<strong>Option A: Move a fixed step per picture.</strong> Nothing ever jumps. On a screen that draws 120 pictures a second, though, everything moves twice as fast as on one with 60.",
+  "t": "<strong>Option A : avancer d’un pas fixe par image.</strong> Rien ne saute jamais. Mais sur un écran qui dessine 120 images par seconde, tout bouge deux fois plus vite que sur un écran à 60."
+ },
+ "29165c74d1a9": {
+  "en": "Save this as <code>try.mjs</code> and run <code>node try.mjs</code>:",
+  "t": "Enregistrez ceci sous <code>try.mjs</code> et lancez <code>node try.mjs</code> :"
+ },
+ "35df51654912": {
+  "en": "<strong>Option C: Move by the time that has passed, up to a limit.</strong> Normal pictures are untouched. A freeze moves things a little, not all the way.",
+  "t": "<strong>Option C : avancer selon le temps écoulé, jusqu’à une limite.</strong> Les images normales ne sont pas touchées. Un blocage déplace un peu les choses, pas jusqu’au bout."
+ },
+ "3a85d7e2679f": {
+  "en": "Save this as <code>clock.js</code>:",
+  "t": "Enregistrez ceci sous <code>clock.js</code> :"
+ },
+ "43978340663f": {
+  "en": "The hard part of option C is the limit. If you choose 33 milliseconds, a cheap phone that always needs 50 will run in slow motion forever.",
+  "t": "La partie difficile de l’option C est la limite. Si vous choisissez 33 millisecondes, un téléphone bon marché qui en demande toujours 50 tournera à jamais au ralenti."
+ },
+ "43eabfd05c06": {
+  "en": "If your app behaves on your desk and nowhere else, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you find out what it does out there.",
+  "t": "Si votre application se tient bien sur votre bureau et nulle part ailleurs, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> peut vous aider à découvrir ce qu’elle fait dehors."
+ },
+ "4a4f8b0f5b86": {
+  "en": "“It jumped” is hard to believe when it never happens on your computer. Your computer is probably fast, and it wasn’t doing anything else. Build for the moment when it is busy, and decide what should wait and what shouldn’t.",
+  "t": "« Ça a sauté » est difficile à croire quand cela n’arrive jamais sur votre ordinateur. Le vôtre est sans doute rapide, et il ne faisait rien d’autre. Construisez pour le moment où il est occupé, et décidez de ce qui doit attendre et de ce qui ne doit pas."
+ },
+ "5c78cf785aef": {
+  "en": "The third line is the important one. A phone that always draws 30 pictures a second gets a higher limit by itself, so its normal pictures pass untouched.",
+  "t": "La troisième ligne est l’importante. Un téléphone qui dessine toujours 30 images par seconde obtient de lui-même une limite plus haute, ses images normales passent donc intactes."
+ },
+ "6a2e9f1bf023": {
+  "en": "Step 4: Put it in one place",
+  "t": "Étape 4 : mettez-la à un seul endroit"
+ },
+ "6ecc0bb1d3fd": {
+  "en": "When not to use it",
+  "t": "Quand ne pas l’utiliser"
+ },
+ "70d77ce97323": {
+  "en": "When One Slow Moment Makes Everything Jump: Giving Your Animation a Steadier Clock · Blog",
+  "t": "Quand un moment lent fait tout sauter : donner à votre animation une horloge plus stable · Blog"
+ },
+ "728662e8ae94": {
+  "en": "It remembers how long the last 31 pictures took, puts those in order, and takes the one in the middle. That is the <em>median</em>, and it is the reason why this works. With an average, one long freeze would raise the limit for the next one. The one in the middle doesn’t care about a few strange values.",
+  "t": "Elle se souvient de la durée des 31 dernières images, les met en ordre et prend celle du milieu. C’est la <em>médiane</em>, et c’est la raison pour laquelle cela marche. Avec une moyenne, un long blocage relèverait la limite pour le suivant. Celle du milieu se moque de quelques valeurs étranges."
+ },
+ "80d1b3d57628": {
+  "en": "The agent looked up how others do it. Game engines do have such a limit, but a very high one, because it is there to protect them from a much bigger problem. A freeze of 80 milliseconds goes straight through, and 80 milliseconds is enough to miss a note.",
+  "t": "L’agent a cherché comment font les autres. Les moteurs de jeu ont bien une telle limite, mais très haute, parce qu’elle est là pour les protéger d’un problème bien plus gros. Un blocage de 80 millisecondes passe au travers, et 80 millisecondes suffisent pour manquer une note."
+ },
+ "86b4b47aabf8": {
+  "en": "Thirty lines that turn a jump into a short pause.",
+  "t": "Trente lignes qui transforment un saut en une courte pause."
+ },
+ "8ac758f64b66": {
+  "en": "<strong>Option B: Move by the time that has passed.</strong> This is what most tutorials teach, and the speed is right on every screen. After a freeze, all of the lost time arrives at once.",
+  "t": "<strong>Option B : avancer selon le temps écoulé.</strong> C’est ce qu’enseignent la plupart des tutoriels, et la vitesse est juste sur tous les écrans. Après un blocage, tout le temps perdu arrive d’un coup."
+ },
+ "8c4a7e3cb539": {
+  "en": "<strong>When several people see the same thing.</strong> Two players in one race need the same time, so a freeze has to be made up somewhere.",
+  "t": "<strong>Quand plusieurs personnes voient la même chose.</strong> Deux joueurs dans une même course ont besoin du même temps, un blocage doit donc être rattrapé quelque part."
+ },
+ "94d588e4b932": {
+  "en": "<a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/450\">The answer</a> was a limit that the device sets for itself: <strong>at most twice the time of a normal picture on this device.</strong> One clock does that for all of the minigames, so none of them had to be changed.",
+  "t": "<a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/450\">La réponse</a> a été une limite que l’appareil se fixe lui-même : <strong>au plus deux fois la durée d’une image normale sur cet appareil.</strong> Une seule horloge le fait pour tous les mini-jeux, aucun n’a donc dû être modifié."
+ },
+ "9c9d09ffaede": {
+  "en": "It also doesn’t remove the freeze. Look for the reason first. This is for the ones that you can’t prevent, because somebody’s virus scanner has just started.",
+  "t": "Elle ne supprime pas non plus le blocage. Cherchez d’abord la raison. Ceci est pour ceux que vous ne pouvez pas empêcher, parce que l’antivirus de quelqu’un vient de démarrer."
+ },
+ "9eb69bdaf818": {
+  "en": "The two fixed numbers are guard rails. The limit is never under 1/30 of a second, so that a fast screen may miss a picture without any effect. It is never over a tenth of a second, however slow the device is.",
+  "t": "Les deux chiffres fixes sont des garde-fous. La limite n’est jamais inférieure à 1/30 de seconde, pour qu’un écran rapide puisse manquer une image sans aucun effet. Elle ne dépasse jamais un dixième de seconde, aussi lent que soit l’appareil."
+ },
+ "9ed5bb1eac99": {
+  "en": "The computer was busy for a moment. When it came back, the app looked at the clock, saw that time had passed, and moved every box to where it should be by now. The math was correct. The person never had a chance.",
+  "t": "L’ordinateur a été occupé un instant. Quand il est revenu, l’application a regardé l’horloge, vu que du temps avait passé, et déplacé chaque carton là où il devait se trouver désormais. Le calcul était juste. La personne n’a jamais eu sa chance."
+ },
+ "a03a82a11541": {
+  "en": "<strong>When there’s music.</strong> If things have to match a song, follow the song’s position. The song doesn’t wait, so a steadier clock would slowly drift away from it.",
+  "t": "<strong>Quand il y a de la musique.</strong> Si les choses doivent s’accorder à une chanson, suivez la position de la chanson. La chanson n’attend pas, une horloge plus stable s’en écarterait donc peu à peu."
+ },
+ "a9ac8f1b7fd6": {
+  "en": "There are two clocks here, and that is on purpose. If the minute also slowed down during a freeze, a slow computer would give people more time. In the game, a test checks exactly that: a freeze of 250 milliseconds moves the fish by one small step, and the round’s timer by the full 250.",
+  "t": "Il y a deux horloges ici, et c’est voulu. Si la minute ralentissait aussi pendant un blocage, un ordinateur lent donnerait plus de temps aux gens. Dans le jeu, un test vérifie exactement cela : un blocage de 250 millisecondes fait avancer le poisson d’un petit pas, et le chronomètre de la manche des 250 entières."
+ },
+ "b94305aea89a": {
+  "en": "This article shows how to build a clock that slows down for such a moment, without giving anybody extra time.",
+  "t": "Cet article montre comment construire une horloge qui ralentit dans un tel moment, sans donner à quiconque du temps en plus."
+ },
+ "c6d1deae3dc2": {
+  "en": "Step 3: Use it for what moves, and not for what counts",
+  "t": "Étape 3 : utilisez-la pour ce qui bouge, et non pour ce qui compte"
+ },
+ "d27f5ca147cb": {
+  "en": "Step 1: The clock",
+  "t": "Étape 1 : l’horloge"
+ },
+ "dcd6f9ed0cd9": {
+  "en": "Your warehouse training app shows boxes on a moving belt, and the trainee taps the ones that are damaged. For most people it works well. Then somebody says that a box “teleported” past them, and that they lost a point for it.",
+  "t": "Votre application de formation pour entrepôt montre des cartons sur un tapis roulant, et la personne en formation touche ceux qui sont abîmés. Pour la plupart, cela marche bien. Puis quelqu’un dit qu’un carton « s’est téléporté » devant ses yeux et que cela lui a coûté un point."
+ },
+ "f75993db4fa9": {
+  "en": "Step 2: See what it does",
+  "t": "Étape 2 : voyez ce qu’elle fait"
+ }
+}

@@ -1,0 +1,194 @@
+{
+ "03453c3b8852": {
+  "en": "Step 2: Ask for a report with five parts",
+  "t": "第 2 步：要求一份分五部分的报告"
+ },
+ "176297feb126": {
+  "en": "The last three words did the work. The agent let a computer player run the minigame and wrote down how long every frame took. A normal frame took about 12 ms. One frame took 75 to 93 ms, and it was always the same one: the moment the word “Perfect” appeared for the first time.",
+  "t": "起作用的是最后那句。智能体让电脑玩家去玩那个小游戏，记下每一帧花了多久。普通一帧大约 12 毫秒。有一帧花了 75 到 93 毫秒，而且总是同一帧：“Perfect”这个词第一次出现的那一刻。"
+ },
+ "1c0395fea3c2": {
+  "en": "Beat Notes",
+  "t": "Beat Notes"
+ },
+ "1c85c5ee0861": {
+  "en": "23.8 ms",
+  "t": "23.8 毫秒"
+ },
+ "1f79ebba800c": {
+  "en": "If the second table looked like the first one, the cause would have been something else, and you would know it right away.",
+  "t": "如果第二张表和第一张一样，原因就在别处，而你马上就会知道。"
+ },
+ "235596143df3": {
+  "en": "When Your AI Fixes the Wrong Thing Quickly: Finding the Cause First · Blog",
+  "t": "当你的 AI 飞快地修错了东西：先找原因 · 博客"
+ },
+ "250755764105": {
+  "en": "25.7 ms",
+  "t": "25.7 毫秒"
+ },
+ "344ba9aeccc0": {
+  "en": "86.1 ms",
+  "t": "86.1 毫秒"
+ },
+ "35adf05ca99c": {
+  "en": "When it can’t be reproduced",
+  "t": "当它无法重现时"
+ },
+ "35aee86cb1c6": {
+  "en": "191.8 ms",
+  "t": "191.8 毫秒"
+ },
+ "39024ea1c60f": {
+  "en": "The fix was to draw one of each, out of sight, before the minigame starts. <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/448\">The numbers</a>:",
+  "t": "修法是在小游戏开始之前，在看不见的地方把每种东西都先画一次。<a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/448\">数字如下</a>："
+ },
+ "3b587fc99335": {
+  "en": "If your software has a problem that was “fixed” three times already, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you find out what it is.",
+  "t": "如果你的软件有个问题已经“修好”过三次了，<a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> 可以帮你找出它到底是什么。"
+ },
+ "4af762b93869": {
+  "en": "Step 3: Measure what is slow, and which time it was slow",
+  "t": "第 3 步：测量什么慢，以及哪一次慢"
+ },
+ "5e8f3ad8c256": {
+  "en": "An average hides a freeze. One slow order in 400 changes the average by almost nothing. So look at the slowest run, and at <em>when</em> it happened.",
+  "t": "平均值会掩盖卡顿。400 个订单里有一个很慢，平均值几乎不变。所以要看最慢的那一次，以及它发生在<em>什么时候</em>。"
+ },
+ "6a9349e2a317": {
+  "en": "24.4 ms",
+  "t": "24.4 毫秒"
+ },
+ "73b1767d4253": {
+  "en": "Slowest frame before",
+  "t": "修复前最慢的一帧"
+ },
+ "77521afa8a38": {
+  "en": "When Your AI Fixes the Wrong Thing Quickly: Finding the Cause First",
+  "t": "当你的 AI 飞快地修错了东西：先找原因"
+ },
+ "77b54d30f626": {
+  "en": "And this as <code>orders.py</code>. It prints 400 orders, and every 50th one needs a shipping label:",
+  "t": "再把这个保存为 <code>orders.py</code>。它打印 400 个订单，每第 50 个需要一张运单标签："
+ },
+ "78471e2eebfc": {
+  "en": "Sometimes the agent can’t make it happen. My phone showed a spike when I tapped the home screen, and on the agent’s computer there was none. <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/587\">It said so</a>: “I couldn’t make a tap spike on a computer.”",
+  "t": "有时智能体没法让它发生。我的手机在点按主画面时出现了一个尖峰，而智能体的电脑上没有。<a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/587\">它直说了</a>：“我没能在电脑上让点按产生尖峰。”"
+ },
+ "786442503da2": {
+  "en": "Then it improved the tool instead of guessing. The game has a small graph of its speed, and each bar in it is now split in three colors: the game’s own work, the drawing, and everything else. The pull request ends with “Next time a tap spikes, a screenshot of the graph will tell us which.”",
+  "t": "然后它改进了工具，而不是去猜。游戏里有一张显示速度的小图，现在每根柱子都分成三种颜色：游戏自身的工作、绘制，以及其他一切。拉取请求最后写道：“下次点按出现尖峰时，一张图表的截图就能告诉我们是哪一种。”"
+ },
+ "7fd481cedff5": {
+  "en": "Put this in your rules file:",
+  "t": "把这段写进规则文件："
+ },
+ "84c2724312d5": {
+  "en": "The agent was fast, and its idea was reasonable. Nobody checked whether it was true.",
+  "t": "智能体很快，它的想法也合理。只是没有人核实过是不是真的。"
+ },
+ "85b37aacf3cf": {
+  "en": "I noticed that sometimes it “skips” ahead like it’s hitching. I think too much stuff happening on screen? Do some research.",
+  "t": "我注意到它有时会往前“跳”，像卡顿了一样。我觉得是屏幕上东西太多？研究一下。"
+ },
+ "8968f55ab9f0": {
+  "en": "An AI agent can write a wrong fix as quickly as a right one, and both come with a confident summary. Asking for the cause takes a few more minutes. You get a fix that you can check, and a list of ideas that nobody has to try again.",
+  "t": "AI 智能体写错误的修复和写正确的一样快，两者都附带自信的总结。先问原因要多花几分钟。你得到的是一个可以核实的修复，还有一份没有人需要再试一遍的想法清单。"
+ },
+ "8aa92142c240": {
+  "en": "<strong>“First time” is only one kind of slow.</strong> Memory that fills up, a busy network and a slow disk show different patterns. The habit is the same: which one, and when?",
+  "t": "<strong>“第一次”只是慢的一种。</strong>内存渐渐占满、网络繁忙、硬盘很慢，各有不同的模式。习惯是一样的：是哪一个，什么时候？"
+ },
+ "90b86052389a": {
+  "en": "In my open source game, <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a>, a rhythm minigame sometimes jumped ahead. <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/447\">My report</a> came with a guess:",
+  "t": "在我的开源游戏 <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a> 里，有个节奏小游戏有时会突然往前跳。<a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/447\">我的报告</a>里带了一个猜测："
+ },
+ "915fa56d32f1": {
+  "en": "Stop an AI agent from fixing its first guess. Ask for a measurement, the cause, what it isn't, and a before and after. With a small Python timer to copy.",
+  "t": "别让 AI 智能体直接去修它的第一个猜测。要求它给出测量、原因、排除了什么，以及前后对比。附一个可以直接复制的 Python 小计时器。"
+ },
+ "91951f17baf5": {
+  "en": "<strong>Not every bug needs this.</strong> For a spelling mistake, skip the report.",
+  "t": "<strong>不是每个 bug 都需要这样。</strong>如果是拼写错误，就别要报告了。"
+ },
+ "91fb9c14b50e": {
+  "en": "Your order page freezes for a moment, once in a while. You ask an AI agent to fix it. It reads the code, says that there is too much on the page, and removes half of the pictures. The page looks worse, and it still freezes.",
+  "t": "你的订单页面偶尔会卡一下。你让 AI 智能体去修。它读了代码，说页面上东西太多，删掉了一半图片。页面变难看了，而且照样会卡。"
+ },
+ "93a396062c7b": {
+  "en": "Run <code>python orders.py</code>:",
+  "t": "运行 <code>python orders.py</code>："
+ },
+ "96c95f6a313a": {
+  "en": "Step 1: Send the guess as a guess",
+  "t": "第 1 步：把猜测当作猜测发出去"
+ },
+ "9a888c46d4d5": {
+  "en": "<strong>Option B: Debug it yourself.</strong> You learn the most this way. It also takes the longest, and you may not know the code.",
+  "t": "<strong>方案 B：自己调试。</strong>这样学到的最多，花的时间也最长，而且你可能不熟悉那些代码。"
+ },
+ "a82ca825a13e": {
+  "en": "If the agent had believed me, it would have removed things from the screen. The minigame would have less in it, and it would still skip.",
+  "t": "如果智能体相信了我，它就会从屏幕上删东西。小游戏的内容会变少，却还是会跳。"
+ },
+ "bbcbcd000a13": {
+  "en": "Your idea about the cause is useful, and you should send it. Say that it’s a guess, because an agent tends to agree with you:",
+  "t": "你对原因的想法有用，应该发出去。要说明那是猜测，因为智能体往往会附和你："
+ },
+ "bffb939134a8": {
+  "en": "Part 3 is the one that people leave out. It stops the next person, or the next AI, from trying the same wrong idea again. In my ticket it says that the sounds load in under half a millisecond and that “too much on screen” isn’t the problem.",
+  "t": "人们最容易漏掉第 3 部分。它能让下一个人，或下一个 AI，不再去试同一个错误的想法。我的工单里写着：声音不到半毫秒就加载好了，“屏幕上东西太多”也不是问题。"
+ },
+ "c676d9b10045": {
+  "en": "Save this as <code>slowest.py</code>:",
+  "t": "把它保存为 <code>slowest.py</code>："
+ },
+ "c79c2f74cbcd": {
+  "en": "Step 4: Fix it, and run the same measurement",
+  "t": "第 4 步：修好它，再做一次同样的测量"
+ },
+ "cdeb693cedf8": {
+  "en": "This article shows how to ask for the cause before the fix, what a good answer looks like, and a small tool that finds one common cause of a freeze.",
+  "t": "本文介绍怎样在修复之前先要原因，好的回答是什么样子，还有一个能找出卡顿常见原因的小工具。"
+ },
+ "de02ea3d4d65": {
+  "en": "That is a good result. If you can’t find the cause today, make sure that the next time it happens leaves a trace.",
+  "t": "这就是个好结果。如果今天找不到原因，就确保它下次发生时会留下痕迹。"
+ },
+ "dffdadf975c5": {
+  "en": "A guess, a measurement, and a list of what it isn't.",
+  "t": "一个猜测，一次测量，一份“不是它”的清单。"
+ },
+ "e6e97e768baa": {
+  "en": "Slowest frame after",
+  "t": "修复后最慢的一帧"
+ },
+ "e9095156dae8": {
+  "en": "My guess was wrong. The graphics card had to prepare itself the first time each kind of thing was drawn, and that happened in the middle of play. The amount of things on the screen made no difference.",
+  "t": "我猜错了。每一种东西第一次被画出来时，显卡都要做准备，而这发生在游戏进行当中。屏幕上东西多少并没有影响。"
+ },
+ "e914c1222ae5": {
+  "en": "<strong>A measurement is only true for that computer.</strong> My numbers came from a machine without a graphics card. The pull request says that it was still worth a look on a phone.",
+  "t": "<strong>测量结果只对那台电脑成立。</strong>我的数字来自一台没有显卡的机器。拉取请求里写明了，还是值得在手机上看一看。"
+ },
+ "e9c555f32cff": {
+  "en": "<strong>Option C: Make it prove the cause first.</strong> The agent measures, says what it found and what it ruled out, and changes the code after that. You can follow the reasoning, even if you can’t read the code.",
+  "t": "<strong>方案 C：让它先证明原因。</strong>智能体先测量，说出发现了什么、排除了什么，然后才改代码。就算看不懂代码，你也能跟上推理。"
+ },
+ "e9cae9bb5948": {
+  "en": "<strong>Option A: Let it fix its first idea.</strong> When the bug is a typo, this is the quickest way. When it isn’t, you get changes that you didn’t need, and the bug stays.",
+  "t": "<strong>方案 A：让它修第一个想法。</strong>如果 bug 是个笔误，这是最快的办法。如果不是，你会得到不需要的改动，而 bug 还在。"
+ },
+ "ed5f918639ae": {
+  "en": "The fix is the same as in my game. Do the slow thing once, before anybody waits for it. One line above the loop is enough:",
+  "t": "修法和我游戏里的一样。趁还没有人在等，先把慢的事做一次。在循环上面加一行就够了："
+ },
+ "f0dbc647ba04": {
+  "en": "78.9 ms",
+  "t": "78.9 毫秒"
+ },
+ "fe61ddad062f": {
+  "en": "Labels aren’t slow. The <em>first</em> label is slow, by more than 200 times, because Python loads a part that it didn’t need until then. “Labels are slow, use fewer of them” would have been the wrong fix, and it would have sounded right.",
+  "t": "标签并不慢。慢的是<em>第一张</em>标签，慢了 200 多倍，因为 Python 要加载一个之前用不到的部分。“标签很慢，少用一点”会是错误的修法，而且听起来还挺对。"
+ }
+}

@@ -1,0 +1,150 @@
+{
+ "02c07eeea665": {
+  "en": "Stacked pull requests are the way out. This article shows how they work, what to write in them, and the two mistakes that can lose work without an error message.",
+  "t": "Pull request bertingkat ialah jalan keluarnya. Artikel ini menunjukkan cara ia berfungsi, apa yang perlu ditulis di dalamnya, dan dua kesilapan yang boleh menghilangkan hasil kerja tanpa mesej ralat."
+ },
+ "0364cedcadb9": {
+  "en": "If your team’s changes pile up behind each other, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you set up a flow that fits how you work.",
+  "t": "Jika perubahan pasukan anda bertimbun di belakang satu sama lain, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> boleh membantu anda menyediakan aliran yang sesuai dengan cara anda bekerja."
+ },
+ "0eafe998faf6": {
+  "en": "Small reviews in a fixed order, and the two ways it goes wrong.",
+  "t": "Semakan kecil dalam susunan tetap, dan dua cara ia boleh tersasar."
+ },
+ "12ed755248f5": {
+  "en": "The second branch contains the first one. That is all a stack is.",
+  "t": "Branch kedua mengandungi yang pertama. Itu sahaja maksud bertingkat."
+ },
+ "1b7b40989d9b": {
+  "en": "Step 4: Never add to a merged branch",
+  "t": "Langkah 4: Jangan sekali-kali menambah pada branch yang sudah digabungkan"
+ },
+ "3c271d6802d7": {
+  "en": "<strong>Option C: Stack them.</strong> The second change starts from the first one’s branch. Each gets its own review, and you merge them in order.",
+  "t": "<strong>Pilihan C: Susun secara bertingkat.</strong> Perubahan kedua bermula dari branch perubahan pertama. Setiap satu mendapat semakannya sendiri, dan anda menggabungkannya mengikut susunan."
+ },
+ "3d30f0c34ab4": {
+  "en": "With a normal merge commit, git knows that the first change is in <code>main</code>, and there is nothing to do. With “Squash and merge”, GitHub writes <em>one new commit</em> that contains the same changes. Git doesn’t know that it’s the same work. The checkout branch still carries the old commits:",
+  "t": "Dengan merge commit biasa, git tahu bahawa perubahan pertama sudah ada dalam <code>main</code>, dan tiada apa yang perlu dibuat. Dengan “Squash and merge”, GitHub menulis <em>satu commit baharu</em> yang mengandungi perubahan yang sama. Git tidak tahu bahawa ia kerja yang sama. Branch halaman pembayaran masih membawa commit lama:"
+ },
+ "4661a51dfe0b": {
+  "en": "An AI agent can build faster than you can review. Stacking accepts that, and keeps every review small enough to be a real one. The price is some care about the order, and a rule about branches that are already merged.",
+  "t": "Ejen AI boleh membina lebih pantas daripada anda menyemak. Susunan bertingkat menerima hakikat itu, dan memastikan setiap semakan cukup kecil untuk menjadi semakan sebenar. Harganya ialah sedikit ketelitian tentang susunan, dan satu peraturan tentang branch yang sudah digabungkan."
+ },
+ "56d118d89fe3": {
+  "en": "The fourth line keeps stacks short. In a stack of three, a problem in the first one holds up all three. My agents sometimes write the opposite too, and I like reading it: “It can merge in any order.”",
+  "t": "Baris keempat memastikan tingkatnya pendek. Dalam susunan tiga tingkat, masalah pada yang pertama menahan ketiga-tiganya. Ejen saya kadangkala menulis yang sebaliknya juga, dan saya suka membacanya: “Ia boleh digabungkan dalam apa-apa susunan.”"
+ },
+ "6fe8d2ff74fe": {
+  "en": "How to review a stack",
+  "t": "Cara menyemak susunan bertingkat"
+ },
+ "7111ff6ad969": {
+  "en": "<strong>Long stacks grow old.</strong> A row of eight worked for me because they came out of one review and went in together. A stack that waits for two weeks is a lot of rebasing.",
+  "t": "<strong>Susunan yang panjang menjadi lapuk.</strong> Deretan lapan berjaya untuk saya kerana semuanya datang daripada satu semakan dan masuk bersama-sama. Susunan yang menunggu dua minggu memerlukan banyak rebase."
+ },
+ "7b5538c5ff6f": {
+  "en": "The longest row had eight: six new minigames, then a cleanup, then some polish. <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/1031\">The first one</a> starts with “First of eight stacked PRs” and asks to “merge them in order”. Each new minigame has its own page with its own picture and its own numbers, and I could read them one at a time.",
+  "t": "Deretan terpanjang ada lapan: enam permainan mini baharu, kemudian satu pengemasan, kemudian sedikit kemasan akhir. <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/1031\">Yang pertama</a> bermula dengan “Pertama daripada lapan PR bertingkat” dan meminta supaya “gabungkan mengikut susunan”. Setiap permainan mini baharu ada halamannya sendiri dengan gambar dan nombornya sendiri, dan saya boleh membacanya satu demi satu."
+ },
+ "835f9855030b": {
+  "en": "<strong>Look at the diff against its parent.</strong> On GitHub, set the base of the second pull request to the first one’s branch. You then see only the new part. If you do this, check that the base is <code>main</code> again before you merge.",
+  "t": "<strong>Lihat diff berbanding induknya.</strong> Di GitHub, tetapkan base pull request kedua kepada branch yang pertama. Dengan itu anda hanya melihat bahagian baharu. Jika anda berbuat begini, semak bahawa base itu kembali kepada <code>main</code> sebelum anda menggabungkan."
+ },
+ "85b9b0b4bbd6": {
+  "en": "<strong>Option B: Wait for each review.</strong> Every change is small and clean. The agent stands still whenever you do.",
+  "t": "<strong>Pilihan B: Tunggu setiap semakan.</strong> Setiap perubahan kecil dan kemas. Ejen terhenti setiap kali anda terhenti."
+ },
+ "8e9ec745972a": {
+  "en": "Read the command as “take what <code>checkout-page</code> has on top of <code>prices</code>, and put it on top of <code>main</code>”. The branch then has to be pushed with <code>git push --force-with-lease</code>. Only do that on a branch that nobody else works on.",
+  "t": "Baca perintah itu sebagai “ambil apa yang <code>checkout-page</code> ada di atas <code>prices</code>, dan letakkannya di atas <code>main</code>”. Selepas itu branch tersebut perlu ditolak dengan <code>git push --force-with-lease</code>. Buat begitu hanya pada branch yang tiada orang lain mengerjakannya."
+ },
+ "9380c1f33023": {
+  "en": "Your AI agent finishes a price list for your website in the morning. You are busy until the evening. The checkout page needs that price list, so the agent has a choice: wait for you, or put both into one large change.",
+  "t": "Ejen AI anda menyiapkan senarai harga untuk laman web anda pada waktu pagi. Anda sibuk sehingga malam. Halaman pembayaran memerlukan senarai harga itu, jadi ejen ada pilihan: menunggu anda, atau memasukkan kedua-duanya ke dalam satu perubahan besar."
+ },
+ "99a418cbe79b": {
+  "en": "This is the second trap, and it’s worse, because nothing fails. You merge a pull request. A minute later the agent pushes one more fix to the same branch. The push works, the agent reports success, and the fix never reaches <code>main</code>.",
+  "t": "Ini perangkap kedua, dan ia lebih teruk, kerana tiada apa yang gagal. Anda menggabungkan satu pull request. Seminit kemudian ejen menolak satu lagi pembetulan ke branch yang sama. Tolakan itu berjaya, ejen melaporkan kejayaan, dan pembetulan itu tidak pernah sampai ke <code>main</code>."
+ },
+ "a653353123d6": {
+  "en": "<strong>Option A: One big pull request.</strong> There is no order to think about. You review everything at once, or, more likely, you skim it.",
+  "t": "<strong>Pilihan A: Satu pull request besar.</strong> Tiada susunan untuk difikirkan. Anda menyemak semuanya sekali gus, atau, lebih berkemungkinan, anda membacanya sepintas lalu."
+ },
+ "a6b2d768ef9e": {
+  "en": "<strong>It doesn’t make a bad order good.</strong> If you can’t say what the second change needs from the first, they shouldn’t be stacked.",
+  "t": "<strong>Ia tidak menjadikan susunan yang teruk baik.</strong> Jika anda tidak dapat menyatakan apa yang diperlukan oleh perubahan kedua daripada yang pertama, kedua-duanya tidak patut disusun bertingkat."
+ },
+ "a73a7a408e18": {
+  "en": "This is the first trap. It depends on how you merge.",
+  "t": "Ini perangkap pertama. Ia bergantung pada cara anda menggabungkan."
+ },
+ "aa29d7a233f6": {
+  "en": "<strong>Merge #1031 first:</strong> this branch is stacked on it, so its diff shrinks to just this change once that one is in.",
+  "t": "<strong>Gabungkan #1031 dahulu:</strong> branch ini disusun di atasnya, jadi diff-nya mengecil kepada perubahan ini sahaja apabila yang itu sudah masuk."
+ },
+ "ad66e3142cdd": {
+  "en": "<strong>It doesn’t prevent conflicts.</strong> Two changes in the same lines still meet. <a href=\"../build-a-merge-friendly-repo-for-ai-agents/\">A repository that is laid out for it</a> has fewer of those.",
+  "t": "<strong>Ia tidak menghalang konflik.</strong> Dua perubahan pada baris yang sama tetap bertembung. <a href=\"../build-a-merge-friendly-repo-for-ai-agents/\">Repositori yang disusun atur untuknya</a> kurang mengalaminya."
+ },
+ "b002c9826231": {
+  "en": "Whoever merges needs to know the order before anything else. Put this in your rules file:",
+  "t": "Sesiapa yang menggabungkan perlu tahu susunannya sebelum perkara lain. Letakkan ini dalam fail peraturan anda:"
+ },
+ "b0ab0dcd0dfc": {
+  "en": "When One Change Needs Another That Isn't Merged Yet: Stacking Pull Requests · Blog",
+  "t": "Apabila Satu Perubahan Memerlukan Perubahan Lain yang Belum Digabungkan: Menyusun Pull Request Bertingkat · Blog"
+ },
+ "b6fa82670c19": {
+  "en": "Step 3: Move the second branch after the first is merged",
+  "t": "Langkah 3: Alihkan branch kedua selepas yang pertama digabungkan"
+ },
+ "b9d53ccbe955": {
+  "en": "Waiting wastes a day. A large change is hard to review, and if you don’t like the checkout page, you can’t take the price list alone.",
+  "t": "Menunggu membazirkan sehari. Perubahan besar sukar disemak, dan jika anda tidak suka halaman pembayaran itu, anda tidak dapat mengambil senarai harga sahaja."
+ },
+ "bd9d50af50f3": {
+  "en": "Step 1: Start the second branch from the first",
+  "t": "Langkah 1: Mulakan branch kedua dari yang pertama"
+ },
+ "c5f0a1121318": {
+  "en": "Before any push to a branch with a pull request, ask GitHub whether it is still open:",
+  "t": "Sebelum setiap tolakan ke branch yang ada pull request, tanya GitHub sama ada ia masih terbuka:"
+ },
+ "c7312d03a8bd": {
+  "en": "Two of those three are in <code>main</code> already, under another name. Left like this, they can show up as conflicts in lines that nobody touched twice. Move only the last part over:",
+  "t": "Dua daripada tiga itu sudah ada dalam <code>main</code>, dengan nama lain. Jika dibiarkan begini, ia boleh muncul sebagai konflik pada baris yang tiada siapa sentuh dua kali. Alihkan bahagian terakhir sahaja:"
+ },
+ "c811b9be3e6a": {
+  "en": "I pushed it to #294 after you had already merged that PR, so it never reached main.",
+  "t": "Saya menolaknya ke #294 selepas anda sudah menggabungkan PR itu, jadi ia tidak pernah sampai ke main."
+ },
+ "ce6aeb7fb48b": {
+  "en": "<strong>Start at the bottom.</strong> If the first one is wrong, stop there. The ones above it will change.",
+  "t": "<strong>Mula dari bawah.</strong> Jika yang pertama salah, berhenti di situ. Yang di atasnya akan berubah."
+ },
+ "d04cc4978d32": {
+  "en": "If the answer is <code>true</code>, start a new branch from <code>main</code> and bring the commit with you:",
+  "t": "Jika jawapannya <code>true</code>, mulakan branch baharu dari <code>main</code> dan bawa commit itu bersama:"
+ },
+ "dc7daa264459": {
+  "en": "<strong>Merge from the bottom, one at a time,</strong> and let the checks run in between.",
+  "t": "<strong>Gabungkan dari bawah, satu demi satu,</strong> dan biarkan semakan berjalan di antaranya."
+ },
+ "dfe5a68893f1": {
+  "en": "It happened in my game. A pop-up froze the game, the agent fixed it, and the fix was gone. The next pull request <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/296\">explains why</a>:",
+  "t": "Ia berlaku dalam permainan saya. Satu tetingkap timbul membekukan permainan, ejen membetulkannya, dan pembetulan itu hilang. Pull request seterusnya <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/296\">menerangkan sebabnya</a>:"
+ },
+ "e580a2eb6de0": {
+  "en": "My open source game, <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a>, had 534 pull requests when I counted, and 134 of them say that they build on another one. Many start with a line like this:",
+  "t": "Permainan sumber terbuka saya, <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a>, ada 534 pull request ketika saya mengiranya, dan 134 daripadanya menyatakan bahawa ia dibina di atas yang lain. Banyak yang bermula dengan baris seperti ini:"
+ },
+ "f772a5e0fdab": {
+  "en": "Step 2: Say it in the first line",
+  "t": "Langkah 2: Nyatakannya dalam baris pertama"
+ },
+ "feaa4a3a0f12": {
+  "en": "And if you are the one who merges, tell the agent. “Merged #294” is enough.",
+  "t": "Dan jika anda yang menggabungkan, beritahu ejen. “#294 sudah digabungkan” sudah memadai."
+ }
+}

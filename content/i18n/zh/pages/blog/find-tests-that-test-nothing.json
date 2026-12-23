@@ -1,0 +1,158 @@
+{
+ "00c400b546ac": {
+  "en": "It makes one small change, runs the tests, puts the line back, and goes on to the next one. Commit your work before you run it, so that git can bring the file back if something interrupts the script.",
+  "t": "它做一处小改动，运行测试，把那行恢复，再去处理下一行。运行之前先提交你的工作，这样万一脚本中途被打断，git 能把文件找回来。"
+ },
+ "07c76e1e83e1": {
+  "en": "When All Tests Pass and the App Is Broken: Finding Tests That Test Nothing · Blog",
+  "t": "当测试全部通过而应用却坏了：找出什么都没测的测试 · 博客"
+ },
+ "1531274cb088": {
+  "en": "Save this as <code>break_it.py</code> in the same folder:",
+  "t": "把它保存为 <code>break_it.py</code>，放在同一个文件夹里："
+ },
+ "1f625c82e80d": {
+  "en": "When All Tests Pass and the App Is Broken: Finding Tests That Test Nothing",
+  "t": "当测试全部通过而应用却坏了：找出什么都没测的测试"
+ },
+ "1f7d807f31e3": {
+  "en": "<strong>The missing edge.</strong> Shipping is tested for 20 and 200. The rule changes at 75, and nobody asks about 75.",
+  "t": "<strong>缺失的边界。</strong>运费测了 20 和 200。规则在 75 处变化，却没有人问过 75。"
+ },
+ "21f728fd0182": {
+  "en": "<strong>The weak question.</strong> <code>assertTrue(to_pay(20))</code> accepts every amount except zero.",
+  "t": "<strong>太弱的问题。</strong><code>assertTrue(to_pay(20))</code> 接受除零以外的任何金额。"
+ },
+ "28d7b578fcf3": {
+  "en": "There are three tests now instead of four. Run the script again:",
+  "t": "现在是三个测试，不再是四个。再运行一次脚本："
+ },
+ "2b6ccaafef8b": {
+  "en": "The first line is the cheapest version of this whole article. A test that you have seen fail works. My game’s pull requests now say it in a sentence, such as “Without the fix, the new test fails all three checks. With it, it passes.”",
+  "t": "第一行是整篇文章最便宜的版本。你亲眼见过它失败的测试，才是有效的测试。我游戏的拉取请求现在会用一句话写明，比如“没有这个修复，新测试的三项检查全部失败。有了它，就通过。”"
+ },
+ "2d130f743af3": {
+  "en": "Step 3: Read the list",
+  "t": "第 3 步：读清单"
+ },
+ "2f26bd922a83": {
+  "en": "<strong>It gets slow.</strong> Every change runs all of the tests. Use it on the files where a mistake costs money.",
+  "t": "<strong>它会变慢。</strong>每处改动都要跑一遍全部测试。把它用在出错会损失钱的文件上。"
+ },
+ "32985033e6f6": {
+  "en": "<strong>The script knows six kinds of mistakes.</strong> Bigger tools know many more. For Python, look at <a href=\"https://pypi.org/project/mutmut/\">mutmut</a>, and for JavaScript at <a href=\"https://stryker-mutator.io/\">Stryker</a>. The word to search for is “mutation testing”.",
+  "t": "<strong>脚本只认识六种错误。</strong>更大的工具认识的多得多。Python 可以看 <a href=\"https://pypi.org/project/mutmut/\">mutmut</a>，JavaScript 可以看 <a href=\"https://stryker-mutator.io/\">Stryker</a>。要搜索的词是“变异测试”（mutation testing）。"
+ },
+ "47887e285b43": {
+  "en": "<strong>Option A: Read all of the tests.</strong> You will find some. After the twentieth, they all look right.",
+  "t": "<strong>方案 A：把所有测试读一遍。</strong>你会找到一些。读到第二十个之后，看哪个都像是对的。"
+ },
+ "488864e799dd": {
+  "en": "This is <code>cart.py</code>:",
+  "t": "这是 <code>cart.py</code>："
+ },
+ "4c57e7e78983": {
+  "en": "Six of seven changes went unnoticed. You could have turned the total into a subtraction, and all of the tests would have passed. Each miss has one of three typical reasons:",
+  "t": "七处改动里有六处没人察觉。你完全可以把求和改成减法，所有测试仍会通过。每处遗漏都出自三种典型原因之一："
+ },
+ "53ebe1563584": {
+  "en": "One more place to look",
+  "t": "还有一个地方要看"
+ },
+ "580298b1a5b1": {
+  "en": "<strong>It can’t find code that is missing.</strong> If nobody thought about expired discount codes, there is no line to break.",
+  "t": "<strong>它找不到缺失的代码。</strong>如果没有人想到过期的折扣码，也就没有那一行可以弄坏。"
+ },
+ "684d7b7417ed": {
+  "en": "You look at the test for discounts. It is there, it is green, and it goes through a list of cases. The list is empty.",
+  "t": "你去看折扣的测试。它在那里，是绿的，会逐个检查一份用例清单。那份清单是空的。"
+ },
+ "6f36fef3847d": {
+  "en": "Look at the comment about the cache. Python keeps a compiled copy of each file, and if a change has the same length and happens within the same second, it can use the old copy. The first version of this script did exactly that. It reported a line as missed although a test covers it. A tool that looks for broken tests had tested nothing.",
+  "t": "看看关于缓存的那条注释。Python 会为每个文件保存一份编译好的副本，如果改动的长度相同，又发生在同一秒内，它就可能用上旧副本。这个脚本的第一版正是如此。它报告某一行没被发现，其实有测试覆盖它。一个专门寻找失效测试的工具，自己什么都没测到。"
+ },
+ "703666347a50": {
+  "en": "Green tests can hide a broken app. A short Python script breaks your code one line at a time and lists every change that your tests don't notice.",
+  "t": "全绿的测试也可能掩盖一个坏掉的应用。一个简短的 Python 脚本一次弄坏一行代码，列出你的测试没有察觉的每个改动。"
+ },
+ "7e54c1bb0928": {
+  "en": "AI agents write tests quickly, and it is easy to feel safe behind 40 green lines. Break one line and see what happens. If nobody complains, you know what to do next.",
+  "t": "AI 智能体写测试很快，躲在 40 行绿色后面很容易觉得安全。弄坏一行，看看会怎样。如果没有谁抗议，你就知道下一步该做什么。"
+ },
+ "85f0dd22c711": {
+  "en": "Step 1: A cart with suspicious tests",
+  "t": "第 1 步：一个测试可疑的购物车"
+ },
+ "89584acce5e9": {
+  "en": "And this is <code>test_cart.py</code>. It has four tests, with good names:",
+  "t": "这是 <code>test_cart.py</code>。它有四个测试，名字都很好听："
+ },
+ "8a1b263e087d": {
+  "en": "<strong>Some misses don’t matter.</strong> If a change makes no difference to anybody, you don’t need a test for it.",
+  "t": "<strong>有些遗漏无关紧要。</strong>如果某个改动对谁都没有影响，就不需要为它写测试。"
+ },
+ "953f39809b75": {
+  "en": "Step 4: Ask better questions",
+  "t": "第 4 步：提出更好的问题"
+ },
+ "95b8f8200414": {
+  "en": "<strong>The empty list.</strong> <code>test_discount</code> loops over no cases, so it checks nothing.",
+  "t": "<strong>空清单。</strong><code>test_discount</code> 循环的用例是零个，所以什么也没检查。"
+ },
+ "9f4376425650": {
+  "en": "<strong>The game in which you couldn’t fish.</strong> A small effect was added: the picture shakes when the main character is restless. One line had the wrong object in it. After that, when a fish bit, nothing happened. It is a fishing game, and for four days nobody could catch a fish. Every test passed. They checked the minigames one by one, but <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/868\">no test ever had a fish bite</a> on a real fishing trip and then looked whether a minigame started. An agent found it while it was taking screenshots.",
+  "t": "<strong>不能钓鱼的游戏。</strong>加了一个小效果：主角坐立不安时画面会抖动。其中一行用错了对象。从那以后，鱼咬钩时什么都不发生。这是个钓鱼游戏，整整四天没有人能钓到鱼。每个测试都通过了。它们逐个检查小游戏，但<a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/868\">没有一个测试让鱼真正咬过钩</a>：在一次真实的出海中等鱼上钩，再看小游戏有没有开始。是一个智能体在截图时发现的。"
+ },
+ "a4e2619d850f": {
+  "en": "A passing test tells you that nothing failed. It doesn’t tell you that anything was checked. This article shows how to find out, with a script that breaks your code on purpose.",
+  "t": "测试通过，说明没有东西失败。它并不说明有东西被检查过。本文介绍怎样查清楚，用的是一个故意弄坏你代码的脚本。"
+ },
+ "b6db3c85d973": {
+  "en": "Step 5: Give your agent the rule",
+  "t": "第 5 步：把规则交给智能体"
+ },
+ "be00b8b95df2": {
+  "en": "<code>python -m unittest</code> says “Ran 4 tests” and “OK”.",
+  "t": "<code>python -m unittest</code> 显示“Ran 4 tests”和“OK”。"
+ },
+ "c29ba7e91645": {
+  "en": "Break your code on purpose, and see who notices.",
+  "t": "故意弄坏你的代码，看看谁会发现。"
+ },
+ "c3326ed3115c": {
+  "en": "<strong>Option B: Measure the coverage.</strong> A coverage tool shows which lines ran during the tests. A line can run without anybody looking at the result.",
+  "t": "<strong>方案 B：测量覆盖率。</strong>覆盖率工具显示测试期间哪些行运行过。但一行代码可以运行了，却没有人看它的结果。"
+ },
+ "c53a17d804a4": {
+  "en": "The last line would have caught my fishing bug. Start a trip, wait for a bite, and check that a minigame is running.",
+  "t": "最后一行本来能抓住我的钓鱼 bug。开始一次出海，等鱼咬钩，再检查小游戏有没有在运行。"
+ },
+ "c8fb2dabc63e": {
+  "en": "If you have inherited code with a lot of tests and little trust in them, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you find out which ones are awake.",
+  "t": "如果你接手的代码测试很多、信任很少，<a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> 可以帮你找出哪些测试是醒着的。"
+ },
+ "c9fedb4e339e": {
+  "en": "<strong>Option C: Break the code and see whether a test complains.</strong> If you turn “+” into “-” and everything is still green, nobody is watching that line.",
+  "t": "<strong>方案 C：弄坏代码，看有没有测试抗议。</strong>如果你把“+”换成“-”，一切仍然是绿的，那就没有人在看着这一行。"
+ },
+ "cce054b9a804": {
+  "en": "<strong>The test that skipped its first screen.</strong> One test opens every screen of the game and prints “SMOKE OK” if nothing breaks. It started a moment too early, so the first screen failed to open and was skipped, on every single run. The test <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/130\">still printed SMOKE OK</a>.",
+  "t": "<strong>跳过第一个画面的测试。</strong>有一个测试会打开游戏的每个画面，没有东西坏掉就打印“SMOKE OK”。它启动得早了一点点，所以第一个画面打不开，被跳过了，每次运行都是如此。测试<a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/130\">照样打印 SMOKE OK</a>。"
+ },
+ "cebc5708c39e": {
+  "en": "It happened twice in my open source game, <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a>.",
+  "t": "这在我的开源游戏 <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a> 里发生过两次。"
+ },
+ "da0a7a899c5c": {
+  "en": "Step 2: Break it, one line at a time",
+  "t": "第 2 步：一次弄坏一行"
+ },
+ "e463ca00a3a1": {
+  "en": "Your AI agent wrote the shopping cart and 40 tests for it. All of them pass, after every change, for weeks. Then a customer writes that the discount code does nothing.",
+  "t": "你的 AI 智能体写了购物车，还为它写了 40 个测试。每次改动之后，几周以来，全部通过。然后一位客户来信说，折扣码完全不起作用。"
+ },
+ "f51925714bd4": {
+  "en": "A test can also pass while the program complains. In my game, two tests printed errors to the log and ended with “OK” all the same. The build now <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/637\">reads the log too</a>, and it stops when it finds an error in there, even if every test passed.",
+  "t": "程序在报错，测试也可能照样通过。在我的游戏里，有两个测试往日志里打印了错误，最后仍然以“OK”结束。现在构建<a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/637\">也会读日志</a>，只要在里面发现错误就停下来，哪怕每个测试都通过了。"
+ }
+}

@@ -1,0 +1,126 @@
+{
+ "00578699199d": {
+  "en": "<strong>For plain CSS animations.</strong> The browser runs those by itself, and <a href=\"../let-the-device-do-the-animation/\">often without your code</a>.",
+  "t": "<strong>สำหรับแอนิเมชัน CSS ธรรมดา</strong> เบราว์เซอร์รันมันเอง และ<a href=\"../let-the-device-do-the-animation/\">มักไม่ต้องใช้โค้ดของคุณ</a>"
+ },
+ "0fa6006f66f5": {
+  "en": "In my open source game, <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a>, the notes of a rhythm minigame sometimes jumped ahead. The biggest freezes could be removed at the source. For any that were left, I asked: “maybe we should cap it to the frame rate? And choose either 30, 60 or 120 based on the phone resources?”",
+  "t": "ในเกมโอเพนซอร์สของผม <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a> โน้ตของมินิเกมจังหวะบางครั้งกระโดดไปข้างหน้า การค้างครั้งใหญ่ ๆ แก้ที่ต้นตอได้ สำหรับที่เหลือ ผมถามว่า: “บางทีเราควรจำกัดมันตามเฟรมเรตไหม แล้วเลือก 30, 60 หรือ 120 ตามทรัพยากรของโทรศัพท์”"
+ },
+ "11175fed3206": {
+  "en": "If you have ten animations, don’t add this to ten files. Find the one place that all of them get their time from. If there is no such place, that is the change to ask for first:",
+  "t": "ถ้าคุณมีแอนิเมชันสิบอัน อย่าเพิ่มเรื่องนี้ในสิบไฟล์ หาที่เดียวที่ทุกอันได้เวลามา ถ้าไม่มีที่แบบนั้น ก็ขอการแก้ไขนั้นก่อน:"
+ },
+ "114382f0652c": {
+  "en": "The first line is the usual case. The computer was gone for 80 milliseconds, and the boxes moved as if it had been 33.",
+  "t": "บรรทัดแรกคือกรณีปกติ คอมพิวเตอร์หายไป 80 มิลลิวินาที แต่กล่องขยับเหมือนผ่านไป 33"
+ },
+ "193c47b879ad": {
+  "en": "<strong>Option A: Move a fixed step per picture.</strong> Nothing ever jumps. On a screen that draws 120 pictures a second, though, everything moves twice as fast as on one with 60.",
+  "t": "<strong>ทางเลือก A: ขยับก้าวคงที่ต่อหนึ่งภาพ</strong> ไม่มีอะไรกระโดดเลย แต่บนหน้าจอที่วาด 120 ภาพต่อวินาที ทุกอย่างจะเคลื่อนเร็วเป็นสองเท่าของหน้าจอ 60 ภาพ"
+ },
+ "29165c74d1a9": {
+  "en": "Save this as <code>try.mjs</code> and run <code>node try.mjs</code>:",
+  "t": "บันทึกเป็น <code>try.mjs</code> แล้วรัน <code>node try.mjs</code>:"
+ },
+ "35df51654912": {
+  "en": "<strong>Option C: Move by the time that has passed, up to a limit.</strong> Normal pictures are untouched. A freeze moves things a little, not all the way.",
+  "t": "<strong>ทางเลือก C: ขยับตามเวลาที่ผ่านไป แต่มีขีดจำกัด</strong> ภาพปกติไม่ได้รับผลกระทบ การค้างทำให้ของขยับเล็กน้อย ไม่ใช่ไปจนสุดทาง"
+ },
+ "3a85d7e2679f": {
+  "en": "Save this as <code>clock.js</code>:",
+  "t": "บันทึกเป็น <code>clock.js</code>:"
+ },
+ "43978340663f": {
+  "en": "The hard part of option C is the limit. If you choose 33 milliseconds, a cheap phone that always needs 50 will run in slow motion forever.",
+  "t": "ส่วนที่ยากของทางเลือก C คือขีดจำกัด ถ้าคุณเลือก 33 มิลลิวินาที โทรศัพท์ราคาถูกที่ใช้ 50 เสมอจะเล่นเป็นภาพช้าตลอดไป"
+ },
+ "43eabfd05c06": {
+  "en": "If your app behaves on your desk and nowhere else, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you find out what it does out there.",
+  "t": "ถ้าแอปของคุณทำตัวดีบนโต๊ะของคุณแต่ไม่ใช่ที่อื่น <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> ช่วยคุณหาได้ว่ามันทำอะไรอยู่ข้างนอกนั่น"
+ },
+ "4a4f8b0f5b86": {
+  "en": "“It jumped” is hard to believe when it never happens on your computer. Your computer is probably fast, and it wasn’t doing anything else. Build for the moment when it is busy, and decide what should wait and what shouldn’t.",
+  "t": "“มันกระโดด” เชื่อได้ยากเมื่อไม่เคยเกิดบนคอมพิวเตอร์ของคุณ คอมพิวเตอร์ของคุณน่าจะเร็ว และไม่ได้ทำอย่างอื่นอยู่ สร้างเผื่อช่วงที่มันยุ่ง และตัดสินใจว่าอะไรควรรอและอะไรไม่ควร"
+ },
+ "5c78cf785aef": {
+  "en": "The third line is the important one. A phone that always draws 30 pictures a second gets a higher limit by itself, so its normal pictures pass untouched.",
+  "t": "บรรทัดที่สามคือบรรทัดสำคัญ โทรศัพท์ที่วาด 30 ภาพต่อวินาทีเสมอจะได้ขีดจำกัดที่สูงกว่าเอง ภาพปกติของมันจึงผ่านไปโดยไม่ถูกแตะ"
+ },
+ "6a2e9f1bf023": {
+  "en": "Step 4: Put it in one place",
+  "t": "ขั้นตอนที่ 4: วางไว้ที่เดียว"
+ },
+ "6ecc0bb1d3fd": {
+  "en": "When not to use it",
+  "t": "เมื่อไรไม่ควรใช้"
+ },
+ "70d77ce97323": {
+  "en": "When One Slow Moment Makes Everything Jump: Giving Your Animation a Steadier Clock · Blog",
+  "t": "เมื่อช่วงช้าเพียงครั้งเดียวทำให้ทุกอย่างกระโดด: ให้นาฬิกาที่นิ่งกว่ากับแอนิเมชัน · บล็อก"
+ },
+ "728662e8ae94": {
+  "en": "It remembers how long the last 31 pictures took, puts those in order, and takes the one in the middle. That is the <em>median</em>, and it is the reason why this works. With an average, one long freeze would raise the limit for the next one. The one in the middle doesn’t care about a few strange values.",
+  "t": "มันจำว่า 31 ภาพล่าสุดใช้เวลานานเท่าไร เรียงลำดับ แล้วเอาตัวที่อยู่ตรงกลาง นั่นคือ<em>มัธยฐาน</em> และเป็นเหตุผลที่วิธีนี้ได้ผล ถ้าใช้ค่าเฉลี่ย การค้างยาวหนึ่งครั้งจะเพิ่มขีดจำกัดสำหรับครั้งถัดไป แต่ตัวตรงกลางไม่สนใจค่าแปลก ๆ ไม่กี่ค่า"
+ },
+ "80d1b3d57628": {
+  "en": "The agent looked up how others do it. Game engines do have such a limit, but a very high one, because it is there to protect them from a much bigger problem. A freeze of 80 milliseconds goes straight through, and 80 milliseconds is enough to miss a note.",
+  "t": "เอเจนต์ไปดูว่าคนอื่นทำอย่างไร เอนจินเกมมีขีดจำกัดแบบนี้จริง แต่สูงมาก เพราะมีไว้ป้องกันปัญหาที่ใหญ่กว่ามาก การค้าง 80 มิลลิวินาทีผ่านไปได้เลย และ 80 มิลลิวินาทีก็พอที่จะพลาดโน้ตหนึ่งตัว"
+ },
+ "86b4b47aabf8": {
+  "en": "Thirty lines that turn a jump into a short pause.",
+  "t": "สามสิบบรรทัดที่เปลี่ยนการกระโดดเป็นการหยุดพักสั้น ๆ"
+ },
+ "8ac758f64b66": {
+  "en": "<strong>Option B: Move by the time that has passed.</strong> This is what most tutorials teach, and the speed is right on every screen. After a freeze, all of the lost time arrives at once.",
+  "t": "<strong>ทางเลือก B: ขยับตามเวลาที่ผ่านไป</strong> บทเรียนส่วนใหญ่สอนแบบนี้ และความเร็วถูกต้องบนทุกหน้าจอ แต่หลังการค้าง เวลาที่เสียไปทั้งหมดมาถึงในคราวเดียว"
+ },
+ "8c4a7e3cb539": {
+  "en": "<strong>When several people see the same thing.</strong> Two players in one race need the same time, so a freeze has to be made up somewhere.",
+  "t": "<strong>เมื่อหลายคนเห็นสิ่งเดียวกัน</strong> ผู้เล่นสองคนในการแข่งเดียวกันต้องใช้เวลาเดียวกัน การค้างจึงต้องถูกชดเชยที่ใดที่หนึ่ง"
+ },
+ "94d588e4b932": {
+  "en": "<a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/450\">The answer</a> was a limit that the device sets for itself: <strong>at most twice the time of a normal picture on this device.</strong> One clock does that for all of the minigames, so none of them had to be changed.",
+  "t": "<a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/450\">คำตอบ</a>คือขีดจำกัดที่อุปกรณ์กำหนดให้ตัวเอง: <strong>ไม่เกินสองเท่าของเวลาต่อภาพปกติบนอุปกรณ์นี้</strong> นาฬิกาเรือนเดียวทำเรื่องนี้ให้มินิเกมทั้งหมด จึงไม่ต้องแก้เกมไหนเลย"
+ },
+ "9c9d09ffaede": {
+  "en": "It also doesn’t remove the freeze. Look for the reason first. This is for the ones that you can’t prevent, because somebody’s virus scanner has just started.",
+  "t": "มันก็ไม่ได้กำจัดการค้างด้วย หาสาเหตุก่อน วิธีนี้มีไว้สำหรับอันที่คุณป้องกันไม่ได้ เพราะโปรแกรมสแกนไวรัสของใครบางคนเพิ่งเริ่มทำงาน"
+ },
+ "9eb69bdaf818": {
+  "en": "The two fixed numbers are guard rails. The limit is never under 1/30 of a second, so that a fast screen may miss a picture without any effect. It is never over a tenth of a second, however slow the device is.",
+  "t": "ตัวเลขคงที่สองตัวคือราวกันตก ขีดจำกัดไม่ต่ำกว่า 1/30 วินาที หน้าจอที่เร็วจึงพลาดภาพหนึ่งได้โดยไม่มีผลอะไร และไม่เกินหนึ่งในสิบวินาที ไม่ว่าอุปกรณ์จะช้าแค่ไหน"
+ },
+ "9ed5bb1eac99": {
+  "en": "The computer was busy for a moment. When it came back, the app looked at the clock, saw that time had passed, and moved every box to where it should be by now. The math was correct. The person never had a chance.",
+  "t": "คอมพิวเตอร์ยุ่งอยู่ครู่หนึ่ง พอกลับมา แอปมองนาฬิกา เห็นว่าเวลาผ่านไปแล้ว จึงย้ายทุกกล่องไปยังจุดที่ควรอยู่ตอนนี้ การคำนวณถูกต้อง แต่คนคนนั้นไม่มีโอกาสเลย"
+ },
+ "a03a82a11541": {
+  "en": "<strong>When there’s music.</strong> If things have to match a song, follow the song’s position. The song doesn’t wait, so a steadier clock would slowly drift away from it.",
+  "t": "<strong>เมื่อมีดนตรี</strong> ถ้าสิ่งต่าง ๆ ต้องตรงกับเพลง ให้ตามตำแหน่งของเพลง เพลงไม่รอ นาฬิกาที่นิ่งกว่าจึงจะค่อย ๆ เลื่อนห่างจากมัน"
+ },
+ "a9ac8f1b7fd6": {
+  "en": "There are two clocks here, and that is on purpose. If the minute also slowed down during a freeze, a slow computer would give people more time. In the game, a test checks exactly that: a freeze of 250 milliseconds moves the fish by one small step, and the round’s timer by the full 250.",
+  "t": "ที่นี่มีนาฬิกาสองเรือน และตั้งใจให้เป็นแบบนั้น ถ้าเวลาหนึ่งนาทีเดินช้าลงระหว่างการค้างด้วย คอมพิวเตอร์ที่ช้าจะให้เวลาคนมากกว่า ในเกมมีการทดสอบที่ตรวจเรื่องนี้ตรง ๆ: การค้าง 250 มิลลิวินาทีขยับปลาแค่ก้าวเล็ก ๆ ก้าวเดียว แต่ขยับตัวจับเวลาของรอบเต็ม 250"
+ },
+ "b94305aea89a": {
+  "en": "This article shows how to build a clock that slows down for such a moment, without giving anybody extra time.",
+  "t": "บทความนี้แสดงวิธีสร้างนาฬิกาที่เดินช้าลงในช่วงแบบนั้น โดยไม่ให้เวลาเพิ่มกับใคร"
+ },
+ "c6d1deae3dc2": {
+  "en": "Step 3: Use it for what moves, and not for what counts",
+  "t": "ขั้นตอนที่ 3: ใช้กับสิ่งที่เคลื่อนที่ ไม่ใช่กับสิ่งที่นับ"
+ },
+ "d27f5ca147cb": {
+  "en": "Step 1: The clock",
+  "t": "ขั้นตอนที่ 1: นาฬิกา"
+ },
+ "dcd6f9ed0cd9": {
+  "en": "Your warehouse training app shows boxes on a moving belt, and the trainee taps the ones that are damaged. For most people it works well. Then somebody says that a box “teleported” past them, and that they lost a point for it.",
+  "t": "แอปฝึกงานคลังสินค้าของคุณแสดงกล่องบนสายพานที่เคลื่อนไป และผู้ฝึกแตะกล่องที่เสียหาย สำหรับคนส่วนใหญ่มันทำงานดี แล้วก็มีคนบอกว่ากล่องหนึ่ง “วาร์ป” ผ่านเขาไป และเขาเสียแต้มเพราะมัน"
+ },
+ "f75993db4fa9": {
+  "en": "Step 2: See what it does",
+  "t": "ขั้นตอนที่ 2: ดูว่ามันทำอะไร"
+ }
+}

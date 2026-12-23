@@ -1,0 +1,170 @@
+{
+ "07c31a5ebf37": {
+  "en": "If your builds are red on some days and nobody knows why, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you make them boring again.",
+  "t": "ถ้า build ของคุณแดงในบางวันและไม่มีใครรู้ว่าทำไม <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> ช่วยคุณทำให้มันกลับมาน่าเบื่อได้"
+ },
+ "1080a3afd888": {
+  "en": "<strong>Order.</strong> Run the tests backwards once. If something fails, two of them are connected.",
+  "t": "<strong>ลำดับ</strong> ลองรันการทดสอบย้อนกลับสักครั้ง ถ้ามีอะไรล้มเหลว แปลว่ามีสองข้อที่เชื่อมกันอยู่"
+ },
+ "178145fc556d": {
+  "en": "With one shared seed, adding a game shifted every later game’s run, and Knot Tying’s then failed. That’s why #925 put Fake Lips last; now order doesn’t matter.",
+  "t": "เมื่อใช้ seed ร่วมกันตัวเดียว การเพิ่มเกมหนึ่งทำให้การรันของทุกเกมที่ตามมาเลื่อนไป แล้ว Knot Tying ก็ล้มเหลว #925 จึงวาง Fake Lips ไว้ท้ายสุด ตอนนี้ลำดับไม่มีผลแล้ว"
+ },
+ "1b0ee812277e": {
+  "en": "Why a new test can break an old one, and how to stop it.",
+  "t": "ทำไมการทดสอบใหม่ถึงทำให้อันเก่าพังได้ และจะหยุดมันอย่างไร"
+ },
+ "1e7e4a1ec4d5": {
+  "en": "<strong>The app is wrong.</strong> The random order found a case that you didn’t think of. Keep that seed as its own test, so that the case is checked forever.",
+  "t": "<strong>แอปผิด</strong> ลำดับสุ่มเจอกรณีที่คุณไม่ได้นึกถึง เก็บ seed นั้นไว้เป็นการทดสอบของมันเอง เพื่อให้กรณีนั้นถูกตรวจตลอดไป"
+ },
+ "25a42b38124a": {
+  "en": "A test suite is only useful if you believe it. Every red build that means nothing teaches your team, and your AI, to ignore the next one. Give each test its own dice, and find out why the last one failed before you press “run again”.",
+  "t": "ชุดการทดสอบมีประโยชน์ก็ต่อเมื่อคุณเชื่อมัน build สีแดงทุกครั้งที่ไม่มีความหมายสอนให้ทีมของคุณและ AI ของคุณเมินครั้งถัดไป ให้ลูกเต๋าของตัวเองกับแต่ละการทดสอบ และหาว่าทำไมครั้งล่าสุดถึงล้มเหลว ก่อนจะกด “รันอีกครั้ง”"
+ },
+ "26eae7f6f556": {
+  "en": "Tests with random numbers fail at random, and one shared seed makes it stranger. Give each test its own dice, made from its name. Runnable Python example.",
+  "t": "การทดสอบที่ใช้เลขสุ่มจะล้มเหลวแบบสุ่ม และ seed ที่ใช้ร่วมกันทำให้แปลกยิ่งขึ้น ให้ลูกเต๋าของตัวเองกับแต่ละการทดสอบ โดยสร้างจากชื่อของมัน มีตัวอย่าง Python ที่รันได้"
+ },
+ "3b4265ed4a0d": {
+  "en": "The last line is there because it works so well. Some seed is always green.",
+  "t": "บรรทัดสุดท้ายมีไว้เพราะมันได้ผลดีเกินไป มี seed สักตัวที่เขียวเสมอ"
+ },
+ "3fbec631e30c": {
+  "en": "<strong>One seed is one path.</strong> A repeatable test always takes the same way through your app. If you want to explore, run it at night with many seeds, and print the one that fails.",
+  "t": "<strong>seed หนึ่งตัวคือเส้นทางเดียว</strong> การทดสอบที่ทำซ้ำได้เดินทางเดิมผ่านแอปของคุณเสมอ ถ้าอยากสำรวจ ให้รันตอนกลางคืนด้วย seed หลายตัว แล้วพิมพ์ตัวที่ล้มเหลว"
+ },
+ "4034daee98b8": {
+  "en": "<strong>Option B: Remove everything random from the tests.</strong> That’s a good idea wherever it works. Some tests need surprises, for example when they press buttons in a random order to see what breaks.",
+  "t": "<strong>ทางเลือก B: เอาทุกอย่างที่สุ่มออกจากการทดสอบ</strong> เป็นไอเดียที่ดีในที่ที่ทำได้ แต่บางการทดสอบต้องการความประหลาดใจ เช่น ตอนที่กดปุ่มตามลำดับสุ่มเพื่อดูว่าอะไรพัง"
+ },
+ "45a7d99e1fd7": {
+  "en": "My game had one of the second kind. A test starts a fishing trip, waits for a bite, and checks that a minigame starts. It failed once in a while. The bite was random, and <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/872\">some fish are too heavy for the first rod</a>. The line snaps, and no minigame starts. That is how the game should work, so the test was corrected: after a snapped line, it lets another fish bite.",
+  "t": "เกมของผมมีแบบที่สองหนึ่งข้อ การทดสอบเริ่มออกตกปลา รอปลากินเบ็ด แล้วตรวจว่ามินิเกมเริ่ม มันล้มเหลวเป็นบางครั้ง ปลาที่มากินเป็นแบบสุ่ม และ<a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/872\">ปลาบางตัวหนักเกินไปสำหรับคันเบ็ดแรก</a> สายจึงขาด และไม่มีมินิเกมเริ่ม เกมควรทำงานแบบนั้น จึงแก้ที่การทดสอบ: หลังสายขาด ก็ปล่อยให้ปลาอีกตัวมากินเบ็ด"
+ },
+ "48653abd7032": {
+  "en": "Step 4: Tell your agent",
+  "t": "ขั้นตอนที่ 4: บอกเอเจนต์ของคุณ"
+ },
+ "4da45c4cabea": {
+  "en": "Now add the newsletter test in front, with <code>python shared.py --new</code>:",
+  "t": "ทีนี้เพิ่มการทดสอบจดหมายข่าวไว้ข้างหน้า ด้วย <code>python shared.py --new</code>:"
+ },
+ "53d25ac4b565": {
+  "en": "Step 1: See the problem",
+  "t": "ขั้นตอนที่ 1: ดูปัญหา"
+ },
+ "5cbfafba7c6a": {
+  "en": "<strong>The clock.</strong> It fails at midnight, on the 31st, or in another time zone. Give the test a fixed date.",
+  "t": "<strong>นาฬิกา</strong> มันล้มเหลวตอนเที่ยงคืน วันที่ 31 หรือในเขตเวลาอื่น ให้วันที่ตายตัวกับการทดสอบ"
+ },
+ "682c22d21a67": {
+  "en": "You add a small test for the newsletter page. The build turns red, and the test that fails is for the search. You haven’t touched the search. You run it again, and it fails again. You take your newsletter test out, and the search is fine.",
+  "t": "คุณเพิ่มการทดสอบเล็ก ๆ สำหรับหน้าจดหมายข่าว build กลายเป็นสีแดง และการทดสอบที่ล้มเหลวเป็นของระบบค้นหา คุณไม่ได้แตะระบบค้นหาเลย รันอีกครั้งก็ล้มเหลวอีก พอเอาการทดสอบจดหมายข่าวออก ระบบค้นหาก็ปกติ"
+ },
+ "693c325af7ce": {
+  "en": "<strong>The test is wrong.</strong> It expects something that isn’t always true.",
+  "t": "<strong>การทดสอบผิด</strong> มันคาดหวังสิ่งที่ไม่ได้เป็นจริงเสมอไป"
+ },
+ "6b02d400393a": {
+  "en": "<strong>Waiting.</strong> It expects an answer within a second, on a busy machine. Wait for the thing itself, not for a number of seconds.",
+  "t": "<strong>การรอ</strong> มันคาดหวังคำตอบภายในหนึ่งวินาทีบนเครื่องที่ยุ่ง ให้รอสิ่งนั้นเอง ไม่ใช่รอเป็นจำนวนวินาที"
+ },
+ "736828efc556": {
+  "en": "<strong>Option A: Run it again until it’s green.</strong> Everybody has done it. After a few weeks, nobody looks at a red build anymore, and that is when a real bug gets in.",
+  "t": "<strong>ทางเลือก A: รันซ้ำจนกว่าจะเขียว</strong> ใคร ๆ ก็เคยทำ ผ่านไปไม่กี่สัปดาห์ก็ไม่มีใครดู build สีแดงอีก และนั่นคือตอนที่บั๊กจริงหลุดเข้ามา"
+ },
+ "7ac75be9cf2f": {
+  "en": "A random test that fails has found something. There are two kinds, and they need different fixes:",
+  "t": "การทดสอบแบบสุ่มที่ล้มเหลวคือมันเจออะไรบางอย่าง มีสองแบบ และแก้ต่างกัน:"
+ },
+ "7cdb7b2701b2": {
+  "en": "My open source game, <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a>, tests its minigames by poking them at random. All of the minigames shared one set of dice. When a new one was added in the middle of the list, a different one started to fail, a minigame about tying knots that nobody had changed. The first workaround was to put the new one last. Then <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/926\">the cause was fixed</a>:",
+  "t": "เกมโอเพนซอร์สของผม <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a> ทดสอบมินิเกมด้วยการจิ้มแบบสุ่ม มินิเกมทั้งหมดใช้ลูกเต๋าชุดเดียวกัน พอเพิ่มเกมใหม่ไว้กลางรายการ เกมอื่นก็เริ่มล้มเหลว เป็นมินิเกมผูกเงื่อนที่ไม่มีใครแก้ไขเลย วิธีเลี่ยงแรกคือวางเกมใหม่ไว้ท้ายสุด จากนั้น<a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/926\">ก็แก้ที่สาเหตุ</a>:"
+ },
+ "8214e4b9ccd3": {
+  "en": "<strong>It isn’t for secrets.</strong> Passwords and login codes need real randomness. Never use a seed there.",
+  "t": "<strong>ไม่ใช่สำหรับความลับ</strong> รหัสผ่านและรหัสเข้าสู่ระบบต้องใช้การสุ่มจริง ๆ อย่าใช้ seed กับเรื่องนั้นเด็ดขาด"
+ },
+ "833096d8957b": {
+  "en": "Random numbers are one reason. These look the same from the outside:",
+  "t": "เลขสุ่มเป็นเหตุผลหนึ่ง อันเหล่านี้มองจากข้างนอกก็เหมือนกัน:"
+ },
+ "921da172d8d1": {
+  "en": "<strong>Leftovers.</strong> One test leaves a file or a customer behind, and the next one stumbles over it. One of my tests read the real saved game of the computer that it ran on.",
+  "t": "<strong>ของตกค้าง</strong> การทดสอบหนึ่งทิ้งไฟล์หรือลูกค้าไว้ แล้วอันถัดไปสะดุดมัน การทดสอบหนึ่งของผมไปอ่านไฟล์เซฟจริงของคอมพิวเตอร์ที่มันรันอยู่"
+ },
+ "964d6e8ca787": {
+  "en": "<code>zlib.crc32</code> turns a name into a number, and it’s the same number on every computer. Don’t use Python’s own <code>hash()</code> for this. For text, it gives a different number each time that Python starts.",
+  "t": "<code>zlib.crc32</code> เปลี่ยนชื่อเป็นตัวเลข และเป็นเลขเดียวกันบนคอมพิวเตอร์ทุกเครื่อง อย่าใช้ <code>hash()</code> ของ Python สำหรับเรื่องนี้ เพราะกับข้อความ มันให้เลขต่างกันทุกครั้งที่ Python เริ่มทำงาน"
+ },
+ "9b930d5cfabc": {
+  "en": "Other reasons for a test that fails sometimes",
+  "t": "เหตุผลอื่นที่การทดสอบล้มเหลวเป็นบางครั้ง"
+ },
+ "a2e85737cfe8": {
+  "en": "It would have been easy to write “run it three times, one pass is enough”. That hides the first kind as well. The better fix says <em>why</em> a second try is fair.",
+  "t": "จะเขียนว่า “รันสามครั้ง ผ่านครั้งเดียวก็พอ” ก็ง่าย แต่มันซ่อนแบบแรกไปด้วย วิธีแก้ที่ดีกว่าบอกว่า<em>ทำไม</em>การลองครั้งที่สองถึงยุติธรรม"
+ },
+ "a38e297f776d": {
+  "en": "Step 2: One set of dice for each test",
+  "t": "ขั้นตอนที่ 2: ลูกเต๋าหนึ่งชุดต่อหนึ่งการทดสอบ"
+ },
+ "b05a2a183516": {
+  "en": "A computer doesn’t really throw dice. It works through a long list of numbers that looks random. The <em>seed</em> decides where it starts, so the same seed always gives the same list. That sounds like the solution, and many people stop there.",
+  "t": "คอมพิวเตอร์ไม่ได้ทอยลูกเต๋าจริง ๆ มันไล่ไปตามรายการตัวเลขยาว ๆ ที่ดูเหมือนสุ่ม <em>seed</em> กำหนดว่าจะเริ่มตรงไหน seed เดียวกันจึงให้รายการเดียวกันเสมอ ฟังดูเหมือนเป็นคำตอบ และหลายคนก็หยุดแค่นั้น"
+ },
+ "b2e8fee0c542": {
+  "en": "When a Test Fails for No Reason: Giving Every Test Its Own Dice · Blog",
+  "t": "เมื่อการทดสอบล้มเหลวโดยไม่มีเหตุผล: ให้ลูกเต๋าของตัวเองกับทุกการทดสอบ · บล็อก"
+ },
+ "b3743e46671c": {
+  "en": "The three old tests have the same results in both runs. You can add tests, sort them, or run only one of them, and nothing else moves.",
+  "t": "การทดสอบเดิมทั้งสามได้ผลเหมือนกันทั้งสองรอบ คุณจะเพิ่มการทดสอบ เรียงใหม่ หรือรันแค่ข้อเดียวก็ได้ และไม่มีอะไรอื่นขยับ"
+ },
+ "b7f840fa405f": {
+  "en": "<strong>Option C: Keep the dice, and make them repeatable, one set for each test.</strong> The same test always gets the same numbers, whoever runs before it.",
+  "t": "<strong>ทางเลือก C: เก็บลูกเต๋าไว้ แล้วทำให้ทำซ้ำได้ หนึ่งชุดต่อหนึ่งการทดสอบ</strong> การทดสอบเดิมจะได้ตัวเลขเดิมเสมอ ไม่ว่าใครจะรันก่อนมัน"
+ },
+ "b87c0c115422": {
+  "en": "Without the new test, and with it:",
+  "t": "แบบไม่มีการทดสอบใหม่ และแบบมี:"
+ },
+ "b9be7bb919c5": {
+  "en": "The test is repeatable, and it still depends on its neighbors.",
+  "t": "การทดสอบทำซ้ำได้ แต่ยังขึ้นอยู่กับเพื่อนบ้านของมัน"
+ },
+ "bc324262297d": {
+  "en": "An AI agent will gladly “fix” the search for you now. There is nothing wrong with it.",
+  "t": "ตอนนี้ AI เอเจนต์ยินดี “แก้” ระบบค้นหาให้คุณ ทั้งที่มันไม่มีอะไรผิด"
+ },
+ "c1c4c59e07d7": {
+  "en": "This article explains how that can happen, and how to give each test its own luck, so that a red build means something again.",
+  "t": "บทความนี้อธิบายว่าเรื่องแบบนี้เกิดขึ้นได้อย่างไร และวิธีให้โชคของตัวเองกับแต่ละการทดสอบ เพื่อให้ build สีแดงกลับมามีความหมาย"
+ },
+ "da056a2a44ce": {
+  "en": "When a Test Fails for No Reason: Giving Every Test Its Own Dice",
+  "t": "เมื่อการทดสอบล้มเหลวโดยไม่มีเหตุผล: ให้ลูกเต๋าของตัวเองกับทุกการทดสอบ"
+ },
+ "da8dd84f16c5": {
+  "en": "Step 3: When a test fails now, believe it",
+  "t": "ขั้นตอนที่ 3: ทีนี้ถ้าการทดสอบล้มเหลว ให้เชื่อมัน"
+ },
+ "dbc15e737803": {
+  "en": "Make the seed from the test’s own name. Only two things change:",
+  "t": "สร้าง seed จากชื่อของการทดสอบเอง เปลี่ยนแค่สองอย่าง:"
+ },
+ "f4a1b174280d": {
+  "en": "The newsletter took the first 20 numbers. The calendar got the ones that used to belong to the invoice, and so on down the line. The search is now looking at numbers that no test had seen before, and it fails.",
+  "t": "จดหมายข่าวหยิบเลข 20 ตัวแรกไป ปฏิทินได้เลขที่เคยเป็นของใบแจ้งหนี้ และเลื่อนกันไปแบบนี้ทั้งแถว ตอนนี้ระบบค้นหากำลังดูเลขที่ไม่มีการทดสอบไหนเคยเห็น แล้วมันก็ล้มเหลว"
+ },
+ "f90c28c120b7": {
+  "en": "Save this as <code>shared.py</code>. Each “test” here is a stand-in: it takes 20 random numbers, and it needs enough good ones.",
+  "t": "บันทึกเป็น <code>shared.py</code> “การทดสอบ” แต่ละข้อในนี้เป็นตัวแทน: มันหยิบเลขสุ่ม 20 ตัว และต้องได้เลขดีมากพอ"
+ },
+ "fc15aa781048": {
+  "en": "Run <code>python shared.py</code> as often as you like. It always prints this:",
+  "t": "รัน <code>python shared.py</code> กี่ครั้งก็ได้ มันจะพิมพ์แบบนี้เสมอ:"
+ }
+}

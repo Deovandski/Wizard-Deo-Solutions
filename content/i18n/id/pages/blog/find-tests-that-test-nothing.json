@@ -1,0 +1,158 @@
+{
+ "00c400b546ac": {
+  "en": "It makes one small change, runs the tests, puts the line back, and goes on to the next one. Commit your work before you run it, so that git can bring the file back if something interrupts the script.",
+  "t": "Skrip ini membuat satu perubahan kecil, menjalankan pengujian, mengembalikan barisnya, lalu lanjut ke baris berikutnya. Commit pekerjaan Anda sebelum menjalankannya, supaya git bisa mengembalikan file-nya kalau ada yang menghentikan skrip di tengah jalan."
+ },
+ "07c76e1e83e1": {
+  "en": "When All Tests Pass and the App Is Broken: Finding Tests That Test Nothing · Blog",
+  "t": "Saat Semua Pengujian Lulus tetapi Aplikasinya Rusak: Menemukan Pengujian yang Tidak Menguji Apa-Apa · Blog"
+ },
+ "1531274cb088": {
+  "en": "Save this as <code>break_it.py</code> in the same folder:",
+  "t": "Simpan ini sebagai <code>break_it.py</code> di folder yang sama:"
+ },
+ "1f625c82e80d": {
+  "en": "When All Tests Pass and the App Is Broken: Finding Tests That Test Nothing",
+  "t": "Saat Semua Pengujian Lulus tetapi Aplikasinya Rusak: Menemukan Pengujian yang Tidak Menguji Apa-Apa"
+ },
+ "1f7d807f31e3": {
+  "en": "<strong>The missing edge.</strong> Shipping is tested for 20 and 200. The rule changes at 75, and nobody asks about 75.",
+  "t": "<strong>Batas yang hilang.</strong> Ongkos kirim diuji untuk 20 dan 200. Aturannya berubah di 75, dan tidak ada yang bertanya tentang 75."
+ },
+ "21f728fd0182": {
+  "en": "<strong>The weak question.</strong> <code>assertTrue(to_pay(20))</code> accepts every amount except zero.",
+  "t": "<strong>Pertanyaan yang lemah.</strong> <code>assertTrue(to_pay(20))</code> menerima jumlah berapa pun kecuali nol."
+ },
+ "28d7b578fcf3": {
+  "en": "There are three tests now instead of four. Run the script again:",
+  "t": "Sekarang ada tiga pengujian, bukan empat. Jalankan skripnya lagi:"
+ },
+ "2b6ccaafef8b": {
+  "en": "The first line is the cheapest version of this whole article. A test that you have seen fail works. My game’s pull requests now say it in a sentence, such as “Without the fix, the new test fails all three checks. With it, it passes.”",
+  "t": "Baris pertama adalah versi termurah dari seluruh artikel ini. Pengujian yang pernah Anda lihat gagal memang bekerja. Pull request gim saya kini mengatakannya dalam satu kalimat, misalnya “Tanpa perbaikannya, pengujian baru gagal di ketiga pemeriksaan. Dengan perbaikannya, lulus.”"
+ },
+ "2d130f743af3": {
+  "en": "Step 3: Read the list",
+  "t": "Langkah 3: Baca daftarnya"
+ },
+ "2f26bd922a83": {
+  "en": "<strong>It gets slow.</strong> Every change runs all of the tests. Use it on the files where a mistake costs money.",
+  "t": "<strong>Ini menjadi lambat.</strong> Setiap perubahan menjalankan semua pengujian. Pakailah pada file yang kesalahannya memakan uang."
+ },
+ "32985033e6f6": {
+  "en": "<strong>The script knows six kinds of mistakes.</strong> Bigger tools know many more. For Python, look at <a href=\"https://pypi.org/project/mutmut/\">mutmut</a>, and for JavaScript at <a href=\"https://stryker-mutator.io/\">Stryker</a>. The word to search for is “mutation testing”.",
+  "t": "<strong>Skrip ini mengenal enam jenis kesalahan.</strong> Alat yang lebih besar mengenal jauh lebih banyak. Untuk Python, lihat <a href=\"https://pypi.org/project/mutmut/\">mutmut</a>, dan untuk JavaScript <a href=\"https://stryker-mutator.io/\">Stryker</a>. Istilah yang perlu dicari adalah “mutation testing”."
+ },
+ "47887e285b43": {
+  "en": "<strong>Option A: Read all of the tests.</strong> You will find some. After the twentieth, they all look right.",
+  "t": "<strong>Opsi A: Baca semua pengujiannya.</strong> Anda akan menemukan beberapa. Setelah yang kedua puluh, semuanya terlihat benar."
+ },
+ "488864e799dd": {
+  "en": "This is <code>cart.py</code>:",
+  "t": "Ini <code>cart.py</code>:"
+ },
+ "4c57e7e78983": {
+  "en": "Six of seven changes went unnoticed. You could have turned the total into a subtraction, and all of the tests would have passed. Each miss has one of three typical reasons:",
+  "t": "Enam dari tujuh perubahan tidak disadari. Anda bisa saja mengubah penjumlahan totalnya menjadi pengurangan, dan semua pengujian tetap akan lulus. Setiap yang terlewat punya satu dari tiga alasan khas:"
+ },
+ "53ebe1563584": {
+  "en": "One more place to look",
+  "t": "Satu tempat lagi untuk dilihat"
+ },
+ "580298b1a5b1": {
+  "en": "<strong>It can’t find code that is missing.</strong> If nobody thought about expired discount codes, there is no line to break.",
+  "t": "<strong>Ini tidak bisa menemukan kode yang tidak ada.</strong> Kalau tidak ada yang memikirkan kode diskon kedaluwarsa, tidak ada baris yang bisa dirusak."
+ },
+ "684d7b7417ed": {
+  "en": "You look at the test for discounts. It is there, it is green, and it goes through a list of cases. The list is empty.",
+  "t": "Anda melihat pengujian untuk diskon. Pengujian itu ada, hijau, dan menelusuri sebuah daftar kasus. Daftarnya kosong."
+ },
+ "6f36fef3847d": {
+  "en": "Look at the comment about the cache. Python keeps a compiled copy of each file, and if a change has the same length and happens within the same second, it can use the old copy. The first version of this script did exactly that. It reported a line as missed although a test covers it. A tool that looks for broken tests had tested nothing.",
+  "t": "Lihat komentar tentang cache. Python menyimpan salinan terkompilasi dari setiap file, dan kalau sebuah perubahan panjangnya sama dan terjadi dalam detik yang sama, Python bisa memakai salinan lama. Versi pertama skrip ini melakukan persis itu. Ia melaporkan sebuah baris sebagai terlewat padahal ada pengujian yang mencakupnya. Alat yang mencari pengujian rusak ternyata tidak menguji apa-apa."
+ },
+ "703666347a50": {
+  "en": "Green tests can hide a broken app. A short Python script breaks your code one line at a time and lists every change that your tests don't notice.",
+  "t": "Pengujian yang hijau bisa menyembunyikan aplikasi yang rusak. Sebuah skrip Python pendek merusak kode Anda baris demi baris dan mendaftar setiap perubahan yang tidak disadari pengujian Anda."
+ },
+ "7e54c1bb0928": {
+  "en": "AI agents write tests quickly, and it is easy to feel safe behind 40 green lines. Break one line and see what happens. If nobody complains, you know what to do next.",
+  "t": "Agen AI menulis pengujian dengan cepat, dan mudah merasa aman di balik 40 baris hijau. Rusak satu baris dan lihat apa yang terjadi. Kalau tidak ada yang mengeluh, Anda tahu apa yang harus dilakukan berikutnya."
+ },
+ "85f0dd22c711": {
+  "en": "Step 1: A cart with suspicious tests",
+  "t": "Langkah 1: Keranjang dengan pengujian yang mencurigakan"
+ },
+ "89584acce5e9": {
+  "en": "And this is <code>test_cart.py</code>. It has four tests, with good names:",
+  "t": "Dan ini <code>test_cart.py</code>. Isinya empat pengujian, dengan nama yang bagus:"
+ },
+ "8a1b263e087d": {
+  "en": "<strong>Some misses don’t matter.</strong> If a change makes no difference to anybody, you don’t need a test for it.",
+  "t": "<strong>Ada yang terlewat tetapi tidak penting.</strong> Kalau sebuah perubahan tidak ada bedanya bagi siapa pun, Anda tidak butuh pengujian untuknya."
+ },
+ "953f39809b75": {
+  "en": "Step 4: Ask better questions",
+  "t": "Langkah 4: Ajukan pertanyaan yang lebih baik"
+ },
+ "95b8f8200414": {
+  "en": "<strong>The empty list.</strong> <code>test_discount</code> loops over no cases, so it checks nothing.",
+  "t": "<strong>Daftar kosong.</strong> <code>test_discount</code> mengulang tanpa satu kasus pun, jadi ia tidak memeriksa apa-apa."
+ },
+ "9f4376425650": {
+  "en": "<strong>The game in which you couldn’t fish.</strong> A small effect was added: the picture shakes when the main character is restless. One line had the wrong object in it. After that, when a fish bit, nothing happened. It is a fishing game, and for four days nobody could catch a fish. Every test passed. They checked the minigames one by one, but <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/868\">no test ever had a fish bite</a> on a real fishing trip and then looked whether a minigame started. An agent found it while it was taking screenshots.",
+  "t": "<strong>Gim yang tidak bisa dipakai memancing.</strong> Sebuah efek kecil ditambahkan: gambarnya bergetar ketika tokoh utamanya gelisah. Satu baris berisi objek yang salah. Setelah itu, ketika ikan menggigit, tidak terjadi apa-apa. Ini gim memancing, dan selama empat hari tidak ada yang bisa menangkap ikan. Setiap pengujian lulus. Pengujian itu memeriksa gim mininya satu per satu, tetapi <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/868\">tidak ada pengujian yang membuat ikan menggigit</a> dalam perjalanan memancing sungguhan lalu melihat apakah ada gim mini yang dimulai. Sebuah agen menemukannya saat sedang mengambil tangkapan layar."
+ },
+ "a4e2619d850f": {
+  "en": "A passing test tells you that nothing failed. It doesn’t tell you that anything was checked. This article shows how to find out, with a script that breaks your code on purpose.",
+  "t": "Pengujian yang lulus memberi tahu Anda bahwa tidak ada yang gagal. Ia tidak memberi tahu Anda bahwa ada yang diperiksa. Artikel ini menunjukkan cara mengetahuinya, dengan skrip yang sengaja merusak kode Anda."
+ },
+ "b6db3c85d973": {
+  "en": "Step 5: Give your agent the rule",
+  "t": "Langkah 5: Beri agen Anda aturannya"
+ },
+ "be00b8b95df2": {
+  "en": "<code>python -m unittest</code> says “Ran 4 tests” and “OK”.",
+  "t": "<code>python -m unittest</code> menampilkan “Ran 4 tests” dan “OK”."
+ },
+ "c29ba7e91645": {
+  "en": "Break your code on purpose, and see who notices.",
+  "t": "Rusak kode Anda dengan sengaja, dan lihat siapa yang menyadarinya."
+ },
+ "c3326ed3115c": {
+  "en": "<strong>Option B: Measure the coverage.</strong> A coverage tool shows which lines ran during the tests. A line can run without anybody looking at the result.",
+  "t": "<strong>Opsi B: Ukur cakupannya.</strong> Alat cakupan menunjukkan baris mana yang berjalan selama pengujian. Sebuah baris bisa berjalan tanpa ada yang melihat hasilnya."
+ },
+ "c53a17d804a4": {
+  "en": "The last line would have caught my fishing bug. Start a trip, wait for a bite, and check that a minigame is running.",
+  "t": "Baris terakhir akan menangkap bug memancing saya. Mulai perjalanan, tunggu gigitan, dan periksa apakah ada gim mini yang berjalan."
+ },
+ "c8fb2dabc63e": {
+  "en": "If you have inherited code with a lot of tests and little trust in them, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you find out which ones are awake.",
+  "t": "Kalau Anda mewarisi kode dengan banyak pengujian tetapi sedikit rasa percaya, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> dapat membantu Anda mencari tahu mana yang masih terjaga."
+ },
+ "c9fedb4e339e": {
+  "en": "<strong>Option C: Break the code and see whether a test complains.</strong> If you turn “+” into “-” and everything is still green, nobody is watching that line.",
+  "t": "<strong>Opsi C: Rusak kodenya dan lihat apakah ada pengujian yang mengeluh.</strong> Kalau Anda mengubah “+” menjadi “-” dan semuanya tetap hijau, tidak ada yang mengawasi baris itu."
+ },
+ "cce054b9a804": {
+  "en": "<strong>The test that skipped its first screen.</strong> One test opens every screen of the game and prints “SMOKE OK” if nothing breaks. It started a moment too early, so the first screen failed to open and was skipped, on every single run. The test <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/130\">still printed SMOKE OK</a>.",
+  "t": "<strong>Pengujian yang melewati layar pertamanya.</strong> Satu pengujian membuka setiap layar gim dan menampilkan “SMOKE OK” kalau tidak ada yang rusak. Pengujian itu mulai sedikit terlalu cepat, sehingga layar pertama gagal terbuka dan dilewati, di setiap kali dijalankan. Pengujian itu <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/130\">tetap menampilkan SMOKE OK</a>."
+ },
+ "cebc5708c39e": {
+  "en": "It happened twice in my open source game, <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a>.",
+  "t": "Itu terjadi dua kali di gim open source saya, <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a>."
+ },
+ "da0a7a899c5c": {
+  "en": "Step 2: Break it, one line at a time",
+  "t": "Langkah 2: Rusak, baris demi baris"
+ },
+ "e463ca00a3a1": {
+  "en": "Your AI agent wrote the shopping cart and 40 tests for it. All of them pass, after every change, for weeks. Then a customer writes that the discount code does nothing.",
+  "t": "Agen AI Anda menulis keranjang belanja beserta 40 pengujian untuknya. Semuanya lulus, setelah setiap perubahan, selama berminggu-minggu. Lalu seorang pelanggan menulis bahwa kode diskonnya tidak berpengaruh apa-apa."
+ },
+ "f51925714bd4": {
+  "en": "A test can also pass while the program complains. In my game, two tests printed errors to the log and ended with “OK” all the same. The build now <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/637\">reads the log too</a>, and it stops when it finds an error in there, even if every test passed.",
+  "t": "Pengujian juga bisa lulus sementara programnya mengeluh. Di gim saya, dua pengujian mencetak galat ke log dan tetap berakhir dengan “OK”. Build-nya kini <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/637\">membaca log-nya juga</a>, dan berhenti ketika menemukan galat di sana, meskipun semua pengujian lulus."
+ }
+}

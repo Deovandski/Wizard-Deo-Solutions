@@ -1,0 +1,150 @@
+{
+ "02c07eeea665": {
+  "en": "Stacked pull requests are the way out. This article shows how they work, what to write in them, and the two mistakes that can lose work without an error message.",
+  "t": "Pull requests empilhados são a saída. Este artigo mostra como funcionam, o que escrever neles e os dois erros que podem perder trabalho sem mensagem de erro."
+ },
+ "0364cedcadb9": {
+  "en": "If your team’s changes pile up behind each other, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you set up a flow that fits how you work.",
+  "t": "Se as mudanças da sua equipe se acumulam umas atrás das outras, a <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> pode ajudar a montar um fluxo que combine com o seu jeito de trabalhar."
+ },
+ "0eafe998faf6": {
+  "en": "Small reviews in a fixed order, and the two ways it goes wrong.",
+  "t": "Revisões pequenas em ordem fixa, e os dois jeitos de dar errado."
+ },
+ "12ed755248f5": {
+  "en": "The second branch contains the first one. That is all a stack is.",
+  "t": "O segundo branch contém o primeiro. Uma pilha é só isso."
+ },
+ "1b7b40989d9b": {
+  "en": "Step 4: Never add to a merged branch",
+  "t": "Passo 4: nunca adicione a um branch já mesclado"
+ },
+ "3c271d6802d7": {
+  "en": "<strong>Option C: Stack them.</strong> The second change starts from the first one’s branch. Each gets its own review, and you merge them in order.",
+  "t": "<strong>Opção C: empilhar.</strong> A segunda mudança parte do branch da primeira. Cada uma recebe a própria revisão, e você as mescla em ordem."
+ },
+ "3d30f0c34ab4": {
+  "en": "With a normal merge commit, git knows that the first change is in <code>main</code>, and there is nothing to do. With “Squash and merge”, GitHub writes <em>one new commit</em> that contains the same changes. Git doesn’t know that it’s the same work. The checkout branch still carries the old commits:",
+  "t": "Com um commit de merge normal, o git sabe que a primeira mudança está em <code>main</code>, e não há nada a fazer. Com “Squash and merge”, o GitHub escreve <em>um commit novo</em> que contém as mesmas mudanças. O git não sabe que é o mesmo trabalho. O branch da compra ainda carrega os commits antigos:"
+ },
+ "4661a51dfe0b": {
+  "en": "An AI agent can build faster than you can review. Stacking accepts that, and keeps every review small enough to be a real one. The price is some care about the order, and a rule about branches that are already merged.",
+  "t": "Um agente de IA consegue construir mais rápido do que você revisa. Empilhar aceita isso e mantém cada revisão pequena o bastante para ser de verdade. O preço é algum cuidado com a ordem e uma regra sobre branches já mesclados."
+ },
+ "56d118d89fe3": {
+  "en": "The fourth line keeps stacks short. In a stack of three, a problem in the first one holds up all three. My agents sometimes write the opposite too, and I like reading it: “It can merge in any order.”",
+  "t": "A quarta linha mantém as pilhas curtas. Em uma pilha de três, um problema no primeiro segura os três. Os meus agentes às vezes também escrevem o contrário, e gosto de ler: “Pode ser mesclado em qualquer ordem.”"
+ },
+ "6fe8d2ff74fe": {
+  "en": "How to review a stack",
+  "t": "Como revisar uma pilha"
+ },
+ "7111ff6ad969": {
+  "en": "<strong>Long stacks grow old.</strong> A row of eight worked for me because they came out of one review and went in together. A stack that waits for two weeks is a lot of rebasing.",
+  "t": "<strong>Pilhas longas envelhecem.</strong> Uma fila de oito funcionou para mim porque saiu de uma revisão e entrou junta. Uma pilha que espera duas semanas é muito rebase."
+ },
+ "7b5538c5ff6f": {
+  "en": "The longest row had eight: six new minigames, then a cleanup, then some polish. <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/1031\">The first one</a> starts with “First of eight stacked PRs” and asks to “merge them in order”. Each new minigame has its own page with its own picture and its own numbers, and I could read them one at a time.",
+  "t": "A fila mais longa tinha oito: seis minigames novos, depois uma limpeza, depois um acabamento. <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/1031\">O primeiro</a> começa com “Primeiro de oito PRs empilhados” e pede para “mesclar em ordem”. Cada minigame novo tem a própria página, com a própria imagem e os próprios números, e pude ler um por vez."
+ },
+ "835f9855030b": {
+  "en": "<strong>Look at the diff against its parent.</strong> On GitHub, set the base of the second pull request to the first one’s branch. You then see only the new part. If you do this, check that the base is <code>main</code> again before you merge.",
+  "t": "<strong>Olhe o diff em relação ao pai.</strong> No GitHub, defina como base do segundo pull request o branch do primeiro. Você então vê só a parte nova. Se fizer isso, verifique se a base voltou a ser <code>main</code> antes de mesclar."
+ },
+ "85b9b0b4bbd6": {
+  "en": "<strong>Option B: Wait for each review.</strong> Every change is small and clean. The agent stands still whenever you do.",
+  "t": "<strong>Opção B: esperar cada revisão.</strong> Toda mudança é pequena e limpa. O agente fica parado sempre que você fica."
+ },
+ "8e9ec745972a": {
+  "en": "Read the command as “take what <code>checkout-page</code> has on top of <code>prices</code>, and put it on top of <code>main</code>”. The branch then has to be pushed with <code>git push --force-with-lease</code>. Only do that on a branch that nobody else works on.",
+  "t": "Leia o comando como “pegue o que <code>checkout-page</code> tem por cima de <code>prices</code> e ponha por cima de <code>main</code>”. Depois o branch precisa ser enviado com <code>git push --force-with-lease</code>. Só faça isso em um branch em que mais ninguém trabalha."
+ },
+ "9380c1f33023": {
+  "en": "Your AI agent finishes a price list for your website in the morning. You are busy until the evening. The checkout page needs that price list, so the agent has a choice: wait for you, or put both into one large change.",
+  "t": "O seu agente de IA termina de manhã uma lista de preços para o seu site. Você está ocupado até a noite. A página de finalização de compra precisa dessa lista, então o agente tem uma escolha: esperar por você ou pôr as duas em uma mudança grande."
+ },
+ "99a418cbe79b": {
+  "en": "This is the second trap, and it’s worse, because nothing fails. You merge a pull request. A minute later the agent pushes one more fix to the same branch. The push works, the agent reports success, and the fix never reaches <code>main</code>.",
+  "t": "Esta é a segunda armadilha, e é pior, porque nada falha. Você mescla um pull request. Um minuto depois, o agente faz push de mais uma correção para o mesmo branch. O push funciona, o agente relata sucesso, e a correção nunca chega a <code>main</code>."
+ },
+ "a653353123d6": {
+  "en": "<strong>Option A: One big pull request.</strong> There is no order to think about. You review everything at once, or, more likely, you skim it.",
+  "t": "<strong>Opção A: um pull request grande.</strong> Não há ordem em que pensar. Você revisa tudo de uma vez ou, mais provavelmente, passa os olhos."
+ },
+ "a6b2d768ef9e": {
+  "en": "<strong>It doesn’t make a bad order good.</strong> If you can’t say what the second change needs from the first, they shouldn’t be stacked.",
+  "t": "<strong>Não torna boa uma ordem ruim.</strong> Se você não consegue dizer do que a segunda mudança precisa da primeira, elas não deveriam estar empilhadas."
+ },
+ "a73a7a408e18": {
+  "en": "This is the first trap. It depends on how you merge.",
+  "t": "Esta é a primeira armadilha. Depende de como você mescla."
+ },
+ "aa29d7a233f6": {
+  "en": "<strong>Merge #1031 first:</strong> this branch is stacked on it, so its diff shrinks to just this change once that one is in.",
+  "t": "<strong>Mescle o #1031 primeiro:</strong> este branch está empilhado sobre ele, então o diff encolhe para só esta mudança quando aquele entrar."
+ },
+ "ad66e3142cdd": {
+  "en": "<strong>It doesn’t prevent conflicts.</strong> Two changes in the same lines still meet. <a href=\"../build-a-merge-friendly-repo-for-ai-agents/\">A repository that is laid out for it</a> has fewer of those.",
+  "t": "<strong>Não evita conflitos.</strong> Duas mudanças nas mesmas linhas ainda se encontram. <a href=\"../build-a-merge-friendly-repo-for-ai-agents/\">Um repositório organizado para isso</a> tem menos."
+ },
+ "b002c9826231": {
+  "en": "Whoever merges needs to know the order before anything else. Put this in your rules file:",
+  "t": "Quem mescla precisa saber a ordem antes de qualquer outra coisa. Ponha isto no seu arquivo de regras:"
+ },
+ "b0ab0dcd0dfc": {
+  "en": "When One Change Needs Another That Isn't Merged Yet: Stacking Pull Requests · Blog",
+  "t": "Quando uma mudança precisa de outra que ainda não foi mesclada: empilhar pull requests · Blog"
+ },
+ "b6fa82670c19": {
+  "en": "Step 3: Move the second branch after the first is merged",
+  "t": "Passo 3: mova o segundo branch depois que o primeiro for mesclado"
+ },
+ "b9d53ccbe955": {
+  "en": "Waiting wastes a day. A large change is hard to review, and if you don’t like the checkout page, you can’t take the price list alone.",
+  "t": "Esperar desperdiça um dia. Uma mudança grande é difícil de revisar e, se você não gostar da página de compra, não pode ficar só com a lista de preços."
+ },
+ "bd9d50af50f3": {
+  "en": "Step 1: Start the second branch from the first",
+  "t": "Passo 1: comece o segundo branch a partir do primeiro"
+ },
+ "c5f0a1121318": {
+  "en": "Before any push to a branch with a pull request, ask GitHub whether it is still open:",
+  "t": "Antes de qualquer push para um branch com um pull request, pergunte ao GitHub se ele ainda está aberto:"
+ },
+ "c7312d03a8bd": {
+  "en": "Two of those three are in <code>main</code> already, under another name. Left like this, they can show up as conflicts in lines that nobody touched twice. Move only the last part over:",
+  "t": "Dois desses três já estão em <code>main</code>, com outro nome. Deixados assim, podem aparecer como conflitos em linhas que ninguém tocou duas vezes. Leve só a última parte:"
+ },
+ "c811b9be3e6a": {
+  "en": "I pushed it to #294 after you had already merged that PR, so it never reached main.",
+  "t": "Fiz push para o #294 depois que você já tinha mesclado aquele PR, então nunca chegou à main."
+ },
+ "ce6aeb7fb48b": {
+  "en": "<strong>Start at the bottom.</strong> If the first one is wrong, stop there. The ones above it will change.",
+  "t": "<strong>Comece por baixo.</strong> Se o primeiro estiver errado, pare aí. Os de cima vão mudar."
+ },
+ "d04cc4978d32": {
+  "en": "If the answer is <code>true</code>, start a new branch from <code>main</code> and bring the commit with you:",
+  "t": "Se a resposta for <code>true</code>, comece um branch novo a partir de <code>main</code> e leve o commit com você:"
+ },
+ "dc7daa264459": {
+  "en": "<strong>Merge from the bottom, one at a time,</strong> and let the checks run in between.",
+  "t": "<strong>Mescle de baixo para cima, um por vez,</strong> e deixe as verificações rodarem entre um e outro."
+ },
+ "dfe5a68893f1": {
+  "en": "It happened in my game. A pop-up froze the game, the agent fixed it, and the fix was gone. The next pull request <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/296\">explains why</a>:",
+  "t": "Aconteceu no meu jogo. Um pop-up travava o jogo, o agente corrigiu, e a correção sumiu. O pull request seguinte <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/296\">explica por quê</a>:"
+ },
+ "e580a2eb6de0": {
+  "en": "My open source game, <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a>, had 534 pull requests when I counted, and 134 of them say that they build on another one. Many start with a line like this:",
+  "t": "Meu jogo de código aberto, <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a>, tinha 534 pull requests quando contei, e 134 deles dizem que se apoiam em outro. Muitos começam com uma linha como esta:"
+ },
+ "f772a5e0fdab": {
+  "en": "Step 2: Say it in the first line",
+  "t": "Passo 2: diga na primeira linha"
+ },
+ "feaa4a3a0f12": {
+  "en": "And if you are the one who merges, tell the agent. “Merged #294” is enough.",
+  "t": "E se é você quem mescla, avise o agente. “Mesclei o #294” basta."
+ }
+}

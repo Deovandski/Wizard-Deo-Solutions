@@ -1,0 +1,170 @@
+{
+ "07c31a5ebf37": {
+  "en": "If your builds are red on some days and nobody knows why, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you make them boring again.",
+  "t": "अगर आपके बिल्ड कुछ दिन लाल रहते हैं और किसी को नहीं पता क्यों, तो <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> उन्हें फिर से बोरिंग बनाने में आपकी मदद कर सकता है।"
+ },
+ "1080a3afd888": {
+  "en": "<strong>Order.</strong> Run the tests backwards once. If something fails, two of them are connected.",
+  "t": "<strong>क्रम।</strong> टेस्ट एक बार उलटे क्रम में चलाइए। अगर कुछ फ़ेल हो, तो उनमें से दो जुड़े हुए हैं।"
+ },
+ "178145fc556d": {
+  "en": "With one shared seed, adding a game shifted every later game’s run, and Knot Tying’s then failed. That’s why #925 put Fake Lips last; now order doesn’t matter.",
+  "t": "एक साझा सीड के साथ, कोई गेम जोड़ने से बाद के हर गेम का रन खिसक जाता था, और तब Knot Tying का रन फ़ेल हो गया। इसीलिए #925 ने Fake Lips को आख़िर में रखा; अब क्रम से फ़र्क नहीं पड़ता।"
+ },
+ "1b0ee812277e": {
+  "en": "Why a new test can break an old one, and how to stop it.",
+  "t": "नया टेस्ट पुराने को क्यों तोड़ सकता है, और इसे कैसे रोकें।"
+ },
+ "1e7e4a1ec4d5": {
+  "en": "<strong>The app is wrong.</strong> The random order found a case that you didn’t think of. Keep that seed as its own test, so that the case is checked forever.",
+  "t": "<strong>ऐप गलत है।</strong> बेतरतीब क्रम को ऐसा मामला मिला जो आपने नहीं सोचा था। उस सीड को उसके अपने टेस्ट के रूप में रखिए, ताकि वह मामला हमेशा जाँचा जाए।"
+ },
+ "25a42b38124a": {
+  "en": "A test suite is only useful if you believe it. Every red build that means nothing teaches your team, and your AI, to ignore the next one. Give each test its own dice, and find out why the last one failed before you press “run again”.",
+  "t": "टेस्ट तभी काम के हैं जब आप उन पर यक़ीन करें। हर वह लाल बिल्ड जिसका कोई मतलब नहीं, आपकी टीम को, और आपके AI को, अगले को नज़रअंदाज़ करना सिखाता है। हर टेस्ट को उसके अपने पासे दीजिए, और “फिर चलाएँ” दबाने से पहले पता कीजिए कि पिछला क्यों फ़ेल हुआ।"
+ },
+ "26eae7f6f556": {
+  "en": "Tests with random numbers fail at random, and one shared seed makes it stranger. Give each test its own dice, made from its name. Runnable Python example.",
+  "t": "रैंडम संख्याओं वाले टेस्ट रैंडम ढंग से फ़ेल होते हैं, और एक साझा सीड इसे और अजीब बना देता है। हर टेस्ट को उसके नाम से बने अपने पासे दीजिए। चलाने लायक Python उदाहरण।"
+ },
+ "3b4265ed4a0d": {
+  "en": "The last line is there because it works so well. Some seed is always green.",
+  "t": "आखिरी पंक्ति इसलिए है कि यह तरकीब बहुत अच्छी चलती है। कोई न कोई सीड हमेशा हरा होता है।"
+ },
+ "3fbec631e30c": {
+  "en": "<strong>One seed is one path.</strong> A repeatable test always takes the same way through your app. If you want to explore, run it at night with many seeds, and print the one that fails.",
+  "t": "<strong>एक सीड एक ही रास्ता है।</strong> दोहराने लायक टेस्ट आपके ऐप में हमेशा वही रास्ता लेता है। अगर आप खोजबीन करना चाहते हैं, तो उसे रात में कई सीड के साथ चलाइए, और जो फ़ेल हो उसे छापिए।"
+ },
+ "4034daee98b8": {
+  "en": "<strong>Option B: Remove everything random from the tests.</strong> That’s a good idea wherever it works. Some tests need surprises, for example when they press buttons in a random order to see what breaks.",
+  "t": "<strong>विकल्प B: टेस्ट से हर रैंडम चीज़ हटा देना।</strong> जहाँ भी यह चले, अच्छा विचार है। कुछ टेस्ट को अचरज चाहिए, जैसे जब वे यह देखने के लिए बेतरतीब क्रम में बटन दबाते हैं कि क्या टूटता है।"
+ },
+ "45a7d99e1fd7": {
+  "en": "My game had one of the second kind. A test starts a fishing trip, waits for a bite, and checks that a minigame starts. It failed once in a while. The bite was random, and <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/872\">some fish are too heavy for the first rod</a>. The line snaps, and no minigame starts. That is how the game should work, so the test was corrected: after a snapped line, it lets another fish bite.",
+  "t": "मेरे गेम में दूसरी किस्म का एक था। एक टेस्ट मछली पकड़ने का सफ़र शुरू करता है, काँटा कटने का इंतज़ार करता है, और जाँचता है कि मिनीगेम शुरू हुआ। वह कभी-कभार फ़ेल होता था। मछली रैंडम थी, और <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/872\">कुछ मछलियाँ पहली छड़ी के लिए बहुत भारी हैं</a>। डोर टूट जाती है, और कोई मिनीगेम शुरू नहीं होता। गेम को ऐसे ही चलना चाहिए, इसलिए टेस्ट ठीक किया गया: डोर टूटने के बाद वह एक और मछली को काँटा काटने देता है।"
+ },
+ "48653abd7032": {
+  "en": "Step 4: Tell your agent",
+  "t": "चरण 4: अपने एजेंट को बताइए"
+ },
+ "4da45c4cabea": {
+  "en": "Now add the newsletter test in front, with <code>python shared.py --new</code>:",
+  "t": "अब <code>python shared.py --new</code> से न्यूज़लेटर वाला टेस्ट सबसे आगे जोड़िए:"
+ },
+ "53d25ac4b565": {
+  "en": "Step 1: See the problem",
+  "t": "चरण 1: समस्या देखिए"
+ },
+ "5cbfafba7c6a": {
+  "en": "<strong>The clock.</strong> It fails at midnight, on the 31st, or in another time zone. Give the test a fixed date.",
+  "t": "<strong>घड़ी।</strong> वह आधी रात को, 31 तारीख को, या दूसरे टाइम ज़ोन में फ़ेल होता है। टेस्ट को एक तय तारीख दीजिए।"
+ },
+ "682c22d21a67": {
+  "en": "You add a small test for the newsletter page. The build turns red, and the test that fails is for the search. You haven’t touched the search. You run it again, and it fails again. You take your newsletter test out, and the search is fine.",
+  "t": "आप न्यूज़लेटर पेज के लिए एक छोटा टेस्ट जोड़ते हैं। बिल्ड लाल हो जाता है, और फ़ेल होने वाला टेस्ट खोज का है। आपने खोज को छुआ तक नहीं। आप फिर चलाते हैं, और वह फिर फ़ेल होता है। न्यूज़लेटर वाला टेस्ट निकालते हैं, और खोज ठीक है।"
+ },
+ "693c325af7ce": {
+  "en": "<strong>The test is wrong.</strong> It expects something that isn’t always true.",
+  "t": "<strong>टेस्ट गलत है।</strong> वह ऐसी चीज़ की उम्मीद करता है जो हमेशा सच नहीं होती।"
+ },
+ "6b02d400393a": {
+  "en": "<strong>Waiting.</strong> It expects an answer within a second, on a busy machine. Wait for the thing itself, not for a number of seconds.",
+  "t": "<strong>इंतज़ार।</strong> वह व्यस्त मशीन पर एक सेकंड में जवाब की उम्मीद करता है। उस चीज़ का ही इंतज़ार कीजिए, सेकंडों की गिनती का नहीं।"
+ },
+ "736828efc556": {
+  "en": "<strong>Option A: Run it again until it’s green.</strong> Everybody has done it. After a few weeks, nobody looks at a red build anymore, and that is when a real bug gets in.",
+  "t": "<strong>विकल्प A: हरा होने तक फिर चलाना।</strong> यह सबने किया है। कुछ हफ़्तों बाद लाल बिल्ड को कोई नहीं देखता, और तभी असली बग घुस आता है।"
+ },
+ "7ac75be9cf2f": {
+  "en": "A random test that fails has found something. There are two kinds, and they need different fixes:",
+  "t": "फ़ेल होने वाले रैंडम टेस्ट को कुछ मिला है। दो किस्में हैं, और उनके समाधान अलग हैं:"
+ },
+ "7cdb7b2701b2": {
+  "en": "My open source game, <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a>, tests its minigames by poking them at random. All of the minigames shared one set of dice. When a new one was added in the middle of the list, a different one started to fail, a minigame about tying knots that nobody had changed. The first workaround was to put the new one last. Then <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/926\">the cause was fixed</a>:",
+  "t": "मेरा ओपन सोर्स गेम, <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a>, अपने मिनीगेम को बेतरतीब टैप करके परखता है। सारे मिनीगेम पासों का एक ही सेट बाँटते थे। जब सूची के बीच में एक नया जोड़ा गया, तो एक दूसरा फ़ेल होने लगा, गाँठ बाँधने वाला मिनीगेम, जिसे किसी ने बदला नहीं था। पहला जुगाड़ नए को सबसे आख़िर में रखना था। फिर <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/926\">कारण ठीक किया गया</a>:"
+ },
+ "8214e4b9ccd3": {
+  "en": "<strong>It isn’t for secrets.</strong> Passwords and login codes need real randomness. Never use a seed there.",
+  "t": "<strong>यह राज़ की चीज़ों के लिए नहीं है।</strong> पासवर्ड और लॉगिन कोड को असली रैंडमनेस चाहिए। वहाँ कभी सीड मत लगाइए।"
+ },
+ "833096d8957b": {
+  "en": "Random numbers are one reason. These look the same from the outside:",
+  "t": "रैंडम संख्याएँ एक वजह हैं। ये बाहर से वैसी ही दिखती हैं:"
+ },
+ "921da172d8d1": {
+  "en": "<strong>Leftovers.</strong> One test leaves a file or a customer behind, and the next one stumbles over it. One of my tests read the real saved game of the computer that it ran on.",
+  "t": "<strong>बचा-खुचा।</strong> एक टेस्ट कोई फ़ाइल या ग्राहक पीछे छोड़ देता है, और अगला उससे ठोकर खाता है। मेरा एक टेस्ट उस कंप्यूटर का असली सेव किया गेम पढ़ता था जिस पर वह चलता था।"
+ },
+ "964d6e8ca787": {
+  "en": "<code>zlib.crc32</code> turns a name into a number, and it’s the same number on every computer. Don’t use Python’s own <code>hash()</code> for this. For text, it gives a different number each time that Python starts.",
+  "t": "<code>zlib.crc32</code> नाम को संख्या में बदलता है, और हर कंप्यूटर पर वही संख्या आती है। इसके लिए Python का अपना <code>hash()</code> इस्तेमाल मत कीजिए। टेक्स्ट के लिए वह Python के हर बार शुरू होने पर अलग संख्या देता है।"
+ },
+ "9b930d5cfabc": {
+  "en": "Other reasons for a test that fails sometimes",
+  "t": "कभी-कभी फ़ेल होने वाले टेस्ट की दूसरी वजहें"
+ },
+ "a2e85737cfe8": {
+  "en": "It would have been easy to write “run it three times, one pass is enough”. That hides the first kind as well. The better fix says <em>why</em> a second try is fair.",
+  "t": "यह लिख देना आसान होता कि “तीन बार चलाओ, एक बार पास होना काफ़ी है”। वह पहली किस्म को भी छिपा देता है। बेहतर समाधान बताता है कि दूसरी कोशिश <em>क्यों</em> जायज़ है।"
+ },
+ "a38e297f776d": {
+  "en": "Step 2: One set of dice for each test",
+  "t": "चरण 2: हर टेस्ट के लिए पासों का एक सेट"
+ },
+ "b05a2a183516": {
+  "en": "A computer doesn’t really throw dice. It works through a long list of numbers that looks random. The <em>seed</em> decides where it starts, so the same seed always gives the same list. That sounds like the solution, and many people stop there.",
+  "t": "कंप्यूटर सच में पासे नहीं फेंकता। वह संख्याओं की एक लंबी सूची से गुज़रता है जो रैंडम दिखती है। <em>सीड</em> तय करता है कि वह कहाँ से शुरू करे, इसलिए एक ही सीड हमेशा वही सूची देता है। यह समाधान जैसा लगता है, और बहुत-से लोग यहीं रुक जाते हैं।"
+ },
+ "b2e8fee0c542": {
+  "en": "When a Test Fails for No Reason: Giving Every Test Its Own Dice · Blog",
+  "t": "जब टेस्ट बिना वजह फ़ेल हो: हर टेस्ट को उसके अपने पासे देना · ब्लॉग"
+ },
+ "b3743e46671c": {
+  "en": "The three old tests have the same results in both runs. You can add tests, sort them, or run only one of them, and nothing else moves.",
+  "t": "तीनों पुराने टेस्ट के नतीजे दोनों बार वही हैं। आप टेस्ट जोड़ सकते हैं, क्रम बदल सकते हैं, या उनमें से सिर्फ़ एक चला सकते हैं, और बाकी कुछ नहीं हिलता।"
+ },
+ "b7f840fa405f": {
+  "en": "<strong>Option C: Keep the dice, and make them repeatable, one set for each test.</strong> The same test always gets the same numbers, whoever runs before it.",
+  "t": "<strong>विकल्प C: पासे रखना, और उन्हें दोहराने लायक बनाना, हर टेस्ट के लिए एक सेट।</strong> एक ही टेस्ट को हमेशा वही संख्याएँ मिलती हैं, उससे पहले कोई भी चले।"
+ },
+ "b87c0c115422": {
+  "en": "Without the new test, and with it:",
+  "t": "नए टेस्ट के बिना, और उसके साथ:"
+ },
+ "b9be7bb919c5": {
+  "en": "The test is repeatable, and it still depends on its neighbors.",
+  "t": "टेस्ट दोहराने लायक है, और फिर भी अपने पड़ोसियों पर निर्भर है।"
+ },
+ "bc324262297d": {
+  "en": "An AI agent will gladly “fix” the search for you now. There is nothing wrong with it.",
+  "t": "अब कोई AI एजेंट खुशी से आपके लिए खोज को “ठीक” कर देगा। उसमें कोई ख़राबी है ही नहीं।"
+ },
+ "c1c4c59e07d7": {
+  "en": "This article explains how that can happen, and how to give each test its own luck, so that a red build means something again.",
+  "t": "यह लेख समझाता है कि ऐसा कैसे हो सकता है, और हर टेस्ट को उसकी अपनी किस्मत कैसे दें, ताकि लाल बिल्ड का फिर कोई मतलब हो।"
+ },
+ "da056a2a44ce": {
+  "en": "When a Test Fails for No Reason: Giving Every Test Its Own Dice",
+  "t": "जब टेस्ट बिना वजह फ़ेल हो: हर टेस्ट को उसके अपने पासे देना"
+ },
+ "da8dd84f16c5": {
+  "en": "Step 3: When a test fails now, believe it",
+  "t": "चरण 3: अब जब टेस्ट फ़ेल हो, तो उस पर यक़ीन कीजिए"
+ },
+ "dbc15e737803": {
+  "en": "Make the seed from the test’s own name. Only two things change:",
+  "t": "सीड टेस्ट के अपने नाम से बनाइए। सिर्फ़ दो चीज़ें बदलती हैं:"
+ },
+ "f4a1b174280d": {
+  "en": "The newsletter took the first 20 numbers. The calendar got the ones that used to belong to the invoice, and so on down the line. The search is now looking at numbers that no test had seen before, and it fails.",
+  "t": "न्यूज़लेटर ने पहली 20 संख्याएँ ले लीं। कैलेंडर को वे मिलीं जो पहले इनवॉइस की थीं, और इसी तरह आगे। खोज अब ऐसी संख्याएँ देख रही है जो किसी टेस्ट ने पहले नहीं देखी थीं, और वह फ़ेल हो जाती है।"
+ },
+ "f90c28c120b7": {
+  "en": "Save this as <code>shared.py</code>. Each “test” here is a stand-in: it takes 20 random numbers, and it needs enough good ones.",
+  "t": "इसे <code>shared.py</code> नाम से सहेजें। यहाँ हर “टेस्ट” एक नकली प्रतिनिधि है: वह 20 रैंडम संख्याएँ लेता है, और उसे उनमें काफ़ी अच्छी संख्याएँ चाहिए।"
+ },
+ "fc15aa781048": {
+  "en": "Run <code>python shared.py</code> as often as you like. It always prints this:",
+  "t": "<code>python shared.py</code> जितनी बार चाहें चलाइए। यह हमेशा यही छापता है:"
+ }
+}

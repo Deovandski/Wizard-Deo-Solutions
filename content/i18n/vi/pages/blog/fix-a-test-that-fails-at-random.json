@@ -1,0 +1,170 @@
+{
+ "07c31a5ebf37": {
+  "en": "If your builds are red on some days and nobody knows why, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you make them boring again.",
+  "t": "Nếu có những ngày build của bạn đỏ mà không ai biết vì sao, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> có thể giúp bạn làm cho chúng tẻ nhạt trở lại."
+ },
+ "1080a3afd888": {
+  "en": "<strong>Order.</strong> Run the tests backwards once. If something fails, two of them are connected.",
+  "t": "<strong>Thứ tự.</strong> Hãy chạy ngược các test một lần. Nếu có gì đó thất bại, thì hai trong số chúng có liên hệ với nhau."
+ },
+ "178145fc556d": {
+  "en": "With one shared seed, adding a game shifted every later game’s run, and Knot Tying’s then failed. That’s why #925 put Fake Lips last; now order doesn’t matter.",
+  "t": "Với một seed dùng chung, thêm một trò chơi sẽ làm lệch lượt chạy của mọi trò phía sau, và lượt của Knot Tying khi đó thất bại. Vì vậy #925 đã đặt Fake Lips xuống cuối; giờ thì thứ tự không còn quan trọng."
+ },
+ "1b0ee812277e": {
+  "en": "Why a new test can break an old one, and how to stop it.",
+  "t": "Vì sao một test mới có thể làm hỏng một test cũ, và cách chấm dứt điều đó."
+ },
+ "1e7e4a1ec4d5": {
+  "en": "<strong>The app is wrong.</strong> The random order found a case that you didn’t think of. Keep that seed as its own test, so that the case is checked forever.",
+  "t": "<strong>Ứng dụng sai.</strong> Thứ tự ngẫu nhiên đã tìm ra một trường hợp mà bạn không nghĩ đến. Hãy giữ seed đó thành một test riêng, để trường hợp này được kiểm tra mãi mãi."
+ },
+ "25a42b38124a": {
+  "en": "A test suite is only useful if you believe it. Every red build that means nothing teaches your team, and your AI, to ignore the next one. Give each test its own dice, and find out why the last one failed before you press “run again”.",
+  "t": "Một bộ test chỉ có ích nếu bạn tin nó. Mỗi build đỏ chẳng có ý nghĩa gì sẽ dạy đội ngũ của bạn, và cả AI của bạn, phớt lờ lần sau. Hãy cho mỗi test bộ xúc xắc riêng, và tìm ra vì sao lần trước thất bại trước khi bạn bấm “chạy lại”."
+ },
+ "26eae7f6f556": {
+  "en": "Tests with random numbers fail at random, and one shared seed makes it stranger. Give each test its own dice, made from its name. Runnable Python example.",
+  "t": "Test dùng số ngẫu nhiên thì thất bại ngẫu nhiên, và một seed dùng chung còn làm chuyện kỳ lạ hơn. Hãy cho mỗi test bộ xúc xắc riêng, tạo từ tên của nó. Có ví dụ Python chạy được."
+ },
+ "3b4265ed4a0d": {
+  "en": "The last line is there because it works so well. Some seed is always green.",
+  "t": "Dòng cuối cùng có mặt ở đó vì mẹo ấy hiệu quả quá. Lúc nào cũng có seed nào đó cho ra màu xanh."
+ },
+ "3fbec631e30c": {
+  "en": "<strong>One seed is one path.</strong> A repeatable test always takes the same way through your app. If you want to explore, run it at night with many seeds, and print the one that fails.",
+  "t": "<strong>Một seed là một con đường.</strong> Một test lặp lại được luôn đi cùng một lối qua ứng dụng của bạn. Nếu bạn muốn khám phá, hãy chạy nó vào ban đêm với nhiều seed, và in ra seed nào thất bại."
+ },
+ "4034daee98b8": {
+  "en": "<strong>Option B: Remove everything random from the tests.</strong> That’s a good idea wherever it works. Some tests need surprises, for example when they press buttons in a random order to see what breaks.",
+  "t": "<strong>Phương án B: Bỏ mọi thứ ngẫu nhiên khỏi test.</strong> Đó là ý hay ở bất cứ nơi nào làm được. Có những test cần bất ngờ, chẳng hạn khi chúng bấm các nút theo thứ tự ngẫu nhiên để xem cái gì hỏng."
+ },
+ "45a7d99e1fd7": {
+  "en": "My game had one of the second kind. A test starts a fishing trip, waits for a bite, and checks that a minigame starts. It failed once in a while. The bite was random, and <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/872\">some fish are too heavy for the first rod</a>. The line snaps, and no minigame starts. That is how the game should work, so the test was corrected: after a snapped line, it lets another fish bite.",
+  "t": "Trò chơi của tôi có một cái thuộc loại thứ hai. Một test bắt đầu chuyến đi câu, chờ cá cắn câu, và kiểm tra xem có trò chơi nhỏ nào bắt đầu không. Thỉnh thoảng nó thất bại. Cú cắn câu là ngẫu nhiên, và <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/872\">có những con cá quá nặng so với chiếc cần đầu tiên</a>. Dây đứt, và không có trò chơi nhỏ nào bắt đầu. Trò chơi vốn phải hoạt động như thế, nên test được sửa lại: sau khi dây đứt, nó để một con cá khác cắn câu."
+ },
+ "48653abd7032": {
+  "en": "Step 4: Tell your agent",
+  "t": "Bước 4: Nói với tác nhân của bạn"
+ },
+ "4da45c4cabea": {
+  "en": "Now add the newsletter test in front, with <code>python shared.py --new</code>:",
+  "t": "Giờ thêm test bản tin lên trước, bằng <code>python shared.py --new</code>:"
+ },
+ "53d25ac4b565": {
+  "en": "Step 1: See the problem",
+  "t": "Bước 1: Nhìn thấy vấn đề"
+ },
+ "5cbfafba7c6a": {
+  "en": "<strong>The clock.</strong> It fails at midnight, on the 31st, or in another time zone. Give the test a fixed date.",
+  "t": "<strong>Đồng hồ.</strong> Nó thất bại lúc nửa đêm, vào ngày 31, hoặc ở một múi giờ khác. Hãy cho test một ngày cố định."
+ },
+ "682c22d21a67": {
+  "en": "You add a small test for the newsletter page. The build turns red, and the test that fails is for the search. You haven’t touched the search. You run it again, and it fails again. You take your newsletter test out, and the search is fine.",
+  "t": "Bạn thêm một test nhỏ cho trang bản tin. Build chuyển đỏ, và test thất bại lại là của phần tìm kiếm. Bạn chưa hề đụng đến phần tìm kiếm. Bạn chạy lại, và nó lại thất bại. Bạn bỏ test bản tin ra, và phần tìm kiếm ổn trở lại."
+ },
+ "693c325af7ce": {
+  "en": "<strong>The test is wrong.</strong> It expects something that isn’t always true.",
+  "t": "<strong>Test sai.</strong> Nó trông đợi một điều không phải lúc nào cũng đúng."
+ },
+ "6b02d400393a": {
+  "en": "<strong>Waiting.</strong> It expects an answer within a second, on a busy machine. Wait for the thing itself, not for a number of seconds.",
+  "t": "<strong>Chờ đợi.</strong> Nó trông đợi câu trả lời trong vòng một giây, trên một máy đang bận. Hãy chờ chính sự việc đó, đừng chờ một số giây."
+ },
+ "736828efc556": {
+  "en": "<strong>Option A: Run it again until it’s green.</strong> Everybody has done it. After a few weeks, nobody looks at a red build anymore, and that is when a real bug gets in.",
+  "t": "<strong>Phương án A: Chạy lại cho đến khi xanh.</strong> Ai cũng từng làm vậy. Sau vài tuần, không ai còn nhìn đến một build đỏ, và đó là lúc một lỗi thật lọt vào."
+ },
+ "7ac75be9cf2f": {
+  "en": "A random test that fails has found something. There are two kinds, and they need different fixes:",
+  "t": "Một test ngẫu nhiên thất bại là đã tìm ra điều gì đó. Có hai loại, và chúng cần cách sửa khác nhau:"
+ },
+ "7cdb7b2701b2": {
+  "en": "My open source game, <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a>, tests its minigames by poking them at random. All of the minigames shared one set of dice. When a new one was added in the middle of the list, a different one started to fail, a minigame about tying knots that nobody had changed. The first workaround was to put the new one last. Then <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/926\">the cause was fixed</a>:",
+  "t": "Trò chơi mã nguồn mở của tôi, <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a>, kiểm thử các trò chơi nhỏ bằng cách chọc vào chúng một cách ngẫu nhiên. Mọi trò chơi nhỏ dùng chung một bộ xúc xắc. Khi một trò mới được thêm vào giữa danh sách, một trò khác bắt đầu thất bại, một trò về thắt nút mà không ai thay đổi. Cách chữa tạm đầu tiên là đặt trò mới xuống cuối. Rồi <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/926\">nguyên nhân được sửa</a>:"
+ },
+ "8214e4b9ccd3": {
+  "en": "<strong>It isn’t for secrets.</strong> Passwords and login codes need real randomness. Never use a seed there.",
+  "t": "<strong>Nó không dành cho bí mật.</strong> Mật khẩu và mã đăng nhập cần sự ngẫu nhiên thật. Đừng bao giờ dùng seed ở đó."
+ },
+ "833096d8957b": {
+  "en": "Random numbers are one reason. These look the same from the outside:",
+  "t": "Số ngẫu nhiên là một lý do. Những lý do sau nhìn từ bên ngoài thì giống hệt:"
+ },
+ "921da172d8d1": {
+  "en": "<strong>Leftovers.</strong> One test leaves a file or a customer behind, and the next one stumbles over it. One of my tests read the real saved game of the computer that it ran on.",
+  "t": "<strong>Đồ bỏ lại.</strong> Một test để lại một tệp hoặc một khách hàng, và test tiếp theo vấp phải. Một test của tôi từng đọc bản lưu trò chơi thật của chính máy tính đang chạy nó."
+ },
+ "964d6e8ca787": {
+  "en": "<code>zlib.crc32</code> turns a name into a number, and it’s the same number on every computer. Don’t use Python’s own <code>hash()</code> for this. For text, it gives a different number each time that Python starts.",
+  "t": "<code>zlib.crc32</code> biến một cái tên thành một con số, và con số đó giống nhau trên mọi máy tính. Đừng dùng <code>hash()</code> có sẵn của Python cho việc này. Với chữ, nó cho một con số khác mỗi lần Python khởi động."
+ },
+ "9b930d5cfabc": {
+  "en": "Other reasons for a test that fails sometimes",
+  "t": "Những lý do khác khiến một test đôi khi thất bại"
+ },
+ "a2e85737cfe8": {
+  "en": "It would have been easy to write “run it three times, one pass is enough”. That hides the first kind as well. The better fix says <em>why</em> a second try is fair.",
+  "t": "Viết “chạy ba lần, đạt một lần là được” thì rất dễ. Nhưng cách đó che giấu cả loại thứ nhất. Cách sửa tốt hơn nói rõ <em>vì sao</em> thử lần thứ hai là hợp lý."
+ },
+ "a38e297f776d": {
+  "en": "Step 2: One set of dice for each test",
+  "t": "Bước 2: Mỗi test một bộ xúc xắc"
+ },
+ "b05a2a183516": {
+  "en": "A computer doesn’t really throw dice. It works through a long list of numbers that looks random. The <em>seed</em> decides where it starts, so the same seed always gives the same list. That sounds like the solution, and many people stop there.",
+  "t": "Máy tính không thật sự tung xúc xắc. Nó đi dọc theo một danh sách số dài trông có vẻ ngẫu nhiên. <em>Seed</em> quyết định nó bắt đầu từ đâu, nên cùng một seed luôn cho cùng một danh sách. Nghe như đó là lời giải, và nhiều người dừng lại ở đây."
+ },
+ "b2e8fee0c542": {
+  "en": "When a Test Fails for No Reason: Giving Every Test Its Own Dice · Blog",
+  "t": "Khi một test thất bại không vì lý do gì: Cho mỗi test bộ xúc xắc riêng · Blog"
+ },
+ "b3743e46671c": {
+  "en": "The three old tests have the same results in both runs. You can add tests, sort them, or run only one of them, and nothing else moves.",
+  "t": "Ba test cũ có cùng kết quả trong cả hai lượt chạy. Bạn có thể thêm test, sắp xếp chúng, hoặc chỉ chạy một cái, và không có gì khác xê dịch."
+ },
+ "b7f840fa405f": {
+  "en": "<strong>Option C: Keep the dice, and make them repeatable, one set for each test.</strong> The same test always gets the same numbers, whoever runs before it.",
+  "t": "<strong>Phương án C: Giữ xúc xắc, và làm cho chúng lặp lại được, mỗi test một bộ.</strong> Cùng một test luôn nhận cùng những con số, dù test nào chạy trước nó."
+ },
+ "b87c0c115422": {
+  "en": "Without the new test, and with it:",
+  "t": "Khi không có test mới, và khi có:"
+ },
+ "b9be7bb919c5": {
+  "en": "The test is repeatable, and it still depends on its neighbors.",
+  "t": "Test lặp lại được, nhưng vẫn phụ thuộc vào hàng xóm của nó."
+ },
+ "bc324262297d": {
+  "en": "An AI agent will gladly “fix” the search for you now. There is nothing wrong with it.",
+  "t": "Lúc này một tác nhân AI sẽ vui vẻ “sửa” phần tìm kiếm cho bạn. Nhưng nó chẳng có gì sai cả."
+ },
+ "c1c4c59e07d7": {
+  "en": "This article explains how that can happen, and how to give each test its own luck, so that a red build means something again.",
+  "t": "Bài viết này giải thích vì sao chuyện đó xảy ra, và cách cho mỗi test vận may riêng, để một build đỏ lại có ý nghĩa."
+ },
+ "da056a2a44ce": {
+  "en": "When a Test Fails for No Reason: Giving Every Test Its Own Dice",
+  "t": "Khi một test thất bại không vì lý do gì: Cho mỗi test bộ xúc xắc riêng"
+ },
+ "da8dd84f16c5": {
+  "en": "Step 3: When a test fails now, believe it",
+  "t": "Bước 3: Giờ khi một test thất bại, hãy tin nó"
+ },
+ "dbc15e737803": {
+  "en": "Make the seed from the test’s own name. Only two things change:",
+  "t": "Hãy tạo seed từ chính tên của test. Chỉ có hai thứ thay đổi:"
+ },
+ "f4a1b174280d": {
+  "en": "The newsletter took the first 20 numbers. The calendar got the ones that used to belong to the invoice, and so on down the line. The search is now looking at numbers that no test had seen before, and it fails.",
+  "t": "Bản tin đã lấy 20 số đầu tiên. Lịch nhận những số vốn thuộc về hóa đơn, và cứ thế tiếp tục. Phần tìm kiếm giờ gặp những con số mà chưa test nào từng thấy, và nó thất bại."
+ },
+ "f90c28c120b7": {
+  "en": "Save this as <code>shared.py</code>. Each “test” here is a stand-in: it takes 20 random numbers, and it needs enough good ones.",
+  "t": "Lưu đoạn này với tên <code>shared.py</code>. Mỗi “test” ở đây chỉ là vật thế chỗ: nó lấy 20 số ngẫu nhiên, và cần đủ những số tốt."
+ },
+ "fc15aa781048": {
+  "en": "Run <code>python shared.py</code> as often as you like. It always prints this:",
+  "t": "Hãy chạy <code>python shared.py</code> bao nhiêu lần tùy thích. Nó luôn in ra thế này:"
+ }
+}

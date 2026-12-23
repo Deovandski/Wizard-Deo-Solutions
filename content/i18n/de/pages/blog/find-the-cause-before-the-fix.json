@@ -1,0 +1,194 @@
+{
+ "03453c3b8852": {
+  "en": "Step 2: Ask for a report with five parts",
+  "t": "Schritt 2: Verlange einen Bericht mit fünf Teilen"
+ },
+ "176297feb126": {
+  "en": "The last three words did the work. The agent let a computer player run the minigame and wrote down how long every frame took. A normal frame took about 12 ms. One frame took 75 to 93 ms, and it was always the same one: the moment the word “Perfect” appeared for the first time.",
+  "t": "Die letzten Worte haben es gebracht. Der Agent ließ einen Computerspieler das Minispiel spielen und schrieb auf, wie lange jedes Bild dauerte. Ein normales Bild brauchte etwa 12 ms. Ein Bild brauchte 75 bis 93 ms, und es war immer dasselbe: der Moment, in dem das Wort „Perfect“ zum ersten Mal erschien."
+ },
+ "1c0395fea3c2": {
+  "en": "Beat Notes",
+  "t": "Beat Notes"
+ },
+ "1c85c5ee0861": {
+  "en": "23.8 ms",
+  "t": "23,8 ms"
+ },
+ "1f79ebba800c": {
+  "en": "If the second table looked like the first one, the cause would have been something else, and you would know it right away.",
+  "t": "Sähe die zweite Tabelle aus wie die erste, wäre die Ursache etwas anderes gewesen, und du wüsstest es sofort."
+ },
+ "235596143df3": {
+  "en": "When Your AI Fixes the Wrong Thing Quickly: Finding the Cause First · Blog",
+  "t": "Wenn deine KI schnell das Falsche behebt: zuerst die Ursache finden · Blog"
+ },
+ "250755764105": {
+  "en": "25.7 ms",
+  "t": "25,7 ms"
+ },
+ "344ba9aeccc0": {
+  "en": "86.1 ms",
+  "t": "86,1 ms"
+ },
+ "35adf05ca99c": {
+  "en": "When it can’t be reproduced",
+  "t": "Wenn es sich nicht nachstellen lässt"
+ },
+ "35aee86cb1c6": {
+  "en": "191.8 ms",
+  "t": "191,8 ms"
+ },
+ "39024ea1c60f": {
+  "en": "The fix was to draw one of each, out of sight, before the minigame starts. <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/448\">The numbers</a>:",
+  "t": "Die Lösung war, von jeder Art eines zu zeichnen, außer Sicht, bevor das Minispiel beginnt. <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/448\">Die Zahlen</a>:"
+ },
+ "3b587fc99335": {
+  "en": "If your software has a problem that was “fixed” three times already, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you find out what it is.",
+  "t": "Wenn deine Software ein Problem hat, das schon dreimal „behoben“ wurde, kann <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> dir helfen herauszufinden, was es ist."
+ },
+ "4af762b93869": {
+  "en": "Step 3: Measure what is slow, and which time it was slow",
+  "t": "Schritt 3: Miss, was langsam ist und bei welchem Mal"
+ },
+ "5e8f3ad8c256": {
+  "en": "An average hides a freeze. One slow order in 400 changes the average by almost nothing. So look at the slowest run, and at <em>when</em> it happened.",
+  "t": "Ein Durchschnitt versteckt einen Aussetzer. Eine langsame Bestellung von 400 ändert den Durchschnitt fast gar nicht. Sieh dir also den langsamsten Lauf an, und <em>wann</em> er passiert ist."
+ },
+ "6a9349e2a317": {
+  "en": "24.4 ms",
+  "t": "24,4 ms"
+ },
+ "73b1767d4253": {
+  "en": "Slowest frame before",
+  "t": "Langsamstes Bild vorher"
+ },
+ "77521afa8a38": {
+  "en": "When Your AI Fixes the Wrong Thing Quickly: Finding the Cause First",
+  "t": "Wenn deine KI schnell das Falsche behebt: zuerst die Ursache finden"
+ },
+ "77b54d30f626": {
+  "en": "And this as <code>orders.py</code>. It prints 400 orders, and every 50th one needs a shipping label:",
+  "t": "Und das als <code>orders.py</code>. Es druckt 400 Bestellungen, und jede fünfzigste braucht ein Versandetikett:"
+ },
+ "78471e2eebfc": {
+  "en": "Sometimes the agent can’t make it happen. My phone showed a spike when I tapped the home screen, and on the agent’s computer there was none. <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/587\">It said so</a>: “I couldn’t make a tap spike on a computer.”",
+  "t": "Manchmal kann der Agent es nicht auslösen. Mein Handy zeigte eine Spitze, wenn ich auf den Startbildschirm tippte, und auf dem Computer des Agenten gab es keine. <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/587\">Er sagte das auch</a>: „Ich konnte auf einem Computer durch Tippen keine Spitze auslösen.“"
+ },
+ "786442503da2": {
+  "en": "Then it improved the tool instead of guessing. The game has a small graph of its speed, and each bar in it is now split in three colors: the game’s own work, the drawing, and everything else. The pull request ends with “Next time a tap spikes, a screenshot of the graph will tell us which.”",
+  "t": "Statt zu raten, verbesserte er dann das Werkzeug. Das Spiel hat ein kleines Diagramm seines Tempos, und jeder Balken darin ist jetzt in drei Farben geteilt: die eigene Arbeit des Spiels, das Zeichnen und alles andere. Der Pull Request endet mit: „Wenn das nächste Mal ein Tippen eine Spitze auslöst, sagt uns ein Screenshot des Diagramms, welche es ist.“"
+ },
+ "7fd481cedff5": {
+  "en": "Put this in your rules file:",
+  "t": "Schreib das in deine Regeldatei:"
+ },
+ "84c2724312d5": {
+  "en": "The agent was fast, and its idea was reasonable. Nobody checked whether it was true.",
+  "t": "Der Agent war schnell, und seine Idee war vernünftig. Niemand hat geprüft, ob sie stimmt."
+ },
+ "85b37aacf3cf": {
+  "en": "I noticed that sometimes it “skips” ahead like it’s hitching. I think too much stuff happening on screen? Do some research.",
+  "t": "Mir ist aufgefallen, dass es manchmal nach vorn „springt“, als würde es haken. Ich glaube, da passiert zu viel auf dem Bildschirm? Recherchier mal ein bisschen."
+ },
+ "8968f55ab9f0": {
+  "en": "An AI agent can write a wrong fix as quickly as a right one, and both come with a confident summary. Asking for the cause takes a few more minutes. You get a fix that you can check, and a list of ideas that nobody has to try again.",
+  "t": "Ein KI-Agent schreibt eine falsche Korrektur so schnell wie eine richtige, und beide kommen mit einer selbstbewussten Zusammenfassung. Nach der Ursache zu fragen dauert ein paar Minuten länger. Du bekommst eine Korrektur, die du prüfen kannst, und eine Liste von Ideen, die niemand mehr probieren muss."
+ },
+ "8aa92142c240": {
+  "en": "<strong>“First time” is only one kind of slow.</strong> Memory that fills up, a busy network and a slow disk show different patterns. The habit is the same: which one, and when?",
+  "t": "<strong>„Beim ersten Mal“ ist nur eine Art von langsam.</strong> Ein volllaufender Speicher, ein ausgelastetes Netz und eine langsame Festplatte zeigen andere Muster. Die Gewohnheit bleibt gleich: Welches Mal, und wann?"
+ },
+ "90b86052389a": {
+  "en": "In my open source game, <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a>, a rhythm minigame sometimes jumped ahead. <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/447\">My report</a> came with a guess:",
+  "t": "In meinem Open-Source-Spiel <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a> sprang ein Rhythmus-Minispiel manchmal nach vorn. <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/447\">Meine Meldung</a> enthielt eine Vermutung:"
+ },
+ "915fa56d32f1": {
+  "en": "Stop an AI agent from fixing its first guess. Ask for a measurement, the cause, what it isn't, and a before and after. With a small Python timer to copy.",
+  "t": "Halte einen KI-Agenten davon ab, seine erste Vermutung zu beheben. Verlange eine Messung, die Ursache, was es nicht ist, und ein Vorher und Nachher. Mit einem kleinen Python-Timer."
+ },
+ "91951f17baf5": {
+  "en": "<strong>Not every bug needs this.</strong> For a spelling mistake, skip the report.",
+  "t": "<strong>Nicht jeder Bug braucht das.</strong> Bei einem Rechtschreibfehler kannst du dir den Bericht sparen."
+ },
+ "91fb9c14b50e": {
+  "en": "Your order page freezes for a moment, once in a while. You ask an AI agent to fix it. It reads the code, says that there is too much on the page, and removes half of the pictures. The page looks worse, and it still freezes.",
+  "t": "Deine Bestellseite friert ab und zu einen Moment lang ein. Du bittest einen KI-Agenten, das zu beheben. Er liest den Code, sagt, auf der Seite sei zu viel los, und entfernt die Hälfte der Bilder. Die Seite sieht schlechter aus, und sie friert immer noch ein."
+ },
+ "93a396062c7b": {
+  "en": "Run <code>python orders.py</code>:",
+  "t": "Führe <code>python orders.py</code> aus:"
+ },
+ "96c95f6a313a": {
+  "en": "Step 1: Send the guess as a guess",
+  "t": "Schritt 1: Schick die Vermutung als Vermutung"
+ },
+ "9a888c46d4d5": {
+  "en": "<strong>Option B: Debug it yourself.</strong> You learn the most this way. It also takes the longest, and you may not know the code.",
+  "t": "<strong>Option B: Selbst debuggen.</strong> So lernst du am meisten. Es dauert auch am längsten, und vielleicht kennst du den Code nicht."
+ },
+ "a82ca825a13e": {
+  "en": "If the agent had believed me, it would have removed things from the screen. The minigame would have less in it, and it would still skip.",
+  "t": "Hätte der Agent mir geglaubt, hätte er Dinge vom Bildschirm entfernt. Im Minispiel wäre weniger zu sehen, und es würde immer noch springen."
+ },
+ "bbcbcd000a13": {
+  "en": "Your idea about the cause is useful, and you should send it. Say that it’s a guess, because an agent tends to agree with you:",
+  "t": "Deine Idee zur Ursache ist nützlich, und du solltest sie mitschicken. Sag dazu, dass es eine Vermutung ist, denn ein Agent stimmt dir gern zu:"
+ },
+ "bffb939134a8": {
+  "en": "Part 3 is the one that people leave out. It stops the next person, or the next AI, from trying the same wrong idea again. In my ticket it says that the sounds load in under half a millisecond and that “too much on screen” isn’t the problem.",
+  "t": "Teil 3 ist der, den die Leute weglassen. Er verhindert, dass der nächste Mensch oder die nächste KI dieselbe falsche Idee noch einmal probiert. In meinem Ticket steht, dass die Klänge in weniger als einer halben Millisekunde laden und dass „zu viel auf dem Bildschirm“ nicht das Problem ist."
+ },
+ "c676d9b10045": {
+  "en": "Save this as <code>slowest.py</code>:",
+  "t": "Speichere das als <code>slowest.py</code>:"
+ },
+ "c79c2f74cbcd": {
+  "en": "Step 4: Fix it, and run the same measurement",
+  "t": "Schritt 4: Behebe es, und miss noch einmal genauso"
+ },
+ "cdeb693cedf8": {
+  "en": "This article shows how to ask for the cause before the fix, what a good answer looks like, and a small tool that finds one common cause of a freeze.",
+  "t": "Dieser Artikel zeigt, wie du vor der Korrektur nach der Ursache fragst, wie eine gute Antwort aussieht, und ein kleines Werkzeug, das eine häufige Ursache für Aussetzer findet."
+ },
+ "de02ea3d4d65": {
+  "en": "That is a good result. If you can’t find the cause today, make sure that the next time it happens leaves a trace.",
+  "t": "Das ist ein gutes Ergebnis. Findest du die Ursache heute nicht, sorg dafür, dass das nächste Mal eine Spur hinterlässt."
+ },
+ "dffdadf975c5": {
+  "en": "A guess, a measurement, and a list of what it isn't.",
+  "t": "Eine Vermutung, eine Messung und eine Liste von dem, was es nicht ist."
+ },
+ "e6e97e768baa": {
+  "en": "Slowest frame after",
+  "t": "Langsamstes Bild nachher"
+ },
+ "e9095156dae8": {
+  "en": "My guess was wrong. The graphics card had to prepare itself the first time each kind of thing was drawn, and that happened in the middle of play. The amount of things on the screen made no difference.",
+  "t": "Meine Vermutung war falsch. Die Grafikkarte musste sich vorbereiten, wenn eine Art von Objekt zum ersten Mal gezeichnet wurde, und das geschah mitten im Spiel. Wie viel auf dem Bildschirm los war, machte keinen Unterschied."
+ },
+ "e914c1222ae5": {
+  "en": "<strong>A measurement is only true for that computer.</strong> My numbers came from a machine without a graphics card. The pull request says that it was still worth a look on a phone.",
+  "t": "<strong>Eine Messung gilt nur für diesen Computer.</strong> Meine Zahlen stammten von einem Rechner ohne Grafikkarte. Im Pull Request steht, dass sich ein Blick auf ein Handy trotzdem lohnt."
+ },
+ "e9c555f32cff": {
+  "en": "<strong>Option C: Make it prove the cause first.</strong> The agent measures, says what it found and what it ruled out, and changes the code after that. You can follow the reasoning, even if you can’t read the code.",
+  "t": "<strong>Option C: Ihn zuerst die Ursache beweisen lassen.</strong> Der Agent misst, sagt, was er gefunden und was er ausgeschlossen hat, und ändert erst danach den Code. Du kannst der Begründung folgen, auch wenn du den Code nicht lesen kannst."
+ },
+ "e9cae9bb5948": {
+  "en": "<strong>Option A: Let it fix its first idea.</strong> When the bug is a typo, this is the quickest way. When it isn’t, you get changes that you didn’t need, and the bug stays.",
+  "t": "<strong>Option A: Ihn seine erste Idee umsetzen lassen.</strong> Ist der Bug ein Tippfehler, geht es so am schnellsten. Ist er es nicht, bekommst du Änderungen, die du nicht gebraucht hast, und der Bug bleibt."
+ },
+ "ed5f918639ae": {
+  "en": "The fix is the same as in my game. Do the slow thing once, before anybody waits for it. One line above the loop is enough:",
+  "t": "Die Lösung ist dieselbe wie in meinem Spiel. Tu das Langsame einmal, bevor jemand darauf wartet. Eine Zeile über der Schleife genügt:"
+ },
+ "f0dbc647ba04": {
+  "en": "78.9 ms",
+  "t": "78,9 ms"
+ },
+ "fe61ddad062f": {
+  "en": "Labels aren’t slow. The <em>first</em> label is slow, by more than 200 times, because Python loads a part that it didn’t need until then. “Labels are slow, use fewer of them” would have been the wrong fix, and it would have sounded right.",
+  "t": "Etiketten sind nicht langsam. Das <em>erste</em> Etikett ist langsam, um mehr als das 200-Fache, weil Python einen Teil lädt, den es bis dahin nicht brauchte. „Etiketten sind langsam, nimm weniger davon“ wäre die falsche Lösung gewesen, und sie hätte richtig geklungen."
+ }
+}

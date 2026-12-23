@@ -1,0 +1,150 @@
+{
+ "02c07eeea665": {
+  "en": "Stacked pull requests are the way out. This article shows how they work, what to write in them, and the two mistakes that can lose work without an error message.",
+  "t": "pull request ที่ซ้อนกันคือทางออก บทความนี้แสดงว่ามันทำงานอย่างไร ควรเขียนอะไรไว้ในนั้น และข้อผิดพลาดสองอย่างที่ทำให้งานหายได้โดยไม่มีข้อความแจ้ง"
+ },
+ "0364cedcadb9": {
+  "en": "If your team’s changes pile up behind each other, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you set up a flow that fits how you work.",
+  "t": "ถ้าการแก้ไขของทีมคุณกองต่อกันเป็นแถว <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> ช่วยคุณวางขั้นตอนที่เข้ากับวิธีทำงานของคุณได้"
+ },
+ "0eafe998faf6": {
+  "en": "Small reviews in a fixed order, and the two ways it goes wrong.",
+  "t": "รีวิวเล็ก ๆ ตามลำดับที่ตายตัว และสองทางที่มันผิดพลาดได้"
+ },
+ "12ed755248f5": {
+  "en": "The second branch contains the first one. That is all a stack is.",
+  "t": "branch ที่สองมีอันแรกอยู่ในตัว stack ก็มีแค่นั้นเอง"
+ },
+ "1b7b40989d9b": {
+  "en": "Step 4: Never add to a merged branch",
+  "t": "ขั้นตอนที่ 4: อย่าเพิ่มอะไรใน branch ที่ merge แล้ว"
+ },
+ "3c271d6802d7": {
+  "en": "<strong>Option C: Stack them.</strong> The second change starts from the first one’s branch. Each gets its own review, and you merge them in order.",
+  "t": "<strong>ทางเลือก C: ซ้อนมัน</strong> การแก้ไขที่สองเริ่มจาก branch ของอันแรก แต่ละอันได้รีวิวของตัวเอง และคุณ merge ตามลำดับ"
+ },
+ "3d30f0c34ab4": {
+  "en": "With a normal merge commit, git knows that the first change is in <code>main</code>, and there is nothing to do. With “Squash and merge”, GitHub writes <em>one new commit</em> that contains the same changes. Git doesn’t know that it’s the same work. The checkout branch still carries the old commits:",
+  "t": "ถ้าเป็น merge commit ปกติ git รู้ว่าการแก้ไขแรกอยู่ใน <code>main</code> แล้ว และไม่ต้องทำอะไร แต่ถ้าใช้ “Squash and merge” GitHub จะเขียน <em>commit ใหม่หนึ่งอัน</em>ที่มีการแก้ไขเดียวกัน git ไม่รู้ว่าเป็นงานเดียวกัน branch ของหน้าชำระเงินจึงยังมี commit เก่าติดอยู่:"
+ },
+ "4661a51dfe0b": {
+  "en": "An AI agent can build faster than you can review. Stacking accepts that, and keeps every review small enough to be a real one. The price is some care about the order, and a rule about branches that are already merged.",
+  "t": "AI เอเจนต์สร้างได้เร็วกว่าที่คุณรีวิว การซ้อนยอมรับข้อนี้ และทำให้ทุกรีวิวเล็กพอที่จะเป็นรีวิวจริง ราคาที่ต้องจ่ายคือความระวังเรื่องลำดับเล็กน้อย และกฎหนึ่งข้อเรื่อง branch ที่ merge แล้ว"
+ },
+ "56d118d89fe3": {
+  "en": "The fourth line keeps stacks short. In a stack of three, a problem in the first one holds up all three. My agents sometimes write the opposite too, and I like reading it: “It can merge in any order.”",
+  "t": "บรรทัดที่สี่ทำให้ stack สั้นเข้าไว้ ใน stack สามอัน ปัญหาในอันแรกทำให้ค้างทั้งสามอัน เอเจนต์ของผมบางทีก็เขียนแบบตรงข้าม และผมชอบอ่าน: “merge ลำดับไหนก็ได้”"
+ },
+ "6fe8d2ff74fe": {
+  "en": "How to review a stack",
+  "t": "วิธีรีวิว stack"
+ },
+ "7111ff6ad969": {
+  "en": "<strong>Long stacks grow old.</strong> A row of eight worked for me because they came out of one review and went in together. A stack that waits for two weeks is a lot of rebasing.",
+  "t": "<strong>stack ที่ยาวจะแก่</strong> แถวแปดอันใช้ได้สำหรับผมเพราะมาจากรีวิวเดียวกันและเข้าไปพร้อมกัน stack ที่รอสองสัปดาห์คือการ rebase มหาศาล"
+ },
+ "7b5538c5ff6f": {
+  "en": "The longest row had eight: six new minigames, then a cleanup, then some polish. <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/1031\">The first one</a> starts with “First of eight stacked PRs” and asks to “merge them in order”. Each new minigame has its own page with its own picture and its own numbers, and I could read them one at a time.",
+  "t": "แถวที่ยาวที่สุดมีแปดอัน: มินิเกมใหม่หกเกม ตามด้วยการเก็บกวาด แล้วก็การขัดเกลา <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/1031\">อันแรก</a>เริ่มด้วย “อันแรกจาก PR ที่ซ้อนกันแปดอัน” และขอให้ “merge ตามลำดับ” มินิเกมใหม่แต่ละเกมมีหน้าของตัวเอง พร้อมภาพและตัวเลขของตัวเอง ผมจึงอ่านทีละอันได้"
+ },
+ "835f9855030b": {
+  "en": "<strong>Look at the diff against its parent.</strong> On GitHub, set the base of the second pull request to the first one’s branch. You then see only the new part. If you do this, check that the base is <code>main</code> again before you merge.",
+  "t": "<strong>ดู diff เทียบกับอันที่มันต่อมา</strong> บน GitHub ให้ตั้ง base ของ pull request ที่สองเป็น branch ของอันแรก คุณจะเห็นเฉพาะส่วนใหม่ ถ้าทำแบบนี้ ให้ตรวจว่า base กลับมาเป็น <code>main</code> แล้วก่อน merge"
+ },
+ "85b9b0b4bbd6": {
+  "en": "<strong>Option B: Wait for each review.</strong> Every change is small and clean. The agent stands still whenever you do.",
+  "t": "<strong>ทางเลือก B: รอรีวิวแต่ละครั้ง</strong> ทุกการแก้ไขเล็กและสะอาด แต่เอเจนต์หยุดนิ่งทุกครั้งที่คุณหยุด"
+ },
+ "8e9ec745972a": {
+  "en": "Read the command as “take what <code>checkout-page</code> has on top of <code>prices</code>, and put it on top of <code>main</code>”. The branch then has to be pushed with <code>git push --force-with-lease</code>. Only do that on a branch that nobody else works on.",
+  "t": "อ่านคำสั่งนี้ว่า “เอาสิ่งที่ <code>checkout-page</code> มีเพิ่มจาก <code>prices</code> ไปวางบน <code>main</code>” จากนั้นต้อง push branch ด้วย <code>git push --force-with-lease</code> ทำแบบนี้เฉพาะกับ branch ที่ไม่มีใครอื่นทำงานอยู่"
+ },
+ "9380c1f33023": {
+  "en": "Your AI agent finishes a price list for your website in the morning. You are busy until the evening. The checkout page needs that price list, so the agent has a choice: wait for you, or put both into one large change.",
+  "t": "AI เอเจนต์ของคุณทำรายการราคาสำหรับเว็บไซต์เสร็จตอนเช้า คุณไม่ว่างจนถึงเย็น หน้าชำระเงินต้องใช้รายการราคานั้น เอเจนต์จึงต้องเลือก: รอคุณ หรือรวมทั้งสองอย่างเป็นการแก้ไขก้อนใหญ่ก้อนเดียว"
+ },
+ "99a418cbe79b": {
+  "en": "This is the second trap, and it’s worse, because nothing fails. You merge a pull request. A minute later the agent pushes one more fix to the same branch. The push works, the agent reports success, and the fix never reaches <code>main</code>.",
+  "t": "นี่คือกับดักที่สอง และแย่กว่า เพราะไม่มีอะไรล้มเหลว คุณ merge pull request หนึ่งอัน อีกหนึ่งนาทีเอเจนต์ push การแก้อีกอย่างไปที่ branch เดิม push สำเร็จ เอเจนต์รายงานว่าสำเร็จ แต่การแก้นั้นไม่มีวันไปถึง <code>main</code>"
+ },
+ "a653353123d6": {
+  "en": "<strong>Option A: One big pull request.</strong> There is no order to think about. You review everything at once, or, more likely, you skim it.",
+  "t": "<strong>ทางเลือก A: pull request ใหญ่อันเดียว</strong> ไม่ต้องคิดเรื่องลำดับ คุณรีวิวทุกอย่างรวดเดียว หรือที่น่าจะเป็นมากกว่าคืออ่านผ่าน ๆ"
+ },
+ "a6b2d768ef9e": {
+  "en": "<strong>It doesn’t make a bad order good.</strong> If you can’t say what the second change needs from the first, they shouldn’t be stacked.",
+  "t": "<strong>มันไม่ได้ทำให้ลำดับที่แย่กลายเป็นดี</strong> ถ้าคุณบอกไม่ได้ว่าการแก้ไขที่สองต้องใช้อะไรจากอันแรก ก็ไม่ควรซ้อนกัน"
+ },
+ "a73a7a408e18": {
+  "en": "This is the first trap. It depends on how you merge.",
+  "t": "นี่คือกับดักแรก ขึ้นอยู่กับว่าคุณ merge แบบไหน"
+ },
+ "aa29d7a233f6": {
+  "en": "<strong>Merge #1031 first:</strong> this branch is stacked on it, so its diff shrinks to just this change once that one is in.",
+  "t": "<strong>Merge #1031 ก่อน:</strong> branch นี้ซ้อนอยู่บนนั้น diff ของมันจะเหลือแค่การแก้ไขนี้เมื่ออันนั้นเข้าไปแล้ว"
+ },
+ "ad66e3142cdd": {
+  "en": "<strong>It doesn’t prevent conflicts.</strong> Two changes in the same lines still meet. <a href=\"../build-a-merge-friendly-repo-for-ai-agents/\">A repository that is laid out for it</a> has fewer of those.",
+  "t": "<strong>มันไม่ได้ป้องกัน conflict</strong> การแก้ไขสองอันในบรรทัดเดียวกันก็ยังชนกัน <a href=\"../build-a-merge-friendly-repo-for-ai-agents/\">repository ที่จัดไว้รองรับเรื่องนี้</a>จะเจอน้อยกว่า"
+ },
+ "b002c9826231": {
+  "en": "Whoever merges needs to know the order before anything else. Put this in your rules file:",
+  "t": "ใครก็ตามที่ merge ต้องรู้ลำดับก่อนเรื่องอื่นใด ใส่ข้อความนี้ในไฟล์กฎของคุณ:"
+ },
+ "b0ab0dcd0dfc": {
+  "en": "When One Change Needs Another That Isn't Merged Yet: Stacking Pull Requests · Blog",
+  "t": "เมื่อการแก้ไขหนึ่งต้องพึ่งอีกอันที่ยังไม่ได้ merge: วาง pull request ซ้อนกัน · บล็อก"
+ },
+ "b6fa82670c19": {
+  "en": "Step 3: Move the second branch after the first is merged",
+  "t": "ขั้นตอนที่ 3: ย้าย branch ที่สองหลังจาก merge อันแรกแล้ว"
+ },
+ "b9d53ccbe955": {
+  "en": "Waiting wastes a day. A large change is hard to review, and if you don’t like the checkout page, you can’t take the price list alone.",
+  "t": "การรอเสียเวลาไปหนึ่งวัน ส่วนการแก้ไขก้อนใหญ่รีวิวยาก และถ้าคุณไม่ชอบหน้าชำระเงิน คุณก็รับแค่รายการราคาอย่างเดียวไม่ได้"
+ },
+ "bd9d50af50f3": {
+  "en": "Step 1: Start the second branch from the first",
+  "t": "ขั้นตอนที่ 1: เริ่ม branch ที่สองจากอันแรก"
+ },
+ "c5f0a1121318": {
+  "en": "Before any push to a branch with a pull request, ask GitHub whether it is still open:",
+  "t": "ก่อน push ไปยัง branch ที่มี pull request ให้ถาม GitHub ว่ายังเปิดอยู่ไหม:"
+ },
+ "c7312d03a8bd": {
+  "en": "Two of those three are in <code>main</code> already, under another name. Left like this, they can show up as conflicts in lines that nobody touched twice. Move only the last part over:",
+  "t": "สองในสามอันนั้นอยู่ใน <code>main</code> แล้วภายใต้ชื่ออื่น ถ้าปล่อยไว้แบบนี้ มันอาจโผล่มาเป็น conflict ในบรรทัดที่ไม่มีใครแตะสองครั้ง ให้ย้ายแค่ส่วนสุดท้ายไป:"
+ },
+ "c811b9be3e6a": {
+  "en": "I pushed it to #294 after you had already merged that PR, so it never reached main.",
+  "t": "ผม push ไปที่ #294 หลังจากที่คุณ merge PR นั้นไปแล้ว มันจึงไม่เคยไปถึง main"
+ },
+ "ce6aeb7fb48b": {
+  "en": "<strong>Start at the bottom.</strong> If the first one is wrong, stop there. The ones above it will change.",
+  "t": "<strong>เริ่มจากล่างสุด</strong> ถ้าอันแรกผิด ให้หยุดตรงนั้น อันที่อยู่ข้างบนจะเปลี่ยนไป"
+ },
+ "d04cc4978d32": {
+  "en": "If the answer is <code>true</code>, start a new branch from <code>main</code> and bring the commit with you:",
+  "t": "ถ้าคำตอบคือ <code>true</code> ให้เริ่ม branch ใหม่จาก <code>main</code> แล้วนำ commit ไปด้วย:"
+ },
+ "dc7daa264459": {
+  "en": "<strong>Merge from the bottom, one at a time,</strong> and let the checks run in between.",
+  "t": "<strong>merge จากล่างขึ้นบน ทีละอัน</strong> และให้การตรวจรันระหว่างนั้น"
+ },
+ "dfe5a68893f1": {
+  "en": "It happened in my game. A pop-up froze the game, the agent fixed it, and the fix was gone. The next pull request <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/296\">explains why</a>:",
+  "t": "เรื่องนี้เกิดขึ้นในเกมของผม ป๊อปอัปหนึ่งทำให้เกมค้าง เอเจนต์แก้แล้ว แต่การแก้หายไป pull request ถัดไป<a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/296\">อธิบายเหตุผล</a>:"
+ },
+ "e580a2eb6de0": {
+  "en": "My open source game, <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a>, had 534 pull requests when I counted, and 134 of them say that they build on another one. Many start with a line like this:",
+  "t": "เกมโอเพนซอร์สของผม <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a> มี pull request 534 อันตอนที่ผมนับ และ 134 อันบอกว่าสร้างต่อจากอันอื่น หลายอันเริ่มด้วยบรรทัดแบบนี้:"
+ },
+ "f772a5e0fdab": {
+  "en": "Step 2: Say it in the first line",
+  "t": "ขั้นตอนที่ 2: บอกไว้ในบรรทัดแรก"
+ },
+ "feaa4a3a0f12": {
+  "en": "And if you are the one who merges, tell the agent. “Merged #294” is enough.",
+  "t": "และถ้าคุณเป็นคน merge ก็บอกเอเจนต์ด้วย “merge #294 แล้ว” ก็พอ"
+ }
+}

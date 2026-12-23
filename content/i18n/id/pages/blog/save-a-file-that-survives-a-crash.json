@@ -1,0 +1,142 @@
+{
+ "042559481547": {
+  "en": "There is probably more than one place in your code that saves something:",
+  "t": "Mungkin ada lebih dari satu tempat di kode Anda yang menyimpan sesuatu:"
+ },
+ "17b2d695ffca": {
+  "en": "The old orders weren’t deleted by a bug. The program did what most programs do. It emptied the file, and then began to write the new content. For a short moment on every save, the only copy of your orders is half a file.",
+  "t": "Pesanan lamanya tidak dihapus oleh bug. Programnya melakukan apa yang dilakukan kebanyakan program. Ia mengosongkan file-nya, lalu mulai menulis isi yang baru. Selama sesaat di setiap penyimpanan, satu-satunya salinan pesanan Anda adalah file yang baru separuh."
+ },
+ "18401ddbd341": {
+  "en": "Step 2: A program that saves all the time",
+  "t": "Langkah 2: Program yang terus-menerus menyimpan"
+ },
+ "1c0b3d3a09de": {
+  "en": "<strong>Two programs at once need more.</strong> If two of them write the same file, use a database.",
+  "t": "<strong>Dua program sekaligus butuh lebih dari ini.</strong> Kalau dua di antaranya menulis file yang sama, pakailah basis data."
+ },
+ "22b054f25aa8": {
+  "en": "A small shop keeps its open orders in one file. The program saves it after each change, and that has worked for two years. Then somebody trips over the cable at the wrong moment. The program starts again, and the list is empty.",
+  "t": "Sebuah toko kecil menyimpan pesanan yang masih terbuka di satu file. Programnya menyimpan file itu setiap kali ada perubahan, dan itu sudah berjalan selama dua tahun. Lalu seseorang tersandung kabel di saat yang salah. Programnya menyala lagi, dan daftarnya kosong."
+ },
+ "239a6945abd7": {
+  "en": "Step 1: Save and read",
+  "t": "Langkah 1: Simpan dan baca"
+ },
+ "2bf8d8851d37": {
+  "en": "The new content goes into <code>orders.json.tmp</code>. If the power goes out now, the real file hasn’t been touched.",
+  "t": "Isi yang baru masuk ke <code>orders.json.tmp</code>. Kalau listrik padam sekarang, file aslinya belum tersentuh."
+ },
+ "37a77ed6bb7e": {
+  "en": "The same review measured how long saving takes. After 10,000 fish, it was 69 milliseconds each time, because every fish was written again. A slow save is also a dangerous one, since there is more time for something to go wrong. The game now keeps the newest 1,000 fish in full, and only daily totals for the older ones.",
+  "t": "Tinjauan yang sama mengukur berapa lama penyimpanannya. Setelah 10.000 ikan, waktunya 69 milidetik setiap kali, karena setiap ikan ditulis lagi. Penyimpanan yang lambat juga berbahaya, karena ada lebih banyak waktu bagi sesuatu untuk salah. Sekarang gimnya menyimpan 1.000 ikan terbaru secara lengkap, dan hanya total harian untuk yang lebih lama."
+ },
+ "3d8d939bd537": {
+  "en": "When the Power Goes Out While You Save: Writing Files That Survive · Blog",
+  "t": "Saat Listrik Padam Ketika Anda Menyimpan: Menulis File yang Selamat · Blog"
+ },
+ "3e0b4433a8ee": {
+  "en": "The old file becomes the backup.",
+  "t": "File yang lama menjadi cadangan."
+ },
+ "421c14fe9861": {
+  "en": "This article shows how to save in a way that always leaves a complete file behind, and how to prove it.",
+  "t": "Artikel ini menunjukkan cara menyimpan yang selalu meninggalkan file yang utuh, dan cara membuktikannya."
+ },
+ "422980648950": {
+  "en": "<strong>Option B: Use a database.</strong> SQLite is a single file, needs no server, and has solved this problem. If you store many things and search through them, use it.",
+  "t": "<strong>Opsi B: Pakai basis data.</strong> SQLite berupa satu file, tidak butuh server, dan sudah memecahkan masalah ini. Kalau Anda menyimpan banyak hal dan mencari di dalamnya, pakailah."
+ },
+ "53c8c5e66c42": {
+  "en": "The first number looks terrible because this program never stops saving, so it is nearly always hit in the middle of it. Yours saves for a fraction of a second now and then. The chance is much smaller, but what you lose is the same.",
+  "t": "Angka pertama terlihat mengerikan karena program ini tidak pernah berhenti menyimpan, jadi hampir selalu kena di tengah-tengahnya. Program Anda sesekali menyimpan selama sepersekian detik. Peluangnya jauh lebih kecil, tetapi yang hilang sama saja."
+ },
+ "719f41901fdf": {
+  "en": "<a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/637\">The change</a> did three things: write to a second file first, keep the save from before, and open that one when the newest can’t be read.",
+  "t": "<a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/637\">Perubahannya</a> melakukan tiga hal: menulis ke file kedua dulu, menyimpan simpanan sebelumnya, dan membuka yang itu ketika yang terbaru tidak bisa dibaca."
+ },
+ "76161f247e8d": {
+  "en": "A program was stopped 100 times. This is what was left of its file.",
+  "t": "Sebuah program dihentikan 100 kali. Inilah yang tersisa dari file-nya."
+ },
+ "775ee44ac5d2": {
+  "en": "Step 4: Ask your agent about every file",
+  "t": "Langkah 4: Tanyakan setiap file kepada agen Anda"
+ },
+ "77d544aac899": {
+  "en": "The second question saves work. A cache or a report can be built again, so it doesn’t need any of this.",
+  "t": "Pertanyaan kedua menghemat pekerjaan. Cache atau laporan bisa dibuat lagi, jadi tidak butuh semua ini."
+ },
+ "8e9f54d00b67": {
+  "en": "My open source game, <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a>, saves everything in one file. An agent reviewed the whole project, and <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/636\">the first point on its list of fixes</a> was this one. Phones close apps whenever they like, and a damaged file meant a new game.",
+  "t": "Gim open source saya, <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a>, menyimpan semuanya di satu file. Sebuah agen meninjau seluruh proyeknya, dan <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/636\">poin pertama di daftar perbaikannya</a> adalah yang ini. Ponsel menutup aplikasi sesuka hatinya, dan file yang rusak berarti permainan baru."
+ },
+ "95f6e2cc5d37": {
+  "en": "Save this as <code>safe.py</code>:",
+  "t": "Simpan ini sebagai <code>safe.py</code>:"
+ },
+ "961e0f01b17f": {
+  "en": "<strong>It isn’t a backup.</strong> Both files are on the same disk. When that dies, they’re both gone.",
+  "t": "<strong>Ini bukan backup.</strong> Kedua file ada di disk yang sama. Kalau disk itu mati, keduanya hilang."
+ },
+ "a9b0f076f2b8": {
+  "en": "Between steps 3 and 4, there is no file with the real name for a tiny moment. That is why <code>read_safely</code> also looks for the backup when the file is missing, and not only when it’s damaged.",
+  "t": "Di antara langkah 3 dan 4, selama sekejap tidak ada file dengan nama aslinya. Karena itulah <code>read_safely</code> juga mencari cadangannya ketika file-nya tidak ada, dan bukan hanya ketika rusak."
+ },
+ "a9ec68f6a308": {
+  "en": "A damaged file is kept under another name. You may want to look at it, or get something out of it.",
+  "t": "File yang rusak disimpan dengan nama lain. Mungkin Anda ingin melihatnya, atau mengambil sesuatu darinya."
+ },
+ "aaef46239625": {
+  "en": "Losing a file this way is rare, and it happens to somebody who did nothing wrong. Twenty lines prevent it. Look for the one file in your project that nobody could create again, and start there.",
+  "t": "Kehilangan file dengan cara ini jarang terjadi, dan menimpa orang yang tidak berbuat salah. Dua puluh baris mencegahnya. Cari satu file di proyek Anda yang tidak bisa dibuat lagi oleh siapa pun, dan mulailah dari sana."
+ },
+ "ad2eeadce267": {
+  "en": "<strong>The backup is one save old.</strong> You can lose the last change, but not the last two years.",
+  "t": "<strong>Cadangannya tertinggal satu simpanan.</strong> Anda bisa kehilangan perubahan terakhir, tetapi bukan dua tahun terakhir."
+ },
+ "adca0ff4905f": {
+  "en": "The new file gets the real name. <a href=\"https://docs.python.org/3/library/os.html#os.replace\">Renaming happens in one piece</a>, so there is never half a file with that name.",
+  "t": "File yang baru mendapat nama aslinya. <a href=\"https://docs.python.org/3/library/os.html#os.replace\">Penggantian nama terjadi dalam satu kesatuan</a>, jadi tidak pernah ada file separuh dengan nama itu."
+ },
+ "ae6a931822f5": {
+  "en": "<strong>Option A: Open the file and write.</strong> It’s what every tutorial shows, and what an AI agent usually writes unless you ask for more. It works until the wrong moment.",
+  "t": "<strong>Opsi A: Buka file-nya dan tulis.</strong> Ini yang ditunjukkan setiap tutorial, dan yang biasanya ditulis agen AI kecuali Anda meminta lebih. Ini berhasil sampai saat yang salah tiba."
+ },
+ "b03343a1737d": {
+  "en": "<code>fsync</code> waits until it is really on the disk. Without it, the computer may say “done” while the content is still in memory.",
+  "t": "<code>fsync</code> menunggu sampai isinya benar-benar ada di disk. Tanpanya, komputer mungkin bilang “selesai” padahal isinya masih di memori."
+ },
+ "b6aff5507cc8": {
+  "en": "The order of the steps is everything:",
+  "t": "Urutan langkahnya adalah segalanya:"
+ },
+ "b929ade0ac21": {
+  "en": "If your business depends on a file like that, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you keep it whole.",
+  "t": "Kalau bisnis Anda bergantung pada file seperti itu, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> dapat membantu Anda menjaganya tetap utuh."
+ },
+ "cd98374b3f13": {
+  "en": "<strong>Stopping a program isn’t the same as a power cut.</strong> This test covers the first. For the second, <code>fsync</code> is the important line, and nobody has cut the power here to check it.",
+  "t": "<strong>Menghentikan program tidak sama dengan mati listrik.</strong> Pengujian ini mencakup yang pertama. Untuk yang kedua, <code>fsync</code> adalah baris pentingnya, dan di sini belum ada yang memutus listrik untuk memeriksanya."
+ },
+ "d195dfb6bf16": {
+  "en": "This one starts the writer, stops it at a random moment without a warning, and looks at what’s left. Save it as <code>pull_the_plug.py</code>:",
+  "t": "Yang ini menjalankan penulisnya, menghentikannya pada saat acak tanpa peringatan, dan melihat apa yang tersisa. Simpan sebagai <code>pull_the_plug.py</code>:"
+ },
+ "e1250e864a7a": {
+  "en": "Step 3: Pull the plug",
+  "t": "Langkah 3: Cabut kabelnya"
+ },
+ "e3d50135c617": {
+  "en": "<strong>It doesn’t help against wrong content.</strong> If your program saves an empty list on purpose, the empty list is saved very safely. After the next save, the backup is empty too.",
+  "t": "<strong>Ini tidak menolong kalau isinya salah.</strong> Kalau program Anda sengaja menyimpan daftar kosong, daftar kosong itu tersimpan dengan sangat aman. Setelah penyimpanan berikutnya, cadangannya juga kosong."
+ },
+ "e42d881ac1be": {
+  "en": "<strong>Option C: Write a new file, then swap the names.</strong> For one file with settings, a saved game or a short list, that is enough. It’s about twenty lines.",
+  "t": "<strong>Opsi C: Tulis file baru, lalu tukar namanya.</strong> Untuk satu file berisi pengaturan, simpanan permainan, atau daftar pendek, itu cukup. Panjangnya sekitar dua puluh baris."
+ },
+ "f229e2815a54": {
+  "en": "Now we want proof. This program does nothing but save. Its first argument says how. Save it as <code>writer.py</code>:",
+  "t": "Sekarang kita mau bukti. Program ini tidak melakukan apa pun selain menyimpan. Argumen pertamanya mengatakan bagaimana caranya. Simpan sebagai <code>writer.py</code>:"
+ }
+}

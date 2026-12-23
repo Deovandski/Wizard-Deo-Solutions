@@ -1,0 +1,158 @@
+{
+ "03071b7d579f": {
+  "en": "Anything that other questions depend on. If you change your mind about “email or text message”, questions 4 and 5 change too.",
+  "t": "वह सब जिस पर दूसरे सवाल टिके हों। अगर “ईमेल या टेक्स्ट मैसेज” पर आपका मन बदलता है, तो सवाल 4 और 5 भी बदल जाते हैं।"
+ },
+ "0d2a0b49ae79": {
+  "en": "Dump all those questions into tickets so that I can go through them in one pass and reply then all and tell you to review.",
+  "t": "ये सारे सवाल टिकटों में डाल दो, ताकि मैं उन्हें एक ही बार में देखकर सबका जवाब दे दूँ और फिर तुमसे देखने को कहूँ।"
+ },
+ "1eafd9db5ddc": {
+  "en": "When Your AI Keeps Stopping to Ask: Answering Every Question in One Pass · Blog",
+  "t": "जब आपका AI पूछने के लिए बार-बार रुके: सारे सवालों का जवाब एक ही बार में देना · ब्लॉग"
+ },
+ "25e0a196779a": {
+  "en": "<strong>It doesn’t find the question nobody asked.</strong> If the agent never thought about time zones, the list won’t mention them. Reading <a href=\"../mark-what-ai-decided-for-you/\">what the AI decided for you</a> helps with that.",
+  "t": "<strong>यह वह सवाल नहीं ढूँढता जो किसी ने पूछा ही नहीं।</strong> अगर एजेंट ने कभी टाइम ज़ोन के बारे में नहीं सोचा, तो सूची में उनका ज़िक्र नहीं होगा। इसमें <a href=\"../mark-what-ai-decided-for-you/\">AI ने आपके लिए क्या तय किया</a>, यह पढ़ना मदद करता है।"
+ },
+ "2e90c34ae937": {
+  "en": "Step 4: Keep the table",
+  "t": "चरण 4: तालिका सँभालकर रखिए"
+ },
+ "350346f37ea1": {
+  "en": "The opposite is worse. The agent asks nothing, picks five answers without telling you, and you find out from a customer.",
+  "t": "इसका उलटा और बुरा है। एजेंट कुछ नहीं पूछता, आपको बताए बिना पाँच जवाब चुन लेता है, और आपको यह किसी ग्राहक से पता चलता है।"
+ },
+ "35d4b7b2379e": {
+  "en": "The fourth line matters most. A default is safe because it can be changed tomorrow. Deleting records, sending an email to everybody or paying for a service can’t be.",
+  "t": "चौथी पंक्ति सबसे ज़रूरी है। डिफ़ॉल्ट इसलिए सुरक्षित है कि उसे कल बदला जा सकता है। रिकॉर्ड मिटाना, सबको ईमेल भेजना या किसी सेवा का पैसा चुकाना नहीं बदला जा सकता।"
+ },
+ "3fa273388b4f": {
+  "en": "Put this in your rules file (<code>CLAUDE.md</code>, <code>AGENTS.md</code>, or whatever your tool reads):",
+  "t": "इसे अपनी नियमों की फ़ाइल में रखिए (<code>CLAUDE.md</code>, <code>AGENTS.md</code>, या जो भी आपका टूल पढ़ता है):"
+ },
+ "3fd23c935123": {
+  "en": "My open source game, <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a>, is built with AI agents. One day three features had open questions at the same time. I asked for this:",
+  "t": "मेरा ओपन सोर्स गेम, <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a>, AI एजेंटों की मदद से बनता है। एक दिन तीन फ़ीचर के सवाल एक साथ खुले थे। मैंने यह माँगा:"
+ },
+ "46d89d490782": {
+  "en": "In my game, the agent’s reply had two parts: which pull request holds each answer, and a list called “Defaults I took where there was no answer”. That second list is the one to read twice.",
+  "t": "मेरे गेम में एजेंट के जवाब के दो हिस्से थे: कौन-सी पुल रिक्वेस्ट में कौन-सा जवाब है, और एक सूची जिसका नाम था “डिफ़ॉल्ट जो मैंने वहाँ लिए जहाँ जवाब नहीं था”। वही दूसरी सूची दो बार पढ़ने लायक है।"
+ },
+ "4c594a4c53a5": {
+  "en": "Run it with <code>python decisions.py questions.md answers.txt</code>:",
+  "t": "इसे <code>python decisions.py questions.md answers.txt</code> से चलाइए:"
+ },
+ "55460fac2650": {
+  "en": "The script doesn’t treat a plain “yes” as agreement. Question 5 shows why: the default is “no”, so “yes” would change it. The table keeps your word as you wrote it, and a person or the agent reads it.",
+  "t": "स्क्रिप्ट सिर्फ़ “yes” को सहमति नहीं मानती। सवाल 5 दिखाता है कि क्यों: डिफ़ॉल्ट “no” है, इसलिए “yes” उसे बदल देगा। तालिका आपका शब्द वैसा ही रखती है जैसा आपने लिखा, और उसे कोई इंसान या एजेंट पढ़ता है।"
+ },
+ "599a39ae295c": {
+  "en": "Anything where the default would be expensive to undo.",
+  "t": "वह सब जहाँ डिफ़ॉल्ट को पलटना महँगा पड़े।"
+ },
+ "62ff35a996df": {
+  "en": "One sentence in that ticket is the reason why it worked: “Merging these doesn’t wait on the answers: the defaults are already built, and answers become follow-up changes.”",
+  "t": "उस टिकट का एक वाक्य ही वजह है कि यह काम कर गया: “इन्हें मर्ज करना जवाबों का इंतज़ार नहीं करता: डिफ़ॉल्ट पहले से बने हुए हैं, और जवाब बाद के बदलाव बन जाते हैं।”"
+ },
+ "63acacc6ed07": {
+  "en": "Let an AI agent collect its questions in one numbered list, give each a default, and build on the defaults. You answer in a few words, when it suits you.",
+  "t": "AI एजेंट को अपने सवाल एक नंबर वाली सूची में जमा करने दीजिए, हर सवाल का एक डिफ़ॉल्ट जवाब रखिए, और उसे डिफ़ॉल्ट पर आगे बनाने दीजिए। आप जब सुविधा हो, कुछ शब्दों में जवाब दीजिए।"
+ },
+ "646393109e5d": {
+  "en": "Write as little as you like, in <code>answers.txt</code> or in a chat message:",
+  "t": "जितना कम चाहें उतना लिखिए, <code>answers.txt</code> में या चैट संदेश में:"
+ },
+ "65f8600c5319": {
+  "en": "If a question has no default, send it back. An agent that can’t suggest an answer has usually not looked into the problem yet.",
+  "t": "अगर किसी सवाल का डिफ़ॉल्ट नहीं है, तो उसे लौटा दीजिए। जो एजेंट कोई जवाब नहीं सुझा सकता, उसने आमतौर पर समस्या को अभी देखा ही नहीं होता।"
+ },
+ "6cac4aa4fb01": {
+  "en": "<strong>Option B: Tell the agent never to ask.</strong> It works without you, and it decides without you. That is fine for a color, and not for what a customer pays.",
+  "t": "<strong>विकल्प B: एजेंट से कहना कि कभी न पूछे।</strong> वह आपके बिना काम करता है, और आपके बिना फ़ैसला भी करता है। रंग के लिए यह ठीक है, ग्राहक कितना चुकाता है उसके लिए नहीं।"
+ },
+ "70c6f08cb6f1": {
+  "en": "<strong>Option C: One numbered list, with defaults.</strong> The agent guesses, builds on the guess, and asks you to check it. You answer once, in any order, and you skip whatever you agree with.",
+  "t": "<strong>विकल्प C: डिफ़ॉल्ट जवाबों वाली एक नंबर वाली सूची।</strong> एजेंट अंदाज़ा लगाता है, उस पर आगे बनाता है, और आपसे उसे जाँचने को कहता है। आप एक बार जवाब देते हैं, किसी भी क्रम में, और जिससे सहमत हैं उसे छोड़ देते हैं।"
+ },
+ "791f54ac6a74": {
+  "en": "My answers were short. Some were real decisions, such as “make it 3 pearls for kingdom routes, 5 everything else”. Others were “as is”, “aight” and “nah”. Some questions I skipped.",
+  "t": "मेरे जवाब छोटे थे। कुछ असली फ़ैसले थे, जैसे “राज्य के रास्तों के लिए 3 मोती कर दो, बाकी सबके लिए 5”। बाकी “जैसा है वैसा ही”, “ठीक है” और “ना” थे। कुछ सवाल मैंने छोड़ दिए।"
+ },
+ "82feee4263a6": {
+  "en": "<strong>A default is still a guess.</strong> Building on it is cheap for one day and expensive after a month. Answer within a day or two.",
+  "t": "<strong>डिफ़ॉल्ट फिर भी एक अंदाज़ा है।</strong> उस पर एक दिन आगे बनाना सस्ता है और एक महीने बाद महँगा। एक-दो दिन में जवाब दीजिए।"
+ },
+ "8a83ab156c68": {
+  "en": "<strong>Long lists get tired answers.</strong> My longest list had nine questions. If yours grows past that, ask the agent to put the ones that matter most on top.",
+  "t": "<strong>लंबी सूचियों को थके हुए जवाब मिलते हैं।</strong> मेरी सबसे लंबी सूची में नौ सवाल थे। अगर आपकी इससे लंबी हो जाए, तो एजेंट से कहिए कि सबसे ज़रूरी सवाल ऊपर रखे।"
+ },
+ "8b9e1f9341b5": {
+  "en": "Step 2: Read a list like this one",
+  "t": "चरण 2: ऐसी एक सूची पढ़िए"
+ },
+ "9bc50c82add0": {
+  "en": "You ask an AI agent to add booking reminders to your website. After a minute it stops: when should the reminder go out? You answer. Two minutes later it asks whether you want email or text messages. You answer again. By the fifth question, you have spent the evening next to the computer, and you could have made the change yourself.",
+  "t": "आप एक AI एजेंट से अपनी वेबसाइट में बुकिंग रिमाइंडर जोड़ने को कहते हैं। एक मिनट बाद वह रुकता है: रिमाइंडर कब जाए? आप जवाब देते हैं। दो मिनट बाद वह पूछता है कि ईमेल चाहिए या टेक्स्ट मैसेज। आप फिर जवाब देते हैं। पाँचवें सवाल तक आपकी शाम कंप्यूटर के पास बीत चुकी होती है, और यह बदलाव आप खुद भी कर सकते थे।"
+ },
+ "9d2cb9983c11": {
+  "en": "Some questions shouldn’t wait for the evening. Ask your agent to put these on top, on their own:",
+  "t": "कुछ सवालों को शाम तक इंतज़ार नहीं करना चाहिए। अपने एजेंट से कहिए कि इन्हें सबसे ऊपर, अलग रखे:"
+ },
+ "a6a5b4be1015": {
+  "en": "<strong>Fare:</strong> still 5 pearls a circle, paid up front. Should a long trip be cheaper per circle, now that it costs days too? <em>Default: as is.</em>",
+  "t": "<strong>किराया:</strong> अब भी हर गोले के 5 मोती, पहले ही चुकाने होते हैं। अब जब लंबे सफ़र में दिन भी लगते हैं, तो क्या वह प्रति गोला सस्ता होना चाहिए? <em>डिफ़ॉल्ट: जैसा है वैसा ही।</em>"
+ },
+ "a7693a813d82": {
+  "en": "When Your AI Keeps Stopping to Ask: Answering Every Question in One Pass",
+  "t": "जब आपका AI पूछने के लिए बार-बार रुके: सारे सवालों का जवाब एक ही बार में देना"
+ },
+ "b991a564f644": {
+  "en": "If you want AI agents that move forward without deciding your business for you, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you set up the rules.",
+  "t": "अगर आप ऐसे AI एजेंट चाहते हैं जो आपके कारोबार के फ़ैसले खुद किए बिना आगे बढ़ें, तो <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> नियम बनाने में आपकी मदद कर सकता है।"
+ },
+ "bb4eb499db1f": {
+  "en": "<strong>Option A: Answer as they come.</strong> Each answer is fresh and exact. You are also stuck at the keyboard, because the work stops whenever you leave.",
+  "t": "<strong>विकल्प A: जैसे-जैसे सवाल आएँ, जवाब देना।</strong> हर जवाब ताज़ा और सटीक होता है। पर आप कीबोर्ड से बँधे भी रहते हैं, क्योंकि आपके हटते ही काम रुक जाता है।"
+ },
+ "ce17d2a93da4": {
+  "en": "<a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/259\">The ticket</a> that came back pointed to three lists, with 25 numbered questions between them. Each one ended with its default. Here is one, about how much travel should cost in the game:",
+  "t": "जो <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/259\">टिकट</a> वापस आया, वह तीन सूचियों की ओर ले जाता था, जिनमें कुल 25 नंबर वाले सवाल थे। हर सवाल अपने डिफ़ॉल्ट पर खत्म होता था। यह उनमें से एक है, इस बारे में कि गेम में सफ़र कितना महँगा हो:"
+ },
+ "d375809084d2": {
+  "en": "This article shows a third way: the agent writes all of its questions down at once, each with the answer that it will use if you say nothing. Then it keeps working.",
+  "t": "यह लेख तीसरा तरीका दिखाता है: एजेंट अपने सारे सवाल एक साथ लिखता है, हर एक के साथ वह जवाब जो वह आपके कुछ न कहने पर इस्तेमाल करेगा। फिर वह काम करता रहता है।"
+ },
+ "e2ad57db1122": {
+  "en": "An agent that asks good questions is worth more than one that never asks. The trouble is only the timing. With one list and a default for each question, your agent keeps its pace and you keep the decisions, even when your whole answer is “nah”.",
+  "t": "अच्छे सवाल पूछने वाला एजेंट उससे ज़्यादा कीमती है जो कभी नहीं पूछता। परेशानी सिर्फ़ समय की है। एक सूची और हर सवाल के लिए एक डिफ़ॉल्ट हो, तो आपका एजेंट अपनी रफ़्तार बनाए रखता है और फ़ैसले आपके पास रहते हैं, चाहे आपका पूरा जवाब “ना” ही क्यों न हो।"
+ },
+ "e3f3a8cb8778": {
+  "en": "When to answer right away",
+  "t": "कब तुरंत जवाब दें"
+ },
+ "e66ac4b283c9": {
+  "en": "Numbered questions, a default for each, and no waiting.",
+  "t": "नंबर वाले सवाल, हर एक का डिफ़ॉल्ट जवाब, और कोई इंतज़ार नहीं।"
+ },
+ "ecc6c6fcbb3a": {
+  "en": "Step 1: Give the agent the rule",
+  "t": "चरण 1: एजेंट को नियम दीजिए"
+ },
+ "f445304cbc11": {
+  "en": "This is what a good list looks like for the reminders. Save it as <code>questions.md</code>:",
+  "t": "रिमाइंडर के लिए अच्छी सूची ऐसी दिखती है। इसे <code>questions.md</code> नाम से सहेजें:"
+ },
+ "fdaa6bb66db5": {
+  "en": "Step 3: Answer by number",
+  "t": "चरण 3: नंबर से जवाब दीजिए"
+ },
+ "fdd131ad1f5f": {
+  "en": "Anything about what you promise to a customer, such as prices, deadlines and privacy.",
+  "t": "वह सब जिसका आप ग्राहक से वादा करते हैं, जैसे दाम, समय-सीमा और प्राइवेसी।"
+ },
+ "ff8c28ccbd7a": {
+  "en": "The risk of this method is the question that you skipped by accident. After a week, nobody remembers whether question 3 was your decision or a guess. So the last step is a table that keeps the two apart. An agent can write it, or this script can. Save it as <code>decisions.py</code>:",
+  "t": "इस तरीके का जोखिम वह सवाल है जो आपसे गलती से छूट गया। एक हफ़्ते बाद किसी को याद नहीं रहता कि सवाल 3 आपका फ़ैसला था या एक अंदाज़ा। इसलिए आखिरी चरण एक तालिका है जो दोनों को अलग रखती है। इसे एजेंट लिख सकता है, या यह स्क्रिप्ट। इसे <code>decisions.py</code> नाम से सहेजें:"
+ }
+}

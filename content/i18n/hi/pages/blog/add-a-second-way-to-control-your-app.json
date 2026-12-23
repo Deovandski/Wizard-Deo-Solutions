@@ -1,0 +1,166 @@
+{
+ "0358ec4bb3bf": {
+  "en": "Teach a touch-only app the keyboard and a game controller by sending every press through one function. A seat map in JavaScript, tested with four kinds of input.",
+  "t": "सिर्फ़ टच वाले ऐप को कीबोर्ड और गेम कंट्रोलर सिखाइए, हर दबाव को एक ही फ़ंक्शन से गुज़ारकर। JavaScript में सीटों का नक़्शा, चार तरह के इनपुट से परखा हुआ।"
+ },
+ "06c001e839fc": {
+  "en": "It wasn’t, because <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/520\">none of those games looks at the screen itself</a>. They only know “a finger is down at this spot”. The computer player that tests them had already been using the same door. So a controller became <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/524\">two virtual fingers</a>: each stick moves one, and a button puts it down. No minigame was changed for it.",
+  "t": "ऐसा नहीं था, क्योंकि <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/issues/520\">उनमें से कोई गेम खुद स्क्रीन को नहीं देखता</a>। उन्हें बस इतना पता है: “इस जगह पर एक उँगली है”। उन्हें परखने वाला कंप्यूटर खिलाड़ी पहले से यही दरवाज़ा इस्तेमाल कर रहा था। तो कंट्रोलर <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/524\">दो काल्पनिक उँगलियाँ</a> बन गया: हर स्टिक एक को घुमाती है, और एक बटन उसे नीचे रखता है। इसके लिए कोई मिनीगेम नहीं बदला गया।"
+ },
+ "0d8d0f72e6b9": {
+  "en": "Games out of 40",
+  "t": "40 में से गेम"
+ },
+ "12ea01dc9d80": {
+  "en": "This is the promise, so test exactly that. Here, <a href=\"https://playwright.dev/\">Playwright</a> picks the same seat in four ways, with a pretend controller for the last one:",
+  "t": "यही वादा है, तो ठीक इसी को परखिए। यहाँ <a href=\"https://playwright.dev/\">Playwright</a> एक ही सीट चार तरीकों से चुनता है, आखिरी के लिए नकली कंट्रोलर के साथ:"
+ },
+ "14272ce96272": {
+  "en": "A map of 48 seats in 6 rows. Seat B3 is green, and an orange ring, the cursor, is on the seat below and to the right of it. Under the map it says “Seat B3”",
+  "t": "6 पंक्तियों में 48 सीटों का नक़्शा। सीट B3 हरी है, और एक नारंगी छल्ला, यानी कर्सर, उसके नीचे दाईं ओर की सीट पर है। नक्शे के नीचे लिखा है “Seat B3”"
+ },
+ "16864d0ff395": {
+  "en": "Step 1: The page",
+  "t": "चरण 1: पेज"
+ },
+ "1836b2f83641": {
+  "en": "<strong>It doesn’t make everything pleasant.</strong> Forty seats with arrow keys are fine. Four thousand are not, and there you want a search box or a list.",
+  "t": "<strong>इससे सब कुछ सुखद नहीं हो जाता।</strong> तीर वाले बटनों से चालीस सीटें ठीक हैं। चार हज़ार नहीं, और वहाँ आपको खोज बॉक्स या सूची चाहिए।"
+ },
+ "207737d284d0": {
+  "en": "This article shows how to avoid the second version. The trick is that the map never learns what a keyboard is.",
+  "t": "यह लेख दिखाता है कि दूसरे रूप से कैसे बचें। तरकीब यह है कि नक्शे को कभी पता ही नहीं चलता कि कीबोर्ड क्या होता है।"
+ },
+ "2347475963e6": {
+  "en": "Fine with a faster cursor",
+  "t": "तेज़ कर्सर के साथ ठीक"
+ },
+ "2bccb0584dc4": {
+  "en": "The next feature will want to go around it. Somebody adds a double click directly to the map, and the keyboard is left out again. One rule prevents it:",
+  "t": "अगला फ़ीचर उसके बगल से निकलना चाहेगा। कोई नक्शे में सीधे डबल क्लिक जोड़ देता है, और कीबोर्ड फिर बाहर रह जाता है। एक नियम इसे रोकता है:"
+ },
+ "2db2d617b053": {
+  "en": "Supporting another device sounds like building the app again. It’s much less if the app never knew about devices in the first place. Before you add the keyboard, ask your agent where the presses come in, and make that one place.",
+  "t": "एक और डिवाइस को सपोर्ट करना पूरा ऐप फिर से बनाने जैसा लगता है। अगर ऐप को डिवाइस के बारे में पता ही न हो, तो यह बहुत कम है। कीबोर्ड जोड़ने से पहले अपने एजेंट से पूछिए कि दबाव कहाँ से आते हैं, और उसे एक जगह बना दीजिए।"
+ },
+ "372e3cf970e3": {
+  "en": "What went wrong in the game",
+  "t": "गेम में क्या गलत हुआ"
+ },
+ "3d72995a8830": {
+  "en": "When Your App Only Understands a Finger: Adding a Keyboard Without a Rewrite · Blog",
+  "t": "जब आपका ऐप सिर्फ़ उँगली समझे: दोबारा लिखे बिना कीबोर्ड जोड़ना · ब्लॉग"
+ },
+ "4a06dfe51229": {
+  "en": "Then the agent measured how well that works, with a test player that has to steer a cursor to where a finger would simply land:",
+  "t": "फिर एजेंट ने मापा कि यह कितना अच्छा चलता है, ऐसे टेस्ट खिलाड़ी से जिसे कर्सर को वहाँ तक ले जाना पड़ता है जहाँ उँगली सीधे पहुँच जाती:"
+ },
+ "4e0094f9a285": {
+  "en": "<strong>The first idea for the mouse was wrong.</strong> A mouse is one finger, and some games need two. First, the computer got one half of the screen and the player got the other. Then came a game with two targets side by side in the middle. Now the computer plays whichever finger is farther away from the mouse.",
+  "t": "<strong>माउस के लिए पहला विचार गलत था।</strong> माउस एक उँगली है, और कुछ गेम को दो चाहिए। पहले स्क्रीन का आधा हिस्सा कंप्यूटर को मिला और आधा खिलाड़ी को। फिर ऐसा गेम आया जिसमें दो निशाने बीच में अगल-बगल थे। अब कंप्यूटर वही उँगली चलाता है जो माउस से ज़्यादा दूर हो।"
+ },
+ "5062d438739a": {
+  "en": "<strong>Option B: Build a separate version.</strong> A plain list of seats, for example. For some people that is the better tool, and it’s worth having. It doesn’t help somebody who wants to see where the seat is.",
+  "t": "<strong>विकल्प B: अलग रूप बनाना।</strong> जैसे सीटों की एक सादी सूची। कुछ लोगों के लिए वही बेहतर औज़ार है, और उसका होना अच्छा है। पर जो देखना चाहता है कि सीट कहाँ है, उसकी मदद वह नहीं करता।"
+ },
+ "5b8b8b57074e": {
+  "en": "Step 3: Test that all of them end up at the same seat",
+  "t": "चरण 3: परखिए कि सब एक ही सीट पर पहुँचें"
+ },
+ "5e0843801a5d": {
+  "en": "<strong>A game had looked through the keyhole.</strong> Two of the minigames <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/1052\">only listened to finger number 0</a>. A real finger usually has that number, and the controller’s didn’t, so those two couldn’t be won. A new test now plays every game with another number.",
+  "t": "<strong>एक गेम ने चाबी के छेद से झाँक लिया था।</strong> दो मिनीगेम <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/1052\">सिर्फ़ उँगली नंबर 0 की सुनते थे</a>। असली उँगली का नंबर आमतौर पर यही होता है, और कंट्रोलर वाली का नहीं था, इसलिए वे दोनों जीते नहीं जा सकते थे। अब एक नया टेस्ट हर गेम को दूसरे नंबर से खेलता है।"
+ },
+ "69eff9dd0ca4": {
+  "en": "My open source game, <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a>, was made for fingers. It had 40 small games when I asked for controllers and keyboards too. That sounds like 40 pieces of work.",
+  "t": "मेरा ओपन सोर्स गेम, <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a>, उँगलियों के लिए बना था। जब मैंने कंट्रोलर और कीबोर्ड भी माँगे, तब उसमें 40 छोटे गेम थे। यह 40 कामों जैसा लगता है।"
+ },
+ "6d381d59536c": {
+  "en": "The browser helps with part 2. A <code>pointerdown</code> event comes from a mouse, a finger or a pen, so one line covers all three.",
+  "t": "हिस्सा 2 में ब्राउज़र मदद करता है। <code>pointerdown</code> इवेंट माउस, उँगली या पेन से आता है, इसलिए एक पंक्ति तीनों को सँभाल लेती है।"
+ },
+ "7123a15dceb6": {
+  "en": "Step 4: Protect the door",
+  "t": "चरण 4: दरवाज़े की रक्षा कीजिए"
+ },
+ "75a0531e63cf": {
+  "en": "If a part of your website only works for some of your customers, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you open it for the others.",
+  "t": "अगर आपकी वेबसाइट का कोई हिस्सा सिर्फ़ कुछ ग्राहकों के लिए चलता है, तो <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> उसे बाकियों के लिए खोलने में आपकी मदद कर सकता है।"
+ },
+ "848a8d6a6f19": {
+  "en": "<strong>Ask somebody who uses it.</strong> The tests press keys. They don’t know what it’s like to depend on them.",
+  "t": "<strong>उससे पूछिए जो इसे इस्तेमाल करता है।</strong> टेस्ट बटन दबाते हैं। वे नहीं जानते कि उन पर निर्भर होना कैसा होता है।"
+ },
+ "8bd901ee85c0": {
+  "en": "A module needs a small web server, so run <code>python -m http.server</code> in the folder, and open the address that it shows.",
+  "t": "मॉड्यूल को एक छोटा वेब सर्वर चाहिए, इसलिए फ़ोल्डर में <code>python -m http.server</code> चलाइए, और जो पता वह दिखाए उसे खोलिए।"
+ },
+ "9a3f6f58151d": {
+  "en": "One door for every press, and 40 games that never noticed.",
+  "t": "हर दबाव के लिए एक दरवाज़ा, और 40 गेम जिन्हें पता ही नहीं चला।"
+ },
+ "a0e80995d06d": {
+  "en": "<code>tabindex=\"0\"</code> lets people reach the map with the Tab key. The line under it is read aloud by screen readers whenever it changes.",
+  "t": "<code>tabindex=\"0\"</code> से लोग Tab बटन से नक्शे तक पहुँच पाते हैं। उसके नीचे की पंक्ति जब भी बदलती है, स्क्रीन रीडर उसे पढ़कर सुनाते हैं।"
+ },
+ "a15490a74fe9": {
+  "en": "Step 2: The door, and three translators",
+  "t": "चरण 2: दरवाज़ा, और तीन अनुवादक"
+ },
+ "a6913ceba822": {
+  "en": "You ask what it would take. The map’s code is full of mouse positions, so the first answer is a second version of the map, for the keyboard. From then on, every change has to be made twice.",
+  "t": "आप पूछते हैं कि इसमें क्या लगेगा। नक्शे का कोड माउस की जगहों से भरा है, इसलिए पहला जवाब है कीबोर्ड के लिए नक्शे का दूसरा रूप। उसके बाद हर बदलाव दो बार करना पड़ेगा।"
+ },
+ "b052babc722c": {
+  "en": "Fine right away",
+  "t": "तुरंत ठीक"
+ },
+ "b3ad9b552260": {
+  "en": "<strong>Option C: One door.</strong> The app has a single function for “somebody pressed here”. Each device gets a small translator that calls it.",
+  "t": "<strong>विकल्प C: एक दरवाज़ा।</strong> ऐप में “यहाँ किसी ने दबाया” के लिए एक ही फ़ंक्शन है। हर डिवाइस को एक छोटा अनुवादक मिलता है जो उसे बुलाता है।"
+ },
+ "c72840fb33e6": {
+  "en": "<strong>Option A: Handle each device where it’s needed.</strong> The map has code for the mouse, and next to it code for the keyboard, and later code for touch. They slowly begin to behave differently.",
+  "t": "<strong>विकल्प A: हर डिवाइस को वहीं सँभालना जहाँ ज़रूरत हो।</strong> नक्शे में माउस का कोड है, उसके बगल में कीबोर्ड का, और बाद में टच का। धीरे-धीरे वे अलग-अलग बर्ताव करने लगते हैं।"
+ },
+ "cba5f0da7cc4": {
+  "en": "Save this as <code>seats.js</code> next to it:",
+  "t": "इसे उसके बगल में <code>seats.js</code> नाम से सहेजें:"
+ },
+ "cbb7c082940d": {
+  "en": "One door doesn’t make you perfect. Two things are worth knowing:",
+  "t": "एक दरवाज़ा आपको परफ़ेक्ट नहीं बनाता। दो बातें जानने लायक हैं:"
+ },
+ "d0a982f6fa7c": {
+  "en": "When Your App Only Understands a Finger: Adding a Keyboard Without a Rewrite",
+  "t": "जब आपका ऐप सिर्फ़ उँगली समझे: दोबारा लिखे बिना कीबोर्ड जोड़ना"
+ },
+ "d36dcf516a3f": {
+  "en": "The six have targets that pop up anywhere. A finger is there at once, and a cursor has to travel. So one door gave me most of the work for free, and a short, honest list of the rest.",
+  "t": "उन छह में निशाने कहीं भी उभर आते हैं। उँगली तुरंत पहुँच जाती है, और कर्सर को सफ़र करना पड़ता है। यानी एक दरवाज़े ने मुझे ज़्यादातर काम मुफ़्त में दिया, और बाकी की एक छोटी, ईमानदार सूची।"
+ },
+ "d3b313b26851": {
+  "en": "Look at part 1. <code>press</code> gets a point and finds the seat. It doesn’t know who called.",
+  "t": "हिस्सा 1 देखिए। <code>press</code> को एक बिंदु मिलता है और वह सीट ढूँढता है। उसे नहीं पता कि किसने बुलाया।"
+ },
+ "d5aad14491b6": {
+  "en": "Parts 3 and 4 share a cursor. The arrow keys move it by one seat, and the stick moves it smoothly. Both end in the same <code>press</code>:",
+  "t": "हिस्से 3 और 4 एक कर्सर बाँटते हैं। तीर वाले बटन उसे एक सीट खिसकाते हैं, और स्टिक उसे धीरे-धीरे चलाती है। दोनों उसी <code>press</code> पर खत्म होते हैं:"
+ },
+ "eb4d982bbcad": {
+  "en": "Need their own idea for a controller",
+  "t": "कंट्रोलर के लिए अपना अलग विचार चाहिए"
+ },
+ "edd51aa51984": {
+  "en": "The keyboard’s part is short: press Tab, then right, right, down and space. Ask your agent for the other three.",
+  "t": "कीबोर्ड वाला हिस्सा छोटा है: Tab दबाओ, फिर दायाँ, दायाँ, नीचे और स्पेस। बाकी तीन अपने एजेंट से माँगिए।"
+ },
+ "f29e65c4c4b8": {
+  "en": "<strong>It doesn’t replace the browser’s own buttons.</strong> A normal button already works with every device. Use this only for things that you draw yourself, such as maps, boards and charts.",
+  "t": "<strong>यह ब्राउज़र के अपने बटनों की जगह नहीं लेता।</strong> सामान्य बटन पहले से हर डिवाइस पर चलता है। इसे सिर्फ़ उन चीज़ों के लिए इस्तेमाल कीजिए जो आप खुद बनाते हैं, जैसे नक्शे, बोर्ड और चार्ट।"
+ },
+ "fc200737ce88": {
+  "en": "Your theater sells tickets on a website, and people pick their seat on a map. It works with a mouse, and it works on a phone. Then somebody writes that they can’t use a mouse, and that the map ignores their keyboard.",
+  "t": "आपका थिएटर वेबसाइट पर टिकट बेचता है, और लोग नक्शे पर अपनी सीट चुनते हैं। यह माउस से चलता है, और फ़ोन पर भी। फिर कोई लिखता है कि वह माउस इस्तेमाल नहीं कर सकता, और नक़्शा उसके कीबोर्ड को अनदेखा करता है।"
+ }
+}

@@ -1,0 +1,126 @@
+{
+ "00578699199d": {
+  "en": "<strong>For plain CSS animations.</strong> The browser runs those by itself, and <a href=\"../let-the-device-do-the-animation/\">often without your code</a>.",
+  "t": "<strong>普通的 CSS 动画。</strong>浏览器自己运行它们，而且<a href=\"../let-the-device-do-the-animation/\">往往不需要你的代码</a>。"
+ },
+ "0fa6006f66f5": {
+  "en": "In my open source game, <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a>, the notes of a rhythm minigame sometimes jumped ahead. The biggest freezes could be removed at the source. For any that were left, I asked: “maybe we should cap it to the frame rate? And choose either 30, 60 or 120 based on the phone resources?”",
+  "t": "在我的开源游戏 <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a> 里，一个节奏小游戏的音符有时会往前跳。最大的卡顿可以从源头消除。对剩下的，我问：“也许我们该按帧率设个上限？然后根据手机的性能选 30、60 或 120？”"
+ },
+ "11175fed3206": {
+  "en": "If you have ten animations, don’t add this to ten files. Find the one place that all of them get their time from. If there is no such place, that is the change to ask for first:",
+  "t": "如果你有十个动画，不要把这个加进十个文件。找到它们都从那里取时间的那一个地方。如果没有这样的地方，那就是首先该要求的改动："
+ },
+ "114382f0652c": {
+  "en": "The first line is the usual case. The computer was gone for 80 milliseconds, and the boxes moved as if it had been 33.",
+  "t": "第一行是常见的情况。电脑离开了 80 毫秒，箱子只移动了好像 33 毫秒那么多。"
+ },
+ "193c47b879ad": {
+  "en": "<strong>Option A: Move a fixed step per picture.</strong> Nothing ever jumps. On a screen that draws 120 pictures a second, though, everything moves twice as fast as on one with 60.",
+  "t": "<strong>方案 A：每画一帧移动固定的一步。</strong>什么都不会跳。但在每秒画 120 帧的屏幕上，一切都比 60 帧的快一倍。"
+ },
+ "29165c74d1a9": {
+  "en": "Save this as <code>try.mjs</code> and run <code>node try.mjs</code>:",
+  "t": "把这个存为 <code>try.mjs</code>，然后运行 <code>node try.mjs</code>："
+ },
+ "35df51654912": {
+  "en": "<strong>Option C: Move by the time that has passed, up to a limit.</strong> Normal pictures are untouched. A freeze moves things a little, not all the way.",
+  "t": "<strong>方案 C：按经过的时间移动，但有上限。</strong>正常的帧不受影响。卡顿只让东西移动一点点，而不是一步到位。"
+ },
+ "3a85d7e2679f": {
+  "en": "Save this as <code>clock.js</code>:",
+  "t": "把这个存为 <code>clock.js</code>："
+ },
+ "43978340663f": {
+  "en": "The hard part of option C is the limit. If you choose 33 milliseconds, a cheap phone that always needs 50 will run in slow motion forever.",
+  "t": "方案 C 难在上限。如果你选 33 毫秒，一部总是需要 50 毫秒的便宜手机就会永远处于慢动作。"
+ },
+ "43eabfd05c06": {
+  "en": "If your app behaves on your desk and nowhere else, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you find out what it does out there.",
+  "t": "如果你的应用只在你的桌上表现良好，<a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> 可以帮你弄清它在外面到底做了什么。"
+ },
+ "4a4f8b0f5b86": {
+  "en": "“It jumped” is hard to believe when it never happens on your computer. Your computer is probably fast, and it wasn’t doing anything else. Build for the moment when it is busy, and decide what should wait and what shouldn’t.",
+  "t": "“它跳了”这句话，在你的电脑上从不发生时，很难相信。你的电脑大概很快，而且当时没在做别的事。为它忙碌的那一刻而做准备，并决定什么该等，什么不该等。"
+ },
+ "5c78cf785aef": {
+  "en": "The third line is the important one. A phone that always draws 30 pictures a second gets a higher limit by itself, so its normal pictures pass untouched.",
+  "t": "第三行是重要的一行。一部总是每秒画 30 帧的手机，会自己得到更高的上限，所以它的正常帧原样通过。"
+ },
+ "6a2e9f1bf023": {
+  "en": "Step 4: Put it in one place",
+  "t": "第 4 步：放在一个地方"
+ },
+ "6ecc0bb1d3fd": {
+  "en": "When not to use it",
+  "t": "什么时候不该用"
+ },
+ "70d77ce97323": {
+  "en": "When One Slow Moment Makes Everything Jump: Giving Your Animation a Steadier Clock · Blog",
+  "t": "当一瞬间的卡顿让一切跳动时：给动画一个更稳的时钟 · 博客"
+ },
+ "728662e8ae94": {
+  "en": "It remembers how long the last 31 pictures took, puts those in order, and takes the one in the middle. That is the <em>median</em>, and it is the reason why this works. With an average, one long freeze would raise the limit for the next one. The one in the middle doesn’t care about a few strange values.",
+  "t": "它记住最近 31 帧各花了多久，排好序，取正中间的那个。这就是<em>中位数</em>，也是这个办法管用的原因。如果用平均值，一次长卡顿就会抬高下一次的上限。中间的那个不在乎几个奇怪的数值。"
+ },
+ "80d1b3d57628": {
+  "en": "The agent looked up how others do it. Game engines do have such a limit, but a very high one, because it is there to protect them from a much bigger problem. A freeze of 80 milliseconds goes straight through, and 80 milliseconds is enough to miss a note.",
+  "t": "智能体查了别人是怎么做的。游戏引擎确实有这样的上限，但非常高，因为它是用来防止一个大得多的问题。80 毫秒的卡顿会直接穿过去，而 80 毫秒足够错过一个音符。"
+ },
+ "86b4b47aabf8": {
+  "en": "Thirty lines that turn a jump into a short pause.",
+  "t": "三十行代码，把跳跃变成短短的停顿。"
+ },
+ "8ac758f64b66": {
+  "en": "<strong>Option B: Move by the time that has passed.</strong> This is what most tutorials teach, and the speed is right on every screen. After a freeze, all of the lost time arrives at once.",
+  "t": "<strong>方案 B：按经过的时间移动。</strong>多数教程教的就是这个，在每块屏幕上速度都对。卡顿之后，丢掉的时间会一下子全部涌来。"
+ },
+ "8c4a7e3cb539": {
+  "en": "<strong>When several people see the same thing.</strong> Two players in one race need the same time, so a freeze has to be made up somewhere.",
+  "t": "<strong>几个人看同一样东西的时候。</strong>一场比赛里的两位玩家需要同样的时间，所以卡顿必须在某个地方补回来。"
+ },
+ "94d588e4b932": {
+  "en": "<a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/450\">The answer</a> was a limit that the device sets for itself: <strong>at most twice the time of a normal picture on this device.</strong> One clock does that for all of the minigames, so none of them had to be changed.",
+  "t": "<a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/450\">答案</a>是一个由设备自己决定的上限：<strong>最多是这台设备上正常一帧时间的两倍。</strong>一个时钟就为所有小游戏做到了，所以没有一个需要改。"
+ },
+ "9c9d09ffaede": {
+  "en": "It also doesn’t remove the freeze. Look for the reason first. This is for the ones that you can’t prevent, because somebody’s virus scanner has just started.",
+  "t": "它也不会消除卡顿。先去找原因。这个办法是给那些你防不住的卡顿用的，比如某人的杀毒软件刚刚启动。"
+ },
+ "9eb69bdaf818": {
+  "en": "The two fixed numbers are guard rails. The limit is never under 1/30 of a second, so that a fast screen may miss a picture without any effect. It is never over a tenth of a second, however slow the device is.",
+  "t": "两个固定数字是护栏。上限绝不低于 1/30 秒，这样快的屏幕漏掉一帧也没有任何影响。无论设备多慢，也绝不超过十分之一秒。"
+ },
+ "9ed5bb1eac99": {
+  "en": "The computer was busy for a moment. When it came back, the app looked at the clock, saw that time had passed, and moved every box to where it should be by now. The math was correct. The person never had a chance.",
+  "t": "电脑忙了一瞬间。它回过神来，应用看了看时钟，发现时间已经过去，就把每个箱子移到现在该在的位置。算得没错。那个人却根本没有机会。"
+ },
+ "a03a82a11541": {
+  "en": "<strong>When there’s music.</strong> If things have to match a song, follow the song’s position. The song doesn’t wait, so a steadier clock would slowly drift away from it.",
+  "t": "<strong>有音乐的时候。</strong>如果东西要和歌曲对上，就跟着歌曲的位置走。歌曲不会等，所以更稳的时钟会慢慢和它错开。"
+ },
+ "a9ac8f1b7fd6": {
+  "en": "There are two clocks here, and that is on purpose. If the minute also slowed down during a freeze, a slow computer would give people more time. In the game, a test checks exactly that: a freeze of 250 milliseconds moves the fish by one small step, and the round’s timer by the full 250.",
+  "t": "这里有两个时钟，是故意的。如果那一分钟在卡顿时也变慢，慢的电脑就会给人更多时间。在游戏里，有一项测试检查的正是这个：250 毫秒的卡顿只让鱼移动一小步，而这一局的计时器走满 250 毫秒。"
+ },
+ "b94305aea89a": {
+  "en": "This article shows how to build a clock that slows down for such a moment, without giving anybody extra time.",
+  "t": "这篇文章讲怎样做一个会在这种时刻放慢的时钟，又不给任何人额外的时间。"
+ },
+ "c6d1deae3dc2": {
+  "en": "Step 3: Use it for what moves, and not for what counts",
+  "t": "第 3 步：用在会动的东西上，不用在计数上"
+ },
+ "d27f5ca147cb": {
+  "en": "Step 1: The clock",
+  "t": "第 1 步：时钟"
+ },
+ "dcd6f9ed0cd9": {
+  "en": "Your warehouse training app shows boxes on a moving belt, and the trainee taps the ones that are damaged. For most people it works well. Then somebody says that a box “teleported” past them, and that they lost a point for it.",
+  "t": "你的仓库培训应用显示传送带上移动的箱子，学员点按损坏的那些。多数人用得很好。然后有人说，一个箱子从他面前“瞬移”过去了，还因此扣了一分。"
+ },
+ "f75993db4fa9": {
+  "en": "Step 2: See what it does",
+  "t": "第 2 步：看看它做了什么"
+ }
+}

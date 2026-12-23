@@ -1,0 +1,158 @@
+{
+ "00c400b546ac": {
+  "en": "It makes one small change, runs the tests, puts the line back, and goes on to the next one. Commit your work before you run it, so that git can bring the file back if something interrupts the script.",
+  "t": "小さな変更を 1 つ加え、テストを動かし、行を元に戻し、次へ進みます。実行の前に作業をコミットしておきましょう。途中で何かに中断されても、git がファイルを戻せます。"
+ },
+ "07c76e1e83e1": {
+  "en": "When All Tests Pass and the App Is Broken: Finding Tests That Test Nothing · Blog",
+  "t": "テストは全部通るのにアプリが壊れているとき：何もテストしていないテストを見つける · ブログ"
+ },
+ "1531274cb088": {
+  "en": "Save this as <code>break_it.py</code> in the same folder:",
+  "t": "これを同じフォルダーに <code>break_it.py</code> として保存します。"
+ },
+ "1f625c82e80d": {
+  "en": "When All Tests Pass and the App Is Broken: Finding Tests That Test Nothing",
+  "t": "テストは全部通るのにアプリが壊れているとき：何もテストしていないテストを見つける"
+ },
+ "1f7d807f31e3": {
+  "en": "<strong>The missing edge.</strong> Shipping is tested for 20 and 200. The rule changes at 75, and nobody asks about 75.",
+  "t": "<strong>抜けている境目。</strong>送料は 20 と 200 でテストされています。ルールが変わるのは 75 で、75 について聞く人はいません。"
+ },
+ "21f728fd0182": {
+  "en": "<strong>The weak question.</strong> <code>assertTrue(to_pay(20))</code> accepts every amount except zero.",
+  "t": "<strong>弱い質問。</strong><code>assertTrue(to_pay(20))</code> は、ゼロ以外ならどんな金額でも受け入れます。"
+ },
+ "28d7b578fcf3": {
+  "en": "There are three tests now instead of four. Run the script again:",
+  "t": "テストは 4 つから 3 つになりました。もう一度スクリプトを動かします。"
+ },
+ "2b6ccaafef8b": {
+  "en": "The first line is the cheapest version of this whole article. A test that you have seen fail works. My game’s pull requests now say it in a sentence, such as “Without the fix, the new test fails all three checks. With it, it passes.”",
+  "t": "1 行目は、この記事全体のいちばん安い版です。失敗するところを見たテストは、働いています。私のゲームのプルリクエストは、今では一文でそう言います。「修正なしでは、新しいテストの 3 つの確認がすべて失敗します。修正ありでは通ります。」"
+ },
+ "2d130f743af3": {
+  "en": "Step 3: Read the list",
+  "t": "ステップ 3：リストを読む"
+ },
+ "2f26bd922a83": {
+  "en": "<strong>It gets slow.</strong> Every change runs all of the tests. Use it on the files where a mistake costs money.",
+  "t": "<strong>遅くなります。</strong>変更のたびに全部のテストが動きます。間違いがお金に響くファイルに使いましょう。"
+ },
+ "32985033e6f6": {
+  "en": "<strong>The script knows six kinds of mistakes.</strong> Bigger tools know many more. For Python, look at <a href=\"https://pypi.org/project/mutmut/\">mutmut</a>, and for JavaScript at <a href=\"https://stryker-mutator.io/\">Stryker</a>. The word to search for is “mutation testing”.",
+  "t": "<strong>スクリプトが知っている間違いは 6 種類です。</strong>大きな道具はもっと多くを知っています。Python なら <a href=\"https://pypi.org/project/mutmut/\">mutmut</a>、JavaScript なら <a href=\"https://stryker-mutator.io/\">Stryker</a> を見てください。検索する言葉は「ミューテーションテスト」です。"
+ },
+ "47887e285b43": {
+  "en": "<strong>Option A: Read all of the tests.</strong> You will find some. After the twentieth, they all look right.",
+  "t": "<strong>選択肢 A：テストを全部読む。</strong>いくつかは見つかります。20 個目を過ぎると、どれも正しく見えてきます。"
+ },
+ "488864e799dd": {
+  "en": "This is <code>cart.py</code>:",
+  "t": "これが <code>cart.py</code> です。"
+ },
+ "4c57e7e78983": {
+  "en": "Six of seven changes went unnoticed. You could have turned the total into a subtraction, and all of the tests would have passed. Each miss has one of three typical reasons:",
+  "t": "7 つの変更のうち 6 つが気付かれませんでした。合計を引き算に変えても、テストは全部通っていたでしょう。見逃しには、よくある 3 つの理由のどれかがあります。"
+ },
+ "53ebe1563584": {
+  "en": "One more place to look",
+  "t": "もう 1 つ見る場所"
+ },
+ "580298b1a5b1": {
+  "en": "<strong>It can’t find code that is missing.</strong> If nobody thought about expired discount codes, there is no line to break.",
+  "t": "<strong>足りないコードは見つけられません。</strong>期限切れの割引コードを誰も考えていなければ、壊す行もありません。"
+ },
+ "684d7b7417ed": {
+  "en": "You look at the test for discounts. It is there, it is green, and it goes through a list of cases. The list is empty.",
+  "t": "割引のテストを見てみます。ちゃんとあり、緑で、ケースのリストを順に確かめています。そのリストは空です。"
+ },
+ "6f36fef3847d": {
+  "en": "Look at the comment about the cache. Python keeps a compiled copy of each file, and if a change has the same length and happens within the same second, it can use the old copy. The first version of this script did exactly that. It reported a line as missed although a test covers it. A tool that looks for broken tests had tested nothing.",
+  "t": "キャッシュについてのコメントを見てください。Python はファイルごとにコンパイル済みのコピーを持っていて、変更の長さが同じで、同じ 1 秒の間に起きると、古いコピーを使うことがあります。このスクリプトの最初の版が、まさにそうでした。テストが確かめている行を、見逃しと報告したのです。壊れたテストを探す道具が、何もテストしていませんでした。"
+ },
+ "703666347a50": {
+  "en": "Green tests can hide a broken app. A short Python script breaks your code one line at a time and lists every change that your tests don't notice.",
+  "t": "緑のテストの裏で、アプリが壊れていることがあります。短い Python スクリプトがコードを 1 行ずつ壊し、テストが気付かなかった変更をすべて並べます。"
+ },
+ "7e54c1bb0928": {
+  "en": "AI agents write tests quickly, and it is easy to feel safe behind 40 green lines. Break one line and see what happens. If nobody complains, you know what to do next.",
+  "t": "AI エージェントはテストを素早く書き、40 行の緑の後ろにいると安心してしまいます。1 行壊して、何が起きるか見ましょう。誰も文句を言わなければ、次にすることは分かっています。"
+ },
+ "85f0dd22c711": {
+  "en": "Step 1: A cart with suspicious tests",
+  "t": "ステップ 1：怪しいテストの付いたカート"
+ },
+ "89584acce5e9": {
+  "en": "And this is <code>test_cart.py</code>. It has four tests, with good names:",
+  "t": "そしてこれが <code>test_cart.py</code> です。名前の立派なテストが 4 つあります。"
+ },
+ "8a1b263e087d": {
+  "en": "<strong>Some misses don’t matter.</strong> If a change makes no difference to anybody, you don’t need a test for it.",
+  "t": "<strong>気にしなくてよい見逃しもあります。</strong>変更しても誰にも違いがないなら、テストは要りません。"
+ },
+ "953f39809b75": {
+  "en": "Step 4: Ask better questions",
+  "t": "ステップ 4：もっとよい質問をする"
+ },
+ "95b8f8200414": {
+  "en": "<strong>The empty list.</strong> <code>test_discount</code> loops over no cases, so it checks nothing.",
+  "t": "<strong>空のリスト。</strong><code>test_discount</code> が回すケースはゼロ個なので、何も確かめていません。"
+ },
+ "9f4376425650": {
+  "en": "<strong>The game in which you couldn’t fish.</strong> A small effect was added: the picture shakes when the main character is restless. One line had the wrong object in it. After that, when a fish bit, nothing happened. It is a fishing game, and for four days nobody could catch a fish. Every test passed. They checked the minigames one by one, but <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/868\">no test ever had a fish bite</a> on a real fishing trip and then looked whether a minigame started. An agent found it while it was taking screenshots.",
+  "t": "<strong>釣りができないゲーム。</strong>小さな演出が加わりました。主人公が落ち着かないとき、画面が揺れるのです。ある行が、違うオブジェクトを使っていました。それからは、魚が食い付いても何も起きません。釣りのゲームなのに、4 日間、誰も魚を釣れませんでした。テストはすべて通っていました。ミニゲームを 1 つずつ確かめていたのに、<a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/868\">本物の釣りの旅で魚を食い付かせ</a>、ミニゲームが始まるかを見るテストはなかったのです。見つけたのは、スクリーンショットを撮っていたエージェントでした。"
+ },
+ "a4e2619d850f": {
+  "en": "A passing test tells you that nothing failed. It doesn’t tell you that anything was checked. This article shows how to find out, with a script that breaks your code on purpose.",
+  "t": "通ったテストが教えてくれるのは、何も失敗しなかったことです。何かを確かめたとは言っていません。この記事では、わざとコードを壊すスクリプトで、それを調べる方法を紹介します。"
+ },
+ "b6db3c85d973": {
+  "en": "Step 5: Give your agent the rule",
+  "t": "ステップ 5：エージェントにルールを渡す"
+ },
+ "be00b8b95df2": {
+  "en": "<code>python -m unittest</code> says “Ran 4 tests” and “OK”.",
+  "t": "<code>python -m unittest</code> は「Ran 4 tests」と「OK」と言います。"
+ },
+ "c29ba7e91645": {
+  "en": "Break your code on purpose, and see who notices.",
+  "t": "わざとコードを壊して、誰が気付くかを見る。"
+ },
+ "c3326ed3115c": {
+  "en": "<strong>Option B: Measure the coverage.</strong> A coverage tool shows which lines ran during the tests. A line can run without anybody looking at the result.",
+  "t": "<strong>選択肢 B：カバレッジを測る。</strong>カバレッジのツールは、テスト中にどの行が動いたかを示します。行は、誰も結果を見なくても動けます。"
+ },
+ "c53a17d804a4": {
+  "en": "The last line would have caught my fishing bug. Start a trip, wait for a bite, and check that a minigame is running.",
+  "t": "最後の行があれば、釣りのバグを捕まえられたはずです。旅を始め、食い付くのを待ち、ミニゲームが動いているか確かめるのです。"
+ },
+ "c8fb2dabc63e": {
+  "en": "If you have inherited code with a lot of tests and little trust in them, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you find out which ones are awake.",
+  "t": "テストは多いのに信頼の少ないコードを引き継いだなら、<a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> が、どのテストが起きているのかを調べるお手伝いをします。"
+ },
+ "c9fedb4e339e": {
+  "en": "<strong>Option C: Break the code and see whether a test complains.</strong> If you turn “+” into “-” and everything is still green, nobody is watching that line.",
+  "t": "<strong>選択肢 C：コードを壊し、テストが文句を言うか見る。</strong>「+」を「-」に変えてもすべて緑のままなら、その行は誰も見張っていません。"
+ },
+ "cce054b9a804": {
+  "en": "<strong>The test that skipped its first screen.</strong> One test opens every screen of the game and prints “SMOKE OK” if nothing breaks. It started a moment too early, so the first screen failed to open and was skipped, on every single run. The test <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/130\">still printed SMOKE OK</a>.",
+  "t": "<strong>最初の画面を飛ばしたテスト。</strong>ゲームの全画面を開き、何も壊れなければ「SMOKE OK」と出すテストがあります。始まるのがほんの少し早すぎて、最初の画面が開けず、毎回飛ばされていました。それでもテストは<a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/130\">SMOKE OK と出していました</a>。"
+ },
+ "cebc5708c39e": {
+  "en": "It happened twice in my open source game, <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a>.",
+  "t": "私のオープンソースのゲーム <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a> で、これが 2 回起きました。"
+ },
+ "da0a7a899c5c": {
+  "en": "Step 2: Break it, one line at a time",
+  "t": "ステップ 2：1 行ずつ壊す"
+ },
+ "e463ca00a3a1": {
+  "en": "Your AI agent wrote the shopping cart and 40 tests for it. All of them pass, after every change, for weeks. Then a customer writes that the discount code does nothing.",
+  "t": "AI エージェントがショッピングカートと、そのテストを 40 個書きました。変更のたびに、何週間も、全部通ります。そしてお客さんから、割引コードが何もしないというメールが届きます。"
+ },
+ "f51925714bd4": {
+  "en": "A test can also pass while the program complains. In my game, two tests printed errors to the log and ended with “OK” all the same. The build now <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/637\">reads the log too</a>, and it stops when it finds an error in there, even if every test passed.",
+  "t": "プログラムが文句を言っていても、テストは通ることがあります。私のゲームでは、2 つのテストがログにエラーを出しながら、「OK」で終わっていました。今はビルドが<a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/637\">ログも読み</a>、そこにエラーを見つけると、全テストが通っていても止まります。"
+ }
+}

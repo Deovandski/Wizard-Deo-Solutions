@@ -1,0 +1,142 @@
+{
+ "01a0c4502d36": {
+  "en": "<strong>Not everything is one to one.</strong> If the designer wants two pictures where you planned one, that is a conversation and a change in the code.",
+  "t": "<strong>すべてが 1 対 1 ではありません。</strong>1 枚の予定のところにデザイナーが 2 枚ほしいなら、話し合いとコードの変更が必要です。"
+ },
+ "058c513037e5": {
+  "en": "Step 1: Two folders",
+  "t": "ステップ 1：2 つのフォルダー"
+ },
+ "0aa012917ce1": {
+  "en": "<strong>Option B: Replace them in the code when they come.</strong> Each delivery is a task for a developer, and nobody knows what’s still missing.",
+  "t": "<strong>選択肢 B：届いたらコードの中で入れ替える。</strong>届くたびに開発者の仕事になり、まだ何が足りないのか誰にも分かりません。"
+ },
+ "0e7c1093c24e": {
+  "en": "They shouldn’t need a developer, and they don’t need to know Git by heart. Write one page with the steps. If they use an AI assistant, write a page for that as well. The important lines are the limits:",
+  "t": "開発者が必要であってはならず、Git を暗記している必要もありません。手順を 1 ページに書きましょう。AI アシスタントを使うなら、そのためのページも 1 枚。大事なのは、してはいけないことの行です。"
+ },
+ "1d8801c9392e": {
+  "en": "<strong>Option A: Wait for the pictures.</strong> Nothing has to be replaced. Nothing can be tried either.",
+  "t": "<strong>選択肢 A：画像を待つ。</strong>入れ替えるものは何もありません。試せるものも何もありません。"
+ },
+ "1fd50264bd50": {
+  "en": "The third line is there because assistants like to help. A resized drawing looks fine to them and wrong to the person who drew it.",
+  "t": "3 行目があるのは、アシスタントが手伝いたがるからです。大きさを変えた絵は、アシスタントには問題なく見え、描いた人にはおかしく見えます。"
+ },
+ "3d0258201d78": {
+  "en": "Your new online shop is ready, except for the pictures. The photographer comes next month. Until then, there are gray boxes with “photo here”, and somebody has written <code>placeholder_final2.png</code> in eleven places in the code.",
+  "t": "新しいオンラインショップは、画像のほかは準備ができています。カメラマンが来るのは来月です。それまでは「ここに写真」と書いた灰色の箱があり、誰かがコードの 11 か所に <code>placeholder_final2.png</code> と書きました。"
+ },
+ "472451bde0ba": {
+  "en": "When the photos arrive, they come in three deliveries. They have other names and other sizes. A developer spends two days on replacing them, one by one. A gray box stays on the page for terms and conditions until a customer finds it.",
+  "t": "写真は 3 回に分けて届きます。名前も大きさも違います。開発者が 2 日かけて 1 枚ずつ入れ替えます。利用規約のページには灰色の箱が 1 つ、お客さんが見つけるまで残ります。"
+ },
+ "4c0570d7de3b": {
+  "en": "This article shows how to prepare for that day, so that a delivered picture appears by itself.",
+  "t": "この記事では、届いた画像がひとりでに表示されるよう、その日に備える方法を紹介します。"
+ },
+ "57de489737ad": {
+  "en": "Files that come from people have typing mistakes in their names, and sizes that are almost right. Save this as <code>check_art.py</code>:",
+  "t": "人から届くファイルには、名前の打ち間違いや、惜しい大きさがあります。これを <code>check_art.py</code> として保存します。"
+ },
+ "5cf0ddd2265f": {
+  "en": "Two folders with the same names, and nobody has to touch the code.",
+  "t": "同じ名前の 2 つのフォルダー。誰もコードに触らなくてすむ。"
+ },
+ "60434602635e": {
+  "en": "<strong>The status shows itself.</strong> As soon as a file arrives, the game’s list of pictures says “Illustrator WIP”. It says “done” only when I have approved it.",
+  "t": "<strong>状態はひとりでに表示されます。</strong>ファイルが届くとすぐ、ゲームの絵の一覧に「Illustrator WIP」と出ます。「done」と出るのは、私が承認したときだけです。"
+ },
+ "60f082dc5532": {
+  "en": "My open source game, <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a>, runs on placeholder art, and an illustrator is going to replace it over time. I didn’t want the two of us to wait for each other, so I asked for a way of working: a folder for the illustrator, a pull request for each delivery, and",
+  "t": "私のオープンソースのゲーム <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\">Sinoi the Fisherman</a> は仮の絵で動いていて、イラストレーターが少しずつ入れ替えていく予定です。お互いを待つことにはしたくなかったので、こんな進め方を頼みました。イラストレーター用のフォルダー、納品ごとに 1 つのプルリクエスト、そして"
+ },
+ "65aef558ec20": {
+  "en": "Step 3: Check the delivery",
+  "t": "ステップ 3：納品を確かめる"
+ },
+ "786d18a29990": {
+  "en": "From a game standpoint when compiling prefer the Illustrator version if it exists over the placeholder",
+  "t": "ゲームとしては、コンパイルするとき、イラストレーター版があれば仮のものよりそっちを優先して"
+ },
+ "8670248952ac": {
+  "en": "The two placeholder lines are your list of what’s still missing. Nobody has to keep it up to date.",
+  "t": "placeholder の 2 行が、まだ足りないもののリストです。誰も更新しなくて構いません。"
+ },
+ "872c54ddca7a": {
+  "en": "This is a delivery of three pictures:",
+  "t": "これは画像 3 枚の納品です。"
+ },
+ "8af1485ae5ea": {
+  "en": "Every place in your app that shows a picture asks this function:",
+  "t": "アプリの中で画像を表示する場所は、すべてこの関数に聞きます。"
+ },
+ "8d50560d1dca": {
+  "en": "This only works if there are no exceptions, so let your agent do the boring part:",
+  "t": "例外がなくて初めてうまくいくので、退屈な部分はエージェントに任せましょう。"
+ },
+ "9cdf0e5f58d3": {
+  "en": "So far, the folder is empty, and the game runs all the same. That’s the point.",
+  "t": "今のところフォルダーは空で、それでもゲームは動きます。それがねらいです。"
+ },
+ "9d04fafc69de": {
+  "en": "Placeholders aren’t embarrassing. They’re a promise about size and place, and the final art only has to keep it. Agree on the names on the first day, and the last picture can arrive on the evening before the launch without anybody calling a developer.",
+  "t": "仮の絵は恥ずかしいものではありません。大きさと場所についての約束で、本番の絵はそれを守るだけです。初日に名前を決めておけば、最後の 1 枚は公開前夜に届いても、誰も開発者に電話しなくてすみます。"
+ },
+ "9edb1977a483": {
+  "en": "<strong>Option C: Two folders with the same names.</strong> The app looks in the final folder first. If the picture isn’t there yet, it takes the placeholder. A delivery is only files.",
+  "t": "<strong>選択肢 C：同じ名前の 2 つのフォルダー。</strong>アプリはまず本番のフォルダーを見ます。画像がまだなければ、仮のものを使います。納品は、ただのファイルです。"
+ },
+ "a0c2060841b6": {
+  "en": "<strong>Same path, same name.</strong> <code>placeholder/characters/sinoi.png</code> becomes <code>illustrations/characters/sinoi.png</code>. There is no list to maintain.",
+  "t": "<strong>同じパス、同じ名前。</strong><code>placeholder/characters/sinoi.png</code> が <code>illustrations/characters/sinoi.png</code> になります。管理するリストはありません。"
+ },
+ "bf655499ea7f": {
+  "en": "<strong>The original is never touched.</strong> If a size is wrong, the tools report it. They don’t “fix” the art.",
+  "t": "<strong>元の絵には決して触れません。</strong>大きさが違えば、道具は報告します。絵を「直し」はしません。"
+ },
+ "bfaf5ac9595e": {
+  "en": "Step 4: Let designers deliver on their own",
+  "t": "ステップ 4：デザイナーが自分で納品できるようにする"
+ },
+ "c36304e5e920": {
+  "en": "<strong>It checks sizes, and not taste.</strong> Somebody has to look at each picture on the page, at least once.",
+  "t": "<strong>確かめるのは大きさで、好みではありません。</strong>どの画像も、少なくとも一度は誰かがページの上で見る必要があります。"
+ },
+ "c585865949f3": {
+  "en": "When the Pictures Come Last: Letting Final Art Replace the Placeholder · Blog",
+  "t": "絵が最後に来るとき：本番の絵が仮の絵とひとりでに入れ替わるようにする · ブログ"
+ },
+ "cf3d274be061": {
+  "en": "<strong>PNG only.</strong> For photos in JPEG or WebP, use a library such as Pillow to read the size.",
+  "t": "<strong>PNG だけです。</strong>JPEG や WebP の写真なら、大きさを読むのに Pillow のようなライブラリを使いましょう。"
+ },
+ "d00829d5b764": {
+  "en": "If your project is waiting for somebody else’s files, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help you keep going until they come.",
+  "t": "プロジェクトが誰かのファイルを待っているなら、<a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> が、届くまで進み続けるお手伝いをします。"
+ },
+ "d330c12f5527": {
+  "en": "The soup is fine, and it’s already in the shop. The header has the wrong shape and would have pushed the page down. “Bread-v2.png” doesn’t replace anything, because nothing has that name. Without the check, the designer would believe that the bread was delivered, and you would believe that it wasn’t.",
+  "t": "スープは問題なく、もう店に出ています。ヘッダーは形が違い、ページを下へ押し下げるところでした。「Bread-v2.png」は何とも入れ替わりません。その名前のものがないからです。確認がなければ、デザイナーはパンを納品したと思い、あなたは届いていないと思うでしょう。"
+ },
+ "da193bd88cda": {
+  "en": "<strong>Browsers keep old pictures.</strong> A new version with the same name may not show up at once. Many build tools solve this by adding a code to the file name.",
+  "t": "<strong>ブラウザーは古い画像を持っています。</strong>同じ名前の新しい版は、すぐには出ないかもしれません。多くのビルドツールは、ファイル名に符号を加えてこれを解決します。"
+ },
+ "e78de6757963": {
+  "en": "Make the placeholders in the right size from the beginning. They are your order to the designer: this many pictures, with these names, this large. An AI agent can create them with the size written on each.",
+  "t": "仮の絵は、最初から正しい大きさで作りましょう。それがデザイナーへの注文書になります。枚数、名前、大きさです。AI エージェントなら、1 枚ずつに大きさを書き入れて作れます。"
+ },
+ "f28453c8ae8a": {
+  "en": "<strong>Half a delivery can’t break anything.</strong> An animation is two files, a picture and a description. The new one counts only if both are there.",
+  "t": "<strong>半分だけの納品では何も壊れません。</strong>アニメーションは、絵と説明の 2 つのファイルです。両方そろって初めて、新しいほうが有効になります。"
+ },
+ "f4194b3570bb": {
+  "en": "<a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/438\">What came out</a> has a few details that I’d use anywhere:",
+  "t": "<a href=\"https://github.com/Deovandski/Sinoi-the-fisherman/pull/438\">できあがったもの</a>には、どこでも使いたい細部がいくつかあります。"
+ },
+ "f7ccf5c0b71a": {
+  "en": "Save this as <code>art.py</code>:",
+  "t": "これを <code>art.py</code> として保存します。"
+ }
+}

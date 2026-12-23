@@ -50,3 +50,8 @@ export const FOUNDER_STORY: string[] = [
   'I’ve spent my career in software development, architecture and consulting, across retail, manufacturing, supply chain, agriculture and ERP systems. I built large-scale retail solutions at Scheels and partnered with agriculture clients at Stoneridge Software. Then I launched Wizard Deo Solutions, to keep learning from organizations across many industries. I also joined 701x to shake up the beef cattle industry: they use cutting-edge technology, in both software and hardware, to advance humanity.',
   'Today I’m a Senior Software Engineer and Dynamics 365 F&amp;O Architect, fully bilingual in English and Portuguese. Outside of technology, I’m the author of the <span translate="no">#HusbandOutWorld</span> light novels, a game maker, mentor, world traveler and cat dad.',
 ];
+
+/** The taglines of the two cards under the line in the Blog part (2026-12-23). Tech Specs is in Deovandski's words. The
+ *  Stoneridge one is his, with the grammar fixed and made punchier at his ask. */
+export const TECH_SPECS_LINE = 'Explore the technical architecture of this very website!';
+export const STONERIDGE_LINE = 'Where Deo was summoned into the F&O world, and went from “What’s X++?” to certified architect in 3 years and 9 months!';

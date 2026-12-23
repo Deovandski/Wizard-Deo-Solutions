@@ -13,7 +13,7 @@ import { CERTIFICATIONS } from '../lib/certifications';
 import FastTab from '../components/reusable/FastTab.astro';
 import HourCost from '../components/reusable/HourCost.astro';
 import LinkCards from '../components/reusable/LinkCards.astro';
-import { HEADLINE, FOUNDER_STORY, PHILOSOPHY, RATE, RATE_STEP } from '../lib/home';
+import { HEADLINE, FOUNDER_STORY, PHILOSOPHY, RATE, RATE_STEP, STONERIDGE_LINE, TECH_SPECS_LINE } from '../lib/home';
 import { postCount, published, TOPICS, TOPIC_IDS } from '../lib/blog';
 import { COMPANY, SITE_DESCRIPTION, SITE_NAME, url } from '../lib/site';
 import cat from '../assets/home/wizard-cat.webp';
@@ -31,6 +31,11 @@ const posts = published(await getCollection('blog'));
 const topics = TOPIC_IDS
   .map((id) => ({ href: url(`blog/topic/${id}/`), title: TOPICS[id].label, text: TOPICS[id].about, count: postCount(posts, id) }))
   .filter((t) => t.count > 0);
+/** Under the line, below the topics (Deovandski, 2026-12-23): Tech Specs moved here from the header menu. */
+const moreReading = [
+  { href: url('tech-specs/'), title: 'Tech Specs', text: TECH_SPECS_LINE },
+  { href: COMPANY.stoneridgeBlogs, title: 'Stoneridge Software Blogs', text: STONERIDGE_LINE },
+];
 const hasLinkedIn = (await getCollection('recommendations')).length + (await getCollection('linkedinPosts')).length > 0;
 
 /** The minigames a visitor can pick from. Deovandski, 2026-12-22: "Make both available". */
@@ -96,7 +101,7 @@ const nodes = [
       <h2>Blog</h2>
       <LinkCards items={topics} />
       <hr />
-      <p class="elsewhere"><a href={COMPANY.stoneridgeBlogs}>Blogs from Deo during his time at Stoneridge Software (F&amp;O Focused)</a></p>
+      <LinkCards items={moreReading} wide />
     </section>
 
     <section id="games">
@@ -151,9 +156,7 @@ const nodes = [
   .links { display: grid; grid-template-columns: repeat(2, minmax(0, 340px)); gap: 14px; margin-top: 18px; } /* the photos' two columns, so each button sits centered under one */
   .btn { padding: 15px 26px; }
   .btn:hover { background: #fff; }
-  hr { margin: 24px 0 18px; border: 0; border-top: 1px solid #ffffff80; }
-  .elsewhere { margin: 0; font: 700 calc(clamp(18px, 3.4cqi, 22px) * var(--scale))/1.3 var(--display); text-wrap: balance; }
-  .elsewhere a:hover { color: var(--accent); }
+  hr { margin: 24px 0; border: 0; border-top: 1px solid #ffffff80; }
   #address { margin: 32px 0 6px; font-size: calc(20px * var(--scale)); }
   address { font-style: normal; }
   address span { display: block; }

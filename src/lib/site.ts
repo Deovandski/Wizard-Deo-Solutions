@@ -52,7 +52,6 @@ export const COMPANY = {
  *  a file under src/pages/ and, if it belongs in the menu, a line here. An empty list shows no menu at all. */
 export const NAV: { href: string; label: string }[] = [
   { href: url('blog/'), label: 'Blog' },
-  { href: url('tech-specs/'), label: 'Tech Specs' },
   { href: url('privacy/'), label: 'Privacy' },
   { href: REPO_URL, label: 'GitHub' },
   { href: COMPANY.login, label: 'Login' },

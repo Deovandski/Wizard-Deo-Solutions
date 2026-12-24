@@ -8,13 +8,15 @@ import ContactCard from '../../components/ContactCard.astro';
 import Certificate from '../../components/reusable/Certificate.astro';
 import LinkCards from '../../components/reusable/LinkCards.astro';
 import PopupCard from '../../components/reusable/PopupCard.astro';
-import { CARDS, COURSE, LEVELS, LEVEL_IDS, inOrder, minutes } from '../../lib/course';
+import { CARDS, COURSE, LEVELS, LEVEL_IDS, inOrder, isBonus, minutes } from '../../lib/course';
 import { COMPANY, SITE_NAME, url } from '../../lib/site';
 import cat from '../../assets/home/wizard-cat.webp';
 import '../../styles/blog.css';
 import '../../styles/course.css';
 
-const lessons = inOrder(await getCollection('course'));
+const everyLesson = inOrder(await getCollection('course'));
+/** What the certificate needs: every lesson but the bonus. */
+const lessons = everyLesson.filter((l) => !isBonus(l));
 const total = lessons.reduce((sum, l) => sum + minutes(l), 0);
 /** Opens the contact card over the page (Deovandski, 2026-12-23); without JavaScript, on the home page. */
 const workWithMe = { href: url('#contact'), title: 'Work with me', text: 'Got vibe slop to fix, or something to build? Let’s talk!' };
@@ -35,11 +37,11 @@ const picture = await getImage({ src: cat, width: 480 });
 
     {LEVEL_IDS.map((level) => (
       <section aria-labelledby={`level-${level}`}>
-        <h2 id={`level-${level}`}><span class="level-n" translate="no">{level}</span> <span>{LEVELS[level].name}</span></h2>
+        <h2 id={`level-${level}`}>{level === 'bonus' ? <span class="level-n">Bonus</span> : <span class="level-n" translate="no">{level}</span>} <span>{LEVELS[level].name}</span></h2>
         <p>{LEVELS[level].about}</p>
         <ul class="lessons">
-          {lessons.filter((l) => l.data.level === level).map((l) => (
-            <li data-lesson={l.id}>
+          {everyLesson.filter((l) => l.data.level === level).map((l) => (
+            <li data-lesson={l.id} data-bonus={isBonus(l) || undefined}>
               <label><input type="checkbox" disabled autocomplete="off" aria-labelledby={`course-done t-${l.id}`} /></label>
               <div>
                 <a id={`t-${l.id}`} href={url(`prompt-course/${l.id}/`)}>{l.data.title}</a>

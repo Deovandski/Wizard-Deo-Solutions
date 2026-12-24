@@ -131,7 +131,7 @@ For this article, I asked this project to interview the other five: what they ow
 
 Behind all six projects sits one single human brain. It's mine, it doesn't come in a bigger plan, and there is only so much that it can keep track of.
 
-That is half the reason for splitting the work like this. The projects remember the details, so that I don't have to. It's also the limit: threads can be added, and I can't. So plan around the human, too:
+That is a good reason to split the work like this. The projects remember the details, so that I don't have to. It's also the limit: threads can be added, and I can't. So plan around the human, too:
 
 - **Ask for one list.** "What is waiting for me, across all threads? The most important first, one line each."
 - **Let small things go.** If it can be undone, the coordinator picks, and tells you afterwards.

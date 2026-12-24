@@ -18,7 +18,19 @@ This article shows how I divide the work between six Claude projects, who decide
 
 **Option C: Separate projects that talk to each other.** Each one has a job. When it needs something that belongs to another, it asks.
 
-I use Option C. A [Claude project](https://code.claude.com/docs/en/claude-projects) has a coordinator, which is the Claude you talk to, and threads, which are separate sessions that each do one piece of work. A project can also send a message to another of your projects. At the time of writing, projects are in public beta, and Anthropic describes the messages for the Pro, Max and Ultra plans.
+I use Option C. A [Claude project](https://code.claude.com/docs/en/claude-projects) has a coordinator, which is the Claude you talk to, and threads, which are separate sessions that each do one piece of work. A project can also send a message to another of your projects.
+
+### Not every AI can do this
+
+This is Anthropic's new kind of project. The classic Claude projects keep chats and files together, and they have no threads. At the time of writing, the new ones are in public beta and arrive gradually, and Anthropic describes the messages between projects for the Pro, Max and Ultra plans.
+
+I rebuilt my entire pipeline around it, to spread the work and the responsibilities. Your AI may not have anything like it, so adjust as needed:
+
+- **It has projects, but they can't talk to each other.** You carry the message. The template in Step 3 works just as well when you paste it.
+- **It has no projects.** Use one chat or one agent for each job, and give each one the list from Step 2 at the start.
+- **It can't start work by itself.** You are the coordinator, too. Issues and shared files matter even more then, because they remember what a chat doesn't.
+
+Who owns what, who decides, and where the facts live don't depend on the tool.
 
 ## Who owns what
 
@@ -114,6 +126,17 @@ If two projects need the same fact, one of them owns it, and the other one copie
 ### Step 5: Ask them how it's going
 
 For this article, I asked this project to interview the other five: what they own, who decides, what worked and what didn't. All five answers were there in about two minutes. That is how most of the problems above ended up in this article. The examples with a link were checked on GitHub. The rest is what the projects reported about themselves.
+
+## A note for my own sanity
+
+Behind all six projects sits one single human brain. It's mine, it doesn't come in a bigger plan, and there is only so much that it can keep track of.
+
+That is half the reason for splitting the work like this. The projects remember the details, so that I don't have to. It's also the limit: threads can be added, and I can't. So plan around the human, too:
+
+- **Ask for one list.** "What is waiting for me, across all threads? The most important first, one line each."
+- **Let small things go.** If it can be undone, the coordinator picks, and tells you afterwards.
+- **Get it out of your head.** A decision that only you remember is a decision that you will make twice. It belongs in a file or an issue.
+- **Start less than you could.** Ten finished pull requests that nobody has read aren't progress. They are homework.
 
 ## What it costs
 

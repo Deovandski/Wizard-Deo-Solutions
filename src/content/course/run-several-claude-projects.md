@@ -27,7 +27,7 @@ quiz:
 
 You split your work into three Claude projects, so that each one stays focused. Then the website changes, and the project that translates it never hears about it.
 
-This bonus lesson is about Claude. The idea works for any set of agents that can't read each other's chats.
+This bonus lesson is about Claude, and not every AI can do this. The idea still works elsewhere. You just do more of it by hand.
 
 ## How it works
 
@@ -40,6 +40,12 @@ A [Claude project](https://code.claude.com/docs/en/claude-projects) has three la
 | A thread | Does one piece of work, in a session of its own |
 
 One project can also message another one. The first time, Claude shows you the message and asks before it is sent.
+
+This is Anthropic's new kind of project, and I rebuilt my entire pipeline around it. The classic Claude projects have no threads. If your AI has nothing like it, adjust:
+
+- **No messages between projects?** Paste the message below into the other one yourself.
+- **No projects?** Use one chat for each job, and start each one with the list of who owns what.
+- **No coordinator?** That's you. Keep the open work in a list or in issues, not in a chat.
 
 ## What the research says
 
@@ -77,6 +83,13 @@ Reply with: <a link>
 ```
 
 ## Where it stops
+
+Behind my six projects sits one single human brain, and there is only so much that it can keep track of. The projects can remember the details for you. They can't decide for you. So ask for one list, and start less than you could:
+
+```text
+What is waiting for me, across all threads?
+The most important first, one line each.
+```
 
 More projects use up your plan faster, and each one can wait for your answer. For one website and one person, one project is enough.
 

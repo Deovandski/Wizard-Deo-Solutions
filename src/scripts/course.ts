@@ -4,9 +4,9 @@ import { load, save } from './store';
 
 const plan = document.querySelector<HTMLElement>('[data-plan]');
 const lesson = document.querySelector<HTMLElement>('[data-lesson-page]');
-/** Every lesson's address, in order: the plan's rows, or the list on a lesson's page. */
+/** The lessons that the certificate needs, in order: the plan's rows without the bonus, or the list on a lesson's page. */
 const lessons = plan
-  ? [...plan.querySelectorAll<HTMLElement>('[data-lesson]')].map((row) => row.dataset.lesson ?? '')
+  ? [...plan.querySelectorAll<HTMLElement>('[data-lesson]:not([data-bonus])')].map((row) => row.dataset.lesson ?? '')
   : (lesson?.dataset.lessons ?? '').split(' ');
 
 let course = load().course ?? {};
@@ -56,7 +56,8 @@ function showLesson(): void {
   if (!lesson) return;
   const passed = has(course.passed, lesson.dataset.lessonPage ?? '');
   lesson.querySelectorAll<HTMLElement>('[data-quiz-passed]').forEach((el) => { el.hidden = !passed; });
-  lesson.querySelector<HTMLElement>('[data-quiz-last]')!.hidden = !(passed && allPassed());
+  const last = lesson.querySelector<HTMLElement>('[data-quiz-last]'); // a bonus lesson has none
+  if (last) last.hidden = !(passed && allPassed());
 }
 
 function show(): void { showPlan(); showLesson(); }

@@ -21,17 +21,22 @@ export const CARDS = {
 } as const;
 export const CARD_IDS = Object.keys(CARDS) as [keyof typeof CARDS, ...(keyof typeof CARDS)[]];
 
-/** The three levels, in order. */
+/** The three levels, in order, and the bonus after them. */
 export const LEVELS = {
   '101': { name: 'Say it clearly', about: 'For anyone who uses a chat window.' },
   '202': { name: 'Work in rounds', about: 'For people who build something with AI.' },
   '303': { name: 'Run a crew of agents', about: 'For developers and teams who let agents work on their own.' },
+  // Deovandski, 2026-12-24: "bonus material on Claude". The certificate doesn't need it (isBonus), so nobody who has one loses it.
+  'bonus': { name: 'Claude projects', about: 'Extra, for people who use Claude. The certificate doesn\'t need it.' },
 } as const;
 
 export type Level = keyof typeof LEVELS;
 export const LEVEL_IDS = Object.keys(LEVELS) as [Level, ...Level[]];
 
 export type Lesson = CollectionEntry<'course'>;
+
+/** Bonus lessons have a quiz, but don't count for the progress bar or the certificate. */
+export const isBonus = (lesson: Lesson): boolean => lesson.data.level === 'bonus';
 
 /** Every lesson in reading order: inOrder(await getCollection('course')). */
 export const inOrder = (lessons: Lesson[]): Lesson[] =>

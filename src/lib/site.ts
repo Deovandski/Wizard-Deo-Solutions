@@ -38,6 +38,8 @@ export const COMPANY = {
   legalName: 'Wizard Deo Solutions, LLC',
   address: ['Wizard Deo Solutions PMB: 17646240', '3523 45th St. S', 'Suite 100', 'Fargo, ND 58104'],
   email: 'Deovandski@wizarddeosolutions.com',
+  /** The company's SIC code (US industry code): Computer Programming Services. For forms and records; no page shows it. */
+  sic: '7371',
   /** The F&O posts Deovandski wrote while he worked at Stoneridge Software. They are Stoneridge's: link, don't copy. */
   stoneridgeBlogs: 'https://stoneridgesoftware.com/author/deovandskis/',
   linkedin: 'https://www.linkedin.com/in/deovandski',

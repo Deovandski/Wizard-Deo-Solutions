@@ -3,9 +3,12 @@
 A LinkedIn data export goes in, and the home page gets two sections: **Recommendations** and **From LinkedIn**. Both open from
 the Recommendations chip on the home page's map. Nothing shows until Deo picks it. A section with nothing picked isn't on the page at all.
 
+**Only recommendations are shown.** Deo decided against posts (2026-12-22), because people can read them on his LinkedIn. The
+posts part still works and stays empty, so don't ask him for `Shares.csv` or the larger archive.
+
 ## Steps
-1. **Ask LinkedIn for the export.** Me › Settings & Privacy › Data privacy › Get a copy of your data, then the larger
-   data archive. It comes by email and can take up to two days. The link stops working after about three days.
+1. **Ask LinkedIn for the export.** Me › Settings & Privacy › Data privacy › Get a copy of your data. The Basic archive is
+   enough for recommendations. It comes by email, and the link stops working after about three days.
 2. **List what's in it.** Pass the zip, the unzipped folder, or only the two files (`Recommendations_Received.csv` and
    `Shares.csv`):
    ```sh
@@ -50,7 +53,7 @@ This repository is public.
 
 ## The two archives
 There is a **Basic** archive (`Basic_LinkedInDataExport_…zip`) and a larger one. The Basic one from 2026-12-22 had the
-recommendations but no `Shares.csv`, so posts need the larger one. Run the review step on each one as it comes.
+recommendations but no `Shares.csv`, so posts would need the larger one, which can take up to two days.
 
 ## What's still a guess
 LinkedIn doesn't publish the layout of these files. The recommendations file was checked against Deo's export from

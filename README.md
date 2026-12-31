@@ -4,7 +4,7 @@
 
 The website of [Wizard Deo Solutions](https://www.wizarddeosolutions.com/), Deovandski's software company: Dynamics 365 F&O, C#, React.js, PHP and solution architecture.
 
-It is being moved here from Squarespace. The **contact form** and **invoicing** stay on Squarespace, and this site links to the form and to the login.
+It moved here from Squarespace in December 2026. The **contact form**, **invoicing** and **client accounts** stay on Squarespace, and this site links to the form and to the login.
 
 ## How it is built
 
@@ -13,8 +13,8 @@ It is being moved here from Squarespace. The **contact form** and **invoicing** 
 - **Minigames** on the home page offers two games: **Bugs vs. Wizard** (`src/pages/bugs-vs-wizard.astro`), where you guard five servers lane by lane, and **Bug storm** (`src/pages/bug-storm.astro`), where bugs come from every side. They replaced Fix the slop, and its address leads to them.
 - The company's address, email, SIC code and links are in `COMPANY` in `src/lib/site.ts`.
 - [Tech Specs](src/pages/tech-specs.astro) (`/tech-specs/`) explains how the site works and why payments, client accounts and the contact form stay on Squarespace.
-- Blog posts are Markdown files in `src/content/blog/`.
-- The site is set up for 15 languages. Everything is translated except the blog posts, which are in English, and the recommendations, which stay as their authors wrote them ([CLAUDE.md](CLAUDE.md), "Translations").
+- Blog posts are Markdown files in `src/content/blog/`, and the lessons of the free prompt engineering course (`/prompt-course/`) are in `src/content/course/`.
+- The site is set up for 15 languages. Everything is translated, blog posts and the course included, except the recommendations, which stay as their authors wrote them. A new post is in English until its translations follow ([CLAUDE.md](CLAUDE.md), "Translations").
 - Every build also writes `llms.txt`, a Markdown copy of each page and `sitemap.xml`.
 - A shared link shows `public/link-preview-vibe-code-fixer.jpg`. To change it, edit `tools/link-preview.html` and run `npm run link-preview`.
 
@@ -27,6 +27,7 @@ It is being moved here from Squarespace. The **contact form** and **invoicing** 
 | `npm run build` | Astro builds `dist/`, then every language goes into `_site/` |
 | `npm run preview` | Serves `_site/` at the base path, the way GitHub Pages does |
 | `npm run i18n -- status` | How much of each language is translated (`todo`, `apply`, `prune`, `rehash` too) |
+| `npm test` | Tests the LinkedIn import on made-up data |
 | `npm run perf` | What each page costs a visitor, against `perf-budget.json` |
 | `npm run photos:strip-gps` | Takes the location out of every picture; run it before committing a photo (`-- --check` only looks) |
 

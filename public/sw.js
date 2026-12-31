@@ -24,7 +24,9 @@
 // v2: pages and unhashed files are fetched with no-cache; only hashed _astro/ files are saved first.
 // (Saving each shared file once, #23, changed no rule, so it stays v2.)
 // v3: a translated page that was never saved opens its English copy (#46).
-const VERSION = 'v3';
+// v4: when an address has moved, the browser follows the move by itself. A page that a worker fetched through a
+//     redirect is refused, so whoever had been here before got an error at /blog (GitHub Pages sends it to /blog/).
+const VERSION = 'v4';
 const SCOPE = new URL(self.registration.scope);
 const PREFIX = `site${SCOPE.pathname}`;         // "site/Wizard-Deo-Solutions/": one name per site on a shared origin
 const CACHE = `${PREFIX}${VERSION}`;
@@ -104,7 +106,8 @@ self.addEventListener('message', (event) => {
  *  so it is fetched again by its address. */
 async function networkFirst(request, key) {
   const cache = await caches.open(CACHE);
-  const network = fetch(request.url, { cache: 'no-cache', credentials: 'same-origin' }).then((res) => {
+  const redirect = request.mode === 'navigate' ? 'manual' : 'follow'; // a page that moved: the browser goes there itself
+  const network = fetch(request.url, { cache: 'no-cache', credentials: 'same-origin', redirect }).then((res) => {
     if (res.ok) cache.put(key, res.clone());
     return res;
   });

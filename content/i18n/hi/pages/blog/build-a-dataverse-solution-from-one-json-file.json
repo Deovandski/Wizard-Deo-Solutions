@@ -1,11 +1,31 @@
 {
+ "0437ebf63a8f": {
+  "en": "After the paste",
+  "t": "पेस्ट करने के बाद"
+ },
+ "0c40681dc4ca": {
+  "en": "<strong>A lookup written by its logical name.</strong> <code>contoso_customer</code> gives “Name isn’t valid”. Use the display name, <code>'Customer'</code>. Logical names are fine for ordinary columns, such as <code>contoso_status</code>.",
+  "t": "<strong>लॉजिकल नाम से लिखा गया लुकअप कॉलम।</strong> <code>contoso_customer</code> पर “Name isn’t valid” (नाम मान्य नहीं है) आता है। डिस्प्ले नाम <code>'Customer'</code> इस्तेमाल करें। <code>contoso_status</code> जैसे सादे कॉलम के लिए लॉजिकल नाम ठीक हैं।"
+ },
  "0ed0e718128e": {
   "en": "If you would like help designing or cleaning up a Dataverse solution, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help.",
   "t": "अगर आप Dataverse सॉल्यूशन को डिज़ाइन करने या उसकी सफ़ाई में मदद चाहते हैं, तो <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> मदद कर सकता है।"
  },
+ "13e60932969d": {
+  "en": "<strong>A formula with a colon and a space on one line.</strong> <code>OnSelect: =UpdateContext({locX: 1})</code> is not valid YAML. Write <code>OnSelect: |-</code> and put the formula on the next line.",
+  "t": "<strong>एक ही पंक्ति में कोलन और स्पेस वाला फ़ॉर्मूला।</strong> <code>OnSelect: =UpdateContext({locX: 1})</code> मान्य YAML नहीं है। <code>OnSelect: |-</code> लिखें और फ़ॉर्मूला अगली पंक्ति में रखें।"
+ },
  "1e4301a62743": {
   "en": "What Microsoft gives you",
   "t": "Microsoft आपको क्या देता है"
+ },
+ "1ecdc970f9a7": {
+  "en": "The script needs two Python packages. Microsoft publishes the schema for these files, so download that as well:",
+  "t": "स्क्रिप्ट को Python के दो पैकेज चाहिए। Microsoft इन फ़ाइलों का स्कीमा प्रकाशित करता है, इसलिए उसे भी डाउनलोड कर लें:"
+ },
+ "1ef4b7dfca17": {
+  "en": "These came up when generated screens were pasted into a real app. The script now catches all three:",
+  "t": "ये तब सामने आईं जब जनरेट की हुई स्क्रीन एक असली ऐप में पेस्ट की गईं। स्क्रिप्ट अब तीनों को पकड़ लेती है:"
  },
  "2148fdb74cba": {
   "en": "<strong>Change it and build again.</strong> Component IDs come from the names, so a new build is made to update the same tables instead of adding copies. Raise the version number each time.",
@@ -19,13 +39,29 @@
   "en": "Describe your tables, views and roles once, and let a script write the solution for you.",
   "t": "अपने टेबल, व्यू और रोल एक बार बताएँ, और सॉल्यूशन लिखने का काम स्क्रिप्ट पर छोड़ दें।"
  },
+ "29021c115b61": {
+  "en": "Two limits to know. Paste the code into Studio and don’t edit the YAML inside a saved app, because Microsoft treats <a href=\"https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/power-apps-yaml\">those files as read-only</a> and ignores changes to them. And the script has only been run on Linux so far. The example above was checked with the script and not pasted into an app.",
+  "t": "दो सीमाएँ जानने लायक़ हैं। कोड को Studio में पेस्ट करें और सहेजे हुए ऐप के अंदर का YAML न बदलें, क्योंकि Microsoft <a href=\"https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/power-apps-yaml\">उन फ़ाइलों को केवल पढ़ने के लिए</a> मानता है और उनमें किए गए बदलावों को अनदेखा करता है। और अब तक स्क्रिप्ट सिर्फ़ Linux पर चली है। ऊपर का उदाहरण स्क्रिप्ट से जाँचा गया है, किसी ऐप में पेस्ट नहीं किया गया।"
+ },
  "2e2861930e0b": {
   "en": "This article shows how to describe a small Dataverse solution in one JSON file, check it before anything is created, and turn it into a zip file you can import.",
   "t": "यह लेख दिखाता है कि एक JSON फ़ाइल में छोटा Dataverse सॉल्यूशन कैसे बताएँ, कुछ भी बनने से पहले उसे कैसे जाँचें, और उसे ऐसी zip फ़ाइल में कैसे बदलें जिसे आप इंपोर्ट कर सकें।"
  },
+ "302a0a03b87a": {
+  "en": "It finds all three:",
+  "t": "यह तीनों को पकड़ लेती है:"
+ },
+ "319a69f6538a": {
+  "en": "The last line of the output is now <code>PROBLEMS: none</code>, and the screen is ready to paste.",
+  "t": "आउटपुट की आख़िरी पंक्ति अब <code>PROBLEMS: none</code> है, और स्क्रीन पेस्ट करने के लिए तैयार है।"
+ },
  "3676ddaf2132": {
   "en": "Run the same command without <code>--dry-run</code>:",
   "t": "वही कमांड <code>--dry-run</code> के बिना चलाएँ:"
+ },
+ "38eafd61d41d": {
+  "en": "<strong>A lookup compared with a record.</strong> <code>'Customer' = locCustomer</code> gives “Incompatible types for comparison”. Compare the IDs, as in Step 3.",
+  "t": "<strong>रिकॉर्ड से तुलना किया गया लुकअप कॉलम।</strong> <code>'Customer' = locCustomer</code> पर “Incompatible types for comparison” (तुलना के लिए असंगत टाइप) आता है। ID की तुलना करें, जैसे चरण 3 में।"
  },
  "3a1c7048d4a1": {
   "en": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/New-DataverseSolution\">New-DataverseSolution</a> is an open source Python script from my collection. It reads a JSON file and writes an unmanaged solution zip. It needs Python 3.9 or later and nothing else.",
@@ -39,6 +75,10 @@
   "en": "In the maker portal, go to <strong>Solutions</strong> and select <strong>Import solution</strong>.",
   "t": "मेकर पोर्टल में <strong>Solutions</strong> पर जाएँ और <strong>Import solution</strong> चुनें।"
  },
+ "5522467dd611": {
+  "en": "The maker portal is still the best place for small changes, and the Web API is the supported route for code. A JSON file fits in between. It gives you something to review, repeat and hand to a colleague while the design is still cheap to change. It can also check the canvas screens you build on top of it.",
+  "t": "छोटे बदलावों के लिए मेकर पोर्टल अब भी सबसे अच्छी जगह है, और कोड के लिए Web API समर्थित रास्ता है। JSON फ़ाइल इन दोनों के बीच बैठती है। यह आपको ऐसी चीज़ देती है जिसे आप तब तक परख सकते हैं, दोहरा सकते हैं और किसी सहकर्मी को सौंप सकते हैं, जब तक डिज़ाइन बदलना सस्ता है। यह उस पर बनाई गई कैनवास स्क्रीन भी जाँच सकती है।"
+ },
  "5f598423d96b": {
   "en": "Microsoft also documents creating tables from code with the <a href=\"https://learn.microsoft.com/en-us/powerapps/developer/data-platform/webapi/create-update-entity-definitions-using-web-api\">Dataverse Web API</a>. It is the supported way to do this in code, and a good fit when you already have an app registration and are comfortable writing the calls.",
   "t": "Microsoft ने <a href=\"https://learn.microsoft.com/en-us/powerapps/developer/data-platform/webapi/create-update-entity-definitions-using-web-api\">Dataverse Web API</a> से कोड के ज़रिए टेबल बनाने का दस्तावेज़ भी दिया है। कोड में यह करने का यही समर्थित तरीका है, और तब अच्छा बैठता है जब आपके पास पहले से ऐप रजिस्ट्रेशन हो और आप कॉल लिखने में सहज हों।"
@@ -46,6 +86,10 @@
  "699b4d0e29d3": {
   "en": "Open the table, the view and the role, and check each one. The output in this article comes from the script, so this is where you confirm the result in Dataverse.",
   "t": "टेबल, व्यू और रोल खोलें, और हर एक को जाँचें। इस लेख का आउटपुट स्क्रिप्ट से आया है, इसलिए नतीजे की पुष्टि आप Dataverse में यहीं करते हैं।"
+ },
+ "6ba41537f7bf": {
+  "en": "Step 1: Write the screen",
+  "t": "चरण 1: स्क्रीन लिखें"
  },
  "6d628b056f52": {
   "en": "Describe a small Dataverse solution in one JSON file, check it before anything is created, and turn it into a zip file you can import into a development environment.",
@@ -63,9 +107,25 @@
   "en": "Step 3: Build the zip",
   "t": "चरण 3: zip बनाएँ"
  },
+ "76466f7e071b": {
+  "en": "If the solution gets a canvas app: check its screens against the same file",
+  "t": "अगर सल्यूशन को कैनवास ऐप मिले: उसकी स्क्रीन को उसी फ़ाइल से जाँचें"
+ },
+ "7d3a7608a9b0": {
+  "en": "Save this as <code>scrProjects.pa.yaml</code>. It lists the projects of one customer and has a button that closes the selected one. It has three mistakes in it:",
+  "t": "इसे <code>scrProjects.pa.yaml</code> के नाम से सहेजें। इसमें एक क्लाइंट के प्रोजेक्ट की सूची है और एक बटन है जो चुने हुए प्रोजेक्ट को बंद करता है। इसमें तीन ग़लतियाँ हैं:"
+ },
  "7eb4b670a671": {
   "en": "Once it looks right, export the solution from the development environment. That export is what belongs in source control, and what you promote to test and production.",
   "t": "जब सब सही दिखे, तो डेवलपमेंट एनवायरनमेंट से सॉल्यूशन एक्सपोर्ट करें। सोर्स कंट्रोल में वही एक्सपोर्ट होना चाहिए, और टेस्ट और प्रोडक्शन तक आप उसी को पहुँचाते हैं।"
+ },
+ "86aa3bebc4e1": {
+  "en": "Studio still has the last word, because the script doesn’t know the type of every formula. Run the App checker and save the app. Then choose <strong>File &gt; Save as &gt; This computer</strong> and give the file to the same script:",
+  "t": "आख़िरी फ़ैसला अब भी Studio का है, क्योंकि स्क्रिप्ट हर फ़ॉर्मूले का टाइप नहीं जानती। ऐप चेकर चलाएँ और ऐप सहेजें। फिर <strong>File &gt; Save as &gt; This computer</strong> (फ़ाइल, इस रूप में सहेजें, यह कंप्यूटर) चुनें और वह फ़ाइल उसी स्क्रिप्ट को दें:"
+ },
+ "8e1d3ac2b0c7": {
+  "en": "It lists every App checker error stored in the app at once, by control and property, so you don’t have to open them one by one.",
+  "t": "यह ऐप में दर्ज ऐप चेकर की सभी त्रुटियाँ एक साथ, कंट्रोल और प्रॉपर्टी के हिसाब से दिखाती है, इसलिए आपको उन्हें एक-एक करके नहीं खोलना पड़ता।"
  },
  "8eb5f21e8a64": {
   "en": "Step 1: Describe the solution",
@@ -74,6 +134,10 @@
  "921635685b34": {
   "en": "Step 2: Check it before you build it",
   "t": "चरण 2: बनाने से पहले जाँचें"
+ },
+ "97579da8f51d": {
+  "en": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Test-PowerAppsYaml\">Test-PowerAppsYaml</a> is a second script from the same collection. It reads the screens and your <code>solution.json</code>, and lists the mistakes before you paste. It writes nothing and never connects to Power Apps.",
+  "t": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Test-PowerAppsYaml\">Test-PowerAppsYaml</a> उसी संग्रह की दूसरी स्क्रिप्ट है। यह स्क्रीन और आपकी <code>solution.json</code> पढ़ती है, और आपके पेस्ट करने से पहले ग़लतियों की सूची देती है। यह कुछ नहीं लिखती और Power Apps से कभी नहीं जुड़ती।"
  },
  "9a0b6bde045a": {
   "en": "<strong>Know the limits.</strong> Many-to-many relationships, alternate keys, charts, dashboards and business rules are not covered. Removing a column from the JSON does not delete it from Dataverse.",
@@ -91,6 +155,10 @@
   "en": "The maker portal is still the best place for small changes, and the Web API is the supported route for code. A JSON file fits in between. It gives you something to review, repeat and hand to a colleague while the design is still cheap to change.",
   "t": "छोटे बदलावों के लिए मेकर पोर्टल अब भी सबसे अच्छी जगह है, और कोड के लिए Web API समर्थित रास्ता है। JSON फ़ाइल इन दोनों के बीच बैठती है। वह आपको ऐसी चीज़ देती है जिसकी समीक्षा हो सके, जिसे दोहराया जा सके और किसी सहकर्मी को सौंपा जा सके, जब तक डिज़ाइन बदलना सस्ता है।"
  },
+ "b41f9f089dc2": {
+  "en": "What Studio refuses even when the schema accepts it",
+  "t": "वे चीज़ें जिन्हें स्कीमा मान ले तब भी Studio ठुकरा देता है"
+ },
  "b4c8e1858ecc": {
   "en": "Select <strong>Publish all customizations</strong>.",
   "t": "<strong>Publish all customizations</strong> चुनें।"
@@ -107,6 +175,14 @@
   "en": "Pick the zip file and finish the import.",
   "t": "zip फ़ाइल चुनें और इंपोर्ट पूरा करें।"
  },
+ "c962ceb6f529": {
+  "en": "These are the two corrected lines:",
+  "t": "ये रहीं सुधारी हुई दो पंक्तियाँ:"
+ },
+ "cc940a157df5": {
+  "en": "The file follows Microsoft’s schema, so the schema alone reports nothing here. The first mistake needs the solution file, because only that says <code>Customer</code> is a lookup. The last one does too, because only that lists the options of <code>Project Status</code>.",
+  "t": "फ़ाइल Microsoft के स्कीमा के मुताबिक़ है, इसलिए अकेला स्कीमा यहाँ कुछ नहीं बताता। पहली ग़लती के लिए सल्यूशन फ़ाइल चाहिए, क्योंकि सिर्फ़ वही बताती है कि <code>Customer</code> एक लुकअप कॉलम है। आख़िरी के लिए भी, क्योंकि सिर्फ़ उसी में <code>Project Status</code> के विकल्पों की सूची है।"
+ },
  "d1d4ec9a42e7": {
   "en": "Mistakes stop here instead of halfway through an import. If you forget the prefix on a column, you get this:",
   "t": "गलतियाँ इंपोर्ट के बीच में नहीं, यहीं रुक जाती हैं। अगर आप किसी कॉलम पर प्रीफ़िक्स भूल जाएँ, तो यह मिलता है:"
@@ -114,6 +190,10 @@
  "d2b40259bf7e": {
   "en": "None of these gives you a short file that a colleague can read in two minutes and say “that column should be required” before anything exists. For prototypes, demos and first versions, that review is where most of the time is saved.",
   "t": "इनमें से कोई भी आपको ऐसी छोटी फ़ाइल नहीं देता जिसे कोई सहकर्मी दो मिनट में पढ़ ले और कुछ भी बनने से पहले कह दे कि “वह कॉलम अनिवार्य होना चाहिए”। प्रोटोटाइप, डेमो और पहले वर्शन में सबसे ज़्यादा समय इसी समीक्षा से बचता है।"
+ },
+ "e077ac8d93bd": {
+  "en": "Step 2: Check it against the solution",
+  "t": "चरण 2: इसे सल्यूशन से मिलाकर जाँचें"
  },
  "e222b65dc036": {
   "en": "<strong>Read this before you use it.</strong> The script writes the solution’s <code>customizations.xml</code> file for you. Microsoft <a href=\"https://learn.microsoft.com/en-us/power-platform/alm/when-edit-customization-file\">does not support</a> defining tables, columns, choices or security roles by editing that file. Treat the zip as a fast way to get a first version into a development environment. Check it there, then export the solution from Dataverse and move that export forward. Never import the generated zip into production.",
@@ -134,6 +214,14 @@
  "e80bd5e9829d": {
   "en": "<strong>Add more to the file.</strong> The script also handles forms, environment variables, a model-driven app, plug-in assemblies, custom APIs and cloud flows.",
   "t": "<strong>फ़ाइल में और चीज़ें जोड़ें।</strong> स्क्रिप्ट फ़ॉर्म, एनवायरनमेंट वेरिएबल, मॉडल-ड्रिवन ऐप, प्लग-इन असेंबली, कस्टम API और क्लाउड फ़्लो भी सँभालती है।"
+ },
+ "f2d772f2a365": {
+  "en": "A canvas app often comes next. Power Apps Studio lets you copy its controls as YAML and <a href=\"https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/code-view\">paste that code back in</a>, so a screen can start as text too, written by a person, a script or an AI. The trouble is that a wrong name shows up only after the paste, in the App checker.",
+  "t": "अगला क़दम अक्सर कैनवास ऐप होता है। Power Apps Studio आपको उसके कंट्रोल YAML के रूप में कॉपी करने और <a href=\"https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/code-view\">वह कोड वापस पेस्ट करने</a> देता है, इसलिए स्क्रीन भी टेक्स्ट के रूप में शुरू हो सकती है, जिसे किसी व्यक्ति, स्क्रिप्ट या AI ने लिखा हो। दिक़्क़त यह है कि ग़लत नाम पेस्ट करने के बाद ही, ऐप चेकर में दिखता है।"
+ },
+ "fb15ef7dd4c0": {
+  "en": "Step 3: Fix it and run it again",
+  "t": "चरण 3: सुधारें और फिर से चलाएँ"
  },
  "fd620f007182": {
   "en": "Where they fall short",

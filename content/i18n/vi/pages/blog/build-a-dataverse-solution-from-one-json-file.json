@@ -1,11 +1,31 @@
 {
+ "0437ebf63a8f": {
+  "en": "After the paste",
+  "t": "Sau khi dán"
+ },
+ "0c40681dc4ca": {
+  "en": "<strong>A lookup written by its logical name.</strong> <code>contoso_customer</code> gives “Name isn’t valid”. Use the display name, <code>'Customer'</code>. Logical names are fine for ordinary columns, such as <code>contoso_status</code>.",
+  "t": "<strong>Cột tra cứu viết bằng tên logic.</strong> <code>contoso_customer</code> báo “Name isn’t valid” (tên không hợp lệ). Hãy dùng tên hiển thị, <code>'Customer'</code>. Tên logic vẫn ổn với các cột bình thường, như <code>contoso_status</code>."
+ },
  "0ed0e718128e": {
   "en": "If you would like help designing or cleaning up a Dataverse solution, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help.",
   "t": "Nếu bạn muốn được giúp thiết kế hoặc dọn dẹp một giải pháp Dataverse, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> có thể giúp."
  },
+ "13e60932969d": {
+  "en": "<strong>A formula with a colon and a space on one line.</strong> <code>OnSelect: =UpdateContext({locX: 1})</code> is not valid YAML. Write <code>OnSelect: |-</code> and put the formula on the next line.",
+  "t": "<strong>Công thức có dấu hai chấm và dấu cách trên một dòng.</strong> <code>OnSelect: =UpdateContext({locX: 1})</code> không phải YAML hợp lệ. Hãy viết <code>OnSelect: |-</code> và đặt công thức ở dòng tiếp theo."
+ },
  "1e4301a62743": {
   "en": "What Microsoft gives you",
   "t": "Những gì Microsoft cung cấp"
+ },
+ "1ecdc970f9a7": {
+  "en": "The script needs two Python packages. Microsoft publishes the schema for these files, so download that as well:",
+  "t": "Tập lệnh cần hai gói Python. Microsoft công bố lược đồ của những tệp này, nên hãy tải cả nó về:"
+ },
+ "1ef4b7dfca17": {
+  "en": "These came up when generated screens were pasted into a real app. The script now catches all three:",
+  "t": "Những lỗi này xuất hiện khi các màn hình được tạo tự động được dán vào một ứng dụng thật. Giờ tập lệnh bắt được cả ba:"
  },
  "2148fdb74cba": {
   "en": "<strong>Change it and build again.</strong> Component IDs come from the names, so a new build is made to update the same tables instead of adding copies. Raise the version number each time.",
@@ -19,13 +39,29 @@
   "en": "Describe your tables, views and roles once, and let a script write the solution for you.",
   "t": "Mô tả bảng, dạng xem và vai trò một lần, rồi để script viết giải pháp cho bạn."
  },
+ "29021c115b61": {
+  "en": "Two limits to know. Paste the code into Studio and don’t edit the YAML inside a saved app, because Microsoft treats <a href=\"https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/power-apps-yaml\">those files as read-only</a> and ignores changes to them. And the script has only been run on Linux so far. The example above was checked with the script and not pasted into an app.",
+  "t": "Có hai giới hạn cần biết. Hãy dán mã vào Studio và đừng sửa YAML bên trong một ứng dụng đã lưu, vì Microsoft coi <a href=\"https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/power-apps-yaml\">các tệp đó là chỉ đọc</a> và bỏ qua mọi thay đổi trong đó. Và đến nay tập lệnh mới chỉ chạy trên Linux. Ví dụ ở trên được kiểm tra bằng tập lệnh, chứ không được dán vào ứng dụng."
+ },
  "2e2861930e0b": {
   "en": "This article shows how to describe a small Dataverse solution in one JSON file, check it before anything is created, and turn it into a zip file you can import.",
   "t": "Bài viết này hướng dẫn cách mô tả một giải pháp Dataverse nhỏ trong một tệp JSON, kiểm tra nó trước khi tạo ra bất cứ thứ gì, và biến nó thành tệp zip mà bạn có thể nhập."
  },
+ "302a0a03b87a": {
+  "en": "It finds all three:",
+  "t": "Nó tìm ra cả ba:"
+ },
+ "319a69f6538a": {
+  "en": "The last line of the output is now <code>PROBLEMS: none</code>, and the screen is ready to paste.",
+  "t": "Dòng cuối của kết quả giờ là <code>PROBLEMS: none</code>, và màn hình đã sẵn sàng để dán."
+ },
  "3676ddaf2132": {
   "en": "Run the same command without <code>--dry-run</code>:",
   "t": "Chạy cùng lệnh đó nhưng không có <code>--dry-run</code>:"
+ },
+ "38eafd61d41d": {
+  "en": "<strong>A lookup compared with a record.</strong> <code>'Customer' = locCustomer</code> gives “Incompatible types for comparison”. Compare the IDs, as in Step 3.",
+  "t": "<strong>Cột tra cứu so sánh với một bản ghi.</strong> <code>'Customer' = locCustomer</code> báo “Incompatible types for comparison” (kiểu không tương thích để so sánh). Hãy so sánh ID, như ở Bước 3."
  },
  "3a1c7048d4a1": {
   "en": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/New-DataverseSolution\">New-DataverseSolution</a> is an open source Python script from my collection. It reads a JSON file and writes an unmanaged solution zip. It needs Python 3.9 or later and nothing else.",
@@ -39,6 +75,10 @@
   "en": "In the maker portal, go to <strong>Solutions</strong> and select <strong>Import solution</strong>.",
   "t": "Trong maker portal, vào <strong>Solutions</strong> và chọn <strong>Import solution</strong>."
  },
+ "5522467dd611": {
+  "en": "The maker portal is still the best place for small changes, and the Web API is the supported route for code. A JSON file fits in between. It gives you something to review, repeat and hand to a colleague while the design is still cheap to change. It can also check the canvas screens you build on top of it.",
+  "t": "Maker portal vẫn là nơi tốt nhất cho những thay đổi nhỏ, và Web API là con đường được hỗ trợ cho mã. Tệp JSON nằm ở giữa. Nó cho bạn một thứ để duyệt, lặp lại và đưa cho đồng nghiệp trong khi thiết kế vẫn còn rẻ để thay đổi. Nó còn kiểm tra được các màn hình canvas mà bạn dựng trên đó."
+ },
  "5f598423d96b": {
   "en": "Microsoft also documents creating tables from code with the <a href=\"https://learn.microsoft.com/en-us/powerapps/developer/data-platform/webapi/create-update-entity-definitions-using-web-api\">Dataverse Web API</a>. It is the supported way to do this in code, and a good fit when you already have an app registration and are comfortable writing the calls.",
   "t": "Microsoft cũng có tài liệu về cách tạo bảng từ mã bằng <a href=\"https://learn.microsoft.com/en-us/powerapps/developer/data-platform/webapi/create-update-entity-definitions-using-web-api\">Dataverse Web API</a>. Đó là cách được hỗ trợ để làm việc này bằng mã, và rất hợp khi bạn đã có một app registration và quen viết các lời gọi API."
@@ -46,6 +86,10 @@
  "699b4d0e29d3": {
   "en": "Open the table, the view and the role, and check each one. The output in this article comes from the script, so this is where you confirm the result in Dataverse.",
   "t": "Mở bảng, dạng xem và vai trò, rồi kiểm tra từng cái. Kết quả trong bài này đến từ script, nên đây là nơi bạn xác nhận kết quả trong Dataverse."
+ },
+ "6ba41537f7bf": {
+  "en": "Step 1: Write the screen",
+  "t": "Bước 1: Viết màn hình"
  },
  "6d628b056f52": {
   "en": "Describe a small Dataverse solution in one JSON file, check it before anything is created, and turn it into a zip file you can import into a development environment.",
@@ -63,9 +107,25 @@
   "en": "Step 3: Build the zip",
   "t": "Bước 3: Tạo tệp zip"
  },
+ "76466f7e071b": {
+  "en": "If the solution gets a canvas app: check its screens against the same file",
+  "t": "Nếu giải pháp có thêm một ứng dụng canvas: kiểm tra màn hình của nó với cùng tệp đó"
+ },
+ "7d3a7608a9b0": {
+  "en": "Save this as <code>scrProjects.pa.yaml</code>. It lists the projects of one customer and has a button that closes the selected one. It has three mistakes in it:",
+  "t": "Lưu nội dung này thành <code>scrProjects.pa.yaml</code>. Nó liệt kê các dự án của một khách hàng và có một nút để đóng dự án đang chọn. Trong đó có ba lỗi:"
+ },
  "7eb4b670a671": {
   "en": "Once it looks right, export the solution from the development environment. That export is what belongs in source control, and what you promote to test and production.",
   "t": "Khi mọi thứ đã ổn, hãy xuất giải pháp từ môi trường phát triển. Bản xuất đó mới là thứ thuộc về hệ thống quản lý mã nguồn, và là thứ bạn đưa lên môi trường test và production."
+ },
+ "86aa3bebc4e1": {
+  "en": "Studio still has the last word, because the script doesn’t know the type of every formula. Run the App checker and save the app. Then choose <strong>File &gt; Save as &gt; This computer</strong> and give the file to the same script:",
+  "t": "Studio vẫn là bên quyết định cuối cùng, vì tập lệnh không biết kiểu của mọi công thức. Chạy Trình kiểm tra ứng dụng và lưu ứng dụng. Sau đó chọn <strong>Tệp &gt; Lưu dưới dạng &gt; Máy tính này</strong> và đưa tệp cho cùng tập lệnh đó:"
+ },
+ "8e1d3ac2b0c7": {
+  "en": "It lists every App checker error stored in the app at once, by control and property, so you don’t have to open them one by one.",
+  "t": "Nó liệt kê một lượt mọi lỗi của Trình kiểm tra được lưu trong ứng dụng, theo điều khiển và thuộc tính, nên bạn không phải mở từng lỗi một."
  },
  "8eb5f21e8a64": {
   "en": "Step 1: Describe the solution",
@@ -74,6 +134,10 @@
  "921635685b34": {
   "en": "Step 2: Check it before you build it",
   "t": "Bước 2: Kiểm tra trước khi tạo"
+ },
+ "97579da8f51d": {
+  "en": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Test-PowerAppsYaml\">Test-PowerAppsYaml</a> is a second script from the same collection. It reads the screens and your <code>solution.json</code>, and lists the mistakes before you paste. It writes nothing and never connects to Power Apps.",
+  "t": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Test-PowerAppsYaml\">Test-PowerAppsYaml</a> là tập lệnh thứ hai trong cùng bộ sưu tập. Nó đọc các màn hình và <code>solution.json</code> của bạn, rồi liệt kê lỗi trước khi bạn dán. Nó không ghi gì và không bao giờ kết nối tới Power Apps."
  },
  "9a0b6bde045a": {
   "en": "<strong>Know the limits.</strong> Many-to-many relationships, alternate keys, charts, dashboards and business rules are not covered. Removing a column from the JSON does not delete it from Dataverse.",
@@ -91,6 +155,10 @@
   "en": "The maker portal is still the best place for small changes, and the Web API is the supported route for code. A JSON file fits in between. It gives you something to review, repeat and hand to a colleague while the design is still cheap to change.",
   "t": "Maker portal vẫn là nơi tốt nhất cho những thay đổi nhỏ, và Web API là con đường được hỗ trợ cho mã. Tệp JSON nằm ở giữa. Nó cho bạn một thứ để duyệt, lặp lại và đưa cho đồng nghiệp trong khi thiết kế vẫn còn rẻ để thay đổi."
  },
+ "b41f9f089dc2": {
+  "en": "What Studio refuses even when the schema accepts it",
+  "t": "Những gì Studio từ chối dù lược đồ chấp nhận"
+ },
  "b4c8e1858ecc": {
   "en": "Select <strong>Publish all customizations</strong>.",
   "t": "Chọn <strong>Publish all customizations</strong>."
@@ -107,6 +175,14 @@
   "en": "Pick the zip file and finish the import.",
   "t": "Chọn tệp zip và hoàn tất việc nhập."
  },
+ "c962ceb6f529": {
+  "en": "These are the two corrected lines:",
+  "t": "Đây là hai dòng đã sửa:"
+ },
+ "cc940a157df5": {
+  "en": "The file follows Microsoft’s schema, so the schema alone reports nothing here. The first mistake needs the solution file, because only that says <code>Customer</code> is a lookup. The last one does too, because only that lists the options of <code>Project Status</code>.",
+  "t": "Tệp này theo đúng lược đồ của Microsoft, nên chỉ riêng lược đồ thì không báo gì ở đây. Lỗi đầu tiên cần đến tệp giải pháp, vì chỉ ở đó mới ghi <code>Customer</code> là một cột tra cứu. Lỗi cuối cũng vậy, vì chỉ ở đó mới có danh sách lựa chọn của <code>Project Status</code>."
+ },
  "d1d4ec9a42e7": {
   "en": "Mistakes stop here instead of halfway through an import. If you forget the prefix on a column, you get this:",
   "t": "Lỗi dừng lại ở đây thay vì giữa chừng khi nhập. Nếu bạn quên tiền tố ở một cột, bạn sẽ thấy thế này:"
@@ -114,6 +190,10 @@
  "d2b40259bf7e": {
   "en": "None of these gives you a short file that a colleague can read in two minutes and say “that column should be required” before anything exists. For prototypes, demos and first versions, that review is where most of the time is saved.",
   "t": "Không cách nào ở trên cho bạn một tệp ngắn mà đồng nghiệp có thể đọc trong hai phút và nói “cột đó nên là bắt buộc” trước khi có bất cứ thứ gì tồn tại. Với bản mẫu, bản demo và phiên bản đầu tiên, bước duyệt đó là nơi tiết kiệm được nhiều thời gian nhất."
+ },
+ "e077ac8d93bd": {
+  "en": "Step 2: Check it against the solution",
+  "t": "Bước 2: Đối chiếu với giải pháp"
  },
  "e222b65dc036": {
   "en": "<strong>Read this before you use it.</strong> The script writes the solution’s <code>customizations.xml</code> file for you. Microsoft <a href=\"https://learn.microsoft.com/en-us/power-platform/alm/when-edit-customization-file\">does not support</a> defining tables, columns, choices or security roles by editing that file. Treat the zip as a fast way to get a first version into a development environment. Check it there, then export the solution from Dataverse and move that export forward. Never import the generated zip into production.",
@@ -134,6 +214,14 @@
  "e80bd5e9829d": {
   "en": "<strong>Add more to the file.</strong> The script also handles forms, environment variables, a model-driven app, plug-in assemblies, custom APIs and cloud flows.",
   "t": "<strong>Thêm nhiều thứ hơn vào tệp.</strong> Script cũng xử lý được biểu mẫu, biến môi trường, ứng dụng model-driven, plug-in assembly, custom API và cloud flow."
+ },
+ "f2d772f2a365": {
+  "en": "A canvas app often comes next. Power Apps Studio lets you copy its controls as YAML and <a href=\"https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/code-view\">paste that code back in</a>, so a screen can start as text too, written by a person, a script or an AI. The trouble is that a wrong name shows up only after the paste, in the App checker.",
+  "t": "Bước tiếp theo thường là một ứng dụng canvas. Power Apps Studio cho phép bạn sao chép các điều khiển dưới dạng YAML và <a href=\"https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/code-view\">dán mã đó trở lại</a>, nên một màn hình cũng có thể bắt đầu từ văn bản, do người, tập lệnh hay AI viết. Cái phiền là một tên sai chỉ lộ ra sau khi dán, trong Trình kiểm tra ứng dụng."
+ },
+ "fb15ef7dd4c0": {
+  "en": "Step 3: Fix it and run it again",
+  "t": "Bước 3: Sửa rồi chạy lại"
  },
  "fd620f007182": {
   "en": "Where they fall short",

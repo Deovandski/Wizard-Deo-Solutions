@@ -1,11 +1,31 @@
 {
+ "0437ebf63a8f": {
+  "en": "After the paste",
+  "t": "붙여 넣은 다음"
+ },
+ "0c40681dc4ca": {
+  "en": "<strong>A lookup written by its logical name.</strong> <code>contoso_customer</code> gives “Name isn’t valid”. Use the display name, <code>'Customer'</code>. Logical names are fine for ordinary columns, such as <code>contoso_status</code>.",
+  "t": "<strong>논리 이름으로 쓴 조회 열.</strong> <code>contoso_customer</code>는 “Name isn’t valid”(이름이 유효하지 않음) 오류를 냅니다. 표시 이름인 <code>'Customer'</code>를 쓰세요. <code>contoso_status</code> 같은 일반 열에는 논리 이름을 써도 됩니다."
+ },
  "0ed0e718128e": {
   "en": "If you would like help designing or cleaning up a Dataverse solution, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help.",
   "t": "Dataverse 솔루션을 설계하거나 정리하는 데 도움이 필요하다면 <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a>가 도와드릴 수 있습니다."
  },
+ "13e60932969d": {
+  "en": "<strong>A formula with a colon and a space on one line.</strong> <code>OnSelect: =UpdateContext({locX: 1})</code> is not valid YAML. Write <code>OnSelect: |-</code> and put the formula on the next line.",
+  "t": "<strong>한 줄 안에 콜론과 공백이 있는 수식.</strong> <code>OnSelect: =UpdateContext({locX: 1})</code>은 올바른 YAML이 아닙니다. <code>OnSelect: |-</code>라고 쓰고 수식은 다음 줄에 두세요."
+ },
  "1e4301a62743": {
   "en": "What Microsoft gives you",
   "t": "Microsoft가 제공하는 것"
+ },
+ "1ecdc970f9a7": {
+  "en": "The script needs two Python packages. Microsoft publishes the schema for these files, so download that as well:",
+  "t": "스크립트에는 Python 패키지 두 개가 필요합니다. Microsoft가 이 파일들의 스키마를 공개하므로 그것도 내려받으세요."
+ },
+ "1ef4b7dfca17": {
+  "en": "These came up when generated screens were pasted into a real app. The script now catches all three:",
+  "t": "이것들은 생성한 화면을 실제 앱에 붙여 넣을 때 나왔습니다. 이제 스크립트가 셋 다 잡아냅니다."
  },
  "2148fdb74cba": {
   "en": "<strong>Change it and build again.</strong> Component IDs come from the names, so a new build is made to update the same tables instead of adding copies. Raise the version number each time.",
@@ -19,13 +39,29 @@
   "en": "Describe your tables, views and roles once, and let a script write the solution for you.",
   "t": "테이블, 뷰, 역할을 한 번만 기술하고, 솔루션은 스크립트가 쓰게 하세요."
  },
+ "29021c115b61": {
+  "en": "Two limits to know. Paste the code into Studio and don’t edit the YAML inside a saved app, because Microsoft treats <a href=\"https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/power-apps-yaml\">those files as read-only</a> and ignores changes to them. And the script has only been run on Linux so far. The example above was checked with the script and not pasted into an app.",
+  "t": "알아 둘 한계가 두 가지 있습니다. 코드는 Studio에 붙여 넣고, 저장된 앱 안의 YAML은 편집하지 마세요. Microsoft는 <a href=\"https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/power-apps-yaml\">그 파일들을 읽기 전용</a>으로 다루고 변경 사항을 무시합니다. 그리고 이 스크립트는 지금까지 Linux에서만 실행해 보았습니다. 위의 예는 스크립트로 검사한 것이고, 앱에 붙여 넣지는 않았습니다."
+ },
  "2e2861930e0b": {
   "en": "This article shows how to describe a small Dataverse solution in one JSON file, check it before anything is created, and turn it into a zip file you can import.",
   "t": "이 글에서는 작은 Dataverse 솔루션을 JSON 파일 하나로 기술하고, 무언가 만들어지기 전에 검사하고, 가져올 수 있는 zip 파일로 바꾸는 방법을 소개합니다."
  },
+ "302a0a03b87a": {
+  "en": "It finds all three:",
+  "t": "세 개를 모두 찾아냅니다."
+ },
+ "319a69f6538a": {
+  "en": "The last line of the output is now <code>PROBLEMS: none</code>, and the screen is ready to paste.",
+  "t": "이제 출력의 마지막 줄이 <code>PROBLEMS: none</code>이고, 화면을 붙여 넣을 준비가 되었습니다."
+ },
  "3676ddaf2132": {
   "en": "Run the same command without <code>--dry-run</code>:",
   "t": "<code>--dry-run</code> 없이 같은 명령을 실행합니다."
+ },
+ "38eafd61d41d": {
+  "en": "<strong>A lookup compared with a record.</strong> <code>'Customer' = locCustomer</code> gives “Incompatible types for comparison”. Compare the IDs, as in Step 3.",
+  "t": "<strong>레코드와 비교한 조회 열.</strong> <code>'Customer' = locCustomer</code>는 “Incompatible types for comparison”(비교할 수 없는 형식) 오류를 냅니다. 3단계처럼 ID끼리 비교하세요."
  },
  "3a1c7048d4a1": {
   "en": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/New-DataverseSolution\">New-DataverseSolution</a> is an open source Python script from my collection. It reads a JSON file and writes an unmanaged solution zip. It needs Python 3.9 or later and nothing else.",
@@ -39,6 +75,10 @@
   "en": "In the maker portal, go to <strong>Solutions</strong> and select <strong>Import solution</strong>.",
   "t": "Maker Portal에서 <strong>솔루션</strong>으로 가서 <strong>솔루션 가져오기</strong>를 선택합니다."
  },
+ "5522467dd611": {
+  "en": "The maker portal is still the best place for small changes, and the Web API is the supported route for code. A JSON file fits in between. It gives you something to review, repeat and hand to a colleague while the design is still cheap to change. It can also check the canvas screens you build on top of it.",
+  "t": "작은 변경에는 여전히 Maker Portal이 가장 좋고, 코드로 하려면 Web API가 지원되는 길입니다. JSON 파일은 그 사이에 들어맞습니다. 디자인을 바꾸는 비용이 아직 적을 때 검토하고, 반복하고, 동료에게 건넬 수 있는 것이 생깁니다. 그 위에 만드는 캔버스 화면도 검사할 수 있습니다."
+ },
  "5f598423d96b": {
   "en": "Microsoft also documents creating tables from code with the <a href=\"https://learn.microsoft.com/en-us/powerapps/developer/data-platform/webapi/create-update-entity-definitions-using-web-api\">Dataverse Web API</a>. It is the supported way to do this in code, and a good fit when you already have an app registration and are comfortable writing the calls.",
   "t": "Microsoft는 <a href=\"https://learn.microsoft.com/en-us/powerapps/developer/data-platform/webapi/create-update-entity-definitions-using-web-api\">Dataverse Web API</a>를 이용해 코드로 테이블을 만드는 방법도 문서로 제공합니다. 코드로 할 때 공식 지원되는 방법이며, 이미 앱 등록이 있고 호출을 직접 작성하는 데 익숙하다면 잘 맞습니다."
@@ -46,6 +86,10 @@
  "699b4d0e29d3": {
   "en": "Open the table, the view and the role, and check each one. The output in this article comes from the script, so this is where you confirm the result in Dataverse.",
   "t": "테이블, 뷰, 역할을 열어 하나씩 확인하세요. 이 글에 나온 출력은 스크립트가 낸 것이므로, Dataverse에서의 결과는 여기서 확인하게 됩니다."
+ },
+ "6ba41537f7bf": {
+  "en": "Step 1: Write the screen",
+  "t": "1단계: 화면 작성하기"
  },
  "6d628b056f52": {
   "en": "Describe a small Dataverse solution in one JSON file, check it before anything is created, and turn it into a zip file you can import into a development environment.",
@@ -63,9 +107,25 @@
   "en": "Step 3: Build the zip",
   "t": "3단계: zip 만들기"
  },
+ "76466f7e071b": {
+  "en": "If the solution gets a canvas app: check its screens against the same file",
+  "t": "솔루션에 캔버스 앱이 생긴다면: 같은 파일로 화면 검사하기"
+ },
+ "7d3a7608a9b0": {
+  "en": "Save this as <code>scrProjects.pa.yaml</code>. It lists the projects of one customer and has a button that closes the selected one. It has three mistakes in it:",
+  "t": "이것을 <code>scrProjects.pa.yaml</code>로 저장하세요. 고객 한 곳의 프로젝트를 나열하고, 선택한 프로젝트를 닫는 버튼이 있습니다. 안에는 실수가 세 개 들어 있습니다."
+ },
  "7eb4b670a671": {
   "en": "Once it looks right, export the solution from the development environment. That export is what belongs in source control, and what you promote to test and production.",
   "t": "제대로 되었다면 개발 환경에서 솔루션을 내보내세요. 소스 제어에 들어가야 하는 것도, 테스트와 프로덕션으로 올려야 하는 것도 그 내보낸 솔루션입니다."
+ },
+ "86aa3bebc4e1": {
+  "en": "Studio still has the last word, because the script doesn’t know the type of every formula. Run the App checker and save the app. Then choose <strong>File &gt; Save as &gt; This computer</strong> and give the file to the same script:",
+  "t": "마지막 결정은 여전히 Studio가 합니다. 스크립트가 모든 수식의 형식을 알지는 못하기 때문입니다. 앱 검사기를 실행하고 앱을 저장하세요. 그런 다음 <strong>파일 &gt; 다른 이름으로 저장 &gt; 이 컴퓨터</strong>를 고르고, 그 파일을 같은 스크립트에 넘기세요."
+ },
+ "8e1d3ac2b0c7": {
+  "en": "It lists every App checker error stored in the app at once, by control and property, so you don’t have to open them one by one.",
+  "t": "앱에 저장된 앱 검사기 오류를 컨트롤과 속성별로 한꺼번에 나열하므로, 하나씩 열어 볼 필요가 없습니다."
  },
  "8eb5f21e8a64": {
   "en": "Step 1: Describe the solution",
@@ -74,6 +134,10 @@
  "921635685b34": {
   "en": "Step 2: Check it before you build it",
   "t": "2단계: 만들기 전에 검사하기"
+ },
+ "97579da8f51d": {
+  "en": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Test-PowerAppsYaml\">Test-PowerAppsYaml</a> is a second script from the same collection. It reads the screens and your <code>solution.json</code>, and lists the mistakes before you paste. It writes nothing and never connects to Power Apps.",
+  "t": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Test-PowerAppsYaml\">Test-PowerAppsYaml</a>은 같은 모음에 있는 두 번째 스크립트입니다. 화면과 여러분의 <code>solution.json</code>을 읽고, 붙여 넣기 전에 실수를 나열합니다. 아무것도 쓰지 않으며 Power Apps에 연결하지도 않습니다."
  },
  "9a0b6bde045a": {
   "en": "<strong>Know the limits.</strong> Many-to-many relationships, alternate keys, charts, dashboards and business rules are not covered. Removing a column from the JSON does not delete it from Dataverse.",
@@ -91,6 +155,10 @@
   "en": "The maker portal is still the best place for small changes, and the Web API is the supported route for code. A JSON file fits in between. It gives you something to review, repeat and hand to a colleague while the design is still cheap to change.",
   "t": "작은 변경에는 여전히 Maker Portal이 가장 좋고, 코드로 하려면 Web API가 지원되는 길입니다. JSON 파일은 그 사이에 들어맞습니다. 디자인을 바꾸는 비용이 아직 적을 때 검토하고, 반복하고, 동료에게 건넬 수 있는 것이 생깁니다."
  },
+ "b41f9f089dc2": {
+  "en": "What Studio refuses even when the schema accepts it",
+  "t": "스키마는 받아들여도 Studio가 거부하는 것"
+ },
  "b4c8e1858ecc": {
   "en": "Select <strong>Publish all customizations</strong>.",
   "t": "<strong>모든 사용자 지정 게시</strong>를 선택합니다."
@@ -107,6 +175,14 @@
   "en": "Pick the zip file and finish the import.",
   "t": "zip 파일을 고르고 가져오기를 마칩니다."
  },
+ "c962ceb6f529": {
+  "en": "These are the two corrected lines:",
+  "t": "고친 두 줄은 이렇습니다."
+ },
+ "cc940a157df5": {
+  "en": "The file follows Microsoft’s schema, so the schema alone reports nothing here. The first mistake needs the solution file, because only that says <code>Customer</code> is a lookup. The last one does too, because only that lists the options of <code>Project Status</code>.",
+  "t": "파일은 Microsoft의 스키마를 따르므로, 스키마만으로는 여기서 아무것도 보고되지 않습니다. 첫 번째 실수를 찾으려면 솔루션 파일이 필요합니다. <code>Customer</code>가 조회 열이라는 사실은 거기에만 있기 때문입니다. 마지막 실수도 마찬가지입니다. <code>Project Status</code>의 옵션 목록이 거기에만 있기 때문입니다."
+ },
  "d1d4ec9a42e7": {
   "en": "Mistakes stop here instead of halfway through an import. If you forget the prefix on a column, you get this:",
   "t": "실수는 가져오기 도중이 아니라 여기서 걸러집니다. 열에 접두사를 빠뜨리면 이렇게 나옵니다."
@@ -114,6 +190,10 @@
  "d2b40259bf7e": {
   "en": "None of these gives you a short file that a colleague can read in two minutes and say “that column should be required” before anything exists. For prototypes, demos and first versions, that review is where most of the time is saved.",
   "t": "이 중 어느 것도, 무언가 만들어지기 전에 동료가 2분 만에 읽고 “이 열은 필수여야 해요”라고 말할 수 있는 짧은 파일을 주지는 않습니다. 프로토타입, 데모, 첫 버전에서는 바로 그 검토가 시간을 가장 많이 아껴 줍니다."
+ },
+ "e077ac8d93bd": {
+  "en": "Step 2: Check it against the solution",
+  "t": "2단계: 솔루션과 대조하기"
  },
  "e222b65dc036": {
   "en": "<strong>Read this before you use it.</strong> The script writes the solution’s <code>customizations.xml</code> file for you. Microsoft <a href=\"https://learn.microsoft.com/en-us/power-platform/alm/when-edit-customization-file\">does not support</a> defining tables, columns, choices or security roles by editing that file. Treat the zip as a fast way to get a first version into a development environment. Check it there, then export the solution from Dataverse and move that export forward. Never import the generated zip into production.",
@@ -134,6 +214,14 @@
  "e80bd5e9829d": {
   "en": "<strong>Add more to the file.</strong> The script also handles forms, environment variables, a model-driven app, plug-in assemblies, custom APIs and cloud flows.",
   "t": "<strong>파일에 더 추가하세요.</strong> 이 스크립트는 양식, 환경 변수, 모델 기반 앱, 플러그인 어셈블리, 사용자 지정 API, 클라우드 흐름도 다룹니다."
+ },
+ "f2d772f2a365": {
+  "en": "A canvas app often comes next. Power Apps Studio lets you copy its controls as YAML and <a href=\"https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/code-view\">paste that code back in</a>, so a screen can start as text too, written by a person, a script or an AI. The trouble is that a wrong name shows up only after the paste, in the App checker.",
+  "t": "다음 순서는 흔히 캔버스 앱입니다. Power Apps Studio에서는 컨트롤을 YAML로 복사하고 <a href=\"https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/code-view\">그 코드를 다시 붙여 넣을</a> 수 있습니다. 그래서 화면도 텍스트로 시작할 수 있고, 사람이든 스크립트든 AI든 쓸 수 있습니다. 문제는 잘못된 이름이 붙여 넣은 뒤에야 앱 검사기에 나타난다는 점입니다."
+ },
+ "fb15ef7dd4c0": {
+  "en": "Step 3: Fix it and run it again",
+  "t": "3단계: 고치고 다시 실행하기"
  },
  "fd620f007182": {
   "en": "Where they fall short",

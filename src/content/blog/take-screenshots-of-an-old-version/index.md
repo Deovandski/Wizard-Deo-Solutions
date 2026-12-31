@@ -10,7 +10,7 @@ You are writing a page about how far the project has come. You have the numbers 
 
 It isn't lost. Every version is in Git, and a program that ran then can usually run again. This article shows how to photograph an old version without touching the work you have open.
 
-I needed this for [the history page](https://deovandski.github.io/Sinoi-the-fisherman/history.html) of my fishing game. These are its home screens in version 0.1 and version 0.4. The left one was taken from the old code, when the game had already moved on to a later version.
+I needed this for [the history page](https://sinoi.husbandoutworld.com/history.html) of my fishing game. These are its home screens in version 0.1 and version 0.4. The left one was taken from the old code, when the game had already moved on to a later version.
 
 ![Two phone screens side by side. The first is a plain dark menu titled Sinoi the Fisherman with buttons such as Fish test and Export save. The second has pixel art of a sunset, a logo and a man fishing from a boat](./home-screen-then-and-now.png)
 

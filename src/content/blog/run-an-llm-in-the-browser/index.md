@@ -8,7 +8,7 @@ topics: [ai]
 
 Your team wants AI to summarize customer notes. The notes hold names, addresses and complaints. Your contract says that they may not be sent to another company, and every AI service you look at is another company.
 
-This article shows how to run the model inside the web browser, on the computer that already has the text open. I used this approach in [SoundAlike](https://deovandski.github.io/HusbandOutWorld-SoundAlike/tech-specs/), a free page that rewrites text in the voice of characters from my light novels. It has no server that could see what a visitor types.
+This article shows how to run the model inside the web browser, on the computer that already has the text open. I used this approach in [SoundAlike](https://soundalike.husbandoutworld.com/tech-specs/), a free page that rewrites text in the voice of characters from my light novels. It has no server that could see what a visitor types.
 
 ## The usual choices
 

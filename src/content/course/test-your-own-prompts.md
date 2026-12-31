@@ -37,9 +37,9 @@ They asked every question 25 times in each version. You don't need that many to 
 
 ## A real example
 
-I have a website that [rewrites your text in the voice of a character](https://deovandski.github.io/HusbandOutWorld-SoundAlike/) from my books. At first, I read a few answers after every change. Some got better, some got worse, and I couldn't say how much.
+I have a website that [rewrites your text in the voice of a character](https://soundalike.husbandoutworld.com/) from my books. At first, I read a few answers after every change. Some got better, some got worse, and I couldn't say how much.
 
-So it got a [test page](https://deovandski.github.io/HusbandOutWorld-SoundAlike/smoke-test/): the same 12 texts, 15 characters, 180 answers. Green is fine, yellow needs a look, red is a real problem. Five runs in a row:
+So it got a [test page](https://soundalike.husbandoutworld.com/smoke-test/): the same 12 texts, 15 characters, 180 answers. Green is fine, yellow needs a look, red is a real problem. Five runs in a row:
 
 | Main change before the run | Green | Yellow | Red |
 |---|---|---|---|

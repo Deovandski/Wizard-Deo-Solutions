@@ -18,7 +18,7 @@ This article shows how to build a history page that counts the work from your Gi
 
 **Option C: Your words, counted numbers.** You write one sentence for each version. A script adds the dates, the merged changes and the size.
 
-My fishing game has [such a page](https://deovandski.github.io/Sinoi-the-fisherman/history.html). The reason was simple: "This is history in the making so I want to preserve the progress." Each version has its numbers, what a player could do in it, and screenshots.
+My fishing game has [such a page](https://sinoi.husbandoutworld.com/history.html). The reason was simple: "This is history in the making so I want to preserve the progress." Each version has its numbers, what a player could do in it, and screenshots.
 
 ## Building it
 

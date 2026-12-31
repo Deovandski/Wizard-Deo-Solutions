@@ -15,6 +15,10 @@
   "en": "<strong>Offer a smaller model.</strong> WebLLM includes many. Let people with weaker computers choose one.",
   "t": "<strong>提供一个更小的模型。</strong>WebLLM 自带很多模型。让电脑性能较弱的人自己选一个。"
  },
+ "1f2cbfeb9c84": {
+  "en": "This article shows how to run the model inside the web browser, on the computer that already has the text open. I used this approach in <a href=\"https://soundalike.husbandoutworld.com/tech-specs/\">SoundAlike</a>, a free page that rewrites text in the voice of characters from my light novels. It has no server that could see what a visitor types.",
+  "t": "本文介绍如何在网页浏览器里运行模型，就在已经打开那段文字的电脑上。我在 <a href=\"https://soundalike.husbandoutworld.com/tech-specs/\">SoundAlike</a> 里用了这个办法，那是一个免费页面，用我轻小说角色的口吻改写文字。它没有服务器，自然也就看不到访客输入了什么。"
+ },
  "250bf1fbdad8": {
   "en": "I should be clear about what was tested. That message comes from a real run in a browser without WebGPU. The rest of this short page was tested with a stand-in for the model, because the test machine had no graphics card. SoundAlike uses the same library, worker and model. Try the page on your own hardware before you build on it.",
   "t": "我应该说清楚哪些测试过。那条消息来自在没有 WebGPU 的浏览器里的一次真实运行。这个简短页面的其余部分，是用模型的替身来测试的，因为测试机没有显卡。SoundAlike 使用的是同样的库、worker 和模型。在以它为基础继续开发之前，请先在你自己的硬件上试试这个页面。"
@@ -50,10 +54,6 @@
  "5b635bdfae43": {
   "en": "Step 5: Run it",
   "t": "第 5 步：运行它"
- },
- "7910a9ed24ad": {
-  "en": "This article shows how to run the model inside the web browser, on the computer that already has the text open. I used this approach in <a href=\"https://deovandski.github.io/HusbandOutWorld-SoundAlike/tech-specs/\">SoundAlike</a>, a free page that rewrites text in the voice of characters from my light novels. It has no server that could see what a visitor types.",
-  "t": "本文介绍如何在网页浏览器里运行模型，就在已经打开那段文字的电脑上。我在 <a href=\"https://deovandski.github.io/HusbandOutWorld-SoundAlike/tech-specs/\">SoundAlike</a> 里用了这个办法，那是一个免费页面，用我轻小说角色的口吻改写文字。它没有服务器，自然也就看不到访客输入了什么。"
  },
  "81899b4f574b": {
   "en": "Step 3: Put the model in a worker",

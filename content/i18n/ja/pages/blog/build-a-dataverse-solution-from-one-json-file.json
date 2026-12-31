@@ -1,11 +1,31 @@
 {
+ "0437ebf63a8f": {
+  "en": "After the paste",
+  "t": "貼り付けた後"
+ },
+ "0c40681dc4ca": {
+  "en": "<strong>A lookup written by its logical name.</strong> <code>contoso_customer</code> gives “Name isn’t valid”. Use the display name, <code>'Customer'</code>. Logical names are fine for ordinary columns, such as <code>contoso_status</code>.",
+  "t": "<strong>論理名で書いた検索列。</strong> <code>contoso_customer</code> は「Name isn’t valid」（名前が無効）になります。表示名の <code>'Customer'</code> を使ってください。<code>contoso_status</code> のような普通の列なら、論理名で問題ありません。"
+ },
  "0ed0e718128e": {
   "en": "If you would like help designing or cleaning up a Dataverse solution, <a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> can help.",
   "t": "Dataverse ソリューションの設計や整理に手助けが必要なら、<a href=\"https://www.wizarddeosolutions.com/\">Wizard Deo Solutions</a> がお手伝いします。"
  },
+ "13e60932969d": {
+  "en": "<strong>A formula with a colon and a space on one line.</strong> <code>OnSelect: =UpdateContext({locX: 1})</code> is not valid YAML. Write <code>OnSelect: |-</code> and put the formula on the next line.",
+  "t": "<strong>コロンとスペースを含む 1 行の数式。</strong> <code>OnSelect: =UpdateContext({locX: 1})</code> は正しい YAML ではありません。<code>OnSelect: |-</code> と書き、数式は次の行に置いてください。"
+ },
  "1e4301a62743": {
   "en": "What Microsoft gives you",
   "t": "Microsoft が用意しているもの"
+ },
+ "1ecdc970f9a7": {
+  "en": "The script needs two Python packages. Microsoft publishes the schema for these files, so download that as well:",
+  "t": "スクリプトには Python のパッケージが 2 つ必要です。Microsoft がこのファイルのスキーマを公開しているので、それもダウンロードします。"
+ },
+ "1ef4b7dfca17": {
+  "en": "These came up when generated screens were pasted into a real app. The script now catches all three:",
+  "t": "これらは、生成した画面を本物のアプリに貼り付けたときに出てきました。今はスクリプトが 3 つとも見つけます。"
  },
  "2148fdb74cba": {
   "en": "<strong>Change it and build again.</strong> Component IDs come from the names, so a new build is made to update the same tables instead of adding copies. Raise the version number each time.",
@@ -19,13 +39,29 @@
   "en": "Describe your tables, views and roles once, and let a script write the solution for you.",
   "t": "テーブル、ビュー、ロールを一度だけ記述し、ソリューションはスクリプトに書かせましょう。"
  },
+ "29021c115b61": {
+  "en": "Two limits to know. Paste the code into Studio and don’t edit the YAML inside a saved app, because Microsoft treats <a href=\"https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/power-apps-yaml\">those files as read-only</a> and ignores changes to them. And the script has only been run on Linux so far. The example above was checked with the script and not pasted into an app.",
+  "t": "知っておきたい限界が 2 つあります。コードは Studio に貼り付け、保存したアプリの中の YAML は編集しないでください。Microsoft は<a href=\"https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/power-apps-yaml\">それらのファイルを読み取り専用</a>として扱い、変更を無視するからです。そしてこのスクリプトは、今のところ Linux でしか実行していません。上の例はスクリプトでチェックしたもので、アプリには貼り付けていません。"
+ },
  "2e2861930e0b": {
   "en": "This article shows how to describe a small Dataverse solution in one JSON file, check it before anything is created, and turn it into a zip file you can import.",
   "t": "この記事では、小さな Dataverse ソリューションを 1 つの JSON ファイルに記述し、何かが作られる前にチェックし、インポートできる zip ファイルにする方法を紹介します。"
  },
+ "302a0a03b87a": {
+  "en": "It finds all three:",
+  "t": "3 つとも見つかります。"
+ },
+ "319a69f6538a": {
+  "en": "The last line of the output is now <code>PROBLEMS: none</code>, and the screen is ready to paste.",
+  "t": "出力の最後の行が <code>PROBLEMS: none</code> になり、画面は貼り付けられる状態になりました。"
+ },
  "3676ddaf2132": {
   "en": "Run the same command without <code>--dry-run</code>:",
   "t": "同じコマンドを <code>--dry-run</code> なしで実行します。"
+ },
+ "38eafd61d41d": {
+  "en": "<strong>A lookup compared with a record.</strong> <code>'Customer' = locCustomer</code> gives “Incompatible types for comparison”. Compare the IDs, as in Step 3.",
+  "t": "<strong>レコードと比べた検索列。</strong> <code>'Customer' = locCustomer</code> は「Incompatible types for comparison」（比較できない型）になります。ステップ 3 のように ID どうしを比べてください。"
  },
  "3a1c7048d4a1": {
   "en": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/New-DataverseSolution\">New-DataverseSolution</a> is an open source Python script from my collection. It reads a JSON file and writes an unmanaged solution zip. It needs Python 3.9 or later and nothing else.",
@@ -39,6 +75,10 @@
   "en": "In the maker portal, go to <strong>Solutions</strong> and select <strong>Import solution</strong>.",
   "t": "メーカーポータルで<strong>ソリューション</strong>に移動し、<strong>ソリューションのインポート</strong>を選びます。"
  },
+ "5522467dd611": {
+  "en": "The maker portal is still the best place for small changes, and the Web API is the supported route for code. A JSON file fits in between. It gives you something to review, repeat and hand to a colleague while the design is still cheap to change. It can also check the canvas screens you build on top of it.",
+  "t": "小さな変更には今でもメーカーポータルがいちばんで、コードで行うなら Web API がサポートされた道です。JSON ファイルはその中間に収まります。設計をまだ安く変えられるうちに、レビューし、繰り返し、同僚に渡せるものが手に入ります。その上に作るキャンバスの画面もチェックできます。"
+ },
  "5f598423d96b": {
   "en": "Microsoft also documents creating tables from code with the <a href=\"https://learn.microsoft.com/en-us/powerapps/developer/data-platform/webapi/create-update-entity-definitions-using-web-api\">Dataverse Web API</a>. It is the supported way to do this in code, and a good fit when you already have an app registration and are comfortable writing the calls.",
   "t": "Microsoft は、<a href=\"https://learn.microsoft.com/en-us/powerapps/developer/data-platform/webapi/create-update-entity-definitions-using-web-api\">Dataverse Web API</a> を使ってコードからテーブルを作る方法も文書化しています。コードで行う場合にサポートされている方法で、すでにアプリの登録があり、呼び出しを書くことに慣れているなら適しています。"
@@ -46,6 +86,10 @@
  "699b4d0e29d3": {
   "en": "Open the table, the view and the role, and check each one. The output in this article comes from the script, so this is where you confirm the result in Dataverse.",
   "t": "テーブル、ビュー、ロールを開き、それぞれ確認します。この記事の出力はスクリプトのものなので、Dataverse での結果はここで確かめます。"
+ },
+ "6ba41537f7bf": {
+  "en": "Step 1: Write the screen",
+  "t": "ステップ 1：画面を書く"
  },
  "6d628b056f52": {
   "en": "Describe a small Dataverse solution in one JSON file, check it before anything is created, and turn it into a zip file you can import into a development environment.",
@@ -63,9 +107,25 @@
   "en": "Step 3: Build the zip",
   "t": "ステップ 3：zip を作る"
  },
+ "76466f7e071b": {
+  "en": "If the solution gets a canvas app: check its screens against the same file",
+  "t": "ソリューションにキャンバス アプリが加わるなら：同じファイルで画面をチェックする"
+ },
+ "7d3a7608a9b0": {
+  "en": "Save this as <code>scrProjects.pa.yaml</code>. It lists the projects of one customer and has a button that closes the selected one. It has three mistakes in it:",
+  "t": "これを <code>scrProjects.pa.yaml</code> として保存します。ある顧客のプロジェクトを一覧にし、選んだものを終了するボタンがあります。間違いが 3 つ入っています。"
+ },
  "7eb4b670a671": {
   "en": "Once it looks right, export the solution from the development environment. That export is what belongs in source control, and what you promote to test and production.",
   "t": "問題なさそうなら、開発環境からソリューションをエクスポートします。ソース管理に置き、テスト環境と本番環境に昇格させるのは、このエクスポートです。"
+ },
+ "86aa3bebc4e1": {
+  "en": "Studio still has the last word, because the script doesn’t know the type of every formula. Run the App checker and save the app. Then choose <strong>File &gt; Save as &gt; This computer</strong> and give the file to the same script:",
+  "t": "最後に決めるのは、やはり Studio です。スクリプトはすべての数式の型を知っているわけではないからです。アプリ チェッカーを実行し、アプリを保存します。それから<strong>ファイル &gt; 名前を付けて保存 &gt; このコンピューター</strong>を選び、そのファイルを同じスクリプトに渡します。"
+ },
+ "8e1d3ac2b0c7": {
+  "en": "It lists every App checker error stored in the app at once, by control and property, so you don’t have to open them one by one.",
+  "t": "アプリに保存されているアプリ チェッカーのエラーを、コントロールとプロパティごとに一度に一覧にします。1 つずつ開く必要はありません。"
  },
  "8eb5f21e8a64": {
   "en": "Step 1: Describe the solution",
@@ -74,6 +134,10 @@
  "921635685b34": {
   "en": "Step 2: Check it before you build it",
   "t": "ステップ 2：構築する前にチェックする"
+ },
+ "97579da8f51d": {
+  "en": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Test-PowerAppsYaml\">Test-PowerAppsYaml</a> is a second script from the same collection. It reads the screens and your <code>solution.json</code>, and lists the mistakes before you paste. It writes nothing and never connects to Power Apps.",
+  "t": "<a href=\"https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Test-PowerAppsYaml\">Test-PowerAppsYaml</a> は、同じコレクションにある 2 つ目のスクリプトです。画面とあなたの <code>solution.json</code> を読み、貼り付ける前に間違いを一覧にします。何も書き込まず、Power Apps に接続することもありません。"
  },
  "9a0b6bde045a": {
   "en": "<strong>Know the limits.</strong> Many-to-many relationships, alternate keys, charts, dashboards and business rules are not covered. Removing a column from the JSON does not delete it from Dataverse.",
@@ -91,6 +155,10 @@
   "en": "The maker portal is still the best place for small changes, and the Web API is the supported route for code. A JSON file fits in between. It gives you something to review, repeat and hand to a colleague while the design is still cheap to change.",
   "t": "小さな変更には今でもメーカーポータルがいちばんで、コードで行うなら Web API がサポートされた道です。JSON ファイルはその中間に収まります。設計をまだ安く変えられるうちに、レビューし、繰り返し、同僚に渡せるものが手に入ります。"
  },
+ "b41f9f089dc2": {
+  "en": "What Studio refuses even when the schema accepts it",
+  "t": "スキーマが受け入れても Studio が拒むもの"
+ },
  "b4c8e1858ecc": {
   "en": "Select <strong>Publish all customizations</strong>.",
   "t": "<strong>すべてのカスタマイズの公開</strong>を選びます。"
@@ -107,6 +175,14 @@
   "en": "Pick the zip file and finish the import.",
   "t": "zip ファイルを選んで、インポートを完了します。"
  },
+ "c962ceb6f529": {
+  "en": "These are the two corrected lines:",
+  "t": "直した 2 行はこうなります。"
+ },
+ "cc940a157df5": {
+  "en": "The file follows Microsoft’s schema, so the schema alone reports nothing here. The first mistake needs the solution file, because only that says <code>Customer</code> is a lookup. The last one does too, because only that lists the options of <code>Project Status</code>.",
+  "t": "ファイルは Microsoft のスキーマに従っているので、スキーマだけではここで何も報告されません。1 つ目の間違いにはソリューションのファイルが必要です。<code>Customer</code> が検索列だと書いてあるのは、そこだけだからです。最後の間違いも同じです。<code>Project Status</code> の選択肢が並んでいるのは、そこだけだからです。"
+ },
  "d1d4ec9a42e7": {
   "en": "Mistakes stop here instead of halfway through an import. If you forget the prefix on a column, you get this:",
   "t": "ミスは、インポートの途中ではなく、ここで止まります。列のプレフィックスを忘れると、次のように表示されます。"
@@ -114,6 +190,10 @@
  "d2b40259bf7e": {
   "en": "None of these gives you a short file that a colleague can read in two minutes and say “that column should be required” before anything exists. For prototypes, demos and first versions, that review is where most of the time is saved.",
   "t": "どれも、何かが存在する前に、同僚が 2 分で読んで「その列は必須にすべきだ」と言えるような短いファイルを与えてくれません。プロトタイプ、デモ、最初のバージョンでは、そのレビューこそが時間をいちばん節約する場所です。"
+ },
+ "e077ac8d93bd": {
+  "en": "Step 2: Check it against the solution",
+  "t": "ステップ 2：ソリューションと照らし合わせる"
  },
  "e222b65dc036": {
   "en": "<strong>Read this before you use it.</strong> The script writes the solution’s <code>customizations.xml</code> file for you. Microsoft <a href=\"https://learn.microsoft.com/en-us/power-platform/alm/when-edit-customization-file\">does not support</a> defining tables, columns, choices or security roles by editing that file. Treat the zip as a fast way to get a first version into a development environment. Check it there, then export the solution from Dataverse and move that export forward. Never import the generated zip into production.",
@@ -134,6 +214,14 @@
  "e80bd5e9829d": {
   "en": "<strong>Add more to the file.</strong> The script also handles forms, environment variables, a model-driven app, plug-in assemblies, custom APIs and cloud flows.",
   "t": "<strong>ファイルにさらに追加する。</strong>このスクリプトは、フォーム、環境変数、モデル駆動型アプリ、プラグインアセンブリ、カスタム API、クラウドフローにも対応しています。"
+ },
+ "f2d772f2a365": {
+  "en": "A canvas app often comes next. Power Apps Studio lets you copy its controls as YAML and <a href=\"https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/code-view\">paste that code back in</a>, so a screen can start as text too, written by a person, a script or an AI. The trouble is that a wrong name shows up only after the paste, in the App checker.",
+  "t": "次に来るのは、たいていキャンバス アプリです。Power Apps Studio では、コントロールを YAML としてコピーし、<a href=\"https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/code-view\">そのコードを貼り付けて戻せます</a>。だから画面もテキストから始められます。書くのは人でも、スクリプトでも、AI でもかまいません。困るのは、間違った名前がアプリ チェッカーに現れるのが、貼り付けた後だということです。"
+ },
+ "fb15ef7dd4c0": {
+  "en": "Step 3: Fix it and run it again",
+  "t": "ステップ 3：直して、もう一度実行する"
  },
  "fd620f007182": {
   "en": "Where they fall short",

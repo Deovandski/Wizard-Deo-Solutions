@@ -125,6 +125,98 @@ For this example, the 45 lines of JSON become `ContosoProjects_1_0_0_0_unmanaged
 
 Once it looks right, export the solution from the development environment. That export is what belongs in source control, and what you promote to test and production.
 
+## If the solution gets a canvas app: check its screens against the same file
+
+A canvas app often comes next. Power Apps Studio lets you copy its controls as YAML and [paste that code back in](https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/code-view), so a screen can start as text too, written by a person, a script or an AI. The trouble is that a wrong name shows up only after the paste, in the App checker.
+
+[Test-PowerAppsYaml](https://github.com/Deovandski/Deo-Scripts/tree/main/Python/Test-PowerAppsYaml) is a second script from the same collection. It reads the screens and your `solution.json`, and lists the mistakes before you paste. It writes nothing and never connects to Power Apps.
+
+### Step 1: Write the screen
+
+Save this as `scrProjects.pa.yaml`. It lists the projects of one customer and has a button that closes the selected one. It has three mistakes in it:
+
+```yaml
+Screens:
+  scrProjects:
+    Properties:
+      OnVisible: |-
+        =UpdateContext({locCustomer: First(Accounts)})
+    Children:
+      - prjList:
+          Control: Gallery@2.15.0
+          Variant: Vertical
+          Properties:
+            Items: =Filter(Projects, 'Customer' = locCustomer)
+          Children:
+            - prjName:
+                Control: Label@2.5.1
+                Properties:
+                  Text: =ThisItem.contoso_name
+      - prjClose:
+          Control: Classic/Button@2.2.0
+          Properties:
+            Text: ="Close project"
+            OnSelect: |-
+              =Patch(Projects, prjLst.Selected, {contoso_status: 'Project Status'.Done})
+```
+
+### Step 2: Check it against the solution
+
+The script needs two Python packages. Microsoft publishes the schema for these files, so download that as well:
+
+```bash
+pip install pyyaml jsonschema
+curl -sSLO https://raw.githubusercontent.com/microsoft/PowerApps-Tooling/refs/heads/master/schemas/pa-yaml/v3.0/pa.schema.yaml
+python3 Test-PowerAppsYaml.py scrProjects.pa.yaml --schema pa.schema.yaml --solution solution.json
+```
+
+It finds all three:
+
+```text
+screens 1, controls 3
+control types: Classic/Button@2.2.0, Gallery@2.15.0, Label@2.5.1
+PROBLEMS: 3
+  prjList.Items: lookup 'Customer' compared with a record; Studio refuses that, so compare IDs
+  prjClose.OnSelect: no control called prjLst
+  prjClose.OnSelect: choice 'Project Status' has no option Done
+```
+
+The file follows Microsoft's schema, so the schema alone reports nothing here. The first mistake needs the solution file, because only that says `Customer` is a lookup. The last one does too, because only that lists the options of `Project Status`.
+
+### Step 3: Fix it and run it again
+
+These are the two corrected lines:
+
+```yaml
+            Items: =Filter(Projects, 'Customer'.accountid = locCustomer.accountid)
+```
+
+```yaml
+              =Patch(Projects, prjList.Selected, {contoso_status: 'Project Status'.Closed})
+```
+
+The last line of the output is now `PROBLEMS: none`, and the screen is ready to paste.
+
+### What Studio refuses even when the schema accepts it
+
+These came up when generated screens were pasted into a real app. The script now catches all three:
+
+- **A lookup written by its logical name.** `contoso_customer` gives "Name isn't valid". Use the display name, `'Customer'`. Logical names are fine for ordinary columns, such as `contoso_status`.
+- **A lookup compared with a record.** `'Customer' = locCustomer` gives "Incompatible types for comparison". Compare the IDs, as in Step 3.
+- **A formula with a colon and a space on one line.** `OnSelect: =UpdateContext({locX: 1})` is not valid YAML. Write `OnSelect: |-` and put the formula on the next line.
+
+### After the paste
+
+Studio still has the last word, because the script doesn't know the type of every formula. Run the App checker and save the app. Then choose **File > Save as > This computer** and give the file to the same script:
+
+```bash
+python3 Test-PowerAppsYaml.py --msapp "My App.msapp"
+```
+
+It lists every App checker error stored in the app at once, by control and property, so you don't have to open them one by one.
+
+Two limits to know. Paste the code into Studio and don't edit the YAML inside a saved app, because Microsoft treats [those files as read-only](https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/power-apps-yaml) and ignores changes to them. And the script has only been run on Linux so far. The example above was checked with the script and not pasted into an app.
+
 ## Further enhancements
 
 - **Add more to the file.** The script also handles forms, environment variables, a model-driven app, plug-in assemblies, custom APIs and cloud flows.
@@ -133,6 +225,6 @@ Once it looks right, export the solution from the development environment. That 
 
 ## Final Thoughts
 
-The maker portal is still the best place for small changes, and the Web API is the supported route for code. A JSON file fits in between. It gives you something to review, repeat and hand to a colleague while the design is still cheap to change.
+The maker portal is still the best place for small changes, and the Web API is the supported route for code. A JSON file fits in between. It gives you something to review, repeat and hand to a colleague while the design is still cheap to change. It can also check the canvas screens you build on top of it.
 
 If you would like help designing or cleaning up a Dataverse solution, [Wizard Deo Solutions](https://www.wizarddeosolutions.com/) can help.

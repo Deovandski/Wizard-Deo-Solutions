@@ -70,11 +70,13 @@ const nodes = [
       <div class="points">
         <FastTab title="Services" icon="plus" id="services" name="philosophy" summary={`$${RATE}/hour`} open>
           <h3 slot="title">Services</h3>
-          <p>One simple rate. No subscriptions, no special rates, no tailored contracts.</p>
+          <p>We have a simple and straightforward fee structure! No subscriptions, no special rates, and no tailored contracts.</p>
           <p><strong>Hourly (Ad hoc)</strong>: ${RATE}/hour.</p>
           <HourCost rate={RATE} step={RATE_STEP} />
+          <p class="small">We will send all invoices through Squarespace. NET30 unless agreed otherwise. If an invoice is past due, we pause all work until it's paid.</p>
+          <p class="small">We accept ACH/Credit cards, and we are PCI Compliant!</p>
           <p class="small">All work is billed in {RATE_STEP}h increments.</p>
-          <p class="small">We will send all invoices through Squarespace. NET30 unless agreed otherwise. We accept ACH/Credit cards, and we are PCI Compliant!</p>
+          <p class="small"><a href={COMPANY.login}>Log in</a> on the top right to see invoices and make payments.</p>
         </FastTab>
         {PHILOSOPHY.map((point) => (
           <FastTab title={point.title} icon="plus" name="philosophy">

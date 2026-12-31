@@ -1,14 +1,14 @@
 ---
-title: "When Everything Links to Everything: Moving Seven Websites in One Evening"
+title: "When Everything Links to Everything: Moving Seven Websites with 7 Minutes of Downtime"
 subtitle: "Make every change safe on its own, and the order stops mattering."
-description: "Seven websites in seven repositories, all linked to each other, moved to new addresses in one evening. How the work was split, what broke, and a script to check yours."
+description: "Seven websites in seven repositories, all linked to each other, moved to new addresses with 7 minutes of downtime. How the work was split, what broke, and a script to check yours."
 date: 2026-12-30
 topics: [websites, prompt-engineering]
 ---
 
 You want to change one web address. The website is linked from three others. One of them copies its data every night. Another one has the old address in 14 translations. You fix the first link, and an hour later you have seven repositories open and no idea which one to merge first.
 
-This article shows how I moved seven websites that link to each other to new addresses in one evening, with four Claude projects doing the work. It includes the parts that went wrong, and a script that checks a move from the outside.
+This article shows how I moved seven websites that link to each other to new addresses, with four Claude projects doing the work. It took 47 minutes, and 7 of them were downtime. It includes the parts that went wrong, and a script that checks a move from the outside.
 
 ## The seven websites
 
@@ -153,13 +153,23 @@ Zero files deserves a look, too. It can mean that the page has everything inside
 
 ## How long it took
 
-The seven pull requests that prepared the websites were opened between 9:11 and 9:32 PM. They were merged between 9:43 and 9:46 PM, all seven in less than three minutes. The first pull request with links followed 15 seconds later. From my first question to that point, it was about an hour.
+All times are from the evening of December 30, 2026, US Central:
 
-That speed is not because anybody typed fast. By then, no pull request had to wait for another one.
+- **9:02 PM:** my first message about the move.
+- **9:11 to 9:32 PM:** the seven pull requests that prepare the websites are opened.
+- **9:41 PM:** the downtime starts, about two minutes before the first merge.
+- **9:43 to 9:46 PM:** all seven pull requests are merged, in less than three minutes. The first one with links follows 15 seconds after the last of them.
+- **9:48 PM:** the last website that was still broken is online again, and a check from the outside finds every page with its styles and scripts.
+
+That is 7 minutes of downtime, counted from the first website that could be broken to the last one that was repaired. Each website had its own share of it. Sound-Alike had its new build online at 9:44 PM, and the Wanderer at 9:48 PM.
+
+The fishing game didn't need its new build to work. Its pages ask for their files by relative names, such as `style.css` instead of `/Sinoi-the-fisherman/style.css`, so they don't care which folder they are in. The build takes about half an hour, so that was lucky.
+
+Most of the 7 minutes went into waiting for builds. No pull request had to wait for another one.
 
 ## What went wrong
 
-**The switch came too early.** I saved the new addresses before every pull request was merged, although I had been asked to wait. Some websites were online without their styles until their change was merged and built. Step 3 is the reason that nobody had to repair anything: the next build picked up the new address.
+**The switch came too early.** I saved the new addresses before the pull requests were merged, although I had been asked to wait. That is where the 7 minutes come from. Some websites were online without their styles until their change was merged and built. Step 3 is the reason that nobody had to repair anything: the next build picked up the new address.
 
 **Visitors who had been there before.** These websites keep a copy in the browser, so that they open without a signal. The old version of that helper, the service worker, followed the redirect by itself. Browsers refuse such an answer for a page, so the visitor sees an error at the old address. The fix is one setting:
 

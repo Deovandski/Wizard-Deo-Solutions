@@ -8,7 +8,7 @@ topics: [ai]
 
 Your support team uses a small AI model to rewrite order updates in a friendlier tone. It works well for weeks. Then a customer whose order is stuck in the warehouse gets a cheerful message saying it has shipped.
 
-This article shows how to put a layer of plain code between the model and the reader. The idea comes from [SoundAlike](https://deovandski.github.io/HusbandOutWorld-SoundAlike/tech-specs/), a page I built that rewrites your text in the voice of a character from my light novels. It runs a small model on the visitor's own computer, so I had to assume that some of its answers would be bad.
+This article shows how to put a layer of plain code between the model and the reader. The idea comes from [SoundAlike](https://soundalike.husbandoutworld.com/tech-specs/), a page I built that rewrites your text in the voice of a character from my light novels. It runs a small model on the visitor's own computer, so I had to assume that some of its answers would be bad.
 
 ## The usual fixes
 

@@ -182,7 +182,7 @@ const redirect = request.mode === 'navigate' ? 'manual' : 'follow';
 const response = await fetch(request.url, { redirect });
 ```
 
-It only helps a browser that opened the website once between the merge and the switch. I had left almost no time in between, and I think that I became one of those visitors myself: my old addresses failed with `https://`, and worked with `http://`. That fits, because browsers run service workers only on secure addresses. In a test with the old helper, a browser that had been there before got an error, and a new one was sent to the new address.
+It only helps a browser that opened the website once between the merge and the switch. I had left almost no time in between, and I became one of those visitors myself: my old addresses failed with `https://`, and worked with `http://` and in a private window. That fits, because browsers run service workers only on secure addresses, and a private window starts without the old one. In a test with the old helper, a browser that had been there before got an error, and a new one was sent to the new address.
 
 A visitor can get around it by opening the new address, or by clearing the data that the browser saved for the old one. You can't do it for them, because the old address can no longer deliver the fix. If your website works offline, merge this part days before the move.
 

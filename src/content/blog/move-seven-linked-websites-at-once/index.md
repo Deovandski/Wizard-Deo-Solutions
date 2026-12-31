@@ -10,6 +10,10 @@ You want to change one web address. The website is linked from three others. One
 
 This article shows how I moved seven websites that link to each other to new addresses, with four Claude projects doing the work. It took 47 minutes, and 7 of them were downtime. It includes the parts that went wrong, and a script that checks a move from the outside.
 
+![A wizard cat in the middle of a web of glowing lines that connect ten websites. The seven that moved are lit up: Vraki Atlas, Vraki Wanderer, Sound-Alike, Lenders of Vraki, West March, Vraki for Windows and Sinoi. The sign in front of the cat says 7 minutes of downtime](./web-of-links.webp)
+
+Every line in the picture is real: it means that one website has the address of another one somewhere in its repository. There are 41 of them between ten websites, and many of them are repeated across pages and translations.
+
 ## The seven websites
 
 Each one has its own repository, and all of them were folders under the same address, `deovandski.github.io`. Now each one has its own name under the address of my novel series.
@@ -178,7 +182,9 @@ const redirect = request.mode === 'navigate' ? 'manual' : 'follow';
 const response = await fetch(request.url, { redirect });
 ```
 
-It only helps a browser that opened the website once between the merge and the switch. I had left almost no time in between, so some returning visitors may still get the error. If your website works offline, merge this part days before the move.
+It only helps a browser that opened the website once between the merge and the switch. I had left almost no time in between, and I became one of those visitors myself: my old addresses failed with `https://`, and worked with `http://` and in a private window. That fits, because browsers run service workers only on secure addresses, and a private window starts without the old one. In a test with the old helper, a browser that had been there before got an error, and a new one was sent to the new address.
+
+A visitor can get around it by opening the new address, or by clearing the data that the browser saved for the old one. You can't do it for them, because the old address can no longer deliver the fix. If your website works offline, merge this part days before the move.
 
 **Saved games stay behind.** A browser keeps saves for each address. A game at a new address starts empty, and once the old address redirects, you can't open the old save to export it. Tell your players before the switch.
 
@@ -186,7 +192,9 @@ It only helps a browser that opened the website once between the merge and the s
 
 ## One thing that went better than planned
 
-I had accepted that the old links would break. They didn't: GitHub sends the old address on to the new one, including the pages below it. I checked that from the outside for all seven. One of them still opened a 404 after that, at the plain `http://` version of its new home page. GitHub's servers had most likely remembered the answer from before the domain was set. That is one more thing that you only see from the outside. The links between the websites still have to be corrected, but an old one leads to the right place in the meantime.
+I had accepted that the old links would break. For somebody who has never been there, they didn't: GitHub sends the old address on to the new one, including the pages below it. I checked that from the outside for all seven, with `http://` and with `https://`.
+
+One of them needed more time. An old `https://` link goes to the plain `http://` version of the new address first, and there the home page of the fishing game still answered with a 404. GitHub's servers had most likely remembered that from before the domain was set. That is one more thing that you only see from the outside.
 
 ## What this does not do
 

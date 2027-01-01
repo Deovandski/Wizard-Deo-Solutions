@@ -1,5 +1,7 @@
 # Wizard Deo Solutions
 
+[![Tests](https://raw.githubusercontent.com/Deovandski/Wizard-Deo-Solutions/badges/tests.svg)](https://github.com/Deovandski/Wizard-Deo-Solutions/actions/workflows/ci.yml) [![Coverage](https://raw.githubusercontent.com/Deovandski/Wizard-Deo-Solutions/badges/coverage.svg)](https://github.com/Deovandski/Wizard-Deo-Solutions/actions/workflows/ci.yml)
+
 <img src="src/assets/home/wizard-deo-solutions-logo.jpg" width="240" alt="A cartoon black and white cat in a blue wizard hat, holding a crystal staff, over the words Wizard Deo Solutions">
 
 The website of [Wizard Deo Solutions](https://www.wizarddeosolutions.com/), Deovandski's software company: Dynamics 365 F&O, C#, React.js, PHP and solution architecture.
@@ -28,6 +30,7 @@ It moved here from Squarespace in December 2026. The **contact form**, **invoici
 | `npm run preview` | Serves `_site/` at the base path, the way GitHub Pages does |
 | `npm run i18n -- status` | How much of each language is translated (`todo`, `apply`, `prune`, `rehash` too) |
 | `npm test` | Tests the LinkedIn import on made-up data |
+| `npm run test:report` | The same tests, plus how much of the code they run (the badges at the top of this file) |
 | `npm run perf` | What each page costs a visitor, against `perf-budget.json` |
 | `npm run photos:strip-gps` | Takes the location out of every picture; run it before committing a photo (`-- --check` only looks) |
 

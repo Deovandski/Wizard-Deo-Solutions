@@ -1,0 +1,21 @@
+name: Temporary - make the Actions lockfile
+on:
+  push:
+    branches: [claude/tmp-readme-badges-lock]
+permissions:
+  contents: read
+jobs:
+  lock:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - run: |
+          git clone --depth 1 -b "$GITHUB_REF_NAME" "https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY" r
+          cd r
+          git rm -q .github/workflows/tmp-lock.yml
+          gh extension install github/gh-actions-lock --pin v0.5.1
+          gh actions-lock
+          git diff
+          echo "LOCK64:$(base64 -w0 .github/workflows/actions.lock):END"

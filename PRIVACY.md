@@ -10,7 +10,9 @@ The Settings menu (the gear, top right) saves your Language and Text size choice
 
 **Prompt engineering course.** The course remembers in the same place which lessons you ticked off, which quizzes you passed, and the day you passed the last one (`course`). Your quiz answers aren't saved. The name on the certificate is only used to draw the picture in your browser. It isn't saved. None of this is sent anywhere.
 
-**Contact form and invoices.** These are on [Squarespace](https://www.squarespace.com/privacy), a separate service with its own privacy policy. This website only links to the form and to the login there.
+**Contact form and invoices.** These are in the back office, a separate website on Squarespace. This website only links to the form and to the login there. The back office does track its visitors: see [The back office](#the-back-office) below.
+
+**Google Search.** Deovandski uses [Google Search Console](https://support.google.com/webmasters/answer/7576553) for wizarddeosolutions.com, to learn how people find it. It shows what people typed into Google when the site came up, how often it came up, which page they clicked in the results, and their country and type of device. These are totals, not a list of people, and [Google leaves some searches out](https://support.google.com/webmasters/answer/17011259) to protect privacy. The numbers come from Google's own search page: this website has no Google code and sends Google nothing. What you do here after that click, such as which pages you open, isn't recorded.
 
 **Offline copies.** So the site (and the app, if you install it) opens without a connection, a service worker saves copies of the home page and of every page you open, with their styles, scripts and fonts, in your browser's Cache Storage. Images and anything from other websites are never saved. The copies stay on your device and are never sent anywhere; clearing the site's data removes them.
 
@@ -19,6 +21,17 @@ The Settings menu (the gear, top right) saves your Language and Text size choice
 **Stats for nerds.** The debug page (Settings › DEBUG, `/debug/`) shows what your browser tells the page about itself: browser and device, screen, storage use, connection, page timings. It reads this only to show it to you on that page. Nothing is saved and nothing is sent anywhere; the page only asks this website for its build file (`stats.json`) and times three small requests to it.
 
 The website is also offered in other languages. Those versions were translated ahead of time by AI (Claude) from the English original and say so in a banner at the top.
+
+## The back office
+
+The contact form, invoices, payments and client accounts are at https://billing.wizarddeosolutions.com/, which runs on Squarespace. Unlike this website, the back office is heavily tracked, and that's on purpose: for security, and because it's the side that handles invoices, payments and the card industry's security rules (PCI).
+
+- **Your visit.** Squarespace records your IP address, your approximate location, your browser and operating system, the page that sent you, and which pages you open and when. Deovandski can see this.
+- **Cookies.** Squarespace sets them as soon as you open a page. Some are needed for the login and payments. Others recognize your browser when you come back and follow your visit (`ss_cvr` for up to two years, `ss_cvt` for 30 minutes). Squarespace has [the full list](https://support.squarespace.com/hc/en-us/articles/360001264507-The-cookies-Squarespace-uses).
+- **Spam check.** Its pages load Google's reCAPTCHA, which tells people from bots, so Google sees your IP address and browser too. [Google's privacy policy](https://policies.google.com/privacy) covers that.
+- **What you enter.** Your message, your account and your invoices go through Squarespace and stay there. Card details go straight to the payment processor.
+
+Squarespace also uses some of this for its own purposes, such as keeping its service secure. [Its privacy policy](https://www.squarespace.com/privacy) explains how.
 
 <!-- If the project also ships an app, add a section for it: what it stores, where, and what it sends (if anything). -->
 

@@ -27,7 +27,7 @@ The website is also offered in other languages. Those versions were translated a
 The contact form, invoices, payments and client accounts are at https://billing.wizarddeosolutions.com/, which runs on Squarespace. Unlike this website, the back office is heavily tracked, and that's on purpose: for security, and because it's the side that handles invoices, payments and the card industry's security rules (PCI).
 
 - **Your visit.** Squarespace records your IP address, your approximate location, your browser and operating system, the page that sent you, and which pages you open and when. Deovandski can see this.
-- **Cookies.** Squarespace sets them as soon as you open a page. Some are needed for the login and payments. Others recognize your browser when you come back and follow your visit (`ss_cvr` for up to two years, `ss_cvt` for 30 minutes). Squarespace has [the full list](https://support.squarespace.com/hc/en-us/articles/360001264507-The-cookies-Squarespace-uses).
+- **Cookies.** A banner asks you first. Cookies that the login and payments need are set either way. Those that recognize your browser when you come back and follow your visit (`ss_cvr` for up to two years, `ss_cvt` for 30 minutes) are only set if you accept them. Your answer is remembered for 30 days. Squarespace has [the full list](https://support.squarespace.com/hc/en-us/articles/360001264507-The-cookies-Squarespace-uses).
 - **Spam check.** Its pages load Google's reCAPTCHA, which tells people from bots, so Google sees your IP address and browser too. [Google's privacy policy](https://policies.google.com/privacy) covers that.
 - **What you enter.** Your message, your account and your invoices go through Squarespace and stay there. Card details go straight to the payment processor.
 

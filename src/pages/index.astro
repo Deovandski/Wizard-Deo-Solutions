@@ -41,7 +41,7 @@ const moreReading = [
   { href: REPO_URL, title: 'GitHub', text: GITHUB_LINE },
   { href: COMPANY.stoneridgeBlogs, title: 'Stoneridge Software Blogs', text: STONERIDGE_LINE },
 ];
-const hasLinkedIn = (await getCollection('recommendations')).length + (await getCollection('linkedinPosts')).length > 0;
+const hasLinkedIn = (await getCollection('recommendations')).length > 0;
 
 /** The minigames a visitor can pick from. Deovandski, 2026-12-22: "Make both available". */
 const games = [

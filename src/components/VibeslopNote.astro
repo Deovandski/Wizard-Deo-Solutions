@@ -1,0 +1,36 @@
+---
+/**
+ * VibeslopNote: the note behind "Vibeslop" in the home page's headline and "vibe slop" under Our philosophy: what it is
+ * and what it isn't (Deovandski, 2027-01-02, #83). Claude drafted the words, and Deovandski reviews them.
+ */
+import NoteDialog from './reusable/NoteDialog.astro';
+import { VIBESLOP_NOTE } from '../lib/home';
+---
+<NoteDialog id={VIBESLOP_NOTE} label="What is vibeslop?">
+  <div class="vibeslop">
+    <h2>What is vibeslop?</h2>
+    <p>Code that AI wrote and nobody really checked. It looks finished, until someone has to use it, fix it or build on it.</p>
+    <h3>What it is</h3>
+    <ul>
+      <li>An app that shines in the demo, then breaks with real people and real data.</li>
+      <li>Code that nobody on the team can explain.</li>
+      <li>Prompt after prompt until it seems to work, with no plan, no tests and no review.</li>
+    </ul>
+    <h3>What it is not</h3>
+    <ul>
+      <li>Everything AI helps to write. With a plan, tests and a person who reviews it, AI-written code can be solid.</li>
+      <li>A quick prototype to try out an idea. It only turns into slop when it ships as is.</li>
+      <li>Any messy code. People wrote plenty of that long before AI!</li>
+    </ul>
+  </div>
+</NoteDialog>
+
+<style>
+  .vibeslop { font-size: calc(17px * var(--scale)); line-height: 1.5; }
+  h2, h3 { margin: 0 0 8px; color: #fff; font-family: var(--display); line-height: 1.15; }
+  h2 { font-size: calc(28px * var(--scale)); }
+  h3 { margin-top: 18px; color: var(--note-accent); font-size: calc(21px * var(--scale)); }
+  p, ul { margin: 0; }
+  ul { padding-inline-start: 1.2em; }
+  li + li { margin-top: 6px; }
+</style>

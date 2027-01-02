@@ -125,6 +125,7 @@ const { nodes, label = 'Sections', close = 'Close', class: className } = Astro.p
   .cmap--open .cmap__disc { width: var(--_c); }
   .cmap--open .cmap__title { position: absolute; }
   .cmap--open:not(.cmap--moving) .cmap__title { width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); }
+  .cmap--open:not(.cmap--moving) .cmap__title :global(:is(a, button)) { visibility: hidden; } /* the title is out of sight here, so the Tab key skips what's in it */
   .cmap--open .cmap__nodes { grid-area: n; display: flex; flex-direction: column; align-items: flex-start; gap: clamp(6px, 2.4vh, 24px); padding-inline-start: calc(var(--_c) / 2 + 30px); }
   .cmap--open .cmap__node:nth-child(n) { place-self: auto; margin: 0; align-content: center; width: auto; min-width: 0; max-width: 100%; min-height: 44px; padding: 8px 16px; }
   .cmap--open .cmap__node b { font-size: calc(19px * var(--_s)); }

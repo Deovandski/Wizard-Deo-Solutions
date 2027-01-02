@@ -70,8 +70,7 @@ export const WEBSITES: { name: string; href: string; text: string }[] = [
   { name: 'Wanderer', href: 'https://wanderer.husbandoutworld.com/tech-specs/', text: 'Rust, WebAssembly, WebGL 2, Astro, TypeScript' },
   { name: 'SoundAlike', href: 'https://soundalike.husbandoutworld.com/tech-specs/', text: 'Astro, TypeScript, WebLLM, Transformers.js' },
   { name: 'Sinoi the Fisherman', href: 'https://sinoi.husbandoutworld.com/tech-specs.html', text: 'Godot, GDScript, Python, HTML' },
-  // Its home page until its Tech Specs page is online.
-  { name: 'LED Framework', href: 'https://deovandski.github.io/Deo-s-Framework16-LED-Matrix-Manager/', text: 'C#, .NET, WPF, HTML, CSS, JavaScript' },
+  { name: 'LED Framework', href: 'https://deovandski.github.io/Deo-s-Framework16-LED-Matrix-Manager/tech-specs/', text: 'C#, .NET, WPF, HTML, CSS, JavaScript' },
 ];
 
 /** CEO & Founder: Deo's short story, paragraphs as HTML. The facts and most of the words are his, from deovandski.com

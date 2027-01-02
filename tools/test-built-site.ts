@@ -115,7 +115,7 @@ test('every language gets its own copy of each page', () => {
   assert.match(ar, /<html[^>]* dir="rtl"/);
   assert.match(ja, /<p>ja:Cats <b>sleep<\/b> a lot\.<\/p>/);
   assert.match(ja, /<a href="\/ja\/notes\/">/, 'a link stays in the language');
-  assert.ok(ja.includes('https://example.org/x') && ja.includes('/_astro/cat.123.webp') && ja.includes('href="/_astro/site.css"'), 'other sites and files do not move');
+  assert.ok(ja.includes('href="https://example.org/x"') && ja.includes('/_astro/cat.123.webp') && ja.includes('href="/_astro/site.css"'), 'other sites and files do not move');
   assert.match(ja, /i18n-banner[^>]*>AI翻訳 <a href="\/"/);
   assert.match(ja, /rel="canonical" href="https:\/\/example\.com\/ja\/"/);
   // Nothing of the Arabic one is translated: it says so, and search engines leave it out.

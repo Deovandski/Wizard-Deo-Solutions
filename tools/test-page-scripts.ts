@@ -129,10 +129,10 @@ test('the gear opens Settings, with the language and the size in use', async () 
 });
 
 test('another language opens the same page in it, and is remembered', async () => {
-  for (const [from, to, address] of [['/notes/#two', 'ja', '/ja/notes/#two'], ['/ja/notes/', 'en', '/notes/'], ['/ja/notes/', 'pt', '/pt/notes/'], ['/', 'ar', '/ar/']]) {
+  for (const [from, to, address] of [['/notes/#two', 'ja', '/ja/notes/#two'], ['/ja/notes/', 'en', '/notes/'], ['/ja/notes/', 'pt', '/pt/notes/'], ['/', 'ar', '/ar/'], ['//example.org/', 'en', '//example.org/']]) {
     await settings(`https://example.com${from}`);
     await pick(to);
-    assert.deepEqual([page.went, page.saved(KEY()).lang], [[address], to]);
+    assert.deepEqual([page.went, page.saved(KEY()).lang], [[`https://example.com${address}`], to]);
   }
 });
 
@@ -141,7 +141,7 @@ test("the banner's link to English is a choice too", async () => {
   page.find('main').innerHTML = '<a href="/notes/" data-lang-switch="en"><b>English</b></a>';
   const click = page.click('main b');
   assert.ok(click.defaultPrevented);
-  assert.deepEqual([page.went, page.saved(KEY()).lang], [['/notes/'], 'en']);
+  assert.deepEqual([page.went, page.saved(KEY()).lang], [['https://example.com/notes/'], 'en']);
 });
 
 test('the text size changes at once and is remembered', async () => {

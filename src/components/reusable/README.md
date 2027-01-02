@@ -1,6 +1,6 @@
 # Reusable components
 
-Components here follow "Build reusable components" in CLAUDE.md: one `.astro` file each, no imports from the
+Components here follow [.claude/rules/components.md](../../../.claude/rules/components.md): one `.astro` file each, no imports from the
 site, everything in through props or data attributes, scoped styles themed with CSS custom properties.
 Copy one into another repo as is.
 

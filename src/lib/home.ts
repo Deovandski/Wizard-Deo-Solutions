@@ -21,6 +21,8 @@ export const PHILOSOPHY: { title: string; paragraphs: string[]; websites?: boole
     title: 'Async Availability',
     paragraphs: [
       'Got an issue your in-house devs can’t crack? Or a task that keeps sliding down the list? Send it our way. We do ad hoc support across many tech stacks, mostly X++, React.js, C# and PHP.',
+      // Deovandski asked for this line on 2027-01-02: the other stacks in WEBSITES, below. Change both.
+      'We also work with .NET, WPF, TypeScript, JavaScript, HTML, CSS, Astro, Python, Rust, WebAssembly, WebGL, WebLLM, Transformers.js, Godot and Squarespace.',
     ],
   },
   {
@@ -61,7 +63,7 @@ export const PHILOSOPHY: { title: string; paragraphs: string[]; websites?: boole
 
 /** The table under "AI is a tool, not the solution" (Deovandski, 2027-01-02): the websites he picked, with the names he
  *  gave them. Each links to its own Tech Specs, and its stack comes from that page and the code. No version numbers,
- *  so a row stays true when a site updates its tools. */
+ *  so a row stays true when a site updates its tools. A new tool also goes in Async Availability, above. */
 export const WEBSITES: { name: string; href: string; text: string }[] = [
   { name: 'Wizard Deo Solutions', href: url('tech-specs/'), text: 'Astro, TypeScript, Squarespace' },
   { name: 'Vraki Atlas', href: 'https://atlas.husbandoutworld.com/tech-specs/', text: 'Astro, TypeScript' },
@@ -70,8 +72,7 @@ export const WEBSITES: { name: string; href: string; text: string }[] = [
   { name: 'Wanderer', href: 'https://wanderer.husbandoutworld.com/tech-specs/', text: 'Rust, WebAssembly, WebGL 2, Astro, TypeScript' },
   { name: 'SoundAlike', href: 'https://soundalike.husbandoutworld.com/tech-specs/', text: 'Astro, TypeScript, WebLLM, Transformers.js' },
   { name: 'Sinoi the Fisherman', href: 'https://sinoi.husbandoutworld.com/tech-specs.html', text: 'Godot, GDScript, Python, HTML' },
-  // Its home page until its Tech Specs page is online.
-  { name: 'LED Framework', href: 'https://deovandski.github.io/Deo-s-Framework16-LED-Matrix-Manager/', text: 'C#, .NET, WPF, HTML, CSS, JavaScript' },
+  { name: 'LED Framework', href: 'https://deovandski.github.io/Deo-s-Framework16-LED-Matrix-Manager/tech-specs/', text: 'C#, .NET, WPF, HTML, CSS, JavaScript' },
 ];
 
 /** CEO & Founder: Deo's short story, paragraphs as HTML. The facts and most of the words are his, from deovandski.com

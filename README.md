@@ -29,7 +29,8 @@ It moved here from Squarespace in December 2026. The **contact form**, **invoici
 | `npm run build` | Astro builds `dist/`, then every language goes into `_site/` |
 | `npm run preview` | Serves `_site/` at the base path, the way GitHub Pages does |
 | `npm run i18n -- status` | How much of each language is translated (`todo`, `apply`, `prune`, `rehash` too) |
-| `npm test` | Tests the LinkedIn import on made-up data, and that the rules in `.claude/rules/` point at files that exist |
+| `npm test` | Tests the LinkedIn import on made-up data, the stored translations, the rules in `.claude/rules/`, the workflows' time limits and a move to another address |
+| `npm run template:diff` | Which shared files differ from the [repository template](https://github.com/Deovandski/Deovandski-repo-template) |
 | `npm run test:report` | The same tests, plus how much of the code they run. The badges at the top show both numbers, drawn by [Repo-Badges](https://github.com/Deovandski/Repo-Badges) |
 | `npm run perf` | What each page costs a visitor, against `perf-budget.json` |
 | `npm run photos:strip-gps` | Takes the location out of every picture; run it before committing a photo (`-- --check` only looks) |

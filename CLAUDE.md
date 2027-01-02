@@ -21,7 +21,7 @@ Deovandski, 2026-12-06: "on the original repo owned by Deovandski, any changes p
 - **No secrets in git:** no `.env`, keys, certificates or store identities (`.gitignore` and CI cover the usual ones).
 - **The Vraki typeface** (if this repo includes it) is not MIT and must not be altered. Copy it unaltered from HusbandOutWorld's `Logo and Font` into `public/fonts/` with its `LICENSE.md`. Text shown in it is English letters: mark it `translate="no"`.
 - **Keep the disclosure honest.** When AI does a new kind of work, add a row to AI-DISCLOSURE.md. Commits Claude contributes to carry `Co-Authored-By: Claude`.
-- **Privacy:** anything the site stores or sends must be listed in PRIVACY.md and in the site's Privacy section.
+- **Privacy:** anything the site stores or sends must be listed in PRIVACY.md, which is also the site's `/privacy/` page.
 - **Plain English** in docs, commits and PRs: short sentences, no jargon the author didn't use first.
 
 ## Rules for each subject
@@ -39,6 +39,7 @@ More rules are in [.claude/rules/](.claude/rules), one file per subject. Claude 
 | [publishing.md](.claude/rules/publishing.md) | The build, tests, the workflows and their locked actions, the address, the installed app, search engines and AI readers |
 | [site-parts.md](.claude/rules/site-parts.md) | The menu, Settings, the loading screen, the link preview, the missing page |
 | [translations.md](.claude/rules/translations.md) | The 14 languages. **Never hard-code visible English in TypeScript,** and translate in batches, after a change merges or when asked |
+| [workflows.md](.claude/rules/workflows.md) | The workflows: keeping pull request checks fast, time limits, scheduled runs |
 
 A new subject gets a new file there with its own `paths:`, never a longer page here. `npm test` checks that every `paths:` line finds something and that this table lists every file.
 
@@ -79,6 +80,7 @@ Many PRs are open at once and merge in any order, so build every repo to keep th
 |---|---|
 | Add a page | A file in `src/pages/` (`about.astro` → `/about/`). Wrap it in `<Base title="…" description="…">`. Add it to `NAV` in `src/lib/site.ts` if it belongs in the menu. |
 | Add many similar pages (chapters, lore entries) | A content collection: a folder in `src/content/`, its schema in `src/content.config.ts`, and a `[...slug].astro` page that lists or renders it (copy `blog`). The schema is the contract: `npm run check` fails on a file that doesn't match it. |
+| Bring in a fix from the template | `npm run template:diff` lists the shared files that are behind [the template](https://github.com/Deovandski/Deovandski-repo-template), were changed here or are missing. `-- <file>` shows one, `-- --take <file>` takes it. A fix to a shared file here belongs in the template too: say so in the PR. Left out here on purpose (Deovandski, 2027-01-01, #85): the first-visit window, the optional parts, store pages and internal sites. |
 | Change the header, footer or anything on every page | `src/layouts/Base.astro` or a component in `src/components/`. Never paste the header into a page. |
 | Link inside the site | `url('notes/')` from `src/lib/site.ts`, never a bare `/notes/` (the base path differs per repo, and `tools/i18n.ts` moves `url()` links into each language). |
 | Add a script | A `.ts` file in `src/scripts/`, imported from a `<script>` tag in a page or component. Text it shows comes from `t("key")` (see [translations.md](.claude/rules/translations.md)). |

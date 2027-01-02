@@ -16,7 +16,7 @@ Copy one into another repo as is.
 | [PixelLoader.astro](PixelLoader.astro) | A full-screen "one moment" cover while a page loads: a pixel-art sprite (drawn from shapes on a 32 × 32 grid at build time, no image file) under a speech bubble. Lifts once the page's scripts and fonts are ready. From Deovandski/Deovandski (Deovandski#337), unchanged. | Every page (first in `Base.astro`): Peeta, "Please wait a sec" (#21) |
 | [ShrugDeo.astro](ShrugDeo.astro) | Pixel Deo in his yellow robes, shrugging: shoulders and open palms up, brows raised. Drawn at build time into one inline SVG from his sprite (`pixel-deo/`), with no image file and no script. Shrugs again every few seconds; holds still with reduced motion. From Deovandski/Deovandski (Deovandski#618). | 404 page (#42) |
 | [TerminalScreen.astro](TerminalScreen.astro) | An old-school computer terminal (green on black, amber headings, scan lines, blinking cursor) that types its text out one character at a time, fast. Click or any key shows it all; reduced motion shows it all at once. New here (nothing like it in the other repos). | Stats for nerds (`/debug/`, #19) |
-| [QuoteCards.astro](QuoteCards.astro) | Cards of someone's own words: a quote with who said it, or a post with its date and a link to the original. Columns by width, no script. New here (nothing like it in the other repos). | Recommendations and LinkedIn posts (`LinkedInSections.astro`) |
+| [QuoteCards.astro](QuoteCards.astro) | Cards of someone's own words: a quote with who said it. Columns by width, no script. New here (nothing like it in the other repos). | Recommendations (`LinkedInSections.astro`) |
 | [BugStorm.astro](BugStorm.astro), with its code in [bug-storm/](bug-storm) | An arcade minigame: a wizard cat on a server in the middle casts at bugs from every side, a bit like Asteroids. Five waves, a spell to pick after each one, and a boss that keeps coming back; mouse, touch or keyboard. Its code loads when it's on screen. New here. | Bug storm |
 | [BugsVsWizard.astro](BugsVsWizard.astro) | A lane defense minigame: bugs march on five servers, the wizard cat throws spells, and the bugs you squash earn guardrails to put on the lanes. Five short waves; mouse, touch or keyboard. The game's code, in `bugs-vs-wizard/`, downloads only once it is on screen. New here. | Bugs vs. Wizard |
 | [FlowChart.astro](FlowChart.astro) | A flowchart in plain HTML and CSS: steps in order (boxes, pills, six-sided choices, drum-shaped stores, dashed warnings) joined by arrows, with branches side by side. Runs down, or across on a wide box. No chart library, so its text is translated, read aloud and flipped for right-to-left like any other page text. From Deovandski/Deovandski (Deovandski#401), unchanged. | Tech Specs (`/tech-specs/`) |
@@ -29,7 +29,6 @@ Copy one into another repo as is.
 | [PopupCard.astro](PopupCard.astro) | A card that pops up over the page when a link to its #name is pressed; without JavaScript the link goes where it points. ×, Esc and a press outside close it. New here. | The prompt engineering course: "Work with me" |
 | [Certificate.astro](Certificate.astro) | A certificate of completion drawn in the browser: type a name, see it on the picture, save it as a PNG. The name isn't saved or sent. Usage, options and theming are at the top of the file. New here. | The prompt engineering course |
 | [HourCost.astro](HourCost.astro) | A slider for how many hours, and what they cost at a rate. New here. | Services, on the home page |
-| [SlopFixer.astro](SlopFixer.astro) | A minigame: zap the broken pieces of an AI-looking page to bring the tidy one back, before the AI helper breaks them again. Three rounds against the clock; mouse, touch or keyboard. New here. | Nowhere now (Fix the slop, until 2026-12-22) |
 
 ## NavMenu
 
@@ -221,19 +220,17 @@ always left to right and `translate="no"`. Theme with `--term-bg`, `--term-ink`,
 ---
 import QuoteCards from './reusable/QuoteCards.astro';
 ---
-<QuoteCards items={[{ text: ['First line', '', 'Second paragraph'], by: 'Ada', detail: 'Engineer, Acme', date: '2025-03-14' }]} />
+<QuoteCards items={[{ text: ['First line', '', 'Second paragraph'], by: 'Ada', detail: 'Engineer, Acme' }]} />
 ```
 
 | Prop | Default | |
 |---|---|---|
-| `items` | (required) | `{ text, by?, detail?, date?, href?, lang? }`. `text` is a list of lines, with `''` between paragraphs. `lang` is the language it's written in (`en` when left out). |
-| `max` | none | Cuts a longer text at a word and adds "…". Only for items with an `href`, so the rest is always one press away. |
-| `linkLabel` | `"Read more"` | The text of the link to `href`. |
+| `items` | (required) | `{ text, by?, detail?, lang? }`. `text` is a list of lines, with `''` between paragraphs. `lang` is the language it's written in (`en` when left out). |
 | `class` | none | Extra class. |
 
-The words, names and dates are `translate="no"`: they stay as their author wrote them. Theme with `--quote-bg`,
-`--quote-border`, `--quote-text`, `--quote-muted`, `--quote-accent` and `--quote-min` (the narrowest card, `19rem`).
+The words and names are `translate="no"`: they stay as their author wrote them. Theme with `--quote-bg`,
+`--quote-border`, `--quote-text`, `--quote-muted` and `--quote-min` (the narrowest card, `19rem`).
 
-## BugStorm, BugsVsWizard, CircuitMap, CircuitSky, FlowChart, HourCost, LinkCards and SlopFixer
+## BugStorm, BugsVsWizard, CircuitMap, CircuitSky, FlowChart, HourCost and LinkCards
 
 The comment at the top of each file has a usage example, every prop and slot, and its theming variables.

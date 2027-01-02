@@ -1,34 +1,26 @@
 ---
-// Cards of someone's own words: a quote with who said it, or a post with its date and a link to the original.
+// Cards of someone's own words: a quote with who said it.
 //
-//   <QuoteCards items={[{ text: ['First line', '', 'Second paragraph'], by: 'Ada', detail: 'Engineer, Acme', date: '2025-03-14' }]} />
-//   <QuoteCards items={posts} max={280} linkLabel="Read it on LinkedIn" />
+//   <QuoteCards items={[{ text: ['First line', '', 'Second paragraph'], by: 'Ada', detail: 'Engineer, Acme' }]} />
 //
-// Options: items (text is a list of lines, '' between paragraphs; by, detail, date YYYY-MM-DD, href and lang are
-// optional), max (cut longer texts at a word, for items with an href only), linkLabel. The words, names and dates are
-// translate="no": they stay as their author wrote them, and each card runs in the direction of its text. Theme with --quote-bg, --quote-border, --quote-text,
-// --quote-muted, --quote-accent and --quote-min (the narrowest card). New here; nothing like it in the other repos.
-interface Item { text: string[]; by?: string; detail?: string; date?: string; href?: string; lang?: string }
-interface Props { items: Item[]; max?: number; linkLabel?: string; class?: string }
-const { items, max, linkLabel = 'Read more', class: className } = Astro.props;
+// Options: items (text is a list of lines, '' between paragraphs; by, detail and lang are optional). The words and names
+// are translate="no": they stay as their author wrote them, and each card runs in the direction of its text. Theme with
+// --quote-bg, --quote-border, --quote-text, --quote-muted and --quote-min (the narrowest card). New here; nothing like it in the other repos.
+interface Item { text: string[]; by?: string; detail?: string; lang?: string }
+interface Props { items: Item[]; class?: string }
+const { items, class: className } = Astro.props;
 
-function paragraphs(item: Item): string[][] {
-  let text = item.text.join('\n');
-  if (max && item.href && text.length > max) text = `${text.slice(0, max).replace(/\s+\S*$/, '')}…`;
-  return text.split(/\n{2,}/).map((p) => p.split('\n'));
-}
+const paragraphs = (item: Item): string[][] => item.text.join('\n').split(/\n{2,}/).map((p) => p.split('\n'));
 ---
 <div class:list={['quote-cards', className]} style={`--quote-columns: ${Math.min(items.length, 3)}`}>
   {items.map((item) => (
     <figure dir="auto">
-      <blockquote cite={item.href} lang={item.lang ?? 'en'} translate="no">
+      <blockquote lang={item.lang ?? 'en'} translate="no">
         {paragraphs(item).map((lines) => <p>{lines.map((line, i) => <Fragment>{i > 0 && <br />}{line}</Fragment>)}</p>)}
       </blockquote>
       <figcaption>
         {item.by && <strong translate="no">{item.by}</strong>}
         {item.detail && <span translate="no">{item.detail}</span>}
-        {item.date && <time datetime={item.date} translate="no">{item.date}</time>}
-        {item.href && <a href={item.href}>{linkLabel}</a>}
       </figcaption>
     </figure>
   ))}
@@ -45,5 +37,4 @@ function paragraphs(item: Item): string[][] {
   blockquote p { margin: 0 0 .8em; }
   figcaption { display: grid; gap: 2px; font-size: .88em; color: var(--quote-muted, inherit); }
   figcaption strong { color: var(--quote-text, inherit); }
-  figcaption a { color: var(--quote-accent, inherit); font-weight: 600; justify-self: start; margin-top: 4px; }
 </style>

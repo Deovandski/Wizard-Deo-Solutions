@@ -1,13 +1,12 @@
 ---
-// The Recommendations and LinkedIn posts sections. Put <LinkedInSections /> on a page: each section shows only when
-// something was picked for it (docs/LINKEDIN.md), so with nothing picked the page has no empty headings.
+// The Recommendations section. Put <LinkedInSections /> on a page: it shows only when something was picked for it
+// (docs/LINKEDIN.md), so with nothing picked the page has no empty heading.
 import { getCollection } from 'astro:content';
 import QuoteCards from './reusable/QuoteCards.astro';
 
 // Under a recommendation: the person's name and position, nothing else (Deo, 2026-12-22). The date only sets the order.
 const newest = (a: { data: { date?: string } }, b: { data: { date?: string } }) => (b.data.date ?? '').localeCompare(a.data.date ?? '');
 const recommendations = (await getCollection('recommendations')).sort(newest);
-const posts = (await getCollection('linkedinPosts')).sort(newest);
 ---
 {recommendations.length > 0 && (
   <section id="recommendations" class="linkedin">
@@ -16,15 +15,7 @@ const posts = (await getCollection('linkedinPosts')).sort(newest);
     <QuoteCards items={recommendations.map(({ data: r }) => ({ text: r.text, lang: r.lang, by: r.name, detail: [r.jobTitle, r.company].filter(Boolean).join(', ') }))} />
   </section>
 )}
-{posts.length > 0 && (
-  <section id="linkedin-posts" class="linkedin">
-    <h2>From LinkedIn</h2>
-    <p class="lede">A few of Deovandski's posts.</p>
-    <QuoteCards items={posts.map(({ data: p }) => ({ ...p, href: p.link }))} max={320} linkLabel="Read it on LinkedIn" />
-  </section>
-)}
 
 <style>
-  /* --share-accent is the site's accent for text: dark enough to read on the light background. */
-  .linkedin { --quote-border: var(--rule); --quote-text: var(--ink); --quote-muted: var(--ink-soft); --quote-accent: var(--share-accent); }
+  .linkedin { --quote-border: var(--rule); --quote-text: var(--ink); --quote-muted: var(--ink-soft); }
 </style>

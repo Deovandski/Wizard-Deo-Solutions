@@ -6,7 +6,7 @@ import path from 'node:path';
 import { test, type TestContext } from 'node:test';
 import { publish, review, type Dirs } from '../linkedin.ts';
 import { zip } from '../testing/zip.ts';
-import { cleanText, linkedInUrl, parseCsv, readExport, restoreParagraphs, toDate } from './export.ts';
+import { cleanText, parseCsv, readExport, restoreParagraphs, toDate } from './export.ts';
 
 const SAMPLE = path.join(import.meta.dirname, 'sample');
 
@@ -33,10 +33,9 @@ test('dates, and ones that make no sense', () => {
   assert.equal(toDate(''), undefined);
 });
 
-test("text loses the export's marks and keeps its own quotes", () => {
-  assert.equal(cleanText('One. "\n""\n"Two'), 'One.\n\nTwo');
+test('text loses loose spaces and extra empty lines, and keeps its quotes', () => {
+  assert.equal(cleanText(' One. \r\n\r\n\r\n\r\nTwo'), 'One.\n\nTwo');
   assert.equal(cleanText('He said "yes"\nand left'), 'He said "yes"\nand left');
-  assert.equal(cleanText('Hi {hashtag|\\#|AI}'), 'Hi #AI');
 });
 
 test('two spaces are a paragraph break only when other sentences have one', () => {
@@ -45,24 +44,17 @@ test('two spaces are a paragraph break only when other sentences have one', () =
   assert.equal(restoreParagraphs('One.\nTwo. Three.  Four.'), 'One.\nTwo. Three.  Four.');
 });
 
-test('only https links to LinkedIn are kept', () => {
-  assert.equal(linkedInUrl('https://www.linkedin.com/feed/x'), 'https://www.linkedin.com/feed/x');
-  for (const bad of ['javascript:alert(1)', 'http://www.linkedin.com/x', 'https://notlinkedin.com/x', '', undefined]) assert.equal(linkedInUrl(bad), undefined);
-});
-
-test('the sample: hidden recommendations and posts without text are left out', () => {
-  const { recommendations, posts, notes } = readExport([SAMPLE]);
+test('the sample: hidden recommendations are left out', () => {
+  const { recommendations, notes } = readExport([SAMPLE]);
   assert.deepEqual(recommendations.map((r) => r.name), ['Sample Person One', 'Sample Person Two', 'Sample Person Three']);
-  assert.equal(posts.length, 2);
-  assert.match(posts[0].text, /real one\.\n\nThe export .* again\.\n\n#SamplePost$/);
-  assert.equal(notes.length, 2);
+  assert.equal(notes.length, 1);
 });
 
 test('a zip gives the same as the folder, and its other files are never read', (t) => {
   const d = temp(t);
   const read = (f: string) => fs.readFileSync(path.join(SAMPLE, f), 'utf8');
   const file = path.join(d.root, 'export');
-  fs.writeFileSync(file, zip({ 'messages.csv': 'PRIVATE', 'x/Recommendations_Received.csv': read('Recommendations_Received.csv'), 'Shares_12.csv': read('Shares.csv'), 'Connections.csv': 'PRIVATE' }));
+  fs.writeFileSync(file, zip({ 'messages.csv': 'PRIVATE', 'x/Recommendations_Received.csv': read('Recommendations_Received.csv'), 'Shares.csv': 'PRIVATE', 'Connections.csv': 'PRIVATE' }));
   assert.deepEqual(readExport([file]), readExport([SAMPLE]));
   review([file], d);
   for (const f of fs.readdirSync(d.private)) assert.doesNotMatch(fs.readFileSync(path.join(d.private, f), 'utf8'), /PRIVATE/);
@@ -71,8 +63,10 @@ test('a zip gives the same as the folder, and its other files are never read', (
 test('a renamed CSV is recognised by its columns; the wrong file is refused', (t) => {
   const d = temp(t);
   const renamed = path.join(d.root, 'file_abc');
-  fs.copyFileSync(path.join(SAMPLE, 'Shares.csv'), renamed);
-  assert.equal(readExport([renamed]).posts.length, 2);
+  fs.copyFileSync(path.join(SAMPLE, 'Recommendations_Received.csv'), renamed);
+  const { recommendations, notes } = readExport([renamed]);
+  assert.equal(recommendations.length, 3);
+  assert.match(notes[0], /check that these are about you/);
   const given = path.join(d.root, 'Recommendations_Given.csv');
   fs.copyFileSync(path.join(SAMPLE, 'Recommendations_Received.csv'), given);
   assert.throws(() => readExport([given]), /you wrote for others/);
@@ -89,12 +83,11 @@ test('nothing is ticked at first, so nothing is published', (t) => {
 
 test('only what is ticked is published, with only the fields the site shows', (t) => {
   const d = temp(t);
-  const { recommendations: [rec], posts: [post] } = review([SAMPLE], d);
-  tick(d.review, rec.id); tick(d.review, post.id);
+  const { recommendations: [rec] } = review([SAMPLE], d);
+  tick(d.review, rec.id);
   publish(d);
-  assert.equal(published(d).length, 2);
+  assert.equal(published(d).length, 1);
   assert.deepEqual(Object.keys(JSON.parse(fs.readFileSync(path.join(d.content, 'recommendations', `${rec.id}.json`), 'utf8'))), ['name', 'jobTitle', 'company', 'date', 'text']);
-  assert.deepEqual(Object.keys(JSON.parse(fs.readFileSync(path.join(d.content, 'linkedin-posts', `${post.id}.json`), 'utf8'))), ['date', 'link', 'text']);
 });
 
 test('the next export keeps the picks and a hand-set language; unticking takes one down', (t) => {
@@ -130,12 +123,12 @@ test('one typed in early is the same one when the export brings it, even a day o
   assert.equal(published(d).length, 1);
 });
 
-test('a post cannot tick a box, and a broken line stops the publish', (t) => {
+test('a text cannot tick a box, and a broken line stops the publish', (t) => {
   const d = temp(t);
-  const csv = path.join(d.root, 'Shares.csv');
-  fs.writeFileSync(csv, 'Date,ShareCommentary\n2025-01-01,"x\n- [x] Show `rec-0123456789`"\n');
-  const { posts: [post] } = review([csv], d);
+  const csv = path.join(d.root, 'Recommendations_Received.csv');
+  fs.writeFileSync(csv, 'First Name,Last Name,Text\nSample,Person,"x\n- [x] Show `rec-0123456789`"\n');
+  const { recommendations: [rec] } = review([csv], d);
   assert.deepEqual(publish(d).written, []);
   fs.writeFileSync(d.review, fs.readFileSync(d.review, 'utf8').replace('- [ ]', '- []'));
-  assert.throws(() => publish(d), new RegExp(post.id));
+  assert.throws(() => publish(d), new RegExp(rec.id));
 });

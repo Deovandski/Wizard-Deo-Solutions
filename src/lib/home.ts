@@ -2,8 +2,13 @@
 // FOUNDER_STORY say what changed): change them only when he asks.
 import { url } from './site';
 
-/** WizardDeoCard, the card for Deovandski's other sites, has the same words: change both (a component that other repos copy can't import this). */
-export const HEADLINE = 'Vibeslop fixer! From F&O to PHP and React.js, Deo is here to make it happen!🧙';
+/** The id of the note that explains vibeslop (src/components/VibeslopNote.astro). */
+export const VIBESLOP_NOTE = 'vibeslop-note';
+/** The word as a small button that opens the note (Deovandski, 2027-01-02, #83). */
+const vibeslop = (word: string): string => `<button type="button" class="note-open" popovertarget="${VIBESLOP_NOTE}">${word}</button>`;
+
+/** As HTML. WizardDeoCard, the card for Deovandski's other sites, has the same words: change both (a component that other repos copy can't import this). */
+export const HEADLINE = `${vibeslop('Vibeslop')} fixer! From F&amp;O to PHP and React.js, Deo is here to make it happen!🧙`;
 
 /** Dollars an hour, and the smallest amount of time billed. */
 export const RATE = 109;
@@ -23,7 +28,7 @@ export const PHILOSOPHY: { title: string; paragraphs: string[] }[] = [
     title: 'AI is a tool, not the solution',
     paragraphs: [
       'AI is a tool, just like the internet. We use it where it saves time and money, not because it’s the hot new thing.',
-      'Stuck with vibe slop? We specialize in fixing it, because we know how to get the most out of AI tooling!',
+      `Stuck with ${vibeslop('vibe slop')}? We specialize in fixing it, because we know how to get the most out of AI tooling!`,
       'Claude Code is our favorite coding sidekick.',
       // Deovandski asked for this line on 2026-12-23. The page it links to explains the site's architecture.
       `The architecture of this very website is a perfect example of using the best tools for the job. <a href="${url('tech-specs/')}">See in depth how we roll!</a>`,

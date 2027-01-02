@@ -28,7 +28,7 @@ function site(name: string, more: Record<string, string> = {}): string {
     'content/i18n/ja/meta.json': json({ name: '日本語', html_lang: 'ja', banner: 'AI翻訳', english: 'English' }),
     'content/i18n/ar/meta.json': json({ name: 'العربية', html_lang: 'ar', dir: 'rtl', banner: 'ترجمة' }),
     'dist/index.html': page('Cats', '<p>Cats <b>sleep</b> a lot.</p><p>Read <a href="/notes/">my notes</a> or <a href="https://example.org/x">theirs</a>.</p><img src="/_astro/cat.123.webp" alt="A cat"><p translate="no">Meow</p>'),
-    'dist/notes/index.html': page('Notes', '<ul><li>One</li><li>Two<ul><li>Deep</li></ul></li></ul><ol><li>First</li></ol><pre>let x = 1;</pre><blockquote><p>Said once.</p></blockquote><table><tr><td>A</td><td>B</td></tr></table><button>Press</button><p hidden>Secret</p><div data-llms-skip>12:00</div><hr><p><em>Soft</em> and <code>hard</code><br>new line</p>'),
+    'dist/notes/index.html': page('Notes', '<ul><li>One</li><li>Two<ul><li>Deep</li></ul></li></ul><ol><li>First</li></ol><pre>let x = 1;</pre><blockquote><p>Said once.</p></blockquote><table><tr><td>A</td><td>B</td></tr></table><button>Press</button><p>A <button class="note-open">word</button> to press.</p><p hidden>Secret</p><div data-llms-skip>12:00</div><hr><p><em>Soft</em> and <code>hard</code><br>new line</p>'),
     'dist/notes/first/index.html': page('First note', '<h2>Why</h2><p>Because.</p>'),
     'dist/hidden/index.html': page('Hidden', '<p>Nobody sees this.</p>', '<meta name="robots" content="noindex">'),
     'dist/_astro/site.css': 'body { color: red }', 'dist/_astro/app.js': 'import "./part.js"; import("./late.js")', 'dist/_astro/part.js': 'let part = 1', 'dist/_astro/late.js': 'let late = 1',
@@ -153,8 +153,8 @@ test('AI tools and search engines get the pages as plain text', () => {
   ok(dir, 'i18n', ['build']);
   assert.match(ok(dir, 'llms'), /3 pages, 1 section\(s\)/);
   assert.equal(read(dir, '_site/notes/index.md').split('\n\n').slice(2).join('\n\n').trim(), [
-    '- One\n- Two\n  - Deep', '1. First', '```\nlet x = 1;\n```', '> Said once.', 'A · B', '---', '*Soft* and `hard`\nnew line',
-  ].join('\n\n'), 'no button, nothing hidden, no clock');
+    '- One\n- Two\n  - Deep', '1. First', '```\nlet x = 1;\n```', '> Said once.', 'A · B', 'A word to press.', '---', '*Soft* and `hard`\nnew line',
+  ].join('\n\n'), 'no button except a word that opens a note, nothing hidden, no clock');
   const cats = read(dir, '_site/index.md');
   assert.match(cats, /^# Cats\n\n> About Cats\.\n> Web page: https:\/\/example\.com\/\n/);
   assert.match(cats, /Cats \*\*sleep\*\* a lot\.\n\nRead \[my notes\]\(https:\/\/example\.com\/notes\/\) or \[theirs\]\(https:\/\/example\.org\/x\)\./);

@@ -10,7 +10,8 @@
 //
 // What goes into the Markdown: only <main>. The header, footer, Settings dialog and #ui-strings are left out, and so is
 // anything hidden, aria-hidden="true", a form control or button, or marked data-llms-skip (for decorations whose
-// text means nothing read aloud, like a clock's digits).
+// text means nothing read aloud, like a clock's digits). A word that opens a note (NoteDialog's "note-open" button) is
+// part of its sentence, so it stays.
 // Pages under a folder (a content collection, like notes/) get their own section in llms.txt.
 // A page with <meta name="robots" content="noindex"> is left out of everything.
 // Node runs this file directly (it strips the types): `node tools/llms.ts`.
@@ -44,7 +45,7 @@ const BLOCKS = new Set(['P', 'DIV', 'SECTION', 'ARTICLE', 'HEADER', 'FOOTER', 'A
   'DETAILS', 'SUMMARY', 'TABLE', 'TR', 'DL', 'DT', 'DD', 'MAIN', 'ADDRESS']);
 
 const skipped = (el: Element): boolean =>
-  SKIP_TAGS.has(el.tagName) || el.hasAttribute('hidden') || el.hasAttribute('data-llms-skip') ||
+  (SKIP_TAGS.has(el.tagName) && !el.classList.contains('note-open')) || el.hasAttribute('hidden') || el.hasAttribute('data-llms-skip') ||
   el.getAttribute('aria-hidden') === 'true';
 
 const block = (s: string): string => (s.trim() ? `\n\n${s.trim()}\n\n` : '');

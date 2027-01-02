@@ -155,7 +155,7 @@ function browserName(): string {
   return `${name} ${m[2]}`;
 }
 
-async function fromBrowser(): Promise<void> {
+async function fromBrowser(stats: Promise<void>): Promise<void> {
   const mq = (q: string): boolean => matchMedia(q).matches;
   set('path', location.pathname);
   set('pageLang', `${root.lang}${root.dir === 'rtl' ? ' (right to left)' : ''}`);
@@ -199,6 +199,7 @@ async function fromBrowser(): Promise<void> {
   if (!('serviceWorker' in navigator)) set('sw', word('noWorker'));
   else {
     const reg = await timeout(navigator.serviceWorker.getRegistration());
+    await stats; // it brings the worker's version
     const version = term?.querySelector('[data-v="sw"]')?.getAttribute('data-version');
     set('sw', reg ? `${word(navigator.serviceWorker.controller ? 'controlled' : 'notControlled')}${version ? ` · ${version}` : ''} · scope ${new URL(reg.scope).pathname}` : word('none'));
   }
@@ -284,7 +285,8 @@ async function main(): Promise<void> {
   set('memtest', nav.deviceMemory ? `${nav.deviceMemory * 1024 * 1024}K` : '640K');
   live();
   requestAnimationFrame(countFrames);
-  await Promise.all([fromStats(), fromBrowser(), timeout(fromNetwork(), 2500)]);
+  const stats = fromStats();
+  await Promise.all([stats, fromBrowser(stats), timeout(fromNetwork(), 2500)]);
   live();
   term?.addEventListener('terminal:done', () => {
     setInterval(() => { fps = frameCount; frameCount = 0; live(); }, 1000);

@@ -77,6 +77,7 @@ jobs:
             tools/**/*.ts
             !tools/**/*.test.ts
             !tools/**/test-*.ts
+            !tools/testing/*.ts
 
   translations:
     name: Translations (reports only, never blocks)

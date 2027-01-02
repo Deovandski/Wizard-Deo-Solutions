@@ -192,7 +192,7 @@ A test can also pass while the program complains. In my game, two tests printed 
 - **The script knows six kinds of mistakes.** Bigger tools know many more. For Python, look at [mutmut](https://pypi.org/project/mutmut/), and for JavaScript at [Stryker](https://stryker-mutator.io/). The word to search for is "mutation testing".
 - **Some misses don't matter.** If a change makes no difference to anybody, you don't need a test for it.
 - **It gets slow.** Every change runs all of the tests. Use it on the files where a mistake costs money.
-- **It can't find code that is missing.** If nobody thought about expired discount codes, there is no line to break.
+- **It can't find code that is missing.** If nobody thought about expired discount codes, there is no line to break. [Asking your AI what it didn't check](../ask-what-was-not-tested/) finds some of those.
 
 ## Final Thoughts
 

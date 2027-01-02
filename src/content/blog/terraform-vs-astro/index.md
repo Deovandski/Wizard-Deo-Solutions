@@ -132,7 +132,7 @@ $ terraform plan
 Plan: 2 to add, 0 to change, 0 to destroy.
 ```
 
-(The real output lists every setting of both.) Nothing has changed yet. `terraform apply` shows the same plan again and does it after you type `yes`.
+(The real output lists every setting of both.) Nothing has changed yet. `terraform apply` shows the same plan again and does it after you type `yes`. That last step wasn't run for this article, so what you see here stops at the plan.
 
 Read the last line of the plan every time. "0 to destroy" is the part you want to see. When you change a setting that can't be changed in place, Terraform's answer can be to delete the thing and make a new one, and for a repository or a database that is a very bad day.
 

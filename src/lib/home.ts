@@ -21,6 +21,14 @@ export const PHILOSOPHY: { title: string; paragraphs: string[] }[] = [
     title: 'Async Availability',
     paragraphs: [
       'Got an issue your in-house devs can’t crack? Or a task that keeps sliding down the list? Send it our way. We do ad hoc support across many tech stacks, mostly X++, React.js, C# and PHP.',
+    ],
+  },
+  {
+    // Deovandski asked for this one on 2027-01-02. The first two paragraphs are his words with the grammar fixed; the last one moved here from Async Availability.
+    title: 'F&O Development',
+    paragraphs: [
+      'You provide the dev box and the developer account, and you manage access. You own the code. Want to provide a laptop for even more controlled access? Sure thing!',
+      'We work best when you have a DevOps person on your side to coordinate deployments, but we can help if you’re struggling with that.',
       'Need 24/7 F&amp;O support, or have nobody in-house to run the system? Consider a company like Stoneridge Software. It was our CEO’s stepping stone to becoming an F&amp;O-certified technical architect.',
     ],
   },

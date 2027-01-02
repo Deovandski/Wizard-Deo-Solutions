@@ -101,6 +101,6 @@ Start with one. If three people in a row stumble over the same thing, stop testi
 
 ## Final Thoughts
 
-Your AI can test whether the button works. It can't be somebody who has never seen the button. Find one person this week, give them a goal, and hold your tongue for ten minutes. You will come home with a list.
+Your AI can test whether the button works. It can't be somebody who has never seen the button. Find one person this week, give them a goal, and hold your tongue for ten minutes. You will come home with a list. [Writing feedback an AI can act on](../write-feedback-an-ai-can-act-on/) shows how to turn it into changes.
 
 If you would like somebody outside your company to look at your app for the first time, [Wizard Deo Solutions](https://www.wizarddeosolutions.com/) can be that person, notes included.

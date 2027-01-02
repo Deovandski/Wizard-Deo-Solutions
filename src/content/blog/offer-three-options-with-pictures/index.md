@@ -96,7 +96,7 @@ It can take longer to notice. The game has an office where the player borrows mo
 
 ## What this can't do
 
-- **Three options are not all options.** They come from what the agent has seen before. If all three feel wrong, say what is missing instead of picking the least bad one.
+- **Three options are not all options.** They come from what the agent has seen before. If all three feel wrong, say what is missing instead of picking the least bad one. When pictures can't settle it, [build them all, then cut](../build-them-all-then-cut/).
 - **A recommendation can steer you.** Look at the pictures before you read which one it prefers.
 - **A mockup hides the hard parts.** It shows one screen, on one day, with friendly data. Ask what happens with no data, with too much, and in German.
 

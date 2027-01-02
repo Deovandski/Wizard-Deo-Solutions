@@ -1,6 +1,6 @@
 # Reusable components
 
-Components here follow "Build reusable components" in CLAUDE.md: one `.astro` file each, no imports from the
+Components here follow [.claude/rules/components.md](../../../.claude/rules/components.md): one `.astro` file each, no imports from the
 site, everything in through props or data attributes, scoped styles themed with CSS custom properties.
 Copy one into another repo as is.
 
@@ -11,24 +11,26 @@ Copy one into another repo as is.
 | [CredentialList.astro](CredentialList.astro) | Certifications, licences or awards as short rows: the name, who gave it and when, with a link to the proof. No script. Usage, options and theming are at the top of the file. New here (nothing like it in the other repos). | Home page, CEO & Founder |
 | [InstallApp.astro](InstallApp.astro) | An "Install app" button for an installable site (PWA): shown only when the browser can install it right now, otherwise a short line on how (open in Chrome on Android, Share → Add to Home Screen on iPhone), and "You’re using the installed app" inside the app. From Deovandski/Deovandski (Deovandski#292), unchanged. | Settings › App (#17) |
 | [SharePage.astro](SharePage.astro) | A "Share this page" button: the device's share sheet with the page's title and address, or, where there is none, it copies the address and says so. `when="installed"` shows it only inside the installed app (no address bar there). Saves and sends nothing. From Deovandski/Deovandski (Deovandski#452), unchanged. | Settings › App, under Install app, in the installed app only (#27) |
+| [MasterReset.astro](MasterReset.astro) | A button that removes everything a site keeps in this browser (its own local and session storage, offline copies and service worker), so it opens as on a first visit. Asks first, and offers to save a copy of work that only the browser has. Other open tabs start over too. Usage and options are at its top. From vraki-atlas, with its messages in the page so they're translated. A page that saves as it closes can't bring anything back (from Deovandski/Deovandski#726). | Settings |
 | [NavMenu.astro](NavMenu.astro) | The site's main menu: a row of pill links while they fit; when they don't, one button with the current page's name and ▾ that drops down every link (44px rows). It measures itself (a `ResizeObserver`, no fixed breakpoint), so it never wraps onto a second row. A `<details>`, so it works without JavaScript (640px and narrower get the drop-down); closes on Esc, a press outside, following a link, or when the row takes over again. From Deovandski/Deovandski (Deovandski#402); measuring follows HusbandOutWorld#166 (#25). | The header, every page (in `Base.astro`, from `NAV`; #23) |
 | [PixelLoader.astro](PixelLoader.astro) | A full-screen "one moment" cover while a page loads: a pixel-art sprite (drawn from shapes on a 32 × 32 grid at build time, no image file) under a speech bubble. Lifts once the page's scripts and fonts are ready. From Deovandski/Deovandski (Deovandski#337), unchanged. | Every page (first in `Base.astro`): Peeta, "Please wait a sec" (#21) |
 | [ShrugDeo.astro](ShrugDeo.astro) | Pixel Deo in his yellow robes, shrugging: shoulders and open palms up, brows raised. Drawn at build time into one inline SVG from his sprite (`pixel-deo/`), with no image file and no script. Shrugs again every few seconds; holds still with reduced motion. From Deovandski/Deovandski (Deovandski#618). | 404 page (#42) |
 | [TerminalScreen.astro](TerminalScreen.astro) | An old-school computer terminal (green on black, amber headings, scan lines, blinking cursor) that types its text out one character at a time, fast. Click or any key shows it all; reduced motion shows it all at once. New here (nothing like it in the other repos). | Stats for nerds (`/debug/`, #19) |
-| [QuoteCards.astro](QuoteCards.astro) | Cards of someone's own words: a quote with who said it, or a post with its date and a link to the original. Columns by width, no script. New here (nothing like it in the other repos). | Recommendations and LinkedIn posts (`LinkedInSections.astro`) |
+| [QuoteCards.astro](QuoteCards.astro) | Cards of someone's own words: a quote with who said it. Columns by width, no script. New here (nothing like it in the other repos). | Recommendations (`LinkedInSections.astro`) |
 | [BugStorm.astro](BugStorm.astro), with its code in [bug-storm/](bug-storm) | An arcade minigame: a wizard cat on a server in the middle casts at bugs from every side, a bit like Asteroids. Five waves, a spell to pick after each one, and a boss that keeps coming back; mouse, touch or keyboard. Its code loads when it's on screen. New here. | Bug storm |
 | [BugsVsWizard.astro](BugsVsWizard.astro) | A lane defense minigame: bugs march on five servers, the wizard cat throws spells, and the bugs you squash earn guardrails to put on the lanes. Five short waves; mouse, touch or keyboard. The game's code, in `bugs-vs-wizard/`, downloads only once it is on screen. New here. | Bugs vs. Wizard |
 | [FlowChart.astro](FlowChart.astro) | A flowchart in plain HTML and CSS: steps in order (boxes, pills, six-sided choices, drum-shaped stores, dashed warnings) joined by arrows, with branches side by side. Runs down, or across on a wide box. No chart library, so its text is translated, read aloud and flipped for right-to-left like any other page text. From Deovandski/Deovandski (Deovandski#401), unchanged. | Tech Specs (`/tech-specs/`) |
 | [CircuitMap.astro](CircuitMap.astro) | A page's parts as chips on a circuit board around a round picture, wired to it with light pulses. A chip opens its part on a card, so the page never gets long: the traces fold into one line with every chip on it, and the card slides in (from the side, or from the bottom on phones). The open part is in the address, and ×, Esc and the browser's Back close it. Without JavaScript the parts follow one after the other. New here (the wiring idea is HeroCarousel's, Deovandski/Deovandski). | The home page |
 | [CircuitSky.astro](CircuitSky.astro) | A still night sky with stars and circuit traces behind the whole page, after the logo's background. Drawn once per size. New here. | The home page, the minigames |
 | [LinkCards.astro](LinkCards.astro) | A grid of cards where the whole card is one link: a title and a line, with an optional picture or number. Columns by width, no script. New here. | The home page: the blog's topics and the minigames; the course |
+| [LinkTable.astro](LinkTable.astro) | A table with two columns: a name that links somewhere, and a short text about it. No script. Usage, options and theming are at the top of the file. New here (nothing like it in the other repos). | Home page, Our philosophy: Deovandski's websites and what they are built with |
 | [Quiz.astro](Quiz.astro) | A few multiple-choice questions on one card: check them all at once, see which are right and why, and try the others again. Fires `quiz:pass`; saves nothing itself. Usage, options and theming are at the top of the file. New here (the quizzes in Deovandski/Deovandski and HusbandOutWorld are games with random rounds). | Every lesson of the prompt engineering course |
 | [NoteBadge.astro](NoteBadge.astro) | A round (!) on the top right corner of a box, like an unread badge, that opens a short note: on hover, a press or Enter; Esc, a press outside or a second press closes it. Usage, options and theming are at the top of the file. New here (`StatusBadge` in Deovandski/Deovandski shows a build's state, not a note). | The prompt engineering course, on Deovandski's own messages |
 | [WizardDeoCard.astro](WizardDeoCard.astro), with its picture in [wizard-deo-card/](wizard-deo-card) | A card for Deovandski's other sites that sends people to this one: the wizard cat, what the company does and one button, inside a gradient border. No script. This is the original: the commands that copy it into another repo are at the top of the file. | Other repos (not on this site) |
 | [PopupCard.astro](PopupCard.astro) | A card that pops up over the page when a link to its #name is pressed; without JavaScript the link goes where it points. ×, Esc and a press outside close it. New here. | The prompt engineering course: "Work with me" |
+| [NoteDialog.astro](NoteDialog.astro) | A footnote as a popup: a word in the text becomes a small button, and pressing it opens the note. ×, Esc and a press outside close it. No script. Usage, options and theming are at the top of the file. From Deovandski/Deovandski (Deovandski#761); new here: a press outside doesn't reach the page under it. | The home page: "Vibeslop" and "vibe slop", through `VibeslopNote.astro` |
 | [Certificate.astro](Certificate.astro) | A certificate of completion drawn in the browser: type a name, see it on the picture, save it as a PNG. The name isn't saved or sent. Usage, options and theming are at the top of the file. New here. | The prompt engineering course |
 | [HourCost.astro](HourCost.astro) | A slider for how many hours, and what they cost at a rate. New here. | Services, on the home page |
-| [SlopFixer.astro](SlopFixer.astro) | A minigame: zap the broken pieces of an AI-looking page to bring the tidy one back, before the AI helper breaks them again. Three rounds against the clock; mouse, touch or keyboard. New here. | Nowhere now (Fix the slop, until 2026-12-22) |
 
 ## NavMenu
 
@@ -220,19 +222,17 @@ always left to right and `translate="no"`. Theme with `--term-bg`, `--term-ink`,
 ---
 import QuoteCards from './reusable/QuoteCards.astro';
 ---
-<QuoteCards items={[{ text: ['First line', '', 'Second paragraph'], by: 'Ada', detail: 'Engineer, Acme', date: '2025-03-14' }]} />
+<QuoteCards items={[{ text: ['First line', '', 'Second paragraph'], by: 'Ada', detail: 'Engineer, Acme' }]} />
 ```
 
 | Prop | Default | |
 |---|---|---|
-| `items` | (required) | `{ text, by?, detail?, date?, href?, lang? }`. `text` is a list of lines, with `''` between paragraphs. `lang` is the language it's written in (`en` when left out). |
-| `max` | none | Cuts a longer text at a word and adds "…". Only for items with an `href`, so the rest is always one press away. |
-| `linkLabel` | `"Read more"` | The text of the link to `href`. |
+| `items` | (required) | `{ text, by?, detail?, lang? }`. `text` is a list of lines, with `''` between paragraphs. `lang` is the language it's written in (`en` when left out). |
 | `class` | none | Extra class. |
 
-The words, names and dates are `translate="no"`: they stay as their author wrote them. Theme with `--quote-bg`,
-`--quote-border`, `--quote-text`, `--quote-muted`, `--quote-accent` and `--quote-min` (the narrowest card, `19rem`).
+The words and names are `translate="no"`: they stay as their author wrote them. Theme with `--quote-bg`,
+`--quote-border`, `--quote-text`, `--quote-muted` and `--quote-min` (the narrowest card, `19rem`).
 
-## BugStorm, BugsVsWizard, CircuitMap, CircuitSky, FlowChart, HourCost, LinkCards and SlopFixer
+## BugStorm, BugsVsWizard, CircuitMap, CircuitSky, FlowChart, HourCost and LinkCards
 
 The comment at the top of each file has a usage example, every prop and slot, and its theming variables.

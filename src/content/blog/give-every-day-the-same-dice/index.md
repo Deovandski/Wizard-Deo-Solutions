@@ -124,6 +124,7 @@ And add a test that calls it twice and compares. In my game, the test for the lo
 - **"Today" depends on where you are.** At 11 pm in Fargo, it's already tomorrow in Lisbon. Decide which clock counts, and use that one.
 - **Changing the list changes the past.** When you add a fifth soup, most days get a different one, including last Tuesday. If the history matters, store it.
 - **It repeats itself.** Look at Austin: chicken twice in a row. Real dice do that as well, but people don't believe it. If you don't want repeats, shuffle the list once per week with the same trick, and go through it in order.
+- **Tests need the same trick.** A test with random numbers should get the same ones each time. [Giving every test its own dice](../fix-a-test-that-fails-at-random/) shows how.
 
 ## Final Thoughts
 

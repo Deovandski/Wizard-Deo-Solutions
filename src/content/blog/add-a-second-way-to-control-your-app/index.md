@@ -171,6 +171,7 @@ One door doesn't make you perfect. Two things are worth knowing:
 - **It doesn't make everything pleasant.** Forty seats with arrow keys are fine. Four thousand are not, and there you want a search box or a list.
 - **It doesn't replace the browser's own buttons.** A normal button already works with every device. Use this only for things that you draw yourself, such as maps, boards and charts.
 - **Ask somebody who uses it.** The tests press keys. They don't know what it's like to depend on them.
+- **It doesn't put the buttons in a good order.** Once the keyboard works, ask [what the first press does](../let-the-first-press-do-the-main-thing/).
 
 ## Final Thoughts
 

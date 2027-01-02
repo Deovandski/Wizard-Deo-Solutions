@@ -119,6 +119,7 @@ The right column is longer, and you can plan with it.
 - **It doesn't find what the agent doesn't know about.** If it never heard of an old browser that your customers use, it can't list it. Put your customers' devices in the rules file.
 - **An admitted gap is still a gap.** The list has a value only if somebody works through it. Before a release, read it from top to bottom.
 - **The script looks for words.** A gap that is described in another way is missed. Fixed headings make this more reliable, because you can then read everything under "Not checked".
+- **A test that ran may have checked nothing.** That is a different gap, and the agent doesn't know about it either. [How to find tests that test nothing](../find-tests-that-test-nothing/) is about that one.
 
 ## Final Thoughts
 

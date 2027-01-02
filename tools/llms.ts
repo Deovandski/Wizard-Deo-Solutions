@@ -10,7 +10,8 @@
 //
 // What goes into the Markdown: only <main>. The header, footer, Settings dialog and #ui-strings are left out, and so is
 // anything hidden, aria-hidden="true", a form control or button, or marked data-llms-skip (for decorations whose
-// text means nothing read aloud, like a clock's digits).
+// text means nothing read aloud, like a clock's digits). A word that opens a note (NoteDialog's "note-open" button) is
+// part of its sentence, so it stays.
 // Pages under a folder (a content collection, like notes/) get their own section in llms.txt.
 // A page with <meta name="robots" content="noindex"> is left out of everything.
 // Node runs this file directly (it strips the types): `node tools/llms.ts`.
@@ -44,7 +45,7 @@ const BLOCKS = new Set(['P', 'DIV', 'SECTION', 'ARTICLE', 'HEADER', 'FOOTER', 'A
   'DETAILS', 'SUMMARY', 'TABLE', 'TR', 'DL', 'DT', 'DD', 'MAIN', 'ADDRESS']);
 
 const skipped = (el: Element): boolean =>
-  SKIP_TAGS.has(el.tagName) || el.hasAttribute('hidden') || el.hasAttribute('data-llms-skip') ||
+  (SKIP_TAGS.has(el.tagName) && !el.classList.contains('note-open')) || el.hasAttribute('hidden') || el.hasAttribute('data-llms-skip') ||
   el.getAttribute('aria-hidden') === 'true';
 
 const block = (s: string): string => (s.trim() ? `\n\n${s.trim()}\n\n` : '');
@@ -95,7 +96,7 @@ function toMarkdown(node: Node, pageUrl: string, depth = 0): string {
     const label = kids().trim();
     const href = el.getAttribute('href');
     if (!label) return '';
-    if (!href || href.startsWith('#') || href.startsWith('javascript:')) return label;
+    if (!href || href.startsWith('#') || /^\s*(javascript|data|vbscript):/i.test(href)) return label;
     return `[${label}](${abs(href)})`;
   }
   if (tag === 'TD' || tag === 'TH') return kids().trim() + ' · ';
@@ -105,7 +106,7 @@ function toMarkdown(node: Node, pageUrl: string, depth = 0): string {
 
 const tidy = (md: string): string =>
   md.split('\n').map((l) => l.trimEnd()).join('\n')
-    .replace(/ · (\n|$)/g, '$1')       // table rows: no separator after the last cell
+    .replace(/ ·(\n|$)/g, '$1')       // table rows: no separator after the last cell
     .replace(/[ \t]+\n/g, '\n').replace(/\n{3,}/g, '\n\n').trim();
 
 // ---------------------------------------------------------------- pages

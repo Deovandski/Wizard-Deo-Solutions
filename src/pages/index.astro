@@ -7,14 +7,16 @@ import { Image } from 'astro:assets';
 import Base from '../layouts/Base.astro';
 import LinkedInSections from '../components/LinkedInSections.astro';
 import ContactCard from '../components/ContactCard.astro';
+import VibeslopNote from '../components/VibeslopNote.astro';
 import CircuitMap from '../components/reusable/CircuitMap.astro';
 import CircuitSky from '../components/reusable/CircuitSky.astro';
 import CredentialList from '../components/reusable/CredentialList.astro';
 import { CERTIFICATIONS } from '../lib/certifications';
 import FastTab from '../components/reusable/FastTab.astro';
 import HourCost from '../components/reusable/HourCost.astro';
+import LinkTable from '../components/reusable/LinkTable.astro';
 import LinkCards from '../components/reusable/LinkCards.astro';
-import { HEADLINE, FOUNDER_STORY, GITHUB_LINE, PHILOSOPHY, RATE, RATE_STEP, STONERIDGE_LINE, TECH_SPECS_LINE } from '../lib/home';
+import { HEADLINE, FOUNDER_STORY, GITHUB_LINE, PHILOSOPHY, RATE, RATE_STEP, STONERIDGE_LINE, TECH_SPECS_LINE, WEBSITES } from '../lib/home';
 import { COURSE } from '../lib/course';
 import { postCount, published, TOPICS, TOPIC_IDS } from '../lib/blog';
 import { COMPANY, REPO_URL, SITE_DESCRIPTION, SITE_NAME, url } from '../lib/site';
@@ -41,7 +43,7 @@ const moreReading = [
   { href: REPO_URL, title: 'GitHub', text: GITHUB_LINE },
   { href: COMPANY.stoneridgeBlogs, title: 'Stoneridge Software Blogs', text: STONERIDGE_LINE },
 ];
-const hasLinkedIn = (await getCollection('recommendations')).length + (await getCollection('linkedinPosts')).length > 0;
+const hasLinkedIn = (await getCollection('recommendations')).length > 0;
 
 /** The minigames a visitor can pick from. Deovandski, 2026-12-22: "Make both available". */
 const games = [
@@ -62,7 +64,7 @@ const nodes = [
   <CircuitSky />
   <div class="home">
   <CircuitMap nodes={nodes}>
-    <h1 slot="title">{HEADLINE}</h1>
+    <h1 slot="title" set:html={HEADLINE} />
     <Image slot="core" class="cat" src={cat} alt="" widths={[260, 520, 813]} sizes="(max-width: 760px) 200px, 340px" quality={85} loading="eager" />
 
     <section id="philosophy">
@@ -82,6 +84,7 @@ const nodes = [
           <FastTab title={point.title} icon="plus" name="philosophy">
             <h3 slot="title">{point.title}</h3>
             {point.paragraphs.map((p) => <p set:html={p} />)}
+            {point.websites && <LinkTable heads={['Website', 'Tech stack']} items={WEBSITES} />}
           </FastTab>
         ))}
       </div>
@@ -124,6 +127,7 @@ const nodes = [
       <ContactCard />
     </section>
   </CircuitMap>
+  <VibeslopNote />
   </div>
 </Base>
 
@@ -134,6 +138,7 @@ const nodes = [
     --cmap-font: var(--display); --cmap-scale: var(--scale); --cmap-bleed: max(4vw, 22px); /* .wrap's side margin in site.css: change both */
     --accent: var(--band); --share-accent: #fff; --rule: #ffffff66; --ink-soft: #dbe7f7;
     --lcards-accent: var(--band); --lcards-font: var(--display); --lcards-scale: var(--scale);
+    --note-accent: var(--band); --note-bg: #0a1f4d; --note-ink: #fff; /* the chips' blue, like the headline's plate */
     --hour-cost-accent: var(--band); --hour-cost-font: var(--display);
   }
   h1 { margin: 0 auto; max-width: 12.6em; color: #fff; font-size: min(calc(clamp(20px, max(min(2.5vw, 4vh), min(5.2vw, 3vh)), 36px) * var(--scale)), 40px); text-wrap: balance; }
@@ -144,9 +149,12 @@ const nodes = [
   .small { font-size: .9em; color: var(--ink-soft); }
   .points {
     --fasttab-title-font: var(--display); --fasttab-title-size: calc(clamp(20px, 4cqi, 27px) * var(--scale)); --fasttab-accent: #fff; --fasttab-line: #ffffff80;
+    --note-accent: #fff; /* the word that opens a note: the band's colour is too pale on this blue */
     --fasttab-icon: #fff; --fasttab-muted: #fff; --fasttab-hover: #ffffff1f; --fasttab-pad: 4px;
+    --ltable-line: #ffffff80; --ltable-accent: var(--band); --ltable-font: var(--display);
     border-top: 1px solid #ffffff80;
   }
+  .points :global(.link-table) { max-width: 42rem; }
   .points :global(.hour-cost) { max-width: 42rem; margin: 4px 0 14px; }
   .points :global(p:last-child) { margin-bottom: 0; }
   #linkedin > :global(.linkedin) { padding: 0 0 16px; }

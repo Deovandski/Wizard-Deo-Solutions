@@ -19,3 +19,4 @@ jobs:
           gh actions-lock
           git diff
           echo "LOCK64:$(base64 -w0 .github/workflows/actions.lock):END"
+          gh api repos/Deovandski/Repo-Badges/releases/tags/v1.1.0 --jq '[.tag_name,.published_at,.author.login,.draft,.prerelease]|@tsv'

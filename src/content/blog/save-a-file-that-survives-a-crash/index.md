@@ -147,6 +147,7 @@ The second question saves work. A cache or a report can be built again, so it do
 - **It doesn't help against wrong content.** If your program saves an empty list on purpose, the empty list is saved very safely. After the next save, the backup is empty too.
 - **Stopping a program isn't the same as a power cut.** This test covers the first. For the second, `fsync` is the important line, and nobody has cut the power here to check it.
 - **Two programs at once need more.** If two of them write the same file, use a database.
+- **It doesn't help when the format changes.** A complete file can still be too old for your program. [When to start supporting old data](../decide-when-you-start-supporting-old-data/) is the next question.
 
 ## Final Thoughts
 

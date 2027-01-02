@@ -160,6 +160,6 @@ That is a good result. If you can't find the cause today, make sure that the nex
 
 ## Final Thoughts
 
-An AI agent can write a wrong fix as quickly as a right one, and both come with a confident summary. Asking for the cause takes a few more minutes. You get a fix that you can check, and a list of ideas that nobody has to try again.
+An AI agent can write a wrong fix as quickly as a right one, and both come with a confident summary. Asking for the cause takes a few more minutes. You get a fix that you can check, and a list of ideas that nobody has to try again. When the fix is meant to make something faster, [close it with its numbers](../close-an-experiment-with-its-numbers/), also when it didn't work.
 
 If your software has a problem that was "fixed" three times already, [Wizard Deo Solutions](https://www.wizarddeosolutions.com/) can help you find out what it is.

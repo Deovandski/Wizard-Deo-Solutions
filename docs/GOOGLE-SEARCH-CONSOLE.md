@@ -20,7 +20,7 @@ Open [Google Search Console](https://search.google.com/search-console) › **Add
   `index.html` pages in `sitemap.xml` and `llms.txt`, and translated copies (`/ja/` …) don't get one.
 - Check after `npm run build`: `_site/google….html` is identical to Google's file.
 - **Never remove it**, even after verification succeeds. Search Console re-checks it from time to time,
-  and removing it un-verifies the site. Say so in the project's README or CLAUDE.md where the file is listed.
+  and removing it un-verifies the site. Say so in the project's README or rules (here, `.claude/rules/publishing.md`) where the file is listed.
 
 ## 3. Verify and send the sitemap (Deo)
 1. Once the PR merges and the Website workflow finishes, open the file's address; it should show its one line.

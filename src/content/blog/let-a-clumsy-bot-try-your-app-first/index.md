@@ -125,7 +125,7 @@ Start simple, and only improve the bot when its table disagrees with what you se
 - **It doesn't know what is fun, or what is annoying.** A bot is never bored.
 - **Its numbers are guesses.** The 8% typos in this example are made up. Watch a few people, and put in what you see.
 - **It isn't a test of accessibility.** Somebody with a screen reader or a tremor isn't a "skill 0" version of you. Ask people who know.
-- **A green table isn't the end.** It tells you which settings are worth a real person's time.
+- **A green table isn't the end.** It tells you which settings are worth a real person's time. [Ten minutes next to one person](../watch-one-person-use-your-app/) come after it.
 
 ## Final Thoughts
 

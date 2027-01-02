@@ -96,7 +96,7 @@ if (md) {
   console.log('| Page | HTML (gzip) | Blocking CSS (gzip) | JS at load (gzip) | Eager images |');
   console.log('| --- | --- | --- | --- | --- |');
   for (const r of rows) console.log(`| ${r.bad.length ? '⚠️ ' : ''}\`${name(r.page)}\` | ${cell(r, 'html')} | ${cell(r, 'css')} | ${cell(r, 'js')} | ${cell(r, 'eager')} |`);
-  console.log('\nBudgets live in `perf-budget.json`; see CLAUDE.md › Performance.');
+  console.log('\nBudgets live in `perf-budget.json`; see .claude/rules/performance.md.');
 } else {
   for (const r of rows)
     console.log(

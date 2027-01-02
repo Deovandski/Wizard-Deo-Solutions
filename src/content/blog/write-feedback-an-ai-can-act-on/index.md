@@ -121,7 +121,7 @@ Ask them the same thing: what were you doing, and what did you see? Write down t
 ## What this can't do
 
 - **Notes only cover what you tried.** If you never opened the page in German, no line mentions it.
-- **You are one person, with one phone.** Something that takes you a minute may take a new customer three.
+- **You are one person, with one phone.** Something that takes you a minute may take a new customer three. [Watching one person use it](../watch-one-person-use-your-app/) shows you those.
 - **It doesn't replace bug details.** When something breaks, the agent also needs the error and the version. [A debug page](../build-a-debug-page-for-better-bug-reports/) helps with those.
 
 ## Final Thoughts

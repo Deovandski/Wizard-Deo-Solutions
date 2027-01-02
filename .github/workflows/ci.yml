@@ -13,6 +13,7 @@ jobs:
   site:
     name: Site checks and builds
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v7.0.1
       - uses: actions/setup-node@v7.2.0
@@ -32,7 +33,7 @@ jobs:
       - name: Type check (TypeScript, .astro files, content schemas)
         run: npm run check
       # The same tests as npm test, and how much of the code they run.
-      - name: LinkedIn import tests
+      - name: Tests
         run: npm run test:report
       - name: Keep the results for the badges
         if: ${{ !cancelled() && github.event_name == 'push' }}
@@ -45,11 +46,11 @@ jobs:
           retention-days: 5
       - name: Build the site in every language
         run: npm run build
-      # What each page costs a visitor (perf-budget.json; CLAUDE.md › Performance). It only reports: over budget warns.
+      # What each page costs a visitor (perf-budget.json; .claude/rules/performance.md). It only reports: over budget warns.
       - name: Performance budget
         run: node tools/perf-budget.ts --markdown >> "$GITHUB_STEP_SUMMARY" || echo "::warning::A page is over its performance budget. See the run summary and perf-budget.json."
 
-  # The tests and coverage badges at the top of README.md, drawn again after each merge. The only job here that may
+  # The group, tests and coverage badges at the top of README.md, drawn again after each merge. The only job here that may
   # write, and it only writes to the "badges" branch. The action is Deovandski's: https://github.com/Deovandski/Repo-Badges
   badges:
     name: Badges for the README
@@ -66,8 +67,10 @@ jobs:
       - uses: actions/download-artifact@v8.0.2
         with:
           name: test-results
-      - uses: Deovandski/Repo-Badges@v1.0.0
+      - uses: Deovandski/Repo-Badges@v1.1.0
         with:
+          # The Claude project that looks after this repository.
+          group: Wizard Deo Solutions
           tests: tests.xml
           coverage: coverage.lcov
           # Code that no test touches counts as 0%. A new test file is left out by its name, *.test.ts.
@@ -75,10 +78,13 @@ jobs:
             src/**/*.ts
             tools/**/*.ts
             !tools/**/*.test.ts
+            !tools/**/test-*.ts
+            !tools/testing/*.ts
 
   translations:
     name: Translations (reports only, never blocks)
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v7.0.1
       - uses: actions/setup-node@v7.2.0
@@ -95,13 +101,14 @@ jobs:
     name: Template placeholders (reports only)
     if: github.repository != 'Deovandski/Deovandski-repo-template'
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
       - uses: actions/checkout@v7.0.1
       - name: Look for REPO-NAME left over from the template
         shell: bash
         run: |
           # The files left out here talk about the placeholder on purpose.
-          left=$(git grep -l 'REPO-NAME' -- ':!README.md' ':!CLAUDE.md' ':!.github/workflows' ':!tools/init.ts' || true)
+          left=$(git grep -l 'REPO-NAME' -- ':!README.md' ':!CLAUDE.md' ':!.claude/rules' ':!.github/workflows' ':!tools/init.ts' ':!tools/names.ts' ':!tools/test-new-repo.ts' || true)
           if [ -n "$left" ]; then
             echo "::warning::REPO-NAME is still in these files; see 'Starting a new repo' in README.md:"
             echo "$left"
@@ -113,6 +120,7 @@ jobs:
   godot:
     name: Godot (checked download, only when there's a Godot project)
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v7.0.1
       - uses: actions/setup-node@v7.2.0
@@ -163,6 +171,7 @@ jobs:
   photos:
     name: No photo carries a location
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
       - uses: actions/checkout@v7.0.1
       - uses: actions/setup-node@v7.2.0
@@ -171,15 +180,16 @@ jobs:
       - name: Look for GPS locations in every picture
         run: |
           node tools/strip-gps.ts --check || {
-            echo "::error::A picture carries a location (listed above). Run 'npm run photos:strip-gps' and commit. The branch still holds the old copy: see 'Photos carry no location' in CLAUDE.md before merging."
+            echo "::error::A picture carries a location (listed above). Run 'npm run photos:strip-gps' and commit. The branch still holds the old copy: see 'Photos carry no location' in .claude/rules/pictures.md before merging."
             exit 1
           }
 
-  # .github/workflows/actions.lock holds the exact commit of every action (CLAUDE.md > Building and deploying). This job
+  # .github/workflows/actions.lock holds the exact commit of every action (.claude/rules/publishing.md). This job
   # finds a workflow that no longer matches it before the merge, the Website one included, which only runs on main.
   actions-lock:
     name: Every action is locked
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
       - uses: actions/checkout@v7.0.1
         with:
@@ -189,6 +199,7 @@ jobs:
   secrets:
     name: No secrets or signing keys
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
       - uses: actions/checkout@v7.0.1
       - shell: bash

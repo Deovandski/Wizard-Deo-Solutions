@@ -50,7 +50,7 @@ jobs:
       - name: Performance budget
         run: node tools/perf-budget.ts --markdown >> "$GITHUB_STEP_SUMMARY" || echo "::warning::A page is over its performance budget. See the run summary and perf-budget.json."
 
-  # The tests and coverage badges at the top of README.md, drawn again after each merge. The only job here that may
+  # The group, tests and coverage badges at the top of README.md, drawn again after each merge. The only job here that may
   # write, and it only writes to the "badges" branch. The action is Deovandski's: https://github.com/Deovandski/Repo-Badges
   badges:
     name: Badges for the README
@@ -67,8 +67,10 @@ jobs:
       - uses: actions/download-artifact@v8.0.2
         with:
           name: test-results
-      - uses: Deovandski/Repo-Badges@v1.0.0
+      - uses: Deovandski/Repo-Badges@v1.1.0
         with:
+          # The Claude project that looks after this repository.
+          group: Wizard Deo Solutions
           tests: tests.xml
           coverage: coverage.lcov
           # Code that no test touches counts as 0%. A new test file is left out by its name, *.test.ts.

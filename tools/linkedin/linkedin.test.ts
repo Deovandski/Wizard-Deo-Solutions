@@ -4,8 +4,8 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { test, type TestContext } from 'node:test';
-import { deflateRawSync } from 'node:zlib';
 import { publish, review, type Dirs } from '../linkedin.ts';
+import { zip } from '../testing/zip.ts';
 import { cleanText, linkedInUrl, parseCsv, readExport, restoreParagraphs, toDate } from './export.ts';
 
 const SAMPLE = path.join(import.meta.dirname, 'sample');
@@ -18,20 +18,6 @@ function temp(t: TestContext): Dirs & { root: string; review: string } {
 const published = (d: Dirs) => (fs.existsSync(d.content) ? fs.readdirSync(d.content, { recursive: true, encoding: 'utf8' }).filter((f) => f.endsWith('.json')) : []);
 function tick(file: string, id: string, on = true) {
   fs.writeFileSync(file, fs.readFileSync(file, 'utf8').replace(on ? `- [ ] Show \`${id}\`` : `- [x] Show \`${id}\``, on ? `- [x] Show \`${id}\`` : `- [ ] Show \`${id}\``));
-}
-
-/** A minimal zip, since Node can't write one. */
-function zip(files: Record<string, string>): Buffer {
-  const locals: Buffer[] = [], central: Buffer[] = [];
-  let offset = 0;
-  for (const [name, text] of Object.entries(files)) {
-    const n = Buffer.from(name), data = deflateRawSync(Buffer.from(text));
-    const l = Buffer.alloc(30); l.writeUInt32LE(0x04034b50, 0); l.writeUInt16LE(8, 8); l.writeUInt32LE(data.length, 18); l.writeUInt16LE(n.length, 26);
-    const c = Buffer.alloc(46); c.writeUInt32LE(0x02014b50, 0); c.writeUInt16LE(8, 10); c.writeUInt32LE(data.length, 20); c.writeUInt16LE(n.length, 28); c.writeUInt32LE(offset, 42);
-    locals.push(l, n, data); central.push(c, n); offset += 30 + n.length + data.length;
-  }
-  const end = Buffer.alloc(22); end.writeUInt32LE(0x06054b50, 0); end.writeUInt16LE(Object.keys(files).length, 10); end.writeUInt32LE(offset, 16);
-  return Buffer.concat([...locals, ...central, end]);
 }
 
 test('CSV: commas, quotes, line breaks, BOM and Windows line ends', () => {

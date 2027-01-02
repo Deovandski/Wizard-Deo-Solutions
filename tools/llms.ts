@@ -105,7 +105,7 @@ function toMarkdown(node: Node, pageUrl: string, depth = 0): string {
 
 const tidy = (md: string): string =>
   md.split('\n').map((l) => l.trimEnd()).join('\n')
-    .replace(/ · (\n|$)/g, '$1')       // table rows: no separator after the last cell
+    .replace(/ ·(\n|$)/g, '$1')       // table rows: no separator after the last cell
     .replace(/[ \t]+\n/g, '\n').replace(/\n{3,}/g, '\n\n').trim();
 
 // ---------------------------------------------------------------- pages

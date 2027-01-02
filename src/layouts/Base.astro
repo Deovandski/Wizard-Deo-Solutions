@@ -1,6 +1,6 @@
 ---
 // Every page uses this layout: head, header with the gear, footer, the Settings dialog and #ui-strings.
-// Pages pass a title and description; script-written text goes in the "ui-strings" slot (see CLAUDE.md).
+// Pages pass a title and description; script-written text goes in the "ui-strings" slot (see .claude/rules/translations.md).
 import '../styles/site.css';
 import Gear from '../components/Gear.astro';
 import SettingsDialog from '../components/SettingsDialog.astro';
@@ -126,7 +126,7 @@ const markdownTwin = Astro.url.pathname.endsWith('/') && !/\/404\/?$/.test(Astro
   </div>
 
   <SettingsDialog />
-  <!-- Every picture opens bigger here ("Pictures are clickable" in CLAUDE.md). -->
+  <!-- Every picture opens bigger here ("Pictures are clickable" in .claude/rules/pictures.md). -->
   <PhotoViewer />
   <script>
     import '../scripts/settings.ts';

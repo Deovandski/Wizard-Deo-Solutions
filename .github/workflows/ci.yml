@@ -32,7 +32,7 @@ jobs:
       - name: Type check (TypeScript, .astro files, content schemas)
         run: npm run check
       # The same tests as npm test, and how much of the code they run.
-      - name: LinkedIn import tests
+      - name: Tests
         run: npm run test:report
       - name: Keep the results for the badges
         if: ${{ !cancelled() && github.event_name == 'push' }}
@@ -45,7 +45,7 @@ jobs:
           retention-days: 5
       - name: Build the site in every language
         run: npm run build
-      # What each page costs a visitor (perf-budget.json; CLAUDE.md › Performance). It only reports: over budget warns.
+      # What each page costs a visitor (perf-budget.json; .claude/rules/performance.md). It only reports: over budget warns.
       - name: Performance budget
         run: node tools/perf-budget.ts --markdown >> "$GITHUB_STEP_SUMMARY" || echo "::warning::A page is over its performance budget. See the run summary and perf-budget.json."
 
@@ -75,6 +75,7 @@ jobs:
             src/**/*.ts
             tools/**/*.ts
             !tools/**/*.test.ts
+            !tools/**/test-*.ts
 
   translations:
     name: Translations (reports only, never blocks)
@@ -101,7 +102,7 @@ jobs:
         shell: bash
         run: |
           # The files left out here talk about the placeholder on purpose.
-          left=$(git grep -l 'REPO-NAME' -- ':!README.md' ':!CLAUDE.md' ':!.github/workflows' ':!tools/init.ts' || true)
+          left=$(git grep -l 'REPO-NAME' -- ':!README.md' ':!CLAUDE.md' ':!.claude/rules' ':!.github/workflows' ':!tools/init.ts' || true)
           if [ -n "$left" ]; then
             echo "::warning::REPO-NAME is still in these files; see 'Starting a new repo' in README.md:"
             echo "$left"
@@ -171,11 +172,11 @@ jobs:
       - name: Look for GPS locations in every picture
         run: |
           node tools/strip-gps.ts --check || {
-            echo "::error::A picture carries a location (listed above). Run 'npm run photos:strip-gps' and commit. The branch still holds the old copy: see 'Photos carry no location' in CLAUDE.md before merging."
+            echo "::error::A picture carries a location (listed above). Run 'npm run photos:strip-gps' and commit. The branch still holds the old copy: see 'Photos carry no location' in .claude/rules/pictures.md before merging."
             exit 1
           }
 
-  # .github/workflows/actions.lock holds the exact commit of every action (CLAUDE.md > Building and deploying). This job
+  # .github/workflows/actions.lock holds the exact commit of every action (.claude/rules/publishing.md). This job
   # finds a workflow that no longer matches it before the merge, the Website one included, which only runs on main.
   actions-lock:
     name: Every action is locked

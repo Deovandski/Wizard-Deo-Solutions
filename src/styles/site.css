@@ -63,7 +63,7 @@ code { font-size: .9em; background: var(--paper-2); padding: 1px 6px; border-rad
 .brand { flex: none; font-family: var(--brand-font); color: var(--accent); font-weight: 700; text-decoration: none; line-height: 1.2; white-space: nowrap; font-size: 23px; }
 /* The menu and the gear share everything right of the logo, so the menu knows how much room it has. */
 .top-end { flex: 1 1 0; min-width: 0; display: flex; align-items: center; justify-content: flex-end; gap: 18px; }
-/* The header menu (NavMenu, CLAUDE.md "Change the header menu"): a row of pills while they fit, one drop-down button
+/* The header menu (NavMenu, .claude/rules/site-parts.md): a row of pills while they fit, one drop-down button
    when they don't (it measures itself). Fixed size like the rest of the header chrome. The drop-down's background stays
    solid so the page can't show through. */
 .site-nav {

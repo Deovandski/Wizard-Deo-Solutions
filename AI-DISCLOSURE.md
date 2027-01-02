@@ -41,7 +41,7 @@ Modeled on the questions in IBM's [AI Attribution Toolkit](https://www.research.
 | [public/prompt-engineering-course.jpg](public/prompt-engineering-course.jpg) | Deovandski's idea, the cat from the company logo and the site's typefaces. | Written and laid out by the AI in HTML and CSS (`tools/course-card.html`). |
 | [content/i18n](content/i18n) | The website's English. | **Translated by the AI**, segment by segment. Name spellings in each `glossary.json` follow the author's rule (by sound, never translated) and match HusbandOutWorld's. |
 | [.github/](.github) | The workflows of Deovandski's other repositories. | Written by the AI. |
-| [README.md](README.md), [CLAUDE.md](CLAUDE.md), [docs/](docs), [PRIVACY.md](PRIVACY.md), [SECURITY.md](SECURITY.md), this page | Patterns from Deovandski's other repositories. | Written by the AI, from [Deovandski-repo-template](https://github.com/Deovandski/Deovandski-repo-template). |
+| [README.md](README.md), [CLAUDE.md](CLAUDE.md), [.claude/rules/](.claude/rules), [docs/](docs), [PRIVACY.md](PRIVACY.md), [SECURITY.md](SECURITY.md), this page | Patterns from Deovandski's other repositories. | Written by the AI, from [Deovandski-repo-template](https://github.com/Deovandski/Deovandski-repo-template). |
 
 ## Contributing
 PRs are welcome, with or without AI help. If you used AI for a contribution, say so in the PR description and add a line to the table above.

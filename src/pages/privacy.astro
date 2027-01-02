@@ -1,15 +1,12 @@
 ---
+// The words are PRIVACY.md, at the top of the repository: one source for this page and for GitHub. The footer links
+// here, and so do app stores, so this address must not change. From The-Lenders-of-Vraki.
+import { Content } from '../../PRIVACY.md';
 import Base from '../layouts/Base.astro';
-import { REPO_URL, SITE_NAME } from '../lib/site';
+import { SITE_NAME } from '../lib/site';
 ---
-<Base title="Privacy" section={SITE_NAME} description="What this website stores and who sees your visit.">
-  <section class="page">
-    <h1>Privacy</h1>
-    <p class="lede">This website has no cookies, no analytics and no ads. It's hosted on GitHub Pages, so <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub</a> sees your IP address when it sends you the page. Questions go to <a href={`${REPO_URL}/issues`}>GitHub issues</a>.</p>
-    <p class="lede">The contact form and invoices are on <a href="https://www.squarespace.com/privacy">Squarespace</a>, a separate service with its own privacy policy. This website only links to the form and to the login there.</p>
-    <p class="lede">Your Language and Text size choices are saved in this browser only, so the site remembers them next time. They never leave your device.</p>
-    <p class="lede">The minigames save your sound choice and your best score the same way.</p>
-    <p class="lede">The prompt engineering course remembers your ticked lessons and passed quizzes the same way. The name that you type for the certificate is only used to draw the picture. It isn't saved.</p>
-    <p class="lede">To open without a connection, the site saves copies of the pages you visit, with their styles and scripts, in your browser's storage. Images are never saved. The copies stay on your device and are never sent anywhere; clearing the site's data removes them.</p>
-  </section>
+<Base title="Privacy" section={SITE_NAME} description="What this website keeps in your browser, who sees what, and who to ask.">
+  <article class="page prose">
+    <Content />
+  </article>
 </Base>

@@ -19,7 +19,8 @@
     "test:report": "node --test --experimental-test-coverage --test-coverage-include=\"**/tools/**/*.ts\" --test-coverage-include=\"**/src/**/*.ts\" --test-coverage-exclude=\"**/node_modules/**\" --test-coverage-exclude=\"**/*.test.ts\" --test-coverage-exclude=\"**/test-*.ts\" --test-reporter=spec --test-reporter-destination=stdout --test-reporter=junit --test-reporter-destination=tests.xml --test-reporter=lcov --test-reporter-destination=coverage.lcov \"tools/**/test-*.ts\" \"tools/**/*.test.ts\"",
     "init": "node tools/init.ts",
     "link-preview": "node tools/link-preview.ts",
-    "photos:strip-gps": "node tools/strip-gps.ts"
+    "photos:strip-gps": "node tools/strip-gps.ts",
+    "template:diff": "node tools/template-diff.ts"
   },
   "dependencies": {
     "astro": "^7.5.3"
@@ -28,6 +29,7 @@
     "@astrojs/ts-content-mapper": "^0.2.1",
     "@types/node": "^22.20.8",
     "linkedom": "^0.18.15",
+    "prettier": "^3.10.3",
     "typescript": "^7.1.2"
   },
   "overrides": {

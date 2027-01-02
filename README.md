@@ -1,6 +1,6 @@
 # Wizard Deo Solutions
 
-[![Tests](https://raw.githubusercontent.com/Deovandski/Wizard-Deo-Solutions/badges/tests.svg)](https://github.com/Deovandski/Wizard-Deo-Solutions/actions/workflows/ci.yml) [![Coverage](https://raw.githubusercontent.com/Deovandski/Wizard-Deo-Solutions/badges/coverage.svg)](https://github.com/Deovandski/Wizard-Deo-Solutions/actions/workflows/ci.yml)
+[![Group](https://raw.githubusercontent.com/Deovandski/Wizard-Deo-Solutions/badges/group.svg)](https://github.com/Deovandski/Repo-Badges#who-uses-it) [![Tests](https://raw.githubusercontent.com/Deovandski/Wizard-Deo-Solutions/badges/tests.svg)](https://github.com/Deovandski/Wizard-Deo-Solutions/actions/workflows/ci.yml) [![Coverage](https://raw.githubusercontent.com/Deovandski/Wizard-Deo-Solutions/badges/coverage.svg)](https://github.com/Deovandski/Wizard-Deo-Solutions/actions/workflows/ci.yml)
 
 <img src="src/assets/home/wizard-deo-solutions-logo.jpg" width="240" alt="A cartoon black and white cat in a blue wizard hat, holding a crystal staff, over the words Wizard Deo Solutions">
 

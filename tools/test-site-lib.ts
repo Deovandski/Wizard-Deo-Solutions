@@ -69,7 +69,9 @@ test('pictures and pages that the texts point to exist', async () => {
     assert.deepEqual([width, height], [1200, 630], src);
   }
   const home = await load<typeof import('../src/lib/home.ts')>('lib/home.ts');
-  const inside = [...JSON.stringify([home.PHILOSOPHY, home.FOUNDER_STORY]).matchAll(/href=\\"(\/[^"\\]*)/g)].map((m) => m[1].slice(site.BASE.length));
+  const inside = [...JSON.stringify([home.PHILOSOPHY, home.FOUNDER_STORY]).matchAll(/href=\\"(\/[^"\\]*)/g)].map((m) => m[1])
+    .concat(home.WEBSITES.map((w) => w.href).filter((href) => href.startsWith('/')))
+    .map((href) => href.slice(site.BASE.length));
   assert.ok(inside.length > 0);
   for (const href of inside) assert.ok(['.astro', '/index.astro', '.md'].some((end) => fs.existsSync(path.join(ROOT, 'src/pages', href.replace(/\/$/, '') + end))), href);
   const { CERTIFICATIONS } = await load<typeof import('../src/lib/certifications.ts')>('lib/certifications.ts');

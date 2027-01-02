@@ -15,8 +15,8 @@ export const RATE = 109;
 export const RATE_STEP = 0.5;
 
 /** Our philosophy: one collapsible point each, paragraphs as HTML. Claude made the Squarespace texts punchier, and
- *  Deovandski picked all of them on 2026-12-23. */
-export const PHILOSOPHY: { title: string; paragraphs: string[] }[] = [
+ *  Deovandski picked all of them on 2026-12-23. `websites` puts the WEBSITES table under the paragraphs. */
+export const PHILOSOPHY: { title: string; paragraphs: string[]; websites?: boolean }[] = [
   {
     title: 'Async Availability',
     paragraphs: [
@@ -38,9 +38,10 @@ export const PHILOSOPHY: { title: string; paragraphs: string[] }[] = [
       'AI is a tool, just like the internet. We use it where it saves time and money, not because it’s the hot new thing.',
       `Stuck with ${vibeslop('vibe slop')}? We specialize in fixing it, because we know how to get the most out of AI tooling!`,
       'Claude Code is our favorite coding sidekick.',
-      // Deovandski asked for this line on 2026-12-23. The page it links to explains the site's architecture.
-      `The architecture of this very website is a perfect example of using the best tools for the job. <a href="${url('tech-specs/')}">See in depth how we roll!</a>`,
+      // Deovandski's words (2026-12-23, and 2027-01-02 with the other websites), with the grammar fixed.
+      'The architecture of this very website, and of many others our CEO built, is a perfect example of using the best tools for the job. See in depth how we roll:',
     ],
+    websites: true,
   },
   {
     title: 'Long term friends and partners',
@@ -56,6 +57,21 @@ export const PHILOSOPHY: { title: string; paragraphs: string[] }[] = [
       'The goal: the strongest solution for your business needs, your technical realities, and the best tools available.',
     ],
   },
+];
+
+/** The table under "AI is a tool, not the solution" (Deovandski, 2027-01-02): the websites he picked, with the names he
+ *  gave them. Each links to its own Tech Specs, and its stack comes from that page and the code. No version numbers,
+ *  so a row stays true when a site updates its tools. */
+export const WEBSITES: { name: string; href: string; text: string }[] = [
+  { name: 'Wizard Deo Solutions', href: url('tech-specs/'), text: 'Astro, TypeScript, Squarespace' },
+  { name: 'Vraki Atlas', href: 'https://atlas.husbandoutworld.com/tech-specs/', text: 'Astro, TypeScript' },
+  { name: 'HusbandOutWorld', href: 'https://www.husbandoutworld.com/tech-specs/', text: 'Python, Astro' },
+  { name: 'Deovandski', href: 'https://deovandski.com/tech-specs/', text: 'Astro, TypeScript' },
+  { name: 'Wanderer', href: 'https://wanderer.husbandoutworld.com/tech-specs/', text: 'Rust, WebAssembly, WebGL 2, Astro, TypeScript' },
+  { name: 'SoundAlike', href: 'https://soundalike.husbandoutworld.com/tech-specs/', text: 'Astro, TypeScript, WebLLM, Transformers.js' },
+  { name: 'Sinoi the Fisherman', href: 'https://sinoi.husbandoutworld.com/tech-specs.html', text: 'Godot, GDScript, Python, HTML' },
+  // Its home page until its Tech Specs page is online.
+  { name: 'LED Framework', href: 'https://deovandski.github.io/Deo-s-Framework16-LED-Matrix-Manager/', text: 'C#, .NET, WPF, HTML, CSS, JavaScript' },
 ];
 
 /** CEO & Founder: Deo's short story, paragraphs as HTML. The facts and most of the words are his, from deovandski.com

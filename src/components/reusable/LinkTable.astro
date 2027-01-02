@@ -1,0 +1,35 @@
+---
+// Two columns: a name that links somewhere, and a short text about it. For a list of projects and what they are built with.
+//
+//   <LinkTable heads={['Website', 'Tech stack']} items={[
+//     { name: 'My site', href: 'https://…', text: 'Astro, TypeScript' },
+//   ]} />
+//
+// Options: heads (the two column titles) and items (name, href and text, all required). They show in the order given.
+// Names and texts are translate="no", because they are names of projects and tools; the heads can be translated. Long
+// texts wrap, so it fits a phone. Theme with --ltable-line, --ltable-accent (a link under the mouse) and --ltable-font
+// (names and heads). No script. New here; nothing like it in the other repos.
+interface Props { heads: [string, string]; items: { name: string; href: string; text: string }[]; class?: string }
+const { heads, items, class: className } = Astro.props;
+---
+<table class:list={['link-table', className]}>
+  <thead><tr>{heads.map((head) => <th scope="col">{head}</th>)}</tr></thead>
+  <tbody>
+    {items.map((item) => (
+      <tr>
+        <th scope="row" translate="no"><a href={item.href}>{item.name}</a></th>
+        <td translate="no">{item.text}</td>
+      </tr>
+    ))}
+  </tbody>
+</table>
+
+<style>
+  .link-table { width: 100%; border-collapse: collapse; }
+  th, td { padding-block: 9px; padding-inline: 0 12px; border-bottom: 1px solid var(--ltable-line, #cdd5d6); text-align: start; vertical-align: baseline; }
+  th { font: 700 1.05em/1.25 var(--ltable-font, inherit); }
+  tbody th { width: 42%; }
+  tbody tr:last-child > * { border-bottom: 0; }
+  a { color: inherit; }
+  a:hover { color: var(--ltable-accent, inherit); }
+</style>
